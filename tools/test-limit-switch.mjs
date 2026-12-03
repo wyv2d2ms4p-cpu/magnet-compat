@@ -21,7 +21,7 @@ import { loadDevices, devicesOf } from '../src/core/store.mjs';
 import { getCategory } from '../src/core/registry.mjs';
 import { computeTiers, checkRows, cardGuide } from '../src/core/tiers.mjs';
 import { computeCompatibles } from '../src/core/compat.mjs';
-import { sameMountHoles, sameHolePattern, TIER_KEYS } from '../src/categories/limitswitch.mjs';
+import { sameHolePattern, TIER_KEYS } from '../src/categories/limitswitch.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -169,7 +169,7 @@ const base = byModel.get('Z-15GD-B');
 const variant = (patch, id) => ({ ...base, id, model: id, specs: { ...base.specs, ...patch } });
 {
   const twin = variant({}, 'TEST-SAME');
-  check('仮：6項目と取付穴がすべて同じ組は「すべて一致」（gate が通す）', !!base && cat.gate(twin, base, {}) === true);
+  check('仮：段を分ける7項目と取付穴の数・ピッチがすべて同じ組は「すべて一致」（gate が通す）', !!base && cat.gate(twin, base, {}) === true);
   // 実データに「すべて一致」の組が1本も無いので、仮のレコードを登録に足して段の組み立て（computeTiers）を通す。
   // 「すべて一致」に出て、下の段には重ねて出ないこと、上の段のカードは確認項目を持たないことを見る
   loadDevices([...DATA, twin]);
@@ -259,6 +259,11 @@ const variant = (patch, id) => ({ ...base, id, model: id, specs: { ...base.specs
     !!base && cat.gate(noDia, base, {}) === false && rows.find((r) => r.key === 'mountHoleDiameters')?.state === 'missing'
       && rows.every((r) => r.key === 'mountHoleDiameters' || r.state === 'same'),
     rows.map((r) => `${r.key}:${r.state}`).join('・'));
+  // バッジも確認項目と食い違わないこと。径が無いのに「△（違う）」と言わず「?（要検証）」と出す
+  const e = base ? cat.enrich(noDia, base, {}) : null;
+  const twinBadge = base ? cat.enrich(variant({}, 'TEST-SAME2'), base, {}) : null;
+  check('仮：取付穴のバッジは、径が片方に無ければ「?」（null）、径まで同じなら「✓」（true）',
+    !!e && e.holeMatch === null && twinBadge?.holeMatch === true, `径なし ${e?.holeMatch}・同じ ${twinBadge?.holeMatch}`);
 }
 
 console.log('');

@@ -3951,6 +3951,18 @@ function sameHolePattern(a, m) {
  * （φ4.36 と φ4.2）。Honeywell SM は資料に数値の径が無く、注記の表記を持つ（D90 の後半）。
  * 数値の径と注記の表記の組は綴りが違うので「同じ」にならない。読み替えて同じに倒す経路は作らない。
  */
+/**
+ * カードの「取付穴」のバッジの値。径まで同じなら true（✓）、径が両方にあって違えば false（△）、
+ * 径が片方でも無ければ null（「? 取付穴 要検証」）。径が無い組を △（違う）にすると、同じカードの確認項目の
+ * 「未登録・現物で確認」と食い違うので、不明は不明として出す。
+ */
+function holeBadge(a, m) {
+  const da = a.specs?.mountHoleDiameters;
+  const dm = m.specs?.mountHoleDiameters;
+  if (!Array.isArray(da) || !da.length || !Array.isArray(dm) || !dm.length) return null;
+  return sameMountHoles(a, m);
+}
+
 function sameMountHoles(a, m) {
   if (!sameHolePattern(a, m)) return false;
   const sa = a.specs || {};
@@ -4006,18 +4018,18 @@ registerCategory({
   rank: () => 0,
   /**
    * カードの「取付穴」「取付方式」のバッジを、このカテゴリで言えることに合わせて上書きする。
-   * 取付穴は径まで同じなら「✓」、径が違えば「△」（D93 で径違いも候補に出るため）。
+   * 取付穴は径まで同じなら「✓」、径が違えば「△」、径が片方に無ければ「?」（`holeBadge`。D93 で径違いも候補に出るため）。
    * `enrich` はコアがカードを作るときに `holeMatch`・`mountingMatch` の後で重ねる
    * （`src/core/compat.mjs`・`src/core/tiers.mjs`）。
    *
    * - `holeMatch` … コアは既存の `holes`（`{w, h}`）と外形寸法の確からしさで決め、このカテゴリは
-   *   どちらも持たないので、そのままだと全部の候補に「取付穴 要検証」と出る。実際には取付穴が同じ型式
-   *   だけを候補にしている（`gate`・`alternates`）ので、画面がその逆を言うことになる。
+   *   どちらも持たないので、そのままだと全部の候補に「取付穴 要検証」と出る。実際には取付穴の数と
+   *   ピッチが同じ型式だけを候補にし、径まで資料で比べている（`gate`・`alternates`）ので、画面がその逆を言うことになる。
    * - `mountingMatch` … コアは `a.mounting === 基準の mounting` で決める。このカテゴリは `mounting` を
    *   持たないので `undefined === undefined` が true になり、資料に無いのに「✓ 取付方式」と出る
    *   （値の不在を一致とみなす経路。`CLAUDE.md`）。null にして「? 取付方式」と中立に出す。
    */
-  enrich: (a, m) => ({ holeMatch: sameMountHoles(a, m), mountingMatch: null }),
+  enrich: (a, m) => ({ holeMatch: holeBadge(a, m), mountingMatch: null }),
   /**
    * 下の段。取付穴の数とピッチは同じで、`gate` に通らない型式（D82・D89・D93）。並びは登録順。
    * `tiersOf` が上の段に出た型式を除くので、ここで `gate` を除いても除かなくても段は同じだが、
@@ -4035,8 +4047,8 @@ registerCategory({
    */
   checkDefs: [
     { key: 'mountHoleDiameters', label: '取付穴の径', read: (d) => d.specs?.mountHoleDiameters, compare: 'equal', format: (v) => (Array.isArray(v) ? v.join('、') : String(v)),
-      whenDiffers: '取付穴の数とピッチは同じで、穴の径が違います。ビス（ねじ）のサイズを変えて取り付けてください。',
-      todo: (r) => `取付穴の径が違う（候補：${r.cand}）。穴に合うサイズのビス（ねじ）に替えて取り付ける`,
+      whenDiffers: '取付穴の数とピッチは同じで、穴の径が違います。候補の穴に合うビス（ねじ）のサイズに替え、取付金具側のねじ穴にも合うかを確認してください。',
+      todo: (r) => `取付穴の径が違う（候補：${r.cand}）。候補の穴に合うビス（ねじ）のサイズに替え、取付金具側のねじ穴にも合うか確かめてから取り付ける`,
       whenMissing: '取付穴の径が登録されていません。現物の穴とビス（ねじ）のサイズを確認してください。' },
     { key: 'dcRating', label: '直流の定格（抵抗負荷・誘導負荷）', short: '直流の定格', read: (d) => d.specs?.dcRating, compare: 'equal', format: lines,
       whenDiffers: '直流の定格が違います。使う回路の電圧と電流（誘導負荷を含む）が候補の定格に収まるかを確認してください。',
