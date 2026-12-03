@@ -3147,6 +3147,45 @@
     }
   },
   {
+    "id": "ISO_SV_44_C",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "SV-44-C",
+    "series": "SV",
+    "modelStatus": "catalog-confirmed",
+    "dims": {
+      "w": 50,
+      "h": 80,
+      "d": 127
+    },
+    "mounting": "壁取付/DINレール 共用",
+    "specs": {
+      "inputSignal": "0～10V DC",
+      "inputResistance": "1MΩ以上",
+      "outputSignal": "0～10V DC",
+      "outputLoad": "1000Ω以上",
+      "responseUs": 500000,
+      "responseBound": "max",
+      "powerSupply": "AC110V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcNote": "現場写真（依頼者が撮影した現物の銘板。2026-12-03 に受け取った）。銘板の表題 SIGNAL TRANSMITTER・M・UNIT、MODEL SV-44-C、INPUT 0-10V DC、OUT 1 0-10V DC（OUT 2 は空欄）、POWER 110V AC が、仕様書の型式コード表の読み下し（①＝4・②＝4・③＝C・④＝無記入）と矛盾しない（docs/msystem-sv-verified.md 0章・1章）。実在の根拠は写真（設計 D95）で、仕様書は型式コードの読み下しの根拠。銘板の SER NO・TAG NO と撮影場所は社内の管理に結びつくので記載しない。"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.mgco.jp/mssjapanese/PDF/NS/S/nssv.pdf",
+        "srcNote": "仕様書 NS-1311 Rev.22 p.3 の外形寸法図。正面の幅 50・高さ 80、側面の奥行 127（本体 107）。ページを画像にして文字を重ね、図の線との対応を目で見た（docs/msystem-sv-verified.md 3章）。p.1 の外形の図の数値 50・80・127 と同じ。この読みは依頼者が 2026-12-03 に図の画像で確かめた（設計 D59。設計文書 16-1）。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mgco.jp/mssjapanese/PDF/NS/S/nssv.pdf",
+        "srcNote": "エムジー 仕様書 SV（NS-1311 Rev.22）型式コード表（①＝4：0～10V DC（入力抵抗 1MΩ以上）／②＝4：0～10V DC（負荷抵抗 1000Ω以上）／③＝C：110V AC／④＝無記入：入力指示計なし・標準応答形 0.5s以下（応答時間 0→90%）・カスタムなし・オプションなし）。電源電圧の登録値は既存の表記（AC110V）。応答時間は原文「0.5s以下」の上限 500000μs を持ち、上限であることを responseBound（max）で示す（約の値ではない）。信号名は型式コード表の表記から括弧の中を除いたもので、資料の表記のまま（渡辺電機工業の綴りに寄せない）（docs/msystem-sv-verified.md 1章）。"
+      }
+    }
+  },
+  {
     "id": "ISO_WVP_FZH_12F_1",
     "category": "insulation",
     "maker": "渡辺電機工業",

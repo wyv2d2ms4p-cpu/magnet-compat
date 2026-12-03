@@ -107,7 +107,8 @@ check(`絶縁変換器の「判定条件がすべて一致」の辺 ${exactEdges
 
 /**
  * パルス側は D1（入力 14 は接点を含まない扱い）・D4（coveredBy・overlap も出す）・D5 の組み合わせで2本（12-8）。
- * アナログ側は M2VS と渡辺電機工業の組（`docs/design-insulation-converter.md` 14-9 の表の36本）。
+ * アナログ側は M2VS と渡辺電機工業の組（`docs/design-insulation-converter.md` 14-9 の表の36本）と、
+ * SV-44-C と渡辺電機工業の組（16-2 の5本。SV が基準の向きだけ）。
  * 本数を名前に入れる。データを足して変わったら数え直して、12-8・14-9 と合わせる。
  *
  * アナログ側は本数だけでなく、14-9 の表の組と集合で突き合わせる。M2VS の行の分類を変えると組が入れ替わっても
@@ -128,12 +129,20 @@ const M2VS_LOWER_TABLE = [
   [['M2VS-A4-R/K/N', 'M2VS-A4-M/K/N'], ['WVP-DS-36P-1', 'WVP-DS-36P-3', 'WVP-DS-36P-4', 'WVP-DS-36P-5', 'WVP-DE-36P-1', 'WGP-DS-36P-1']],
   [['M2VS-5A-R/N/Q/C03'], ['WVP-DS-13A-1', 'WVP-DE-13A-1']],
 ];
-const wantAnalog = new Set(M2VS_LOWER_TABLE.flatMap(([bases, cands]) => bases.flatMap((b) => cands.map((c) => `${b} → ${c}`))));
+/**
+ * 16-2 の SV-44-C の5本。SV は 0～10V DC 入力・0～10V DC 出力（IN-22・OUT-16）で、同じ分類の渡辺電機工業の
+ * DC0～10V 入力・出力の5型式（どれも SV の上限 500ms より速い）が下の段に出る。逆向きは出ない（下の検査）。
+ * M2VS の表とは別の配列にしたのは、どの登録で足した辺かを表の形のまま文書の節と対応させるため。
+ */
+const SV_LOWER_TABLE = [
+  [['SV-44-C'], ['WGP-DS-15P-1', 'WVP-DE-15P-4', 'WVP-DS-15P-1', 'WVP-DS-15P-4', 'WVP-DZ-15P-1']],
+];
+const wantAnalog = new Set([...M2VS_LOWER_TABLE, ...SV_LOWER_TABLE].flatMap(([bases, cands]) => bases.flatMap((b) => cands.map((c) => `${b} → ${c}`))));
 const gotAnalog = new Set(analogClassEdges.map(edgeName));
 const analogExtra = [...gotAnalog].filter((x) => !wantAnalog.has(x));
 const analogLack = [...wantAnalog].filter((x) => !gotAnalog.has(x));
 check(`分類が一致・違いありの辺は ${classEdges.length} 本（パルス側 ${pulseClassEdges.length} 本＝MS3749-A-D44/H ⇔ WGP-FZ-14FK-1、`
-  + `アナログ側 ${analogClassEdges.length} 本＝M2VS と渡辺電機工業の組で 14-9 の表の ${wantAnalog.size} 本と同じ）`,
+  + `アナログ側 ${analogClassEdges.length} 本＝M2VS・SV と渡辺電機工業の組で 14-9 と 16-2 の表の ${wantAnalog.size} 本と同じ）`,
   pulseNames.length === 2
   && pulseNames.includes('MS3749-A-D44/H → WGP-FZ-14FK-1') && pulseNames.includes('WGP-FZ-14FK-1 → MS3749-A-D44/H')
   && pulseClassEdges.length + analogClassEdges.length === classEdges.length
@@ -226,6 +235,28 @@ const de36Lower = a4r && de36 ? lowerIdsOf(de36).has(a4r.id) : true;
 check('下の段でも遅い側へは辿らない：M2VS-A4-R/K/N の下の段に WVP-DE-36P-1（約500μs）が出て、WVP-DE-36P-1 の下の段に M2VS-A4-R/K/N（約25ms）は出ない',
   !!a4r && !!de36 && a4rLower && !de36Lower,
   !a4r || !de36 ? 'M2VS-A4-R/K/N か WVP-DE-36P-1 が data に無い' : `M2VS-A4-R/K/N → WVP-DE-36P-1: ${a4rLower} / 逆: ${de36Lower}`);
+/**
+ * SV-44-C の候補を両向きで固定する（`docs/design-insulation-converter.md` 16-2）。
+ * SV は標準応答形（上限 500ms。D51 の `responseBound: 'max'`）なので、同じ分類の5型式はどれも SV より速く、
+ * SV を基準にすると下の段に5件が出て、5型式のどれを基準にしても SV は出ない（9-2 の非対称・D5）。
+ * 上の検査（下の段の辺の集合）は SV が基準の向きしか見ないので、逆向きの0件は全件の全段を走査してここで見る。
+ * 判定一致の段も見るのは、綴りを渡辺電機工業の `DC0～10V` に寄せると（D49 に反すると）上の段に入るため。
+ * SV の応答時間を 25ms などに書き換えると逆向きの辺が生じて落ち、SV を消すと「data に無い」で落ちる。
+ */
+const sv = all.find((d) => d.model === 'SV-44-C');
+const SV_WANT = SV_LOWER_TABLE[0][1];
+const svTiers = sv ? tiersOfModel.get(sv.model) : null;
+const svLowerGot = svTiers ? svTiers.classMatch.map((c) => c.model).sort() : [];
+const svUpperGot = svTiers ? [...svTiers.successor, ...svTiers.exact, ...svTiers.rework].map((c) => c.model) : [];
+const svReverse = sv ? all.filter((m) => m.id !== sv.id).flatMap((m) => {
+  const t = tiersOfModel.get(m.model);
+  return [...t.successor, ...t.exact, ...t.classMatch, ...t.rework].filter((c) => c.id === sv.id).map(() => m.model);
+}) : [];
+check(`SV-44-C の候補は「分類が一致・違いあり」の${SV_WANT.length}件（${SV_WANT.join('・')}）だけで、ほかの段は0件。`
+  + 'どの型式を基準にしても SV-44-C は候補に出ない（SV の上限 500ms が遅い側。9-2・D5）',
+  !!sv && JSON.stringify(svLowerGot) === JSON.stringify([...SV_WANT].sort()) && svUpperGot.length === 0 && svReverse.length === 0,
+  !sv ? 'SV-44-C が data に無い'
+    : `下の段: ${svLowerGot.join(' / ') || '0件'} / ほかの段: ${svUpperGot.join(' / ') || '0件'} / SV-44-C を候補に出す基準: ${svReverse.join(' / ') || '0件'}`);
 /**
  * WGP-FV は実データでは分類の同じ相手がいない（2件は出力が違う）ので、上の走査では対象0件になる。
  * `test-insulation-response.mjs` と同じく電源だけを変えた仮想の組を検査の中だけで作り（`data/` には入れない）、
