@@ -379,6 +379,10 @@ function viewResult() {
    * 公式後継の隣で判定候補の先頭が「候補No.1」を名乗ることになり、
    * 分けた意味（根拠が違う）が見た目で消える。下の段は `list` に無いので -1 になり、
    * どんな場合もバッジが付かない（設計 1-5）。
+   *
+   * 後継のカードも、`onSuccessor` の行が「同じ」でなかったときは `tiersOf` が作り直した別のオブジェクトなので
+   * -1 になる（D101）。それで困らないのは、添字を読むのが「候補No.1」のバッジだけで、`candidateCard` は後継のカードに
+   * 添字に関わらず「メーカー後継品」のバッジを付け、「候補No.1」を付けないため。後継のカードの添字の値は画面に出ない。
    */
   const zone = (cs) => cs.map((c) => candidateCard(cat, m, c, list.indexOf(c))).join('');
   const LOWER_NOTES = {
@@ -393,6 +397,16 @@ function viewResult() {
    */
   const noExact = judged.length === 0 && lower.length > 0
     ? '<div class="panel tier-none">判定条件がすべて一致する候補はありません。</div>' : '';
+  /**
+   * 段を分けないときに描く並び。`list` の並びのまま、後継のカードだけを `tiersOf` が返したもの（`succ`）に差し替える。
+   * `list` は `tiersOf` を通る前の配列なので、そのまま描くと、`onSuccessor` の行が「同じ」でなかった後継のカード
+   * （確認項目・やることを付けて作り直したもの。D101）が元のカードのまま出て、確認項目が画面から消える。
+   * 後継の段だけがあり、ほかの段が0件の基準機がこれに当たる（PR #91 で見つけた。`tools/test-extensibility.mjs` が
+   * ダミーの基準機で見る）。判定一致のカードは差し替えないので同じオブジェクトのままで、`list.indexOf` の添字
+   * （「候補No.1」）は変わらない。差し替えた後継のカードの添字は -1 になるが、上の `zone` の JSDoc のとおり困らない。
+   */
+  const succById = new Map(succ.map((c) => [c.id, c]));
+  const unsplit = list.map((c) => (c.isSuccessor && succById.get(c.id)) || c);
   // `.zone-head` と `.card` は `#app` の直下に並べる（smoke の resultZones が直下の子で所属を決める）
   const body = !list.length && !lower.length
     ? `<div class="panel empty-note">${empty}</div>`
@@ -401,7 +415,7 @@ function viewResult() {
         + (judged.length ? zoneHead('judged', title('exact'),
           'メーカーが後継として指定した型式ではありません。') + zone(judged) : '')
         + noExact + lowerZone('classMatch') + lowerZone('rework')
-      : zone(list);
+      : zone(unsplit);
 
   return `${head}${body}
     <div class="panel">

@@ -333,8 +333,14 @@ function resolveAlternate(alt, m) {
  *   この2つしか無い。ほかの比べ方の行を宣言して「現場で確認」になった場合も出す（違いを黙って隠さない側に倒す）
  * - 宣言した行が1つも無いカテゴリでは、配列をそのまま返す。宣言の無いカテゴリの後継のカードが1文字も
  *   変わらないこと（`tools/test-extensibility.mjs` の同一性の検査）をここで守る
+ * - 基準機がシリーズ単位（`isSeriesScope(m)`）のときも、配列をそのまま返す（PR #90 のレビューの指摘）。
+ *   シリーズ単位の基準機は1つの型式ではなく、取付穴の径などの行を1台の値として比べられない。下の段の口も
+ *   シリーズ単位の基準機には呼ばない（`tiersOf`）ので、同じ扱いにそろえる。今は `computeCompatibles` がシリーズ単位の
+ *   基準機に空の配列を返すので画面は変わらないが、`tiersOf` は `list` を外から受け取るので、ここでも止める
+ *   （`tools/test-limit-switch.mjs` が仮のレコードで見る）
  */
 function successorCards(cards, m, category) {
+  if (isSeriesScope(m)) return cards;
   const declared = (category.checkDefs || []).filter((def) => def.onSuccessor === true);
   if (!declared.length) return cards;
   const only = { ...category, checkDefs: declared };

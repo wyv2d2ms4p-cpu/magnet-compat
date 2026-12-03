@@ -74,6 +74,8 @@ const DUMMY_DATA = [
  *   DUMMY-40 … 判定一致と下の段の両方がある基準機（「候補No.1」が判定一致の先頭にだけ付く）
  *   DUMMY-20 … 口が登録に無い id を返す基準機（例外で止まる）。画面では開かない
  *   DUMMY-S  … シリーズ単位。口が返しても下の段に入らない
+ *   DUMMY-60 … 後継 DUMMY-61 だけがあり、ほかの段が0件の基準機。後継とは取付穴（`holeMm`。`onSuccessor` を宣言した行）が違う。
+ *              段を分けない画面（`viewResult` の `split` が偽）でも、後継のカードに確認項目が出ることを見る（D101。PR #91）
  *
  * 確認項目の値は、4状態がそろうように置く：電源電圧（equal）・出力（set）・絶縁耐圧（equal、候補側に無い）。
  */
@@ -93,6 +95,8 @@ DUMMY_DATA.push(
   tierDevice('DUMMY-40', 'DMY-200000', 'テスト', { torqueNm: 200000, supplyV: 24, outputs: ['A'], insulationKV: 2 }),
   tierDevice('DUMMY-41', 'DMY-205000', 'テスト', { torqueNm: 205000, supplyV: 24, outputs: ['A'], insulationKV: 2 }),
   tierDevice('DUMMY-S', 'DMY-□□', 'テスト', { torqueNm: 900000 }, { modelScope: 'series' }),
+  tierDevice('DUMMY-60', 'DMY-3000000', 'テスト', { torqueNm: 3000000, holeMm: 4 }, { successorId: 'DUMMY-61' }),
+  tierDevice('DUMMY-61', 'DMY-3000000N', 'テスト', { torqueNm: 3000000, holeMm: 5 }),
 );
 
 const DUMMY_MODULE = `import { registerCategory } from '../core/registry.mjs';
@@ -116,9 +120,13 @@ registerCategory({
     { key: 'placeSeen', label: '置き場所', compare: 'equalOrField', todo: () => '置き場所を確かめる',
       applies: (m, c, place) => place?.tier === 'rework' && place?.rule === 'テスト用の4台',
       read: (d, other, place) => \`\${place.tier}・\${place.qty}台・\${place.rule}・相手 \${other.id}\` },
+    // 後継のカードでも比べる行（onSuccessor。D101）。どちらかが値を持つ組だけに出し、ほかのダミーの組の画面を変えない
+    { key: 'holeMm', label: '取付穴', read: (d) => d.specs?.holeMm, compare: 'equal', onSuccessor: true,
+      applies: (m, c) => m.specs?.holeMm != null || c.specs?.holeMm != null,
+      whenDiffers: '取付穴が違います。', todo: () => '取付穴を確かめる' },
   ],
   // 別メーカーの行を項目の間に置き、宣言の順（電源 → 出力）とも状態の順（違う → 現場で確認）とも違う並びにする
-  todoOrder: ['outputs', MAKER_TODO, 'supplyV', 'placeSeen'],
+  todoOrder: ['outputs', MAKER_TODO, 'supplyV', 'placeSeen', 'holeMm'],
   fieldQuestions: (m) => (m.id === 'DUMMY-10' ? ['第2出力の配線を使っているか'] : []),
 });
 const dummyClassMatch = (id) => ({ tier: 'classMatch', parts: [{ id, qty: 1 }] });
@@ -410,6 +418,22 @@ async function tierScreenChecks(page) {
   const hit = texts.map((t) => (t.match(ASSERTIVE) || [])[0]).filter(Boolean);
   check(`新しい段を持つ画面（${texts.length}画面）に断定語（交換可・互換品です・使用可・使用できません）が出ない`,
     texts.length === 3 && hit.length === 0, hit.join(' '));
+
+  /**
+   * 後継の段だけがあり、ほかの段が0件の基準機（DUMMY-60）。段が1つなので見出しを出さず（`split` が偽）、
+   * `viewResult` は段に分けない並びを描く。その並びでも、`onSuccessor` の行（取付穴）が違う後継のカードに、
+   * 下の段と同じ要約・やること・確認項目の詳細が出ることを見る（D101。PR #91 で直した穴）。
+   * 段の組み立て（`tiersOf`）は確認項目を付けているので、画面に出なければ描く側が古い配列を描いている。
+   */
+  await openResult(page, 'DMY-3000000');
+  const z60 = await zonesOf(page);
+  const card60 = await page.$eval('#app .card', (e) => e.textContent.replace(/\s+/g, ' ').trim()).catch(() => '');
+  check('後継だけがある基準機（段を分けない画面）でも、取付穴の違う後継のカードに要約・やること・確認項目の詳細が出る',
+    z60.length === 1 && z60[0].title === '' && z60[0].cards.length === 1 && z60[0].cards[0].model === 'DMY-3000000N'
+    && z60[0].cards[0].badges.includes('メーカー後継品') && !z60[0].cards[0].badges.includes('候補No.1')
+    && card60.includes('違う：取付穴') && card60.includes('この候補を使うときにやること') && card60.includes('取付穴を確かめる')
+    && card60.includes('確認項目の詳細（1件）'),
+    `${JSON.stringify(z60)} / ${card60.slice(0, 300)}`);
 }
 
 let browser;
