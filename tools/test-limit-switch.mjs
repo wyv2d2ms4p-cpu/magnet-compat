@@ -9,6 +9,9 @@
  *   違いが確認項目に出る（「すべて一致」のカードには確認項目の表が出ないため。D89）
  * - 値が無い組は「違いあり」に出て「未登録・現物で確認」と出る（D91）
  * - 登録した型式は一次資料メモの34型式と同じ（多くても少なくても落ちる）
+ * - 外形寸法を持たないという宣言（D100）が実データと合っている（画面の警告と印は smoke が見る）
+ * - メーカー指定の後継品のカードでも、取付穴の径が違えば・無ければ確認項目と要約・やることが出て、
+ *   同じなら出ない。比べるのは宣言した径の行だけ（D101）
  *
  * 実データに当たる組が無い性質（端子だけが違う組など）は、この検査の中だけで作った仮のレコードで
  * 確かめる。対象0件のまま PASS する検査を作らない（`CLAUDE.md`「検査を足すとき」）。
@@ -22,6 +25,7 @@ import { getCategory } from '../src/core/registry.mjs';
 import { computeTiers, checkRows, cardGuide } from '../src/core/tiers.mjs';
 import { computeCompatibles } from '../src/core/compat.mjs';
 import { sameHolePattern, TIER_KEYS } from '../src/categories/limitswitch.mjs';
+import { candidateCard } from '../src/core/ui.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -264,6 +268,73 @@ const variant = (patch, id) => ({ ...base, id, model: id, specs: { ...base.specs
   const twinBadge = base ? cat.enrich(variant({}, 'TEST-SAME2'), base, {}) : null;
   check('仮：取付穴のバッジは、径が片方に無ければ「?」（null）、径まで同じなら「✓」（true）',
     !!e && e.holeMatch === null && twinBadge?.holeMatch === true, `径なし ${e?.holeMatch}・同じ ${twinBadge?.holeMatch}`);
+}
+
+/**
+ * D100：外形寸法を持たないことの宣言（`mountHolesInSpecs`）。画面（①②③の警告と印）は smoke が見る。
+ * ここでは、宣言が実データと合っていることを見る。宣言したまま `dims` を持つ型式が入ると、②の
+ * 「外形寸法は登録していません」が嘘になり、寸法の警告も黙って消える。
+ */
+{
+  const withDims = all.filter((d) => 'dims' in d || 'holes' in d);
+  check(`カテゴリが外形寸法を持たないと宣言し（mountHolesInSpecs）、全 ${all.length} 型式が dims・holes をキーごと持たない`,
+    cat.mountHolesInSpecs === true && all.length > 0 && withDims.length === 0,
+    `宣言 ${cat.mountHolesInSpecs} ／ 持つ型式: ${withDims.map((d) => d.model).join('・') || 'なし'}`);
+}
+
+/**
+ * D101：メーカー指定の後継品のカードでも、取付穴の径が違えば注意を出す。後継品は実データに無い（後継 0本。上の検査）ので、
+ * 仮のレコードで確かめる。基準は Z-15GD-B を写して後継を指させ、後継は径（と端子）を変えた写しにする。
+ * 端子も変えるのは、後継のカードで比べるのが宣言した行（取付穴の径）だけであることを見るため。
+ * 端子は段を分ける項目なので、宣言に関わらず比べてしまう壊れ方だと端子の行が出る。
+ */
+const OTHER_DIA = ['φ4.2＋0.075／−0.025', 'φ4.2＋0.075／−0.025'];
+function successorCase(succPatch, dropDia = false) {
+  const succ = variant({ terminal: 'はんだづけ端子', ...succPatch }, 'TEST-SUCC');
+  if (dropDia) delete succ.specs.mountHoleDiameters;
+  const old = { ...variant({}, 'TEST-OLD'), successorId: 'TEST-SUCC' };
+  loadDevices([...DATA, old, succ]);
+  try {
+    const t = computeTiers(old, cat, {});
+    return { t, card: t.successor.find((c) => c.id === 'TEST-SUCC') || null, old };
+  } finally {
+    loadDevices(DATA);
+  }
+}
+check('後継のカードで比べる行（onSuccessor）は取付穴の径だけ（依頼者の指定は径だけ。D101）',
+  JSON.stringify(cat.checkDefs.filter((d) => d.onSuccessor === true).map((d) => d.key)) === JSON.stringify(['mountHoleDiameters']),
+  cat.checkDefs.filter((d) => d.onSuccessor).map((d) => d.key).join('・') || 'なし');
+{
+  const { t, card, old } = base ? successorCase({ mountHoleDiameters: OTHER_DIA }) : {};
+  check('仮：後継の取付穴の径が違えば、後継の段に出たまま、確認項目は取付穴の径の1行だけで「違う」',
+    !!card && !t.classMatch.some((c) => c.id === 'TEST-SUCC') && card.checks?.length === 1
+      && card.checks[0].key === 'mountHoleDiameters' && card.checks[0].state === 'differs',
+    card ? (card.checks ?? []).map((r) => `${r.key}:${r.state}`).join('・') || '確認項目なし' : '後継の段に出ていない');
+  check('仮：そのカードの要約は「違う：取付穴の径」、やることに「ビス（ねじ）」の行がある（「違いあり」のカードと同じ文）',
+    !!card?.guide && JSON.stringify(card.guide.differs) === JSON.stringify(['取付穴の径']) && card.guide.same.length === 0
+      && card.guide.todos.some((s) => s.startsWith('取付穴の径が違う（候補：') && s.includes('ビス（ねじ）')),
+    card ? JSON.stringify(card.guide) : '');
+  // 画面の部品まで通す。後継のバッジのまま、下の段と同じ要約・やること・折りたたんだ詳細が出る
+  const html = card ? candidateCard(cat, old, card, 0) : '';
+  check('仮：そのカードを描くと「メーカー後継品」のバッジのまま、要約・「この候補を使うときにやること」・確認項目の詳細（1件）が出る',
+    html.includes('メーカー後継品') && html.includes('違う：取付穴の径') && html.includes('この候補を使うときにやること')
+      && html.includes('確認項目の詳細（1件）') && html.includes('ビス（ねじ）'),
+    html ? html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').slice(0, 300) : '');
+}
+{
+  const { card, old } = base ? successorCase({}) : {};
+  const html = card ? candidateCard(cat, old, card, 0) : '';
+  check('仮：後継の取付穴の径が同じなら、端子が違っても後継のカードに確認項目・要約・やることを出さない',
+    !!card && card.checks === undefined && card.guide === undefined
+      && !html.includes('この候補を使うときにやること') && !html.includes('確認項目'),
+    card ? `checks ${JSON.stringify(card.checks)}` : '後継の段に出ていない');
+}
+{
+  const { card } = base ? successorCase({}, true) : {};
+  check('仮：後継に取付穴の径が無ければ「未登録・現物で確認」で、やることの最後に登録の無い項目の行が出る',
+    !!card && card.checks?.length === 1 && card.checks[0].state === 'missing'
+      && card.guide?.todos.at(-1) === '登録の無い項目が 1 件ある（取付穴の径）。詳細で確認',
+    card ? JSON.stringify(card.guide ?? null) : '後継の段に出ていない');
 }
 
 console.log('');

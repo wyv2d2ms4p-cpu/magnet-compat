@@ -407,9 +407,13 @@ const categories = [];
  *   primaryStanding(a, m)… 主スペックが基準より小さいか（任意）。既定は「判定しない」
  *   standingNote         … 大小の表示に添える1文（任意）。既定は量に依らない中立文
  *   alternates(m, ctx)   … 下の段（classMatch / rework）の候補（任意）。宣言しなければ下の段は空
- *   checkDefs            … 下の段のカードに出す確認項目の定義（任意）
+ *   checkDefs            … 下の段のカードに出す確認項目の定義（任意）。行に `onSuccessor: true` を付けると、
+ *                          メーカー指定の後継品のカードでもその行だけを比べる（`tiersOf` の JSDoc）
  *   fieldQuestions(m)    … 交換前に現場で確かめる問い（任意）。基準機だけを受け取る
  *   （この3つの形とコアが守らせることは src/core/tiers.mjs と docs/design-common-alternates.md 1・2章）
+ *   mountHolesInSpecs    … 外形寸法（`dims`）を持たず、取付穴を仕様（`specs`）で比べるカテゴリか（任意。既定 false）。
+ *                          true のとき、外形寸法の未確認を理由にした警告・「要確認」・「寸法未確認」を出さない
+ *                          （`holdsNoDims` の JSDoc。docs/design-limit-switch.md 2-5 の D100）
  */
 function registerCategory(def) {
   if (!def.id || !def.label) throw new Error('カテゴリには id と label が必要です');
@@ -428,6 +432,10 @@ function registerCategory(def) {
     // ここに電流の文を既定として置くと、宣言を忘れた瞬間に検出距離の画面へ
     // 「実際の負荷電流は…」が出る（実際に起きた）。
     standingNote: '',
+    // 既定は false（外形寸法を持つカテゴリとして扱う）。宣言を忘れたカテゴリでは、外形寸法の
+    // 未確認の警告が今までどおり出る側に倒れる。true を既定にすると、寸法を確かめていない型式の
+    // 警告が、宣言を忘れただけで黙って消える。
+    mountHolesInSpecs: false,
     ...def,
   });
   return def;
@@ -929,6 +937,35 @@ function resolveAlternate(alt, m) {
 }
 
 /**
+ * メーカー指定の後継品のカードに、`checkDefs` のうち `onSuccessor: true` を宣言した行だけの確認項目を付ける
+ * （docs/design-limit-switch.md 2-5 の D101）。
+ *
+ * 後継品は `gate` の中で「後継だから通す」経路を持つカテゴリがあり（リミットスイッチは取付穴の数とピッチだけを見て通す）、
+ * 段を分ける項目が違っても後継の段に出る。後継の段のカードは確認項目を持たないので、取付穴の径が違っても画面に出なかった。
+ * 依頼者が出すと決めたのは「取付穴の径」だけなので、全部の行ではなく、カテゴリが行ごとに宣言したものだけを比べる。
+ *
+ * - 比べ方・状態・要約・やることは下の段と同じ（`checkRows`・`cardGuide`）。段は `successor`、台数は 1
+ * - 宣言した行がすべて「同じ」なら、カードは元のオブジェクトのまま返す（`checks`・`guide` を付けない）。
+ *   2-5 の「『違う』か『未登録』のときに出す」の当てはめで、`equal` で比べる行では「同じ」以外は
+ *   この2つしか無い。ほかの比べ方の行を宣言して「現場で確認」になった場合も出す（違いを黙って隠さない側に倒す）
+ * - 宣言した行が1つも無いカテゴリでは、配列をそのまま返す。宣言の無いカテゴリの後継のカードが1文字も
+ *   変わらないこと（`tools/test-extensibility.mjs` の同一性の検査）をここで守る
+ */
+function successorCards(cards, m, category) {
+  const declared = (category.checkDefs || []).filter((def) => def.onSuccessor === true);
+  if (!declared.length) return cards;
+  const only = { ...category, checkDefs: declared };
+  return cards.map((c) => {
+    const place = { tier: 'successor', qty: 1, rule: '' };
+    const checks = checkRows(only, m, c, place);
+    if (checks.every((r) => r.state === 'same')) return c;
+    // やることの並び（todoOrder）と文（todo）はカテゴリ全体のものを使う。宣言した行だけに絞った定義を渡すと、
+    // todoOrder に残るほかの行の検めで止まる
+    return { ...c, checks, guide: cardGuide(category, m, { ...c, ...place }, checks) };
+  });
+}
+
+/**
  * `computeCompatibles` の戻り値を段に振り分け、口の候補を足す。
  *
  * viewResult は「候補No.1」の添字に振り分け前の `list` を使うので、`list` を受け取る形にしてある。
@@ -936,7 +973,7 @@ function resolveAlternate(alt, m) {
  */
 function tiersOf(list, m, category, ctx = {}) {
   const tiers = {
-    successor: list.filter((c) => c.isSuccessor),
+    successor: successorCards(list.filter((c) => c.isSuccessor), m, category),
     exact: list.filter((c) => !c.isSuccessor),
     classMatch: [],
     rework: [],
@@ -1064,7 +1101,27 @@ function evidenceRow(device) {
   }).join('');
 }
 
-/** 発注前の注意書き。状態に応じて出し分ける。 */
+/**
+ * そのレコードのカテゴリが、外形寸法を持たず取付穴を仕様で比べると宣言しているか
+ * （`registerCategory` の `mountHolesInSpecs`。docs/design-limit-switch.md 2-5 の D100）。
+ *
+ * 宣言しているカテゴリでは、外形寸法の状態は「確かめていない」ではなく「持たない」の意味になる。
+ * そこで「外形寸法が未確認」を理由に警告や「要確認」を出すと、取付穴を資料で比べている型式まで
+ * 確かめていないように読ませる（リミットスイッチの34型式すべてに出ていた）。
+ *
+ * カテゴリは呼び出し側から受け取らず、レコードの `category` から引く。`statusBadges` は①の一覧・
+ * ②・③の見出しと候補カードの4か所から呼ばれ、引数で渡させると1か所の渡し忘れで、その画面だけ
+ * 印が残る（逆に、宣言の無いカテゴリでは今までどおりなので、渡し忘れが検査で見えにくい）。
+ */
+function holdsNoDims(device) {
+  return getCategory(device?.category)?.mountHolesInSpecs === true;
+}
+
+/**
+ * 発注前の注意書き。状態に応じて出し分ける。
+ * 仕様（`specs`）の文は全カテゴリで出す。外形寸法の文は `holdsNoDims` のカテゴリでは出さない
+ * （D100。仕様が代表値・未確認の警告は、取付穴の値そのものの確からしさの話なので残す）。
+ */
 function warningFor(device) {
   const specs = stateOf(device, 'specs');
   const dims = stateOf(device, 'dims');
@@ -1074,7 +1131,7 @@ function warningFor(device) {
   } else if (specs === 'unverified') {
     out.push('この型式の仕様は<b class="amber">未確認</b>です。発注前にメーカー仕様書で確認してください。');
   }
-  if (dims !== 'verified') {
+  if (dims !== 'verified' && !holdsNoDims(device)) {
     out.push('外形寸法・取付穴ピッチが<b class="amber">未確認</b>のため、寸法比較は行いません。');
   }
   return out;
@@ -1130,13 +1187,20 @@ function dimDiagram(dims, holes) {
   </svg>`;
 }
 
-/** 生産終了 / メーカー撤退 / 検証状態の見出しバッジ */
+/**
+ * 生産終了 / メーカー撤退 / 検証状態の見出しバッジ。
+ *
+ * 「要確認」は仕様か外形寸法のどちらかが確認済みでないときに出す。外形寸法を持たないと宣言した
+ * カテゴリ（`holdsNoDims`）では仕様の状態だけで決める（D100）。外形寸法の状態を見たままにすると、
+ * そのカテゴリの全型式に「要確認」が付き、仕様が代表値の型式（311SM6-T2）の印が埋もれる。
+ */
 function statusBadges(d) {
   let h = '';
   if (d.modelScope === 'series') h += '<span class="badge b-scope">シリーズ単位</span>';
   if (d.discontinued) h += '<span class="badge b-disc">生産終了</span>';
   if (d.makerExited) h += '<span class="badge b-disc">メーカー撤退</span>';
-  if (stateOf(d, 'specs') !== 'verified' || stateOf(d, 'dims') !== 'verified') {
+  const dimsOpen = !holdsNoDims(d) && stateOf(d, 'dims') !== 'verified';
+  if (stateOf(d, 'specs') !== 'verified' || dimsOpen) {
     h += '<span class="badge ev-warn">要確認</span>';
   }
   return h;
@@ -1370,6 +1434,9 @@ function checkTable(rows) {
  * 表の中身は `checkTable` のまま変えずに `<details>` で包むだけにしてある。折りたたんでも DOM に残るので、
  * 行を `textContent` で読む検査はそのまま読める。見出しの件数は詳細に並ぶ項目の数（`guide.count`）。
  * 要約の空の行を消さずに「なし」と書くのは、行が無いと「同じ」「違う」のどちらかを読み落としたように見えるため。
+ *
+ * メーカー指定の後継品のカードも、`onSuccessor` の行が「同じ」でなかったときはこれを使う（D101）。
+ * 後継のカードの `checks`・`guide` は宣言した行だけから作られているので、件数も宣言した行の数になる。
  */
 function lowerCardBody(c) {
   const g = c.guide;
@@ -1432,8 +1499,14 @@ function candidateCard(category, m, c, index) {
    * 3方向の上に「今の機器より」を1行添える（依頼者の決定 2026-09-27）。符号だけでは、どちらから見た差かを
    * 画面から読み取れなかった。後ろの空白は「・」と同じく文字として残して画面では隠す（`.dd-sep`）。
    * 隠さないと行頭に空白が出る。残さないと textContent で「今の機器より高さ」と語がくっつく。
+   *
+   * 外形寸法を持たないと宣言したカテゴリ（`holdsNoDims`）では何も出さない（D100）。
+   * そのカテゴリの `dimsTrustworthy` は必ず偽なので、全カードに「寸法未確認」が付き、
+   * 取付穴を資料で比べた結果（バッジの「取付穴」）と食い違って読める。基準機のカテゴリで決めるのは、
+   * 候補は同じカテゴリの型式しか来ない（`resolveAlternate` が別カテゴリの id を止める）ため。
    */
-  const dimVerdict = !c.dimsTrustworthy
+  const dimVerdict = holdsNoDims(m) ? ''
+    : !c.dimsTrustworthy
     ? '<span class="dim-verdict dim">寸法未確認</span>'
     : c.diff === 0 ? '<span class="dim-verdict ok">寸法一致</span>'
     : `<span class="dim-verdict warn"><span class="dd-lead">${DIM_DELTA_LEAD}</span><span class="dd-sep"> </span>${dimDeltaText(c.dims, m.dims).split('・')
@@ -1451,7 +1524,10 @@ function candidateCard(category, m, c, index) {
     c.ifaceMatch !== undefined ? badge(c.ifaceMatch, '指令I/F') : '',
   ].filter(Boolean).join('');
 
-  const panels = lower ? lowerCardBody(c) : category.detailPanels(m, c).map(panelBox).join('');
+  // 後継のカードは、`onSuccessor` の行が「同じ」でなかったときだけ `tiersOf` が `guide` を付ける（D101）。
+  // 付いたときは下の段と同じ部品で要約とやることを出し、`detailPanels` は出さない（同じ差を枠と表で
+  // 2回出さない。docs/design-common-alternates.md 2-3）。付かない後継のカードは今までどおり。
+  const panels = lower || c.guide ? lowerCardBody(c) : category.detailPanels(m, c).map(panelBox).join('');
   const qty = lower && (c.qty > 1 || c.tier === 'rework') ? ` <span class="qty">× ${num(c.qty)}台</span>` : '';
 
   return `<div class="card">
@@ -1757,7 +1833,11 @@ function viewConfirm() {
       ${warningBox(m)}
       ${chain.length ? `<div class="cmp cmp-info"><b>後継品</b><span>${[m, ...chain].map((d) => esc(d.model)).join(' → ')}</span>${replacementLine(m)}</div>` : ''}
       ${specGrid(cat, m)}
-      ${m.evidence?.dims?.state === 'verified' && m.dims ? dimDiagram(m.dims, m.holes) : '<div class="dim-none">外形寸法は未確認のため図を表示しません。</div>'}
+      ${m.evidence?.dims?.state === 'verified' && m.dims ? dimDiagram(m.dims, m.holes)
+        // 外形寸法を持たないと宣言したカテゴリでは「未確認」と言わない（D100）。確かめていないのではなく
+        // 持たない値で、取付穴は仕様欄に出して資料で比べているので、その置き場所を案内する
+        : holdsNoDims(m) ? '<div class="dim-none">外形寸法は登録していません（取付穴は仕様欄で比べます）。</div>'
+        : '<div class="dim-none">外形寸法は未確認のため図を表示しません。</div>'}
     </div>
     <div class="panel">
       ${options.length ? `<label class="lbl">取付方式（既設に合わせて選択）</label>
@@ -4273,7 +4353,7 @@ registerCategory({
  * リミットスイッチ・マイクロスイッチ（基本スイッチ）。
  *
  * 設計は `docs/design-limit-switch.md`、型式と値の出典は `docs/limit-switch-sources.md`。
- * 依頼者の決定の番号（D76〜D93）は設計文書2章。
+ * 依頼者の決定の番号（D76〜D93・D100・D101）は設計文書2章。
  *
  * **候補にするかは取付穴の数とピッチで決める**（D77・D78・D93）。数とピッチが同じなら、
  * 金具の穴の位置を変えずに付け替えられる。違えばどの段にも出さない（金具の穴あけ・作り直しが要り、
@@ -4365,6 +4445,14 @@ registerCategory({
   label: 'リミットスイッチ・マイクロスイッチ',
   group: 'switch',
   /**
+   * 外形寸法（`dims`）を持たず、取付穴を仕様（`specs`）で比べるカテゴリであることの宣言（D100）。
+   * 宣言すると、コアは外形寸法の未確認を理由にした警告・「要確認」・③の「寸法未確認」を出さず、
+   * ②の外形図の場所に「外形寸法は登録していません（取付穴は仕様欄で比べます）。」を出す。
+   * 仕様が代表値・未確認の警告と「要確認」は今までどおり出る（311SM6-T2）。出典の欄の「寸法 未確認」も変えない。
+   * 宣言どおり `dims` を持たないことは `tools/test-limit-switch.mjs` が全型式で見る（持つと②の文が嘘になる）。
+   */
+  mountHolesInSpecs: true,
+  /**
    * 宣言順は見分けやすい順（README「データの約束」）。曖昧一致リストで型式を見分けるとき、
    * 現場の保全員が現物で最初に分かるのはアクチュエータの形と端子なので、その2つを先にした。
    */
@@ -4411,7 +4499,13 @@ registerCategory({
    * 文面は事実と「何を確かめるか」まで。使えるかどうかは書かない（`docs/design-common-alternates.md` 8-4）。
    */
   checkDefs: [
-    { key: 'mountHoleDiameters', label: '取付穴の径', read: (d) => d.specs?.mountHoleDiameters, compare: 'equal', format: (v) => (Array.isArray(v) ? v.join('、') : String(v)),
+    /*
+     * 取付穴の径だけは、メーカー指定の後継品のカードでも比べる（`onSuccessor`。D101）。
+     * 後継は `gate` が取付穴の数とピッチだけで通すので、径が違っても後継の段に出る。径が違うとビスを替えないと
+     * 付かないので、後継でも注意を出すと依頼者が決めた。ほかの6行は宣言しない（依頼者の指定は径だけ。
+     * 後継を登録するときに見直す。設計文書 2-5）。
+     */
+    { key: 'mountHoleDiameters', label: '取付穴の径', onSuccessor: true, read: (d) => d.specs?.mountHoleDiameters, compare: 'equal', format: (v) => (Array.isArray(v) ? v.join('、') : String(v)),
       whenDiffers: '取付穴の数とピッチは同じで、穴の径が違います。候補の穴に合うビス（ねじ）のサイズに替え、取付金具側のねじ穴にも合うかを確認してください。',
       todo: (r) => `取付穴の径が違う（候補：${r.cand}）。候補の穴に合うビス（ねじ）のサイズに替え、取付金具側のねじ穴にも合うか確かめてから取り付ける`,
       whenMissing: '取付穴の径が登録されていません。現物の穴とビス（ねじ）のサイズを確認してください。' },

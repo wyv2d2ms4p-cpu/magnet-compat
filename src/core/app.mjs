@@ -5,7 +5,7 @@ import { allCategories, getCategory, primarySpec, distinguishingSpec, formatSpec
 import { computeCompatibles } from './compat.mjs';
 import { TIERS, tiersOf, fieldQuestionsOf } from './tiers.mjs';
 import { candidateCard, specGrid, dimDiagram, statusBadges, noteBox, warningBox, scopeNote, discontinuedNote, replacementLine, zoneHead, belowCount, loadCheckNote, fieldQuestionsPanel } from './ui.mjs';
-import { evidenceRow } from './evidence.mjs';
+import { evidenceRow, holdsNoDims } from './evidence.mjs';
 
 const S = {
   step: 1,
@@ -281,7 +281,11 @@ function viewConfirm() {
       ${warningBox(m)}
       ${chain.length ? `<div class="cmp cmp-info"><b>後継品</b><span>${[m, ...chain].map((d) => esc(d.model)).join(' → ')}</span>${replacementLine(m)}</div>` : ''}
       ${specGrid(cat, m)}
-      ${m.evidence?.dims?.state === 'verified' && m.dims ? dimDiagram(m.dims, m.holes) : '<div class="dim-none">外形寸法は未確認のため図を表示しません。</div>'}
+      ${m.evidence?.dims?.state === 'verified' && m.dims ? dimDiagram(m.dims, m.holes)
+        // 外形寸法を持たないと宣言したカテゴリでは「未確認」と言わない（D100）。確かめていないのではなく
+        // 持たない値で、取付穴は仕様欄に出して資料で比べているので、その置き場所を案内する
+        : holdsNoDims(m) ? '<div class="dim-none">外形寸法は登録していません（取付穴は仕様欄で比べます）。</div>'
+        : '<div class="dim-none">外形寸法は未確認のため図を表示しません。</div>'}
     </div>
     <div class="panel">
       ${options.length ? `<label class="lbl">取付方式（既設に合わせて選択）</label>

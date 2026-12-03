@@ -320,6 +320,35 @@ function resolveAlternate(alt, m) {
 }
 
 /**
+ * メーカー指定の後継品のカードに、`checkDefs` のうち `onSuccessor: true` を宣言した行だけの確認項目を付ける
+ * （docs/design-limit-switch.md 2-5 の D101）。
+ *
+ * 後継品は `gate` の中で「後継だから通す」経路を持つカテゴリがあり（リミットスイッチは取付穴の数とピッチだけを見て通す）、
+ * 段を分ける項目が違っても後継の段に出る。後継の段のカードは確認項目を持たないので、取付穴の径が違っても画面に出なかった。
+ * 依頼者が出すと決めたのは「取付穴の径」だけなので、全部の行ではなく、カテゴリが行ごとに宣言したものだけを比べる。
+ *
+ * - 比べ方・状態・要約・やることは下の段と同じ（`checkRows`・`cardGuide`）。段は `successor`、台数は 1
+ * - 宣言した行がすべて「同じ」なら、カードは元のオブジェクトのまま返す（`checks`・`guide` を付けない）。
+ *   2-5 の「『違う』か『未登録』のときに出す」の当てはめで、`equal` で比べる行では「同じ」以外は
+ *   この2つしか無い。ほかの比べ方の行を宣言して「現場で確認」になった場合も出す（違いを黙って隠さない側に倒す）
+ * - 宣言した行が1つも無いカテゴリでは、配列をそのまま返す。宣言の無いカテゴリの後継のカードが1文字も
+ *   変わらないこと（`tools/test-extensibility.mjs` の同一性の検査）をここで守る
+ */
+function successorCards(cards, m, category) {
+  const declared = (category.checkDefs || []).filter((def) => def.onSuccessor === true);
+  if (!declared.length) return cards;
+  const only = { ...category, checkDefs: declared };
+  return cards.map((c) => {
+    const place = { tier: 'successor', qty: 1, rule: '' };
+    const checks = checkRows(only, m, c, place);
+    if (checks.every((r) => r.state === 'same')) return c;
+    // やることの並び（todoOrder）と文（todo）はカテゴリ全体のものを使う。宣言した行だけに絞った定義を渡すと、
+    // todoOrder に残るほかの行の検めで止まる
+    return { ...c, checks, guide: cardGuide(category, m, { ...c, ...place }, checks) };
+  });
+}
+
+/**
  * `computeCompatibles` の戻り値を段に振り分け、口の候補を足す。
  *
  * viewResult は「候補No.1」の添字に振り分け前の `list` を使うので、`list` を受け取る形にしてある。
@@ -327,7 +356,7 @@ function resolveAlternate(alt, m) {
  */
 export function tiersOf(list, m, category, ctx = {}) {
   const tiers = {
-    successor: list.filter((c) => c.isSuccessor),
+    successor: successorCards(list.filter((c) => c.isSuccessor), m, category),
     exact: list.filter((c) => !c.isSuccessor),
     classMatch: [],
     rework: [],

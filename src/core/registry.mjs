@@ -20,9 +20,13 @@ const categories = [];
  *   primaryStanding(a, m)… 主スペックが基準より小さいか（任意）。既定は「判定しない」
  *   standingNote         … 大小の表示に添える1文（任意）。既定は量に依らない中立文
  *   alternates(m, ctx)   … 下の段（classMatch / rework）の候補（任意）。宣言しなければ下の段は空
- *   checkDefs            … 下の段のカードに出す確認項目の定義（任意）
+ *   checkDefs            … 下の段のカードに出す確認項目の定義（任意）。行に `onSuccessor: true` を付けると、
+ *                          メーカー指定の後継品のカードでもその行だけを比べる（`tiersOf` の JSDoc）
  *   fieldQuestions(m)    … 交換前に現場で確かめる問い（任意）。基準機だけを受け取る
  *   （この3つの形とコアが守らせることは src/core/tiers.mjs と docs/design-common-alternates.md 1・2章）
+ *   mountHolesInSpecs    … 外形寸法（`dims`）を持たず、取付穴を仕様（`specs`）で比べるカテゴリか（任意。既定 false）。
+ *                          true のとき、外形寸法の未確認を理由にした警告・「要確認」・「寸法未確認」を出さない
+ *                          （`holdsNoDims` の JSDoc。docs/design-limit-switch.md 2-5 の D100）
  */
 export function registerCategory(def) {
   if (!def.id || !def.label) throw new Error('カテゴリには id と label が必要です');
@@ -41,6 +45,10 @@ export function registerCategory(def) {
     // ここに電流の文を既定として置くと、宣言を忘れた瞬間に検出距離の画面へ
     // 「実際の負荷電流は…」が出る（実際に起きた）。
     standingNote: '',
+    // 既定は false（外形寸法を持つカテゴリとして扱う）。宣言を忘れたカテゴリでは、外形寸法の
+    // 未確認の警告が今までどおり出る側に倒れる。true を既定にすると、寸法を確かめていない型式の
+    // 警告が、宣言を忘れただけで黙って消える。
+    mountHolesInSpecs: false,
     ...def,
   });
   return def;
