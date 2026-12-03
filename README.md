@@ -11,7 +11,7 @@
 ```bash
 npm install        # playwright のみ（テスト用）
 npm run build      # dist/index.html を生成
-npm run check      # データ検証 → legacy検証 → ビルド → 回帰 → 互換判定 → 応答時間の非対称 → 0件パネル → スモーク → 拡張性
+npm run check      # データ検証 → legacy検証 → ビルド → 回帰 → 互換判定 → 応答時間の非対称 → 絶縁変換器の分類 → 0件パネル → リミットスイッチ → スモーク → 拡張性
 ```
 
 | コマンド | 内容 |

@@ -21,8 +21,9 @@
  * 何が要るかは README「カテゴリを追加する」を唯一の記述とする。
  *
  * **候補の段の口（`src/core/tiers.mjs`）もここで見る。** 口（`alternates`・`checkDefs`・
- * `fieldQuestions`）を宣言するカテゴリは、このダミーのほかに無い（設計
- * `docs/design-common-alternates.md` 8-3 の順2。絶縁変換器が使い始めるのは順4）。
+ * `fieldQuestions`）を最初に宣言したのはこのダミー（設計 `docs/design-common-alternates.md` 8-3 の順2）。
+ * いまは絶縁変換器（順4）とリミットスイッチ・マイクロスイッチも宣言していて、それぞれの段は
+ * `tools/test-insulation-classes.mjs`・`tools/test-limit-switch.mjs` が見る。
  * 利用者0の間に「対象0件で PASS」にしないため、ダミーに口を宣言させ、4つの段と
  * 4つの状態が実際に出ることを件数つきで見る（設計 8-1）。反対側として、口を宣言しない
  * 実在の全カテゴリ・全基準機で、段に分けても候補が1本も増減せず並びも変わらないことを見る。

@@ -136,7 +136,7 @@ const hidden = await page.$$eval('.chiprow.cats .chip', (els) => {
     return r.right > row.right + 1 || r.left < row.left - 1;
   }).length;
 });
-check('10カテゴリすべてが行内に収まる（画面外に隠れない）', hidden === 0, `はみ出し ${hidden}件`);
+check('11カテゴリすべてが行内に収まる（画面外に隠れない）', hidden === 0, `はみ出し ${hidden}件`);
 
 // ステータスバーとの重なり対策（black-translucent + viewport-fit=cover）
 const safeTop = await page.evaluate(() => {

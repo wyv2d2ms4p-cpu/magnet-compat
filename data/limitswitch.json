@@ -40,7 +40,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/x_ds_j_4_15.pdf",
-        "srcNote": "取付穴は S1 p.4（ピン押ボタン形の図。注記「省略している寸法は、ピン押ボタン形と同一です」）。資料の動作特性の表の列は -B（ねじ締め端子）の形式だけで、この形式の動作位置は書かれていないため、キーごと持たない。定格は S1 p.2「■定格」（表に形式の限定は無い）。注5「交流でも、上記と同じ電気定格で使用できます。」は交流の電圧の欄を持たないので、交流の定格はキーごと持たない。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）"
+        "srcNote": "取付穴は S1 p.4（ピン押ボタン形の図。注記「省略している寸法は、ピン押ボタン形と同一です」）。資料の動作特性の表の列は -B（ねじ締め端子）の形式だけで、この形式の動作位置は書かれていないため、キーごと持たない。定格は S1 p.2「■定格」（表に形式の限定は無い）。注5「交流でも、上記と同じ電気定格で使用できます。」は交流の電圧の欄を持たないので、交流の定格はキーごと持たない。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）。定格は抵抗負荷と誘導負荷の列だけを持ち、ランプ負荷・電動機負荷の列は持たない（カタログの表を見る）。形X の誘導負荷は表のセルが常時閉路・常時開路に分かれている（DC125V 7.5／6、DC250V 2／1.5。ページ画像で列の見出しとの対応を確かめた）。"
       }
     }
   },
@@ -86,7 +86,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/x_ds_j_4_15.pdf",
-        "srcNote": "取付穴は S1 p.4（ピン押ボタン形の図。注記「省略している寸法は、ピン押ボタン形と同一です」）。動作位置 OP は S1 p.4 の動作特性の表（列は -B の形式名）。定格は S1 p.2「■定格」（表に形式の限定は無い）。注5「交流でも、上記と同じ電気定格で使用できます。」は交流の電圧の欄を持たないので、交流の定格はキーごと持たない。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）"
+        "srcNote": "取付穴は S1 p.4（ピン押ボタン形の図。注記「省略している寸法は、ピン押ボタン形と同一です」）。動作位置 OP は S1 p.4 の動作特性の表（列は -B の形式名）。定格は S1 p.2「■定格」（表に形式の限定は無い）。注5「交流でも、上記と同じ電気定格で使用できます。」は交流の電圧の欄を持たないので、交流の定格はキーごと持たない。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）。定格は抵抗負荷と誘導負荷の列だけを持ち、ランプ負荷・電動機負荷の列は持たない（カタログの表を見る）。形X の誘導負荷は表のセルが常時閉路・常時開路に分かれている（DC125V 7.5／6、DC250V 2／1.5。ページ画像で列の見出しとの対応を確かめた）。"
       }
     }
   },
@@ -136,7 +136,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
-        "srcNote": "取付穴は S2 p.10（スプリング短押ボタン形の図）。資料の動作特性の表の列は -B（ねじ締め端子）の形式だけで、この形式の動作位置は書かれていないため、キーごと持たない。定格は S2 p.6「●形Z-15（微小負荷用、フレキシブル・ロッド形を除く）」の接点間隔 G の行。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）"
+        "srcNote": "取付穴は S2 p.10（スプリング短押ボタン形の図）。資料の動作特性の表の列は -B（ねじ締め端子）の形式だけで、この形式の動作位置は書かれていないため、キーごと持たない。定格は S2 p.6「●形Z-15（微小負荷用、フレキシブル・ロッド形を除く）」の接点間隔 G の行。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）。定格は抵抗負荷と誘導負荷の列だけを持ち、ランプ負荷・電動機負荷の列は持たない（カタログの表を見る）。"
       }
     }
   },
@@ -187,7 +187,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
-        "srcNote": "取付穴は S2 p.10（スプリング短押ボタン形の図）。動作位置 OP は S2 p.10 の動作特性の表（列は -B の形式名）。定格は S2 p.6「●形Z-15（微小負荷用、フレキシブル・ロッド形を除く）」の接点間隔 G の行。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）"
+        "srcNote": "取付穴は S2 p.10（スプリング短押ボタン形の図）。動作位置 OP は S2 p.10 の動作特性の表（列は -B の形式名）。定格は S2 p.6「●形Z-15（微小負荷用、フレキシブル・ロッド形を除く）」の接点間隔 G の行。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）。定格は抵抗負荷と誘導負荷の列だけを持ち、ランプ負荷・電動機負荷の列は持たない（カタログの表を見る）。"
       }
     }
   },
@@ -237,7 +237,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
-        "srcNote": "取付穴は S2 p.10（スプリング短押ボタン形の図）。資料の動作特性の表の列は -B（ねじ締め端子）の形式だけで、この形式の動作位置は書かれていないため、キーごと持たない。定格は S2 p.6「●形Z-15（微小負荷用、フレキシブル・ロッド形を除く）」の接点間隔 H の行。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）"
+        "srcNote": "取付穴は S2 p.10（スプリング短押ボタン形の図）。資料の動作特性の表の列は -B（ねじ締め端子）の形式だけで、この形式の動作位置は書かれていないため、キーごと持たない。定格は S2 p.6「●形Z-15（微小負荷用、フレキシブル・ロッド形を除く）」の接点間隔 H の行。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）。定格は抵抗負荷と誘導負荷の列だけを持ち、ランプ負荷・電動機負荷の列は持たない（カタログの表を見る）。"
       }
     }
   },
@@ -288,7 +288,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
-        "srcNote": "取付穴は S2 p.10（スプリング短押ボタン形の図）。動作位置 OP は S2 p.10 の動作特性の表（列は -B の形式名）。定格は S2 p.6「●形Z-15（微小負荷用、フレキシブル・ロッド形を除く）」の接点間隔 H の行。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）"
+        "srcNote": "取付穴は S2 p.10（スプリング短押ボタン形の図）。動作位置 OP は S2 p.10 の動作特性の表（列は -B の形式名）。定格は S2 p.6「●形Z-15（微小負荷用、フレキシブル・ロッド形を除く）」の接点間隔 H の行。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）。定格は抵抗負荷と誘導負荷の列だけを持ち、ランプ負荷・電動機負荷の列は持たない（カタログの表を見る）。"
       }
     }
   },
@@ -338,7 +338,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
-        "srcNote": "取付穴は S2 p.10（スプリング短押ボタン形の図）。資料の動作特性の表の列は -B（ねじ締め端子）の形式だけで、この形式の動作位置は書かれていないため、キーごと持たない。定格は S2 p.6「●形Z-15（微小負荷用、フレキシブル・ロッド形を除く）」の接点間隔 E の行。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）"
+        "srcNote": "取付穴は S2 p.10（スプリング短押ボタン形の図）。資料の動作特性の表の列は -B（ねじ締め端子）の形式だけで、この形式の動作位置は書かれていないため、キーごと持たない。定格は S2 p.6「●形Z-15（微小負荷用、フレキシブル・ロッド形を除く）」の接点間隔 E の行。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）。定格は抵抗負荷と誘導負荷の列だけを持ち、ランプ負荷・電動機負荷の列は持たない（カタログの表を見る）。"
       }
     }
   },
@@ -389,7 +389,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
-        "srcNote": "取付穴は S2 p.10（スプリング短押ボタン形の図）。動作位置 OP は S2 p.10 の動作特性の表（列は -B の形式名）。定格は S2 p.6「●形Z-15（微小負荷用、フレキシブル・ロッド形を除く）」の接点間隔 E の行。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）"
+        "srcNote": "取付穴は S2 p.10（スプリング短押ボタン形の図）。動作位置 OP は S2 p.10 の動作特性の表（列は -B の形式名）。定格は S2 p.6「●形Z-15（微小負荷用、フレキシブル・ロッド形を除く）」の接点間隔 E の行。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）。定格は抵抗負荷と誘導負荷の列だけを持ち、ランプ負荷・電動機負荷の列は持たない（カタログの表を見る）。"
       }
     }
   },
@@ -435,7 +435,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
-        "srcNote": "取付穴は S2 p.10（スプリング短押ボタン形の図）。資料の動作特性の表の列は -B（ねじ締め端子）の形式だけで、この形式の動作位置は書かれていないため、キーごと持たない。定格は S2 p.6「●形Z-01H」（抵抗負荷だけ。DC125V・DC250V・AC250V の欄は無い）。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）"
+        "srcNote": "取付穴は S2 p.10（スプリング短押ボタン形の図）。資料の動作特性の表の列は -B（ねじ締め端子）の形式だけで、この形式の動作位置は書かれていないため、キーごと持たない。定格は S2 p.6「●形Z-01H」（抵抗負荷だけ。DC125V・DC250V・AC250V の欄は無い）。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）。定格は抵抗負荷と誘導負荷の列だけを持ち、ランプ負荷・電動機負荷の列は持たない（カタログの表を見る）。"
       }
     }
   },
@@ -482,7 +482,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
-        "srcNote": "取付穴は S2 p.10（スプリング短押ボタン形の図）。動作位置 OP は S2 p.10 の動作特性の表（列は -B の形式名）。定格は S2 p.6「●形Z-01H」（抵抗負荷だけ。DC125V・DC250V・AC250V の欄は無い）。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）"
+        "srcNote": "取付穴は S2 p.10（スプリング短押ボタン形の図）。動作位置 OP は S2 p.10 の動作特性の表（列は -B の形式名）。定格は S2 p.6「●形Z-01H」（抵抗負荷だけ。DC125V・DC250V・AC250V の欄は無い）。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）。定格は抵抗負荷と誘導負荷の列だけを持ち、ランプ負荷・電動機負荷の列は持たない（カタログの表を見る）。"
       }
     }
   },
@@ -532,7 +532,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
-        "srcNote": "取付穴は S2 p.14（防滴形のスプリング短押ボタン形の図）。資料の動作特性の表の列は -B（ねじ締め端子）の形式だけで、この形式の動作位置は書かれていないため、キーごと持たない。定格は S2 p.6「●形Z-15（微小負荷用、フレキシブル・ロッド形を除く）」の接点間隔 G の行。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）"
+        "srcNote": "取付穴は S2 p.14（防滴形のスプリング短押ボタン形の図）。資料の動作特性の表の列は -B（ねじ締め端子）の形式だけで、この形式の動作位置は書かれていないため、キーごと持たない。定格は S2 p.6「●形Z-15（微小負荷用、フレキシブル・ロッド形を除く）」の接点間隔 G の行。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）。定格は抵抗負荷と誘導負荷の列だけを持ち、ランプ負荷・電動機負荷の列は持たない（カタログの表を見る）。"
       }
     }
   },
@@ -583,7 +583,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
-        "srcNote": "取付穴は S2 p.14（防滴形のスプリング短押ボタン形の図）。動作位置 OP は S2 p.14 の動作特性の表（列は -B の形式名）。定格は S2 p.6「●形Z-15（微小負荷用、フレキシブル・ロッド形を除く）」の接点間隔 G の行。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）"
+        "srcNote": "取付穴は S2 p.14（防滴形のスプリング短押ボタン形の図）。動作位置 OP は S2 p.14 の動作特性の表（列は -B の形式名）。定格は S2 p.6「●形Z-15（微小負荷用、フレキシブル・ロッド形を除く）」の接点間隔 G の行。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）。定格は抵抗負荷と誘導負荷の列だけを持ち、ランプ負荷・電動機負荷の列は持たない（カタログの表を見る）。"
       }
     }
   },
@@ -629,7 +629,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
-        "srcNote": "取付穴は S2 p.14（防滴形のスプリング短押ボタン形の図）。資料の動作特性の表の列は -B（ねじ締め端子）の形式だけで、この形式の動作位置は書かれていないため、キーごと持たない。定格は S2 p.6「●形Z-01H」（抵抗負荷だけ。DC125V・DC250V・AC250V の欄は無い）。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）"
+        "srcNote": "取付穴は S2 p.14（防滴形のスプリング短押ボタン形の図）。資料の動作特性の表の列は -B（ねじ締め端子）の形式だけで、この形式の動作位置は書かれていないため、キーごと持たない。定格は S2 p.6「●形Z-01H」（抵抗負荷だけ。DC125V・DC250V・AC250V の欄は無い）。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）。定格は抵抗負荷と誘導負荷の列だけを持ち、ランプ負荷・電動機負荷の列は持たない（カタログの表を見る）。"
       }
     }
   },
@@ -676,7 +676,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
-        "srcNote": "取付穴は S2 p.14（防滴形のスプリング短押ボタン形の図）。動作位置 OP は S2 p.14 の動作特性の表（列は -B の形式名）。定格は S2 p.6「●形Z-01H」（抵抗負荷だけ。DC125V・DC250V・AC250V の欄は無い）。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）"
+        "srcNote": "取付穴は S2 p.14（防滴形のスプリング短押ボタン形の図）。動作位置 OP は S2 p.14 の動作特性の表（列は -B の形式名）。定格は S2 p.6「●形Z-01H」（抵抗負荷だけ。DC125V・DC250V・AC250V の欄は無い）。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）。定格は抵抗負荷と誘導負荷の列だけを持ち、ランプ負荷・電動機負荷の列は持たない（カタログの表を見る）。"
       }
     }
   },
@@ -729,7 +729,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
-        "srcNote": "取付穴は S2 p.10（スプリング短押ボタン形の図）。動作位置 OP は S2 p.10 の動作特性の表（列は -B の形式名）。定格は S2 p.6「●形Z-10F」。直列接続と並列接続の2通りを並べて持つ（どちらで使うかは配線で決まる）。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）"
+        "srcNote": "取付穴は S2 p.10（スプリング短押ボタン形の図）。動作位置 OP は S2 p.10 の動作特性の表（列は -B の形式名）。定格は S2 p.6「●形Z-10F」。直列接続と並列接続の2通りを並べて持つ（どちらで使うかは配線で決まる）。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）。定格は抵抗負荷と誘導負荷の列だけを持ち、ランプ負荷・電動機負荷の列は持たない（カタログの表を見る）。"
       }
     }
   },
@@ -744,8 +744,8 @@
       "mountHoleCount": 2,
       "mountHolePitchMM": 9.5,
       "mountHoleDiameters": [
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）",
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）"
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
       ],
       "actuator": "7,24 mm straight lever",
       "operatingPositionMM": "8.64±1.5",
@@ -772,7 +772,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
-        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 J は p.4 Table 4、定格の中身は p.2 Table 2（記号 J）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4"
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 J は p.4 Table 4、定格の中身は p.2 Table 2（記号 J）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
       }
     }
   },
@@ -787,8 +787,8 @@
       "mountHoleCount": 2,
       "mountHolePitchMM": 9.5,
       "mountHoleDiameters": [
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）",
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）"
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
       ],
       "actuator": "7,24 mm straight lever",
       "operatingPositionMM": "8.64±1.5",
@@ -815,9 +815,10 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
-        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 N は p.4 Table 4、定格の中身は p.2 Table 2（記号 N）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4"
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 N は p.4 Table 4、定格の中身は p.2 Table 2（記号 N）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
       }
-    }
+    },
+    "note": "資料の「Recommended For」欄では gold contacts（金接点（gold contacts））。アクチュエータの欄にはレバーの長さと形だけを書いたので、この違いは確認項目に出ない。操作力（O.F.）などの値は一次資料メモ 2-3 の表を見る。"
   },
   {
     "id": "LSW_HONEYWELL_311SM701_T",
@@ -830,8 +831,8 @@
       "mountHoleCount": 2,
       "mountHolePitchMM": 9.5,
       "mountHoleDiameters": [
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）",
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）"
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
       ],
       "actuator": "7,24 mm straight lever",
       "operatingPositionMM": "8.64±1.5",
@@ -855,9 +856,10 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
-        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 S は p.4 Table 4、定格の中身は p.2 Table 2（記号 S）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4"
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 S は p.4 Table 4、定格の中身は p.2 Table 2（記号 S）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
       }
-    }
+    },
+    "note": "資料の「Recommended For」欄では lower force（操作力が小さい形式（lower force））。アクチュエータの欄にはレバーの長さと形だけを書いたので、この違いは確認項目に出ない。操作力（O.F.）などの値は一次資料メモ 2-3 の表を見る。"
   },
   {
     "id": "LSW_HONEYWELL_311SM2_T",
@@ -870,8 +872,8 @@
       "mountHoleCount": 2,
       "mountHolePitchMM": 9.5,
       "mountHoleDiameters": [
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）",
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）"
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
       ],
       "actuator": "14,35 mm straight lever",
       "operatingPositionMM": "8.51±2",
@@ -898,7 +900,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
-        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 J は p.4 Table 4、定格の中身は p.2 Table 2（記号 J）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4"
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 J は p.4 Table 4、定格の中身は p.2 Table 2（記号 J）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
       }
     }
   },
@@ -913,8 +915,8 @@
       "mountHoleCount": 2,
       "mountHolePitchMM": 9.5,
       "mountHoleDiameters": [
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）",
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）"
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
       ],
       "actuator": "14,35 mm straight lever",
       "operatingPositionMM": "8.51±2",
@@ -941,9 +943,10 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
-        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 N は p.4 Table 4、定格の中身は p.2 Table 2（記号 N）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4"
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 N は p.4 Table 4、定格の中身は p.2 Table 2（記号 N）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
       }
-    }
+    },
+    "note": "資料の「Recommended For」欄では gold contacts（金接点（gold contacts））。アクチュエータの欄にはレバーの長さと形だけを書いたので、この違いは確認項目に出ない。操作力（O.F.）などの値は一次資料メモ 2-3 の表を見る。"
   },
   {
     "id": "LSW_HONEYWELL_311SM702_T",
@@ -956,8 +959,8 @@
       "mountHoleCount": 2,
       "mountHolePitchMM": 9.5,
       "mountHoleDiameters": [
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）",
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）"
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
       ],
       "actuator": "14,35 mm straight lever",
       "operatingPositionMM": "8.51±2",
@@ -981,9 +984,10 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
-        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 S は p.4 Table 4、定格の中身は p.2 Table 2（記号 S）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4"
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 S は p.4 Table 4、定格の中身は p.2 Table 2（記号 S）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
       }
-    }
+    },
+    "note": "資料の「Recommended For」欄では lower force（操作力が小さい形式（lower force））。アクチュエータの欄にはレバーの長さと形だけを書いたので、この違いは確認項目に出ない。操作力（O.F.）などの値は一次資料メモ 2-3 の表を見る。"
   },
   {
     "id": "LSW_HONEYWELL_311SM3_T",
@@ -996,8 +1000,8 @@
       "mountHoleCount": 2,
       "mountHolePitchMM": 9.5,
       "mountHoleDiameters": [
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）",
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）"
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
       ],
       "actuator": "44,8 mm straight lever",
       "operatingPositionMM": "7.11±4.3",
@@ -1024,7 +1028,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
-        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 J は p.4 Table 4、定格の中身は p.2 Table 2（記号 J）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4"
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 J は p.4 Table 4、定格の中身は p.2 Table 2（記号 J）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
       }
     }
   },
@@ -1039,8 +1043,8 @@
       "mountHoleCount": 2,
       "mountHolePitchMM": 9.5,
       "mountHoleDiameters": [
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）",
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）"
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
       ],
       "actuator": "44,8 mm straight lever",
       "operatingPositionMM": "7.11±4.3",
@@ -1067,9 +1071,10 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
-        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 N は p.4 Table 4、定格の中身は p.2 Table 2（記号 N）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4"
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 N は p.4 Table 4、定格の中身は p.2 Table 2（記号 N）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
       }
-    }
+    },
+    "note": "資料の「Recommended For」欄では gold contacts（金接点（gold contacts））。アクチュエータの欄にはレバーの長さと形だけを書いたので、この違いは確認項目に出ない。操作力（O.F.）などの値は一次資料メモ 2-3 の表を見る。"
   },
   {
     "id": "LSW_HONEYWELL_311SM703_T",
@@ -1082,8 +1087,8 @@
       "mountHoleCount": 2,
       "mountHolePitchMM": 9.5,
       "mountHoleDiameters": [
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）",
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）"
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
       ],
       "actuator": "44,8 mm straight lever",
       "operatingPositionMM": "7.11±4.3",
@@ -1107,9 +1112,10 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
-        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 S は p.4 Table 4、定格の中身は p.2 Table 2（記号 S）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4"
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 S は p.4 Table 4、定格の中身は p.2 Table 2（記号 S）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
       }
-    }
+    },
+    "note": "資料の「Recommended For」欄では lower force（操作力が小さい形式（lower force））。アクチュエータの欄にはレバーの長さと形だけを書いたので、この違いは確認項目に出ない。操作力（O.F.）などの値は一次資料メモ 2-3 の表を見る。"
   },
   {
     "id": "LSW_HONEYWELL_311SM4_T",
@@ -1122,8 +1128,8 @@
       "mountHoleCount": 2,
       "mountHolePitchMM": 9.5,
       "mountHoleDiameters": [
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）",
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）"
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
       ],
       "actuator": "6,38 mm simulated roller lever",
       "operatingPositionMM": "11.7±1.5",
@@ -1150,7 +1156,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
-        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 J は p.4 Table 4、定格の中身は p.2 Table 2（記号 J）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4"
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 J は p.4 Table 4、定格の中身は p.2 Table 2（記号 J）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
       }
     }
   },
@@ -1165,8 +1171,8 @@
       "mountHoleCount": 2,
       "mountHolePitchMM": 9.5,
       "mountHoleDiameters": [
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）",
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）"
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
       ],
       "actuator": "6,38 mm simulated roller lever",
       "operatingPositionMM": "11.7±1.5",
@@ -1193,9 +1199,10 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
-        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 N は p.4 Table 4、定格の中身は p.2 Table 2（記号 N）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4"
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 N は p.4 Table 4、定格の中身は p.2 Table 2（記号 N）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
       }
-    }
+    },
+    "note": "資料の「Recommended For」欄では gold contacts（金接点（gold contacts））。アクチュエータの欄にはレバーの長さと形だけを書いたので、この違いは確認項目に出ない。操作力（O.F.）などの値は一次資料メモ 2-3 の表を見る。"
   },
   {
     "id": "LSW_HONEYWELL_311SM704_T",
@@ -1208,8 +1215,8 @@
       "mountHoleCount": 2,
       "mountHolePitchMM": 9.5,
       "mountHoleDiameters": [
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）",
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）"
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
       ],
       "actuator": "6,38 mm simulated roller lever",
       "operatingPositionMM": "11.7±1.5",
@@ -1233,9 +1240,10 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
-        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 S は p.4 Table 4、定格の中身は p.2 Table 2（記号 S）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4"
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 S は p.4 Table 4、定格の中身は p.2 Table 2（記号 S）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
       }
-    }
+    },
+    "note": "資料の「Recommended For」欄では lower force（操作力が小さい形式（lower force））。アクチュエータの欄にはレバーの長さと形だけを書いたので、この違いは確認項目に出ない。操作力（O.F.）などの値は一次資料メモ 2-3 の表を見る。"
   },
   {
     "id": "LSW_HONEYWELL_311SM5_T",
@@ -1248,8 +1256,8 @@
       "mountHoleCount": 2,
       "mountHolePitchMM": 9.5,
       "mountHoleDiameters": [
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）",
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）"
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
       ],
       "actuator": "13,6 mm simulated roller lever",
       "operatingPositionMM": "11.56±2",
@@ -1276,7 +1284,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
-        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 J は p.4 Table 4、定格の中身は p.2 Table 2（記号 J）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4"
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 J は p.4 Table 4、定格の中身は p.2 Table 2（記号 J）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
       }
     }
   },
@@ -1291,8 +1299,8 @@
       "mountHoleCount": 2,
       "mountHolePitchMM": 9.5,
       "mountHoleDiameters": [
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）",
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）"
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
       ],
       "actuator": "13,6 mm simulated roller lever",
       "operatingPositionMM": "11.56±2",
@@ -1316,9 +1324,10 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
-        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 S は p.4 Table 4、定格の中身は p.2 Table 2（記号 S）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4"
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 S は p.4 Table 4、定格の中身は p.2 Table 2（記号 S）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
       }
-    }
+    },
+    "note": "資料の「Recommended For」欄では lower force（操作力が小さい形式（lower force））。アクチュエータの欄にはレバーの長さと形だけを書いたので、この違いは確認項目に出ない。操作力（O.F.）などの値は一次資料メモ 2-3 の表を見る。"
   },
   {
     "id": "LSW_HONEYWELL_311SM6_T",
@@ -1331,8 +1340,8 @@
       "mountHoleCount": 2,
       "mountHolePitchMM": 9.5,
       "mountHoleDiameters": [
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）",
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）"
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
       ],
       "actuator": "6,38 mm roller lever",
       "operatingPositionMM": "14.2±1.5",
@@ -1359,7 +1368,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
-        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 J は p.4 Table 4、定格の中身は p.2 Table 2（記号 J）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4"
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 J は p.4 Table 4、定格の中身は p.2 Table 2（記号 J）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
       }
     }
   },
@@ -1374,8 +1383,8 @@
       "mountHoleCount": 2,
       "mountHolePitchMM": 9.5,
       "mountHoleDiameters": [
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）",
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）"
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
       ],
       "actuator": "6,38 mm roller lever",
       "operatingPositionMM": "14.2±1.5",
@@ -1402,9 +1411,10 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
-        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 N は p.4 Table 4、定格の中身は p.2 Table 2（記号 N）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4"
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 N は p.4 Table 4、定格の中身は p.2 Table 2（記号 N）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
       }
-    }
+    },
+    "note": "資料の「Recommended For」欄では gold contacts（金接点（gold contacts））。アクチュエータの欄にはレバーの長さと形だけを書いたので、この違いは確認項目に出ない。操作力（O.F.）などの値は一次資料メモ 2-3 の表を見る。"
   },
   {
     "id": "LSW_HONEYWELL_311SM706_T",
@@ -1417,8 +1427,8 @@
       "mountHoleCount": 2,
       "mountHolePitchMM": 9.5,
       "mountHoleDiameters": [
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）",
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）"
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
       ],
       "actuator": "6,38 mm roller lever",
       "operatingPositionMM": "14.2±1.5",
@@ -1442,9 +1452,10 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
-        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 S は p.4 Table 4、定格の中身は p.2 Table 2（記号 S）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4"
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 S は p.4 Table 4、定格の中身は p.2 Table 2（記号 S）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
       }
-    }
+    },
+    "note": "資料の「Recommended For」欄では lower force（操作力が小さい形式（lower force））。アクチュエータの欄にはレバーの長さと形だけを書いたので、この違いは確認項目に出ない。操作力（O.F.）などの値は一次資料メモ 2-3 の表を見る。"
   },
   {
     "id": "LSW_HONEYWELL_311SM7_T",
@@ -1457,8 +1468,8 @@
       "mountHoleCount": 2,
       "mountHolePitchMM": 9.5,
       "mountHoleDiameters": [
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）",
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）"
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
       ],
       "actuator": "13,6 mm roller lever",
       "operatingPositionMM": "14.1±2",
@@ -1485,7 +1496,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
-        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 J は p.4 Table 4、定格の中身は p.2 Table 2（記号 J）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4"
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 J は p.4 Table 4、定格の中身は p.2 Table 2（記号 J）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
       }
     }
   },
@@ -1497,16 +1508,15 @@
     "series": "SM",
     "modelStatus": "catalog-confirmed",
     "discontinued": true,
-    "note": "Honeywell の生産終了の告知（2020-12-21）に載っている型式。後継の指定は無い。取付穴は資料に無く、依頼者の決定（2026-12-03、D84）で SM シリーズと同じサイズとして登録した。アクチュエータ・動作位置・定格は資料に無いので登録していない（D91）。末尾の「-T2」は SM シリーズの端子の図の記号「T2」に当たる。",
+    "note": "Honeywell の生産終了の告知（2020-12-21）に載っている型式。後継の指定は無い。取付穴は資料に無く、依頼者の決定（2026-12-03、D84）で SM シリーズと同じサイズとして登録した。アクチュエータ・動作位置・定格は資料に無いので登録していない（D91）。保護構造も 311SM6-T2 としての資料が無いので登録していない。末尾の「-T2」は、SM シリーズのデータシートの端子の図に並ぶ記号「T2」と同じ綴り（資料に言葉の説明は無く、読み取り）。",
     "specs": {
       "mountHoleCount": 2,
       "mountHolePitchMM": 9.5,
       "mountHoleDiameters": [
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）",
-        "2,21 mm (0.087 in) maximum diameter のピン・ねじが入る（数値の径の記載なし）"
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
       ],
-      "terminal": "T2（資料の端子の図の記号）",
-      "protection": "not weather sealed"
+      "terminal": "T2（資料の端子の図の記号）"
     },
     "evidence": {
       "model": {
@@ -1520,7 +1530,7 @@
       },
       "specs": {
         "state": "estimated",
-        "srcNote": "取付穴（2穴・ピッチ 9,5 mm・注記の径）は資料の値ではなく、依頼者の決定（2026-12-03、D84）で SM シリーズと同じとしたもの。端子の記号は型式の末尾と SM データシート p.6 の端子の図の「T2」、保護構造は SM データシート p.2 Table 1。docs/limit-switch-sources.md 2-1・2-2"
+        "srcNote": "取付穴（2穴・ピッチ 9,5 mm・注記の径）は資料の値ではなく、依頼者の決定（2026-12-03、D84）で SM シリーズと同じとしたもの。端子の記号は型式の末尾と SM データシート p.6 の端子の図の「T2」が同じ綴りであることからの読み取り（資料に言葉の説明は無い）。保護構造は 311SM6-T2 としての資料が無いので持たない。docs/limit-switch-sources.md 2-1・2-2"
       }
     }
   }

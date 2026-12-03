@@ -58,7 +58,7 @@
 - 変更後は必ず `npm run check` を **exit=0** で通す。
   内訳は `verify-data` → `verify-legacy` → `build` → `regress` →
   `test-compat` → `test-insulation-response` → `test-insulation-classes` →
-  `test-sensor-empty` → `smoke` → `test:ext`。
+  `test-sensor-empty` → `test-limit-switch` → `smoke` → `test:ext`。
 - `smoke` は playwright を使う。未インストールなら `npm install` を実行する
   （`node_modules/` は `.gitignore` 済み）。
 - `smoke`・`test:ext` のブラウザは `tools/find-chromium.mjs` が環境から探す（使った場所が出力の1行に出る）。

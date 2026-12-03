@@ -19,6 +19,7 @@ import { fileURLToPath } from 'node:url';
 import { loadDevices, devicesOf } from '../src/core/store.mjs';
 import { getCategory } from '../src/core/registry.mjs';
 import { computeTiers, checkRows, cardGuide } from '../src/core/tiers.mjs';
+import { computeCompatibles } from '../src/core/compat.mjs';
 import { sameMountHoles, TIER_KEYS } from '../src/categories/limitswitch.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -31,7 +32,8 @@ function check(name, cond, detail) {
   else { failures.push(name); console.log(`  ${String(n).padStart(2)}. NG  ${name}${detail ? ` — ${detail}` : ''}`); }
 }
 
-loadDevices(JSON.parse(readFileSync(join(ROOT, 'data', 'limitswitch.json'), 'utf8')));
+const DATA = JSON.parse(readFileSync(join(ROOT, 'data', 'limitswitch.json'), 'utf8'));
+loadDevices(DATA);
 const cat = getCategory('limitswitch');
 const all = devicesOf('limitswitch');
 const byModel = new Map(all.map((d) => [d.model, d]));
@@ -39,23 +41,32 @@ const byModel = new Map(all.map((d) => [d.model, d]));
 console.log('リミットスイッチ・マイクロスイッチの検査\n');
 
 /**
- * 一次資料メモ（`docs/limit-switch-sources.md` 1-1・2-1・2-3）の34型式。
+ * 一次資料メモ（`docs/limit-switch-sources.md`）の型式。メモの表を読んで集める（検査の中に書き写さない。
+ * 書き写すと、データを写した人が同じ綴りを2回写すだけになり、メモとの食い違いを捕まえられない）。
+ * - 1-1 の表（オムロン15型式）と 2-3 の表（311SM の18型式）の1列目
+ * - 2-1 の見出しの型式（311SM6-T2）
  * 型式コード表から組み立てた型式が混ざったり、メモの型式が抜けたりしたら落とす（引き継ぎ書 §2 ルール2）。
  */
-const MEMO_MODELS = [
-  'X-10GD', 'X-10GD-B', 'Z-15GD', 'Z-15GD-B', 'Z-15HD', 'Z-15HD-B', 'Z-15ED', 'Z-15ED-B',
-  'Z-01HD', 'Z-01HD-B', 'Z-15GD55', 'Z-15GD55-B', 'Z-01HD55', 'Z-01HD55-B', 'Z-10FDY-B',
-  '311SM1-T', '311SM23-T', '311SM701-T', '311SM2-T', '311SM43-T', '311SM702-T',
-  '311SM3-T', '311SM17-H58', '311SM703-T', '311SM4-T', '311SM25-T', '311SM704-T',
-  '311SM5-T', '311SM705-T', '311SM6-T', '311SM68-T', '311SM706-T', '311SM7-T', '311SM6-T2',
-];
+function memoModels() {
+  const memo = readFileSync(join(ROOT, 'docs', 'limit-switch-sources.md'), 'utf8');
+  const section = (head) => {
+    const from = memo.indexOf(head);
+    if (from < 0) throw new Error(`一次資料メモに見出し「${head}」が無い`);
+    const next = memo.indexOf('\n### ', from + head.length);
+    return memo.slice(from, next < 0 ? undefined : next);
+  };
+  const firstCells = (text) => text.split('\n').filter((l) => l.startsWith('| ')).map((l) => l.split('|')[1].trim())
+    .filter((c) => c && c !== '型式' && !/^-+$/.test(c));
+  const t2 = section('### 2-1.').match(/^### 2-1\. (\S+)（/);
+  return [...firstCells(section('### 1-1.')), ...firstCells(section('### 2-3.')), ...(t2 ? [t2[1]] : [])];
+}
 {
+  const want = memoModels().sort();
   const got = all.map((d) => d.model).sort();
-  const want = [...MEMO_MODELS].sort();
   const extra = got.filter((m) => !want.includes(m));
   const lacking = want.filter((m) => !got.includes(m));
-  check(`登録した型式は一次資料メモの ${MEMO_MODELS.length} 型式と同じ（実際 ${got.length} 件）`,
-    want.length === 34 && JSON.stringify(got) === JSON.stringify(want),
+  check(`登録した型式は、一次資料メモの表から読んだ ${want.length} 型式と同じ（登録 ${got.length} 件）`,
+    want.length > 0 && JSON.stringify(got) === JSON.stringify(want),
     `メモに無い: ${extra.join('・') || 'なし'} ／ 登録に無い: ${lacking.join('・') || 'なし'}`);
 }
 
@@ -136,11 +147,12 @@ const stateOf = (card, key) => card?.checks.find((r) => r.key === key)?.state;
   // 値が無い組。311SM6-T2 はアクチュエータ・動作位置・定格を持たない（D91）
   const card = cardOf('311SM6-T', '311SM6-T2');
   const missing = card ? card.checks.filter((r) => r.state === 'missing').map((r) => r.key).sort() : [];
-  check('値が無い組（311SM6-T → 311SM6-T2）は「違いあり」に出て、無い4項目が「未登録・現物で確認」',
-    !!card && JSON.stringify(missing) === JSON.stringify(['acRating', 'actuator', 'dcRating', 'operatingPositionMM'].sort()),
+  // 311SM6-T2 はアクチュエータ・動作位置・定格（D91）と保護構造（311SM6-T2 としての資料が無い）を持たない
+  check('値が無い組（311SM6-T → 311SM6-T2）は「違いあり」に出て、無い5項目が「未登録・現物で確認」',
+    !!card && JSON.stringify(missing) === JSON.stringify(['acRating', 'actuator', 'dcRating', 'operatingPositionMM', 'protection'].sort()),
     card ? `未登録: ${missing.join('・')}` : '「違いあり」に出ていない');
   check('その組のやることの最後に、登録の無い項目の行がある',
-    !!card && /^登録の無い項目が 4 件ある/.test(card.guide.todos.at(-1) || ''), card ? card.guide.todos.join(' ／ ') : '');
+    !!card && /^登録の無い項目が 5 件ある/.test(card.guide.todos.at(-1) || ''), card ? card.guide.todos.join(' ／ ') : '');
   const t2 = byModel.get('311SM6-T2');
   check('311SM6-T2 は候補が出る（同じ SM シリーズの18型式が「違いあり」に並ぶ。D84・D85）',
     !!t2 && tiersOf.get(t2.id).classMatch.length === 18 && tiersOf.get(t2.id).exact.length === 0,
@@ -156,6 +168,32 @@ const variant = (patch, id) => ({ ...base, id, model: id, specs: { ...base.specs
 {
   const twin = variant({}, 'TEST-SAME');
   check('仮：6項目と取付穴がすべて同じ組は「すべて一致」（gate が通す）', !!base && cat.gate(twin, base, {}) === true);
+  // 実データに「すべて一致」の組が1本も無いので、仮のレコードを登録に足して段の組み立て（computeTiers）を通す。
+  // 「すべて一致」に出て、下の段には重ねて出ないこと、上の段のカードは確認項目を持たないことを見る
+  loadDevices([...DATA, twin]);
+  const t = base ? computeTiers(byModel.get('Z-15GD-B'), cat, {}) : null;
+  loadDevices(DATA);
+  check('仮：その組を登録に足すと、段の組み立てでも「すべて一致」に出て、「違いあり」には出ない',
+    !!t && t.exact.some((c) => c.id === 'TEST-SAME') && !t.classMatch.some((c) => c.id === 'TEST-SAME')
+      && t.exact.every((c) => c.checks === undefined),
+    t ? `すべて一致 ${t.exact.map((c) => c.id).join('・') || 'なし'}` : '');
+}
+{
+  // 上の2段（後継・すべて一致）は computeCompatibles の振り分けそのもの。口を宣言したカテゴリは
+  // test-extensibility の同一性検査から外れるので、ここで全型式について見る
+  const bad = all.filter((m) => {
+    const t = tiersOf.get(m.id);
+    const cc = computeCompatibles(m, cat, {}).map((c) => c.id);
+    return JSON.stringify([...t.successor, ...t.exact].map((c) => c.id).sort()) !== JSON.stringify([...cc].sort());
+  });
+  check(`全 ${all.length} 型式で、上の2段は computeCompatibles の結果と同じ型式`, all.length > 0 && bad.length === 0, bad.map((m) => m.model).join('・'));
+}
+{
+  // 取付方式は資料に無いので、カードのバッジを「✓ 取付方式」にしない（値の不在を一致とみなさない）
+  const cards = Object.values(edges).flat().map(([, c]) => c);
+  const claimed = cards.filter((c) => c.mountingMatch !== null);
+  check(`全 ${cards.length} 枚のカードで、取付方式を「一致」と言わない（mountingMatch が null）`, cards.length > 0 && claimed.length === 0,
+    claimed.slice(0, 3).map((c) => c.model).join('・'));
 }
 {
   const solder = variant({ terminal: 'はんだづけ端子' }, 'TEST-TERMINAL');

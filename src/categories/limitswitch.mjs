@@ -61,7 +61,11 @@ export function sameTierKeys(a, m) {
     && JSON.stringify(a.specs[k]) === JSON.stringify(m.specs[k]));
 }
 
-const lines = (v) => (Array.isArray(v) ? v.join(' ／ ') : String(v));
+/**
+ * 定格の行の並びを1つの文字列にする。区切りは「；」。行の中に「／」（常時閉路／常時開路）を
+ * 含むものがあるので、行の区切りに「／」を使うと見分けにくい。
+ */
+const lines = (v) => (Array.isArray(v) ? v.join('； ') : String(v));
 
 registerCategory({
   id: 'limitswitch',
@@ -85,14 +89,18 @@ registerCategory({
   },
   rank: () => 0,
   /**
-   * カードの「取付穴」のバッジを、このカテゴリの取付穴の比べ方で上書きする。
+   * カードの「取付穴」「取付方式」のバッジを、このカテゴリで言えることに合わせて上書きする。
+   * `enrich` はコアがカードを作るときに `holeMatch`・`mountingMatch` の後で重ねる
+   * （`src/core/compat.mjs`・`src/core/tiers.mjs`）。
    *
-   * コアの `holeMatch` は既存の `holes`（`{w, h}`）と外形寸法の確からしさで決まり、このカテゴリは
-   * どちらも持たないので、そのままだと全部の候補に「取付穴 要検証」と出る。実際には取付穴が同じ型式
-   * だけを候補にしている（`gate`・`alternates`）ので、画面がその逆を言うことになる。`enrich` は
-   * コアがカードを作るときに `holeMatch` の後で重ねる（`src/core/compat.mjs`・`src/core/tiers.mjs`）。
+   * - `holeMatch` … コアは既存の `holes`（`{w, h}`）と外形寸法の確からしさで決め、このカテゴリは
+   *   どちらも持たないので、そのままだと全部の候補に「取付穴 要検証」と出る。実際には取付穴が同じ型式
+   *   だけを候補にしている（`gate`・`alternates`）ので、画面がその逆を言うことになる。
+   * - `mountingMatch` … コアは `a.mounting === 基準の mounting` で決める。このカテゴリは `mounting` を
+   *   持たないので `undefined === undefined` が true になり、資料に無いのに「✓ 取付方式」と出る
+   *   （値の不在を一致とみなす経路。`CLAUDE.md`）。null にして「? 取付方式」と中立に出す。
    */
-  enrich: (a, m) => ({ holeMatch: sameMountHoles(a, m) }),
+  enrich: (a, m) => ({ holeMatch: sameMountHoles(a, m), mountingMatch: null }),
   /**
    * 下の段。取付穴は同じで、`gate` に通らない型式（D82・D89）。並びは登録順。
    * `tiersOf` が上の段に出た型式を除くので、ここで `gate` を除いても除かなくても段は同じだが、
