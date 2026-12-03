@@ -145,6 +145,42 @@ const reworkEdges = lowerEdges('rework');
 check('配線変更または台数増の辺は0本（D1 の間は作らない。順5）', reworkEdges.length === 0,
   reworkEdges.map(({ m, c }) => `${m.model} → ${c.model}`).join(' / '));
 
+/* ---- 2-2. WVP-FZH の入力 12 は「電圧パルス入力」と別の分類（D94） ---- */
+
+/**
+ * `docs/design-insulation-converter.md` 15-1 の D94。PEAK TO PEAK で 0V 中心の 200mVp-p〜50Vp-p を受ける入力を、
+ * H を一定の電圧で判定する「電圧パルス入力」と同じ分類にすると、しきい値で判定する機器に数百mV の信号を
+ * 入れる置き換えが候補に出る（同じ分類にすると MS3749-A-D4/H と互いの下の段に入る。15-1）。
+ *
+ * **WVP-FZH-12F-1 の候補が0件であることは固定しない**（15-3）。同じ入力 12 の兄弟型式を後で登録すれば、
+ * それらどうしは候補になってよい。見るのは次の2つだけで、兄弟は「WVP-FZH-12F-1 と入力の分類が重なる型式」として
+ * 同じ側に数えるので、兄弟を足してもこの検査は落ちない。
+ *   1. WVP-FZH-12F-1 の入力の分類が「電圧パルス入力」と重ならない（分類表の行を見る）
+ *   2. その側の型式と「電圧パルス入力」の型式の間に、4段のどれにも候補が出ない（両方向）
+ * どちらの側も0件なら NG にする（型式の名前違いや分類名の変更で、比べる組が0のまま PASS しないため）。
+ */
+const PULSE_INPUT_CLASS = '電圧パルス入力';
+const fzhBase = all.find((d) => d.model === 'WVP-FZH-12F-1');
+const inputClassesOf = (d) => (typeof d.specs?.inputSignal === 'string' ? signalRowOf('input', d.specs.inputSignal).classes : []);
+const fzhClasses = fzhBase ? inputClassesOf(fzhBase) : [];
+check(`WVP-FZH-12F-1 の入力の分類（${fzhClasses.join('・') || '無し'}）は「${PULSE_INPUT_CLASS}」と重ならない（D94）`,
+  !!fzhBase && fzhClasses.length > 0 && !fzhClasses.includes(PULSE_INPUT_CLASS),
+  fzhBase ? '' : 'WVP-FZH-12F-1 が data に無い');
+const fzhSide = all.filter((d) => inputClassesOf(d).some((c) => fzhClasses.includes(c)));
+const pulseInputSide = all.filter((d) => inputClassesOf(d).includes(PULSE_INPUT_CLASS));
+const tierIdsOf = (d) => new Set(['successor', 'exact', 'classMatch', 'rework'].flatMap((tier) => tiersOfModel.get(d.model)[tier].map((c) => c.id)));
+const crossD94 = [];
+for (const f of fzhSide) {
+  for (const p of pulseInputSide) {
+    if (tierIdsOf(f).has(p.id)) crossD94.push(`${f.model} → ${p.model}`);
+    if (tierIdsOf(p).has(f.id)) crossD94.push(`${p.model} → ${f.model}`);
+  }
+}
+check(`WVP-FZH-12F-1 と入力の分類が重なる型式 ${fzhSide.length} 件と、「${PULSE_INPUT_CLASS}」の型式 ${pulseInputSide.length} 件の間に、`
+  + `4段のどれにも候補が出ない（両方向 ${fzhSide.length * pulseInputSide.length * 2} 通り。D94）`,
+  fzhSide.some((d) => d.id === fzhBase?.id) && pulseInputSide.length > 0 && crossD94.length === 0,
+  crossD94.slice(0, 5).join(' / ') || `重なる側 ${fzhSide.length} 件 / 電圧パルス入力 ${pulseInputSide.length} 件`);
+
 /* ---- 3. 応答時間の遅い候補と WGP-FV は下の段に出さない（D5） ---- */
 
 /**

@@ -3145,5 +3145,43 @@
         "srcNote": "エムジー 仕様書 M2VS（NS-5018 Rev.28）型式コード表（①＝5：0～5V DC（入力抵抗 1MΩ以上）／②＝A：4～20mA DC（負荷抵抗 750Ω以下）／③＝R：24V DC（許容範囲 ±10％、リップル含有率 10％p-p以下）／④＝無記入：標準応答形 0.5s以下（応答時間 0→90%）・／N：CE、UKCA、UL適合なし・／Q：あり（オプション仕様より別途指定）・／C03：ラバーコーティング）。電源電圧の登録値は既存の表記（DC24V）。応答時間は原文「0.5s以下」の上限 500000μs を持ち、上限であることを responseBound（max）で示す（約の値ではない）。／N（規格適合）・／Q（オプション仕様ありの印）は option に入れず、option は ／C03 だけ（原文「／C03：ラバーコーティング　＋1,000円」）。信号名は型式コード表の表記から括弧の中を除いたもので、資料の表記のまま（渡辺電機工業の綴りに寄せない）（docs/msystem-m2vs-verified.md 1章）。"
       }
     }
+  },
+  {
+    "id": "ISO_WVP_FZH_12F_1",
+    "category": "insulation",
+    "maker": "渡辺電機工業",
+    "model": "WVP-FZH-12F-1",
+    "series": "WVP-FZH",
+    "modelStatus": "catalog-confirmed",
+    "dims": {
+      "w": 51,
+      "h": 97,
+      "d": 126
+    },
+    "mounting": "壁取付/DINレール 共用",
+    "note": "出力の形態（電圧パルス／オープンコレクタ、それぞれのワンショット出力）と電圧パルスの電圧（5V／12V）はディップスイッチで決まる。型式コードには現れないので、交換時は旧品の設定を確認すること（仕様書 出力信号 コード F）。入力コード 12 は 10Hz 以下の入力が不可（仕様書「入力周波数」の注記）。",
+    "specs": {
+      "inputSignal": "電圧パルス（PEAK TO PEAK電圧検出タイプ、0Vを中心に200mVp-p～50Vp-p）",
+      "inputPhases": 1,
+      "inputResistance": "100kΩ以上",
+      "output1Signal": "電圧パルス／オープンコレクタ（ディップスイッチ選択）",
+      "powerSupply": "AC100V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcNote": "依頼者が撮影した製品の箱のラベルの写真（2026-12-03 受領。D95）。ラベルの表記 WVP-FZH-12F-1 のまま登録した。ラベルのほかの番号は書き写していない。"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.watanabe-electric.co.jp/download.php?attachment_id=15234&filename=WVP-FZH_%E4%BB%95%E6%A7%98%E6%9B%B8.pdf&blog_id=1",
+        "srcNote": "渡辺電機工業 仕様書 WVP-FZH / FDH / FRH（仕様書のページ表記 2210A-06。資料番号かどうかは未確認） 外形寸法 97(H)×51(W)×126(D)mm。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.watanabe-electric.co.jp/download.php?attachment_id=15234&filename=WVP-FZH_%E4%BB%95%E6%A7%98%E6%9B%B8.pdf&blog_id=1",
+        "srcNote": "渡辺電機工業 仕様書 WVP-FZH / FDH / FRH（仕様書のページ表記 2210A-06。資料番号かどうかは未確認） 型式コード表（FZH＝パルスアイソレータ／12＝電圧パルス入力インピーダンス100kΩ以上（PEAK TO PEAK電圧検出タイプ）0Vを中心に200mVp-p～50Vp-p／F＝電圧パルス出力とオープンコレクタ出力および各々のワンショット出力をディップスイッチにて選択／1＝AC100V±10%（50/60Hz））。電源電圧の登録値は、電源コード 1 の既存の WVP と同じ表記（AC100V）。入力の相数（1）は同仕様書の端子配列（3・4 INPUT 入力信号（＋／−）の1組）から読んだ。出力は端子 1・2 の OUTPUT の1系統なので第2出力は持たない（docs/watanabe-wvp-fzh-verified.md 1章・2章）。"
+      }
+    }
   }
 ]
