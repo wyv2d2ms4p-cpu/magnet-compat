@@ -959,6 +959,7 @@ D 番号は通し番号。D76 以降は、決めた対象の設計文書に正�
 | D76〜D93 | `docs/design-limit-switch.md` 2章（リミットスイッチ・マイクロスイッチ） |
 | D94・D95 | `docs/design-insulation-converter.md` 15-1（渡辺電機工業 WVP-FZH-12F-1 の登録） |
 | D96〜D99 | `docs/design-insulation-converter.md` 17-1（WRPP-A1NNR-M2 を複数台で置き換える候補。D96 で D1 を解き、D97 で 4-2 の4 を解いた） |
+| D100・D101 | `docs/design-limit-switch.md` 2-5（外形寸法の警告と、後継の取付穴の径） |
 
 ## 8. 検査の方針と PR の順序
 
