@@ -111,9 +111,14 @@ registerCategory({
     { key: 'outputs', label: '出力', read: (d) => d.specs?.outputs, compare: 'set',
       whenField: '今使っている出力を確認してください。', todo: () => '出力を確かめる' },
     { key: 'insulationKV', label: '絶縁耐圧', short: '耐圧', read: (d) => d.specs?.insulationKV, compare: 'equal' },
+    // 段・台数・ルールが applies と read の3つ目の引数で読めるか（checkRows の place）。ルール「テスト用の4台」のカードにだけ出る
+    // 基準と候補で相手が違うので値は違う。equalOrField で「現場で確認」にし、やることの文を持たせる
+    { key: 'placeSeen', label: '置き場所', compare: 'equalOrField', todo: () => '置き場所を確かめる',
+      applies: (m, c, place) => place?.tier === 'rework' && place?.rule === 'テスト用の4台',
+      read: (d, other, place) => \`\${place.tier}・\${place.qty}台・\${place.rule}・相手 \${other.id}\` },
   ],
   // 別メーカーの行を項目の間に置き、宣言の順（電源 → 出力）とも状態の順（違う → 現場で確認）とも違う並びにする
-  todoOrder: ['outputs', MAKER_TODO, 'supplyV'],
+  todoOrder: ['outputs', MAKER_TODO, 'supplyV', 'placeSeen'],
   fieldQuestions: (m) => (m.id === 'DUMMY-10' ? ['第2出力の配線を使っているか'] : []),
 });
 const dummyClassMatch = (id) => ({ tier: 'classMatch', parts: [{ id, qty: 1 }] });
@@ -126,6 +131,12 @@ const DUMMY_ALT = {
   'DUMMY-30': [dummyClassMatch('DUMMY-13')],
   'DUMMY-40': [dummyClassMatch('DUMMY-13')],
   modelKey: [{ tier: 'classMatch', parts: [{ id: 'DUMMY-13', qty: 1, model: 'OTH-3000X' }] }],
+  // 台数は 1・2・4 だけ（docs/design-insulation-converter.md 17-7 の1）。3 はルールの書き間違いとして止める
+  qty3: [{ tier: 'rework', parts: [{ id: 'DUMMY-14', qty: 3 }], rule: 'テスト用の3台' }],
+  // 同じ型式を rule 違いで2枚（2台と4台）。3件目は1件目と id も rule も同じなので落ちる（17-7 の2）
+  ruleTwice: [{ tier: 'rework', parts: [{ id: 'DUMMY-14', qty: 2 }], rule: 'テスト用の2台' },
+    { tier: 'rework', parts: [{ id: 'DUMMY-14', qty: 4 }], rule: 'テスト用の4台' },
+    { tier: 'rework', parts: [{ id: 'DUMMY-14', qty: 1 }], rule: 'テスト用の2台' }],
   upperTier: [{ tier: 'exact', parts: [{ id: 'DUMMY-13', qty: 1 }] }],
 };
 `;
@@ -227,8 +238,30 @@ async function tierUnitChecks() {
   check('「違う」の項目にやることの文が無ければ、やることから黙って落とさず例外で止まる',
     noTodoErr.includes('supplyV') && noTodoErr.includes('todo'), noTodoErr || '例外が出ない');
 
+  /**
+   * rework の台数と重複（`docs/design-insulation-converter.md` 17-7 の1・2）。
+   * 台数 3 は例外で止まる。同じ型式を rule 違いで返すと2枚とも残り、id と rule が同じ2件目は落ちる。
+   * 4台のカードでは、段・台数・ルールが applies と read の3つ目の引数で読める（17-7 の3）。
+   */
+  const qty3 = thrown(() => T.computeTiers(byId('DUMMY-10'), dummy, { probe: 'qty3' }));
+  check('rework の台数は 1・2・4 だけで、3台を返す口は例外で止まる', qty3.includes('qty は 1・2・4'), qty3 || '例外が出ない');
+  const twice = T.computeTiers(byId('DUMMY-10'), dummy, { probe: 'ruleTwice' }).rework;
+  check('rework では同じ型式を rule 違いで返すと2枚とも残り、id と rule が同じ2件目は1枚にまとまる',
+    twice.map((c) => `${c.id}×${c.qty}:${c.rule}`).join(' ') === 'DUMMY-14×2:テスト用の2台 DUMMY-14×4:テスト用の4台',
+    twice.map((c) => `${c.id}×${c.qty}:${c.rule}`).join(' ') || '0枚');
+  const seen = twice.map((c) => c.checks.find((r) => r.key === 'placeSeen'));
+  check('確認項目の applies と read は3つ目の引数で段・台数・ルールを読め、read の2つ目の引数は相手の機器',
+    !seen[0] && seen[1]?.base === 'rework・4台・テスト用の4台・相手 DUMMY-14' && seen[1]?.cand === 'rework・4台・テスト用の4台・相手 DUMMY-10',
+    JSON.stringify(seen));
+
+  /** 同じなら「同じ」、違えば「現場で確認」、欠けは「未登録」（17-11 の3） */
+  const eof = (b, c) => T.checkStateOf(T.compareValues('equalOrField', b, c));
+  check('比べ方 equalOrField は、同じなら「同じ」、違えば「違う」ではなく「現場で確認」、片方が無ければ「未登録」',
+    eof('a', 'a') === 'same' && eof('a', 'b') === 'field' && eof('a', undefined) === 'missing',
+    `${eof('a', 'a')} / ${eof('a', 'b')} / ${eof('a', undefined)}`);
+
   /** 共通の比べ方は、片方でも値が無ければ unknown（match に倒さない。設計 6章） */
-  const samples = { equal: 'x', set: ['x'], range: { min: 1, max: 2 }, fits: { min: 1, max: 2 }, window: 10, atMost: 10 };
+  const samples = { equal: 'x', set: ['x'], range: { min: 1, max: 2 }, fits: { min: 1, max: 2 }, window: 10, atMost: 10, equalOrField: 'x' };
   const names = Object.keys(T.COMPARES);
   // 例外も「unknown を返さなかった」に数える（欠けを書式違いとして止めるのは、未登録を隠すのと同じ結果になる）
   const verdictOf = (name, b, c) => { try { return T.compareValues(name, b, c, { ratio: 0.3 }).verdict; } catch { return 'throw'; } };
@@ -312,6 +345,10 @@ async function tierScreenChecks(page) {
   const rework = z10.find((z) => z.title === LOWER[1])?.cards[0];
   check('2台の候補は型式の横に「× 2台」が出て、型式は登録された綴りのまま',
     rework?.model === 'OTH-5000' && rework?.qty === '× 2台', JSON.stringify(rework));
+  // classMatch は1台で置き換える段なので台数を出さない（rework だけ「× 1台」も出す。17-11 の4。実データの × 1台は smoke の WRPP が見る）
+  const classCards = z10.find((z) => z.title === LOWER[0])?.cards ?? [];
+  check('分類が一致・違いありのカードには台数（× N台）を出さない',
+    classCards.length > 0 && classCards.every((c) => c.qty === ''), JSON.stringify(classCards));
   const fq = await page.evaluate(() => {
     const kids = [...document.getElementById('app').children];
     const i = kids.findIndex((e) => e.classList.contains('field-q'));

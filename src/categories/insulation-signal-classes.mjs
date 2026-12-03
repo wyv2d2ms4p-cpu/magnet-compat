@@ -33,7 +33,10 @@ export const SIGNAL_CLASS_NAMES = {
     // WVP-FZH の入力 12（PEAK TO PEAK 電圧検出・0V 中心 200mVp-p〜50Vp-p）。H を一定の電圧で判定する
     // 「電圧パルス入力」に入れると、しきい値で判定する機器に数百mV の信号を入れる置き換えが候補に出るので別の分類（D94）
     '電圧パルス入力 0V中心 200mVp-p〜50Vp-p',
-    '接点・オープンコレクタ入力', '接点入力（検出 5V／10mA）', 'ラインドライバ入力',
+    // 接点を受ける分類は、接点に掛ける電圧で分ける（12-6 の決定2）。WRPP（5V DC／10mA）と WGP-FZ・FV の入力 14 の
+    // ON-OFFパルス（OFF時5V、ON時1mA）は電圧が同じ 5V なので同じ分類にした（D96）。電流の違いは分類名に入れず、
+    // 行の `contactCurrent` と確認項目「接点に流れる電流」で示す。もとの名前「接点入力（検出 5V／10mA）」は WRPP だけの値だった
+    '接点・オープンコレクタ入力', '接点入力（検出 5V）', 'ラインドライバ入力',
   ],
   output: [
     '直流電圧出力 0〜10V', '直流電圧出力 0〜5V', '直流電圧出力 1〜5V', '直流電圧出力 ±10V',
@@ -56,6 +59,14 @@ export const SIGNAL_CLASS_NAMES = {
  * 出典は同じ行（IN-15 は WGP-FZ の資料、IN-18 は MS3749 の **Rev.1.90**。登録済みの出典 Rev.2.10 では
  * 確かめていない。12-10 の1）。`data/` に持たないのは、綴り（型式コードの1欄）で決まる資料の値で、
  * レコードごとに変わらないため。
+ *
+ * `contactCurrent` は「接点入力（検出 5V）」を持つ2行（IN-15・IN-19）だけが持つ「接点に流れる電流」（D96・17-5-2）。
+ * 形は `{ text, src }` で、`text` は資料の表記、`src` はその出典。`highV` と同じく綴りで決まる資料の値なので行に持つ。
+ * 同じ分類にした2社の接点入力で、検出電圧は同じ 5V だが流す電流が違う（10mA と 1mA）。その違いを確認項目
+ * 「接点に流れる電流」（`insulation.mjs` の `checkDefs`）で「現場で確認」として出すための値。
+ * `highV` と違って出典を行の中に持たせたのは、IN-15 の出典の欄（設計文書 12-4）が電圧パルスの文言を主に書いていて、
+ * 電流の値がどの文言から来たかを行だけで追えるようにするため。形と、持つ行が「接点入力（検出 5V）」の行と
+ * 一致することは `tools/verify-data.mjs` が落とす。
  */
 export const SIGNAL_CLASS_ROWS = [
   { src: 'IN-01', field: 'input', spelling: 'DC0～10V', classes: ['直流電圧入力 0〜10V'], mode: 'single' },
@@ -72,16 +83,23 @@ export const SIGNAL_CLASS_ROWS = [
   { src: 'IN-12', field: 'input', spelling: 'ポテンショメータ 0～500Ω', classes: ['抵抗入力 0〜500Ω'], mode: 'single' },
   { src: 'IN-13', field: 'input', spelling: 'ポテンショメータ 0～1kΩ', classes: ['抵抗入力 0〜1kΩ'], mode: 'single' },
   { src: 'IN-14', field: 'input', spelling: 'ポテンショメータ 0～2kΩ', classes: ['抵抗入力 0〜2kΩ'], mode: 'single' },
-  // D1（入力 14 は確認できるまで接点入力を含まない）で single。FV の ON-OFF パルスは表に現れない（12-4 の注1）
-  { src: 'IN-15', field: 'input', spelling: '電圧パルス（大信号レベル）', classes: ['電圧パルス入力'], mode: 'single',
-    highV: { min: 5, max: 30, text: '5V以上30V以下' } },
+  // 入力 14 は電圧パルスと ON-OFFパルス（無電圧接点）をディップスイッチで選ぶ（仕様書の型式コード表の枠と縦書きの
+  // 「ディップスイッチにて選択」。17-2）。D1（確認できるまで接点を含まない）が解けたので selectable にした（D96）。
+  // FV は同じ綴りを共有するので、FV の入力も selectable になる（12-4 の注1。FV は D5 で下の段に出ない）。
+  // `highV` は電圧パルスの側の値、`contactCurrent` は接点の側の値
+  { src: 'IN-15', field: 'input', spelling: '電圧パルス（大信号レベル）', classes: ['電圧パルス入力', '接点入力（検出 5V）'], mode: 'selectable',
+    highV: { min: 5, max: 30, text: '5V以上30V以下' },
+    contactCurrent: { text: 'OFF時5V、ON時1mA（残留電圧が1.5V以下の回路で使用）',
+      src: '渡辺電機工業 仕様書 WGP-FZ（ページ表記 2105A-06）入力信号 コード 14「ON-OFFパルス（無電圧接点・オープンコレクタ対応タイプ）OFF時5V、ON時1mA ⚠残留電圧が1.5V以下の回路でご使用ください」。docs/watanabe-wgp-fz-verified.md 1章' } },
   { src: 'IN-16', field: 'input', spelling: '無電圧接点・オープンコレクタ', classes: ['接点・オープンコレクタ入力'], mode: 'single' },
   { src: 'IN-17', field: 'input', spelling: 'ラインドライバ・パルス', classes: ['ラインドライバ入力'], mode: 'single' },
   { src: 'IN-18', field: 'input', spelling: 'DC電圧パルス', classes: ['電圧パルス入力'], mode: 'single',
     // 50V は H のしきい値ではなく入力許容電圧（DC電圧入力型 50V DC max. 連続）。比べる区間の上限に使うが、
     // 表示ではしきい値と区別する（FZ の 5V以上30V以下は資料どおりの H の範囲なので、そのまま）
     highV: { min: 2, max: 50, text: 'しきい値 約2V・入力許容 50V DC まで（資料 Rev.1.90 の値）' } },
-  { src: 'IN-19', field: 'input', spelling: '無電圧スイッチ', classes: ['接点入力（検出 5V／10mA）'], mode: 'single' },
+  { src: 'IN-19', field: 'input', spelling: '無電圧スイッチ', classes: ['接点入力（検出 5V）'], mode: 'single',
+    contactCurrent: { text: '5V DC／10mA',
+      src: 'エムジー 仕様書 WRPP（NS-2222 Rev.6）入力「入力検出電圧／電流 5V DC／10mA」。docs/msystem-wrpp-verified.md 3章' } },
   // RPPD の入力 J。MS3749 の L と同じく RS-422 の差動信号を受ける。回路の数は inputPhases が別に持つ（13-4）
   { src: 'IN-20', field: 'input', spelling: 'RS-422 ラインドライバ・パルス', classes: ['ラインドライバ入力'], mode: 'single' },
   // RPPD の入力 D。資料にあるのは H の下限（VH 5.25V以上）だけで上限の記載が無い。今の fits は閉じた区間しか

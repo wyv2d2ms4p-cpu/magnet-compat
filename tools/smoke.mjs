@@ -273,6 +273,8 @@ async function insulationResult(model) {
         if (!LOWER.includes(zone)) { out.cards.push(model); continue; }
         out.lowerCards.push({
           zone, model,
+          // 型式の横の台数（「× 2台」など）。rework は台数1でも出し、classMatch は出さない（17-11 の4）
+          qty: el.querySelector('.qty')?.textContent.trim() ?? '',
           maker: el.querySelector('.maker').textContent.replace(/\s+/g, ' ').trim(),
           panels: el.querySelectorAll('.cmp').length,
           checks: [...el.querySelectorAll('.ck-row')].map((r) => ({
@@ -503,27 +505,34 @@ check(`下の段を持つ絶縁変換器の③（${lowerScreens.length} 画面�
  * - 第1出力は向きで文が変わる。MS3749 が基準なら候補 FZ のスイッチを「12V電圧パルス」に合わせる文、
  *   FZ が基準なら候補は 12V 固定なので、基準の今の設定を確かめる文（`insulation.mjs` の `output1Todo`）
  * - 出力間の絶縁も向きで文が変わる（同電位→絶縁はマイナス側の配線、絶縁→同電位は行き先の電位）
+ * - 入力の方式も向きで文が変わる（`docs/design-insulation-converter.md` 17-4。WGP-FZ の入力 14 が電圧パルスと接点を
+ *   ディップスイッチで選ぶ `selectable` になり、この2枚の「入力信号の分類」が `equal` から covers／coveredBy の
+ *   「現場で確認」に変わった）。MS3749 が基準なら候補 FZ の入力のスイッチを「電圧パルス入力」に合わせる文、
+ *   FZ が基準なら基準の今の設定を確かめる文。位置は出力の方式の直後（`todoOrder` の JSDoc。この PR の判断）。
+ *   表の行は1行増え（「同じ」の1行から外れる）、詳細の見出しの項目の数（13件）は変わらない
  * - 外形寸法の差は「候補 − 基準」の符号で、向きを逆にすると符号が入れ替わる
  */
 const MAKER_LINE = '別メーカーのため、端子の並びを確認して配線する';
 const MISSING_LINE = '登録の無い項目が 5 件ある（入力抵抗・第1出力 最大周波数・第2出力 最大周波数・出力の定格・オプション）。詳細で確認';
 const lowerGuides = [
-  { screen: isoD44, card: d44Fz, pair: 'MS3749-A-D44/H → WGP-FZ-14FK-1', rows: 11,
-    gist: ['同じ：入力の方式・入力の相数・第2出力の方式', '違う：電源電圧・外形寸法・入力の H と見る電圧・第1出力の方式・出力間の絶縁'],
+  { screen: isoD44, card: d44Fz, pair: 'MS3749-A-D44/H → WGP-FZ-14FK-1', rows: 12,
+    gist: ['同じ：入力の相数・第2出力の方式', '違う：電源電圧・外形寸法・入力の方式・入力の H と見る電圧・第1出力の方式・出力間の絶縁'],
     todos: [
       '盤の電源電圧が候補の範囲（AC100〜120V）に入るか確認する',
       '第1出力のディップスイッチを「12V電圧パルス」に設定する',
+      '候補の入力のディップスイッチを、基準と同じ方式（「電圧パルス入力」）に設定する',
       'センサの H 電圧が候補の範囲（5V以上30V以下）に入っているかを確認する',
       '2つの出力のマイナス側の配線を確認する（基準は2つの出力が同電位、候補は出力の間が絶縁）',
       MAKER_LINE,
       '取付スペースを確認する（今の機器より 高さ +19mm・幅 −3.4mm・奥行き +11.5mm）',
       MISSING_LINE,
     ] },
-  { screen: fzFK1, card: fzD44, pair: 'WGP-FZ-14FK-1 → MS3749-A-D44/H', rows: 10,
-    gist: ['同じ：入力の方式・入力の H と見る電圧・入力の相数・第2出力の方式', '違う：出力間の絶縁・電源電圧・外形寸法・第1出力の方式'],
+  { screen: fzFK1, card: fzD44, pair: 'WGP-FZ-14FK-1 → MS3749-A-D44/H', rows: 11,
+    gist: ['同じ：入力の H と見る電圧・入力の相数・第2出力の方式', '違う：出力間の絶縁・電源電圧・外形寸法・入力の方式・第1出力の方式'],
     todos: [
       '盤の電源電圧が候補の範囲（AC100〜240V）に入るか確認する',
       '基準の第1出力のディップスイッチが今どれに設定されているかを確認する（候補の第1出力は「12V電圧パルス」固定）',
+      '基準の入力のディップスイッチが今どれに設定されているかを確認する（候補の入力は「電圧パルス入力」固定）',
       '2つの出力の行き先の電位（マイナス側）を確認する（基準は出力の間が絶縁、候補は2つの出力が同電位）',
       MAKER_LINE,
       '取付スペースを確認する（今の機器より 高さ −19mm・幅 +3.4mm・奥行き −11.5mm）',
@@ -1159,6 +1168,18 @@ check('WGP-FV-14A-1 の②に note（測定周波数は注文時に指定）が�
  * この検査は落ちない。基準のキーで値を比べる `signalMatch` が、相手がそのキーを
  * 持たないことで false を返すため（キーの違いが2箇所で効いている。実測で確認）。
  */
+/**
+ * 入力 14 は電圧パルスと接点（ON-OFFパルス）をディップスイッチで選ぶ（17-2・D96）ので、WGP-FZ・WGP-FV が基準の画面に
+ * 入力のスイッチの今の設定を問う問いが出る（17-6。第1出力の問いと同じ考え方）。FZ では第1出力の問いより前に並ぶ。
+ * 入力が1つの方式に決まる型式（MS3749-A-D44/H）には出ない。
+ */
+const IN_Q = '入力のディップスイッチを今どれに設定しているか（電圧パルス入力・接点入力（検出 5V））';
+const inQAt = (r) => r.questions.findIndex((q) => q.includes(IN_Q));
+const out1QAt = (r) => r.questions.findIndex((q) => q.includes('第1出力のディップスイッチを今どれに設定しているか'));
+check('WGP-FZ-14FC-1・WGP-FV-14A-1 の③に入力のディップスイッチの問いが出て（FZ は第1出力の問いより前）、MS3749-A-D44/H には出ない',
+  inQAt(fzFC1) >= 0 && inQAt(fzFC1) < out1QAt(fzFC1) && inQAt(fv14A) >= 0 && isoD44.reached && inQAt(isoD44) === -1,
+  `FZ: ${fzFC1.questions.join(' / ') || '無い'} / FV: ${fv14A.questions.join(' / ') || '無い'} / D44/H: ${isoD44.questions.join(' / ') || '無い'}`);
+
 const fzIn = fzFC1.specOf('入力信号');
 check('WGP-FZ-14FC-1 と WGP-FV-14A-1 が互いの③に出ない（入力信号の綴りは同じ、出力信号のキーが違う）',
   fv14A.reached && fzFC1.reached && fzIn !== null && fzIn === fv14A.specOf('入力信号')
@@ -1214,24 +1235,46 @@ check('WRPP-A1NNR-M2 の②の note が2相・反転・論理の対応が未確�
   `取得: "${wrpp.deviceNote}"`);
 
 /**
- * **WRPP の③は0件になる。** 入力信号 `無電圧スイッチ` を持つのがこの1件だけで、
+ * **WRPP の判定一致は0件のまま。** 入力信号 `無電圧スイッチ` を持つのがこの1件だけで、
  * `gate` の条件1で全件が落ちる（MS3749 の綴りに寄せていない。`insulation.mjs` の「WRPP」2.）。
- * 0件パネルが出ていることも併せて見る（③のカードごと描かれない壊れ方でも
- * 「候補0件」は真になる）。0件パネルの文面そのものは MS3749-A-D44/H 側の検査が見ている。
+ *
+ * もとは「③が0件になり、0件パネルが出る」と「全段0件」の2つの検査だった。D96 で D1 が解け
+ * （`docs/design-insulation-converter.md` 17章）、配線変更または台数増の段に 17-3 の6枚が出るようになったので、
+ * 名前と中身を合わせて直した（17-8）。判定一致が0件で下の段だけがあるので、0件パネルは出ず、
+ * 下の段の前に「判定条件がすべて一致する候補はありません。」の1行が出る（D8）。
  */
-check('WRPP-A1NNR-M2 の③が0件になり、0件パネルが出る',
-  wrpp.reached && wrpp.cards.length === 0 && wrpp.note.includes('互換品候補は見つかりませんでした'),
-  wrpp.cards.join(' | ') || `候補0件（0件パネル: ${wrpp.note ? 'あり' : '無い'}）`);
+check('WRPP-A1NNR-M2 の③は判定一致が0件で、0件パネルが出ず、下の段の前に「判定条件がすべて一致する候補はありません。」が出る',
+  wrpp.reached && wrpp.cards.length === 0 && !wrpp.note.includes('互換品候補は見つかりませんでした') && wrpp.noExact,
+  `判定一致: ${wrpp.cards.join(' | ') || '0件'} / 0件パネル: ${wrpp.note ? 'あり' : '無い'} / D8 の1行: ${wrpp.noExact}`);
 
 /**
- * D1（WGP-FZ の入力 14 は接点を含まない扱い）の間は、WRPP は下の段も0件（設計 5-1）。
- * それでも2相の基準機なので、B相を使っているかの問いは出る（設計 2-5。答えで置き換えの幅が変わる。D2・D17）。
- * 問いは候補の数に依らず基準機の性質から出るので、全段0件の画面でも出る。
+ * 配線変更または台数増の段（17-3・17-8・17-11 の4）。見出しはこの段だけで、6枚のカードの型式と台数の表示
+ * （「× 1台」「× 2台」「× 4台」）を、段の中の並びのまま固定する。同じ型式が2枚ずつ並ぶ（ルール違い）ので、
+ * 台数の表示で見分けられることを見る。カードの中身（構成・接点の電流など）は `tools/test-insulation-classes.mjs` が見る。
+ * 2相の基準機なので、B相を使っているかの問いは今までどおり出る（設計 2-5。カードの「B相を使わない」の行とつながる）。
  */
-check(`WRPP-A1NNR-M2 は全段0件（下の段 ${wrpp.lowerCards.length} 件）で、現場への問いに B相の配線が出る（問い ${wrpp.questions.length} 件）`,
-  wrpp.reached && wrpp.cards.length === 0 && wrpp.lowerCards.length === 0 && wrpp.zoneTitles.length === 0
+const WRPP_REWORK = ['WGP-FZ-14FC-1 × 2台', 'WGP-FZ-14FC-1 × 4台', 'WGP-FZ-14FK-1 × 2台', 'WGP-FZ-14FK-1 × 1台',
+  'WGP-FZ-14FC-3 × 2台', 'WGP-FZ-14FC-3 × 4台'];
+const wrppLower = wrpp.lowerCards.map((c) => `${c.model} ${c.qty}`);
+check(`WRPP-A1NNR-M2 の③に「配線変更または台数増が必要」の段だけが出て、${WRPP_REWORK.length} 枚が「× 1台」「× 2台」「× 4台」を型式の横に出す`
+  + `（現場への問いに B相の配線が出る。問い ${wrpp.questions.length} 件）`,
+  wrpp.reached && JSON.stringify(wrpp.zoneTitles) === JSON.stringify(['配線変更または台数増が必要'])
+  && JSON.stringify(wrppLower) === JSON.stringify(WRPP_REWORK)
+  && wrpp.lowerCards.every((c) => c.zone === '配線変更または台数増が必要' && c.maker.includes('別メーカー'))
+  && wrpp.count === `配線変更または台数増が必要 ${WRPP_REWORK.length}件`
   && wrpp.questions.some((q) => q.includes('B相の配線を使っているか')),
-  `下の段: ${wrpp.lowerCards.map((c) => c.model).join(' | ') || '0件'} / 問い: ${wrpp.questions.join(' / ') || '無い'}`);
+  `段: ${wrpp.zoneTitles.join(' / ') || '無い'} / カード: ${wrppLower.join(' | ') || '0枚'} / 件数: ${wrpp.count} / 問い: ${wrpp.questions.join(' / ') || '無い'}`);
+
+/**
+ * 6枚のやることの先頭は「構成」の行で、電源電圧より前に組み直しの行が並ぶ（17-5-1）。断定語も出さない（8-4）。
+ * 中身の全行は `tools/test-insulation-classes.mjs` が見るので、ここは画面に出ていることだけを見る。
+ */
+const wrppTodoBad = wrpp.lowerCards.filter((c) => !/^(A相用に1台|1台を置き|相ごとに2台)/.test(c.todos[0] ?? '')
+  || c.todos.findIndex((t) => t.startsWith('盤の電源電圧')) < 1
+  || ['交換可', '互換品です', '使用可', '使用できません', '互換あり', '概ね互換'].some((w) => c.body.includes(w)));
+check('WRPP-A1NNR-M2 の配線変更または台数増のカードは、やることの先頭が構成の行で、電源電圧より前に組み直しの行があり、断定語が出ない',
+  wrpp.lowerCards.length === WRPP_REWORK.length && wrppTodoBad.length === 0,
+  wrppTodoBad.map((c) => `${c.model} ${c.qty}: ${c.todos.slice(0, 3).join(' | ')}`).join(' // ') || `${wrpp.lowerCards.length} 枚`);
 
 /**
  * **入力の相数が違う組は候補にしない（`insulation.mjs` の `phasesMatch`）。**

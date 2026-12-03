@@ -323,7 +323,10 @@ export function fieldQuestionsPanel(questions) {
  * - `detailPanels` の代わりに確認項目の表。両方出すと同じ差が枠と表で2回出る（設計 2-3）。
  *   表の前に要約とやることを置き、表は折りたたむ（`lowerCardBody`。D18）。`note` は今までどおりその前
  * - 右上の寸法の表示（`dim-verdict`）は上の段と同じ（方向ごとの差。D23 は全カテゴリ・全段のカードに当てる）
- * - rework で2台なら型式の横に「× 2台」。`.model` の中身は登録された綴りのままにする。
+ * - rework の段は型式の横に「× N台」。`.model` の中身は登録された綴りのままにする。
+ *   rework では台数が 1 でも「× 1台」を出す（`docs/design-insulation-converter.md` 17-11 の4）。同じ型式が
+ *   ルール違いで2枚並ぶ（相ごとに1台の × 2台と、B相を使わない場合の1台）ので、台数の表示の有無で見分けさせると、
+ *   表示が無いカードを「台数の話ではない候補」と読ませる。classMatch は1台で置き換える段なので、今のまま出さない
  */
 export function candidateCard(category, m, c, index) {
   const ps = primarySpec(category);
@@ -369,7 +372,7 @@ export function candidateCard(category, m, c, index) {
   ].filter(Boolean).join('');
 
   const panels = lower ? lowerCardBody(c) : category.detailPanels(m, c).map(panelBox).join('');
-  const qty = lower && c.qty > 1 ? ` <span class="qty">× ${num(c.qty)}台</span>` : '';
+  const qty = lower && (c.qty > 1 || c.tier === 'rework') ? ` <span class="qty">× ${num(c.qty)}台</span>` : '';
 
   return `<div class="card">
     <div class="card-head">
