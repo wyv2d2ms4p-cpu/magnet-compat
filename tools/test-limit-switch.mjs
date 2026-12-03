@@ -1,10 +1,11 @@
 /**
  * リミットスイッチ・マイクロスイッチ（`limitswitch`）の段の振り分けの検査。
  *
- * 設計は `docs/design-limit-switch.md`（D77・D82・D89・D90・D91）。守っていること：
- * - 取付穴（数・ピッチ・穴ごとの径）が違う組、取付穴の値が片方に無い組は、どの段にも出ない
- * - 取付穴が同じ組は全部、「すべて一致」か「違いあり」のどちらかに出る（寸法で探す。D78）
- * - 「すべて一致」は、段を分ける6項目がすべて両方にあって同じ組だけ。違えば「違いあり」に出て、
+ * 設計は `docs/design-limit-switch.md`（D77・D82・D89・D90・D91・D93）。守っていること：
+ * - 取付穴の数・ピッチが違う組、その値が片方に無い組は、どの段にも出ない
+ * - 数とピッチが同じ組は全部、「すべて一致」か「違いあり」のどちらかに出る（寸法で探す。D78）。
+ *   穴の径だけが違う組も出て、「ビスのサイズを変えて取り付ける」と出る（D93）
+ * - 「すべて一致」は、段を分ける7項目がすべて両方にあって同じ組だけ。違えば「違いあり」に出て、
  *   違いが確認項目に出る（「すべて一致」のカードには確認項目の表が出ないため。D89）
  * - 値が無い組は「違いあり」に出て「未登録・現物で確認」と出る（D91）
  * - 登録した型式は一次資料メモの34型式と同じ（多くても少なくても落ちる）
@@ -20,7 +21,7 @@ import { loadDevices, devicesOf } from '../src/core/store.mjs';
 import { getCategory } from '../src/core/registry.mjs';
 import { computeTiers, checkRows, cardGuide } from '../src/core/tiers.mjs';
 import { computeCompatibles } from '../src/core/compat.mjs';
-import { sameMountHoles, TIER_KEYS } from '../src/categories/limitswitch.mjs';
+import { sameHolePattern, TIER_KEYS } from '../src/categories/limitswitch.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -86,32 +87,33 @@ for (const m of all) {
 }
 
 {
-  const crossing = Object.values(edges).flat().filter(([m, c]) => !sameMountHoles(c, m));
-  const pairsWithDifferentHoles = all.flatMap((m) => all.filter((c) => c.id !== m.id && !sameMountHoles(c, m)));
-  check(`取付穴が違う組（${pairsWithDifferentHoles.length} 組）は、どの段にも出ない（出た組 ${crossing.length}）`,
+  const crossing = Object.values(edges).flat().filter(([m, c]) => !sameHolePattern(c, m));
+  const pairsWithDifferentHoles = all.flatMap((m) => all.filter((c) => c.id !== m.id && !sameHolePattern(c, m)));
+  check(`取付穴の数かピッチが違う組（${pairsWithDifferentHoles.length} 組）は、どの段にも出ない（出た組 ${crossing.length}）`,
     pairsWithDifferentHoles.length > 0 && crossing.length === 0,
     crossing.slice(0, 3).map(([m, c]) => `${m.model}→${c.model}`).join('・'));
 }
 
 {
-  // 寸法で探す（D78）。取付穴が同じ組は、どれも候補から外さない
+  // 寸法で探す（D78）。取付穴の数とピッチが同じ組は、どれも候補から外さない（径の違いでも外さない。D93）
   const lost = [];
   let pairs = 0;
   for (const m of all) {
     const shown = new Set(Object.values(tiersOf.get(m.id)).flat().map((c) => c.id));
     for (const c of all) {
-      if (c.id === m.id || !sameMountHoles(c, m)) continue;
+      if (c.id === m.id || !sameHolePattern(c, m)) continue;
       pairs++;
       if (!shown.has(c.id)) lost.push(`${m.model}→${c.model}`);
     }
   }
-  check(`取付穴が同じ組（${pairs} 組）は全部、どれかの段に出る（出ない組 ${lost.length}）`, pairs > 0 && lost.length === 0, lost.slice(0, 3).join('・'));
+  check(`取付穴の数とピッチが同じ組（${pairs} 組）は全部、どれかの段に出る（出ない組 ${lost.length}）`, pairs > 0 && lost.length === 0, lost.slice(0, 3).join('・'));
 }
 
 /**
  * 段の本数（チャット側の見込み。依頼文「候補の辺の見込み」）。
  * 見込みの理由：同じメーカーの型式どうしは取付穴が全部同じ（オムロン 15×14、Honeywell 19×18）。
- * そのうえで、段を分ける6項目がすべて両方にあって同じ組が、一次資料メモの中に無い。
+ * そのうえで、段を分ける7項目がすべて両方にあって同じ組が、一次資料メモの中に無い。
+ * D93（径だけが違う組も出す）でも変わらない：同じメーカーの型式どうしは径も全部同じで、径だけが違う組が無い。
  * データが増えて本数が変わったら、この期待値を理由ごと直す。
  */
 check('「すべて一致」0本・「違いあり」552本・後継 0本・配線変更 0本（オムロン 210 ＋ Honeywell 342）',
@@ -167,7 +169,7 @@ const base = byModel.get('Z-15GD-B');
 const variant = (patch, id) => ({ ...base, id, model: id, specs: { ...base.specs, ...patch } });
 {
   const twin = variant({}, 'TEST-SAME');
-  check('仮：6項目と取付穴がすべて同じ組は「すべて一致」（gate が通す）', !!base && cat.gate(twin, base, {}) === true);
+  check('仮：段を分ける7項目と取付穴の数・ピッチがすべて同じ組は「すべて一致」（gate が通す）', !!base && cat.gate(twin, base, {}) === true);
   // 実データに「すべて一致」の組が1本も無いので、仮のレコードを登録に足して段の組み立て（computeTiers）を通す。
   // 「すべて一致」に出て、下の段には重ねて出ないこと、上の段のカードは確認項目を持たないことを見る
   loadDevices([...DATA, twin]);
@@ -231,11 +233,37 @@ const variant = (patch, id) => ({ ...base, id, model: id, specs: { ...base.specs
   const noPitch = variant({ mountHolePitchMM: undefined }, 'TEST-NO-PITCH');
   delete noPitch.specs.mountHolePitchMM;
   const otherPitch = variant({ mountHolePitchMM: 22.2 }, 'TEST-PITCH');
+  check('仮：取付穴のピッチが片方に無い組は、数とピッチが同じとみなさない（どの段にも出さない）',
+    !!base && !sameHolePattern(noPitch, base) && !sameHolePattern(base, noPitch) && cat.gate(noPitch, base, {}) === false);
+  check('仮：ピッチだけが違う組は、数とピッチが同じとみなさない（どの段にも出さない）',
+    !!base && !sameHolePattern(otherPitch, base) && cat.gate(otherPitch, base, {}) === false);
+}
+{
+  // D93：数とピッチが同じで、穴の径だけが違う組。実データに無いので、仮のレコードを登録に足して段を組む
   const otherDia = variant({ mountHoleDiameters: ['φ4.2＋0.075／−0.025', 'φ4.2＋0.075／−0.025'] }, 'TEST-DIA');
-  check('仮：取付穴のピッチが片方に無い組は、取付穴が同じとみなさない（どの段にも出さない）',
-    !!base && !sameMountHoles(noPitch, base) && !sameMountHoles(base, noPitch) && cat.gate(noPitch, base, {}) === false);
-  check('仮：ピッチだけ、または穴ごとの径だけが違う組も、取付穴が同じとみなさない',
-    !!base && !sameMountHoles(otherPitch, base) && !sameMountHoles(otherDia, base));
+  loadDevices([...DATA, otherDia]);
+  const t = base ? computeTiers(byModel.get('Z-15GD-B'), cat, {}) : null;
+  loadDevices(DATA);
+  const card = t?.classMatch.find((c) => c.id === 'TEST-DIA');
+  check('仮：穴の径だけが違う組は「すべて一致」に入らず、「違いあり」に出る（D93）',
+    !!t && !!card && !t.exact.some((c) => c.id === 'TEST-DIA'), t ? `違いあり ${t.classMatch.length}・すべて一致 ${t.exact.length}` : '');
+  check('仮：その組の確認項目で取付穴の径だけが「違う」、やることに「ビス（ねじ）」の行があり、取付穴のバッジは「△」',
+    !!card && card.checks.find((r) => r.key === 'mountHoleDiameters')?.state === 'differs'
+      && card.checks.every((r) => r.key === 'mountHoleDiameters' || r.state === 'same')
+      && card.guide.todos.some((s) => s.includes('ビス（ねじ）')) && card.holeMatch === false,
+    card ? `${card.checks.map((r) => `${r.key}:${r.state}`).join('・')} ／ ${card.guide.todos.join(' ／ ')}` : '');
+  const noDia = variant({}, 'TEST-NO-DIA');
+  delete noDia.specs.mountHoleDiameters;
+  const rows = base ? checkRows(cat, base, noDia) : [];
+  check('仮：穴の径が片方に無いだけの組は、「すべて一致」に入らず、径が「未登録・現物で確認」',
+    !!base && cat.gate(noDia, base, {}) === false && rows.find((r) => r.key === 'mountHoleDiameters')?.state === 'missing'
+      && rows.every((r) => r.key === 'mountHoleDiameters' || r.state === 'same'),
+    rows.map((r) => `${r.key}:${r.state}`).join('・'));
+  // バッジも確認項目と食い違わないこと。径が無いのに「△（違う）」と言わず「?（要検証）」と出す
+  const e = base ? cat.enrich(noDia, base, {}) : null;
+  const twinBadge = base ? cat.enrich(variant({}, 'TEST-SAME2'), base, {}) : null;
+  check('仮：取付穴のバッジは、径が片方に無ければ「?」（null）、径まで同じなら「✓」（true）',
+    !!e && e.holeMatch === null && twinBadge?.holeMatch === true, `径なし ${e?.holeMatch}・同じ ${twinBadge?.holeMatch}`);
 }
 
 console.log('');
