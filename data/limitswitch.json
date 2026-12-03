@@ -1,0 +1,1537 @@
+[
+  {
+    "id": "LSW_OMRON_X_10GD",
+    "category": "limitswitch",
+    "maker": "オムロン",
+    "model": "X-10GD",
+    "series": "形X",
+    "modelStatus": "catalog-confirmed",
+    "note": "磁気吹消機構を内蔵した直流電流専用スイッチ（S1 p.1）。形Z一般用基本スイッチと形状・取りつけ方法が同一（S1 p.1）。",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 25.4,
+      "mountHoleDiameters": [
+        "φ4.36＋0.1／−0.05",
+        "φ4.2＋0.075／−0.025"
+      ],
+      "mountScrew": "M4",
+      "actuator": "スプリング短押ボタン形",
+      "terminal": "はんだづけ端子",
+      "protection": "IP00",
+      "contactForm": "1c",
+      "dcRating": [
+        "DC8V 抵抗負荷 10A・誘導負荷 10A",
+        "DC14V 抵抗負荷 10A・誘導負荷 10A",
+        "DC30V 抵抗負荷 10A・誘導負荷 10A",
+        "DC125V 抵抗負荷 10A・誘導負荷 7.5A（常時閉路）／6A（常時開路）",
+        "DC250V 抵抗負荷 3A・誘導負荷 2A（常時閉路）／1.5A（常時開路）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/x_ds_j_4_15.pdf",
+        "srcNote": "オムロン カタログ CSM_X_DS_J_4_15（S1 p.1 の形式一覧に綴りがそのまま載っている）。docs/limit-switch-sources.md 1-1"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。取付穴は specs に持つ（holes {w,h} は2穴1列を表せないため。設計文書 4章）"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/x_ds_j_4_15.pdf",
+        "srcNote": "取付穴は S1 p.4（ピン押ボタン形の図。注記「省略している寸法は、ピン押ボタン形と同一です」）。資料の動作特性の表の列は -B（ねじ締め端子）の形式だけで、この形式の動作位置は書かれていないため、キーごと持たない。定格は S1 p.2「■定格」（表に形式の限定は無い）。注5「交流でも、上記と同じ電気定格で使用できます。」は交流の電圧の欄を持たないので、交流の定格はキーごと持たない。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）。定格は抵抗負荷と誘導負荷の列だけを持ち、ランプ負荷・電動機負荷の列は持たない（カタログの表を見る）。形X の誘導負荷は表のセルが常時閉路・常時開路に分かれている（DC125V 7.5／6、DC250V 2／1.5。ページ画像で列の見出しとの対応を確かめた）。"
+      }
+    }
+  },
+  {
+    "id": "LSW_OMRON_X_10GD_B",
+    "category": "limitswitch",
+    "maker": "オムロン",
+    "model": "X-10GD-B",
+    "series": "形X",
+    "modelStatus": "catalog-confirmed",
+    "note": "磁気吹消機構を内蔵した直流電流専用スイッチ（S1 p.1）。形Z一般用基本スイッチと形状・取りつけ方法が同一（S1 p.1）。",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 25.4,
+      "mountHoleDiameters": [
+        "φ4.36＋0.1／−0.05",
+        "φ4.2＋0.075／−0.025"
+      ],
+      "mountScrew": "M4",
+      "actuator": "スプリング短押ボタン形",
+      "terminal": "ねじ締め端子（内歯座金）",
+      "protection": "IP00",
+      "contactForm": "1c",
+      "dcRating": [
+        "DC8V 抵抗負荷 10A・誘導負荷 10A",
+        "DC14V 抵抗負荷 10A・誘導負荷 10A",
+        "DC30V 抵抗負荷 10A・誘導負荷 10A",
+        "DC125V 抵抗負荷 10A・誘導負荷 7.5A（常時閉路）／6A（常時開路）",
+        "DC250V 抵抗負荷 3A・誘導負荷 2A（常時閉路）／1.5A（常時開路）"
+      ],
+      "operatingPositionMM": "21.2±0.5"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/x_ds_j_4_15.pdf",
+        "srcNote": "オムロン カタログ CSM_X_DS_J_4_15（S1 p.1 の形式一覧に綴りがそのまま載っている）。docs/limit-switch-sources.md 1-1"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。取付穴は specs に持つ（holes {w,h} は2穴1列を表せないため。設計文書 4章）"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/x_ds_j_4_15.pdf",
+        "srcNote": "取付穴は S1 p.4（ピン押ボタン形の図。注記「省略している寸法は、ピン押ボタン形と同一です」）。動作位置 OP は S1 p.4 の動作特性の表（列は -B の形式名）。定格は S1 p.2「■定格」（表に形式の限定は無い）。注5「交流でも、上記と同じ電気定格で使用できます。」は交流の電圧の欄を持たないので、交流の定格はキーごと持たない。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）。定格は抵抗負荷と誘導負荷の列だけを持ち、ランプ負荷・電動機負荷の列は持たない（カタログの表を見る）。形X の誘導負荷は表のセルが常時閉路・常時開路に分かれている（DC125V 7.5／6、DC250V 2／1.5。ページ画像で列の見出しとの対応を確かめた）。"
+      }
+    }
+  },
+  {
+    "id": "LSW_OMRON_Z_15GD",
+    "category": "limitswitch",
+    "maker": "オムロン",
+    "model": "Z-15GD",
+    "series": "形Z",
+    "modelStatus": "catalog-confirmed",
+    "note": "一般用基本スイッチ（S2 p.1）。",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 25.4,
+      "mountHoleDiameters": [
+        "φ4.36＋0.1／−0.05",
+        "φ4.2＋0.075／−0.025"
+      ],
+      "mountScrew": "M4",
+      "actuator": "スプリング短押ボタン形",
+      "terminal": "はんだづけ端子",
+      "protection": "IP00",
+      "contactForm": "1c",
+      "dcRating": [
+        "DC8V 抵抗負荷 15A・誘導負荷 15A",
+        "DC14V 抵抗負荷 15A・誘導負荷 10A",
+        "DC30V 抵抗負荷 6A・誘導負荷 5A",
+        "DC125V 抵抗負荷 0.5A・誘導負荷 0.05A",
+        "DC250V 抵抗負荷 0.25A・誘導負荷 0.03A"
+      ],
+      "acRating": [
+        "AC125V 抵抗負荷 15A・誘導負荷 15A",
+        "AC250V 抵抗負荷 15A・誘導負荷 15A",
+        "AC500V 抵抗負荷 10A・誘導負荷 6A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
+        "srcNote": "オムロン カタログ CSM_Z_DS_J_4_21（S2 p.3 の形式一覧に綴りがそのまま載っている）。docs/limit-switch-sources.md 1-1"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。取付穴は specs に持つ（holes {w,h} は2穴1列を表せないため。設計文書 4章）"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
+        "srcNote": "取付穴は S2 p.10（スプリング短押ボタン形の図）。資料の動作特性の表の列は -B（ねじ締め端子）の形式だけで、この形式の動作位置は書かれていないため、キーごと持たない。定格は S2 p.6「●形Z-15（微小負荷用、フレキシブル・ロッド形を除く）」の接点間隔 G の行。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）。定格は抵抗負荷と誘導負荷の列だけを持ち、ランプ負荷・電動機負荷の列は持たない（カタログの表を見る）。"
+      }
+    }
+  },
+  {
+    "id": "LSW_OMRON_Z_15GD_B",
+    "category": "limitswitch",
+    "maker": "オムロン",
+    "model": "Z-15GD-B",
+    "series": "形Z",
+    "modelStatus": "catalog-confirmed",
+    "note": "一般用基本スイッチ（S2 p.1）。",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 25.4,
+      "mountHoleDiameters": [
+        "φ4.36＋0.1／−0.05",
+        "φ4.2＋0.075／−0.025"
+      ],
+      "mountScrew": "M4",
+      "actuator": "スプリング短押ボタン形",
+      "terminal": "ねじ締め端子（内歯座金）",
+      "protection": "IP00",
+      "contactForm": "1c",
+      "dcRating": [
+        "DC8V 抵抗負荷 15A・誘導負荷 15A",
+        "DC14V 抵抗負荷 15A・誘導負荷 10A",
+        "DC30V 抵抗負荷 6A・誘導負荷 5A",
+        "DC125V 抵抗負荷 0.5A・誘導負荷 0.05A",
+        "DC250V 抵抗負荷 0.25A・誘導負荷 0.03A"
+      ],
+      "acRating": [
+        "AC125V 抵抗負荷 15A・誘導負荷 15A",
+        "AC250V 抵抗負荷 15A・誘導負荷 15A",
+        "AC500V 抵抗負荷 10A・誘導負荷 6A"
+      ],
+      "operatingPositionMM": "21.5±0.5"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
+        "srcNote": "オムロン カタログ CSM_Z_DS_J_4_21（S2 p.3 の形式一覧に綴りがそのまま載っている）。docs/limit-switch-sources.md 1-1"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。取付穴は specs に持つ（holes {w,h} は2穴1列を表せないため。設計文書 4章）"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
+        "srcNote": "取付穴は S2 p.10（スプリング短押ボタン形の図）。動作位置 OP は S2 p.10 の動作特性の表（列は -B の形式名）。定格は S2 p.6「●形Z-15（微小負荷用、フレキシブル・ロッド形を除く）」の接点間隔 G の行。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）。定格は抵抗負荷と誘導負荷の列だけを持ち、ランプ負荷・電動機負荷の列は持たない（カタログの表を見る）。"
+      }
+    }
+  },
+  {
+    "id": "LSW_OMRON_Z_15HD",
+    "category": "limitswitch",
+    "maker": "オムロン",
+    "model": "Z-15HD",
+    "series": "形Z",
+    "modelStatus": "catalog-confirmed",
+    "note": "一般用基本スイッチ（S2 p.1）。",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 25.4,
+      "mountHoleDiameters": [
+        "φ4.36＋0.1／−0.05",
+        "φ4.2＋0.075／−0.025"
+      ],
+      "mountScrew": "M4",
+      "actuator": "スプリング短押ボタン形",
+      "terminal": "はんだづけ端子",
+      "protection": "IP00",
+      "contactForm": "1c",
+      "dcRating": [
+        "DC8V 抵抗負荷 15A・誘導負荷 15A",
+        "DC14V 抵抗負荷 15A・誘導負荷 10A",
+        "DC30V 抵抗負荷 2A・誘導負荷 1A",
+        "DC125V 抵抗負荷 0.4A・誘導負荷 0.03A",
+        "DC250V 抵抗負荷 0.2A・誘導負荷 0.02A"
+      ],
+      "acRating": [
+        "AC125V 抵抗負荷 15A・誘導負荷 15A",
+        "AC250V 抵抗負荷 15A・誘導負荷 15A",
+        "AC500V 抵抗負荷 10A・誘導負荷 6A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
+        "srcNote": "オムロン カタログ CSM_Z_DS_J_4_21（S2 p.3 の形式一覧に綴りがそのまま載っている）。docs/limit-switch-sources.md 1-1"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。取付穴は specs に持つ（holes {w,h} は2穴1列を表せないため。設計文書 4章）"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
+        "srcNote": "取付穴は S2 p.10（スプリング短押ボタン形の図）。資料の動作特性の表の列は -B（ねじ締め端子）の形式だけで、この形式の動作位置は書かれていないため、キーごと持たない。定格は S2 p.6「●形Z-15（微小負荷用、フレキシブル・ロッド形を除く）」の接点間隔 H の行。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）。定格は抵抗負荷と誘導負荷の列だけを持ち、ランプ負荷・電動機負荷の列は持たない（カタログの表を見る）。"
+      }
+    }
+  },
+  {
+    "id": "LSW_OMRON_Z_15HD_B",
+    "category": "limitswitch",
+    "maker": "オムロン",
+    "model": "Z-15HD-B",
+    "series": "形Z",
+    "modelStatus": "catalog-confirmed",
+    "note": "一般用基本スイッチ（S2 p.1）。",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 25.4,
+      "mountHoleDiameters": [
+        "φ4.36＋0.1／−0.05",
+        "φ4.2＋0.075／−0.025"
+      ],
+      "mountScrew": "M4",
+      "actuator": "スプリング短押ボタン形",
+      "terminal": "ねじ締め端子（内歯座金）",
+      "protection": "IP00",
+      "contactForm": "1c",
+      "dcRating": [
+        "DC8V 抵抗負荷 15A・誘導負荷 15A",
+        "DC14V 抵抗負荷 15A・誘導負荷 10A",
+        "DC30V 抵抗負荷 2A・誘導負荷 1A",
+        "DC125V 抵抗負荷 0.4A・誘導負荷 0.03A",
+        "DC250V 抵抗負荷 0.2A・誘導負荷 0.02A"
+      ],
+      "acRating": [
+        "AC125V 抵抗負荷 15A・誘導負荷 15A",
+        "AC250V 抵抗負荷 15A・誘導負荷 15A",
+        "AC500V 抵抗負荷 10A・誘導負荷 6A"
+      ],
+      "operatingPositionMM": "21.5±0.5"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
+        "srcNote": "オムロン カタログ CSM_Z_DS_J_4_21（S2 p.3 の形式一覧に綴りがそのまま載っている）。docs/limit-switch-sources.md 1-1"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。取付穴は specs に持つ（holes {w,h} は2穴1列を表せないため。設計文書 4章）"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
+        "srcNote": "取付穴は S2 p.10（スプリング短押ボタン形の図）。動作位置 OP は S2 p.10 の動作特性の表（列は -B の形式名）。定格は S2 p.6「●形Z-15（微小負荷用、フレキシブル・ロッド形を除く）」の接点間隔 H の行。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）。定格は抵抗負荷と誘導負荷の列だけを持ち、ランプ負荷・電動機負荷の列は持たない（カタログの表を見る）。"
+      }
+    }
+  },
+  {
+    "id": "LSW_OMRON_Z_15ED",
+    "category": "limitswitch",
+    "maker": "オムロン",
+    "model": "Z-15ED",
+    "series": "形Z",
+    "modelStatus": "catalog-confirmed",
+    "note": "一般用基本スイッチ（S2 p.1）。",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 25.4,
+      "mountHoleDiameters": [
+        "φ4.36＋0.1／−0.05",
+        "φ4.2＋0.075／−0.025"
+      ],
+      "mountScrew": "M4",
+      "actuator": "スプリング短押ボタン形",
+      "terminal": "はんだづけ端子",
+      "protection": "IP00",
+      "contactForm": "1c",
+      "dcRating": [
+        "DC8V 抵抗負荷 15A・誘導負荷 15A",
+        "DC14V 抵抗負荷 15A・誘導負荷 15A",
+        "DC30V 抵抗負荷 15A・誘導負荷 10A",
+        "DC125V 抵抗負荷 0.75A・誘導負荷 0.4A",
+        "DC250V 抵抗負荷 0.3A・誘導負荷 0.2A"
+      ],
+      "acRating": [
+        "AC125V 抵抗負荷 15A・誘導負荷 15A",
+        "AC250V 抵抗負荷 15A・誘導負荷 15A",
+        "AC500V 抵抗負荷 10A・誘導負荷 6A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
+        "srcNote": "オムロン カタログ CSM_Z_DS_J_4_21（S2 p.3 の形式一覧に綴りがそのまま載っている）。docs/limit-switch-sources.md 1-1"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。取付穴は specs に持つ（holes {w,h} は2穴1列を表せないため。設計文書 4章）"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
+        "srcNote": "取付穴は S2 p.10（スプリング短押ボタン形の図）。資料の動作特性の表の列は -B（ねじ締め端子）の形式だけで、この形式の動作位置は書かれていないため、キーごと持たない。定格は S2 p.6「●形Z-15（微小負荷用、フレキシブル・ロッド形を除く）」の接点間隔 E の行。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）。定格は抵抗負荷と誘導負荷の列だけを持ち、ランプ負荷・電動機負荷の列は持たない（カタログの表を見る）。"
+      }
+    }
+  },
+  {
+    "id": "LSW_OMRON_Z_15ED_B",
+    "category": "limitswitch",
+    "maker": "オムロン",
+    "model": "Z-15ED-B",
+    "series": "形Z",
+    "modelStatus": "catalog-confirmed",
+    "note": "一般用基本スイッチ（S2 p.1）。",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 25.4,
+      "mountHoleDiameters": [
+        "φ4.36＋0.1／−0.05",
+        "φ4.2＋0.075／−0.025"
+      ],
+      "mountScrew": "M4",
+      "actuator": "スプリング短押ボタン形",
+      "terminal": "ねじ締め端子（内歯座金）",
+      "protection": "IP00",
+      "contactForm": "1c",
+      "dcRating": [
+        "DC8V 抵抗負荷 15A・誘導負荷 15A",
+        "DC14V 抵抗負荷 15A・誘導負荷 15A",
+        "DC30V 抵抗負荷 15A・誘導負荷 10A",
+        "DC125V 抵抗負荷 0.75A・誘導負荷 0.4A",
+        "DC250V 抵抗負荷 0.3A・誘導負荷 0.2A"
+      ],
+      "acRating": [
+        "AC125V 抵抗負荷 15A・誘導負荷 15A",
+        "AC250V 抵抗負荷 15A・誘導負荷 15A",
+        "AC500V 抵抗負荷 10A・誘導負荷 6A"
+      ],
+      "operatingPositionMM": "21.5±0.5"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
+        "srcNote": "オムロン カタログ CSM_Z_DS_J_4_21（S2 p.3 の形式一覧に綴りがそのまま載っている）。docs/limit-switch-sources.md 1-1"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。取付穴は specs に持つ（holes {w,h} は2穴1列を表せないため。設計文書 4章）"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
+        "srcNote": "取付穴は S2 p.10（スプリング短押ボタン形の図）。動作位置 OP は S2 p.10 の動作特性の表（列は -B の形式名）。定格は S2 p.6「●形Z-15（微小負荷用、フレキシブル・ロッド形を除く）」の接点間隔 E の行。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）。定格は抵抗負荷と誘導負荷の列だけを持ち、ランプ負荷・電動機負荷の列は持たない（カタログの表を見る）。"
+      }
+    }
+  },
+  {
+    "id": "LSW_OMRON_Z_01HD",
+    "category": "limitswitch",
+    "maker": "オムロン",
+    "model": "Z-01HD",
+    "series": "形Z",
+    "modelStatus": "catalog-confirmed",
+    "note": "一般用基本スイッチ（S2 p.1）。",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 25.4,
+      "mountHoleDiameters": [
+        "φ4.36＋0.1／−0.05",
+        "φ4.2＋0.075／−0.025"
+      ],
+      "mountScrew": "M4",
+      "actuator": "スプリング短押ボタン形",
+      "terminal": "はんだづけ端子",
+      "protection": "IP00",
+      "contactForm": "1c",
+      "dcRating": [
+        "DC8V 抵抗負荷 0.1A",
+        "DC14V 抵抗負荷 0.1A",
+        "DC30V 抵抗負荷 0.1A"
+      ],
+      "acRating": [
+        "AC125V 抵抗負荷 0.1A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
+        "srcNote": "オムロン カタログ CSM_Z_DS_J_4_21（S2 p.3 の形式一覧に綴りがそのまま載っている）。docs/limit-switch-sources.md 1-1"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。取付穴は specs に持つ（holes {w,h} は2穴1列を表せないため。設計文書 4章）"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
+        "srcNote": "取付穴は S2 p.10（スプリング短押ボタン形の図）。資料の動作特性の表の列は -B（ねじ締め端子）の形式だけで、この形式の動作位置は書かれていないため、キーごと持たない。定格は S2 p.6「●形Z-01H」（抵抗負荷だけ。DC125V・DC250V・AC250V の欄は無い）。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）。定格は抵抗負荷と誘導負荷の列だけを持ち、ランプ負荷・電動機負荷の列は持たない（カタログの表を見る）。"
+      }
+    }
+  },
+  {
+    "id": "LSW_OMRON_Z_01HD_B",
+    "category": "limitswitch",
+    "maker": "オムロン",
+    "model": "Z-01HD-B",
+    "series": "形Z",
+    "modelStatus": "catalog-confirmed",
+    "note": "一般用基本スイッチ（S2 p.1）。",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 25.4,
+      "mountHoleDiameters": [
+        "φ4.36＋0.1／−0.05",
+        "φ4.2＋0.075／−0.025"
+      ],
+      "mountScrew": "M4",
+      "actuator": "スプリング短押ボタン形",
+      "terminal": "ねじ締め端子（内歯座金）",
+      "protection": "IP00",
+      "contactForm": "1c",
+      "dcRating": [
+        "DC8V 抵抗負荷 0.1A",
+        "DC14V 抵抗負荷 0.1A",
+        "DC30V 抵抗負荷 0.1A"
+      ],
+      "acRating": [
+        "AC125V 抵抗負荷 0.1A"
+      ],
+      "operatingPositionMM": "21.5±0.5"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
+        "srcNote": "オムロン カタログ CSM_Z_DS_J_4_21（S2 p.3 の形式一覧に綴りがそのまま載っている）。docs/limit-switch-sources.md 1-1"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。取付穴は specs に持つ（holes {w,h} は2穴1列を表せないため。設計文書 4章）"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
+        "srcNote": "取付穴は S2 p.10（スプリング短押ボタン形の図）。動作位置 OP は S2 p.10 の動作特性の表（列は -B の形式名）。定格は S2 p.6「●形Z-01H」（抵抗負荷だけ。DC125V・DC250V・AC250V の欄は無い）。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）。定格は抵抗負荷と誘導負荷の列だけを持ち、ランプ負荷・電動機負荷の列は持たない（カタログの表を見る）。"
+      }
+    }
+  },
+  {
+    "id": "LSW_OMRON_Z_15GD55",
+    "category": "limitswitch",
+    "maker": "オムロン",
+    "model": "Z-15GD55",
+    "series": "形Z",
+    "modelStatus": "catalog-confirmed",
+    "note": "一般用基本スイッチ（S2 p.1）。防滴形（端子部を含まない）。",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 25.4,
+      "mountHoleDiameters": [
+        "φ4.36＋0.1／−0.05",
+        "φ4.2＋0.075／−0.025"
+      ],
+      "mountScrew": "M4",
+      "actuator": "スプリング短押ボタン形",
+      "terminal": "はんだづけ端子",
+      "protection": "IP62相当（端子部を含まない）",
+      "contactForm": "1c",
+      "dcRating": [
+        "DC8V 抵抗負荷 15A・誘導負荷 15A",
+        "DC14V 抵抗負荷 15A・誘導負荷 10A",
+        "DC30V 抵抗負荷 6A・誘導負荷 5A",
+        "DC125V 抵抗負荷 0.5A・誘導負荷 0.05A",
+        "DC250V 抵抗負荷 0.25A・誘導負荷 0.03A"
+      ],
+      "acRating": [
+        "AC125V 抵抗負荷 15A・誘導負荷 15A",
+        "AC250V 抵抗負荷 15A・誘導負荷 15A",
+        "AC500V 抵抗負荷 10A・誘導負荷 6A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
+        "srcNote": "オムロン カタログ CSM_Z_DS_J_4_21（S2 p.5 の形式一覧に綴りがそのまま載っている）。docs/limit-switch-sources.md 1-1"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。取付穴は specs に持つ（holes {w,h} は2穴1列を表せないため。設計文書 4章）"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
+        "srcNote": "取付穴は S2 p.14（防滴形のスプリング短押ボタン形の図）。資料の動作特性の表の列は -B（ねじ締め端子）の形式だけで、この形式の動作位置は書かれていないため、キーごと持たない。定格は S2 p.6「●形Z-15（微小負荷用、フレキシブル・ロッド形を除く）」の接点間隔 G の行。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）。定格は抵抗負荷と誘導負荷の列だけを持ち、ランプ負荷・電動機負荷の列は持たない（カタログの表を見る）。"
+      }
+    }
+  },
+  {
+    "id": "LSW_OMRON_Z_15GD55_B",
+    "category": "limitswitch",
+    "maker": "オムロン",
+    "model": "Z-15GD55-B",
+    "series": "形Z",
+    "modelStatus": "catalog-confirmed",
+    "note": "一般用基本スイッチ（S2 p.1）。防滴形（端子部を含まない）。",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 25.4,
+      "mountHoleDiameters": [
+        "φ4.36＋0.1／−0.05",
+        "φ4.2＋0.075／−0.025"
+      ],
+      "mountScrew": "M4",
+      "actuator": "スプリング短押ボタン形",
+      "terminal": "ねじ締め端子（内歯座金）",
+      "protection": "IP62相当（端子部を含まない）",
+      "contactForm": "1c",
+      "dcRating": [
+        "DC8V 抵抗負荷 15A・誘導負荷 15A",
+        "DC14V 抵抗負荷 15A・誘導負荷 10A",
+        "DC30V 抵抗負荷 6A・誘導負荷 5A",
+        "DC125V 抵抗負荷 0.5A・誘導負荷 0.05A",
+        "DC250V 抵抗負荷 0.25A・誘導負荷 0.03A"
+      ],
+      "acRating": [
+        "AC125V 抵抗負荷 15A・誘導負荷 15A",
+        "AC250V 抵抗負荷 15A・誘導負荷 15A",
+        "AC500V 抵抗負荷 10A・誘導負荷 6A"
+      ],
+      "operatingPositionMM": "21.5±0.5"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
+        "srcNote": "オムロン カタログ CSM_Z_DS_J_4_21（S2 p.5 の形式一覧に綴りがそのまま載っている）。docs/limit-switch-sources.md 1-1"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。取付穴は specs に持つ（holes {w,h} は2穴1列を表せないため。設計文書 4章）"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
+        "srcNote": "取付穴は S2 p.14（防滴形のスプリング短押ボタン形の図）。動作位置 OP は S2 p.14 の動作特性の表（列は -B の形式名）。定格は S2 p.6「●形Z-15（微小負荷用、フレキシブル・ロッド形を除く）」の接点間隔 G の行。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）。定格は抵抗負荷と誘導負荷の列だけを持ち、ランプ負荷・電動機負荷の列は持たない（カタログの表を見る）。"
+      }
+    }
+  },
+  {
+    "id": "LSW_OMRON_Z_01HD55",
+    "category": "limitswitch",
+    "maker": "オムロン",
+    "model": "Z-01HD55",
+    "series": "形Z",
+    "modelStatus": "catalog-confirmed",
+    "note": "一般用基本スイッチ（S2 p.1）。防滴形（端子部を含まない）。",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 25.4,
+      "mountHoleDiameters": [
+        "φ4.36＋0.1／−0.05",
+        "φ4.2＋0.075／−0.025"
+      ],
+      "mountScrew": "M4",
+      "actuator": "スプリング短押ボタン形",
+      "terminal": "はんだづけ端子",
+      "protection": "IP62相当（端子部を含まない）",
+      "contactForm": "1c",
+      "dcRating": [
+        "DC8V 抵抗負荷 0.1A",
+        "DC14V 抵抗負荷 0.1A",
+        "DC30V 抵抗負荷 0.1A"
+      ],
+      "acRating": [
+        "AC125V 抵抗負荷 0.1A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
+        "srcNote": "オムロン カタログ CSM_Z_DS_J_4_21（S2 p.5 の形式一覧に綴りがそのまま載っている）。docs/limit-switch-sources.md 1-1"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。取付穴は specs に持つ（holes {w,h} は2穴1列を表せないため。設計文書 4章）"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
+        "srcNote": "取付穴は S2 p.14（防滴形のスプリング短押ボタン形の図）。資料の動作特性の表の列は -B（ねじ締め端子）の形式だけで、この形式の動作位置は書かれていないため、キーごと持たない。定格は S2 p.6「●形Z-01H」（抵抗負荷だけ。DC125V・DC250V・AC250V の欄は無い）。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）。定格は抵抗負荷と誘導負荷の列だけを持ち、ランプ負荷・電動機負荷の列は持たない（カタログの表を見る）。"
+      }
+    }
+  },
+  {
+    "id": "LSW_OMRON_Z_01HD55_B",
+    "category": "limitswitch",
+    "maker": "オムロン",
+    "model": "Z-01HD55-B",
+    "series": "形Z",
+    "modelStatus": "catalog-confirmed",
+    "note": "一般用基本スイッチ（S2 p.1）。防滴形（端子部を含まない）。",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 25.4,
+      "mountHoleDiameters": [
+        "φ4.36＋0.1／−0.05",
+        "φ4.2＋0.075／−0.025"
+      ],
+      "mountScrew": "M4",
+      "actuator": "スプリング短押ボタン形",
+      "terminal": "ねじ締め端子（内歯座金）",
+      "protection": "IP62相当（端子部を含まない）",
+      "contactForm": "1c",
+      "dcRating": [
+        "DC8V 抵抗負荷 0.1A",
+        "DC14V 抵抗負荷 0.1A",
+        "DC30V 抵抗負荷 0.1A"
+      ],
+      "acRating": [
+        "AC125V 抵抗負荷 0.1A"
+      ],
+      "operatingPositionMM": "21.5±0.5"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
+        "srcNote": "オムロン カタログ CSM_Z_DS_J_4_21（S2 p.5 の形式一覧に綴りがそのまま載っている）。docs/limit-switch-sources.md 1-1"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。取付穴は specs に持つ（holes {w,h} は2穴1列を表せないため。設計文書 4章）"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
+        "srcNote": "取付穴は S2 p.14（防滴形のスプリング短押ボタン形の図）。動作位置 OP は S2 p.14 の動作特性の表（列は -B の形式名）。定格は S2 p.6「●形Z-01H」（抵抗負荷だけ。DC125V・DC250V・AC250V の欄は無い）。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）。定格は抵抗負荷と誘導負荷の列だけを持ち、ランプ負荷・電動機負荷の列は持たない（カタログの表を見る）。"
+      }
+    }
+  },
+  {
+    "id": "LSW_OMRON_Z_10FDY_B",
+    "category": "limitswitch",
+    "maker": "オムロン",
+    "model": "Z-10FDY-B",
+    "series": "形Z",
+    "modelStatus": "catalog-confirmed",
+    "note": "一般用基本スイッチ（S2 p.1）。分割接触形。定格は直列接続・並列接続で違う。",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 25.4,
+      "mountHoleDiameters": [
+        "φ4.36＋0.1／−0.05",
+        "φ4.2＋0.075／−0.025"
+      ],
+      "mountScrew": "M4",
+      "actuator": "スプリング短押ボタン形",
+      "terminal": "ねじ締め端子（内歯座金）",
+      "protection": "IP00",
+      "contactForm": "分割接触形",
+      "dcRating": [
+        "直列接続 DC30V 抵抗負荷 10A・誘導負荷 6A",
+        "直列接続 DC125V 抵抗負荷 1A・誘導負荷 0.1A",
+        "直列接続 DC250V 抵抗負荷 0.6A・誘導負荷 0.05A",
+        "並列接続 DC30V 抵抗負荷 6A・誘導負荷 4A",
+        "並列接続 DC125V 抵抗負荷 0.6A・誘導負荷 0.1A",
+        "並列接続 DC250V 抵抗負荷 0.3A・誘導負荷 0.05A"
+      ],
+      "acRating": [
+        "直列接続 AC125V 抵抗負荷 10A・誘導負荷 6A",
+        "直列接続 AC250V 抵抗負荷 10A・誘導負荷 6A",
+        "並列接続 AC125V 抵抗負荷 6A・誘導負荷 4A",
+        "並列接続 AC250V 抵抗負荷 6A・誘導負荷 4A"
+      ],
+      "operatingPositionMM": "21.5±0.5"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
+        "srcNote": "オムロン カタログ CSM_Z_DS_J_4_21（S2 p.4 の形式一覧に綴りがそのまま載っている）。docs/limit-switch-sources.md 1-1"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。取付穴は specs に持つ（holes {w,h} は2穴1列を表せないため。設計文書 4章）"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fa.omron.co.jp/data_pdf/cat/z_ds_j_4_21.pdf",
+        "srcNote": "取付穴は S2 p.10（スプリング短押ボタン形の図）。動作位置 OP は S2 p.10 の動作特性の表（列は -B の形式名）。定格は S2 p.6「●形Z-10F」。直列接続と並列接続の2通りを並べて持つ（どちらで使うかは配線で決まる）。端子・保護構造は S1 p.1〜2／S2 p.2・p.7。docs/limit-switch-sources.md 1-2〜1-5（依頼者が添付した PDF をページ画像にして図・表を目で確かめた）。定格は抵抗負荷と誘導負荷の列だけを持ち、ランプ負荷・電動機負荷の列は持たない（カタログの表を見る）。"
+      }
+    }
+  },
+  {
+    "id": "LSW_HONEYWELL_311SM1_T",
+    "category": "limitswitch",
+    "maker": "Honeywell",
+    "model": "311SM1-T",
+    "series": "SM",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 9.5,
+      "mountHoleDiameters": [
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
+      ],
+      "actuator": "7,24 mm straight lever",
+      "operatingPositionMM": "8.64±1.5",
+      "terminal": "T（資料の端子の図の記号）",
+      "protection": "not weather sealed",
+      "contactForm": "SPDT",
+      "dcRating": [
+        "28VDC 抵抗負荷 5A・誘導負荷 3A（sea level）"
+      ],
+      "acRating": [
+        "250VAC 5A（UL rating）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "Honeywell SM Series データシート 004959 Issue 3 p.4 Table 4 に綴りがそのまま載っている。docs/limit-switch-sources.md 2-3"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。取付穴は specs に持つ（設計文書 4章）"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 J は p.4 Table 4、定格の中身は p.2 Table 2（記号 J）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
+      }
+    }
+  },
+  {
+    "id": "LSW_HONEYWELL_311SM23_T",
+    "category": "limitswitch",
+    "maker": "Honeywell",
+    "model": "311SM23-T",
+    "series": "SM",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 9.5,
+      "mountHoleDiameters": [
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
+      ],
+      "actuator": "7,24 mm straight lever",
+      "operatingPositionMM": "8.64±1.5",
+      "terminal": "T（資料の端子の図の記号）",
+      "protection": "not weather sealed",
+      "contactForm": "SPDT",
+      "dcRating": [
+        "30VDC 抵抗負荷 1A・誘導負荷 0.5A"
+      ],
+      "acRating": [
+        "125VAC 1A（UL rating）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "Honeywell SM Series データシート 004959 Issue 3 p.4 Table 4 に綴りがそのまま載っている。docs/limit-switch-sources.md 2-3"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。取付穴は specs に持つ（設計文書 4章）"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 N は p.4 Table 4、定格の中身は p.2 Table 2（記号 N）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
+      }
+    },
+    "note": "資料の「Recommended For」欄では gold contacts（金接点（gold contacts））。アクチュエータの欄にはレバーの長さと形だけを書いたので、この違いは確認項目に出ない。操作力（O.F.）などの値は一次資料メモ 2-3 の表を見る。"
+  },
+  {
+    "id": "LSW_HONEYWELL_311SM701_T",
+    "category": "limitswitch",
+    "maker": "Honeywell",
+    "model": "311SM701-T",
+    "series": "SM",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 9.5,
+      "mountHoleDiameters": [
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
+      ],
+      "actuator": "7,24 mm straight lever",
+      "operatingPositionMM": "8.64±1.5",
+      "terminal": "T（資料の端子の図の記号）",
+      "protection": "not weather sealed",
+      "contactForm": "SPDT",
+      "acRating": [
+        "250VAC 4A（UL rating）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "Honeywell SM Series データシート 004959 Issue 3 p.4 Table 4 に綴りがそのまま載っている。docs/limit-switch-sources.md 2-3"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。取付穴は specs に持つ（設計文書 4章）"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 S は p.4 Table 4、定格の中身は p.2 Table 2（記号 S）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
+      }
+    },
+    "note": "資料の「Recommended For」欄では lower force（操作力が小さい形式（lower force））。アクチュエータの欄にはレバーの長さと形だけを書いたので、この違いは確認項目に出ない。操作力（O.F.）などの値は一次資料メモ 2-3 の表を見る。"
+  },
+  {
+    "id": "LSW_HONEYWELL_311SM2_T",
+    "category": "limitswitch",
+    "maker": "Honeywell",
+    "model": "311SM2-T",
+    "series": "SM",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 9.5,
+      "mountHoleDiameters": [
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
+      ],
+      "actuator": "14,35 mm straight lever",
+      "operatingPositionMM": "8.51±2",
+      "terminal": "T（資料の端子の図の記号）",
+      "protection": "not weather sealed",
+      "contactForm": "SPDT",
+      "dcRating": [
+        "28VDC 抵抗負荷 5A・誘導負荷 3A（sea level）"
+      ],
+      "acRating": [
+        "250VAC 5A（UL rating）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "Honeywell SM Series データシート 004959 Issue 3 p.4 Table 4 に綴りがそのまま載っている。docs/limit-switch-sources.md 2-3"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。取付穴は specs に持つ（設計文書 4章）"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 J は p.4 Table 4、定格の中身は p.2 Table 2（記号 J）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
+      }
+    }
+  },
+  {
+    "id": "LSW_HONEYWELL_311SM43_T",
+    "category": "limitswitch",
+    "maker": "Honeywell",
+    "model": "311SM43-T",
+    "series": "SM",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 9.5,
+      "mountHoleDiameters": [
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
+      ],
+      "actuator": "14,35 mm straight lever",
+      "operatingPositionMM": "8.51±2",
+      "terminal": "T（資料の端子の図の記号）",
+      "protection": "not weather sealed",
+      "contactForm": "SPDT",
+      "dcRating": [
+        "30VDC 抵抗負荷 1A・誘導負荷 0.5A"
+      ],
+      "acRating": [
+        "125VAC 1A（UL rating）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "Honeywell SM Series データシート 004959 Issue 3 p.4 Table 4 に綴りがそのまま載っている。docs/limit-switch-sources.md 2-3"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。取付穴は specs に持つ（設計文書 4章）"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 N は p.4 Table 4、定格の中身は p.2 Table 2（記号 N）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
+      }
+    },
+    "note": "資料の「Recommended For」欄では gold contacts（金接点（gold contacts））。アクチュエータの欄にはレバーの長さと形だけを書いたので、この違いは確認項目に出ない。操作力（O.F.）などの値は一次資料メモ 2-3 の表を見る。"
+  },
+  {
+    "id": "LSW_HONEYWELL_311SM702_T",
+    "category": "limitswitch",
+    "maker": "Honeywell",
+    "model": "311SM702-T",
+    "series": "SM",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 9.5,
+      "mountHoleDiameters": [
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
+      ],
+      "actuator": "14,35 mm straight lever",
+      "operatingPositionMM": "8.51±2",
+      "terminal": "T（資料の端子の図の記号）",
+      "protection": "not weather sealed",
+      "contactForm": "SPDT",
+      "acRating": [
+        "250VAC 4A（UL rating）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "Honeywell SM Series データシート 004959 Issue 3 p.4 Table 4 に綴りがそのまま載っている。docs/limit-switch-sources.md 2-3"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。取付穴は specs に持つ（設計文書 4章）"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 S は p.4 Table 4、定格の中身は p.2 Table 2（記号 S）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
+      }
+    },
+    "note": "資料の「Recommended For」欄では lower force（操作力が小さい形式（lower force））。アクチュエータの欄にはレバーの長さと形だけを書いたので、この違いは確認項目に出ない。操作力（O.F.）などの値は一次資料メモ 2-3 の表を見る。"
+  },
+  {
+    "id": "LSW_HONEYWELL_311SM3_T",
+    "category": "limitswitch",
+    "maker": "Honeywell",
+    "model": "311SM3-T",
+    "series": "SM",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 9.5,
+      "mountHoleDiameters": [
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
+      ],
+      "actuator": "44,8 mm straight lever",
+      "operatingPositionMM": "7.11±4.3",
+      "terminal": "T（資料の端子の図の記号）",
+      "protection": "not weather sealed",
+      "contactForm": "SPDT",
+      "dcRating": [
+        "28VDC 抵抗負荷 5A・誘導負荷 3A（sea level）"
+      ],
+      "acRating": [
+        "250VAC 5A（UL rating）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "Honeywell SM Series データシート 004959 Issue 3 p.4 Table 4 に綴りがそのまま載っている。docs/limit-switch-sources.md 2-3"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。取付穴は specs に持つ（設計文書 4章）"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 J は p.4 Table 4、定格の中身は p.2 Table 2（記号 J）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
+      }
+    }
+  },
+  {
+    "id": "LSW_HONEYWELL_311SM17_H58",
+    "category": "limitswitch",
+    "maker": "Honeywell",
+    "model": "311SM17-H58",
+    "series": "SM",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 9.5,
+      "mountHoleDiameters": [
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
+      ],
+      "actuator": "44,8 mm straight lever",
+      "operatingPositionMM": "7.11±4.3",
+      "terminal": "H58（資料の端子の図の記号）",
+      "protection": "not weather sealed",
+      "contactForm": "SPDT",
+      "dcRating": [
+        "30VDC 抵抗負荷 1A・誘導負荷 0.5A"
+      ],
+      "acRating": [
+        "125VAC 1A（UL rating）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "Honeywell SM Series データシート 004959 Issue 3 p.4 Table 4 に綴りがそのまま載っている。docs/limit-switch-sources.md 2-3"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。取付穴は specs に持つ（設計文書 4章）"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 N は p.4 Table 4、定格の中身は p.2 Table 2（記号 N）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
+      }
+    },
+    "note": "資料の「Recommended For」欄では gold contacts（金接点（gold contacts））。アクチュエータの欄にはレバーの長さと形だけを書いたので、この違いは確認項目に出ない。操作力（O.F.）などの値は一次資料メモ 2-3 の表を見る。"
+  },
+  {
+    "id": "LSW_HONEYWELL_311SM703_T",
+    "category": "limitswitch",
+    "maker": "Honeywell",
+    "model": "311SM703-T",
+    "series": "SM",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 9.5,
+      "mountHoleDiameters": [
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
+      ],
+      "actuator": "44,8 mm straight lever",
+      "operatingPositionMM": "7.11±4.3",
+      "terminal": "T（資料の端子の図の記号）",
+      "protection": "not weather sealed",
+      "contactForm": "SPDT",
+      "acRating": [
+        "250VAC 4A（UL rating）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "Honeywell SM Series データシート 004959 Issue 3 p.4 Table 4 に綴りがそのまま載っている。docs/limit-switch-sources.md 2-3"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。取付穴は specs に持つ（設計文書 4章）"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 S は p.4 Table 4、定格の中身は p.2 Table 2（記号 S）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
+      }
+    },
+    "note": "資料の「Recommended For」欄では lower force（操作力が小さい形式（lower force））。アクチュエータの欄にはレバーの長さと形だけを書いたので、この違いは確認項目に出ない。操作力（O.F.）などの値は一次資料メモ 2-3 の表を見る。"
+  },
+  {
+    "id": "LSW_HONEYWELL_311SM4_T",
+    "category": "limitswitch",
+    "maker": "Honeywell",
+    "model": "311SM4-T",
+    "series": "SM",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 9.5,
+      "mountHoleDiameters": [
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
+      ],
+      "actuator": "6,38 mm simulated roller lever",
+      "operatingPositionMM": "11.7±1.5",
+      "terminal": "T（資料の端子の図の記号）",
+      "protection": "not weather sealed",
+      "contactForm": "SPDT",
+      "dcRating": [
+        "28VDC 抵抗負荷 5A・誘導負荷 3A（sea level）"
+      ],
+      "acRating": [
+        "250VAC 5A（UL rating）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "Honeywell SM Series データシート 004959 Issue 3 p.4 Table 4 に綴りがそのまま載っている。docs/limit-switch-sources.md 2-3"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。取付穴は specs に持つ（設計文書 4章）"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 J は p.4 Table 4、定格の中身は p.2 Table 2（記号 J）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
+      }
+    }
+  },
+  {
+    "id": "LSW_HONEYWELL_311SM25_T",
+    "category": "limitswitch",
+    "maker": "Honeywell",
+    "model": "311SM25-T",
+    "series": "SM",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 9.5,
+      "mountHoleDiameters": [
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
+      ],
+      "actuator": "6,38 mm simulated roller lever",
+      "operatingPositionMM": "11.7±1.5",
+      "terminal": "T（資料の端子の図の記号）",
+      "protection": "not weather sealed",
+      "contactForm": "SPDT",
+      "dcRating": [
+        "30VDC 抵抗負荷 1A・誘導負荷 0.5A"
+      ],
+      "acRating": [
+        "125VAC 1A（UL rating）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "Honeywell SM Series データシート 004959 Issue 3 p.4 Table 4 に綴りがそのまま載っている。docs/limit-switch-sources.md 2-3"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。取付穴は specs に持つ（設計文書 4章）"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 N は p.4 Table 4、定格の中身は p.2 Table 2（記号 N）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
+      }
+    },
+    "note": "資料の「Recommended For」欄では gold contacts（金接点（gold contacts））。アクチュエータの欄にはレバーの長さと形だけを書いたので、この違いは確認項目に出ない。操作力（O.F.）などの値は一次資料メモ 2-3 の表を見る。"
+  },
+  {
+    "id": "LSW_HONEYWELL_311SM704_T",
+    "category": "limitswitch",
+    "maker": "Honeywell",
+    "model": "311SM704-T",
+    "series": "SM",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 9.5,
+      "mountHoleDiameters": [
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
+      ],
+      "actuator": "6,38 mm simulated roller lever",
+      "operatingPositionMM": "11.7±1.5",
+      "terminal": "T（資料の端子の図の記号）",
+      "protection": "not weather sealed",
+      "contactForm": "SPDT",
+      "acRating": [
+        "250VAC 4A（UL rating）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "Honeywell SM Series データシート 004959 Issue 3 p.4 Table 4 に綴りがそのまま載っている。docs/limit-switch-sources.md 2-3"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。取付穴は specs に持つ（設計文書 4章）"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 S は p.4 Table 4、定格の中身は p.2 Table 2（記号 S）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
+      }
+    },
+    "note": "資料の「Recommended For」欄では lower force（操作力が小さい形式（lower force））。アクチュエータの欄にはレバーの長さと形だけを書いたので、この違いは確認項目に出ない。操作力（O.F.）などの値は一次資料メモ 2-3 の表を見る。"
+  },
+  {
+    "id": "LSW_HONEYWELL_311SM5_T",
+    "category": "limitswitch",
+    "maker": "Honeywell",
+    "model": "311SM5-T",
+    "series": "SM",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 9.5,
+      "mountHoleDiameters": [
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
+      ],
+      "actuator": "13,6 mm simulated roller lever",
+      "operatingPositionMM": "11.56±2",
+      "terminal": "T（資料の端子の図の記号）",
+      "protection": "not weather sealed",
+      "contactForm": "SPDT",
+      "dcRating": [
+        "28VDC 抵抗負荷 5A・誘導負荷 3A（sea level）"
+      ],
+      "acRating": [
+        "250VAC 5A（UL rating）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "Honeywell SM Series データシート 004959 Issue 3 p.4 Table 4 に綴りがそのまま載っている。docs/limit-switch-sources.md 2-3"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。取付穴は specs に持つ（設計文書 4章）"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 J は p.4 Table 4、定格の中身は p.2 Table 2（記号 J）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
+      }
+    }
+  },
+  {
+    "id": "LSW_HONEYWELL_311SM705_T",
+    "category": "limitswitch",
+    "maker": "Honeywell",
+    "model": "311SM705-T",
+    "series": "SM",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 9.5,
+      "mountHoleDiameters": [
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
+      ],
+      "actuator": "13,6 mm simulated roller lever",
+      "operatingPositionMM": "11.56±2",
+      "terminal": "T（資料の端子の図の記号）",
+      "protection": "not weather sealed",
+      "contactForm": "SPDT",
+      "acRating": [
+        "250VAC 4A（UL rating）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "Honeywell SM Series データシート 004959 Issue 3 p.4 Table 4 に綴りがそのまま載っている。docs/limit-switch-sources.md 2-3"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。取付穴は specs に持つ（設計文書 4章）"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 S は p.4 Table 4、定格の中身は p.2 Table 2（記号 S）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
+      }
+    },
+    "note": "資料の「Recommended For」欄では lower force（操作力が小さい形式（lower force））。アクチュエータの欄にはレバーの長さと形だけを書いたので、この違いは確認項目に出ない。操作力（O.F.）などの値は一次資料メモ 2-3 の表を見る。"
+  },
+  {
+    "id": "LSW_HONEYWELL_311SM6_T",
+    "category": "limitswitch",
+    "maker": "Honeywell",
+    "model": "311SM6-T",
+    "series": "SM",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 9.5,
+      "mountHoleDiameters": [
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
+      ],
+      "actuator": "6,38 mm roller lever",
+      "operatingPositionMM": "14.2±1.5",
+      "terminal": "T（資料の端子の図の記号）",
+      "protection": "not weather sealed",
+      "contactForm": "SPDT",
+      "dcRating": [
+        "28VDC 抵抗負荷 5A・誘導負荷 3A（sea level）"
+      ],
+      "acRating": [
+        "250VAC 5A（UL rating）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "Honeywell SM Series データシート 004959 Issue 3 p.4 Table 4 に綴りがそのまま載っている。docs/limit-switch-sources.md 2-3"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。取付穴は specs に持つ（設計文書 4章）"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 J は p.4 Table 4、定格の中身は p.2 Table 2（記号 J）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
+      }
+    }
+  },
+  {
+    "id": "LSW_HONEYWELL_311SM68_T",
+    "category": "limitswitch",
+    "maker": "Honeywell",
+    "model": "311SM68-T",
+    "series": "SM",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 9.5,
+      "mountHoleDiameters": [
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
+      ],
+      "actuator": "6,38 mm roller lever",
+      "operatingPositionMM": "14.2±1.5",
+      "terminal": "T（資料の端子の図の記号）",
+      "protection": "not weather sealed",
+      "contactForm": "SPDT",
+      "dcRating": [
+        "30VDC 抵抗負荷 1A・誘導負荷 0.5A"
+      ],
+      "acRating": [
+        "125VAC 1A（UL rating）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "Honeywell SM Series データシート 004959 Issue 3 p.4 Table 4 に綴りがそのまま載っている。docs/limit-switch-sources.md 2-3"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。取付穴は specs に持つ（設計文書 4章）"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 N は p.4 Table 4、定格の中身は p.2 Table 2（記号 N）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
+      }
+    },
+    "note": "資料の「Recommended For」欄では gold contacts（金接点（gold contacts））。アクチュエータの欄にはレバーの長さと形だけを書いたので、この違いは確認項目に出ない。操作力（O.F.）などの値は一次資料メモ 2-3 の表を見る。"
+  },
+  {
+    "id": "LSW_HONEYWELL_311SM706_T",
+    "category": "limitswitch",
+    "maker": "Honeywell",
+    "model": "311SM706-T",
+    "series": "SM",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 9.5,
+      "mountHoleDiameters": [
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
+      ],
+      "actuator": "6,38 mm roller lever",
+      "operatingPositionMM": "14.2±1.5",
+      "terminal": "T（資料の端子の図の記号）",
+      "protection": "not weather sealed",
+      "contactForm": "SPDT",
+      "acRating": [
+        "250VAC 4A（UL rating）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "Honeywell SM Series データシート 004959 Issue 3 p.4 Table 4 に綴りがそのまま載っている。docs/limit-switch-sources.md 2-3"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。取付穴は specs に持つ（設計文書 4章）"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 S は p.4 Table 4、定格の中身は p.2 Table 2（記号 S）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
+      }
+    },
+    "note": "資料の「Recommended For」欄では lower force（操作力が小さい形式（lower force））。アクチュエータの欄にはレバーの長さと形だけを書いたので、この違いは確認項目に出ない。操作力（O.F.）などの値は一次資料メモ 2-3 の表を見る。"
+  },
+  {
+    "id": "LSW_HONEYWELL_311SM7_T",
+    "category": "limitswitch",
+    "maker": "Honeywell",
+    "model": "311SM7-T",
+    "series": "SM",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 9.5,
+      "mountHoleDiameters": [
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
+      ],
+      "actuator": "13,6 mm roller lever",
+      "operatingPositionMM": "14.1±2",
+      "terminal": "T（資料の端子の図の記号）",
+      "protection": "not weather sealed",
+      "contactForm": "SPDT",
+      "dcRating": [
+        "28VDC 抵抗負荷 5A・誘導負荷 3A（sea level）"
+      ],
+      "acRating": [
+        "250VAC 5A（UL rating）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "Honeywell SM Series データシート 004959 Issue 3 p.4 Table 4 に綴りがそのまま載っている。docs/limit-switch-sources.md 2-3"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。取付穴は specs に持つ（設計文書 4章）"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/switches/basic-switches/subminiature-basic-switches/sm-series/documents/sps-siot-sm-basic-datasheet-004959-4-en-ciid-144475.pdf",
+        "srcNote": "取付穴は p.6 Table 6 の図（2穴・ピッチ 9,5 mm）と注記。アクチュエータ・動作位置・定格記号 J は p.4 Table 4、定格の中身は p.2 Table 2（記号 J）。端子は型式の末尾と p.6 の端子の図の記号。保護構造は p.2 Table 1 の Sealing。アクチュエータは「Recommended For」欄からレバーの長さと形だけを取り、インチ表記と接点・操作力の説明を除いた。動作位置は小数点のカンマを点に直した。docs/limit-switch-sources.md 2-2〜2-4。定格は記号 J の「(50,000 feet)」の行（高度条件）を持たず、「(sea level)」の行だけを持つ。端子の記号は、型式の末尾と p.6 の端子の図に並ぶ記号が同じ綴りであることからの読み取りで、資料に言葉の説明は無い。穴の径は p.6 の注記の一節をそのまま持つ（D90）。"
+      }
+    }
+  },
+  {
+    "id": "LSW_HONEYWELL_311SM6_T2",
+    "category": "limitswitch",
+    "maker": "Honeywell",
+    "model": "311SM6-T2",
+    "series": "SM",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "Honeywell の生産終了の告知（2020-12-21）に載っている型式。後継の指定は無い。取付穴は資料に無く、依頼者の決定（2026-12-03、D84）で SM シリーズと同じサイズとして登録した。アクチュエータ・動作位置・定格は資料に無いので登録していない（D91）。保護構造も 311SM6-T2 としての資料が無いので登録していない。末尾の「-T2」は、SM シリーズのデータシートの端子の図に並ぶ記号「T2」と同じ綴り（資料に言葉の説明は無く、読み取り）。",
+    "specs": {
+      "mountHoleCount": 2,
+      "mountHolePitchMM": 9.5,
+      "mountHoleDiameters": [
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter",
+        "accept pins or screws of 2,21 mm (0.087 in) maximum diameter"
+      ],
+      "terminal": "T2（資料の端子の図の記号）"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.farnell.com/datasheets/3180814.pdf",
+        "srcNote": "Honeywell「Honeywell Announces Obsolescence of Select Products」（2020-12-21）の Appendix に綴りがそのまま載っている（販売店 Farnell のサイトに置かれた写し。文字の取り出しで読み、PDF は目で見ていない）。SM Series データシートの注文の一覧には無い。「-JA」付きの綴りはどの資料にも無いので付けない（D80・D83）。docs/limit-switch-sources.md 2-1"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない"
+      },
+      "specs": {
+        "state": "estimated",
+        "srcNote": "取付穴（2穴・ピッチ 9,5 mm・注記の径）は資料の値ではなく、依頼者の決定（2026-12-03、D84）で SM シリーズと同じとしたもの。端子の記号は型式の末尾と SM データシート p.6 の端子の図の「T2」が同じ綴りであることからの読み取り（資料に言葉の説明は無い）。保護構造は 311SM6-T2 としての資料が無いので持たない。docs/limit-switch-sources.md 2-1・2-2"
+      }
+    }
+  }
+]

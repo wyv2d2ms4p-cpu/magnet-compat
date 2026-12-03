@@ -137,6 +137,26 @@ export const ADDED_SPEC_KEYS = {
     'inputResistance', 'outputSignal', 'outputLoad', 'responseUs',
     'inputPhases', 'outputLogic', 'responseBound',
   ],
+
+  /**
+   * リミットスイッチ・マイクロスイッチ（基本スイッチ）。移行元に無いカテゴリなので全キーがここの宣言。
+   * 設計は `docs/design-limit-switch.md` 4章、値の出典は `docs/limit-switch-sources.md`。
+   *
+   * - 取付穴は既存の `holes`（`{w, h}`。4穴の縦横）では表せない（2穴1列）ので、3つのキーに分けた。
+   *   `mountHoleCount`（整数）・`mountHolePitchMM`（数値）・`mountHoleDiameters`（穴ごとの表記の配列）。
+   *   径を数値にしないのは、Honeywell SM の資料に数値の径が無く、注記（2,21 mm 以下のピン・ねじ）しか
+   *   無いため（D90）。数値と注記を同じ型に寄せると、読み替えが要る。
+   * - `mountScrew` は取付ねじの呼び（`M4`）。表示だけに使う。
+   * - `operatingPositionMM` は動作位置の表記（`21.5±0.5`）。公差ごと表記で持ち、表記どうしで比べる。
+   * - `dcRating` / `acRating` は電圧ごとの行（抵抗負荷・誘導負荷）の**配列**。交流と直流は分けて持つ
+   *   （設計文書4章）。資料に欄が無い側はキーごと不在。
+   * - `actuator` / `terminal` / `protection` / `contactForm` は資料の表記の文字列。
+   */
+  limitswitch: [
+    'mountHoleCount', 'mountHolePitchMM', 'mountHoleDiameters', 'mountScrew',
+    'actuator', 'operatingPositionMM', 'dcRating', 'acRating',
+    'terminal', 'protection', 'contactForm',
+  ],
 };
 
 /**

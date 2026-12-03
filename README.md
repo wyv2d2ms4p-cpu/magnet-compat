@@ -11,7 +11,7 @@
 ```bash
 npm install        # playwright のみ（テスト用）
 npm run build      # dist/index.html を生成
-npm run check      # データ検証 → legacy検証 → ビルド → 回帰 → 互換判定 → 応答時間の非対称 → 0件パネル → スモーク → 拡張性
+npm run check      # データ検証 → legacy検証 → ビルド → 回帰 → 互換判定 → 応答時間の非対称 → 絶縁変換器の分類 → 0件パネル → リミットスイッチ → スモーク → 拡張性
 ```
 
 | コマンド | 内容 |
@@ -23,6 +23,7 @@ npm run check      # データ検証 → legacy検証 → ビルド → 回帰 �
 | `npm run test:compat` | インバータの互換判定（電圧クラス・電源相数・容量帯の窓）を直接検証。窓のペアの対称は接触器・電磁開閉器でも検査する |
 | `npm run test:insulation` | 絶縁変換器の応答時間の判定が**非対称**であることを全件走査で検証（`test:compat` の対称性検査とは反対の性質なので別ファイル） |
 | `npm run test:sensor` | センサー系の0件パネルが名乗る条件が `sensorGate` の必要条件であることの検算 |
+| `npm run test:limitswitch` | リミットスイッチ・マイクロスイッチの段の振り分け（取付穴が違う組は出さない・違いは確認項目に出す）を全件と仮のレコードで検証 |
 | `npm run smoke` | `file://` で実際に開いて動作確認 |
 | `npm run test:ext` | ダミーカテゴリを足して、ビルド→UI→互換判定まで動くことの確認 |
 
