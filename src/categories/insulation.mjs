@@ -114,8 +114,9 @@
  *    **幅は本体の 50mm ではなくソケットの 72mm。** 盤の取付スペースを決めるのは外形の最大寸法で、
  *    本体幅で持つと、ソケットがはみ出す寸法を「入る」と読ませることになる。本体幅は
  *    `evidence.dims.srcNote` に残した。取付穴（`holes`）はピッチが読めていないので持たない。
- * 2. **③はいま0件。** 入力信号 `無電圧スイッチ` を持つのはこの1件だけで、`gate` の
- *    条件1で全件が落ちる。MS3749 の `無電圧接点・オープンコレクタ` に綴りを寄せないのは
+ * 2. **③の判定一致は0件。** 入力信号 `無電圧スイッチ` を持つのはこの1件だけで、`gate` の
+ *    条件1で全件が落ちる。下の段では、配線変更または台数増（`rework`）の段に WGP-FZ の3型式の6枚が出る
+ *    （D96〜D99。`docs/design-insulation-converter.md` 17章。下の `reworkAlternates`）。MS3749 の `無電圧接点・オープンコレクタ` に綴りを寄せないのは
  *    設計文書 10-1-5（他社・他系列の語に寄せない）。出力も資料の表記 `12V電圧パルス` の
  *    ままで、MS3749 の `電圧パルス12V` に寄せていない（依頼者の判断）。
  * 3. **電源電圧だけは既存の MS3749 と同じ文字列（`AC100〜240V`）にした**（依頼者の判断）。
@@ -168,10 +169,13 @@
  * 9. **`RPPD-JJ1NN1N-K` のハイフンはメーカーの形式の位置**（D44）。予備品リストの原表記は `RPPD-JJ1NN1NK`。
  *    英数字は変えず、型式コード表の形式「RPPD－①②③④⑤⑥⑦－⑧⑨」の位置に置いた。`normExact` は
  *    ハイフンを除いて比べるので、原表記で検索しても同じ型式に着く（`tools/smoke.mjs` が固定する）。
- * 10. **出力の点数（1台あたり）は今は作らない**（D43）。RPPD（出力2点）と WRPP（出力4点）は今のキーでは
- *    同じ形になる。**出力の点数の扱いを設計するまで、WRPP と同じ入力の分類で入力2回路の型式を登録しない。**
+ * 10. **出力の点数（1台あたり）は今は作らない**（D43）。RPPD（出力2点）と WRPP（出力4点）は `inputPhases` と出力のキーでは
+ *    同じ形になる。WRPP の `rework`（17章）を作るときに、2つを見分ける `phaseOutputAssign`（相と出力の割り付け）を
+ *    2相の6件に持たせた（17-5-2。RPPD は「入力1を第1出力・入力2を第2出力」）。RPPD の複数台の置き換えは作っていない
+ *    （17-3・17-10。依頼者に諮る）。
  *
- * いまの5件の③は全段0件（入力 J・D の綴りを持つ他の型式が無く、分類の重なる MS3749 とは相数が違う）。
+ * いまの5件の③は全段0件（入力 J・D の綴りを持つ他の型式が無く、分類の重なる MS3749・WGP-FZ とは相数が違う。
+ * `rework` は `phaseOutputAssign` が分配の基準機にだけ返すので RPPD には出ない）。
  *
  * **RPPD 5件で登録していない項目。**
  *
@@ -374,8 +378,10 @@
  *    キーだけ**になる（`tools/smoke.mjs` が固定する）。
  * 4. FV の資料は入力コード `14` に ON-OFF パルスを含め、ディップスイッチで選ぶと
  *    書いているが、この綴りはそれを言わない。現場が知る必要のある「設定は型式に
- *    現れない」ことは `note` に置いた（FZ の第1出力と同じ形）。FZ の資料で同じ点が
- *    確定できていないことを、FV の資料で決めてはいない。
+ *    現れない」ことは `note` に置いた（FZ の第1出力と同じ形）。FZ の資料でも同じ点を
+ *    仕様書の型式コード表の枠と縦書きで確かめ（`docs/design-insulation-converter.md` 17-2）、
+ *    分類表の行（IN-15）は2つの分類を選ぶ `selectable` になった（D96）。FV は D5 で下の段に出ないので、
+ *    FV が候補になる組は増えず、FV が基準の画面に入力のディップスイッチの問いが出る（17-6）。
  *
  * MS3749 の仕様の出典は全14件が Rev.2.10 を指す。既登録2件は Rev.2.00 を引用して
  * いたが、現に取得できる版を指すべきなので更新した（両版で型式コード表に差は
@@ -1098,6 +1104,166 @@ const hasOutput2 = (m, c) => typeof m.specs?.output2Signal === 'string' || typeo
  */
 const hasOption = (m, c) => !!m.specs?.option?.length || !!c.specs?.option?.length;
 
+/**
+ * 入力の相と出力の割り付け（`specs.phaseOutputAssign`）の値。2相の型式だけが持つ（`tools/schema-map.mjs` の JSDoc）。
+ * 値の閉じた一覧をここに置き、`tools/verify-data.mjs` が data の値をこの一覧で検める。
+ * `rework` の組み合わせ（`reworkAlternates`）は `split` の基準機にだけ当てる（`docs/design-insulation-converter.md` 17-3）。
+ */
+export const PHASE_OUTPUT_ASSIGNS = {
+  /** WRPP。各相を第1・第2出力に分配する（1台で出力4点） */
+  split: '各相を第1・第2出力に分配',
+  /** RPPD。入力1を第1出力、入力2を第2出力に出す（1台で出力2点） */
+  perInput: '入力1を第1出力・入力2を第2出力',
+};
+
+/** 接点を受ける分類のうち、検出電圧 5V のもの（D96）。確認項目「接点に流れる電流」と H 電圧の行の出し分けに使う */
+export const CONTACT_5V_CLASS = '接点入力（検出 5V）';
+/** H を一定の電圧で判定する電圧パルスの分類（12-6 の決定1）。入力の H と見る電圧はこの分類の量 */
+const PULSE_INPUT_CLASS = '電圧パルス入力';
+
+/** 入力の分類のうち、基準と候補の両方が持つもの */
+function sharedInputClasses(m, c) {
+  const mc = classesOf(m, 'inputSignal') || [];
+  const cc = classesOf(c, 'inputSignal') || [];
+  return mc.filter((x) => cc.includes(x));
+}
+
+/**
+ * 入力の H と見る電圧の行を出す組（17-5-1「その他の行の扱い」）。パルス側の組で、
+ * **入力の分類が接点だけで重なった組には出さない**。H の電圧は電圧パルスの量で、接点には当たらないため
+ * （WRPP の接点と WGP-FZ の入力 14 の組。WGP-FZ は電圧パルスも選べるが、WRPP の代わりには接点の側で使う）。
+ * 電圧パルスで重なる組（MS3749-A-D44/H ⇔ WGP-FZ-14FK-1）は今までどおり出す。
+ */
+function highVApplies(m, c) {
+  if (!isPulsePair(m, c)) return false;
+  const shared = sharedInputClasses(m, c);
+  return !(shared.includes(CONTACT_5V_CLASS) && !shared.includes(PULSE_INPUT_CLASS));
+}
+
+/** 接点に流れる電流（分類表の `contactCurrent`）。接点の分類を持たない入力は undefined */
+function contactCurrentOf(d) {
+  const v = d.specs?.inputSignal;
+  return typeof v === 'string' ? signalRowOf('input', v).contactCurrent?.text : undefined;
+}
+
+/**
+ * `rework` の組み合わせのルール名（`docs/design-insulation-converter.md` 17-3 の表の `rule` の列）。
+ * 綴りは文書の表と同じで、`tools/test-insulation-classes.mjs` が6枚の組（候補・台数・ルール）で固定する。
+ */
+export const REWORK_RULES = {
+  /** k ≥ 2。相ごとに1台（× 2台）。各台が自分の相の第1・第2出力を受け持つ（D97） */
+  perPhase: '相ごとに1台',
+  /** k ≥ 2。B相を使っていない場合の1台（D17。4-2 の3） */
+  noPhaseB: 'B相を使わない場合 1台',
+  /** k = 1。相ごとに1台（× 2台）。各台は基準の出力1点だけ。出せない出力がある（D98） */
+  perPhaseOneOutput: '相ごとに1台（出力1点）',
+  /** k = 1。相ごとに2台（× 4台）。1つの接点を2台に並べ、1台目が第1出力、2台目が第2出力（D99・D2） */
+  perOutput: '出力ごとに1台（相ごとに2台）',
+};
+/** 候補の1台が基準の出力1点だけを受け持つルール。候補の第2出力は使わない（17-11 の2） */
+const ONE_OUTPUT_RULES = [REWORK_RULES.perPhaseOneOutput, REWORK_RULES.perOutput];
+
+/** `rework` の段のカードか（`checkRows` の3つ目の引数 `place`。17-7 の3） */
+const isRework = (place) => place?.tier === 'rework';
+/** 指定したルールの `rework` のカードだけに出す項目の `applies` */
+const onRule = (...rules) => (m, c, place) => isRework(place) && rules.includes(place.rule);
+
+/**
+ * `rework` の項目の `read(d, 相手, place)` で、`d` が基準機か候補かを返す。
+ *
+ * `read` には基準と候補の別が渡らない（`checkRows` は `read(m, c, place)` と `read(c, m, place)` を呼ぶ。17-11）。
+ * このカテゴリの `rework` は、入力2相の基準機に入力1相の候補を組み合わせるルールだけ（`reworkAlternates`）なので、
+ * 相数で見分けられる。それ以外の組で呼ばれたら、見分けを推測せずに止める。
+ */
+function reworkSide(d, other) {
+  const dp = d.specs?.inputPhases;
+  const op = other?.specs?.inputPhases;
+  if (dp === 2 && op === 1) return 'base';
+  if (dp === 1 && op === 2) return 'cand';
+  throw new Error(`rework の確認項目: 入力2相の基準機と入力1相の候補の組ではありません（${d.model} と ${other?.model}）`);
+}
+
+/**
+ * `rework` の確認項目の値。基準機には基準の構成の文、候補にはルールごとの文を返す。
+ * 比べ方は `equalOrField`（17-11 の3）で、文が違うので「現場で確認」になる。値は「基準 … / 候補 …」で表に並ぶ。
+ */
+const reworkRead = (baseText, candTexts) => (d, other, place) => {
+  if (reworkSide(d, other) === 'base') return baseText;
+  const t = candTexts[place?.rule];
+  if (typeof t !== 'string') throw new Error(`rework の確認項目: ルール ${place?.rule} の文がありません（${other?.model} → ${d.model}）`);
+  return t;
+};
+
+/**
+ * 入力の方式のやること（17-5-1「入力のディップスイッチ」。17-11 で「入力信号の分類」の行の `todo` に入れると決めた）。
+ * 17-4 で WGP-FZ・FV の入力 14 が「電圧パルス入力」「接点入力（検出 5V）」をスイッチで選ぶ `selectable` になり、
+ * この行は MS3749-A-D44/H ⇔ WGP-FZ-14FK-1 の2枚と WRPP の `rework` のカードで「現場で確認」になる。
+ * 文の作り方は出力の方式（`outputTodo`）と同じで、向きで変わる。方式の名前は分類名のまま出す（17-11）。
+ *   - `covers`（候補がスイッチで選ぶ側）… 候補のスイッチを基準と同じ方式に合わせる
+ *   - `coveredBy`・`overlap`（候補の選べる入力が基準より狭い）… 基準の今の設定を確かめる
+ * それ以外の関係は下の段に入らない（`classesTouch` と `reworkAlternates` が `TOUCHING` で絞る）。来たら止める。
+ */
+function inputTodo(r, m, c) {
+  const base = classesOf(m, 'inputSignal');
+  const cand = classesOf(c, 'inputSignal');
+  const names = (cs) => cs.map((x) => `「${x}」`).join('・');
+  if (r.relation === 'covers') {
+    return base.length === 1
+      ? `候補の入力のディップスイッチを、基準と同じ方式（${names(base)}）に設定する`
+      : `候補の入力のディップスイッチを、基準で今受けている方式（${names(base)}のどれか）に設定する`;
+  }
+  if (r.relation === 'coveredBy' || r.relation === 'overlap') {
+    return `基準の入力のディップスイッチが今どれに設定されているかを確認する（候補の入力は${names(cand)}${cand.length === 1 ? '固定' : 'から選ぶ'}）`;
+  }
+  throw new Error(`入力の方式のやること: 関係 ${r.relation} の文はありません（${m.model} → ${c.model}）`);
+}
+
+/**
+ * 配線変更または台数増（`rework`）の候補（`docs/design-insulation-converter.md` 17-3。D96〜D99・D17）。
+ *
+ * **対象は「2相・2出力で、各相を第1・第2出力の両方に分配する」基準機だけ**（実データでは WRPP-A1NNR-M2 の1件）。
+ * 分配かどうかは `phaseOutputAssign` の値で見分け、注記の文は読まない。RPPD（入力1 → 第1出力、入力2 → 第2出力）は
+ * 同じ2相・2出力で、RPPD-DD4NN1N-R は入力・出力の分類が WGP-FZ と重なるが、「各台が自分の相の出力2点を受け持つ」が
+ * 成り立たないので当てない（RPPD の置き換えは依頼者に諮る。17-10）。形を閉じて始めるのは 4-1 の「作れる並びは狭く始める」。
+ *
+ * 候補 `a` の条件は `classMatch` と同じ書き方：出力信号のキーが同じ・入力の相数が 1・入力の分類が重なる（`TOUCHING`。
+ * D96 で WGP-FZ の入力 14 が WRPP と「接点入力（検出 5V）」で重なる）・応答時間が `responseWithin`（**WGP-FV は出ない**。D5）。
+ * 型式は同じ型式だけ（D3。`parts` は1件）。
+ *
+ * `k` は `a` の出力（第1・第2）のうち、基準機の出力の分類を出せるもの（`equal`・`covers`）の数（D16。どちらの出力でもよい）。
+ *   - `k` ≥ 2 … 相ごとに1台（× 2台。D97）と、B相を使わない場合の1台（× 1台。D17。別のカード）
+ *   - `k` = 1 … 相ごとに1台・出力1点（× 2台。D98）と、出力ごとに1台・相ごとに2台（× 4台。D99・D2）
+ *   - `k` = 0 … 返さない
+ * `k` = 1 の候補に「B相を使わない場合」のカードを作らないのは、A相の2点に D2 の並べ方で2台が要り、
+ * `相ごとに1台（出力1点）` と台数が同じになって紛らわしいため（17-3。文書の判断）。その場合の使い方は「出せない出力」の行が言う。
+ *
+ * **基準機の第1出力と第2出力の分類が違うときは止める。** 17-3 は「基準機の出力と同じ分類」を1つとして数えている
+ * （WRPP は2つとも 12V電圧パルス出力）。違う形の基準機は、どちらの出力をどの台が受け持つかを決めないと `k` が決まらない。
+ * 推測で数えずに、設計を決めてもらう。
+ *
+ * 1相の基準機には返さない（逆向きの WGP-FZ → WRPP は作らない。D24 は1相の基準機の話で、この章では実装しない）。
+ */
+function reworkAlternates(m, outKey) {
+  if (outKey !== 'output1Signal' || m.specs?.phaseOutputAssign !== PHASE_OUTPUT_ASSIGNS.split) return [];
+  const baseOut = classesOf(m, 'output1Signal');
+  if (JSON.stringify(baseOut) !== JSON.stringify(classesOf(m, 'output2Signal'))) {
+    throw new Error(`${m.model}: 第1出力と第2出力の分類が違う分配の基準機は、rework の組み合わせが設計されていません（17-3）`);
+  }
+  const canGive = (a, key) => typeof a.specs?.[key] === 'string'
+    && ['equal', 'covers'].includes(compareValues('set', baseOut, classesOf(a, key)).relation);
+  return devicesOf('insulation')
+    .filter((a) => a.id !== m.id && outputSignalKey(a) === outKey && a.specs?.inputPhases === 1
+      && TOUCHING.includes(compareValues('set', classesOf(m, 'inputSignal'), classesOf(a, 'inputSignal')).relation)
+      && responseWithin(a.specs?.responseUs, m.specs?.responseUs, outKey))
+    .flatMap((a) => {
+      const k = ['output1Signal', 'output2Signal'].filter((key) => canGive(a, key)).length;
+      const alt = (qty, rule) => ({ tier: 'rework', parts: [{ id: a.id, qty }], rule });
+      if (k >= 2) return [alt(2, REWORK_RULES.perPhase), alt(1, REWORK_RULES.noPhaseB)];
+      if (k === 1) return [alt(2, REWORK_RULES.perPhaseOneOutput), alt(4, REWORK_RULES.perOutput)];
+      return [];
+    });
+}
+
 registerCategory({
   id: 'insulation',
   label: '絶縁変換器',
@@ -1421,18 +1587,19 @@ registerCategory({
    * 並びは登録順のまま。`rank` はコアが足す派生値（`sameMaker` など）を前提にしていて、
    * 口の中では使えない。実データでは基準1台につき1件なので、並びの決め方は件数が増えたときに決める。
    *
-   * `rework` の段は返さない。4-2 の組み合わせは D1（入力 14 は接点を含まない扱い）の間は
-   * 実データで0件なので、作ると一度も通らない経路になる（8-3 の順5 で扱う）。
+   * 「配線変更または台数増が必要」（`rework`）の段は `reworkAlternates` が返す（17-3）。D1（入力 14 は接点を含まない扱い）の間は
+   * 実データで0件なので作っていなかったが、D96 で D1 が解け（17-2）、WRPP-A1NNR-M2 に6枚が出る。
    */
   alternates(m) {
     const outKey = outputSignalKey(m);
     if (!outKey) return [];
-    return devicesOf('insulation')
+    const classMatch = devicesOf('insulation')
       .filter((a) => a.id !== m.id && outputSignalKey(a) === outKey
         && phasesMatch(a.specs?.inputPhases, m.specs?.inputPhases, outKey)
         && responseWithin(a.specs?.responseUs, m.specs?.responseUs, outKey)
         && classesTouch(a, m, outKey))
       .map((a) => ({ tier: 'classMatch', parts: [{ id: a.id, qty: 1 }] }));
+    return [...classMatch, ...reworkAlternates(m, outKey)];
   },
   /**
    * 下の段のカードの確認項目（設計 2-2）。`docs/design-insulation-converter.md` 12-7 の
@@ -1459,16 +1626,80 @@ registerCategory({
    * `checkDefs` を系統ごとに丸ごと2つ持たないのは、両系統に出す項目（入力抵抗・電源電圧・外形寸法）の文が
    * 2か所に分かれ、片方だけ直す事故が起きるため（D53 の選ばなかった案）。
    * 状態が同じ行は宣言の順に並ぶので、新しい項目はパルス側の項目の間に置いても、パルス側のカードの並びは変わらない。
+   *
+   * **`rework` のカードの項目**（`docs/design-insulation-converter.md` 17-5-1・17-11）。`checkRows` の3つ目の引数
+   * （段・台数・ルール）で出し分ける（17-7 の3）。`classMatch` のカードには出ない。
+   *   - 構成（全カード）・出せない出力（出力1点の2台）・1つの接点に2台（4台）・B相を使わない（1台）… 比べ方は
+   *     `equalOrField`（17-11 の3）。どれも違いがあること自体は分かっていて、現場で確かめれば使える違いなので
+   *     「違う」（使えない側）に寄せず「現場で確認」にする
+   *   - 接点に流れる電流 … 入力の分類が「接点入力（検出 5V）」で重なった組（段を問わない。実データでは WRPP の `rework` だけ）
+   *   - 入力の相数は `rework` のカードでは出さない（「2 → 1 × N台」は構成の行が言う。同じ違いを2行で言わない。17-11 の1）
+   *   - 第2出力の分類は出力1点の2つのルールでは出さない（候補の第2出力はこの構成では使わない。17-11 の2）
+   *   - 入力の H と見る電圧は、入力の分類が接点だけで重なった組には出さない（`highVApplies`）
+   * 新しい項目にも `todo` を持たせる（`cardGuide` は `todo` の無い「違う」「現場で確認」の行で止まる）。
    */
   checkDefs: [
-    // 入力の行はいま全部 single なので「同じ」か「違う」にしかならない（IN-15 が selectable になるのは D1 が解けたとき）
-    { key: 'inputClass', label: '入力信号の分類', short: '入力の方式', read: (d) => classesOf(d, 'inputSignal'), compare: 'set' },
-    { key: 'inputHighV', label: '入力の H と見る電圧', read: highVOf, compare: 'fits', format: (v) => v.text, applies: isPulsePair,
+    // 組み合わせの構成。基準の1台を何台に、どう組み直すか。表では「基準 1台（…） / 候補 2台（…）」と並ぶ
+    { key: 'layout', label: '構成', short: '構成', compare: 'equalOrField', applies: (m, c, place) => isRework(place),
+      read: reworkRead('1台（A相・B相の2回路を受け、各相を第1・第2出力に分配）', {
+        [REWORK_RULES.perPhase]: '2台（A相用に1台・B相用に1台。各台が自分の相の第1・第2出力を受け持つ）',
+        [REWORK_RULES.noPhaseB]: '1台（A相の接点だけを受け、A相の第1・第2出力を受け持つ）',
+        [REWORK_RULES.perPhaseOneOutput]: '2台（A相用に1台・B相用に1台。各台は自分の相の出力1点だけ）',
+        [REWORK_RULES.perOutput]: '4台（相ごとに2台。1つの接点を2台の入力に並べてつなぎ、1台目が第1出力・2台目が第2出力を受け持つ）',
+      }),
+      whenField: '基準の1台を、この構成に組み直します。組み直しを間違えると、ほかの確認をしても動きません。',
+      todo: (r, m, c) => {
+        const t = {
+          [REWORK_RULES.perPhase]: 'A相用に1台、B相用に1台を置く。A相の接点を1台目の入力へ、B相の接点を2台目の入力へつなぎ替え、'
+            + '各台の第1出力・第2出力を基準の同じ相の出力の行き先へつなぐ。電源も2台に配る',
+          [REWORK_RULES.noPhaseB]: '1台を置き、A相の接点を入力へつなぐ。第1出力・第2出力を基準の A相の出力の行き先へつなぐ',
+          [REWORK_RULES.perPhaseOneOutput]: 'A相用に1台、B相用に1台を置く。A相の接点を1台目の入力へ、B相の接点を2台目の入力へつなぎ替え、'
+            + '各台の出力1点を基準の第1出力（同じ相）の行き先へつなぐ。電源も2台に配る',
+          [REWORK_RULES.perOutput]: '相ごとに2台（計4台）を置く。A相の接点を1台目・2台目の入力へ並べてつなぎ、B相の接点を3台目・4台目の入力へ並べてつなぐ。'
+            + '各相の1台目の出力を基準の第1出力、2台目の出力を基準の第2出力の行き先へつなぐ。電源も4台に配る',
+        }[c.rule];
+        if (!t) throw new Error(`構成のやること: ルール ${c.rule} の文はありません（${m.model} → ${c.model}）`);
+        return t;
+      } },
+    // D98。基準の出力のうち、この構成では出せないもの。今の問い「第2出力（OUT2）の配線を使っているか」とつながる
+    { key: 'outputsLost', label: '出せない出力', short: '出せない出力', compare: 'equalOrField',
+      applies: onRule(REWORK_RULES.perPhaseOneOutput),
+      read: reworkRead('第1出力・第2出力（各 A相・B相）', { [REWORK_RULES.perPhaseOneOutput]: '第1出力（A相・B相）だけ。第2出力は出せない' }),
+      whenField: '基準の第2出力（A相・B相）は、この構成では出せません。第2出力を使っていれば、この構成では足りません（× 4台のカードを見てください）。'
+        + 'B相を使っていなければ、2台を A相の接点に並べてつなぐ形でも A相の2点をまかなえます。',
+      todo: () => '第2出力（OUT2）の配線を使っているかを確認する（使っていれば、この構成では足りない。× 4台のカードを見る。'
+        + 'B相を使っていなければ、2台を A相の接点に並べてつなぐ形でも A相の2点をまかなえる）' },
+    // D99・D2。1つの接点を2台の入力に並べる。同じ型式に限る理由は D2 の1、検出電流は D2 の2。並べてよいかは仕様書に無い（17-10）
+    { key: 'sharedContact', label: '1つの接点に2台', short: '1つの接点に2台', compare: 'equalOrField',
+      applies: onRule(REWORK_RULES.perOutput),
+      read: reworkRead('1つの接点に1台', { [REWORK_RULES.perOutput]: '1つの接点に2台（同じ型式）' }),
+      whenField: '1つの接点に2台分の検出電流が流れます。並べる2台は同じ型式に限ります（検出電圧の違う機種を並べると、互いに電流が流れ込むおそれがある）。'
+        + '並べてつないでよいかは仕様書に記載が無いので、現場で確認してください。',
+      todo: () => '1つの接点を2台の入力に並べてつなぐ。接点に2台分の検出電流が流れるので、並べてつないでよいかを確認する' },
+    // D17。B相を使っていないときだけの構成。今の問い「B相の配線を使っているか」とつながる
+    { key: 'phaseBUnused', label: 'B相を使わない', short: 'B相を使わない', compare: 'equalOrField',
+      applies: onRule(REWORK_RULES.noPhaseB),
+      read: reworkRead('A相・B相の2回路', { [REWORK_RULES.noPhaseB]: 'A相の1回路だけ' }),
+      whenField: 'B相の配線を使っていないときだけの構成です。B相を使っていれば、この構成では足りません。',
+      todo: () => 'B相の配線を使っていないことを確認する（使っていれば、この構成では足りない）' },
+    // 17-4 で WGP-FZ・FV の入力 14 が selectable になり、スイッチで選ぶ側との組は covers／coveredBy の「現場で確認」になる。
+    // 文は「入力のディップスイッチ」（17-5-1。17-11 でこの行の todo に入れると決めた）。両側が同じ selectable の行なら equal で「同じ」
+    { key: 'inputClass', label: '入力信号の分類', short: '入力の方式', read: (d) => classesOf(d, 'inputSignal'), compare: 'set',
+      whenField: 'スイッチで選ぶ入力を含みます。基準で受けている信号と同じ方式に設定されているか・設定できるかを確認してください。',
+      todo: inputTodo },
+    { key: 'inputHighV', label: '入力の H と見る電圧', read: highVOf, compare: 'fits', format: (v) => v.text, applies: highVApplies,
       whenField: 'センサの H 電圧が、候補の範囲に入っているかを確認してください。',
       // 基準の値（MS3749 は しきい値と入力許容を分けた長い文）は詳細の表に任せ、やることには候補の範囲だけを書く
       todo: (r) => `センサの H 電圧が候補の範囲（${r.cand}）に入っているかを確認する`,
       whenDiffers: 'H と見る電圧の範囲が重なりません。センサの H 電圧を確認してください。',
       whenMissing: 'H と見る電圧の範囲が登録されていません。仕様書・現物で確認してください。' },
+    // D96。同じ「接点入力（検出 5V）」でも流す電流が違う（WRPP 10mA・WGP-FZ 1mA）。値は分類表の行の資料の値（17-5-2）。
+    // 候補の値に WGP-FZ の注記（残留電圧 1.5V以下の回路で使用）が入っているので、やることの文に候補の値をそのまま出す
+    { key: 'contactCurrent', label: '接点に流れる電流', short: '接点の電流', read: contactCurrentOf, compare: 'equalOrField',
+      applies: (m, c) => sharedInputClasses(m, c).includes(CONTACT_5V_CLASS),
+      whenField: '接点に流す電流が基準と違います。接点がこの電流でも確実に働くかを確認してください。',
+      todo: (r) => `接点が候補の電流（${r.cand}）でも確実に働くかを確認する`,
+      whenMissing: '接点に流れる電流が登録されていません。仕様書・現物で確認してください。' },
     // 両系統に出す。比べ方は文字列の完全一致のまま（D62）。1MΩ と 1MΩ以上 は数値に読み替えず「違う」と出す。
     // 読み替えの仕組みは誤りの元になり、高い入力抵抗の違いなら確かめる手間は小さい（依頼者の決定）。
     // todo は M2VS で別メーカーの電流入力（250Ω 対 50Ω）が並ぶと「違う」になるので足した。無いとコアが例外で止める
@@ -1477,7 +1708,9 @@ registerCategory({
       whenDiffers: '入力抵抗が違います。送り側の機器で駆動できるかを確認してください。',
       todo: (r) => `送り側の機器が候補の入力抵抗（${r.cand}）で働くか確認する`,
       whenMissing: '入力抵抗が登録されていません。仕様書・現物で確認してください。' },
-    { key: 'inputPhases', label: '入力の相数（回路数）', short: '入力の相数', read: (d) => d.specs?.inputPhases, compare: 'equal', applies: isPulsePair },
+    // rework のカードでは出さない。相数の違い（2 → 1 × N台）は構成の行が言う（17-11 の1）
+    { key: 'inputPhases', label: '入力の相数（回路数）', short: '入力の相数', read: (d) => d.specs?.inputPhases, compare: 'equal',
+      applies: (m, c, place) => isPulsePair(m, c) && !isRework(place) },
     // 第1出力の分類はパルス側だけにした。アナログ側は下の「出力信号の分類」（1出力型を「第1」と呼ばない。
     // `summary` の「WVP は出力が1系統なので『第1』と呼ばない」をカードにも当てる。14-6）。
     // 項目を分けたのは、label・short を組で出し分けると、パルス側のカードの文字列まで同じ関数を通ることになるため。
@@ -1521,8 +1754,9 @@ registerCategory({
         throw new Error(`応答時間のやること: 状態 ${r.state} の文はありません（${m.model} → ${c.model}。遅い候補は下の段に出さない。D5）`);
       } },
     // 1出力型どうしには該当しない（「出力間の絶縁」と同じ理由）。片方だけが持つ組は今どおり「未登録」で出す
+    // 出力1点の2つのルールでは出さない。候補の第2出力はその構成では使わず、出せない分は「出せない出力」の行が言う（17-11 の2）
     { key: 'output2Class', label: '第2出力の分類', short: '第2出力の方式', read: (d) => classesOf(d, 'output2Signal'), compare: 'set',
-      applies: hasOutput2,
+      applies: (m, c, place) => hasOutput2(m, c) && !(isRework(place) && ONE_OUTPUT_RULES.includes(place.rule)),
       whenMissing: '第2出力が片方にしかありません。第2出力の配線を使っているかを確認してください。',
       todo: outputTodo('第2出力', () => 'output2Signal') },
     { key: 'output1MaxFreqHz', label: '第1出力 最大周波数', read: (d) => d.specs?.output1MaxFreqHz, compare: 'equal', format: formatFreq,
@@ -1564,8 +1798,11 @@ registerCategory({
       whenMissing: 'オプションの指定が片方にありません（型式にオプション欄が無い機種を含みます）。基準のオプションが要るかを確認してください。' },
     { key: 'dims', label: '外形寸法', read: (d) => (d.dims ? formatDims(d.dims) : undefined), compare: 'equal',
       whenDiffers: '外形寸法が違います。取付スペースと、端子配列が同じかを確認してください。',
-      // 括弧の中はカード右上と同じ「今の機器より」＋3方向の差（依頼者の決定 2026-09-27）。右上と語をそろえる
-      todo: (r, m, c) => `取付スペースを確認する（${DIM_DELTA_LEAD} ${dimDeltaText(c.dims, m.dims)}）`,
+      // 括弧の中はカード右上と同じ「今の機器より」＋3方向の差（依頼者の決定 2026-09-27）。右上と語をそろえる。
+      // rework のカードは台数分の取付スペースが要るので、台数（カードの qty）を添え、差は1台あたりと書く（17-5-1・17-11）
+      todo: (r, m, c) => (c.tier === 'rework'
+        ? `${num(c.qty)} 台分の取付スペースを確認する（1台あたり ${DIM_DELTA_LEAD} ${dimDeltaText(c.dims, m.dims)}）`
+        : `取付スペースを確認する（${DIM_DELTA_LEAD} ${dimDeltaText(c.dims, m.dims)}）`),
       whenMissing: '外形寸法が登録されていません。取付スペースと端子配列を現物で確認してください。' },
   ],
   /**
@@ -1583,8 +1820,19 @@ registerCategory({
    *   - アナログ側の「出力の方式」（`outputClass`）は、パルス側の「第1出力の方式」と同じ位置（電源電圧の次）に置く（D63）。
    *     どちらも「方式が違えば受け側がそのまま使えない」同じ重さの項目だから。2つは `applies` で系統が分かれていて
    *     同じカードに並ばないので、隣に置くことで同じ位置になる
+   *
+   * **`rework` の項目を足した**（17-5-1）。
+   *   - 構成 → 出せない出力 → 1つの接点に2台 → B相を使わない を、**電源電圧より前**に置く。D25 の並び（電源電圧が先頭）とは違う。
+   *     `rework` のカードは配線の組み直しが前提で、組み直しを間違えると、ほかの確認をしても動かないため（17-5-1。文書の判断）。
+   *     `classMatch` のカードにはこれらの行が出ないので、並びは D25 のまま
+   *   - 入力の方式（`inputClass`）は、出力の方式（第1・第2）の直後、H と見る電圧の前に置く（この PR の判断。決定ではない）。
+   *     17-4 でこの行が「現場で確認」になり得るようになったが、17章は位置を決めていない。同じ種類の設定（ディップスイッチ）
+   *     である出力の方式の隣で、入力の側の項目（H と見る電圧・接点の電流・入力抵抗）の先頭になる位置にした
+   *   - 接点に流れる電流（`contactCurrent`）は、H と見る電圧の直後に置く（この PR の判断。決定ではない）。どちらも
+   *     「センサ・接点が候補の入力で働くか」の項目で、接点の組では H と見る電圧の行が出ない（`highVApplies`）ので、その位置を引き継ぐ
    */
-  todoOrder: ['powerSupply', 'output1Class', 'outputClass', 'output2Class', 'inputHighV',
+  todoOrder: ['layout', 'outputsLost', 'sharedContact', 'phaseBUnused',
+    'powerSupply', 'output1Class', 'outputClass', 'output2Class', 'inputClass', 'inputHighV', 'contactCurrent',
     'inputResistance', 'outputLoad', 'responseUs', 'outputIsolation', MAKER_TODO, 'dims'],
   /**
    * 交換前に現場で確かめること（設計 2-5 の絶縁変換器の4行）。基準機の性質だけから出す。
@@ -1593,9 +1841,15 @@ registerCategory({
   fieldQuestions(m) {
     const s = m.specs ?? {};
     const qs = [];
-    // 2相の基準機は、B相を使っていなければ置き換えの幅が変わる（D2・D17。rework は順5）
+    // 2相の基準機は、B相を使っていなければ置き換えの幅が変わる（D2・D17。rework のカードの「B相を使わない」の行とつながる）
     if (s.inputPhases === 2) qs.push('B相の配線を使っているか（この型式は入力が2回路です）');
     if (typeof s.output2Signal === 'string') qs.push('第2出力（OUT2）の配線を使っているか');
+    // スイッチで選ぶ入力も、今の設定が候補の入力と同じ分類かで決まる（17-6。第1出力の問いと同じ考え方。D4）。
+    // 同じ種類の問い（ディップスイッチの設定）の中では、入力を第1出力より前に置く（型式コードを左から読む順。`summary` と同じ）
+    const inRow = typeof s.inputSignal === 'string' ? signalRowOf('input', s.inputSignal) : null;
+    if (inRow?.mode === 'selectable') {
+      qs.push(`入力のディップスイッチを今どれに設定しているか（${inRow.classes.join('・')}）`);
+    }
     // スイッチで選ぶ出力は、今の設定が候補の出力と同じ分類かで決まる（D4）
     const out1 = typeof s.output1Signal === 'string' ? signalRowOf('output', s.output1Signal) : null;
     if (out1?.mode === 'selectable') {

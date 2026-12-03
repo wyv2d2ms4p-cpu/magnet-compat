@@ -2733,6 +2733,7 @@
     "specs": {
       "inputSignal": "無電圧スイッチ",
       "inputPhases": 2,
+      "phaseOutputAssign": "各相を第1・第2出力に分配",
       "output1Signal": "12V電圧パルス",
       "output2Signal": "12V電圧パルス",
       "output1MaxFreqHz": 100000,
@@ -2772,6 +2773,7 @@
     "specs": {
       "inputSignal": "RS-422 ラインドライバ・パルス",
       "inputPhases": 2,
+      "phaseOutputAssign": "入力1を第1出力・入力2を第2出力",
       "output1Signal": "24V 電圧パルス",
       "output2Signal": "24V 電圧パルス",
       "output1MaxFreqHz": 50000,
@@ -2808,6 +2810,7 @@
     "specs": {
       "inputSignal": "RS-422 ラインドライバ・パルス",
       "inputPhases": 2,
+      "phaseOutputAssign": "入力1を第1出力・入力2を第2出力",
       "output1Signal": "12V 電圧パルス",
       "output2Signal": "12V 電圧パルス",
       "output1MaxFreqHz": 100000,
@@ -2844,6 +2847,7 @@
     "specs": {
       "inputSignal": "RS-422 ラインドライバ・パルス",
       "inputPhases": 2,
+      "phaseOutputAssign": "入力1を第1出力・入力2を第2出力",
       "output1Signal": "オープンコレクタ",
       "output2Signal": "オープンコレクタ",
       "output1MaxFreqHz": 100000,
@@ -2880,6 +2884,7 @@
     "specs": {
       "inputSignal": "12V、24V電圧パルス",
       "inputPhases": 2,
+      "phaseOutputAssign": "入力1を第1出力・入力2を第2出力",
       "output1Signal": "RS-422ラインドライバ・パルス",
       "output2Signal": "RS-422ラインドライバ・パルス",
       "output1MaxFreqHz": 100000,
@@ -2916,6 +2921,7 @@
     "specs": {
       "inputSignal": "12V、24V電圧パルス",
       "inputPhases": 2,
+      "phaseOutputAssign": "入力1を第1出力・入力2を第2出力",
       "output1Signal": "12V 電圧パルス",
       "output2Signal": "12V 電圧パルス",
       "output1MaxFreqHz": 100000,

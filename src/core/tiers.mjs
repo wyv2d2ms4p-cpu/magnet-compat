@@ -29,6 +29,9 @@ export const TIERS = [
 /** 口が返してよい段。上の2段は `computeCompatibles` の振り分けで決まり、口からは足せない */
 const LOWER_TIERS = ['classMatch', 'rework'];
 
+/** 口が返してよい台数（`resolveAlternate` の JSDoc） */
+export const ALLOWED_QTY = [1, 2, 4];
+
 /**
  * 確認項目の4状態。印と文言はコアが持つ（設計 2-1）。
  *
@@ -138,6 +141,18 @@ export const COMPARES = {
     if (bv === cv) return { verdict: 'match', relation: 'equal' };
     return cv < bv ? { verdict: 'match', relation: 'within' } : { verdict: 'mismatch', relation: 'outside' };
   },
+  /**
+   * 同じなら「同じ」、違えば「現場で確認」（`docs/design-insulation-converter.md` 17-11 の3）。
+   * 違いがあること自体は資料で分かっていて、現場で確かめれば使える違いの項目に使う（絶縁変換器の
+   * 接点に流れる電流・組み合わせの構成など）。`equal` で比べると「違う」（使えない側）に寄る。
+   * 状態のために集合や区間へ置き換える細工（`set` の overlap を作るなど）をカテゴリにさせないため、比べ方として持つ。
+   * 中身の比べ方は `equal` と同じ（配列・オブジェクトは中身で比べる）。値の欠けは `compareValues` が先に `unknown` にする。
+   */
+  equalOrField(b, c) {
+    return JSON.stringify(b) === JSON.stringify(c)
+      ? { verdict: 'match', relation: 'equal' }
+      : { verdict: 'match', relation: 'unequal' };
+  },
 };
 
 /** 比べ方の入口。値の欠けはここで一度だけ見るので、個々の比べ方は欠けを気にしない */
@@ -166,20 +181,27 @@ export function checkStateOf(result) {
  * 値の表示は `format`、無い値は「―」。文面は事実と「何を確かめるか」まで。
  *
  * 任意の2つ：
- * - `applies(m, c)` … その組に意味の無い項目を出さない（1出力型どうしの「出力間の絶縁」など）。
+ * - `applies(m, c, place)` … その組に意味の無い項目を出さない（1出力型どうしの「出力間の絶縁」など）。
  *   出さないのは「該当しない」組だけで、値が無い組は従来どおり「未登録」で出す（11-2-3）
  * - `compareBy(v)` … 比べる量と見せる値を分ける（出典つきの文を見せ、順序だけで比べるなど）。
  *   値が無いときは呼ばないので、欠けは従来どおり `unknown` になる
+ *
+ * `place` は候補の置き場所 `{ tier, qty, rule }`（段・台数・ルール名。`docs/design-insulation-converter.md` 17-7 の3）。
+ * `applies(m, c, place)` と `read(d, 相手の機器, place)` の3つ目の引数で読める（17-11）。
+ * 同じ型式の組でも、台数や組み合わせのルールで出す行と値が変わる（「相ごとに1台」なら構成の行を出し、
+ * 入力の相数の行は構成の行と重なるので出さない）ため、カードを作る前の素の機器だけでは決められない。
+ * 省くと `{}` で、段・台数・ルールを知らない呼び出し（検査から直接呼ぶなど）では、どれも undefined に見える。
+ * 既存の `applies(m, c)`・`read(d)` は3つ目の引数を使わないので、そのまま動く。
  */
-export function checkRows(category, m, c) {
-  const defs = (category.checkDefs || []).filter((def) => typeof def.applies !== 'function' || def.applies(m, c));
+export function checkRows(category, m, c, place = {}) {
+  const defs = (category.checkDefs || []).filter((def) => typeof def.applies !== 'function' || def.applies(m, c, place));
   const order = CHECK_STATES.map((s) => s.id);
   const rows = defs.map((def) => {
     if (!def.key || !def.label || typeof def.read !== 'function' || !def.compare) {
       throw new Error(`checkDefs の項目には key・label・read・compare が要ります: ${def.key || def.label || '(名前なし)'}`);
     }
-    const bv = def.read(m);
-    const cv = def.read(c);
+    const bv = def.read(m, c, place);
+    const cv = def.read(c, m, place);
     const by = (v) => (typeof def.compareBy === 'function' && !absent(v) ? def.compareBy(v) : v);
     const result = compareValues(def.compare, by(bv), by(cv), def);
     const state = checkStateOf(result);
@@ -265,7 +287,12 @@ export function cardGuide(category, m, c, rows) {
  * **口は型式の文字列を作れない**（設計 1-2 の3、引き継ぎ書 §2 ルール2）。部品は
  * `store.byId` で解決できる id だけで、画面の型式は登録された綴りのまま。
  * 知らないキー（`model` など）を黙って読み飛ばすと、口が綴りを作った跡が残らないので止める。
- * 並びは同じ型式1件（qty 1 か 2）に限る。違う型式の組は当面出さない（D3）。
+ * 並びは同じ型式1件に限る。違う型式の組は当面出さない（D3）。
+ *
+ * 台数は `ALLOWED_QTY`（1・2・4）だけ。4 は「出力ごとに1台（相ごとに2台）」（D99。
+ * `docs/design-insulation-converter.md` 17-7 の1）で足した。数を開いた範囲（1以上など）にせず閉じた値にするのは、
+ * ルールの書き間違い（3台・5台）を画面に出す前に例外で止めるため。台数の意味はルールが決めていて、
+ * どの組み合わせにも当てはまる「何台まで」は無い。
  */
 function resolveAlternate(alt, m) {
   const where = `${m.model} の alternates`;
@@ -288,7 +315,7 @@ function resolveAlternate(alt, m) {
   const d = store.byId.get(part.id);
   if (!d) throw new Error(`${where}: 登録に無い id ${JSON.stringify(part.id)} を返しました`);
   if (d.category !== m.category) throw new Error(`${where}: 別カテゴリの id ${part.id} を返しました`);
-  if (part.qty !== 1 && part.qty !== 2) throw new Error(`${where}: qty は 1 か 2 です（${part.id}: ${part.qty}）`);
+  if (!ALLOWED_QTY.includes(part.qty)) throw new Error(`${where}: qty は ${ALLOWED_QTY.join('・')} のどれかです（${part.id}: ${part.qty}）`);
   return { device: d, qty: part.qty, rule: alt.rule || '' };
 }
 
@@ -309,12 +336,25 @@ export function tiersOf(list, m, category, ctx = {}) {
 
   // 1つの型式は1つの段だけ。上の段が勝つ（設計 1-2 の1）。基準機自身も最初から埋めておく
   const taken = new Set([m.id, ...list.map((c) => c.id)]);
+  /*
+   * rework の段の中だけは、同じ型式を rule 違いで複数枚出す（`docs/design-insulation-converter.md` 17-7 の2）。
+   * 同じ型式でも、相ごとに1台（× 2台）と B相を使わない場合（× 1台）は配線も台数も違う別の置き換えで、
+   * id だけで重複を見ると後のほうが黙って消える。重複は id と rule の組で見る。
+   * 上の段・classMatch に出た型式を rework から除く決まり（`taken`）と、classMatch の重複（id だけ）は変えない。
+   */
+  const takenRework = new Set();
   const wanted = normalizeMounting(ctx.mounting) || m.mounting;
   const resolved = (category.alternates(m, ctx) || []).map((alt) => ({ alt, ...resolveAlternate(alt, m) }));
   for (const tier of LOWER_TIERS) {
     for (const { alt, device: a, qty, rule } of resolved) {
       if (alt.tier !== tier || taken.has(a.id) || isSeriesScope(a)) continue;
-      taken.add(a.id);
+      if (tier === 'rework') {
+        const key = `${a.id}\t${rule}`;
+        if (takenRework.has(key)) continue;
+        takenRework.add(key);
+      } else {
+        taken.add(a.id);
+      }
       const trustworthy = dimsTrustworthy(a, m);
       // 上の段のカードと同じ派生値を持たせる（取付・寸法のバッジを下の段だけ欠かさない）
       const card = {
@@ -327,9 +367,12 @@ export function tiersOf(list, m, category, ctx = {}) {
         diff: trustworthy ? dimDiff(a.dims, m.dims) : null,
         ...category.enrich(a, m, ctx),
       };
-      const checks = checkRows(category, m, a);
-      // 要約とやることはここで作る（描画の中で作ると、例外が画面を開くまで出ない。node の検査で全組を通す）
-      tiers[tier].push({ ...card, tier, qty, rule, checks, guide: cardGuide(category, m, card, checks) });
+      const place = { tier, qty, rule };
+      const checks = checkRows(category, m, a, place);
+      // 要約とやることはここで作る（描画の中で作ると、例外が画面を開くまで出ない。node の検査で全組を通す）。
+      // やることの文（`todo(row, m, c)`）が台数やルールを読めるよう、段・台数・ルールを足したカードを渡す
+      const placed = { ...card, ...place };
+      tiers[tier].push({ ...placed, checks, guide: cardGuide(category, m, placed, checks) });
     }
   }
   return tiers;

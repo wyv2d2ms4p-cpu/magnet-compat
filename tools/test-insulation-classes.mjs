@@ -16,12 +16,12 @@ import { readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { loadDevices, devicesOf } from '../src/core/store.mjs';
+import { loadDevices, devicesOf, store } from '../src/core/store.mjs';
 import { getCategory } from '../src/core/registry.mjs';
 import { computeCompatibles } from '../src/core/compat.mjs';
 import { computeTiers, checkRows } from '../src/core/tiers.mjs';
 import { signalRowOf, SIGNAL_CLASS_ROWS } from '../src/categories/insulation-signal-classes.mjs';
-import { OUTPUT_ISOLATION_UNREADABLE } from '../src/categories/insulation.mjs';
+import { OUTPUT_ISOLATION_UNREADABLE, REWORK_RULES, PHASE_OUTPUT_ASSIGNS, CONTACT_5V_CLASS } from '../src/categories/insulation.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -57,6 +57,8 @@ const lowerIdsOf = (m) => {
   const exact = new Set(computeCompatibles(m, cat, {}).map((c) => c.id));
   return new Set(cat.alternates(m).filter((t) => t.tier === 'classMatch').flatMap((t) => t.parts.map((p) => p.id)).filter((id) => !exact.has(id)));
 };
+
+const rowOf = (checks, key) => checks.find((r) => r.key === key);
 
 /* ---- 1. 上の2段は変わらない ---- */
 
@@ -150,9 +152,137 @@ check(`分類が一致・違いありの辺は ${classEdges.length} 本（パル
   `パルス側: ${pulseNames.join(' / ') || '0本'} / 表に無い辺: ${analogExtra.join(' / ') || '0本'} / 表にあって無い辺: ${analogLack.join(' / ') || '0本'}`);
 check(`分類が一致・違いありの辺 ${classEdges.length} 本はすべて別メーカー`,
   classEdges.length > 0 && classEdges.every(({ c }) => !c.sameMaker));
+/* ---- 2-1. 配線変更または台数増（rework）の段（docs/design-insulation-converter.md 17-3・17-8。D96〜D99） ---- */
+
+/**
+ * もとは「配線変更または台数増の辺は0本（D1 の間は作らない。順5）」だった検査を、名前と中身を合わせて直したもの（17-8）。
+ * D96 で D1 が解け、WRPP-A1NNR-M2 にだけ 17-3 の表の6枚が出る。カードは「基準・候補・台数・ルール」の組で、
+ * 表と集合で突き合わせる（本数だけだと、同じ本数の別の組に入れ替わっても気づけない）。
+ * どの基準機でも WRPP 以外に rework が出ないことも同じ検査で見る（RPPD を含む。17-3 の見分けが効いていること）。
+ */
+const REWORK_TABLE = [
+  ['WRPP-A1NNR-M2', 'WGP-FZ-14FK-1', 2, REWORK_RULES.perPhase],
+  ['WRPP-A1NNR-M2', 'WGP-FZ-14FK-1', 1, REWORK_RULES.noPhaseB],
+  ['WRPP-A1NNR-M2', 'WGP-FZ-14FC-1', 2, REWORK_RULES.perPhaseOneOutput],
+  ['WRPP-A1NNR-M2', 'WGP-FZ-14FC-1', 4, REWORK_RULES.perOutput],
+  ['WRPP-A1NNR-M2', 'WGP-FZ-14FC-3', 2, REWORK_RULES.perPhaseOneOutput],
+  ['WRPP-A1NNR-M2', 'WGP-FZ-14FC-3', 4, REWORK_RULES.perOutput],
+];
+// ルール名の綴りは 17-3 の表の `rule` の列そのもの。コードの定数を直しても表と食い違えば落ちるよう、文書の綴りでも見る
+const REWORK_RULE_SPELLINGS = ['相ごとに1台', 'B相を使わない場合 1台', '相ごとに1台（出力1点）', '出力ごとに1台（相ごとに2台）'];
 const reworkEdges = lowerEdges('rework');
-check('配線変更または台数増の辺は0本（D1 の間は作らない。順5）', reworkEdges.length === 0,
-  reworkEdges.map(({ m, c }) => `${m.model} → ${c.model}`).join(' / '));
+const reworkKey = ([m, c, qty, rule]) => `${m} → ${c} × ${qty}（${rule}）`;
+const gotRework = reworkEdges.map(({ m, c }) => reworkKey([m.model, c.model, c.qty, c.rule]));
+const wantRework = REWORK_TABLE.map(reworkKey);
+check(`配線変更または台数増が必要の段は、WRPP-A1NNR-M2 の ${wantRework.length} 枚（17-3 の表の候補・台数・ルール）だけ`
+  + `（実際 ${gotRework.length} 枚。ほかの基準機は0枚）`,
+  gotRework.length === wantRework.length && new Set(gotRework).size === gotRework.length
+  && wantRework.every((x) => gotRework.includes(x))
+  && JSON.stringify(Object.values(REWORK_RULES)) === JSON.stringify(REWORK_RULE_SPELLINGS),
+  `表に無い: ${gotRework.filter((x) => !wantRework.includes(x)).join(' / ') || '0枚'} / 表にあって無い: ${wantRework.filter((x) => !gotRework.includes(x)).join(' / ') || '0枚'}`);
+
+const wrpp = all.find((d) => d.model === 'WRPP-A1NNR-M2');
+const wrppTiers = wrpp ? tiersOfModel.get(wrpp.model) : null;
+const twoPhaseBases = all.filter((d) => d.specs?.inputPhases === 2);
+const otherRework = all.filter((m) => m.id !== wrpp?.id).flatMap((m) => tiersOfModel.get(m.model).rework.map((c) => `${m.model} → ${c.model}`));
+check(`WRPP-A1NNR-M2 の後継・判定一致・分類が一致は0件のまま。2相の基準機 ${twoPhaseBases.length} 件のうち WRPP 以外（RPPD）にも、`
+  + '1相の基準機にも、配線変更または台数増の候補は出ない',
+  !!wrppTiers && wrppTiers.successor.length + wrppTiers.exact.length + wrppTiers.classMatch.length === 0
+  && twoPhaseBases.length === 6 && otherRework.length === 0,
+  wrpp ? `WRPP の上の3段 ${wrppTiers.successor.length}/${wrppTiers.exact.length}/${wrppTiers.classMatch.length} / ほかの基準機の rework: ${otherRework.join(' / ') || '0枚'}` : 'WRPP-A1NNR-M2 が data に無い');
+
+/**
+ * 相と出力の割り付け（`phaseOutputAssign`）が見分けていることを、RPPD-DD4NN1N-R で見る（17-3）。
+ * RPPD-DD4NN1N-R は入力の分類（電圧パルス入力）と出力（12V電圧パルス出力）が WGP-FZ と重なるので、割り付けを
+ * WRPP と同じ「分配」に書き換えた仮想のレコード（検査の中だけ。`data/` には入れない）では rework が出る。
+ * 実データの0枚が、分類の重なりが無いからではなく、割り付けの値で止めていることを示す（空振りでない）。
+ */
+const dd4 = all.find((d) => d.model === 'RPPD-DD4NN1N-R');
+const dd4Split = dd4 && { ...dd4, id: 'VIRTUAL_RPPD_DD4NN1N_R_SPLIT', model: 'RPPD-DD4NN1N-R（仮想・分配）',
+  specs: { ...dd4.specs, phaseOutputAssign: PHASE_OUTPUT_ASSIGNS.split } };
+// カードは作らず、口（`alternates`）の戻り値で見る。仮想の基準機には実データに無い組（MS3749 の電圧パルス入力の型式）も
+// 候補に入り、その組の確認項目（第1出力 最大周波数の違い）は文を持たない。見たいのは割り付けで止めているかだけなので、カードの文に依らない形にする
+const dd4SplitRework = dd4 ? (() => {
+  loadDevices([...all, dd4Split]);
+  try { return cat.alternates(dd4Split).filter((t) => t.tier === 'rework').map((t) => ({ model: store.byId.get(t.parts[0].id).model, qty: t.parts[0].qty })); }
+  finally { loadDevices(all); }
+})() : [];
+check(`RPPD-DD4NN1N-R（入力1を第1出力・入力2を第2出力）は rework が0枚で、割り付けだけを「分配」に変えた仮想のレコードでは`
+  + ` ${dd4SplitRework.length} 枚出る（割り付けの値で見分けている）`,
+  !!dd4 && dd4.specs.phaseOutputAssign === PHASE_OUTPUT_ASSIGNS.perInput && tiersOfModel.get(dd4.model).rework.length === 0
+  && dd4SplitRework.length > 0,
+  dd4 ? dd4SplitRework.map((c) => `${c.model} × ${c.qty}`).join(' / ') || '仮想でも0枚' : 'RPPD-DD4NN1N-R が data に無い');
+
+/**
+ * 分類の重なり（D96・17-4）。WGP-FZ の入力 14 は「接点入力（検出 5V）」を含み、MS3749 の「接点・オープンコレクタ入力」
+ * （接点に約12V を掛ける）を含まない（12-6 の決定2）。WRPP の入力は「接点入力（検出 5V）」だけ。
+ */
+const fzAll = all.filter((d) => d.series === 'WGP-FZ');
+const fzInputs = fzAll.map((d) => signalRowOf('input', d.specs.inputSignal));
+check(`WGP-FZ ${fzAll.length} 件の入力の分類は「${CONTACT_5V_CLASS}」と「電圧パルス入力」をスイッチで選ぶ（selectable）形で、`
+  + '「接点・オープンコレクタ入力」を含まない。WRPP の入力は「接点入力（検出 5V）」',
+  fzAll.length === 3 && fzInputs.every((r) => r.mode === 'selectable' && r.classes.includes(CONTACT_5V_CLASS)
+    && r.classes.includes('電圧パルス入力') && !r.classes.includes('接点・オープンコレクタ入力'))
+  && !!wrpp && JSON.stringify(signalRowOf('input', wrpp.specs.inputSignal).classes) === JSON.stringify([CONTACT_5V_CLASS]),
+  fzInputs.map((r) => `${r.classes.join('・')}（${r.mode}）`).join(' / '));
+
+/**
+ * 17-4 の「両側が同じ selectable の行」の組（WGP-FZ どうし・WGP-FZ と FV）は、入力の分類が equal の「同じ」のまま。
+ * 実データでその組が下の段に何本あるかも数えて名前に出す（17-4 は PR-B で数えると書いた）。
+ */
+const fvAll = all.filter((d) => d.series === 'WGP-FV');
+const samePairs = [...fzAll, ...fvAll].flatMap((m) => [...fzAll, ...fvAll].filter((c) => c.id !== m.id).map((c) => ({ m, c })));
+const notSame = samePairs.filter(({ m, c }) => rowOf(checkRows(cat, m, c), 'inputClass')?.state !== 'same');
+const sameLower = samePairs.filter(({ m, c }) => ['classMatch', 'rework'].some((t) => tiersOfModel.get(m.model)[t].some((x) => x.id === c.id)));
+check(`WGP-FZ・WGP-FV どうしの組 ${samePairs.length} 通りは、入力信号の分類が「同じ」のまま（下の段にある組は ${sameLower.length} 本）`,
+  samePairs.length === 20 && notSame.length === 0,
+  notSame.map(({ m, c }) => `${m.model} → ${c.model}`).slice(0, 5).join(' / '));
+
+/**
+ * rework のカードの確認項目（17-5-1・17-11・17-8）。6枚のカードを集め、次を見る。
+ *   - 全カードに「構成」があり「現場で確認」。「入力の相数」と「入力の H と見る電圧」は出さない
+ *   - 「接点に流れる電流」が「現場で確認」で、基準 10mA・候補 1mA が読める
+ *   - 出力1点の2台に「出せない出力」、4台に「1つの接点に2台」（検出電流の文）、1台に「B相を使わない」
+ *   - 出力1点の2つのルールでは「第2出力の分類」を出さない（17-11 の2）
+ *   - 取付スペースのやることに台数（カードの qty）が出る
+ */
+const reworkCards = reworkEdges.map(({ c }) => c);
+const byRule = (rule) => reworkCards.filter((c) => c.rule === rule);
+const rowIn2 = (card, key) => card.checks.find((r) => r.key === key);
+const reworkBad = [];
+for (const c of reworkCards) {
+  const where = `${c.model} × ${c.qty}`;
+  if (rowIn2(c, 'layout')?.state !== 'field') reworkBad.push(`${where}: 構成が現場で確認でない`);
+  if (rowIn2(c, 'inputPhases')) reworkBad.push(`${where}: 入力の相数の行が出る`);
+  if (rowIn2(c, 'inputHighV')) reworkBad.push(`${where}: 入力の H と見る電圧の行が出る`);
+  const cur = rowIn2(c, 'contactCurrent');
+  if (cur?.state !== 'field' || !cur.base.includes('10mA') || !cur.cand.includes('1mA')) reworkBad.push(`${where}: 接点に流れる電流 ${JSON.stringify(cur)}`);
+  const oneOut = [REWORK_RULES.perPhaseOneOutput, REWORK_RULES.perOutput].includes(c.rule);
+  if (oneOut === !!rowIn2(c, 'output2Class')) reworkBad.push(`${where}: 第2出力の分類の行の有無が違う`);
+  if ((c.rule === REWORK_RULES.perPhaseOneOutput) !== (rowIn2(c, 'outputsLost')?.state === 'field')) reworkBad.push(`${where}: 出せない出力`);
+  const shared = rowIn2(c, 'sharedContact');
+  if ((c.rule === REWORK_RULES.perOutput) !== (shared?.state === 'field' && shared.note.includes('1つの接点に2台分の検出電流が流れます'))) reworkBad.push(`${where}: 1つの接点に2台`);
+  if ((c.rule === REWORK_RULES.noPhaseB) !== (rowIn2(c, 'phaseBUnused')?.state === 'field')) reworkBad.push(`${where}: B相を使わない`);
+  if (!c.guide.todos.some((t) => t.startsWith(`${c.qty} 台分の取付スペースを確認する`))) reworkBad.push(`${where}: 取付スペースの台数`);
+}
+check(`配線変更または台数増のカード ${reworkCards.length} 枚の確認項目：構成・接点に流れる電流（基準 10mA・候補 1mA）が「現場で確認」、`
+  + '出力1点の2台に「出せない出力」、4台に「1つの接点に2台」（検出電流の文）、1台に「B相を使わない」があり、'
+  + '入力の相数・H と見る電圧と、出力1点のルールの第2出力の分類は出ない。取付スペースに台数が出る',
+  reworkCards.length === 6 && byRule(REWORK_RULES.perPhaseOneOutput).length === 2 && byRule(REWORK_RULES.perOutput).length === 2
+  && byRule(REWORK_RULES.noPhaseB).length === 1 && reworkBad.length === 0,
+  reworkBad.slice(0, 5).join(' / ') || `${reworkCards.length} 枚`);
+
+/**
+ * やることの並び（17-5-1）。rework の行（構成 → 出せない出力 / 1つの接点に2台 / B相を使わない）が電源電圧より前に来る。
+ */
+const orderBad = reworkCards.filter((c) => {
+  const t = c.guide.todos;
+  const power = t.findIndex((x) => x.startsWith('盤の電源電圧'));
+  const layoutText = cat.checkDefs.find((d) => d.key === 'layout').todo(rowIn2(c, 'layout'), wrpp, c);
+  return !(t[0] === layoutText && power === (c.rule === REWORK_RULES.perPhase ? 1 : 2));
+});
+check('配線変更または台数増のカードのやることは、構成の行が先頭で、ルールの行（出せない出力・1つの接点に2台・B相を使わない）が電源電圧より前に並ぶ',
+  reworkCards.length === 6 && orderBad.length === 0, orderBad.map((c) => `${c.model} × ${c.qty}: ${c.guide.todos.join(' | ')}`).join(' // '));
 
 /* ---- 2-2. WVP-FZH の入力 12 は「電圧パルス入力」と別の分類（D94） ---- */
 
@@ -324,7 +454,6 @@ check('第2出力が covers の候補では、やることに第2出力のスイ
  * 向きの違う組が実在すること、その組は「同じ」の側がいつも候補のほうが広いこと、比べ方を対称な
  * `range` に差し替えると向きの違う組が0本になること（この検査が空振りしていないこと）を見る。
  */
-const rowOf = (checks, key) => checks.find((r) => r.key === key);
 const reverseOf = (m, c) => tiersOfModel.get(c.model).classMatch.find((x) => x.id === m.id);
 function directional(category, key) {
   const out = [];
@@ -456,7 +585,11 @@ const lowerCardsWithVirtual = (() => {
   SIGNAL_CLASS_ROWS.push(...virtualRows);
   try {
     loadDevices([...all, vFast, vSameRes]);
-    const cards = devicesOf('insulation').flatMap((m) => computeTiers(m, cat, {}).classMatch.map((c) => ({ m, c })));
+    // 下の段の両方（分類が一致・配線変更または台数増）。rework のカードの新しい項目（構成など）も、やることの文と並びを見る
+    const cards = devicesOf('insulation').flatMap((m) => {
+      const t = computeTiers(m, cat, {});
+      return [...t.classMatch, ...t.rework].map((c) => ({ m, c }));
+    });
     return { cards, error: '' };
   } catch (e) {
     return { cards: [], error: e.message };
@@ -528,9 +661,11 @@ const lineCountBad = lowerCardsWithVirtual.cards.filter(({ c }) => {
 });
 const openKeys = new Set(openRows.map(({ r }) => r.key));
 const analogOpen = ['inputResistance', 'outputLoad', 'responseUs'].filter((k) => openKeys.has(k));
-check(`絶縁変換器の下の段の全カード（${lowerCardsWithVirtual.cards.length} 枚。実データ ${classEdges.length} 枚〔パルス側 ${pulseClassEdges.length}・アナログ側 ${analogClassEdges.length}〕＋仮想の組）で、`
+check(`絶縁変換器の下の段の全カード（${lowerCardsWithVirtual.cards.length} 枚。実データ ${classEdges.length + reworkEdges.length} 枚`
+  + `〔分類が一致 ${classEdges.length}（パルス側 ${pulseClassEdges.length}・アナログ側 ${analogClassEdges.length}）・配線変更または台数増 ${reworkEdges.length}〕＋仮想の組）で、`
   + `「違う」「現場で確認」の項目すべて（${openRows.length} 行）にやることの文と並びがある`,
-  !lowerCardsWithVirtual.error && lowerCardsWithVirtual.cards.length > classEdges.length && classEdges.length > 0
+  !lowerCardsWithVirtual.error && lowerCardsWithVirtual.cards.length > classEdges.length + reworkEdges.length && classEdges.length > 0
+  && reworkEdges.length > 0 && lowerCardsWithVirtual.cards.filter(({ c }) => c.tier === 'rework').length === reworkEdges.length
   && openRows.length > 0 && noTodo.length === 0 && lineCountBad.length === 0 && analogOpen.length === 3,
   lowerCardsWithVirtual.error || [
     noTodo.map(({ m, c, r }) => `${m.model} → ${c.model}: ${r.key}`).join(' / '),

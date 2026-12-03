@@ -15,6 +15,7 @@ import { normLoose } from '../src/core/util.mjs';
 import { getCategory, allCategories, distinguishingSpec } from '../src/core/registry.mjs';
 import { isSeriesScope } from '../src/core/compat.mjs';
 import { SIGNAL_CLASS_NAMES, SIGNAL_CLASS_ROWS, SIGNAL_FIELD_OF_KEY } from '../src/categories/insulation-signal-classes.mjs';
+import { PHASE_OUTPUT_ASSIGNS, CONTACT_5V_CLASS } from '../src/categories/insulation.mjs';
 import {
   TOP_LEVEL, SPEC_MAP, THERMAL_RANGE, SPECIAL_LLK_METHOD, SPECIAL_DISTANCE_KEY,
   EVIDENCE_SOURCE_KEYS, DROPPED, EVIDENCE_STATES, EVIDENCE_ASPECTS,
@@ -722,6 +723,43 @@ check(`絶縁変換器のパルス側（第1出力を持つ ${pulseSide.length} 
   }
 });
 
+// ---- 追加: 入力の相と出力の割り付け ----------------------------------------
+
+/**
+ * `specs.phaseOutputAssign`（入力の相と出力の割り付け。`docs/design-insulation-converter.md` 17-3・17-5-2）の検査。
+ *
+ * 絶縁変換器の `alternates` は、この値が「各相を第1・第2出力に分配」の2相の基準機にだけ、相ごとに1台などの
+ * 組み合わせ（`rework`）を返す。2相の型式で付け忘れると、その型式の組み合わせが黙って消える（分配の型式なら）。
+ * 「無いから分配でない」とはみなさず、ここで落とす（CLAUDE.md「解析できないから一致とみなす」経路を作らない）。
+ * 値の綴り違いも同じく黙って「分配でない」側に倒れるので、宣言した2つ（`PHASE_OUTPUT_ASSIGNS`）以外を落とす。
+ * 1相の型式が持っていたら、それも落とす（割り付けは2相の量で、1相に持たせても判定に効かない）。
+ *
+ * 対象0件のまま「PASS」と出さないよう、2相の型式が0件なら失敗にする。宣言した値が data で1度も使われない
+ * ときも落とす（宣言が古いまま残らないように。分類表の「使われない行 0」と同じ考え方）。
+ */
+const assignValues = Object.values(PHASE_OUTPUT_ASSIGNS);
+const twoPhase = dataRecords.filter((r) => r.category === 'insulation' && r.specs?.inputPhases === 2);
+const assignHolders = dataRecords.filter((r) => 'phaseOutputAssign' in (r.specs ?? {}));
+check(`絶縁変換器の入力2相の型式 ${twoPhase.length} 件は全件が相と出力の割り付け（phaseOutputAssign）を`
+  + `宣言した${assignValues.length}つの値（${assignValues.join('／')}）のどれかで持ち、2相でない型式は持たない`, (fail) => {
+  if (!twoPhase.length) {
+    fail('入力2相の絶縁変換器が1件も無い … 対象0件のまま PASS しないよう落とす');
+    return;
+  }
+  for (const r of twoPhase) {
+    const v = r.specs.phaseOutputAssign;
+    if (!assignValues.includes(v)) {
+      fail(`${r.id} (${r.model}): specs.phaseOutputAssign=${JSON.stringify(v)} … 2相の型式は宣言した値のどれかを持つ。`
+        + '無い・綴り違いを「分配でない」とみなすと、組み合わせの候補が黙って消える');
+    }
+  }
+  for (const r of assignHolders.filter((x) => !twoPhase.includes(x))) {
+    fail(`${r.id} (${r.model}): 入力2相でないのに specs.phaseOutputAssign を持つ … 割り付けは2相の型式の量`);
+  }
+  const used = new Set(twoPhase.map((r) => r.specs.phaseOutputAssign));
+  for (const v of assignValues) if (!used.has(v)) fail(`宣言した値「${v}」が data で使われていない … 宣言を見直す`);
+});
+
 // ---- 追加: 特注コードを値として持たない ----------------------------------
 
 /**
@@ -883,6 +921,35 @@ check(`分類表の分類名はすべて宣言した一覧（${classNameCount} �
       }
     }
     for (const n of names) if (!used.has(n)) fail(`${field} の一覧の「${n}」がどの行にも使われていない`);
+  }
+});
+
+/**
+ * 分類表の「接点に流れる電流」の欄（`contactCurrent`。`docs/design-insulation-converter.md` 17-5-2・D96）。
+ *
+ * 確認項目「接点に流れる電流」はこの欄を読む。「接点入力（検出 5V）」の行が欄を持たないと、その行の型式の組で
+ * 確認項目が「未登録」になり、資料にある電流の違いが画面から消える。逆に別の分類の行が持つと、接点でない入力に
+ * 接点の電流が付く。だから「接点入力（検出 5V）」を持つ行と、欄を持つ行が同じであることを見る。
+ * 形は `{ text, src }` の2つだけで、どちらも空でない文字列（出典の無い値を置かない。3-2）。
+ * 対象0件のまま PASS しないよう、欄を持つ行が0なら失敗にする。
+ */
+const contactRows = SIGNAL_CLASS_ROWS.filter((r) => r.classes.includes(CONTACT_5V_CLASS));
+const currentRows = SIGNAL_CLASS_ROWS.filter((r) => 'contactCurrent' in r);
+check(`分類表で「${CONTACT_5V_CLASS}」を持つ行（${contactRows.map((r) => r.src).join('・') || '無し'}）だけが「接点に流れる電流」の欄を持ち、`
+  + '欄は資料の値（text）と出典（src）の文字列', (fail) => {
+  if (!contactRows.length || !currentRows.length) {
+    fail('「接点入力（検出 5V）」の行か、接点に流れる電流の欄を持つ行が0 … 対象0件のまま PASS しないよう落とす');
+    return;
+  }
+  for (const r of contactRows) if (!currentRows.includes(r)) fail(`${r.src}: 「${CONTACT_5V_CLASS}」を持つのに contactCurrent が無い`);
+  for (const r of currentRows) {
+    if (!contactRows.includes(r)) fail(`${r.src}: 「${CONTACT_5V_CLASS}」を持たないのに contactCurrent がある`);
+    const v = r.contactCurrent;
+    const keys = v && typeof v === 'object' ? Object.keys(v).sort().join(',') : '';
+    if (keys !== 'src,text') fail(`${r.src}: contactCurrent のキーは text・src の2つ（${keys || JSON.stringify(v)}）`);
+    else if (typeof v.text !== 'string' || !v.text.trim() || typeof v.src !== 'string' || !v.src.trim()) {
+      fail(`${r.src}: contactCurrent の text・src は空でない文字列 … 出典の無い値を置かない`);
+    }
   }
 });
 

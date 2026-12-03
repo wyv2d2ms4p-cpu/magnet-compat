@@ -130,12 +130,25 @@ export const ADDED_SPEC_KEYS = {
    * 数値の大小で比べる唯一の量で、値を数値のまま保つため。上限で比べるのは候補の側では安全側（D51）。
    * `responseUs` を持たないレコードは持たない（`tools/verify-data.mjs` が落とす）。単位を持たない印なので、
    * 単位の接尾辞は付けない（`inputPhases` と同じ。README「データの約束」の単位の約束は物理量の話）。
+   *
+   * `phaseOutputAssign` … 入力の相と出力の割り付け（`docs/design-insulation-converter.md` 17-3・17-5-2）。
+   * **入力2相（`inputPhases: 2`）の型式だけが持ち、2相の型式は必ず持つ。** 値は2つだけで、宣言は
+   * `src/categories/insulation.mjs` の `PHASE_OUTPUT_ASSIGNS`。
+   *   - `各相を第1・第2出力に分配` … エムジー WRPP（仕様書の「2相パルス入力信号を絶縁して2出力に分配」。
+   *     `docs/msystem-wrpp-verified.md` 3章）
+   *   - `入力1を第1出力・入力2を第2出力` … エムジー RPPD（仕様書 p.8 のブロック図「入力信号1 → 第1出力、入力信号2 → 第2出力」。`docs/msystem-rppd-verified.md` 2章）
+   * 同じ「2相・2出力」でも、1台あたりの出力の点数が違う（WRPP 4点・RPPD 2点）。`inputPhases` と出力のキーの
+   * 有無だけでは2つを見分けられず、「相ごとに1台」の組み合わせ（`alternates` の `rework`）が RPPD にも当たる。
+   * 注記（`note`）の文を読んで見分けると、文を直しただけで候補が変わるので、値として持つ。
+   * キーが無いことを「分配でない」とみなさない（CLAUDE.md「解析できないから一致とみなす」経路を作らない）。
+   * 欠けと値の綴り違いは `tools/verify-data.mjs` が落とす。表示（②）には出さない（判定の材料で、
+   * 同じことを `note` が文で言っている）。
    */
   insulation: [
     'inputSignal', 'output1Signal', 'output2Signal',
     'output1MaxFreqHz', 'output2MaxFreqHz', 'powerSupply', 'option',
     'inputResistance', 'outputSignal', 'outputLoad', 'responseUs',
-    'inputPhases', 'outputLogic', 'responseBound',
+    'inputPhases', 'outputLogic', 'responseBound', 'phaseOutputAssign',
   ],
 
   /**
