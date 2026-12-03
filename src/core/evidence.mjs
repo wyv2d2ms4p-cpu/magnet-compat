@@ -6,6 +6,7 @@
  * 側面（model/dims/specs）ごとの3値に統一し、既定は unverified（安全側）とする。
  */
 import { esc } from './util.mjs';
+import { getCategory } from './registry.mjs';
 
 export const ASPECTS = ['model', 'dims', 'specs'];
 
@@ -53,7 +54,27 @@ export function evidenceRow(device) {
   }).join('');
 }
 
-/** 発注前の注意書き。状態に応じて出し分ける。 */
+/**
+ * そのレコードのカテゴリが、外形寸法を持たず取付穴を仕様で比べると宣言しているか
+ * （`registerCategory` の `mountHolesInSpecs`。docs/design-limit-switch.md 2-5 の D100）。
+ *
+ * 宣言しているカテゴリでは、外形寸法の状態は「確かめていない」ではなく「持たない」の意味になる。
+ * そこで「外形寸法が未確認」を理由に警告や「要確認」を出すと、取付穴を資料で比べている型式まで
+ * 確かめていないように読ませる（リミットスイッチの34型式すべてに出ていた）。
+ *
+ * カテゴリは呼び出し側から受け取らず、レコードの `category` から引く。`statusBadges` は①の一覧・
+ * ②・③の見出しと候補カードの4か所から呼ばれ、引数で渡させると1か所の渡し忘れで、その画面だけ
+ * 印が残る（逆に、宣言の無いカテゴリでは今までどおりなので、渡し忘れが検査で見えにくい）。
+ */
+export function holdsNoDims(device) {
+  return getCategory(device?.category)?.mountHolesInSpecs === true;
+}
+
+/**
+ * 発注前の注意書き。状態に応じて出し分ける。
+ * 仕様（`specs`）の文は全カテゴリで出す。外形寸法の文は `holdsNoDims` のカテゴリでは出さない
+ * （D100。仕様が代表値・未確認の警告は、取付穴の値そのものの確からしさの話なので残す）。
+ */
 export function warningFor(device) {
   const specs = stateOf(device, 'specs');
   const dims = stateOf(device, 'dims');
@@ -63,7 +84,7 @@ export function warningFor(device) {
   } else if (specs === 'unverified') {
     out.push('この型式の仕様は<b class="amber">未確認</b>です。発注前にメーカー仕様書で確認してください。');
   }
-  if (dims !== 'verified') {
+  if (dims !== 'verified' && !holdsNoDims(device)) {
     out.push('外形寸法・取付穴ピッチが<b class="amber">未確認</b>のため、寸法比較は行いません。');
   }
   return out;

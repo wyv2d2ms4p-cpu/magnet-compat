@@ -1,7 +1,7 @@
 /** 描画部品。3アプリに重複していたウィザード・外形図・バッジをここに集約。 */
 import { esc, num, dimDeltaText, DIM_DELTA_LEAD, successorChain } from './util.mjs';
 import { primarySpec, formatSpec } from './registry.mjs';
-import { evidenceRow, warningFor, stateOf } from './evidence.mjs';
+import { evidenceRow, warningFor, stateOf, holdsNoDims } from './evidence.mjs';
 import { CHECK_STATES } from './tiers.mjs';
 
 export function badge(ok, label, neutralLabel) {
@@ -50,13 +50,20 @@ export function dimDiagram(dims, holes) {
   </svg>`;
 }
 
-/** 生産終了 / メーカー撤退 / 検証状態の見出しバッジ */
+/**
+ * 生産終了 / メーカー撤退 / 検証状態の見出しバッジ。
+ *
+ * 「要確認」は仕様か外形寸法のどちらかが確認済みでないときに出す。外形寸法を持たないと宣言した
+ * カテゴリ（`holdsNoDims`）では仕様の状態だけで決める（D100）。外形寸法の状態を見たままにすると、
+ * そのカテゴリの全型式に「要確認」が付き、仕様が代表値の型式（311SM6-T2）の印が埋もれる。
+ */
 export function statusBadges(d) {
   let h = '';
   if (d.modelScope === 'series') h += '<span class="badge b-scope">シリーズ単位</span>';
   if (d.discontinued) h += '<span class="badge b-disc">生産終了</span>';
   if (d.makerExited) h += '<span class="badge b-disc">メーカー撤退</span>';
-  if (stateOf(d, 'specs') !== 'verified' || stateOf(d, 'dims') !== 'verified') {
+  const dimsOpen = !holdsNoDims(d) && stateOf(d, 'dims') !== 'verified';
+  if (stateOf(d, 'specs') !== 'verified' || dimsOpen) {
     h += '<span class="badge ev-warn">要確認</span>';
   }
   return h;
@@ -290,6 +297,9 @@ export function checkTable(rows) {
  * 表の中身は `checkTable` のまま変えずに `<details>` で包むだけにしてある。折りたたんでも DOM に残るので、
  * 行を `textContent` で読む検査はそのまま読める。見出しの件数は詳細に並ぶ項目の数（`guide.count`）。
  * 要約の空の行を消さずに「なし」と書くのは、行が無いと「同じ」「違う」のどちらかを読み落としたように見えるため。
+ *
+ * メーカー指定の後継品のカードも、`onSuccessor` の行が「同じ」でなかったときはこれを使う（D101）。
+ * 後継のカードの `checks`・`guide` は宣言した行だけから作られているので、件数も宣言した行の数になる。
  */
 export function lowerCardBody(c) {
   const g = c.guide;
@@ -352,8 +362,14 @@ export function candidateCard(category, m, c, index) {
    * 3方向の上に「今の機器より」を1行添える（依頼者の決定 2026-09-27）。符号だけでは、どちらから見た差かを
    * 画面から読み取れなかった。後ろの空白は「・」と同じく文字として残して画面では隠す（`.dd-sep`）。
    * 隠さないと行頭に空白が出る。残さないと textContent で「今の機器より高さ」と語がくっつく。
+   *
+   * 外形寸法を持たないと宣言したカテゴリ（`holdsNoDims`）では何も出さない（D100）。
+   * そのカテゴリの `dimsTrustworthy` は必ず偽なので、全カードに「寸法未確認」が付き、
+   * 取付穴を資料で比べた結果（バッジの「取付穴」）と食い違って読める。基準機のカテゴリで決めるのは、
+   * 候補は同じカテゴリの型式しか来ない（`resolveAlternate` が別カテゴリの id を止める）ため。
    */
-  const dimVerdict = !c.dimsTrustworthy
+  const dimVerdict = holdsNoDims(m) ? ''
+    : !c.dimsTrustworthy
     ? '<span class="dim-verdict dim">寸法未確認</span>'
     : c.diff === 0 ? '<span class="dim-verdict ok">寸法一致</span>'
     : `<span class="dim-verdict warn"><span class="dd-lead">${DIM_DELTA_LEAD}</span><span class="dd-sep"> </span>${dimDeltaText(c.dims, m.dims).split('・')
@@ -371,7 +387,10 @@ export function candidateCard(category, m, c, index) {
     c.ifaceMatch !== undefined ? badge(c.ifaceMatch, '指令I/F') : '',
   ].filter(Boolean).join('');
 
-  const panels = lower ? lowerCardBody(c) : category.detailPanels(m, c).map(panelBox).join('');
+  // 後継のカードは、`onSuccessor` の行が「同じ」でなかったときだけ `tiersOf` が `guide` を付ける（D101）。
+  // 付いたときは下の段と同じ部品で要約とやることを出し、`detailPanels` は出さない（同じ差を枠と表で
+  // 2回出さない。docs/design-common-alternates.md 2-3）。付かない後継のカードは今までどおり。
+  const panels = lower || c.guide ? lowerCardBody(c) : category.detailPanels(m, c).map(panelBox).join('');
   const qty = lower && (c.qty > 1 || c.tier === 'rework') ? ` <span class="qty">× ${num(c.qty)}台</span>` : '';
 
   return `<div class="card">

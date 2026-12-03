@@ -200,6 +200,29 @@ async function tierUnitChecks() {
   bases > 0 && bad.length === 0,
   `${bad.slice(0, 5).join(' ')}（口を宣言して対象から外したカテゴリ: ${declared.map((c) => c.id).join(' ') || 'なし'}）`);
 
+  /**
+   * 後継のカードに確認項目を付けるのは、`checkDefs` の行に `onSuccessor` を宣言したカテゴリだけ
+   * （docs/design-limit-switch.md 2-5 の D101）。上の検査は口を宣言したカテゴリ（絶縁変換器など）を外しているので、
+   * ここでは口の有無に関わらず、`onSuccessor` を宣言しない全カテゴリで後継の段が `computeCompatibles` の振り分けと
+   * 中身も並びも同じことを見る。後継のカードの枚数を名前に入れ、0枚で通る形にしない。
+   */
+  const onSucc = (c) => (c.checkDefs || []).some((d) => d.onSuccessor === true);
+  const noSuccDecl = all.filter((c) => !onSucc(c));
+  let succCards = 0;
+  const succBad = [];
+  for (const cat of noSuccDecl) {
+    for (const m of store.devicesOf(cat.id)) {
+      const want = compat.computeCompatibles(m, cat, {}).filter((c) => c.isSuccessor);
+      const got = T.computeTiers(m, cat, {}).successor;
+      succCards += got.length;
+      if (JSON.stringify(got) !== JSON.stringify(want) || got.some((c) => c.checks || c.guide)) succBad.push(`${cat.id}:${m.model}`);
+    }
+  }
+  check(`onSuccessor を宣言しない全${noSuccDecl.length}カテゴリで、後継のカード（${succCards}枚）は computeCompatibles の振り分けと`
+    + '中身も並びも同じで、確認項目・やることを持たない',
+  noSuccDecl.length > 0 && succCards > 0 && succBad.length === 0,
+  `${succBad.slice(0, 5).join(' ')}（宣言したカテゴリ: ${all.filter(onSucc).map((c) => c.id).join(' ') || 'なし'}）`);
+
   /** 4段がそれぞれ1件以上。基準機自身・シリーズ単位・上の段の型式・重複は下の段に入らない */
   const t10 = T.computeTiers(byId('DUMMY-10'), dummy, {});
   const counts = T.TIERS.map((t) => t10[t.id].length);

@@ -2900,6 +2900,109 @@ check('TH-N20KP・TH-N20TAKP・TH-N60KP の②の注記が、それぞれの母�
   kpGuide.every((r) => r.says && r.jump.model === r.parent && r.jump.ambiguous === 0 && r.chain.startsWith(`${r.parent} → ${r.succ}`)),
   kpGuide.map((r) => `${r.kp}: 案内 ${r.says ? 'あり' : '無し'} / ${r.parent}→${r.jump.model} / 欄 ${r.chain || '無し'}`).join(' / '));
 
+/* ---- 外形寸法を持たないカテゴリの警告と印（docs/design-limit-switch.md 2-5 の D100） ---- */
+
+/**
+ * **リミットスイッチ・マイクロスイッチは、外形寸法の未確認を理由にした警告・「要確認」・「寸法未確認」を出さない。**
+ *
+ * このカテゴリは外形寸法（`dims`）を持たず、取付穴を仕様（`specs`）に持って資料で比べる（`mountHolesInSpecs`）。
+ * 外形寸法の状態で警告と印を出すと、34型式すべてに「要確認」と「未確認のため寸法比較は行いません」が付いていた。
+ * 見ること：
+ * - ①の一覧・②の見出し・③の見出しと候補カードの「要確認」は、仕様の状態だけで決まる。
+ *   仕様が代表値の 311SM6-T2 には残り、ほかの33型式には出ない（印が消えすぎる壊れ方も止める）
+ * - ②の外形寸法の警告が出ず、仕様の代表値の警告は 311SM6-T2 に残る
+ * - ②の外形図の場所は「未確認」と言わず、取付穴を仕様欄で比べると案内する
+ * - ③のカードに「寸法未確認」（`dim-verdict`）が出ない
+ * - 出典の欄の「寸法 未確認」は変えない（資料の状態をそのまま示す欄。2-5）
+ * - 宣言の無いカテゴリ（絶縁変換器の M2VS-4A-R/K/N。仕様は確認済・外形寸法は未確認）では、今までどおり全部出る
+ *
+ * 文言の照合に使う語は警告の本文の一部で、画面の色や記号ではない（`CLAUDE.md`「色コードを検査に直書きしない」）。
+ */
+const DIMS_WARN = '外形寸法・取付穴ピッチが未確認';
+const DIMS_NONE_OLD = '外形寸法は未確認のため図を表示しません。';
+const DIMS_NONE_LS = '外形寸法は登録していません（取付穴は仕様欄で比べます）。';
+async function dimsScreens(cat, model) {
+  await gotoCategory(cat);
+  await search(model);
+  const reached = await page.waitForSelector('.model.big', { timeout: 3000 })
+    .then(async () => (await page.textContent('.model.big')).trim() === model, () => false);
+  if (!reached) return { reached: false };
+  const confirm = await page.evaluate(() => ({
+    headBadges: [...document.querySelectorAll('#app > .panel .card-head .maker .badge')].map((e) => e.textContent.trim()),
+    warns: [...document.querySelectorAll('#app .warn')].map((e) => e.textContent.replace(/\s+/g, ' ').trim()),
+    dimNone: document.querySelector('#app .dim-none')?.textContent.trim() ?? null,
+    svg: !!document.querySelector('#app > .panel > svg'),
+    dimsEvidence: [...document.querySelectorAll('#app .evidence .badge')].map((e) => e.textContent.replace(/\s+/g, ' ').trim())
+      .find((t) => t.startsWith('寸法')) ?? null,
+  }));
+  await page.click('[data-act="step"][data-v="3"]');
+  await page.waitForTimeout(150);
+  const result = await page.evaluate(() => ({
+    headBadges: [...document.querySelectorAll('.result-head .badge')].map((e) => e.textContent.trim()),
+    cards: [...document.querySelectorAll('#app > .card')].map((el) => ({
+      model: el.querySelector('.model').textContent.trim(),
+      badges: [...el.querySelectorAll('.card-head .maker .badge')].map((e) => e.textContent.trim()),
+      verdict: el.querySelector('.dim-verdict')?.textContent.trim() ?? null,
+    })),
+  }));
+  return { reached, confirm, result };
+}
+
+const lsX = await dimsScreens('limitswitch', 'X-10GD-B');
+const lsT2 = await dimsScreens('limitswitch', '311SM6-T2');
+const lsT = await dimsScreens('limitswitch', '311SM6-T');
+check('リミットスイッチの X-10GD-B・311SM6-T2・311SM6-T を検索して②③に到達する', lsX.reached && lsT2.reached && lsT.reached,
+  `X-10GD-B ${lsX.reached} / 311SM6-T2 ${lsT2.reached} / 311SM6-T ${lsT.reached}`);
+check('リミットスイッチの②に外形寸法の警告が出ず、外形図の場所が「外形寸法は登録していません（取付穴は仕様欄で比べます）。」（X-10GD-B・311SM6-T2）',
+  [lsX, lsT2].every((s) => s.reached && !s.confirm.warns.some((w) => w.includes(DIMS_WARN))
+    && s.confirm.dimNone === DIMS_NONE_LS && !s.confirm.svg),
+  [lsX, lsT2].map((s) => s.reached ? `警告: ${s.confirm.warns.join(' / ') || 'なし'} ／ 図の場所: ${s.confirm.dimNone}` : '未到達').join(' | '));
+check('リミットスイッチの②③の見出しに、仕様が確認済の X-10GD-B は「要確認」が出ず、仕様が代表値の 311SM6-T2 は出る',
+  lsX.reached && lsT2.reached
+  && !lsX.confirm.headBadges.includes('要確認') && !lsX.result.headBadges.includes('要確認')
+  && lsT2.confirm.headBadges.includes('要確認') && lsT2.result.headBadges.includes('要確認'),
+  `X-10GD-B ② ${lsX.confirm?.headBadges.join(',')} ③ ${lsX.result?.headBadges.join(',')}`
+  + ` ／ 311SM6-T2 ② ${lsT2.confirm?.headBadges.join(',')} ③ ${lsT2.result?.headBadges.join(',')}`);
+check('311SM6-T2 の②に、仕様が代表値であることの警告が今までどおり出る',
+  lsT2.reached && lsT2.confirm.warns.some((w) => w.includes('この型式の仕様値は代表値です')), lsT2.confirm?.warns.join(' / '));
+check('リミットスイッチの②の出典の欄は「寸法 未確認」のまま（X-10GD-B・311SM6-T2）',
+  [lsX, lsT2].every((s) => s.reached && s.confirm.dimsEvidence?.startsWith('寸法 未確認')),
+  [lsX, lsT2].map((s) => s.confirm?.dimsEvidence ?? '無い').join(' / '));
+{
+  // 311SM6-T の③には 311SM6-T2 がカードで並ぶ。カードの「要確認」も仕様の状態だけで決まることを、同じ画面の両側で見る
+  const cards = [...(lsX.result?.cards ?? []), ...(lsT.result?.cards ?? [])];
+  const t2Card = lsT.result?.cards.find((c) => c.model === '311SM6-T2');
+  const others = cards.filter((c) => c.model !== '311SM6-T2');
+  const bad = others.filter((c) => c.badges.includes('要確認'));
+  check(`リミットスイッチの③のカード（${cards.length}枚）に「寸法未確認」が出ず、「要確認」は仕様が代表値の 311SM6-T2 のカードにだけ出る`,
+    cards.length > 0 && cards.every((c) => c.verdict === null) && others.length > 0 && bad.length === 0
+    && !!t2Card && t2Card.badges.includes('要確認'),
+    `寸法の表示: ${[...new Set(cards.map((c) => c.verdict))].join(',')} ／ 要確認の付いたカード: ${bad.map((c) => c.model).join('・') || 'なし'}`
+    + ` ／ 311SM6-T2 のカード: ${t2Card ? t2Card.badges.join(',') : '無い'}`);
+}
+{
+  // ①の一覧。行ごとの「要確認」も同じ規則
+  await gotoCategory('limitswitch');
+  await page.click('[data-act="browse"]');
+  const rows = await page.$$eval('.rows.scroll .row', (els) => els.map((e) => ({
+    model: e.querySelector('.row-main .mono').textContent.trim(),
+    flagged: [...e.querySelectorAll('.badge')].some((b) => b.textContent.trim() === '要確認'),
+  })));
+  const flagged = rows.filter((r) => r.flagged).map((r) => r.model);
+  check(`リミットスイッチの①の一覧（${rows.length}行）で「要確認」が付くのは仕様が代表値の 311SM6-T2 だけ`,
+    rows.length === 34 && JSON.stringify(flagged) === JSON.stringify(['311SM6-T2']), `付いた行: ${flagged.join('・') || 'なし'}`);
+}
+{
+  // 宣言の無いカテゴリは今までどおり。仕様は確認済で外形寸法だけが未確認の型式を使うので、「要確認」は外形寸法から出ている
+  const m2 = await dimsScreens('insulation', 'M2VS-4A-R/K/N');
+  check('宣言の無い絶縁変換器の M2VS-4A-R/K/N（仕様は確認済・外形寸法は未確認）では、②③の「要確認」・②の外形寸法の警告・「外形寸法は未確認のため図を表示しません。」・③の「寸法未確認」が今までどおり出る',
+    m2.reached && m2.confirm.headBadges.includes('要確認') && m2.result.headBadges.includes('要確認')
+    && m2.confirm.warns.some((w) => w.includes(DIMS_WARN)) && m2.confirm.dimNone === DIMS_NONE_OLD
+    && m2.result.cards.some((c) => c.verdict === '寸法未確認'),
+    m2.reached ? `② ${m2.confirm.headBadges.join(',')} ／ 警告 ${m2.confirm.warns.join(' / ')} ／ 図の場所 ${m2.confirm.dimNone}`
+      + ` ／ ③ ${m2.result.headBadges.join(',')} ／ 寸法の表示 ${[...new Set(m2.result.cards.map((c) => c.verdict))].join(',')}` : '未到達');
+}
+
 /* ---- 既知の不具合5件の修正確認 ---- */
 
 // (a) 接触器直付 — サーマルの取付方式が選択肢に出る
