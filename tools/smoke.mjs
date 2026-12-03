@@ -116,10 +116,10 @@ await page.waitForSelector('#app .chiprow');
 check('JSエラーなしで起動する', consoleErrors.length === 0, consoleErrors[0]);
 check('外部ネットワークアクセスが発生しない', external.length === 0, external[0]);
 
-// カテゴリチップが10個出る
+// カテゴリチップが11個出る（リミットスイッチ・マイクロスイッチで11番目。docs/design-limit-switch.md）
 const chips = await page.$$eval('.chiprow [data-act="cat"]', (els) => els.map((e) => e.textContent.trim()));
-check('カテゴリチップが10個並ぶ', chips.length === 10, `実際: ${chips.length} / ${chips.join(',')}`);
-check('カテゴリチップに件数バッジが付く', (await page.$$('.chiprow.cats .cnt')).length === 10);
+check('カテゴリチップが11個並ぶ', chips.length === 11, `実際: ${chips.length} / ${chips.join(',')}`);
+check('カテゴリチップに件数バッジが付く', (await page.$$('.chiprow.cats .cnt')).length === 11);
 
 // 折り返して全件が見えること（横スクロールだと画面外のカテゴリに気づけない）
 const chipRow = await page.$eval('.chiprow.cats', (e) => ({
