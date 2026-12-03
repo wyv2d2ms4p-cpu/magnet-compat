@@ -3908,18 +3908,20 @@ registerCategory({
  * リミットスイッチ・マイクロスイッチ（基本スイッチ）。
  *
  * 設計は `docs/design-limit-switch.md`、型式と値の出典は `docs/limit-switch-sources.md`。
- * 依頼者の決定の番号（D76〜D92）は設計文書2章。
+ * 依頼者の決定の番号（D76〜D93）は設計文書2章。
  *
- * **候補にするかは取付穴だけで決める**（D77・D78）。穴の数・ピッチ・穴ごとの径（D90）が
- * すべて同じなら、金具を加工せずに付け替えられる。違えばどの段にも出さない（金具の穴あけ・
- * 作り直しが要り、故障対応の応急の置き換えにならない）。取付穴の値がどちらかに無い組も出さない
+ * **候補にするかは取付穴の数とピッチで決める**（D77・D78・D93）。数とピッチが同じなら、
+ * 金具の穴の位置を変えずに付け替えられる。違えばどの段にも出さない（金具の穴あけ・作り直しが要り、
+ * 故障対応の応急の置き換えにならない）。数かピッチの値がどちらかに無い組も出さない
  * （値の不在を「同じ」とみなす経路を作らない。`CLAUDE.md`「検査を足すとき」）。
+ * 穴の径は候補の条件にしない。ビス（ねじ）のサイズを変えれば取り付けられるので、径の違いは
+ * 留意点として出す（D93。最初の版は径も候補の条件だった）。
  *
- * **取付穴が同じ組の中で、段を2つに分ける**（D82・D89）。
+ * **数とピッチが同じ組の中で、段を2つに分ける**（D82・D89・D93）。
  * - 「判定条件がすべて一致」（`gate`）… `TIER_KEYS` の値がすべて両方にあり、すべて同じ
- * - 「分類が一致・違いあり」（`alternates`）… 取付穴は同じで、それ以外
+ * - 「分類が一致・違いあり」（`alternates`）… 数とピッチは同じで、それ以外
  * 「すべて一致」の段のカードには確認項目の表が出ない（コアの `tiersOf` は下の段にだけ
- * `checkRows` を呼ぶ）。違い（定格・端子・防滴など）を留意点として見せるには、違う組を
+ * `checkRows` を呼ぶ）。違い（穴の径・定格・端子・防滴など）を留意点として見せるには、違う組を
  * 下の段に出すしかないので、`TIER_KEYS` と `checkDefs` を同じ項目にしてある。
  * 片方にしか無い項目を作ると、違いがあるのに「すべて一致」に入る組か、違いが無いのに
  * 下の段に入る組ができる（`tools/test-limit-switch.mjs` が両方が同じ集合であることを見る）。
@@ -3930,29 +3932,40 @@ registerCategory({
  */
 
 /**
- * 取付穴が同じか。3つの値がすべて両方にあり、すべて同じときだけ true。
+ * 取付穴の数とピッチが同じか（候補にするかの条件。D77・D93）。2つの値がすべて両方にあり、
+ * すべて同じときだけ true。穴の径は見ない（`TIER_KEYS` の `mountHoleDiameters` で段を分ける）。
+ */
+function sameHolePattern(a, m) {
+  const sa = a.specs || {};
+  const sm = m.specs || {};
+  if (!Number.isInteger(sa.mountHoleCount) || !Number.isInteger(sm.mountHoleCount)) return false;
+  if (typeof sa.mountHolePitchMM !== 'number' || typeof sm.mountHolePitchMM !== 'number') return false;
+  return sa.mountHoleCount === sm.mountHoleCount && sa.mountHolePitchMM === sm.mountHolePitchMM;
+}
+
+/**
+ * 取付穴が径まで同じか。3つの値がすべて両方にあり、すべて同じときだけ true。
+ * カードの「取付穴」のバッジに使う（径が違えば「△ 取付穴」）。候補にするかの条件ではない（D93）。
  *
  * 穴の径は**穴ごとの表記**の配列で比べる（D90）。オムロンの基本スイッチは2つの穴で径が違う
  * （φ4.36 と φ4.2）。Honeywell SM は資料に数値の径が無く、注記の表記を持つ（D90 の後半）。
  * 数値の径と注記の表記の組は綴りが違うので「同じ」にならない。読み替えて同じに倒す経路は作らない。
  */
 function sameMountHoles(a, m) {
+  if (!sameHolePattern(a, m)) return false;
   const sa = a.specs || {};
   const sm = m.specs || {};
-  if (!Number.isInteger(sa.mountHoleCount) || !Number.isInteger(sm.mountHoleCount)) return false;
-  if (typeof sa.mountHolePitchMM !== 'number' || typeof sm.mountHolePitchMM !== 'number') return false;
   if (!Array.isArray(sa.mountHoleDiameters) || !Array.isArray(sm.mountHoleDiameters)) return false;
   if (!sa.mountHoleDiameters.length || !sm.mountHoleDiameters.length) return false;
-  return sa.mountHoleCount === sm.mountHoleCount
-    && sa.mountHolePitchMM === sm.mountHolePitchMM
-    && JSON.stringify(sa.mountHoleDiameters) === JSON.stringify(sm.mountHoleDiameters);
+  return JSON.stringify(sa.mountHoleDiameters) === JSON.stringify(sm.mountHoleDiameters);
 }
 
 /**
- * 「判定条件がすべて一致」に要る項目（D77・D82・D89）。`checkDefs` と同じ集合にする（上の JSDoc）。
+ * 「判定条件がすべて一致」に要る項目（D77・D82・D89・D93）。`checkDefs` と同じ集合にする（上の JSDoc）。
  * 値は資料の表記のまま持ち、表記どうしで比べる（D62 の前例。数値に読み替えない）。
+ * 穴の径（`mountHoleDiameters`）は D93 で候補の条件からここへ移した。
  */
-const TIER_KEYS = ['actuator', 'operatingPositionMM', 'dcRating', 'acRating', 'terminal', 'protection'];
+const TIER_KEYS = ['mountHoleDiameters', 'actuator', 'operatingPositionMM', 'dcRating', 'acRating', 'terminal', 'protection'];
 
 function hasValue(v) {
   return v !== undefined && v !== null && v !== '' && !(Array.isArray(v) && v.length === 0);
@@ -3986,13 +3999,14 @@ registerCategory({
     { key: 'protection', label: '保護構造' },
   ],
   gate(a, m) {
-    if (!sameMountHoles(a, m)) return false;
+    if (!sameHolePattern(a, m)) return false;
     if (a.id === m.successorId) return true;
     return sameTierKeys(a, m);
   },
   rank: () => 0,
   /**
    * カードの「取付穴」「取付方式」のバッジを、このカテゴリで言えることに合わせて上書きする。
+   * 取付穴は径まで同じなら「✓」、径が違えば「△」（D93 で径違いも候補に出るため）。
    * `enrich` はコアがカードを作るときに `holeMatch`・`mountingMatch` の後で重ねる
    * （`src/core/compat.mjs`・`src/core/tiers.mjs`）。
    *
@@ -4005,21 +4019,25 @@ registerCategory({
    */
   enrich: (a, m) => ({ holeMatch: sameMountHoles(a, m), mountingMatch: null }),
   /**
-   * 下の段。取付穴は同じで、`gate` に通らない型式（D82・D89）。並びは登録順。
+   * 下の段。取付穴の数とピッチは同じで、`gate` に通らない型式（D82・D89・D93）。並びは登録順。
    * `tiersOf` が上の段に出た型式を除くので、ここで `gate` を除いても除かなくても段は同じだが、
-   * 口が返す集合の意味（「取付穴が同じで、どれかが違う」）をはっきりさせるため除いておく。
+   * 口が返す集合の意味（「取付穴の数とピッチが同じで、どれかが違う」）をはっきりさせるため除いておく。
    */
   alternates(m) {
     return devicesOf('limitswitch')
-      .filter((a) => a.id !== m.id && sameMountHoles(a, m) && !sameTierKeys(a, m) && a.id !== m.successorId)
+      .filter((a) => a.id !== m.id && sameHolePattern(a, m) && !sameTierKeys(a, m) && a.id !== m.successorId)
       .map((a) => ({ tier: 'classMatch', parts: [{ id: a.id, qty: 1 }] }));
   },
   /**
-   * 下の段のカードの確認項目。`TIER_KEYS` と同じ6項目（上の JSDoc）。
+   * 下の段のカードの確認項目。`TIER_KEYS` と同じ7項目（上の JSDoc）。
    * 比べ方はどれも表記の完全一致（`equal`）。定格は電圧ごとの行の配列で、行が1つでも違えば「違う」。
    * 文面は事実と「何を確かめるか」まで。使えるかどうかは書かない（`docs/design-common-alternates.md` 8-4）。
    */
   checkDefs: [
+    { key: 'mountHoleDiameters', label: '取付穴の径', read: (d) => d.specs?.mountHoleDiameters, compare: 'equal', format: (v) => (Array.isArray(v) ? v.join('、') : String(v)),
+      whenDiffers: '取付穴の数とピッチは同じで、穴の径が違います。ビス（ねじ）のサイズを変えて取り付けてください。',
+      todo: (r) => `取付穴の径が違う（候補：${r.cand}）。穴に合うサイズのビス（ねじ）に替えて取り付ける`,
+      whenMissing: '取付穴の径が登録されていません。現物の穴とビス（ねじ）のサイズを確認してください。' },
     { key: 'dcRating', label: '直流の定格（抵抗負荷・誘導負荷）', short: '直流の定格', read: (d) => d.specs?.dcRating, compare: 'equal', format: lines,
       whenDiffers: '直流の定格が違います。使う回路の電圧と電流（誘導負荷を含む）が候補の定格に収まるかを確認してください。',
       todo: () => '使う回路の直流の電圧・電流（誘導負荷を含む）が、候補の直流の定格に収まるか確認する',
@@ -4048,10 +4066,11 @@ registerCategory({
   /**
    * やることの並び。故障対応で取り違えたときの影響が大きい順にした。
    * 定格は回路を焼く・接点が溶けるおそれがあるので先頭（D78 の記録に残した懸念）。
-   * 次に、付けても動かない・狙った位置で切れないもの（アクチュエータ・動作位置）。
+   * 次に、取り付けるのに部品（ビス）が要るもの（取付穴の径。D93）。
+   * その次に、付けても動かない・狙った位置で切れないもの（アクチュエータ・動作位置）。
    * 端子・保護構造は付け方と環境の話なので後ろ。別メーカーの行はその間に置く。
    */
-  todoOrder: ['dcRating', 'acRating', 'actuator', 'operatingPositionMM', MAKER_TODO, 'terminal', 'protection'],
+  todoOrder: ['dcRating', 'acRating', 'mountHoleDiameters', 'actuator', 'operatingPositionMM', MAKER_TODO, 'terminal', 'protection'],
   summary(d) {
     const s = d.specs || {};
     const holes = Number.isInteger(s.mountHoleCount) && typeof s.mountHolePitchMM === 'number'
@@ -4073,7 +4092,7 @@ registerCategory({
    * 候補0件のときの説明。このカテゴリが候補にしない理由は取付穴だけなので、それだけを言う
    * （ほかのカテゴリの除外理由を名乗らない。`registerCategory` の emptyNote の既定の JSDoc）。
    */
-  emptyNote: () => '取付穴の数・ピッチ・径がすべて同じ型式だけを候補にしています。登録の中に、取付穴が同じ型式がありません（取付穴が登録されていない型式も候補にしません）。',
+  emptyNote: () => '取付穴の数とピッチが同じ型式だけを候補にしています（穴の径の違いは、ビスのサイズを変えて取り付ける前提で候補に出します）。登録の中に、取付穴の数とピッチが同じ型式がありません（取付穴が登録されていない型式も候補にしません）。',
 });
 
 
