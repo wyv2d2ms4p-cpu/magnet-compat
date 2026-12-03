@@ -22,7 +22,8 @@ import { fileURLToPath } from 'node:url';
 
 import { loadDevices, devicesOf } from '../src/core/store.mjs';
 import { getCategory } from '../src/core/registry.mjs';
-import { computeTiers, checkRows, cardGuide } from '../src/core/tiers.mjs';
+// `tiersOf` は下で型式ごとの段の Map の名前に使っているので、関数は別名で受ける（シリーズ単位の基準機の検査で使う）
+import { computeTiers, tiersOf as tiersOfList, checkRows, cardGuide } from '../src/core/tiers.mjs';
 import { computeCompatibles } from '../src/core/compat.mjs';
 import { sameHolePattern, TIER_KEYS } from '../src/categories/limitswitch.mjs';
 import { candidateCard } from '../src/core/ui.mjs';
@@ -335,6 +336,39 @@ check('後継のカードで比べる行（onSuccessor）は取付穴の径だ�
     !!card && card.checks?.length === 1 && card.checks[0].state === 'missing'
       && card.guide?.todos.at(-1) === '登録の無い項目が 1 件ある（取付穴の径）。詳細で確認',
     card ? JSON.stringify(card.guide ?? null) : '後継の段に出ていない');
+}
+
+/**
+ * 基準機がシリーズ単位（`modelScope: 'series'`）のときは、後継のカードに確認項目を付けない（PR #90 のレビューの指摘）。
+ * シリーズ単位の基準機は1台の値として取付穴の径を比べられず、下の段の口もシリーズ単位には呼ばない。
+ * `computeCompatibles` はシリーズ単位の基準機に空の配列を返すので、`computeTiers` を通すとこの経路に来ない。
+ * そこで、径の違う後継を指す仮の基準機で作った後継の候補（`computeCompatibles` の戻り値）を、`tiersOf` に
+ * 基準機だけをシリーズ単位にして渡す。同じ候補を型式単位の基準機で渡すと確認項目が付くことも見て、
+ * 素通しにしているのがシリーズ単位の条件だけだと言えるようにする。
+ */
+{
+  let res = null;
+  if (base) {
+    const succ = variant({ mountHoleDiameters: OTHER_DIA }, 'TEST-SUCC');
+    const old = { ...variant({}, 'TEST-OLD'), successorId: 'TEST-SUCC' };
+    loadDevices([...DATA, old, succ]);
+    try {
+      const list = computeCompatibles(old, cat, {}).filter((c) => c.isSuccessor);
+      res = {
+        list,
+        series: tiersOfList(list, { ...old, modelScope: 'series' }, cat, {}).successor,
+        single: tiersOfList(list, old, cat, {}).successor,
+      };
+    } finally {
+      loadDevices(DATA);
+    }
+  }
+  check('仮：基準機がシリーズ単位なら、取付穴の径の違う後継のカードもそのまま返し（確認項目を付けない）、'
+    + '同じ候補を型式単位の基準機で渡すと確認項目が付く',
+    !!res && res.list.length === 1 && res.series.length === 1 && res.series[0] === res.list[0]
+      && res.series[0].checks === undefined && res.series[0].guide === undefined
+      && res.single[0]?.checks?.[0]?.state === 'differs',
+    res ? `後継 ${res.list.length} 件 / シリーズ単位: checks ${JSON.stringify(res.series[0]?.checks)} / 型式単位: ${res.single[0]?.checks?.[0]?.state}` : '基準が無い');
 }
 
 console.log('');

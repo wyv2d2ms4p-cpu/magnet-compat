@@ -760,6 +760,43 @@ check(`絶縁変換器の入力2相の型式 ${twoPhase.length} 件は全件が�
   for (const v of assignValues) if (!used.has(v)) fail(`宣言した値「${v}」が data で使われていない … 宣言を見直す`);
 });
 
+/**
+ * 「各相を第1・第2出力に分配」（`PHASE_OUTPUT_ASSIGNS.split`）の型式は、第1出力と第2出力が同じ分類を持つ
+ * （`docs/design-insulation-converter.md` 17-3。PR #89 のレビューの指摘）。
+ *
+ * `reworkAlternates`（`src/categories/insulation.mjs`）は、分配の基準機の2つの出力の分類が違うと例外で止める。
+ * 17-3 の組み合わせは「基準機の出力と同じ分類」を1つとして数えていて、違う形は、どちらの出力をどの台が
+ * 受け持つかを決めないと台数が決まらないため。止めるのは正しいが、止まるのは③を開いたときなので、
+ * そういう型式を登録した時点でここで落とす。分類は画面と同じく分類表（`signalRowOf`）で引き、比べ方も
+ * `reworkAlternates` と同じ（分類の並びまで同じ）。出力の片方が無い・表に無い綴りも、同じ分類とみなさずに落とす。
+ *
+ * 対象0件のまま PASS しないよう、分配の型式が0件なら失敗にする。
+ */
+const splitRecords = twoPhase.filter((r) => r.specs.phaseOutputAssign === PHASE_OUTPUT_ASSIGNS.split);
+check(`「${PHASE_OUTPUT_ASSIGNS.split}」の型式 ${splitRecords.length} 件は、第1出力と第2出力が同じ分類を持つ`
+  + '（違うと配線変更または台数増の組み合わせが決まらず、③が例外で開かない）', (fail) => {
+  if (!splitRecords.length) {
+    fail(`「${PHASE_OUTPUT_ASSIGNS.split}」の型式が1件も無い … 対象0件のまま PASS しないよう落とす`);
+    return;
+  }
+  const classesOrNull = (spelling) => {
+    if (typeof spelling !== 'string') return null;
+    const hits = SIGNAL_CLASS_ROWS.filter((row) => row.field === 'output' && row.spelling === spelling);
+    return hits.length === 1 ? hits[0].classes : null;
+  };
+  for (const r of splitRecords) {
+    const c1 = classesOrNull(r.specs.output1Signal);
+    const c2 = classesOrNull(r.specs.output2Signal);
+    if (!c1 || !c2) {
+      fail(`${r.id} (${r.model}): 第1出力 ${JSON.stringify(r.specs.output1Signal)}・第2出力 ${JSON.stringify(r.specs.output2Signal)} … `
+        + '分配の型式は2つの出力を分類表にある綴りで持つ');
+    } else if (!eq(c1, c2)) {
+      fail(`${r.id} (${r.model}): 第1出力の分類 ${c1.join('・')} と第2出力の分類 ${c2.join('・')} が違う … `
+        + '分配の基準機の組み合わせは、2つの出力が同じ分類の形しか設計されていない（17-3）');
+    }
+  }
+});
+
 // ---- 追加: 特注コードを値として持たない ----------------------------------
 
 /**
@@ -930,13 +967,16 @@ check(`分類表の分類名はすべて宣言した一覧（${classNameCount} �
  * 確認項目「接点に流れる電流」はこの欄を読む。「接点入力（検出 5V）」の行が欄を持たないと、その行の型式の組で
  * 確認項目が「未登録」になり、資料にある電流の違いが画面から消える。逆に別の分類の行が持つと、接点でない入力に
  * 接点の電流が付く。だから「接点入力（検出 5V）」を持つ行と、欄を持つ行が同じであることを見る。
- * 形は `{ text, src }` の2つだけで、どちらも空でない文字列（出典の無い値を置かない。3-2）。
+ * 形は `{ text, src }` か、注記つきの `{ text, note, src }` だけで、どれも空でない文字列（出典の無い値を置かない。3-2）。
+ * `text` は電流の値だけで、括弧を含めない。注記を `text` の括弧に戻すと、やることの文
+ * 「接点が候補の電流（…）でも確実に働くかを確認する」の括弧が入れ子になる（PR #89 のレビューの指摘。IN-15）。
+ * 注記は `note` に置く（`insulation.mjs` の `contactCurrentOf`）。
  * 対象0件のまま PASS しないよう、欄を持つ行が0なら失敗にする。
  */
 const contactRows = SIGNAL_CLASS_ROWS.filter((r) => r.classes.includes(CONTACT_5V_CLASS));
 const currentRows = SIGNAL_CLASS_ROWS.filter((r) => 'contactCurrent' in r);
 check(`分類表で「${CONTACT_5V_CLASS}」を持つ行（${contactRows.map((r) => r.src).join('・') || '無し'}）だけが「接点に流れる電流」の欄を持ち、`
-  + '欄は資料の値（text）と出典（src）の文字列', (fail) => {
+  + '欄は資料の値（text。括弧を含めない）・注記（note。任意）・出典（src）の文字列', (fail) => {
   if (!contactRows.length || !currentRows.length) {
     fail('「接点入力（検出 5V）」の行か、接点に流れる電流の欄を持つ行が0 … 対象0件のまま PASS しないよう落とす');
     return;
@@ -946,9 +986,12 @@ check(`分類表で「${CONTACT_5V_CLASS}」を持つ行（${contactRows.map((r)
     if (!contactRows.includes(r)) fail(`${r.src}: 「${CONTACT_5V_CLASS}」を持たないのに contactCurrent がある`);
     const v = r.contactCurrent;
     const keys = v && typeof v === 'object' ? Object.keys(v).sort().join(',') : '';
-    if (keys !== 'src,text') fail(`${r.src}: contactCurrent のキーは text・src の2つ（${keys || JSON.stringify(v)}）`);
-    else if (typeof v.text !== 'string' || !v.text.trim() || typeof v.src !== 'string' || !v.src.trim()) {
-      fail(`${r.src}: contactCurrent の text・src は空でない文字列 … 出典の無い値を置かない`);
+    if (keys !== 'src,text' && keys !== 'note,src,text') {
+      fail(`${r.src}: contactCurrent のキーは text・src か、text・note・src（${keys || JSON.stringify(v)}）`);
+    } else if ([v.text, v.src, ...('note' in v ? [v.note] : [])].some((x) => typeof x !== 'string' || !x.trim())) {
+      fail(`${r.src}: contactCurrent の text・note・src は空でない文字列 … 出典の無い値を置かない`);
+    } else if (/[（）()]/.test(v.text)) {
+      fail(`${r.src}: contactCurrent.text「${v.text}」に括弧がある … 注記は note に分ける（やることの文で括弧が入れ子になる）`);
     }
   }
 });

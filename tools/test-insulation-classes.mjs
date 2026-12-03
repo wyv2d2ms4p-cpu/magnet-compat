@@ -689,6 +689,84 @@ check('アナログ側の仮想の組のやることが、電源電圧 → 入�
   JSON.stringify(fastTodos) === JSON.stringify(wantFastTodos),
   lowerCardsWithVirtual.error || fastTodos.map((t, i) => `${i + 1}. ${t}`).join(' | ') || '下の段に無い');
 
+/* ---- 7. 最大周波数のやることと、やることの文の括弧（PR #89 のレビューの指摘） ---- */
+
+/**
+ * 第1出力・第2出力の最大周波数の行は `equal` で比べ、値の違う組では「違う」になる。`todo` が無かった間は、
+ * その組が下の段に入ると `cardGuide` が例外を投げ、③が開かなかった。今の登録では「違う」になるカードが無い
+ * （下の段の最大周波数の行は、片方が値を持たない「未登録」だけ）ことを先に数え、そのうえで値だけを変えた
+ * 仮想の組で、例外にならずにやることの文が出ることを見る。
+ *
+ * 仮想の組は、実データの下の段にある MS3749-A-D44/H（基準。第1・第2出力とも 200kHz）⇔ WGP-FZ-14FK-1（候補。持たない）の
+ * 候補を複製し、最大周波数だけを 100kHz にしたもの（検査の中だけ。`data/` には入れない。実在の根拠が無い）。
+ * 文の並びが依頼の指定（出力の方式の後ろ、外形寸法の前）にあることも見る。
+ */
+const FREQ_KEYS = ['output1MaxFreqHz', 'output2MaxFreqHz'];
+const realLowerCards = [...classEdges, ...reworkEdges];
+const realFreqRows = realLowerCards.flatMap(({ m, c }) => c.checks.filter((r) => FREQ_KEYS.includes(r.key)).map((r) => ({ m, c, r })));
+const realFreqDiffers = realFreqRows.filter(({ r }) => r.state === 'differs');
+check(`今の登録の下の段のカード ${realLowerCards.length} 枚で、最大周波数の行（${realFreqRows.length} 行）が「違う」になるカードは無い`,
+  realLowerCards.length > 0 && realFreqRows.length > 0 && realFreqDiffers.length === 0,
+  realFreqDiffers.map(({ m, c, r }) => `${m.model} → ${c.model}: ${r.key}`).join(' / ') || `${realFreqRows.length} 行`);
+
+const fzFreq = fkBase && { ...fkBase, id: 'VIRTUAL_WGP_FZ_14FK_1_FREQ', model: 'WGP-FZ-14FK-1（仮想・最大周波数 100kHz）',
+  specs: { ...fkBase.specs, output1MaxFreqHz: 100000, output2MaxFreqHz: 100000 } };
+const freqCase = (() => {
+  if (!d44 || !fzFreq) return { error: 'MS3749-A-D44/H か WGP-FZ-14FK-1 が data に無い' };
+  loadDevices([...all, fzFreq]);
+  try {
+    return { card: computeTiers(store.byId.get(d44.id), cat, {}).classMatch.find((c) => c.id === fzFreq.id) || null };
+  } catch (e) {
+    return { error: e.message };
+  } finally {
+    loadDevices(all);
+  }
+})();
+const freqTodos = freqCase.card?.guide.todos ?? [];
+const freqLines = ['使っているパルスの周波数が候補の第1出力の最大周波数（100kHz）以下かを確認する',
+  '使っているパルスの周波数が候補の第2出力の最大周波数（100kHz）以下かを確認する'];
+const at = (t) => freqTodos.indexOf(t);
+const outputClassLine = freqTodos.findIndex((t) => t.includes('第1出力のディップスイッチ') || t.includes('第2出力のディップスイッチ'));
+const dimsLine = freqTodos.findIndex((t) => t.startsWith('取付スペースを確認する'));
+check('最大周波数だけが違う仮想の組（MS3749-A-D44/H → WGP-FZ-14FK-1 の最大周波数を 100kHz にした複製）で、例外にならず、'
+  + '第1・第2出力の最大周波数が「違う」になり、やることに2つの文が出力の方式の後ろ・外形寸法の前に並ぶ',
+  !freqCase.error && !!freqCase.card
+  && FREQ_KEYS.every((k) => rowOf(freqCase.card.checks, k)?.state === 'differs')
+  && freqLines.every((t) => at(t) >= 0) && at(freqLines[0]) < at(freqLines[1])
+  && outputClassLine >= 0 && outputClassLine < at(freqLines[0]) && dimsLine > at(freqLines[1]),
+  freqCase.error || (freqCase.card ? freqTodos.map((t, i) => `${i + 1}. ${t}`).join(' | ') : '仮想の候補が下の段に無い'));
+
+/**
+ * 接点に流れる電流のやることの文に括弧の入れ子を作らない（IN-15。`contactCurrent` の値と注記を分けた理由）。
+ * 「接点が候補の電流（…）でも確実に働くかを確認する」に、注記つきの値を入れると「（OFF時5V、ON時1mA（残留電圧…））」になった。
+ * 下の段の全カード（実データ）で、接点の電流の行が「違う」「現場で確認」のカードのやることの、その項目の文を集め、
+ * 全角・半角の括弧の深さが 1 を超えないことを見る。WRPP の rework の6枚すべてにこの文があり、
+ * 注記が別の文として出ることも見る（対象0件で通さない）。
+ * 見るのはこの項目の文だけ。入力の方式のやること（`inputTodo`）は分類名「接点入力（検出 5V）」を括弧の中に出すので
+ * 入れ子になるが、方式の名前は分類名のまま出すと 17-11 で決めていて、この PR の範囲ではない。
+ */
+const parenDepth = (t) => {
+  let d = 0; let max = 0;
+  for (const ch of t) {
+    if (ch === '（' || ch === '(') max = Math.max(max, ++d);
+    else if (ch === '）' || ch === ')') d--;
+  }
+  return max;
+};
+const contactDef = cat.checkDefs.find((d) => d.key === 'contactCurrent');
+const allTodoLines = realLowerCards.flatMap(({ m, c }) => c.checks
+  .filter((r) => r.key === 'contactCurrent' && (r.state === 'differs' || r.state === 'field'))
+  .map((r) => ({ m, c, t: contactDef.todo(r, m, c) })))
+  .filter(({ c, t }) => c.guide.todos.includes(t));
+const nested = allTodoLines.filter(({ t }) => parenDepth(t) > 1);
+const contactLine = '接点が候補の電流（OFF時5V、ON時1mA）でも確実に働くかを確認する。候補の資料の注記：残留電圧が1.5V以下の回路で使用';
+const reworkWithContact = reworkEdges.filter(({ c }) => c.guide.todos.includes(contactLine));
+check(`下の段の全カード（${realLowerCards.length} 枚）の、接点に流れる電流のやることの文（${allTodoLines.length} 行）に括弧の入れ子が無く、`
+  + `配線変更または台数増の ${reworkEdges.length} 枚すべてで接点の電流の注記が別の文で出る`,
+  allTodoLines.length === reworkEdges.length && nested.length === 0 && reworkEdges.length === 6 && reworkWithContact.length === reworkEdges.length,
+  nested.slice(0, 3).map(({ m, c, t }) => `${m.model} → ${c.model}: ${t}`).join(' / ')
+    || `注記が別の文で出るカード ${reworkWithContact.length} 枚`);
+
 console.log('');
 if (failures.length) {
   console.error(`絶縁変換器 分類テスト失敗: ${failures.length} / ${n} 項目が NG`);

@@ -34,10 +34,11 @@ import { readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { loadDevices, devicesOf } from '../src/core/store.mjs';
+import { loadDevices, devicesOf, store } from '../src/core/store.mjs';
 import { getCategory } from '../src/core/registry.mjs';
 import { computeCompatibles } from '../src/core/compat.mjs';
-import '../src/categories/insulation.mjs';
+import { computeTiers } from '../src/core/tiers.mjs';
+import { PHASE_OUTPUT_ASSIGNS } from '../src/categories/insulation.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -276,6 +277,47 @@ check('応答時間が型式から決まらない1出力型どうしは候補に
 const withRes = (d) => ({ ...d, specs: { ...d.specs, responseUs: 200000 } });
 check('同じ仮想の組に同じ応答時間を与えると互いの候補になる（上の検査が止めているのは応答時間の分岐だけ）',
   mutual(withRes(fvVirtual), withRes(fv)));
+
+/* ---- 7. 配線変更または台数増（rework）の段でも、遅い候補は出さない（D5） ---- */
+
+/**
+ * `rework` の段の候補（`reworkAlternates`）も `responseWithin` で絞る（D5。`docs/design-insulation-converter.md` 17-3）。
+ * 遅い側の不具合は動かすまで出ない、という `gate` の理由が、台数を増やす組み合わせでも同じだから。
+ *
+ * **実データでは対象0件になるので、仮想の組で見る**（PR #89 のレビューの指摘）。分配の基準機 WRPP-A1NNR-M2 と
+ * 候補の WGP-FZ はどちらも応答時間を持たず（パルス側）、`responseWithin` は「両方とも持たないなら通す」で常に通る。
+ * 実データだけで書くと、`reworkAlternates` から応答時間の条件を消しても通る（CLAUDE.md が禁じる形）。
+ * そこで上の WGP-FV と同じ形で、WRPP と WGP-FZ-14FK-1 を複製して応答時間だけを与えた仮想レコードを
+ * **検査の中だけで**作り（`data/` には入れない。実在の根拠が無い）、登録に足して段を組む（`computeTiers`）。
+ *   - 基準（仮想の WRPP）500μs に、候補（仮想の WGP-FZ）25000μs … 遅いので rework に出ない
+ *   - 同じ組で候補を 500μs（同じ）・120μs（速い）にすると出る … 止めているのが応答時間の条件だけだと言える
+ * 値（500・25000・120）は検査1の「応答時間の通り数」に入っている登録の値から選んだだけで、この2機種の値ではない。
+ */
+const wrpp = get('WRPP-A1NNR-M2');
+const fz = get('WGP-FZ-14FK-1');
+const wrppVirtual = { ...wrpp, id: 'VIRTUAL_WRPP_RESPONSE', model: 'WRPP-A1NNR-M2（仮想・応答時間あり）',
+  specs: { ...wrpp.specs, responseUs: 500 } };
+const fzVirtual = (us) => ({ ...fz, id: `VIRTUAL_WGP_FZ_RESPONSE_${us}`, model: `WGP-FZ-14FK-1（仮想・${us}μs）`,
+  specs: { ...fz.specs, responseUs: us } });
+/** 仮想の WRPP の rework の段に、仮想の WGP-FZ（応答時間 us）が何枚出るか。登録は検査のあとに元へ戻す */
+const reworkCardsFor = (us) => {
+  const cand = fzVirtual(us);
+  loadDevices([...all, wrppVirtual, cand]);
+  try {
+    return computeTiers(store.byId.get(wrppVirtual.id), cat).rework.filter((c) => c.id === cand.id).length;
+  } finally {
+    loadDevices(all);
+  }
+};
+const slowCards = reworkCardsFor(25000);
+const sameCards = reworkCardsFor(500);
+const fastCards = reworkCardsFor(120);
+check('配線変更または台数増の段にも、応答時間の遅い候補は出ない（仮想の WRPP 500μs に仮想の WGP-FZ-14FK-1 25000μs）',
+  wrpp.specs.phaseOutputAssign === PHASE_OUTPUT_ASSIGNS.split && wrpp.specs.responseUs == null && fz.specs.responseUs == null
+  && slowCards === 0,
+  `遅い候補のカード ${slowCards} 枚 / 実データの応答時間 WRPP ${wrpp.specs.responseUs} ・ WGP-FZ ${fz.specs.responseUs}`);
+check(`同じ組で候補を同じ 500μs・速い 120μs にすると出る（${sameCards} 枚・${fastCards} 枚。上の検査が止めているのは応答時間の条件だけ）`,
+  sameCards > 0 && fastCards > 0 && sameCards === fastCards);
 
 console.log('');
 if (failures.length) {

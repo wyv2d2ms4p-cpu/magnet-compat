@@ -61,7 +61,11 @@ export const SIGNAL_CLASS_NAMES = {
  * レコードごとに変わらないため。
  *
  * `contactCurrent` は「接点入力（検出 5V）」を持つ2行（IN-15・IN-19）だけが持つ「接点に流れる電流」（D96・17-5-2）。
- * 形は `{ text, src }` で、`text` は資料の表記、`src` はその出典。`highV` と同じく綴りで決まる資料の値なので行に持つ。
+ * 形は `{ text, note?, src }` で、`text` は資料の電流の値の表記、`note` は資料の注記（使ってよい回路の条件。IN-15 だけ）、
+ * `src` はその出典。`highV` と同じく綴りで決まる資料の値なので行に持つ。
+ * `text` と `note` を分けたのは、もとは1つの文字列（`OFF時5V、ON時1mA（残留電圧が1.5V以下の回路で使用）`）で持っていて、
+ * やることの文「接点が候補の電流（…）でも確実に働くかを確認する」に入れると括弧が入れ子になったため（PR #89 のレビューの指摘）。
+ * 文言は分ける前と同じ。表の値は `insulation.mjs` の `formatContactCurrent` が分ける前と同じ1つの文字列に戻して出す。
  * 同じ分類にした2社の接点入力で、検出電圧は同じ 5V だが流す電流が違う（10mA と 1mA）。その違いを確認項目
  * 「接点に流れる電流」（`insulation.mjs` の `checkDefs`）で「現場で確認」として出すための値。
  * `highV` と違って出典を行の中に持たせたのは、IN-15 の出典の欄（設計文書 12-4）が電圧パルスの文言を主に書いていて、
@@ -89,7 +93,7 @@ export const SIGNAL_CLASS_ROWS = [
   // `highV` は電圧パルスの側の値、`contactCurrent` は接点の側の値
   { src: 'IN-15', field: 'input', spelling: '電圧パルス（大信号レベル）', classes: ['電圧パルス入力', '接点入力（検出 5V）'], mode: 'selectable',
     highV: { min: 5, max: 30, text: '5V以上30V以下' },
-    contactCurrent: { text: 'OFF時5V、ON時1mA（残留電圧が1.5V以下の回路で使用）',
+    contactCurrent: { text: 'OFF時5V、ON時1mA', note: '残留電圧が1.5V以下の回路で使用',
       src: '渡辺電機工業 仕様書 WGP-FZ（ページ表記 2105A-06）入力信号 コード 14「ON-OFFパルス（無電圧接点・オープンコレクタ対応タイプ）OFF時5V、ON時1mA ⚠残留電圧が1.5V以下の回路でご使用ください」。docs/watanabe-wgp-fz-verified.md 1章' } },
   { src: 'IN-16', field: 'input', spelling: '無電圧接点・オープンコレクタ', classes: ['接点・オープンコレクタ入力'], mode: 'single' },
   { src: 'IN-17', field: 'input', spelling: 'ラインドライバ・パルス', classes: ['ラインドライバ入力'], mode: 'single' },

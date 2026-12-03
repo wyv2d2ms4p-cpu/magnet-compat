@@ -1140,10 +1140,27 @@ function highVApplies(m, c) {
   return !(shared.includes(CONTACT_5V_CLASS) && !shared.includes(PULSE_INPUT_CLASS));
 }
 
-/** 接点に流れる電流（分類表の `contactCurrent`）。接点の分類を持たない入力は undefined */
+/**
+ * 接点に流れる電流（分類表の `contactCurrent`）。`{ text, note? }` で返し、出典（`src`）は渡さない。
+ * 接点の分類を持たない入力は undefined。
+ *
+ * 値と注記を分けて返すのは、やることの文に値だけを括弧で入れ、注記を別の文にするため（括弧を入れ子にしない。
+ * PR #89 のレビューの指摘）。比べるのは両方の組（`equalOrField` が中身で比べる）で、注記だけが違う組も
+ * 「現場で確認」になる（注記の違いを黙って「同じ」にしない）。
+ */
 function contactCurrentOf(d) {
   const v = d.specs?.inputSignal;
-  return typeof v === 'string' ? signalRowOf('input', v).contactCurrent?.text : undefined;
+  const cur = typeof v === 'string' ? signalRowOf('input', v).contactCurrent : undefined;
+  if (!cur) return undefined;
+  return cur.note === undefined ? { text: cur.text } : { text: cur.text, note: cur.note };
+}
+
+/**
+ * 接点に流れる電流の表の値。注記は値の後ろに括弧で添える。分ける前の1つの文字列と同じ表記になるので、
+ * 確認項目の詳細の表と、要約の「違う」の並びは変わらない（変わるのはやることの文だけ）
+ */
+function formatContactCurrent(v) {
+  return v.note === undefined ? v.text : `${v.text}（${v.note}）`;
 }
 
 /**
@@ -1694,11 +1711,19 @@ registerCategory({
       whenDiffers: 'H と見る電圧の範囲が重なりません。センサの H 電圧を確認してください。',
       whenMissing: 'H と見る電圧の範囲が登録されていません。仕様書・現物で確認してください。' },
     // D96。同じ「接点入力（検出 5V）」でも流す電流が違う（WRPP 10mA・WGP-FZ 1mA）。値は分類表の行の資料の値（17-5-2）。
-    // 候補の値に WGP-FZ の注記（残留電圧 1.5V以下の回路で使用）が入っているので、やることの文に候補の値をそのまま出す
+    // やることの文には候補の電流の値だけを括弧で入れ、候補の注記（WGP-FZ の「残留電圧が1.5V以下の回路で使用」）は
+    // 後ろに別の文で足す。値と注記を1つの括弧に入れると、注記の括弧が入れ子になる（PR #89 のレビューの指摘。IN-15）。
+    // `r.cand` は表の表記（注記つき）なので使わず、候補の値を読み直す
     { key: 'contactCurrent', label: '接点に流れる電流', short: '接点の電流', read: contactCurrentOf, compare: 'equalOrField',
+      format: formatContactCurrent,
       applies: (m, c) => sharedInputClasses(m, c).includes(CONTACT_5V_CLASS),
       whenField: '接点に流す電流が基準と違います。接点がこの電流でも確実に働くかを確認してください。',
-      todo: (r) => `接点が候補の電流（${r.cand}）でも確実に働くかを確認する`,
+      todo: (r, m, c) => {
+        const cur = contactCurrentOf(c);
+        if (!cur) throw new Error(`接点に流れる電流のやること: 候補 ${c.model} に値がありません（「未登録」の行は todo を呼ばない）`);
+        return `接点が候補の電流（${cur.text}）でも確実に働くかを確認する`
+          + (cur.note === undefined ? '' : `。候補の資料の注記：${cur.note}`);
+      },
       whenMissing: '接点に流れる電流が登録されていません。仕様書・現物で確認してください。' },
     // 両系統に出す。比べ方は文字列の完全一致のまま（D62）。1MΩ と 1MΩ以上 は数値に読み替えず「違う」と出す。
     // 読み替えの仕組みは誤りの元になり、高い入力抵抗の違いなら確かめる手間は小さい（依頼者の決定）。
@@ -1759,13 +1784,20 @@ registerCategory({
       applies: (m, c, place) => hasOutput2(m, c) && !(isRework(place) && ONE_OUTPUT_RULES.includes(place.rule)),
       whenMissing: '第2出力が片方にしかありません。第2出力の配線を使っているかを確認してください。',
       todo: outputTodo('第2出力', () => 'output2Signal') },
+    // 最大周波数の2行は、今の登録の下の段（classMatch・rework）では「違う」にならない（両方とも持たないか、同じ値）。
+    // それでも `todo` を持たせるのは、値の違う組が下の段に入った時点で `cardGuide` が例外を投げ、③が開かなくなるため
+    // （PR #89 のレビューの指摘。`tools/test-insulation-classes.mjs` が仮のレコードで文が出ることを見る）。
+    // 文は比べ方（`equal`）の「違う」に合わせて、候補の値を上限として確かめる形にする。候補のほうが速い組でも、
+    // 使っている周波数が候補の上限以下なら困らないので、向きで文を分けない
     { key: 'output1MaxFreqHz', label: '第1出力 最大周波数', read: (d) => d.specs?.output1MaxFreqHz, compare: 'equal', format: formatFreq,
       applies: isPulsePair,
       whenDiffers: '最大出力周波数が違います。入力パルスの周波数を確認してください。',
+      todo: (r) => `使っているパルスの周波数が候補の第1出力の最大周波数（${r.cand}）以下かを確認する`,
       whenMissing: '最大出力周波数が登録されていません（設定で変わる機種を含みます）。仕様書・現物で確認してください。' },
     { key: 'output2MaxFreqHz', label: '第2出力 最大周波数', read: (d) => d.specs?.output2MaxFreqHz, compare: 'equal', format: formatFreq,
       applies: hasOutput2,
       whenDiffers: '最大出力周波数が違います。入力パルスの周波数を確認してください。',
+      todo: (r) => `使っているパルスの周波数が候補の第2出力の最大周波数（${r.cand}）以下かを確認する`,
       whenMissing: '最大出力周波数が登録されていません（設定で変わる機種を含みます）。仕様書・現物で確認してください。' },
     // 語（H・L の電圧、オープンコレクタ）がパルス側の資料のもの。アナログ側の出力の条件は許容負荷抵抗で見る
     { key: 'outputRating', label: '出力の定格（H・L の電圧、許容差、内部抵抗・許容負荷、オープンコレクタの定格）', short: '出力の定格',
@@ -1830,9 +1862,14 @@ registerCategory({
    *     である出力の方式の隣で、入力の側の項目（H と見る電圧・接点の電流・入力抵抗）の先頭になる位置にした
    *   - 接点に流れる電流（`contactCurrent`）は、H と見る電圧の直後に置く（この PR の判断。決定ではない）。どちらも
    *     「センサ・接点が候補の入力で働くか」の項目で、接点の組では H と見る電圧の行が出ない（`highVApplies`）ので、その位置を引き継ぐ
+   *
+   * **最大周波数（第1・第2出力）を足した**（PR #89 のレビューの指摘）。位置は依頼の指定「出力の方式の後ろ、外形寸法の前」の
+   * うち、出力の方式（第2出力の方式）の直後にした（この PR の判断。決定ではない）。どちらも出力の側の項目で、方式を合わせた
+   * あとに上限の周波数を確かめる順になる。今の登録ではこの2行が「違う」になるカードが無いので、並びは今の画面を変えない
    */
   todoOrder: ['layout', 'outputsLost', 'sharedContact', 'phaseBUnused',
-    'powerSupply', 'output1Class', 'outputClass', 'output2Class', 'inputClass', 'inputHighV', 'contactCurrent',
+    'powerSupply', 'output1Class', 'outputClass', 'output2Class', 'output1MaxFreqHz', 'output2MaxFreqHz',
+    'inputClass', 'inputHighV', 'contactCurrent',
     'inputResistance', 'outputLoad', 'responseUs', 'outputIsolation', MAKER_TODO, 'dims'],
   /**
    * 交換前に現場で確かめること（設計 2-5 の絶縁変換器の4行）。基準機の性質だけから出す。
