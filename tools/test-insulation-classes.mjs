@@ -487,6 +487,24 @@ check('アナログ側の仮想の組のやることが、電源電圧 → 入�
   JSON.stringify(fastTodos) === JSON.stringify(wantFastTodos),
   lowerCardsWithVirtual.error || fastTodos.map((t, i) => `${i + 1}. ${t}`).join(' | ') || '下の段に無い');
 
+/**
+ * D94：WVP-FZH の入力 12（PEAK TO PEAK 電圧検出、0V中心 200mVp-p～50Vp-p）は「電圧パルス入力」と別の分類。
+ * 分類表の行を「電圧パルス入力」に寄せると、しきい値で H を見る MS3749-A-D4/H などと互いの候補に出る
+ * （PR-A の時点にメモリ上で数えた。設計文書 15-3）。その寄せを落とす。
+ */
+{
+  const fzh = all.find((d) => d.model === 'WVP-FZH-12F-1');
+  const inRow = fzh ? signalRowOf('input', fzh.specs.inputSignal) : null;
+  const pulseRows = SIGNAL_CLASS_ROWS.filter((r) => r.field === 'input' && r.classes.includes('電圧パルス入力'));
+  const t = fzh ? computeTiers(fzh, cat, {}) : null;
+  const shownAsCandidate = all.filter((m) => m.id !== fzh?.id
+    && Object.values(computeTiers(m, cat, {})).flat().some((c) => c.id === fzh?.id)).map((m) => m.model);
+  check('WVP-FZH-12F-1 の入力の分類は「電圧パルス入力」と重ならず、候補0件・どの型式の候補にも出ない（D94）',
+    !!fzh && !!inRow && pulseRows.length > 0 && !inRow.classes.some((c) => pulseRows.some((r) => r.classes.includes(c)))
+      && Object.values(t).flat().length === 0 && shownAsCandidate.length === 0,
+    fzh ? `分類 ${inRow?.classes.join('・')} ／ 候補 ${Object.values(t).flat().map((c) => c.model).join('・') || 'なし'} ／ 候補に出る先 ${shownAsCandidate.join('・') || 'なし'}` : 'WVP-FZH-12F-1 が登録に無い');
+}
+
 console.log('');
 if (failures.length) {
   console.error(`絶縁変換器 分類テスト失敗: ${failures.length} / ${n} 項目が NG`);

@@ -17,7 +17,7 @@
  */
 
 /**
- * 分類名の閉じた一覧（12-3。入力19・出力11の30個）。表の行はこの一覧の名前しか使えない。
+ * 分類名の閉じた一覧（12-3。入力20・出力11の31個）。表の行はこの一覧の名前しか使えない。
  * 一覧を別に持つのは、行の分類名の綴り間違いが「どれとも重ならない新しい分類」として
  * 黙って通り、候補が静かに消えるのを検査で落とすため（3-3 の検査4）。
  */
@@ -30,6 +30,8 @@ export const SIGNAL_CLASS_NAMES = {
     '直流電流入力 4〜20mA', '直流電流入力 0〜1mA',
     '抵抗入力 0〜500Ω', '抵抗入力 0〜1kΩ', '抵抗入力 0〜2kΩ',
     '電圧パルス入力', '接点・オープンコレクタ入力', '接点入力（検出 5V／10mA）', 'ラインドライバ入力',
+    // WVP-FZH の入力 12（PEAK TO PEAK 電圧検出、0V中心）。しきい値で H を見る「電圧パルス入力」とは別の分類（D94）
+    '電圧パルス入力 0V中心 200mVp-p〜50Vp-p',
   ],
   output: [
     '直流電圧出力 0〜10V', '直流電圧出力 0〜5V', '直流電圧出力 1〜5V', '直流電圧出力 ±10V',
@@ -89,6 +91,8 @@ export const SIGNAL_CLASS_ROWS = [
   { src: 'IN-23', field: 'input', spelling: '4～20mA DC', classes: ['直流電流入力 4〜20mA'], mode: 'single' },
   { src: 'IN-24', field: 'input', spelling: '0～100mV DC', classes: ['直流電圧入力 0〜100mV'], mode: 'single' },
   { src: 'IN-25', field: 'input', spelling: '0～5V DC', classes: ['直流電圧入力 0〜5V'], mode: 'single' },
+  // 渡辺電機工業 WVP-FZH の入力 12。H をしきい値で見る IN-15・IN-18・IN-21 と同じ分類にしない（D94）
+  { src: 'IN-26', field: 'input', spelling: '電圧パルス（PEAK TO PEAK電圧検出タイプ、0Vを中心に200mVp-p～50Vp-p）', classes: ['電圧パルス入力 0V中心 200mVp-p〜50Vp-p'], mode: 'single' },
   { src: 'OUT-01', field: 'output', spelling: 'DC0～10V', classes: ['直流電圧出力 0〜10V'], mode: 'single' },
   { src: 'OUT-02', field: 'output', spelling: 'DC0～5V', classes: ['直流電圧出力 0〜5V'], mode: 'single' },
   { src: 'OUT-03', field: 'output', spelling: 'DC1～5V', classes: ['直流電圧出力 1〜5V'], mode: 'single' },

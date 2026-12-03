@@ -2493,6 +2493,44 @@
     }
   },
   {
+    "id": "ISO_WVP_FZH_12F_1",
+    "category": "insulation",
+    "maker": "渡辺電機工業",
+    "model": "WVP-FZH-12F-1",
+    "series": "WVP-FZH",
+    "modelStatus": "catalog-confirmed",
+    "dims": {
+      "w": 51,
+      "h": 97,
+      "d": 126
+    },
+    "mounting": "壁取付/DINレール 共用",
+    "note": "出力の形態（電圧パルス／オープンコレクタ、それぞれのワンショット）と電圧パルスの電圧（5V／12V）は前面のディップスイッチで決まる。型式コードには現れないので、交換時は旧品の設定を確認すること（仕様書 出力信号 コード F）。入力 12 は10Hz以下の入力周波数では使えない（仕様書「※入力コード「12」は10Hz以下は不可」）。",
+    "specs": {
+      "inputSignal": "電圧パルス（PEAK TO PEAK電圧検出タイプ、0Vを中心に200mVp-p～50Vp-p）",
+      "inputPhases": 1,
+      "inputResistance": "100kΩ以上",
+      "output1Signal": "電圧パルス／オープンコレクタ（ディップスイッチ選択）",
+      "powerSupply": "AC100V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcNote": "依頼者が撮影した製品の箱のラベルの写真（2026-12-03。設計文書 D95）。ラベルの表記 WVP-FZH-12F-1 のまま登録した。ラベルの2行目の番号は書き写していない。"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.watanabe-electric.co.jp/download.php?attachment_id=15234&filename=WVP-FZH_%E4%BB%95%E6%A7%98%E6%9B%B8.pdf&blog_id=1",
+        "srcNote": "渡辺電機工業 仕様書 WVP-FZH / FDH / FRH（ページ表記 2210A-06） 外形寸法 97(H)×51(W)×126(D)mm。外形寸法図（同社サイト）の MAX 寸法 51・97・126 と同じ。docs/watanabe-wvp-fzh-verified.md 2章・3章"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.watanabe-electric.co.jp/download.php?attachment_id=15234&filename=WVP-FZH_%E4%BB%95%E6%A7%98%E6%9B%B8.pdf&blog_id=1",
+        "srcNote": "渡辺電機工業 仕様書 WVP-FZH / FDH / FRH（ページ表記 2210A-06） 型式コード表（FZH＝パルスアイソレータ／12＝電圧パルス入力インピーダンス100kΩ以上（PEAK TO PEAK電圧検出タイプ）0Vを中心に200mVp-p～50Vp-p／F＝オープンコレクタ出力・電圧パルス出力（5Vもしくは12V、内部抵抗620Ω）と各々のワンショット出力をディップスイッチで選択／1＝AC100V±10%（50/60Hz））。電源電圧は既存の WVP と同じ表記（AC100V）。出力は端子 1・2 の1系統で第2出力は無い。入力の相数（1）は端子配列（3・4 INPUT の1組）から読んだ。ページを画像にして読んだ。docs/watanabe-wvp-fzh-verified.md 1章・2章"
+      }
+    }
+  },
+  {
     "id": "ISO_WGP_MS_24P_1",
     "category": "insulation",
     "maker": "渡辺電機工業",
