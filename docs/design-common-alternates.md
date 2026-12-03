@@ -219,6 +219,11 @@ checkDefs: [
   値が無いことを理由に消すものではない〔`docs/design-insulation-converter.md` 14-6・D52・D53〕。
   `compareBy` は `outputIsolation` と、PR #70 で `responseUs` が使う〔見せる値は「以下」の印を添えた応答時間、比べる量は数値。同 14-13〕。
   `src/categories/insulation.mjs` の `checkDefs` で数えた。）
+  （PR #89 の後〔`961f7dd`〕は、`applies` を絶縁変換器の17項目が使う：上の12項目に、`rework` のカードの行 `layout`・`outputsLost`・`sharedContact`・`phaseBUnused` と、
+  `contactCurrent`〔接点に流れる電流〕の5項目が加わった。`rework` の4行は台数・組み合わせのルールで出す行が決まるので、`applies` が3つ目の引数 `place`〔`{ tier, qty, rule }`〕を読む。
+  `contactCurrent` は入力の分類が「接点入力（検出 5V）」で重なった組だけに出す。PR #89 では、`rework` のカードで `inputPhases` と、`k` が1のルールで `output2Class` を出さないことも `applies` で決めている〔`docs/design-insulation-converter.md` 17-11 の1・2〕。
+  `applies(m, c, place)`・`read(d, 相手の機器, place)` の形は同 17-12。`compareBy` を使う項目は今も `outputIsolation`・`responseUs` の2つ。
+  `961f7dd` の `checkDefs`〔21項目〕を読み込んで、`applies`・`compareBy` が関数の項目を数えた。）
   `tools/test-insulation-classes.mjs` の `1出力型どうしの組には「第1出力と第2出力の間の絶縁」の行を出さず、片方が2出力型なら出す（MS3749-A-D4/H で確認）` が `applies` を、
   `出力間の絶縁の比べ方を equal に差し替えると、向きの違う組が0本になる（この検査が空振りでない）` が順序で比べていることを見ている。
 - 依頼者の決定かどうか … PR #57 のコミットメッセージは「コアの checkRows に applies・compareBy を足した」とだけ書き、
@@ -690,6 +695,9 @@ PR #59・#60 を書いた Claude Code が、依頼者の決定に無いところ
 
 - **D1（入力 14 は接点を含まない扱い）の間は、全段0件**です。1台で代わる候補は、入力2回路の登録品が WRPP だけなので0件。
   2台の組・B相を使わない場合の1台は、どちらも候補の機種（WGP-FZ）が接点入力を受けることが前提なので0件。
+  - （2026-12-03 注記：D1 は `docs/design-insulation-converter.md` 17-2 で確かめられ、D96〜D99 で解いた。PR #89 の後〔`961f7dd`〕、WRPP-A1NNR-M2 は
+    後継・判定一致・分類が一致・違いありの段は0件のままで、**配線変更または台数増が必要の段に6枚**が出る〔WGP-FZ-14FK-1 の × 2台・× 1台、14FC-1・14FC-3 の × 2台・× 4台。同 17-3・17-12〕。
+    全段0件の記述は D1 の間の記録として残した。`961f7dd` で全カテゴリの `computeTiers` を回して数えた。）
 - 入力が接点の MS3749（O22・O25・O25/H・O22/H・O2/H）は、出力がオープンコレクタとラインドライバで
   WRPP の 12V 電圧パルスと分類が重ならず、どの読み方でも出ない（設計報告 A-6-1）。
 - WRPP の代わりとして当日検討された MTT の `MS3749-A-O44` は、実在の根拠が無いので出ない
@@ -960,6 +968,7 @@ D 番号は通し番号。D76 以降は、決めた対象の設計文書に正�
 | D94・D95 | `docs/design-insulation-converter.md` 15-1（渡辺電機工業 WVP-FZH-12F-1 の登録） |
 | D96〜D99 | `docs/design-insulation-converter.md` 17-1（WRPP-A1NNR-M2 を複数台で置き換える候補。D96 で D1 を解き、D97 で 4-2 の4 を解いた） |
 | D100・D101 | `docs/design-limit-switch.md` 2-5（外形寸法の警告と、後継の取付穴の径） |
+| D102 | `docs/design-insulation-converter.md` 15-4（出力が1系統の機器も、画面では今のまま「第1出力」と表示する） |
 
 ## 8. 検査の方針と PR の順序
 
