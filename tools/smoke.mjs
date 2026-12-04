@@ -195,8 +195,8 @@ check('絶縁変換器のカテゴリチップが出る',
   (await page.$('[data-act="cat"][data-v="insulation"]')) !== null, chips.join(','));
 
 const isoCount = await page.$eval('[data-act="cat"][data-v="insulation"] .cnt', (e) => Number(e.textContent));
-check('絶縁変換器が87件で表示される（MTT MS3749 14件 + 渡辺電機工業 WVP-DS/DE/DZ 41件・WVP-FZH 1件・WGP-DS/DE 9件・WGP-FZ 3件・WGP-MS 4件・WGP-FV 2件 + エムジー WRPP 1件・RPPD 5件・M2VS 6件・SV 1件）',
-  isoCount === 87, `実際 ${isoCount}件`);
+check('絶縁変換器が90件で表示される（MTT MS3749 14件 + 渡辺電機工業 WVP-DS/DE/DZ 41件・WVP-FZH 1件・WGP-DS/DE 9件・WGP-FZ 3件・WGP-MS 4件・WGP-FV 2件 + エムジー WRPP 1件・RPPD 5件・M2VS 6件・SV 1件 + サムタク SHC 3件）',
+  isoCount === 90, `実際 ${isoCount}件`);
 
 /**
  * ②の仕様欄を「ラベル → 値」の組で DOM 順のまま拾う。
@@ -3001,6 +3001,62 @@ check('リミットスイッチの②の出典の欄は「寸法 未確認」の
     && m2.result.cards.some((c) => c.verdict === '寸法未確認'),
     m2.reached ? `② ${m2.confirm.headBadges.join(',')} ／ 警告 ${m2.confirm.warns.join(' / ')} ／ 図の場所 ${m2.confirm.dimNone}`
       + ` ／ ③ ${m2.result.headBadges.join(',')} ／ 寸法の表示 ${[...new Set(m2.result.cards.map((c) => c.verdict))].join(',')}` : '未到達');
+}
+
+/* ---- 絶縁変換器: 銘板だけで登録したサムタク SHC-115 系（docs/design-insulation-converter.md 18-3。D103） ---- */
+
+/**
+ * SHC-115 系3件は入力・出力の信号を持たない、このカテゴリで初めての記録。画面の部品は信号があることを前提に
+ * 書かれてきた（主スペックの入力信号・`emptyNote`・`summary`）ので、**3件それぞれ**の②③を開いて見る。
+ *   - ③は4段とも0件で、0件の説明（必要条件を名乗る insulation の文面）が出る。カードが1枚でも出れば説明は出ないので、
+ *     候補が出る壊れ方でも、説明が欠ける壊れ方でも落ちる
+ *   - ②③を歩くあいだに JS の例外が1件も起きない（信号の無い記録で描画が止まる壊れ方を、②に着かないことと別に見る）
+ *   - ②の見出しに「生産終了」と「要確認」の印が出て、生産終了の注意は後継の文を持たない
+ *     （`successorId` を持たない。製造中止品一覧表は機種を指定していない。18-2）
+ *   - ②の警告に、仕様が未確認であることが出る（「要確認」は外形寸法の未確認からも出るので、仕様の側を別に見る）
+ *   - ②の仕様欄の電源電圧が AC100V で、外形図の場所は「外形寸法は未確認のため図を表示しません。」
+ * 3件のどれかに着かなければ NG（型式の名前違いで、見る相手が0のまま PASS しないため）。
+ */
+{
+  const SHC = ['SHC-115F15E', 'SHC-115E24C', 'SHC-115E15E'];
+  const errorsBefore = consoleErrors.length;
+  const shots = [];
+  // ③の描画が例外で止まると、件数行などが無くて読み取り側（`insulationResult`）が例外を投げ、smoke 全体が
+  // 検査名を残さずに止まる。捕まえて NG として報告する（どの型式のどの画面で止まったかを出力に残すため）
+  const walkErrors = [];
+  for (const model of SHC) {
+    try {
+      shots.push({ model, dims: await dimsScreens('insulation', model), res: await insulationResult(model) });
+    } catch (e) {
+      walkErrors.push(`${model}: ${e.message.split('\n')[0]}`);
+      shots.push({ model, dims: { reached: false }, res: { reached: false, cards: [], lowerCards: [], note: '', specOf: () => null } });
+    }
+  }
+  const newErrors = [...consoleErrors.slice(errorsBefore), ...walkErrors];
+  const notReached = shots.filter((s) => !s.dims.reached || !s.res.reached).map((s) => s.model);
+  check(`サムタク SHC-115 系3件（${SHC.join('・')}）を検索して②③に到達し、そのあいだに JS の例外が起きない`,
+    notReached.length === 0 && newErrors.length === 0,
+    `未到達: ${notReached.join('・') || 'なし'} / 例外: ${newErrors[0] ?? 'なし'}`);
+  const emptyBad = shots.filter(({ res }) => !(res.reached && res.cards.length === 0 && res.lowerCards.length === 0
+    && res.note.includes('互換品候補は見つかりませんでした。')
+    && res.note.includes('入力信号の種別が一致し')
+    && res.note.includes('どの条件で外れたかはこの画面では判別できません')));
+  check('サムタク SHC-115 系3件の③は4段とも候補0件で、絶縁変換器の0件の説明（入力信号の種別・判別できない旨）が3件とも出る',
+    shots.length === 3 && emptyBad.length === 0,
+    emptyBad.map(({ model, res }) => `${model}: 候補 ${res.cards.length}件・下の段 ${res.lowerCards.length}件・説明「${res.note || 'なし'}」`).join(' / '));
+  const confirmBad = shots.filter(({ dims, res }) => {
+    const c = dims.confirm;
+    return !(dims.reached && c.headBadges.includes('生産終了') && c.headBadges.includes('要確認')
+      && dims.result.headBadges.includes('生産終了') && dims.result.headBadges.includes('要確認')
+      && c.warns.some((w) => w.includes('この型式は生産終了です。') && w.includes('新規発注はできません。') && !w.includes('後継'))
+      && c.warns.some((w) => w.includes('この型式の仕様は未確認です'))
+      && res.specOf('電源電圧') === 'AC100V' && c.dimNone === DIMS_NONE_OLD && !c.svg);
+  });
+  check('サムタク SHC-115 系3件の②③の見出しに「生産終了」「要確認」が出て、②に生産終了の注意（後継の文なし）・仕様が未確認の警告・'
+    + '電源電圧 AC100V・「外形寸法は未確認のため図を表示しません。」が3件とも出る',
+    shots.length === 3 && confirmBad.length === 0,
+    confirmBad.map(({ model, dims, res }) => `${model}: ② ${dims.confirm?.headBadges.join(',')} ③ ${dims.result?.headBadges.join(',')}`
+      + ` ／ 警告 ${dims.confirm?.warns.join(' / ')} ／ 電源電圧 ${res.specOf('電源電圧')} ／ 図の場所 ${dims.confirm?.dimNone}`).join(' | '));
 }
 
 /* ---- 既知の不具合5件の修正確認 ---- */

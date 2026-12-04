@@ -3300,5 +3300,86 @@
         "srcNote": "渡辺電機工業 仕様書 WVP-FZH / FDH / FRH（仕様書のページ表記 2210A-06。資料番号かどうかは未確認） 型式コード表（FZH＝パルスアイソレータ／12＝電圧パルス入力インピーダンス100kΩ以上（PEAK TO PEAK電圧検出タイプ）0Vを中心に200mVp-p～50Vp-p／F＝電圧パルス出力とオープンコレクタ出力および各々のワンショット出力をディップスイッチにて選択／1＝AC100V±10%（50/60Hz））。電源電圧の登録値は、電源コード 1 の既存の WVP と同じ表記（AC100V）。入力の相数（1）は同仕様書の端子配列（3・4 INPUT 入力信号（＋／−）の1組）から読んだ。出力は端子 1・2 の OUTPUT の1系統なので第2出力は持たない（docs/watanabe-wvp-fzh-verified.md 1章・2章）。"
       }
     }
+  },
+  {
+    "id": "ISO_SHC_115F15E",
+    "category": "insulation",
+    "maker": "サムタク",
+    "model": "SHC-115F15E",
+    "series": "SHC",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "銘板（ISOLATION PULSE AMPLIFIER）は SUMTAK のものと FAITH のものの2つがあり、型式の綴りは同じ。表記は SOURCE「AC 100V」（FAITH の銘板は「AC 100V. ±10% 50/60Hz」）、INPUT「100KHz MAX」。端子は INPUT A（＋・－）・INPUT B（＋・－）・DC（＋V・0V）・OUTPUT A（A・Ā・COM）・OUTPUT B（B・B̄・COM）・AC SOURCE で、INPUT A・INPUT B・DC の上に「SENSOR」の括りがある。サムタク公式の製造中止品一覧表（2026年3月11日 更新。https://www.sumtak.com/fileadmin/user_upload/sumtak/Discontinued_products_ja_2026_3.pdf）で、型式の欄の SHC は製造終了時期「2011年9月」、代替・推奨機種の欄は「製造及び販売に関する事業を譲渡。」（後継の機種の指定は無い）。仕様書・型式コード表が見つからないので、入力・出力の信号の種類、センサ用電源、入力と出力の割り付けは登録していない（端子の表記や型式の文字から推測しない。D103）。候補は入力・出力の信号の種類で選ぶので、この型式には互換の候補が出ず、ほかの型式の候補にも出ない。資料が見つかったら足す。",
+    "specs": {
+      "powerSupply": "AC100V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcNote": "依頼者が撮影した現物の銘板の写真（2026-12-04 受領。D95）。銘板の TYPE の表記 SHC-115F15E のまま登録した（SUMTAK と FAITH の2枚の銘板）。製造番号・DATE・札は書き写していない。docs/sumtak-shc-nameplates.md 1章"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。仕様書・外形図が見つからない（docs/sumtak-shc-nameplates.md 2章・3章）"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧（AC100V）は銘板の SOURCE の表記だけで、仕様書で確かめていない。仕様書・型式コード表はインターネットで探したが見つからなかった（2026-12-04〜05。docs/sumtak-shc-nameplates.md 2章・3章）。"
+      }
+    }
+  },
+  {
+    "id": "ISO_SHC_115E24C",
+    "category": "insulation",
+    "maker": "サムタク",
+    "model": "SHC-115E24C",
+    "series": "SHC",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "銘板（SUMTAK。ISOLATION PULSE AMPLIFIER）の表記は SOURCE「AC 100V」、INPUT「100KHz MAX」。端子は INPUT A（＋・－）・INPUT B（＋・－）・DC（＋V・0V）・OUTPUT A（A・Ā・COM）・OUTPUT B（B・B̄・COM）・AC SOURCE で、INPUT A・INPUT B・DC の上に「SENSOR」の括りがある。サムタク公式の製造中止品一覧表（2026年3月11日 更新。https://www.sumtak.com/fileadmin/user_upload/sumtak/Discontinued_products_ja_2026_3.pdf）で、型式の欄の SHC は製造終了時期「2011年9月」、代替・推奨機種の欄は「製造及び販売に関する事業を譲渡。」（後継の機種の指定は無い）。仕様書・型式コード表が見つからないので、入力・出力の信号の種類、センサ用電源、入力と出力の割り付けは登録していない（端子の表記や型式の文字から推測しない。D103）。候補は入力・出力の信号の種類で選ぶので、この型式には互換の候補が出ず、ほかの型式の候補にも出ない。資料が見つかったら足す。",
+    "specs": {
+      "powerSupply": "AC100V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcNote": "依頼者が撮影した現物の銘板の写真（2026-12-04 受領。D95）。銘板の TYPE の表記 SHC-115E24C のまま登録した。製造番号・DATE・札は書き写していない。docs/sumtak-shc-nameplates.md 1章"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。仕様書・外形図が見つからない（docs/sumtak-shc-nameplates.md 2章・3章）"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧（AC100V）は銘板の SOURCE の表記だけで、仕様書で確かめていない。仕様書・型式コード表はインターネットで探したが見つからなかった（2026-12-04〜05。docs/sumtak-shc-nameplates.md 2章・3章）。"
+      }
+    }
+  },
+  {
+    "id": "ISO_SHC_115E15E",
+    "category": "insulation",
+    "maker": "サムタク",
+    "model": "SHC-115E15E",
+    "series": "SHC",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "銘板（SUMTAK。ISOLATION PULSE AMPLIFIER）の表記は SOURCE「AC 100V」、INPUT「100KHz MAX」。端子は INPUT A（＋・－）・INPUT B（＋・－）・DC（＋V・0V）・OUTPUT A（A・Ā・COM）・OUTPUT B（B・B̄・COM）・AC SOURCE で、INPUT A・INPUT B・DC の上に「SENSOR」の括りがある。サムタク公式の製造中止品一覧表（2026年3月11日 更新。https://www.sumtak.com/fileadmin/user_upload/sumtak/Discontinued_products_ja_2026_3.pdf）で、型式の欄の SHC は製造終了時期「2011年9月」、代替・推奨機種の欄は「製造及び販売に関する事業を譲渡。」（後継の機種の指定は無い）。仕様書・型式コード表が見つからないので、入力・出力の信号の種類、センサ用電源、入力と出力の割り付けは登録していない（端子の表記や型式の文字から推測しない。D103）。候補は入力・出力の信号の種類で選ぶので、この型式には互換の候補が出ず、ほかの型式の候補にも出ない。資料が見つかったら足す。",
+    "specs": {
+      "powerSupply": "AC100V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcNote": "依頼者が撮影した現物の銘板の写真（2026-12-04 受領。D95）。銘板の TYPE の表記 SHC-115E15E のまま登録した。製造番号・DATE・札は書き写していない。docs/sumtak-shc-nameplates.md 1章"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。仕様書・外形図が見つからない（docs/sumtak-shc-nameplates.md 2章・3章）"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧（AC100V）は銘板の SOURCE の表記だけで、仕様書で確かめていない。仕様書・型式コード表はインターネットで探したが見つからなかった（2026-12-04〜05。docs/sumtak-shc-nameplates.md 2章・3章）。"
+      }
+    }
   }
 ]
