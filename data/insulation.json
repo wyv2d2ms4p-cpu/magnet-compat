@@ -756,6 +756,42 @@
     }
   },
   {
+    "id": "ISO_WVP_DS_14P_1",
+    "category": "insulation",
+    "maker": "渡辺電機工業",
+    "model": "WVP-DS-14P-1",
+    "series": "WVP-DS",
+    "modelStatus": "catalog-confirmed",
+    "dims": {
+      "w": 51,
+      "h": 97,
+      "d": 126
+    },
+    "mounting": "壁取付/DINレール 共用",
+    "specs": {
+      "inputSignal": "DC1～5V",
+      "inputResistance": "1MΩ",
+      "outputSignal": "DC0～10V",
+      "outputLoad": "5kΩ以上",
+      "responseUs": 25000,
+      "powerSupply": "AC100V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcNote": "依頼者が撮影した現物の銘板の写真（2026-12-04 受領。D95）。銘板の表記 WVP-DS-14P-1（IN 1-5V、OUT 0-10V、PWR AC100V）が型式コード表の読み下しと矛盾しない。銘板のほかの番号は書き写していない。"
+      },
+      "dims": {
+        "state": "verified",
+        "srcNote": "渡辺電機工業 仕様書 WVP-DS / DZ（資料番号 2206A-06） 外形寸法 97(H)×51(W)×126(D)mm。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcNote": "渡辺電機工業 仕様書 WVP-DS / DZ（資料番号 2206A-06） 型式コード表（DS＝約25ms／14＝DC1～5V(1MΩ)／P＝DC0～10V(5kΩ以上)／1＝AC100V）。"
+      }
+    }
+  },
+  {
     "id": "ISO_WVP_DS_14P_4",
     "category": "insulation",
     "maker": "渡辺電機工業",
@@ -788,6 +824,42 @@
       "specs": {
         "state": "verified",
         "srcNote": "渡辺電機工業 仕様書 WVP-DS / DZ（資料番号 2206A-06） 型式コード表（DS＝約25ms／14＝DC1～5V(1MΩ)／P＝DC0～10V(5kΩ以上)／4＝AC110V）。"
+      }
+    }
+  },
+  {
+    "id": "ISO_WVP_DS_14R_1",
+    "category": "insulation",
+    "maker": "渡辺電機工業",
+    "model": "WVP-DS-14R-1",
+    "series": "WVP-DS",
+    "modelStatus": "catalog-confirmed",
+    "dims": {
+      "w": 51,
+      "h": 97,
+      "d": 126
+    },
+    "mounting": "壁取付/DINレール 共用",
+    "specs": {
+      "inputSignal": "DC1～5V",
+      "inputResistance": "1MΩ",
+      "outputSignal": "DC±10V",
+      "outputLoad": "5kΩ以上",
+      "responseUs": 25000,
+      "powerSupply": "AC100V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcNote": "依頼者が撮影した現物の銘板の写真（2026-12-04 受領。D95）。銘板の表記 WVP-DS-14R-1（IN 1〜5V、OUT ±10V、PWR AC100V）が型式コード表の読み下しと矛盾しない。銘板のほかの番号は書き写していない。"
+      },
+      "dims": {
+        "state": "verified",
+        "srcNote": "渡辺電機工業 仕様書 WVP-DS / DZ（資料番号 2206A-06） 外形寸法 97(H)×51(W)×126(D)mm。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcNote": "渡辺電機工業 仕様書 WVP-DS / DZ（資料番号 2206A-06） 型式コード表（DS＝約25ms／14＝DC1～5V(1MΩ)／R＝DC±10V(5kΩ以上)／1＝AC100V）。"
       }
     }
   },
