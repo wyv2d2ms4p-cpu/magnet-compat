@@ -359,6 +359,48 @@ check(`電源電圧だけが違う組（WVP-DS-14R-1 ⇔ -14R-3、WVP-DS-14P-1 �
   psOnlyPremiseBad.length === 0 && psOnlyExtra.length === 0 && psOnlyLack.length === 0 && psOnlyGot.length === PS_ONLY_WANT.length,
   [...psOnlyPremiseBad, ...psOnlyExtra.map((x) => `余分: ${x}`), ...psOnlyLack.map((x) => `欠け: ${x}`)].join(' / '));
 
+/* ---- 2-4. 銘板だけで登録したサムタク SHC-115 系は、どの段にも出ず、どの段にも出さない（docs/design-insulation-converter.md 18章。D103） ---- */
+
+/**
+ * SHC-115 系3件は、仕様書が見つからないので入力・出力の信号を持たない（D103）。候補は信号の種類で選ぶので、
+ * **この3件を基準にしても4段とも0件、どの型式を基準にしても3件は候補に出ない**のが登録の形どおりの結果（18-3）。
+ * WVP-FZH-12F-1 と違って0件を固定するのは、資料が無いまま候補が出たら、それは推測で信号が足されたか、
+ * 信号を持たない組を一致に倒す経路（`signalMatch` の「両方とも無ければ一致」など）ができたかのどちらかだから。
+ * 資料が見つかって信号を足すときは、この検査を候補の見込みに合わせて書き直す（D103「資料が見つかったら足す」）。
+ *
+ * 空振りの担保は2つ。
+ *   - 3件のどれかが data に無ければ NG（型式の名前違いで、見る相手が0のまま PASS しないため）
+ *   - 同じ数え方の関数を、SHC-115E24C の specs だけを WVP-DS-15P-1 のものに置き換えた仮想のデータ（`data/` には入れない）に
+ *     掛けると、両向きの辺を見つけること（数え方が辺を拾えない壊れ方で、0本のまま PASS しないため）
+ */
+const SHC_MODELS = ['SHC-115F15E', 'SHC-115E24C', 'SHC-115E15E'];
+const SHC_TIERS = ['successor', 'exact', 'classMatch', 'rework'];
+/** 基準 → 候補の辺のうち、端の片方が SHC-115 系のものを「基準 →[段] 候補」で返す */
+const shcEdgesOf = (devices, tiersFor) => {
+  const ids = new Set(devices.filter((d) => SHC_MODELS.includes(d.model)).map((d) => d.id));
+  return devices.flatMap((m) => SHC_TIERS.flatMap((tier) => tiersFor(m)[tier]
+    .filter((c) => ids.has(m.id) || ids.has(c.id))
+    .map((c) => `${m.model} →[${tier}] ${c.model}`)));
+};
+const shcMissing = SHC_MODELS.filter((model) => !all.some((d) => d.model === model));
+const shcGot = shcEdgesOf(all, (m) => tiersOfModel.get(m.model));
+const shcDonor = all.find((d) => d.model === 'WVP-DS-15P-1');
+const shcVirtualGot = (() => {
+  const target = all.find((d) => d.model === 'SHC-115E24C');
+  if (!target || !shcDonor) return [];
+  const virtual = all.map((d) => (d.id === target.id ? { ...d, specs: { ...shcDonor.specs } } : d));
+  loadDevices(virtual);
+  try { return shcEdgesOf(virtual, (m) => computeTiers(m, cat, {})); } finally { loadDevices(all); }
+})();
+const shcVirtualOut = shcVirtualGot.filter((x) => x.startsWith('SHC-115E24C '));
+const shcVirtualIn = shcVirtualGot.filter((x) => x.endsWith(' SHC-115E24C'));
+check(`サムタク SHC-115 系3件（${SHC_MODELS.join('・')}）は、基準にすると4段とも候補0件で、どの型式（${all.length} 件）を基準にしても4段のどれにも出ない`
+  + `（SHC-115E24C の仕様を WVP-DS-15P-1 に置き換えた仮想のデータでは、同じ数え方が両向きの辺 ${shcVirtualGot.length} 本を見つける）`,
+  shcMissing.length === 0 && shcGot.length === 0 && shcVirtualOut.length > 0 && shcVirtualIn.length > 0,
+  shcMissing.length ? `data に無い: ${shcMissing.join('・')}`
+    : shcGot.length ? `出た辺: ${shcGot.slice(0, 5).join(' / ')}`
+      : `仮想のデータで見つけた辺: SHC-115E24C から ${shcVirtualOut.length} 本 / SHC-115E24C へ ${shcVirtualIn.length} 本`);
+
 /* ---- 3. 応答時間の遅い候補と WGP-FV は下の段に出さない（D5） ---- */
 
 /**
