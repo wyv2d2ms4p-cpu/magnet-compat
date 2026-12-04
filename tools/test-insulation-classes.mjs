@@ -320,6 +320,45 @@ check(`WVP-FZH-12F-1 と入力の分類が重なる型式 ${fzhSide.length} 件�
   fzhSide.some((d) => d.id === fzhBase?.id) && pulseInputSide.length > 0 && crossD94.length === 0,
   crossD94.slice(0, 5).join(' / ') || `重なる側 ${fzhSide.length} 件 / 電圧パルス入力 ${pulseInputSide.length} 件`);
 
+/* ---- 2-3. 電源電圧だけが違う組は「判定条件がすべて一致」に出る（WVP-DS-14R-1・14P-1。D95） ---- */
+
+/**
+ * 銘板の写真（D95）で登録した WVP-DS-14R-1・WVP-DS-14P-1 は、先に登録した兄弟（-14R-3 は DC24V・-14P-4 は AC110V）と
+ * 電源電圧だけが違う。電源電圧は `gate` に入らない（カードの電源電圧のパネルで見せる）ので、兄弟とは
+ * **上の段（判定一致）に両向きで**出て、下の段（分類が一致・違いあり／配線変更）には出ない。
+ * WVP-DZ-14P-1（約200ms）は入力・出力が同じで遅いので、WVP-DZ-14P-1 → WVP-DS-14P-1 の向きだけが出る（9-2・D5）。
+ *
+ * 新しい2件が端に付く辺を絶縁変換器の全件・4段から両向きで集め、登録時に数えた5本と集合で突き合わせる。
+ * 本数だけで見ないのは、段の取り違え（判定一致が分類が一致に落ちる）でも本数は変わらないため。
+ * 前提（兄弟と違うのが電源電圧だけ）も同じ検査で見る。兄弟の値が変わって前提が崩れたまま、
+ * 辺だけが偶然そろって PASS しないため。2件のどちらかが data から消えると、辺が欠けて落ちる。
+ * 同じ入力・出力の兄弟を後で足したときは辺が増えて落ちるので、数え直してここを直す。
+ */
+const PS_ONLY_PAIRS = [['WVP-DS-14R-1', 'WVP-DS-14R-3'], ['WVP-DS-14P-1', 'WVP-DS-14P-4']];
+const PS_ONLY_NEW = PS_ONLY_PAIRS.map(([a]) => a);
+const PS_ONLY_WANT = [
+  'WVP-DS-14R-1 →[exact] WVP-DS-14R-3', 'WVP-DS-14R-3 →[exact] WVP-DS-14R-1',
+  'WVP-DS-14P-1 →[exact] WVP-DS-14P-4', 'WVP-DS-14P-4 →[exact] WVP-DS-14P-1',
+  'WVP-DZ-14P-1 →[exact] WVP-DS-14P-1',
+];
+const psOnlyGot = all.flatMap((m) => ['successor', 'exact', 'classMatch', 'rework'].flatMap((tier) => tiersOfModel.get(m.model)[tier]
+  .filter((c) => PS_ONLY_NEW.includes(m.model) || PS_ONLY_NEW.includes(c.model))
+  .map((c) => `${m.model} →[${tier}] ${c.model}`)));
+const psOnlyPremiseBad = PS_ONLY_PAIRS.flatMap(([a, b]) => {
+  const da = all.find((d) => d.model === a);
+  const db = all.find((d) => d.model === b);
+  if (!da || !db) return [`${!da ? a : b} が data に無い`];
+  const keys = [...new Set([...Object.keys(da.specs), ...Object.keys(db.specs)])];
+  const differ = keys.filter((k) => JSON.stringify(da.specs[k]) !== JSON.stringify(db.specs[k]));
+  return JSON.stringify(differ) === JSON.stringify(['powerSupply']) ? [] : [`${a} と ${b} の違う項目: ${differ.join('・') || '無し'}`];
+});
+const psOnlyExtra = psOnlyGot.filter((x) => !PS_ONLY_WANT.includes(x));
+const psOnlyLack = PS_ONLY_WANT.filter((x) => !psOnlyGot.includes(x));
+check(`電源電圧だけが違う組（WVP-DS-14R-1 ⇔ -14R-3、WVP-DS-14P-1 ⇔ -14P-4）は「判定条件がすべて一致」に両向きで出て、`
+  + `WVP-DZ-14P-1（約200ms）からは WVP-DS-14P-1 への向きだけ。新しい2件が端に付く辺は4段でこの${PS_ONLY_WANT.length}本だけ`,
+  psOnlyPremiseBad.length === 0 && psOnlyExtra.length === 0 && psOnlyLack.length === 0 && psOnlyGot.length === PS_ONLY_WANT.length,
+  [...psOnlyPremiseBad, ...psOnlyExtra.map((x) => `余分: ${x}`), ...psOnlyLack.map((x) => `欠け: ${x}`)].join(' / '));
+
 /* ---- 3. 応答時間の遅い候補と WGP-FV は下の段に出さない（D5） ---- */
 
 /**
