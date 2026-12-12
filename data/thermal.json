@@ -198,8 +198,8 @@
         "b": 1
       },
       "setRangeA": {
-        "min": 0.12,
-        "max": 15
+        "min": 0.1,
+        "max": 18
       }
     },
     "evidence": {
@@ -210,7 +210,9 @@
         "state": "verified"
       },
       "specs": {
-        "state": "unverified"
+        "state": "unverified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T18_1&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の TH-T18 の仕様ページ（2026-12-12 取得）：整定電流調整範囲 0.1～18A、ヒータ呼び 区分① 0.12～9、区分② 11、区分③ 15（A）、2素子・過負荷保護。確かめたのは整定範囲だけ。以前の登録値 0.12～15A は同じページのヒータ呼びの範囲だった。ページは整定電流調整範囲を形名ごとに1つだけ載せていて、ヒータごとの目盛範囲は確かめていない。取付先・単体取付ユニット・補助接点は確かめていない。"
       }
     }
   },
@@ -241,8 +243,8 @@
         "b": 1
       },
       "setRangeA": {
-        "min": 0.12,
-        "max": 15
+        "min": 0.1,
+        "max": 18
       }
     },
     "evidence": {
@@ -253,7 +255,9 @@
         "state": "verified"
       },
       "specs": {
-        "state": "unverified"
+        "state": "unverified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T18KP_4158&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の TH-T18KP の仕様ページ（2026-12-12 取得）：整定電流調整範囲 0.1～18A、ヒータ呼び 区分① 0.12～9、区分② 11、区分③ 15（A）、3素子・過負荷・欠相保護。確かめたのは整定範囲だけ。以前の登録値 0.12～15A は同じページのヒータ呼びの範囲だった。ページは整定電流調整範囲を形名ごとに1つだけ載せていて、ヒータごとの目盛範囲は確かめていない。取付先・単体取付ユニット・補助接点は確かめていない。"
       }
     }
   },
@@ -283,8 +287,8 @@
         "b": 1
       },
       "setRangeA": {
-        "min": 0.24,
-        "max": 22
+        "min": 0.2,
+        "max": 26
       }
     },
     "evidence": {
@@ -295,7 +299,9 @@
         "state": "verified"
       },
       "specs": {
-        "state": "unverified"
+        "state": "unverified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T25_4160&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の TH-T25 の仕様ページ（2026-12-12 取得）：整定電流調整範囲 0.2～26A、ヒータ呼び 区分① 0.24～15、区分② 22（A）、2素子・過負荷保護。確かめたのは整定範囲だけ。以前の登録値 0.24～22A は同じページのヒータ呼びの範囲だった。ページは整定電流調整範囲を形名ごとに1つだけ載せていて、ヒータごとの目盛範囲は確かめていない。取付先・単体取付ユニット・補助接点は確かめていない。"
       }
     }
   },
@@ -325,8 +331,8 @@
         "b": 1
       },
       "setRangeA": {
-        "min": 0.24,
-        "max": 22
+        "min": 0.2,
+        "max": 26
       }
     },
     "evidence": {
@@ -337,7 +343,9 @@
         "state": "verified"
       },
       "specs": {
-        "state": "unverified"
+        "state": "unverified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T25KP_4162&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の TH-T25KP の仕様ページ（2026-12-12 取得）：整定電流調整範囲 0.2～26A、ヒータ呼び 区分① 0.24～15、区分② 22（A）、3素子・過負荷・欠相保護。確かめたのは整定範囲だけ。以前の登録値 0.24～22A は同じページのヒータ呼びの範囲だった。ページは整定電流調整範囲を形名ごとに1つだけ載せていて、ヒータごとの目盛範囲は確かめていない。取付先・単体取付ユニット・補助接点は確かめていない。"
       }
     }
   },

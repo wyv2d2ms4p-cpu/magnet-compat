@@ -22,6 +22,7 @@ import {
   MODEL_STATUS, MODEL_SCOPES, EXPECTED_COUNTS, generatedId, ADDED_SPEC_KEYS,
   DISCONTINUED_SERIES, discontinuedSeriesIds, RECORD_KEYS, ADDED_RECORD_RULES,
   REPLACEMENT_NOTE_KEYS, MITSUBISHI_LEGACY_MODELS, MITSUBISHI_LEGACY_SOURCES, MITSUBISHI_LEGACY_SUCCESSORS,
+  MIGRATED_VALUE_FIXES, withMigratedFixes,
 } from './schema-map.mjs';
 
 const DATA = join(REPO_ROOT, 'data');
@@ -204,10 +205,22 @@ check('model 文字列が1文字も変わっていない', (fail) => {
 
 // ---- 4. 値の往復一致 -----------------------------------------------------
 
-check('全レコード×全キーの値が一致（ratedA → specs.* を含む）', (fail) => {
-  for (const src of sourceRecords) {
-    const dst = byId.get(src.id);
+check('全レコード×全キーの値が一致（ratedA → specs.* を含む。出典つきで直した値の宣言は宣言の値と）', (fail) => {
+  for (const raw of sourceRecords) {
+    const dst = byId.get(raw.id);
     if (!dst) continue;
+    /*
+     * 突き合わせる相手は、移行元に MIGRATED_VALUE_FIXES（D104）を当てた値。
+     * 宣言の無いレコードは移行元そのもの（今までどおり1文字でも違えば落ちる）。
+     * 宣言の from が移行元と食い違うときは、当てずに NG にする（古い宣言で上書きしない）。
+     */
+    let src;
+    try {
+      src = withMigratedFixes(raw);
+    } catch (e) {
+      fail(e.message);
+      continue;
+    }
     const cat = src.category;
     const specMap = SPEC_MAP[cat];
 
@@ -1294,6 +1307,49 @@ check(`社内の品目コード・ロット番号の書式が data/・docs/・sr
 check('移行元HTMLが3つとも存在し読み取れる（1a では変更しない）', (fail) => {
   for (const f of ['index.html', 'index_3.html', 'fa-compat.html']) {
     if (!existsSync(join(REPO_ROOT, f))) fail(`${f} が見つからない`);
+  }
+});
+
+// ---- 移行元から直した値の宣言（D104） ----------------------------------
+
+/**
+ * `MIGRATED_VALUE_FIXES` の宣言そのものを確かめる。検査4は宣言を「正」として使うので、
+ * 宣言が誤っていれば検査4ごと誤る。ここで宣言の側を移行元・data・出典と突き合わせる。
+ *
+ * - 宣言が0件なら落とす。宣言を全部消すと検査4が元の厳格さに戻るだけで黙って PASS するので、
+ *   「直した値がある」という前提が崩れたことを出力に出す（対象0件で PASS する検査を作らない）。
+ * - 同じレコードの同じキーを2度宣言したら落とす（どちらが効くかを並び順に任せない）。
+ * - id が移行由来のレコードでない、key が移行元のそのレコードに無いなら落とす
+ *   （追加レコードは出典つきで書いたものなので、宣言で直す対象ではない）。
+ * - from が移行元の値と違う、to が from と同じなら落とす。
+ * - srcUrl が https でない、レコードの evidence.specs.srcUrl と違うなら落とす
+ *   （data から出典をたどれることと、宣言と data で出典が食い違わないことを守る）。
+ * - サーマルリレーの整定範囲は、直したあとも min < max の区間であること（片側だけ直して逆転するのを防ぐ）。
+ */
+const sourceById = new Map(sourceRecords.map((r) => [r.id, r]));
+check(`移行元から直した値の宣言 ${MIGRATED_VALUE_FIXES.length} 件が、移行元・data・出典と食い違っていない（D104）`, (fail) => {
+  if (MIGRATED_VALUE_FIXES.length === 0) fail('宣言が0件 … 直した値が無いなら、この検査と宣言の仕組みごと見直す');
+  const seenKeys = new Set();
+  for (const f of MIGRATED_VALUE_FIXES) {
+    const where = `${f.id}.${f.key}`;
+    if (seenKeys.has(where)) fail(`${where}: 同じキーを2度宣言している`);
+    seenKeys.add(where);
+    const src = sourceById.get(f.id);
+    if (!src) { fail(`${where}: 移行由来のレコードではない（追加レコードは宣言で直さない）`); continue; }
+    if (!(f.key in src)) { fail(`${where}: 移行元のレコードにこのキーが無い`); continue; }
+    if (src[f.key] !== f.from) fail(`${where}: from=${JSON.stringify(f.from)} が移行元の値 ${JSON.stringify(src[f.key])} と違う`);
+    if (f.to === f.from) fail(`${where}: to が from と同じ（直していない宣言）`);
+    if (!/^https:\/\//.test(f.srcUrl ?? '')) fail(`${where}: srcUrl が https の URL でない`);
+    if (!f.decision) fail(`${where}: decision（D番号）が無い`);
+    const dst = byId.get(f.id);
+    if (dst?.evidence?.specs?.srcUrl !== f.srcUrl) {
+      fail(`${where}: レコードの evidence.specs.srcUrl（${dst?.evidence?.specs?.srcUrl}）が宣言の srcUrl と違う`);
+    }
+    if (!dst?.evidence?.specs?.srcNote) fail(`${where}: レコードの evidence.specs.srcNote が無い（確かめた範囲を文で残す）`);
+    if (src.category === 'thermal') {
+      const r = dst?.specs?.[THERMAL_RANGE.to];
+      if (!(r && r.min < r.max)) fail(`${where}: 直したあとの ${THERMAL_RANGE.to} が min < max の区間でない（${JSON.stringify(r)}）`);
+    }
   }
 });
 

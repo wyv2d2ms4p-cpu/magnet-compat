@@ -423,3 +423,66 @@ export const MITSUBISHI_LEGACY_SUCCESSORS = [
   { from: 'TH-N20', to: 'TH-T25', src: 'S5' },
   { from: 'TH-N60', to: 'TH-T65', src: 'S5' },
 ];
+
+/**
+ * 移行元から直した値の宣言（D104。`docs/design-mitsubishi-legacy-magnets.md` 17章。引き継ぎ資料の高-7）。
+ *
+ * 移行由来のレコードの値は、`verify-data.mjs` の検査4「全レコード×全キーの値が一致」で
+ * 移行元HTMLの値に固定されている。移行が非破壊であることを守るための固定で、
+ * 移行元に誤りがあると直す道が無かった（直すと検査4が落ちる）。
+ *
+ * ここに「どのレコードのどのキーを、移行元の値（from）からどの値（to）へ、どの出典で直したか」を
+ * **移行元のキーの単位で**宣言したものだけ、検査4は `to` を正として突き合わせる。
+ * 移行元のキーの単位にするのは、検査4が移行元のキーを1つずつ回す作りだからで、
+ * 宣言と検査の単位がずれると、片側（例: rangeMin だけ）を直して片側を忘れても通ってしまう。
+ *
+ * 守っていること（`verify-data.mjs` の「移行元から直した値の宣言 …」の検査）：
+ * - `from` が今の移行元の値と一致する。移行元が変わったら宣言が古いと分かるようにするため
+ *   （宣言だけが残って、知らないうちに別の値を上書きしない）。
+ * - `to` が `from` と違う（意味の無い宣言を残さない）。
+ * - `srcUrl` が https の一次資料で、レコードの `evidence.specs.srcUrl` と同じ。
+ *   data を開いた人が出典をたどれるように、宣言とレコードの両方に置き、食い違いを検査で落とす。
+ * - 宣言が1件も無いと落ちる（対象0件で PASS する検査を作らない。CLAUDE.md）。
+ *
+ * `evidence.specs.state` は変えない。検査9 が移行元のフラグ（specVerified）に固定しているうえ、
+ * このレコードの specs には出典を確かめていない値（取付先・単体取付ユニット・補助接点）も残っていて、
+ * 側面全体を verified にすると確かめていない値まで確かめたように見えるため。
+ * 確かめた範囲は `evidence.specs.srcNote` の文で書く。
+ *
+ * `regress.mjs` はこの宣言を戻した状態でも候補を取り、宣言で生じた差分を分類 D として数える。
+ * `extract.mjs` も移行元を読むときにこの宣言を当てる（作り直しで黙って元の値に戻らないように）。
+ */
+export const MIGRATED_VALUE_FIXES = (() => {
+  // 三菱電機 FA「低圧開閉器 仕様から探す」の各形名の仕様ページ（2026-12-12 取得）の「整定電流調整範囲 [A]」。
+  // 移行元の 0.12〜15・0.24〜22 は同じページの「ヒータ呼び [A]」の範囲（D104）。
+  const faspec = (formNm) =>
+    `https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=${formNm}&category=ex&id=spec`;
+  const range = (id, formNm, [fromMin, fromMax], [toMin, toMax]) => [
+    { id, key: 'rangeMin', from: fromMin, to: toMin, srcUrl: faspec(formNm), decision: 'D104' },
+    { id, key: 'rangeMax', from: fromMax, to: toMax, srcUrl: faspec(formNm), decision: 'D104' },
+  ];
+  return [
+    ...range('MIT-THT18', 'THERMAL_TH-T18_1', [0.12, 15], [0.1, 18]),
+    ...range('MIT-THT18KP', 'THERMAL_TH-T18KP_4158', [0.12, 15], [0.1, 18]),
+    ...range('MIT-THT25', 'THERMAL_TH-T25_4160', [0.24, 22], [0.2, 26]),
+    ...range('MIT-THT25KP', 'THERMAL_TH-T25KP_4162', [0.24, 22], [0.2, 26]),
+  ];
+})();
+
+/**
+ * 移行元のレコードに `MIGRATED_VALUE_FIXES` を当てた写しを返す（元のオブジェクトは変えない）。
+ * `extract.mjs` と `regress.mjs` が使う。宣言の `from` が移行元と食い違うときは当てずに投げる
+ * （古い宣言で黙って別の値を上書きしないため。検査では `verify-data.mjs` が同じ食い違いを落とす）。
+ */
+export function withMigratedFixes(src) {
+  const fixes = MIGRATED_VALUE_FIXES.filter((f) => f.id === src.id);
+  if (!fixes.length) return src;
+  const out = { ...src };
+  for (const f of fixes) {
+    if (out[f.key] !== f.from) {
+      throw new Error(`MIGRATED_VALUE_FIXES: ${f.id}.${f.key} の from=${f.from} が移行元の値 ${out[f.key]} と違う`);
+    }
+    out[f.key] = f.to;
+  }
+  return out;
+}
