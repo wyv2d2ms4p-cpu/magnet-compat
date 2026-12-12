@@ -12,6 +12,8 @@
  *      → センサーで候補が減ることがある
  *   C. 移行元に無い型式（追加レコード）が候補に加わった
  *      → 出典つきで足した型式が、移行元の型式の候補に増えることがある
+ *   D. 移行元から出典つきで直した値（`MIGRATED_VALUE_FIXES`。D104）で候補が増減した
+ *      → TH-T18 の整定範囲をヒータ呼びの範囲から整定範囲に直すと、重なる候補が増える
  *
  * 寸法の信頼性を evidence で判定するようにした修正もあるが、並び順のみに影響し、
  * 候補の集合は変わらないので分類を持たない（以前はここに C として並べていた。
@@ -28,9 +30,18 @@
  * 落ちる性質は残り、移行元に無い型式の分だけを説明できる差分として数える。
  * 移行元に無い型式が候補から「消える」ことは起きない（移行元の候補は移行元の型式だけ）。
  *
+ * D を足した理由（`docs/design-mitsubishi-legacy-magnets.md` 17章・D104）。
+ * 移行由来の値を出典つきで直すと、移行元の型式どうしの辺が増減する。C と違って増えた候補の id は
+ * 移行元にあるので、id だけでは「直した値のせい」と分からない。そこで、**宣言を戻した data でも
+ * 候補を取り**（移行元の値に戻した写しを読み込む）、戻すと消える差分だけを D に数える。
+ * 宣言と関係の無い辺の増減は、戻しても残るので今までどおり A〜C か説明不能に回る。
+ * 「直したレコードが絡む辺なら全部 D」のような緩い判定にしないのは、直したレコードの
+ * 別のキーが壊れたときの差分まで D に吸われて素通りするのを防ぐため。
+ *
  *   node tools/regress.mjs
  */
 import { readFileSync } from 'node:fs';
+import { MIGRATED_VALUE_FIXES } from './schema-map.mjs';
 import { createContext, runInContext } from 'node:vm';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -88,6 +99,27 @@ function legacySensor() {
 const devices = CATEGORIES.flatMap((c) => JSON.parse(readFileSync(join(ROOT, 'data', `${c}.json`), 'utf8')));
 loadDevices(devices);
 
+/**
+ * `MIGRATED_VALUE_FIXES` を戻した写し（宣言のあるレコードだけ値を移行元に戻す）。
+ * 移行元のキー（rangeMin/rangeMax）と data のキー（setRangeA）の対応は今は thermal の整定範囲だけなので、
+ * それ以外のキーの宣言が来たら黙って戻し損ねないように投げる（宣言を足した人が D の判定も足す）。
+ */
+function revertFixes(list) {
+  const fixedIds = new Set(MIGRATED_VALUE_FIXES.map((f) => f.id));
+  return list.map((d) => {
+    if (!fixedIds.has(d.id)) return d;
+    const specs = { ...d.specs };
+    for (const f of MIGRATED_VALUE_FIXES.filter((x) => x.id === d.id)) {
+      if (d.category !== 'thermal' || !['rangeMin', 'rangeMax'].includes(f.key)) {
+        throw new Error(`regress: ${f.id}.${f.key} の宣言を戻す方法が無い（revertFixes に足す）`);
+      }
+      const side = f.key === 'rangeMin' ? 'min' : 'max';
+      specs.setRangeA = { ...specs.setRangeA, [side]: f.from };
+    }
+    return { ...d, specs };
+  });
+}
+
 function current() {
   const out = new Map();
   for (const c of CATEGORIES) {
@@ -103,11 +135,17 @@ function current() {
 
 const byId = new Map(devices.map((d) => [d.id, d]));
 const legacy = new Map([...legacyMagnet(), ...legacySensor()]);
+// 宣言を戻した data で先に候補を取り、そのあと data のままに読み直す（loadDevices は差し替え）
+loadDevices(revertFixes(devices));
+const unfixed = current();
+loadDevices(devices);
 const now = current();
 
 const stats = { same: 0, added: 0, removed: 0, reordered: 0 };
 const unexplained = [];
-const explained = { symmetry: 0, polarity: 0, added: 0 };
+const explained = { symmetry: 0, polarity: 0, added: 0, fixed: 0 };
+/** D の対象になった、直した値を持つ型式（出力に型式名を出す） */
+const fixedModels = new Set();
 /** C の対象になった追加レコード（出力に型式名を出し、何が説明に使われたかを残す） */
 const addedModels = new Set();
 
@@ -118,11 +156,18 @@ for (const [id, before] of legacy) {
 
   const beforeSet = new Set(before);
   const afterSet = new Set(after);
+  const unfixedSet = new Set(unfixed.get(id) ?? []);
   const added = after.filter((x) => !beforeSet.has(x));
   const removed = before.filter((x) => !afterSet.has(x));
 
   for (const x of added) {
     const a = byId.get(x);
+    // D. 直した値を戻すと候補に無い → 増えたのは宣言のせい
+    if (!unfixedSet.has(x)) {
+      explained.fixed++; stats.added++;
+      for (const r of [m, a]) if (MIGRATED_VALUE_FIXES.some((f) => f.id === r?.id)) fixedModels.add(r.model);
+      continue;
+    }
     // A. 窓の対称化: 旧は m 基準だったため、m が小さいほうだと落ちていた
     const symmetricOnly =
       ['contactor', 'starter'].includes(m.category) &&
@@ -136,6 +181,12 @@ for (const [id, before] of legacy) {
 
   for (const x of removed) {
     const a = byId.get(x);
+    // D. 直した値を戻すと候補にある → 消えたのは宣言のせい
+    if (unfixedSet.has(x)) {
+      explained.fixed++; stats.removed++;
+      for (const r of [m, a]) if (MIGRATED_VALUE_FIXES.some((f) => f.id === r?.id)) fixedModels.add(r.model);
+      continue;
+    }
     // B. 極性フィルタ: 集合が交わらないものを除外した
     const pa = a && polarities(a);
     const pm = polarities(m);
@@ -157,6 +208,8 @@ console.log(`  A. 窓の対称化で増加    ${explained.symmetry} 件`);
 console.log(`  B. 極性フィルタで減少  ${explained.polarity} 件`);
 console.log(`  C. 移行元に無い型式（追加レコード）が候補に加わった ${explained.added} 件`
   + (addedModels.size ? `（${[...addedModels].join('・')}）` : ''));
+console.log(`  D. 出典つきで直した移行元の値で候補が増減した ${explained.fixed} 件`
+  + (fixedModels.size ? `（${[...fixedModels].join('・')}）` : ''));
 console.log(`  説明できない差分       ${unexplained.length} 件`);
 
 /*

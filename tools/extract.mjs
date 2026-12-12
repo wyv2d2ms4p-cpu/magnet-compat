@@ -11,7 +11,7 @@ import { REPO_ROOT, readMagnet, readSensor, readFa } from './read-sources.mjs';
 import {
   SPEC_MAP, THERMAL_RANGE, SPECIAL_LLK_METHOD, SPECIAL_DISTANCE_KEY,
   MODEL_STATUS, EXPECTED_COUNTS, generatedId,
-  DISCONTINUED_SERIES, discontinuedSeriesIds,
+  DISCONTINUED_SERIES, discontinuedSeriesIds, withMigratedFixes,
 } from './schema-map.mjs';
 
 const DATA = join(REPO_ROOT, 'data');
@@ -108,7 +108,14 @@ function sensorEvidence(src) {
   return evidence(state, state, state);
 }
 
-function transformMagnet(src) {
+/**
+ * 値は移行元に `MIGRATED_VALUE_FIXES`（D104）を当ててから組み立てる。当てないと、作り直しで
+ * 出典つきで直した値（TH-T18 の整定範囲など）が黙って移行元の誤った値に戻る。
+ * 出典の文（`evidence.specs.srcUrl`・`srcNote`）は移行元に無いのでここでは作れない。
+ * 作り直した data には付かず、`verify-data.mjs` の宣言の検査が落ちて気づける。
+ */
+function transformMagnet(raw) {
+  const src = withMigratedFixes(raw);
   return {
     ...buildBase(src, { modelStatus: MODEL_STATUS.CONFIRMED }),
     specs: buildSpecs(src, src.category),
