@@ -116,10 +116,11 @@ await page.waitForSelector('#app .chiprow');
 check('JSエラーなしで起動する', consoleErrors.length === 0, consoleErrors[0]);
 check('外部ネットワークアクセスが発生しない', external.length === 0, external[0]);
 
-// カテゴリチップが11個出る（リミットスイッチ・マイクロスイッチで11番目。docs/design-limit-switch.md）
+// カテゴリチップが12個出る（リミットスイッチ・マイクロスイッチで11番目。docs/design-limit-switch.md。
+// 電源で12番目。docs/design-photo-batch-2026-12-13.md 6章の D109）
 const chips = await page.$$eval('.chiprow [data-act="cat"]', (els) => els.map((e) => e.textContent.trim()));
-check('カテゴリチップが11個並ぶ', chips.length === 11, `実際: ${chips.length} / ${chips.join(',')}`);
-check('カテゴリチップに件数バッジが付く', (await page.$$('.chiprow.cats .cnt')).length === 11);
+check('カテゴリチップが12個並ぶ', chips.length === 12, `実際: ${chips.length} / ${chips.join(',')}`);
+check('カテゴリチップに件数バッジが付く', (await page.$$('.chiprow.cats .cnt')).length === 12);
 
 // 折り返して全件が見えること（横スクロールだと画面外のカテゴリに気づけない）
 const chipRow = await page.$eval('.chiprow.cats', (e) => ({
@@ -136,7 +137,7 @@ const hidden = await page.$$eval('.chiprow.cats .chip', (els) => {
     return r.right > row.right + 1 || r.left < row.left - 1;
   }).length;
 });
-check('11カテゴリすべてが行内に収まる（画面外に隠れない）', hidden === 0, `はみ出し ${hidden}件`);
+check('12カテゴリすべてが行内に収まる（画面外に隠れない）', hidden === 0, `はみ出し ${hidden}件`);
 
 // ステータスバーとの重なり対策（black-translucent + viewport-fit=cover）
 const safeTop = await page.evaluate(() => {

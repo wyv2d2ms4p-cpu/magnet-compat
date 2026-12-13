@@ -1,0 +1,140 @@
+[
+  {
+    "id": "PWR_PHOENIX_2866310",
+    "category": "power",
+    "maker": "Phoenix Contact",
+    "model": "TRIO-PS/1AC/24DC/ 5",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "DINレール",
+    "dims": { "w": 40, "h": 130, "d": 115 },
+    "note": "Order No. 2866310。データシートの表記：入力 1-phase、公称入力電圧 100 V AC ... 240 V AC、入力電圧範囲 85 V AC ... 264 V AC（90 V AC 未満は 2,5 %/V で低減）、周波数 45 Hz ... 65 Hz、出力 24 V DC ±1 %、調整範囲 22.5 V DC ... 29.5 V DC（24 V DC を超えると定出力の範囲が狭まる）、5 A、120 W。並列運転は「for redundancy and increased capacity」（冗長・容量アップ）。直列運転は可。データシートに直流入力の記載は無い。生産終了・後継の記載は見つからなかったので、生産の状態は持たない（D111）。2026年版カタログに無いことは生産終了の根拠にしない（D111）。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC（公称 100〜240V AC）" }
+      ],
+      "outputVoltageV": 24,
+      "outputVoltageAdjustV": { "min": 22.5, "max": 29.5 },
+      "ratedOutputCurrentA": 5,
+      "outputPowerW": 120,
+      "terminal": { "input": "ねじ", "output": "ねじ" },
+      "dinRail": "NS 35（EN 60715）",
+      "installClearanceMM": { "top": 50, "bottom": 50 },
+      "parallelConnection": true,
+      "seriesConnection": true,
+      "deratingFromC": 55
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.phoenixcontact.com/pxc-oc-itemdetail-pdf-web/eshop?lineItemType=LineItem&UID=2866310",
+        "srcNote": "依頼者が撮影した現物の写真（2026-12-13 受領。D95）に型式と Order No. が写っている（実在の根拠）。ラベルの製造番号・日付は書き写していない。型式の綴りは Phoenix Contact のデータシート（Item number 2866310）の表記「TRIO-PS/1AC/24DC/ 5」のまま。データシートは WebFetch で読んだ（サイトはシェルからの取得を 403 で断る。D111）。docs/design-photo-batch-2026-12-13.md 8-1",
+        "checkedAt": "2026-12-14"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.phoenixcontact.com/pxc-oc-itemdetail-pdf-web/eshop?lineItemType=LineItem&UID=2866310",
+        "srcNote": "データシートの Width 40 mm・Height 130 mm・Depth 115 mm。WebFetch で読んだ（上の URL と、同じ内容の https://www.phoenixcontact.com/en-gb/products/power-supply-trio-ps1ac24dc-5-2866310?type=pdf の2回で同じ値）。",
+        "checkedAt": "2026-12-14"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.phoenixcontact.com/pxc-oc-itemdetail-pdf-web/eshop?lineItemType=LineItem&UID=2866310",
+        "srcNote": "データシートの値。WebFetch で読み、2回の取得（上の URL と en-gb の ?type=pdf）で同じ値が出たものだけを入れた：input 1-phase、Input voltage range 85 V AC ... 264 V AC、Nominal output voltage 24 V DC、Setting range 22.5 V DC ... 29.5 V DC、Nominal output current 5 A、Output power 120 W、Derating 55 °C ... 70 °C (2.5 %/K)、Screw connection（入力・出力）、DIN rail NS 35, EN 60715、Installation distance top/bottom 50 mm / 50 mm、Connection in parallel yes、Connection in series yes。",
+        "checkedAt": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "PWR_PHOENIX_2907380",
+    "category": "power",
+    "maker": "Phoenix Contact",
+    "model": "TRIO2-DIODE/12-24DC/2X10/1X20",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "DINレール",
+    "dims": { "w": 35, "h": 130, "d": 115 },
+    "note": "Order No. 2907380。冗長モジュール。データシートの表記：Redundancy module, 12 V - 24 V DC, 2 x 10 A, 1 x 20 A。公称入力電圧 12 V DC ... 24 V DC、入力電圧範囲 10 V DC ... 30 V DC、公称入力電流 2x 10 A（-25 °C ... 60 °C）、出力電圧 UIn - 0,5 V（入力と出力の電圧差 0.5 V）。入力の数（2）は公称入力電流の「2x 10 A」とブロック図の In1・In2 からの読み取りで、数を直接書いた欄は無い。公称出力電流の欄には 20 A と 10 A の2つの値が並び、10 A が何を指すかはデータシートに書かれていない（20 A を定格出力電流として登録した。品名の「1 x 20 A」と同じ）。端子は入力がプッシュイン、出力がねじ。生産終了・後継の記載は見つからなかったので、生産の状態は持たない（D111）。",
+    "specs": {
+      "powerType": "冗長モジュール",
+      "inputRanges": [
+        { "kind": "直流", "minV": 10, "maxV": 30, "text": "10〜30V DC（公称 12〜24V DC）" }
+      ],
+      "inputCount": 2,
+      "ratedInputCurrentPerInputA": 10,
+      "ratedOutputCurrentA": 20,
+      "voltageDropV": 0.5,
+      "terminal": { "input": "プッシュイン", "output": "ねじ" },
+      "dinRail": "NS 35（EN 60715）",
+      "installClearanceMM": { "top": 50, "bottom": 50 },
+      "deratingFromC": 60
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.phoenixcontact.com/us/products/2907380/pdf",
+        "srcNote": "依頼者が撮影した現物の写真（2026-12-13 受領。D95）に型式が写っている（実在の根拠）。ラベルの製造番号・日付は書き写していない。型式の綴りは Phoenix Contact のデータシート（Item number 2907380）の表記のまま。データシートは WebFetch で読んだ（サイトはシェルからの取得を 403 で断る。D111）。docs/design-photo-batch-2026-12-13.md 8-1",
+        "checkedAt": "2026-12-14"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.phoenixcontact.com/us/products/2907380/pdf",
+        "srcNote": "データシートの Width 35 mm・Height 130 mm・Depth 115 mm。WebFetch で2回読んで同じ値。",
+        "checkedAt": "2026-12-14"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.phoenixcontact.com/us/products/2907380/pdf",
+        "srcNote": "データシートの値。WebFetch で読み、2回の取得で同じ値が出たものだけを入れた：Input voltage range 10 V DC ... 30 V DC、Nominal input current 2x 10 A、Nominal output current 20 A、Voltage drop, input/output 0.5 V、入力 Push-in connection・出力 Screw connection、DIN rail NS 35, EN 60715（1回目は Mounting position の欄、3回目に同じ欄を読み直して同じ値。2回目は Mounting type「DIN rail mounting」だけを返した）、Installation distance top/bottom 50 mm / 50 mm、Derating 60 °C ... 70 °C (2.5 %/K)。入力の数は上の note のとおり読み取り。定格出力電流は、公称出力電流の欄に 20 A と 10 A が並び、10 A が何を指すかは資料に無い。品名の「1X20」と同じ 20 A を登録した（候補の条件「同じか大きい」に効く値）。",
+        "checkedAt": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "PWR_PHOENIX_1159037",
+    "category": "power",
+    "maker": "Phoenix Contact",
+    "model": "TRIO3-PS/1AC/24DC/5",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "DINレール",
+    "dims": { "w": 35, "h": 135, "d": 120 },
+    "note": "Order No. 1159037。データシートの表記：input: 1-phase（Number of phases 1）、入力電圧範囲 100 V AC ... 240 V AC -15 % ... +10 % と 100 V DC ... 240 V DC ±10 %、周波数 50 Hz ... 60 Hz ±10 %、出力 24 V DC、調整範囲 24 V DC ... 28 V DC（24 V DC を超えると定出力の範囲が狭まる）、5 A、120 W（PDyn. Boost max. 180 W (5 s)）。並列運転は「for increased efficiency and redundancy」、直列運転は「for increased output voltage (observe SELV limit)」。入力電圧の範囲の下限・上限（交流 85〜264V、直流 90〜264V）は、公称の 100〜240V に資料の許容差（−15〜+10%、±10%）を掛けて求めた値。奥行きは Depth 120 mm、DIN レールに付けたときの奥行き 115 mm。2026年版カタログ「Power supply solutions」の 1相 24V/5A の欄の型式。2866310 の後継とは公式の資料に書かれていないので successorId にしない（D111）。生産の状態は持たない。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "100〜240V AC −15〜+10%" },
+        { "kind": "直流", "minV": 90, "maxV": 264, "text": "100〜240V DC ±10%" }
+      ],
+      "outputVoltageV": 24,
+      "outputVoltageAdjustV": { "min": 24, "max": 28 },
+      "ratedOutputCurrentA": 5,
+      "outputPowerW": 120,
+      "terminal": { "input": "プッシュイン", "output": "プッシュイン" },
+      "dinRail": "NS 35（EN 60715）",
+      "installClearanceMM": { "top": 50, "bottom": 50 },
+      "railMountedDepthMM": 115,
+      "parallelConnection": true,
+      "seriesConnection": true,
+      "deratingFromC": 60
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.phoenixcontact.com/us/products/1159037/pdf",
+        "srcNote": "Phoenix Contact のデータシート（Item number 1159037）の表記「TRIO3-PS/1AC/24DC/5」のまま。写真には無い型式で、2026年版カタログ「Power supply solutions」の 1相 24V/5A の欄にある（D111）。データシートは WebFetch で読んだ（サイトはシェルからの取得を 403 で断る。D111）。docs/design-photo-batch-2026-12-13.md 8-1",
+        "checkedAt": "2026-12-14"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.phoenixcontact.com/us/products/1159037/pdf",
+        "srcNote": "データシートの Width 35 mm・Height 135 mm・Depth 120 mm（Device depth (DIN rail mounting) 115 mm は specs.railMountedDepthMM）。WebFetch で2回読んで同じ値。",
+        "checkedAt": "2026-12-14"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.phoenixcontact.com/us/products/1159037/pdf",
+        "srcNote": "データシートの値。WebFetch で読み、2回の取得で同じ値が出たものだけを入れた：Number of phases 1、Input voltage range 100 V AC ... 240 V AC -15 % ... +10 %・100 V DC ... 240 V DC ±10 %、Nominal output voltage 24 V DC、Setting range 24 V DC ... 28 V DC、Nominal output current 5 A、Output power 120 W、2.5 %/K, > 60 °C、Push-in connection（入力・出力）、horizontal DIN rail NS 35, EN 60715、Installation distance top/bottom 50 mm / 50 mm、Connection in parallel yes、Connection in series yes。入力電圧の範囲の下限・上限（交流 85〜264V、直流 90〜264V）は資料に数値の欄が無い。資料の表記「100 V AC ... 240 V AC -15 % ... +10 %」「100 V DC ... 240 V DC ±10 %」の許容差から計算した値（100×0.85＝85、240×1.10＝264、100×0.90＝90）で、2866310 の範囲（85〜264V AC）を含むかの判定はこの計算値に依る（2026-12-14 にチャット側でも同じ表記を WebFetch で確かめた）。",
+        "checkedAt": "2026-12-14"
+      }
+    }
+  }
+]
