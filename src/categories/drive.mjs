@@ -31,6 +31,25 @@ import { withinWindow, preferTrue, ascending, logRatio } from '../core/compat.mj
 import { evidenceRank } from '../core/evidence.mjs';
 import { num, esc } from '../core/util.mjs';
 
+/**
+ * 比べる量を決める（D106）。定格出力電流が両方にあれば電流で、どちらかに無ければ
+ * 適用モータ容量が両方にあるときだけ容量で比べる。
+ *
+ * 容量で比べるのは、**どちらにも後継の指定（`successorId`）が無い組だけ**。
+ * 旧機種（FR-E700 など）は置換え資料の後継だけを出すと決めている（`tools/test-compat.mjs`
+ * 「旧機種の候補は登録した後継品ちょうど1件」）。旧機種も定格出力電流を持たず容量だけを持つので、
+ * この条件が無いと容量の近い現行品が旧機種の候補に混ざる。条件は両側に同じく掛けるので、
+ * A→B と B→A は同じ結果になる（対称）。
+ * 銘板だけで登録した安川 CIMR-G7A45P5（D105）は銘板に定格出力電流が無く、後継の指定も無い。
+ */
+function invComparedQuantity(a, m) {
+  const has = (d, k) => typeof d.specs?.[k] === 'number';
+  if (has(a, 'ratedCurrentA') && has(m, 'ratedCurrentA')) return 'ratedCurrentA';
+  if (a.successorId || m.successorId) return null;
+  if (has(a, 'ratedPowerKW') && has(m, 'ratedPowerKW')) return 'ratedPowerKW';
+  return null;
+}
+
 /** 電源相数。単相入力機と3相入力機は電圧クラスが同じでも置換できない。 */
 function supplyPhase(d) {
   return /単相/.test(d.specs?.voltage || '') ? 1 : 3;
@@ -63,10 +82,41 @@ registerCategory({
     // モータへの出力が3相200Vなので FR-E820(3相200V入力) と同じ 200 クラスだが、
     // 電源が違うので置換できない。voltClass の数値比較に任せると通ってしまう。
     if (supplyPhase(a) !== supplyPhase(m)) return false;
-    return withinWindow(a.specs?.ratedCurrentA, m.specs?.ratedCurrentA, 0.3);
+    const key = invComparedQuantity(a, m);
+    if (!key) return false;
+    return withinWindow(a.specs[key], m.specs[key], 0.3);
   },
   enrich(a, m) {
     return { currentDiff: Math.abs((a.specs?.ratedCurrentA ?? 0) - (m.specs?.ratedCurrentA ?? 0)) };
+  },
+  /**
+   * カードの中の注意（D106・D108）。
+   * - 適用モータ容量で比べた候補 … 定格出力電流で比べた候補と同じ顔で並ばないように、比べた量を言う。
+   * - 別メーカー … 富士電機の HHD 定格（過負荷 150% 1分）を三菱電機の ND 定格（150% 60s）と同じ扱いで
+   *   比べている（D108）。定格の名前・過負荷耐量・制御端子・パラメータはメーカーごとに違うので、
+   *   定格出力電流が近いことだけで置き換えられるとは言わない。
+   */
+  detailPanels(m, c) {
+    if (c.isSuccessor) return [];
+    const out = [];
+    if (invComparedQuantity(c, m) === 'ratedPowerKW') {
+      out.push({
+        tone: 'warn',
+        title: '適用モータ容量で比べた候補',
+        body: '定格出力電流がどちらかに登録されていないので、適用モータ容量（kW）で比べています。'
+          + '交換する前に、候補の定格出力電流がモータの定格電流に足りるか、電源の相数が同じかを、カタログ・銘板で確認してください。',
+      });
+    }
+    if (c.maker && m.maker && c.maker !== m.maker) {
+      out.push({
+        tone: 'warn',
+        title: '別メーカーのインバータ',
+        body: `${esc(m.maker)} と ${esc(c.maker)} では、定格の決め方（重負荷・通常負荷など）・過負荷耐量・制御端子の並び・パラメータの番号が違います。`
+          + '定格出力電流は各社の重負荷側の定格（三菱電機は ND、富士電機は HHD）で比べています。'
+          + '交換する前に、主回路と制御回路の配線、パラメータの設定し直し、取付寸法をメーカーの資料で確認してください。',
+      });
+    }
+    return out;
   },
   /**
    * 定格出力電流は接触器と同じく「小さい＝要注意」の一方向なので判定する。

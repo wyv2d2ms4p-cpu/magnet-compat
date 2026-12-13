@@ -15,9 +15,43 @@ const currentSpec = {
 
 const powerSpec = { key: 'ratedPowerKW', label: '適用モータ容量', unit: 'kW', format: (v) => `${num(v)}kW` };
 
+/**
+ * 比べる量を決める（D106）。定格使用電流が両方にあれば電流で、どちらかに無ければ
+ * 適用モータ容量が両方にあるときだけ容量で比べる。どちらも無ければ比べない（null）。
+ *
+ * 銘板だけで登録した型式（D105）には、銘板に AC3 の定格使用電流が書かれていないものがある
+ * （富士 SC-6N、安川 HI-10-2ETTU）。電流だけで比べると、この型式は候補が0件のままになり、
+ * ほかの型式の候補にも出ない。容量（kW）も銘板の表記で、メーカーの選定はもともと容量で
+ * 行うので、電流が無い組に限って容量で比べる。
+ * 片方にだけ電流があっても容量に落とすのは、A→B と B→A で同じ量を比べるため
+ * （窓の対称。`tools/test-compat.mjs` 7章）。値の無い側を 0 で補う経路は作らない。
+ */
+export function comparedQuantity(a, m) {
+  const has = (d, k) => typeof d.specs?.[k] === 'number';
+  if (has(a, 'ratedCurrentA') && has(m, 'ratedCurrentA')) return 'ratedCurrentA';
+  if (has(a, 'ratedPowerKW') && has(m, 'ratedPowerKW')) return 'ratedPowerKW';
+  return null;
+}
+
 function baseGate(a, m) {
   if (a.id === m.successorId) return true; // メーカー公表の後継品は無条件で候補
-  return withinWindow(a.specs?.ratedCurrentA, m.specs?.ratedCurrentA, CURRENT_WINDOW);
+  const key = comparedQuantity(a, m);
+  if (!key) return false;
+  return withinWindow(a.specs[key], m.specs[key], CURRENT_WINDOW);
+}
+
+/**
+ * 容量で比べた候補（D106）に出す注意。電流で比べた候補と同じ顔で並ぶと、
+ * 定格使用電流を確かめた候補に見えるので、カードの中で比べた量を言う。
+ */
+function basePanels(m, c) {
+  if (c.isSuccessor || comparedQuantity(c, m) !== 'ratedPowerKW') return [];
+  return [{
+    tone: 'warn',
+    title: '適用モータ容量で比べた候補',
+    body: '定格使用電流がどちらかに登録されていないので、適用モータ容量（kW）で比べています。'
+      + '交換する前に、候補の定格使用電流が負荷の電流に足りるかをカタログ・銘板で確認してください。',
+  }];
 }
 
 function auxLabel(aux) {
@@ -80,6 +114,7 @@ registerCategory({
   enrich: baseEnrich,
   rank: baseRank,
   summary: baseSummary,
+  detailPanels: basePanels,
   primaryStanding: currentStanding,
   standingNote: CURRENT_STANDING_NOTE,
 });
@@ -102,6 +137,7 @@ registerCategory({
   enrich: baseEnrich,
   rank: baseRank,
   summary: baseSummary,
+  detailPanels: basePanels,
   primaryStanding: currentStanding,
   standingNote: CURRENT_STANDING_NOTE,
 });

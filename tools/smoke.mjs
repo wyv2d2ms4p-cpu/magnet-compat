@@ -1759,8 +1759,9 @@ check('代替シリーズをメーカー案内として出す', servoResult.incl
 /* ---- インバータ: 出典付きで昇格した実データだけを出す ---- */
 await gotoCategory('inverter');
 const invCount = await page.$eval('[data-act="cat"][data-v="inverter"] .cnt', (e) => Number(e.textContent));
-// 現行品 FR-E800 が40件、生産終了の旧機種 FR-E700 が30件
-check('インバータが実在確認済み70件で表示される', invCount === 70, `実際 ${invCount}件`);
+// 現行品 FR-E800 が40件、生産終了の旧機種 FR-E700 が30件、写真から登録した4件
+// （富士 FRENIC-MEGA G2 の2件・安川 Varispeed G7 の1件・旧機種 FR-A044 の1件。設計 D105〜D108）
+check('インバータが実在確認済み74件で表示される', invCount === 74, `実際 ${invCount}件`);
 check('インバータで「データが未登録」と出ない', !(await page.textContent('#app')).includes('実在確認済みのデータが未登録'));
 
 await page.click('[data-act="browse"]');
@@ -1773,10 +1774,18 @@ const invModels = await page.$$eval('.rows .row .mono', (els) => els.map((e) => 
  */
 const e800Models = invModels.filter((m) => /^FR-E8/.test(m));
 const e700Models = invModels.filter((m) => /^FR-E7/.test(m));
-check('公式形名で登録されている（FR-E800 は末尾 -1 まで／FR-E700 は容量記号まで）',
-  invModels.length === 70
+/**
+ * 写真から登録した4件は、銘板・メーカー資料の綴りそのもの（FRN は容量の小数点を . で書く）。
+ * 4件を名指しで固定するのは、ここに無い型式が紛れ込んだとき（生成データの昇格など）に
+ * 「三菱以外の行があるが件数は合う」で黙って通さないため。
+ */
+const PHOTO_INVERTERS = ['FR-A044-0.4K', 'FRN0.75G2S-4J', 'FRN7.5G2S-4J', 'CIMR-G7A45P5'];
+const otherInv = invModels.filter((m) => !/^FR-E[78]/.test(m));
+check('公式形名で登録されている（FR-E800 は末尾 -1 まで／FR-E700 は容量記号まで／写真の4件は銘板どおり）',
+  invModels.length === 74
   && e800Models.length === 40 && e800Models.every((m) => /^FR-E8(20|40|60|20S|10W)-[\d.]+K-1$/.test(m))
-  && e700Models.length === 30 && e700Models.every((m) => /^FR-E7(20|40|20S|10W)-[\d.]+K$/.test(m)),
+  && e700Models.length === 30 && e700Models.every((m) => /^FR-E7(20|40|20S|10W)-[\d.]+K$/.test(m))
+  && otherInv.length === PHOTO_INVERTERS.length && PHOTO_INVERTERS.every((m) => otherInv.includes(m)),
   invModels.join(' '));
 // 5つの電圧クラスが揃っている（3相200/400/575V・単相200/100V）。
 // 旧機種は575V機が無く4クラス（置換え資料 BCN-C21002-214C の対応表どおり）
@@ -2120,7 +2129,7 @@ check('件数表示が根拠ごとの内訳になる',
 /**
  * 片方しか無いときは見出しを出さない。
  *
- * 旧機種インバータ30件は候補が後継品ちょうど1件（`test-compat` 検査14）なので、
+ * FR-E700 の旧機種30件は候補が後継品ちょうど1件（`test-compat` 検査14）なので、
  * 判定側は必ず空になる。中身の無い見出しと対で並べても対比する相手がいないため、
  * ③の見た目は従来のまま（見出し無しで候補が並ぶ）であることを固定する。
  */
@@ -2467,7 +2476,7 @@ check('どのカテゴリの注意書きにも、比較の対象と「表示が�
 /* ---- 比較できる値が無い組（'unknown'）では、大小の表示も注意書きも出さない ---- */
 
 /**
- * 旧機種インバータ30件は定格出力電流をキーごと持たないので、これを基準にした組は
+ * FR-E700 の旧機種30件は定格出力電流をキーごと持たないので、これを基準にした組は
  * 全件 `primaryStanding` が 'unknown' になる（`numericStanding` は値の不在を
  * 'atOrAbove' に倒さない）。'unknown' は「基準以上」ではないので大小の表示は出さず、
  * 'below' が0件なので注意書きも出ない。
