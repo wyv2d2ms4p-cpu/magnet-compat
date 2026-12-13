@@ -88,7 +88,14 @@ registerCategory({
     return withinWindow(a.specs[key], m.specs[key], 0.3);
   },
   enrich(a, m) {
-    return { currentDiff: Math.abs((a.specs?.ratedCurrentA ?? 0) - (m.specs?.ratedCurrentA ?? 0)) };
+    // 差は、比べた量が両方にあるときだけ持つ（D106）。無い側を 0 で補うと、容量で比べた組の
+    // 並びが「候補の電流が小さい順」になり、カードが言う「適用モータ容量で比べた」と食い違う。
+    const diff = (k) => (typeof a.specs?.[k] === 'number' && typeof m.specs?.[k] === 'number'
+      ? Math.abs(a.specs[k] - m.specs[k]) : null);
+    return {
+      currentDiff: diff('ratedCurrentA'),
+      powerDiff: invComparedQuantity(a, m) === 'ratedPowerKW' ? diff('ratedPowerKW') : null,
+    };
   },
   /**
    * カードの中の注意（D106・D108）。
@@ -138,6 +145,7 @@ registerCategory({
     return (
       preferTrue(a.isSuccessor, b.isSuccessor) ||
       ascending(a.currentDiff, b.currentDiff) ||
+      ascending(a.powerDiff, b.powerDiff) ||
       preferTrue(a.sameMaker, b.sameMaker) ||
       evidenceRank(a) - evidenceRank(b) ||
       ascending(a.diff, b.diff)

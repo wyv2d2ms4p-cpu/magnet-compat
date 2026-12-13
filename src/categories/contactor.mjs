@@ -58,10 +58,21 @@ function auxLabel(aux) {
   return aux ? `${aux.a}a${aux.b}b` : '―';
 }
 
+/** 2機種の同じ量の差。どちらかに値が無ければ null（比べていない）。 */
+function absDiff(a, m, key) {
+  const x = a.specs?.[key];
+  const y = m.specs?.[key];
+  return typeof x === 'number' && typeof y === 'number' ? Math.abs(x - y) : null;
+}
+
 function baseEnrich(a, m) {
   return {
     auxMatch: !!a.specs?.aux && !!m.specs?.aux && a.specs.aux.a === m.specs.aux.a && a.specs.aux.b === m.specs.aux.b,
-    currentDiff: Math.abs((a.specs?.ratedCurrentA ?? 0) - (m.specs?.ratedCurrentA ?? 0)),
+    // 差は、比べた量が両方にあるときだけ持つ（D106）。無い側を 0 で補うと、容量で比べた組の
+    // 並びが「候補の電流が小さい順」になり、カードが言う「適用モータ容量で比べた」と食い違う。
+    // 電流で比べた候補は電流の差で、容量で比べた候補はその後ろに容量の差で並ぶ（null は後ろ）。
+    currentDiff: absDiff(a, m, 'ratedCurrentA'),
+    powerDiff: comparedQuantity(a, m) === 'ratedPowerKW' ? absDiff(a, m, 'ratedPowerKW') : null,
   };
 }
 
@@ -69,6 +80,7 @@ function baseRank(a, b) {
   return (
     preferTrue(a.isSuccessor, b.isSuccessor) ||
     ascending(a.currentDiff, b.currentDiff) ||
+    ascending(a.powerDiff, b.powerDiff) ||
     preferTrue(a.mountingMatch, b.mountingMatch) ||
     preferTrue(a.auxMatch, b.auxMatch) ||
     evidenceRank(a) - evidenceRank(b) ||

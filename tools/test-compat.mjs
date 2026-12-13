@@ -39,7 +39,7 @@ import { loadDevices, devicesOf } from '../src/core/store.mjs';
 import { getCategory, primarySpec, distinguishingSpec } from '../src/core/registry.mjs';
 import { computeCompatibles, withinWindow } from '../src/core/compat.mjs';
 import '../src/categories/drive.mjs';
-import '../src/categories/contactor.mjs';
+import { comparedQuantity } from '../src/categories/contactor.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -231,6 +231,16 @@ check('銘板だけの CIMR-G7A45P5 の候補に FR-E840-5.5K-1 が出て逆向�
   candidates('CIMR-G7A45P5').includes('FR-E840-5.5K-1') && candidates('FR-E840-5.5K-1').includes('CIMR-G7A45P5')
   && !candidates('CIMR-G7A45P5').includes('FR-E740-5.5K') && !candidates('FR-E740-5.5K').includes('CIMR-G7A45P5'),
   `G7 → ${candidates('CIMR-G7A45P5').join(' ')}`);
+// 並び順（D106）。無い定格出力電流を 0 で補って差を作ると「候補の電流が小さい順」になり、
+// 容量で比べたという表示と食い違う（PR #97 のレビューで見つけた）。容量の差の小さい順に並ぶこと。
+// 今の登録では、容量の近い順と電流の小さい順がたまたま同じ並びになるので、この検査は
+// 0 補完に戻しても落ちない（接触器の SC-6N の並び順の検査は落ちる）。並びの決まりを書いておく検査。
+const g7Base = byModel.get('CIMR-G7A45P5');
+const g7Devs = computeCompatibles(g7Base, cat);
+const g7KwDiffs = g7Devs.map((c) => Math.abs(c.specs.ratedPowerKW - g7Base.specs.ratedPowerKW));
+check('CIMR-G7A45P5（電流なし・5.5kW）の候補は2件以上あり、適用モータ容量の差が小さい順に並ぶ（D106）',
+  g7Devs.length >= 2 && g7KwDiffs.every((d, i) => i === 0 || g7KwDiffs[i - 1] <= d),
+  g7Devs.map((c) => `${c.model}(${c.specs.ratedPowerKW}kW)`).join(' '));
 
 /**
  * 別メーカーの候補（D108）。三菱 FR-E840-7.5K-1（ND 17A）と富士 FRN7.5G2S-4J（HHD 18.5A）は
@@ -397,6 +407,27 @@ check('SC-6N（容量 30kW だけ）の候補に SC-N6（125A・30kW）が出て
 check('容量で比べた候補のカードに「適用モータ容量で比べた候補」の注意が付き、電流で比べた候補には付かない（D106）',
   ccat.detailPanels(cByModel.get('SC-6N'), { ...cByModel.get('SC-N6'), isSuccessor: false }).some((p) => p.title === '適用モータ容量で比べた候補')
   && ccat.detailPanels(cByModel.get('SC-N6'), { ...cByModel.get('SC-N5'), isSuccessor: false }).length === 0);
+// 上の「付かない」側は detailPanels を直接呼ぶので、SC-N5 が SC-N6 の候補でなくても空配列で通ってしまう。
+// 電流で比べた候補の組であることを別に確かめ、空振りで PASS しないようにする。
+check('上の検査の「電流で比べた組」SC-N6 → SC-N5 は、実際に候補の組で、比べた量が定格使用電流',
+  cCands('SC-N6').includes('SC-N5') && comparedQuantity(cByModel.get('SC-N6'), cByModel.get('SC-N5')) === 'ratedCurrentA',
+  `SC-N6 → ${cCands('SC-N6').join(' ')}`);
+
+/**
+ * 並び順（D106）。容量で比べた組の差を、無い電流を 0 で補って作ると、SC-6N の候補が
+ * 「候補の電流が小さい順」に並び、カードの「適用モータ容量で比べた」と食い違う（PR #97 のレビューで見つけた）。
+ * 容量で比べた候補は容量の差の小さい順、電流で比べた候補がある基準機ではその後ろに並ぶ。
+ */
+const cCandDevs = (model) => computeCompatibles(cByModel.get(model), ccat);
+const sc6n = cCandDevs('SC-6N');
+const sc6nKwDiffs = sc6n.map((c) => Math.abs(c.specs.ratedPowerKW - cByModel.get('SC-6N').specs.ratedPowerKW));
+check('SC-6N（電流なし・30kW）の候補は2件以上あり、適用モータ容量の差が小さい順に並ぶ（D106）',
+  sc6n.length >= 2 && sc6nKwDiffs.every((d, i) => i === 0 || sc6nKwDiffs[i - 1] <= d),
+  sc6n.map((c) => `${c.model}(${c.specs.ratedPowerKW}kW)`).join(' '));
+const scn6 = cCands('SC-N6');
+check('SC-N6（電流あり）の候補では、容量で比べた SC-6N が電流で比べた候補すべての後ろに並ぶ（D106）',
+  scn6.length >= 2 && scn6.indexOf('SC-6N') === scn6.length - 1, scn6.join(' '));
+
 check('定格が何も無い HI-10E5 は候補0件で、ほかの型式の候補にも出ない（値の不在を一致とみなさない）',
   cCands('HI-10E5').length === 0 && devicesOf('contactor').every((m) => !cCands(m.model).includes('HI-10E5')),
   cCands('HI-10E5').join(' '));
