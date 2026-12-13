@@ -110,9 +110,9 @@ const variant = (base, id, patch, top = {}) => ({ ...base, ...top, id, model: id
     `下 ${t.classMatch.map((c) => c.model).join('・') || 'なし'}・上 ${t.exact.map((c) => c.model).join('・') || 'なし'}`);
   const st = (k) => card?.checks.find((r) => r.key === k)?.state;
   const states = card ? card.checks.map((r) => `${r.key}:${r.state}`).join('・') : '';
-  check('そのカードの確認項目：調整範囲は「現場で確認」（22.5〜29.5V と 24〜28V）、端子の方式・外形・出力を下げる温度は「違う」、並列・直列は「同じ」',
-    !!card && card.checks.length === 5 && st('outputVoltageAdjustV') === 'field' && st('terminal') === 'differs'
-      && st('outline') === 'differs' && st('deratingFromC') === 'differs' && st('connection') === 'same'
+  check('そのカードの確認項目：調整範囲は「現場で確認」（22.5〜29.5V と 24〜28V）、端子の方式・外形・出力を下げる温度は「違う」、並列・直列と DIN レールは「同じ」',
+    !!card && card.checks.length === 6 && st('outputVoltageAdjustV') === 'field' && st('terminal') === 'differs'
+      && st('outline') === 'differs' && st('deratingFromC') === 'differs' && st('connection') === 'same' && st('dinRail') === 'same'
       && card.checks.find((r) => r.key === 'outputVoltageAdjustV').base === '22.5〜29.5V'
       && card.checks.find((r) => r.key === 'outputVoltageAdjustV').cand === '24〜28V', states);
   const todos = card?.guide.todos || [];
@@ -180,6 +180,11 @@ const variant = (base, id, patch, top = {}) => ({ ...base, ...top, id, model: id
     cat.gate(twin, trio, {}) === true && cat.gate(wider, trio, {}) === true);
   check('仮：端子の方式だけ・DIN レールだけが違う組、調整範囲が片方に無い組は上の段に入らず、下の段の候補になる',
     [push, rail, noAdj].every((x) => cat.gate(x, trio, {}) === false && powerCandidate(x, trio) === true));
+  // 上の段の条件と表の行がそろっていること。DIN レールだけが違う組が下の段に出たとき、表に「違う」が出ないと
+  // 違いが見えない（PR のレビューで dinRail の行を足した）。
+  const railRow = checkRows(cat, trio, rail).find((r) => r.key === 'dinRail');
+  check('仮：DIN レールだけが違う組のカードには、DIN レールの行が「違う」で出る（上の段の条件が表に見える）',
+    railRow?.state === 'differs', railRow ? `${railRow.state}（${railRow.base} → ${railRow.cand}）` : '行なし');
   loadDevices([...DATA, twin, push]);
   const t = computeTiers(trio, cat, {});
   loadDevices(DATA);
@@ -218,8 +223,8 @@ const variant = (base, id, patch, top = {}) => ({ ...base, ...top, id, model: id
 {
   // DC 電源の確認項目は 8-2 の5つ。冗長モジュール側の行（電圧の下がり）を DC 電源の組に出さない
   const keys = checkRows(cat, trio, trio3).map((r) => r.key).sort();
-  check('DC 電源の組の確認項目は、調整範囲・端子の方式・外形・並列直列・出力を下げる温度の5つ（8-2）',
-    JSON.stringify(keys) === JSON.stringify(['connection', 'deratingFromC', 'outline', 'outputVoltageAdjustV', 'terminal']), keys.join('・'));
+  check('DC 電源の組の確認項目は、調整範囲・端子の方式・外形・並列直列・出力を下げる温度（8-2）と、上の段の条件の DIN レールの6つ',
+    JSON.stringify(keys) === JSON.stringify(['connection', 'deratingFromC', 'dinRail', 'outline', 'outputVoltageAdjustV', 'terminal']), keys.join('・'));
 }
 
 // ---- 書式違いを黙って読み飛ばさない ----

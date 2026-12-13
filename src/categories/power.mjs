@@ -230,6 +230,17 @@ registerCategory({
       whenDiffers: '端子の方式が違います。工具と電線の処理（棒端子など）を確かめてください。',
       todo: (r) => `端子の方式が違う（候補：${r.cand}）。工具と電線の処理（棒端子など）を確かめる`,
       whenMissing: '端子の方式が登録されていません。現物で確認してください。' },
+    /*
+     * DIN レールの種類。上の段の条件（D111 8-2）に入れたのに確認項目に無いと、DIN レールだけが違う組が
+     * 下の段に出て、表はすべて「同じ」に見える（違いがあるのに表に出ない）。上の段の条件と表の行をそろえる
+     * （limitswitch の TIER_KEYS と checkDefs を同じ集合にしているのと同じ理由。PR のレビューで足した）。
+     * 冗長モジュールは上の段の条件を持たない（8-3）ので、DC 電源にだけ出す。
+     */
+    { key: 'dinRail', label: 'DIN レールの種類', short: 'DIN レール', applies: powerOnlyDC,
+      read: (d) => d.specs?.dinRail, compare: 'equal',
+      whenDiffers: 'DIN レールの種類が違います。盤のレールにそのまま付くかを確かめてください。',
+      todo: (r) => `DIN レールの種類が違う（候補：${r.cand}）。盤のレールにそのまま付くか確かめる`,
+      whenMissing: 'DIN レールの種類が登録されていません。カタログ・現物で確認してください。' },
   ],
   /**
    * やることの並び。取り違えたときの影響が大きい順。
@@ -237,7 +248,7 @@ registerCategory({
    * （並列・直列）と、暑いときに出力が足りなくなるか（低減の温度）。収まるか（外形）と付け方（端子）は後ろ。
    * 別メーカーの行は端子の前に置く（端子の並びの話なので、端子の方式と続けて読めるように）。
    */
-  todoOrder: ['outputVoltageAdjustV', 'voltageDropV', 'connection', 'deratingFromC', 'outline', MAKER_TODO, 'terminal'],
+  todoOrder: ['outputVoltageAdjustV', 'voltageDropV', 'connection', 'deratingFromC', 'outline', 'dinRail', MAKER_TODO, 'terminal'],
   summary(d) {
     const s = d.specs || {};
     const dash = '―';
