@@ -1,0 +1,246 @@
+/**
+ * 電源（`power`）の候補と段の振り分けの検査。
+ *
+ * 設計は `docs/design-photo-batch-2026-12-13.md` 8章（D111）。守っていること：
+ * - 登録した型式は 8-1 の3型式だけ（多くても少なくても落ちる）。生産の状態も後継も持たない
+ * - 種類（DC 電源・冗長モジュール）が違う組は、どの段にも出ない
+ * - DC 電源：出力電圧（公称）が同じ／入力の種類と範囲が基準機を含む／定格出力電流が同じか大きい、の組だけが出る。
+ *   定格出力電流が小さい組・入力の範囲を含まない組・値が片方に無い組は出ない
+ * - DC 電源の上の段は、調整範囲が基準機を含み、端子の方式と DIN レールが同じ組だけ。それ以外は下の段に出て、確認項目が出る
+ * - 冗長モジュール：入力の数が同じ／入力電圧の範囲を含む／入力1つあたりの電流と出力電流が同じか大きい、の組だけが出る
+ *
+ * 実データに当たる組が無い性質（電流が小さい組など）は、この検査の中だけで作った仮のレコードで確かめる。
+ * 対象0件のまま PASS する検査を作らない（`CLAUDE.md`「検査を足すとき」）ので、見た件数を名前と条件に入れる。
+ */
+import { readFileSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+import { loadDevices, devicesOf } from '../src/core/store.mjs';
+import { getCategory } from '../src/core/registry.mjs';
+import { computeTiers, checkRows } from '../src/core/tiers.mjs';
+import { computeCompatibles } from '../src/core/compat.mjs';
+import { powerCandidate, powerInputsCover, powerKindOf, POWER_DC, POWER_REDUNDANCY } from '../src/categories/power.mjs';
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+
+const failures = [];
+let n = 0;
+function check(name, cond, detail) {
+  n++;
+  if (cond) console.log(`  ${String(n).padStart(2)}. OK  ${name}`);
+  else { failures.push(name); console.log(`  ${String(n).padStart(2)}. NG  ${name}${detail ? ` — ${detail}` : ''}`); }
+}
+
+const DATA = JSON.parse(readFileSync(join(ROOT, 'data', 'power.json'), 'utf8'));
+loadDevices(DATA);
+const cat = getCategory('power');
+const all = devicesOf('power');
+const byId = new Map(all.map((d) => [d.id, d]));
+
+console.log('電源の検査\n');
+
+/*
+ * 登録の一覧は 8-1 の表の3型式。検査の中に書くのは、8-1 の表が設計文書の決定で、データから読むと
+ * 「データにあるものが正しい」になってしまうため。足すときは設計文書と一緒にここを直す。
+ */
+const EXPECTED = [
+  ['PWR_PHOENIX_1159037', 'TRIO3-PS/1AC/24DC/5'],
+  ['PWR_PHOENIX_2866310', 'TRIO-PS/1AC/24DC/ 5'],
+  ['PWR_PHOENIX_2907380', 'TRIO2-DIODE/12-24DC/2X10/1X20'],
+];
+{
+  const got = all.map((d) => [d.id, d.model]).sort((x, y) => x[0].localeCompare(y[0]));
+  check(`登録は 8-1 の3型式（id と型式の綴り）だけ（登録 ${all.length} 件）`, JSON.stringify(got) === JSON.stringify(EXPECTED), JSON.stringify(got));
+  const flagged = all.filter((d) => 'discontinued' in d || 'successorId' in d);
+  check(`全 ${all.length} 型式が生産の状態（discontinued）と後継（successorId）をキーごと持たない（D111）`,
+    all.length === 3 && flagged.length === 0, flagged.map((d) => d.model).join('・'));
+  const kinds = all.map((d) => `${d.model}:${powerKindOf(d)}`);
+  check('種類は 2866310・1159037 が DC 電源、2907380 が冗長モジュール',
+    powerKindOf(byId.get('PWR_PHOENIX_2866310')) === POWER_DC && powerKindOf(byId.get('PWR_PHOENIX_1159037')) === POWER_DC
+      && powerKindOf(byId.get('PWR_PHOENIX_2907380')) === POWER_REDUNDANCY, kinds.join('・'));
+}
+
+/** 全型式で段を作る。例外（入力の範囲の書式違い・todoOrder の抜けなど）はここで1回だけ拾う */
+let tiersError = '';
+const tiersOf = new Map(all.map((m) => {
+  try { return [m.id, computeTiers(m, cat, {})]; } catch (e) {
+    tiersError ||= `${m.model}: ${e.message}`;
+    return [m.id, { successor: [], exact: [], classMatch: [], rework: [] }];
+  }
+}));
+check(`全 ${all.length} 型式で、段とカード（確認項目・やること）が例外で止まらずに作れる`, all.length === 3 && !tiersError, tiersError);
+
+const edges = { successor: [], exact: [], classMatch: [], rework: [] };
+for (const m of all) for (const tier of Object.keys(edges)) for (const c of tiersOf.get(m.id)[tier]) edges[tier].push([m, c]);
+check('段の本数は 上の段 0本・下の段 1本（2866310 → 1159037）・後継 0本・配線変更 0本',
+  edges.exact.length === 0 && edges.successor.length === 0 && edges.rework.length === 0 && edges.classMatch.length === 1
+    && edges.classMatch[0][0].id === 'PWR_PHOENIX_2866310' && edges.classMatch[0][1].id === 'PWR_PHOENIX_1159037',
+  `上 ${edges.exact.length}・下 ${edges.classMatch.map(([m, c]) => `${m.model}→${c.model}`).join('・') || 'なし'}・後継 ${edges.successor.length}・配線変更 ${edges.rework.length}`);
+
+{
+  const crossPairs = all.flatMap((m) => all.filter((c) => c.id !== m.id && powerKindOf(c) !== powerKindOf(m)).map((c) => [m, c]));
+  const shown = crossPairs.filter(([m, c]) => Object.values(tiersOf.get(m.id)).flat().some((x) => x.id === c.id) || cat.gate(c, m, {}) || powerCandidate(c, m));
+  check(`種類が違う組（DC 電源と冗長モジュール、${crossPairs.length} 組）は、どの段にも出ない（出た組 ${shown.length}）`,
+    crossPairs.length === 4 && shown.length === 0, shown.map(([m, c]) => `${m.model}→${c.model}`).join('・'));
+}
+
+// ---- 2866310 → 1159037（実データの下の段の組） ----
+const trio = byId.get('PWR_PHOENIX_2866310');
+const trio3 = byId.get('PWR_PHOENIX_1159037');
+const diode = byId.get('PWR_PHOENIX_2907380');
+const variant = (base, id, patch, top = {}) => ({ ...base, ...top, id, model: id, specs: { ...base.specs, ...patch } });
+{
+  /*
+   * 上の検査は実データでは空振りしうる：DC 電源は入力の数を持たず、冗長モジュールは出力電圧（公称）を持たないので、
+   * 種類を見る行を消しても、ほかの値の不在で候補から落ちる（実装を壊して確かめた）。
+   * そこで、相手の種類の値を全部持ち、種類の綴りだけが違う仮のレコードで、種類そのものを見ていることを確かめる。
+   */
+  const dcLooksLikeDiode = variant(diode, 'TEST-KIND-DC', { powerType: POWER_DC });
+  const diodeLooksLikeDc = variant(trio3, 'TEST-KIND-RED', { powerType: POWER_REDUNDANCY });
+  check('仮：相手の種類の値を全部持ち、種類だけが違う型式は候補に出ない（冗長モジュールの基準に DC 電源、DC 電源の基準に冗長モジュール）',
+    powerCandidate(dcLooksLikeDiode, diode) === false && powerCandidate(diodeLooksLikeDc, trio) === false
+      && powerCandidate(variant(diode, 'TEST-SAME-RED', {}), diode) === true && powerCandidate(variant(trio3, 'TEST-SAME-DC', {}), trio) === true);
+}
+{
+  const t = tiersOf.get(trio.id);
+  const card = t.classMatch.find((c) => c.id === trio3.id);
+  check('2866310 を基準にすると 1159037（TRIO3）は下の段に出て、上の段には出ない（調整範囲・端子が違うので上の段の条件を満たさない）',
+    !!card && !t.exact.some((c) => c.id === trio3.id) && cat.gate(trio3, trio, {}) === false && powerCandidate(trio3, trio) === true,
+    `下 ${t.classMatch.map((c) => c.model).join('・') || 'なし'}・上 ${t.exact.map((c) => c.model).join('・') || 'なし'}`);
+  const st = (k) => card?.checks.find((r) => r.key === k)?.state;
+  const states = card ? card.checks.map((r) => `${r.key}:${r.state}`).join('・') : '';
+  check('そのカードの確認項目：調整範囲は「現場で確認」（22.5〜29.5V と 24〜28V）、端子の方式・外形・出力を下げる温度は「違う」、並列・直列は「同じ」',
+    !!card && card.checks.length === 5 && st('outputVoltageAdjustV') === 'field' && st('terminal') === 'differs'
+      && st('outline') === 'differs' && st('deratingFromC') === 'differs' && st('connection') === 'same'
+      && card.checks.find((r) => r.key === 'outputVoltageAdjustV').base === '22.5〜29.5V'
+      && card.checks.find((r) => r.key === 'outputVoltageAdjustV').cand === '24〜28V', states);
+  const todos = card?.guide.todos || [];
+  check('そのカードのやることの先頭は「今の出力電圧の設定値が、候補の調整範囲（24〜28V）に入るか確かめる」で、端子・外形・温度の行もある',
+    todos[0] === '今の出力電圧の設定値が、候補の調整範囲（24〜28V）に入るか確かめる'
+      && todos.some((s) => s.startsWith('端子の方式が違う')) && todos.some((s) => s.startsWith('外形が違う'))
+      && todos.some((s) => s.includes('60℃から出力電力を下げる')), todos.join(' ／ '));
+  const said = card ? [...card.checks.map((r) => r.note), ...todos].join('\n') : '';
+  check('そのカードの文面は「使える」「互換」と言わない（事実と何を確かめるかまで）', !!card && !/使え|互換/.test(said), said.match(/.{0,20}(使え|互換).{0,20}/)?.[0]);
+}
+{
+  // 逆向き。1159037 は直流でも受ける（100〜240V DC ±10%）が、2866310 の資料に直流入力が無い。
+  // 入力の種類が基準機の入力を含まないので、出さない（D111 の条件3）。ほかの条件（電圧・電流）は満たすことも見て、
+  // 出ない理由が入力の種類だけであることを確かめる
+  const shown = Object.values(tiersOf.get(trio3.id)).flat().map((c) => c.model);
+  check('1159037 を基準にすると 2866310 は出ない（1159037 は直流入力も受け、2866310 の資料に直流入力が無いので、入力の種類を含まない）',
+    shown.length === 0 && powerInputsCover(trio, trio3) === false && powerInputsCover(trio3, trio) === true
+      && trio.specs.outputVoltageV === trio3.specs.outputVoltageV && trio.specs.ratedOutputCurrentA >= trio3.specs.ratedOutputCurrentA,
+    `出た候補: ${shown.join('・') || 'なし'}`);
+  const dropDC = { ...trio3, id: 'TEST-TRIO3-AC', model: 'TEST-TRIO3-AC', specs: { ...trio3.specs, inputRanges: trio3.specs.inputRanges.filter((r) => r.kind === '交流') } };
+  check('仮：1159037 から直流入力だけを除くと、2866310 が候補の条件を満たす（逆向きで出ない理由が直流入力だけであることの裏）',
+    powerCandidate(trio, dropDC) === true);
+}
+
+// ---- 仮のレコード（DC 電源） ----
+{
+  const small = variant(trio3, 'TEST-2.5A', { ratedOutputCurrentA: 2.5 });
+  const big = variant(trio3, 'TEST-10A', { ratedOutputCurrentA: 10 });
+  const none = variant(trio3, 'TEST-NOA', {});
+  delete none.specs.ratedOutputCurrentA;
+  check('仮：定格出力電流が基準機より小さい型式（5A の基準に 2.5A）は、どの段にも出ない（D111「出さない」）',
+    powerCandidate(small, trio) === false && cat.gate(small, trio, {}) === false);
+  check('仮：大きい型式（10A）は出て、電流が片方に無い型式は出ない（値の不在を「同じか大きい」とみなさない）',
+    powerCandidate(big, trio) === true && powerCandidate(none, trio) === false && powerCandidate(trio, none) === false);
+  // 登録に足して段の組み立てまで通す。小さい型式が下の段にも出ないこと
+  loadDevices([...DATA, small, big]);
+  const t = computeTiers(trio, cat, {});
+  loadDevices(DATA);
+  const ids = Object.values(t).flat().map((c) => c.id);
+  check('仮：2.5A と 10A を登録に足すと、2866310 の候補は 1159037 と 10A の2件で、2.5A は出ない',
+    ids.length === 2 && ids.includes(trio3.id) && ids.includes('TEST-10A') && !ids.includes('TEST-2.5A'), ids.join('・'));
+}
+{
+  const narrow = variant(trio3, 'TEST-100-240', { inputRanges: [{ kind: '交流', phases: 1, minV: 100, maxV: 240, text: '仮' }] });
+  const threePh = variant(trio3, 'TEST-3PH', { inputRanges: [{ kind: '交流', phases: 3, minV: 85, maxV: 264, text: '仮' }] });
+  const dcOnly = variant(trio3, 'TEST-DC', { inputRanges: [{ kind: '直流', minV: 85, maxV: 264, text: '仮' }] });
+  const noIn = variant(trio3, 'TEST-NOIN', {});
+  delete noIn.specs.inputRanges;
+  check('仮：入力電圧の範囲が基準機の範囲を含まない型式（85〜264V の基準に 100〜240V）は出ない',
+    powerCandidate(narrow, trio) === false && cat.gate(narrow, trio, {}) === false);
+  check('仮：相数が違う（1相の基準に3相）・交流を受けない（直流だけ）・入力が登録に無い型式は出ない',
+    powerCandidate(threePh, trio) === false && powerCandidate(dcOnly, trio) === false && powerCandidate(noIn, trio) === false && powerCandidate(trio, noIn) === false);
+  const v12 = variant(trio3, 'TEST-12V', { outputVoltageV: 12 });
+  check('仮：出力電圧（公称）が違う型式（24V の基準に 12V）は出ない', powerCandidate(v12, trio) === false);
+}
+{
+  // 上の段の条件（8-2）。2866310 を写して1項目ずつ変える
+  const twin = variant(trio, 'TEST-TWIN', {});
+  const wider = variant(trio, 'TEST-WIDE', { outputVoltageAdjustV: { min: 22, max: 30 } });
+  const push = variant(trio, 'TEST-PUSH', { terminal: { input: 'プッシュイン', output: 'プッシュイン' } });
+  const rail = variant(trio, 'TEST-RAIL', { dinRail: 'NS 15（仮）' });
+  const noAdj = variant(trio, 'TEST-NOADJ', {});
+  delete noAdj.specs.outputVoltageAdjustV;
+  check('仮：すべて同じ組と、調整範囲が基準機を含んで広い組は上の段（gate が通す）',
+    cat.gate(twin, trio, {}) === true && cat.gate(wider, trio, {}) === true);
+  check('仮：端子の方式だけ・DIN レールだけが違う組、調整範囲が片方に無い組は上の段に入らず、下の段の候補になる',
+    [push, rail, noAdj].every((x) => cat.gate(x, trio, {}) === false && powerCandidate(x, trio) === true));
+  loadDevices([...DATA, twin, push]);
+  const t = computeTiers(trio, cat, {});
+  loadDevices(DATA);
+  const pushCard = t.classMatch.find((c) => c.id === 'TEST-PUSH');
+  check('仮：登録に足すと、すべて同じ組は上の段だけに、端子だけが違う組は下の段に出て、端子の方式だけが「違う」',
+    t.exact.some((c) => c.id === 'TEST-TWIN') && !t.classMatch.some((c) => c.id === 'TEST-TWIN')
+      && !!pushCard && pushCard.checks.every((r) => (r.key === 'terminal' ? r.state === 'differs' : r.state === 'same')),
+    pushCard ? pushCard.checks.map((r) => `${r.key}:${r.state}`).join('・') : `上 ${t.exact.map((c) => c.id)}・下 ${t.classMatch.map((c) => c.id)}`);
+  const cc = computeCompatibles(trio, cat, {}).map((c) => c.id);
+  check('上の段は computeCompatibles の結果と同じ（実データで 2866310 の上の段は0件）', cc.length === 0 && tiersOf.get(trio.id).exact.length === 0, cc.join('・'));
+}
+
+// ---- 仮のレコード（冗長モジュール） ----
+{
+  const twin = variant(diode, 'TEST-DIODE', {});
+  const drop = variant(diode, 'TEST-DROP', { voltageDropV: 0.6 });
+  const oneIn = variant(diode, 'TEST-1IN', { inputCount: 1 });
+  const weak = variant(diode, 'TEST-5A', { ratedInputCurrentPerInputA: 5 });
+  const lowOut = variant(diode, 'TEST-OUT10', { ratedOutputCurrentA: 10 });
+  const narrow = variant(diode, 'TEST-12-24', { inputRanges: [{ kind: '直流', minV: 12, maxV: 24, text: '仮' }] });
+  check('仮：冗長モジュールは、入力の数が違う・入力1つあたりの電流が小さい・出力電流が小さい・入力電圧の範囲を含まない組を出さない',
+    [oneIn, weak, lowOut, narrow].every((x) => powerCandidate(x, diode) === false) && powerCandidate(twin, diode) === true && powerCandidate(drop, diode) === true);
+  loadDevices([...DATA, twin, drop]);
+  const t = computeTiers(diode, cat, {});
+  loadDevices(DATA);
+  const dropCard = t.classMatch.find((c) => c.id === 'TEST-DROP');
+  const twinCard = t.classMatch.find((c) => c.id === 'TEST-DIODE');
+  const keys = (card) => (card ? card.checks.map((r) => r.key).sort().join('・') : '');
+  check('仮：冗長モジュールの候補は下の段に出て（8-3 に上の段の条件が無い）、確認項目は端子・外形・電圧の下がりの3つだけ',
+    t.exact.length === 0 && !!twinCard && !!dropCard && keys(twinCard) === ['outline', 'terminal', 'voltageDropV'].sort().join('・'),
+    `上 ${t.exact.length}・下 ${t.classMatch.map((c) => c.id).join('・')} ／ 項目 ${keys(twinCard)}`);
+  check('仮：電圧の下がりだけが違う組（0.5V と 0.6V）は、電圧の下がりだけが「違う」で、やることに負荷側の電圧の行がある',
+    !!dropCard && dropCard.checks.every((r) => (r.key === 'voltageDropV' ? r.state === 'differs' : r.state === 'same'))
+      && dropCard.guide.todos.some((s) => s.includes('負荷側に届く電圧')), dropCard ? dropCard.checks.map((r) => `${r.key}:${r.state}`).join('・') : '');
+}
+{
+  // DC 電源の確認項目は 8-2 の5つ。冗長モジュール側の行（電圧の下がり）を DC 電源の組に出さない
+  const keys = checkRows(cat, trio, trio3).map((r) => r.key).sort();
+  check('DC 電源の組の確認項目は、調整範囲・端子の方式・外形・並列直列・出力を下げる温度の5つ（8-2）',
+    JSON.stringify(keys) === JSON.stringify(['connection', 'deratingFromC', 'outline', 'outputVoltageAdjustV', 'terminal']), keys.join('・'));
+}
+
+// ---- 書式違いを黙って読み飛ばさない ----
+{
+  const throws = (fn) => { try { fn(); return false; } catch { return true; } };
+  const badKind = variant(trio3, 'TEST-BADKIND', { powerType: 'DC 電源' });
+  const noPhase = variant(trio3, 'TEST-NOPHASE', { inputRanges: [{ kind: '交流', minV: 85, maxV: 264, text: '仮' }] });
+  check('仮：種類の綴り違い・相数の無い交流入力は、候補の判定で例外になる（「解析できないから出さない」に倒さない）',
+    throws(() => powerCandidate(badKind, trio)) && throws(() => powerCandidate(noPhase, trio)));
+}
+
+{
+  const notes = all.map((m) => cat.emptyNote(m));
+  check(`候補0件の説明は、基準機の種類の条件だけを言う（全 ${all.length} 型式）`,
+    notes.length === 3 && notes.every((s) => typeof s === 'string' && s.includes('候補にしています'))
+      && cat.emptyNote(diode).includes('冗長モジュール') && cat.emptyNote(trio3).includes('DC 電源'), notes.join(' ／ '));
+}
+
+console.log('');
+if (failures.length) {
+  console.error(`電源の検査失敗: ${failures.length} / ${n} 項目 NG`);
+  process.exit(1);
+}
+console.log(`電源の検査成功: ${n} / ${n} 項目すべて PASS`);

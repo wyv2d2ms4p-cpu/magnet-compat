@@ -170,6 +170,33 @@ export const ADDED_SPEC_KEYS = {
     'actuator', 'operatingPositionMM', 'dcRating', 'acRating',
     'terminal', 'protection', 'contactForm',
   ],
+
+  /**
+   * 電源（`power`。`docs/design-photo-batch-2026-12-13.md` 8章の D111）。移行元に無いカテゴリなので全キーがここの宣言。
+   *
+   * - `powerType` … 種類（`DC電源`／`冗長モジュール`）。種類が違う組は比べない（D111）。
+   * - `inputRanges` … 入力の種類ごとの範囲の**配列**。要素は `{ kind, phases, minV, maxV, text }`。
+   *   `kind` は `交流`／`直流`、`phases` は交流だけが持つ（直流に相数は無いのでキーごと不在）。
+   *   交流と直流の両方を受ける型式（TRIO3）があるので、1つの区間にまとめない。まとめると「直流も受けるか」が消え、
+   *   交流だけの型式を、直流で使っている基準機の候補に出してしまう。`text` は資料の書き方（公称と許容差）を見せるためだけに持ち、比べない。
+   * - `outputVoltageV` … 出力電圧（公称）。冗長モジュールは入力の電圧がそのまま出る（入力 − 電圧差）ので持たない。
+   * - `outputVoltageAdjustV` … 出力電圧の調整範囲 `{min, max}`。コアの `fits` で比べる。
+   * - `ratedOutputCurrentA`・`outputPowerW` … 定格出力電流・出力電力。
+   * - `inputCount`・`ratedInputCurrentPerInputA`・`voltageDropV` … 冗長モジュールだけが持つ（8-3）。
+   * - `terminal` … 端子の方式 `{ input, output }`。冗長モジュールは入力と出力で方式が違う（2907380）ので、1つの文字列にしない。
+   * - `dinRail` … DIN レールの種類（資料の表記）。
+   * - `installClearanceMM` … 上下の空き `{ top, bottom }`。
+   * - `railMountedDepthMM` … DIN レールに付けたときの奥行き。資料が `Depth` とは別に書いている型式（TRIO3）だけが持つ。
+   * - `parallelConnection`・`seriesConnection` … 並列・直列運転の可否（真偽）。可否だけを比べるので、
+   *   資料の目的の書き方（冗長・容量アップなど）は `note` に置く。
+   * - `deratingFromC` … 出力電力を下げ始める周囲温度。
+   */
+  power: [
+    'powerType', 'inputRanges', 'outputVoltageV', 'outputVoltageAdjustV', 'ratedOutputCurrentA', 'outputPowerW',
+    'inputCount', 'ratedInputCurrentPerInputA', 'voltageDropV',
+    'terminal', 'dinRail', 'installClearanceMM', 'railMountedDepthMM',
+    'parallelConnection', 'seriesConnection', 'deratingFromC',
+  ],
 };
 
 /**
