@@ -2024,5 +2024,33 @@
         "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の TH-N20TA の仕様ページ（2026-10-21 取得）：整定範囲 18～34A、ヒータ呼び 22A・29A、組み合わせる接触器は 22A が N25・N35、29A が N35、2素子・過負荷保護。整定範囲はヒータ呼び 22A と 29A を合わせた範囲で、1台のダイヤルで回せる範囲ではない。保護方式は2素子・過負荷保護を 1E として登録した。"
       }
     }
+  },
+  {
+    "id": "YAS-RH18-2P2P",
+    "category": "thermal",
+    "maker": "安川電機",
+    "model": "RH-18/2.2P",
+    "modelStatus": "catalog-confirmed",
+    "note": "銘板の表記：THERMAL RELAY、TYPE RH-18/2.2P、ADJUSTABLE CURRENT RANGES 1.7-2.7 A(R.C)、HAND・AUTO の復帰の図。欠相保護の有無（1E・2E）と取付先の接触器は銘板で読めないので登録していない。",
+    "specs": {
+      "setRangeA": {
+        "min": 1.7,
+        "max": 2.7
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcNote": "依頼者が撮影した現物の銘板の写真（2026-12-13 受領。D95）。銘板の TYPE の表記 RH-18/2.2P のまま登録した。製造番号・札・配線の印・撮影場所は書き写していない。公式の仕様書・カタログは見つからなかった（2026-12-13 にメーカーの公式サイトを検索）。銘板の情報だけで登録した（D105）。"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図が見つからない（D105）"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "整定電流の範囲は銘板の ADJUSTABLE CURRENT RANGES の表記だけで、メーカーの資料で確かめていない（D105）。"
+      }
+    }
   }
 ]
