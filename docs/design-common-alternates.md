@@ -971,6 +971,7 @@ D 番号は通し番号。D76 以降は、決めた対象の設計文書に正�
 | D102 | `docs/design-insulation-converter.md` 15-4（出力が1系統の機器も、画面では今のまま「第1出力」と表示する） |
 | D103 | `docs/design-insulation-converter.md` 18-1（サムタク SHC-115 系を銘板の情報だけで登録） |
 | D104 | `docs/design-mitsubishi-legacy-magnets.md` 17章（移行元から直した値を出典つきで宣言する仕組み。最初は TH-T18・TH-T25 とその KP の整定範囲） |
+| D105〜D108 | `docs/design-photo-batch-2026-12-13.md` 1〜4章（2026-12-13 の写真の機器。銘板だけの登録・容量での比較・容量の欄が無い旧機種・別メーカーのインバータ） |
 
 ## 8. 検査の方針と PR の順序
 
