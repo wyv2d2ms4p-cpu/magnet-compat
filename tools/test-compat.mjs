@@ -39,7 +39,7 @@ import { loadDevices, devicesOf } from '../src/core/store.mjs';
 import { getCategory, primarySpec, distinguishingSpec } from '../src/core/registry.mjs';
 import { computeCompatibles, withinWindow } from '../src/core/compat.mjs';
 import '../src/categories/drive.mjs';
-import '../src/categories/contactor.mjs';
+import { comparedQuantity } from '../src/categories/contactor.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -87,19 +87,52 @@ console.log(`窓の対称性は電磁接触器 ${devicesOf('contactor').length} 
 const current = all.filter((d) => !d.discontinued);
 const legacy = all.filter((d) => d.discontinued);
 const hasSpec = (d, key) => typeof d.specs?.[key] === 'number';
+/**
+ * 現行品の内訳（2026-12-13）。三菱 FR-E800 40件、富士 FRENIC-MEGA G2 2件（HHD 定格。D108）、
+ * 安川 CIMR-G7A45P5 1件（銘板だけで登録。定格出力電流を持たない。D105）。
+ * 「現行品は全件が定格を持つ」の要求は、資料から定格を取った FR-E800 と G2 に掛ける。
+ * 銘板だけの型式を外すのは名指しで行い、外した型式が定格を持たないことも見る
+ * （「持たないこと」を要求しないと、銘板に無い値を後から書き足しても気づけない）。
+ */
+const e800 = all.filter((d) => d.series === 'FREQROL-E800');
+const g2 = all.filter((d) => d.series === 'FRENIC-MEGA G2');
+const NAMEPLATE_ONLY = ['CIMR-G7A45P5'];
+const nameplateOnly = current.filter((d) => NAMEPLATE_ONLY.includes(d.model));
+const rated = current.filter((d) => !NAMEPLATE_ONLY.includes(d.model));
 
-check('現行品40件すべてが定格出力電流と定格容量を持つ',
-  all.length === 70 && current.length === 40
-  && current.every((d) => hasSpec(d, 'ratedCurrentA') && hasSpec(d, 'ratedCapacityKVA')),
-  `全 ${all.length} / 現行 ${current.length} / 欠け `
-  + current.filter((d) => !hasSpec(d, 'ratedCurrentA') || !hasSpec(d, 'ratedCapacityKVA')).map((d) => d.model).join(' '));
+check('現行品の内訳が FR-E800 40件・FRENIC-MEGA G2 2件・銘板だけの1件で、銘板だけの型式を除く全件が定格出力電流と定格容量を持つ',
+  all.length === 74 && current.length === 43 && e800.length === 40 && g2.length === 2 && nameplateOnly.length === 1
+  && rated.length === 42 && rated.every((d) => hasSpec(d, 'ratedCurrentA') && hasSpec(d, 'ratedCapacityKVA')),
+  `全 ${all.length} / 現行 ${current.length} / E800 ${e800.length} / G2 ${g2.length} / 銘板だけ ${nameplateOnly.length} / 欠け `
+  + rated.filter((d) => !hasSpec(d, 'ratedCurrentA') || !hasSpec(d, 'ratedCapacityKVA')).map((d) => d.model).join(' '));
 
-check('旧機種30件は定格出力電流・定格容量をキーごと持たず、適用モータ容量だけを持つ',
-  legacy.length === 30
-  && legacy.every((d) => !('ratedCurrentA' in (d.specs ?? {})) && !('ratedCapacityKVA' in (d.specs ?? {}))
-    && hasSpec(d, 'ratedPowerKW')),
-  `旧機種 ${legacy.length} / 違反 `
-  + legacy.filter((d) => 'ratedCurrentA' in (d.specs ?? {}) || 'ratedCapacityKVA' in (d.specs ?? {}) || !hasSpec(d, 'ratedPowerKW'))
+check('銘板だけで登録した CIMR-G7A45P5 は定格出力電流・定格容量をキーごと持たず、適用モータ容量だけを持つ（D105）',
+  nameplateOnly.every((d) => !('ratedCurrentA' in d.specs) && !('ratedCapacityKVA' in d.specs) && hasSpec(d, 'ratedPowerKW')),
+  nameplateOnly.map((d) => `${d.model}:${JSON.stringify(d.specs)}`).join(' '));
+
+/**
+ * 富士 G2 は公式の「標準仕様 3相400V系列」の HHD 仕様の表の値（D108）。
+ * HND 仕様（FRN7.5G2S-4J なら 23A・17kVA・11kW）が混ざると、1つ上の容量の値が入る。
+ */
+check('富士 FRENIC-MEGA G2 は HHD 仕様の値（FRN0.75G2S-4J 2.5A・1.9kVA、FRN7.5G2S-4J 18.5A・14kVA）で、HND 仕様の値が混ざっていない',
+  get('FRN0.75G2S-4J').specs.ratedCurrentA === 2.5 && get('FRN0.75G2S-4J').specs.ratedCapacityKVA === 1.9
+  && get('FRN7.5G2S-4J').specs.ratedCurrentA === 18.5 && get('FRN7.5G2S-4J').specs.ratedCapacityKVA === 14
+  && get('FRN7.5G2S-4J').specs.ratedPowerKW === 7.5,
+  g2.map((d) => `${d.model}:${JSON.stringify(d.specs)}`).join(' '));
+
+/**
+ * 旧機種は置換え資料からしか起こせない。FR-E700 の30件は資料（BCN-C21002-214C）に容量の欄があり、
+ * FR-A044-0.4K（BCN-C21002-225）は欄が無い（D107）。どちらも定格出力電流・定格容量は資料に無い。
+ */
+const e700 = legacy.filter((d) => d.series === 'FREQROL-E700');
+const a044 = legacy.filter((d) => d.series === 'FREQROL-A024');
+check('旧機種31件は定格出力電流・定格容量をキーごと持たない。適用モータ容量は FR-E700 の30件だけが持ち、FR-A044 の1件は持たない（D107）',
+  legacy.length === 31 && e700.length === 30 && a044.length === 1
+  && legacy.every((d) => !('ratedCurrentA' in (d.specs ?? {})) && !('ratedCapacityKVA' in (d.specs ?? {})))
+  && e700.every((d) => hasSpec(d, 'ratedPowerKW')) && a044.every((d) => !('ratedPowerKW' in d.specs)),
+  `旧機種 ${legacy.length} / E700 ${e700.length} / A044 ${a044.length} / 違反 `
+  + legacy.filter((d) => 'ratedCurrentA' in (d.specs ?? {}) || 'ratedCapacityKVA' in (d.specs ?? {})
+    || (d.series === 'FREQROL-E700') !== hasSpec(d, 'ratedPowerKW'))
     .map((d) => `${d.model}:${JSON.stringify(d.specs)}`).join(' '));
 
 /**
@@ -129,7 +162,7 @@ const CURRENT_CODE = {
   'FR-E810W-0.75K-1': '0050',
 };
 
-const codeMismatch = current.filter((d) => {
+const codeMismatch = e800.filter((d) => {
   const code = CURRENT_CODE[d.model];
   return !code || Math.round(d.specs.ratedCurrentA * 10) !== Number(code);
 });
@@ -171,11 +204,53 @@ check('候補は全件が同じ電圧クラス',
  * 窓の検査は、gate の後継品バイパス（`a.id === m.successorId` は無条件に通す）を
  * 通った辺には課さない。旧機種は定格出力電流を持たないので、窓では後継へ辿れない。
  * バイパスした辺そのものは「旧機種の候補は後継1件だけ」で別に固定する。
+ *
+ * 定格出力電流がどちらかに無い組は、適用モータ容量の窓で見る（D106）。その組は
+ * どちらにも後継の指定が無いことも求める（旧機種に容量の近い現行品が混ざらないため）。
  */
-check('後継品リンク以外の候補は全件が定格出力電流の±30%窓に収まる',
-  all.every((m) => computeCompatibles(m, cat)
-    .filter((c) => c.id !== m.successorId)
-    .every((c) => withinWindow(c.specs.ratedCurrentA, m.specs.ratedCurrentA, 0.3))));
+const windowBreak = [];
+for (const m of all) {
+  for (const c of computeCompatibles(m, cat)) {
+    if (c.id === m.successorId) continue;
+    const both = typeof c.specs.ratedCurrentA === 'number' && typeof m.specs.ratedCurrentA === 'number';
+    const ok = both
+      ? withinWindow(c.specs.ratedCurrentA, m.specs.ratedCurrentA, 0.3)
+      : !c.successorId && !m.successorId && withinWindow(c.specs.ratedPowerKW, m.specs.ratedPowerKW, 0.3);
+    if (!ok) windowBreak.push(`${m.model} → ${c.model}`);
+  }
+}
+check('後継品リンク以外の候補は全件が定格出力電流の±30%窓に収まる（定格出力電流がどちらかに無い組は、後継の指定が無い型式どうしで、適用モータ容量の窓。D106）',
+  windowBreak.length === 0, windowBreak.slice(0, 3).join(' / '));
+
+/**
+ * 容量で比べる経路（D106）が実際に候補を出していること。銘板だけの CIMR-G7A45P5（400V・5.5kW）に
+ * 同じ 400V 級で 5.5kW の FR-E840-5.5K-1 が出て、逆向きも出る。
+ * 旧機種 FR-E740-5.5K（容量 5.5kW・後継の指定あり）は出ない。
+ */
+check('銘板だけの CIMR-G7A45P5 の候補に FR-E840-5.5K-1 が出て逆向きも出る。後継の指定がある FR-E740-5.5K は出ない（D106）',
+  candidates('CIMR-G7A45P5').includes('FR-E840-5.5K-1') && candidates('FR-E840-5.5K-1').includes('CIMR-G7A45P5')
+  && !candidates('CIMR-G7A45P5').includes('FR-E740-5.5K') && !candidates('FR-E740-5.5K').includes('CIMR-G7A45P5'),
+  `G7 → ${candidates('CIMR-G7A45P5').join(' ')}`);
+// 並び順（D106）。無い定格出力電流を 0 で補って差を作ると「候補の電流が小さい順」になり、
+// 容量で比べたという表示と食い違う（PR #97 のレビューで見つけた）。容量の差の小さい順に並ぶこと。
+// 今の登録では、容量の近い順と電流の小さい順がたまたま同じ並びになるので、この検査は
+// 0 補完に戻しても落ちない（接触器の SC-6N の並び順の検査は落ちる）。並びの決まりを書いておく検査。
+const g7Base = byModel.get('CIMR-G7A45P5');
+const g7Devs = computeCompatibles(g7Base, cat);
+const g7KwDiffs = g7Devs.map((c) => Math.abs(c.specs.ratedPowerKW - g7Base.specs.ratedPowerKW));
+check('CIMR-G7A45P5（電流なし・5.5kW）の候補は2件以上あり、適用モータ容量の差が小さい順に並ぶ（D106）',
+  g7Devs.length >= 2 && g7KwDiffs.every((d, i) => i === 0 || g7KwDiffs[i - 1] <= d),
+  g7Devs.map((c) => `${c.model}(${c.specs.ratedPowerKW}kW)`).join(' '));
+
+/**
+ * 別メーカーの候補（D108）。三菱 FR-E840-7.5K-1（ND 17A）と富士 FRN7.5G2S-4J（HHD 18.5A）は
+ * 窓の内側なので互いに出る。別メーカーの注意がカードに出ることも見る（定格の名前の違いを言う）。
+ */
+const crossPanels = cat.detailPanels(get('FR-E840-7.5K-1'), { ...get('FRN7.5G2S-4J'), isSuccessor: false });
+check('FR-E840-7.5K-1 と FRN7.5G2S-4J が互いの候補に出て、別メーカーのインバータの注意が付く（D108）',
+  candidates('FR-E840-7.5K-1').includes('FRN7.5G2S-4J') && candidates('FRN7.5G2S-4J').includes('FR-E840-7.5K-1')
+  && crossPanels.some((p) => p.title === '別メーカーのインバータ'),
+  `E840-7.5K → ${candidates('FR-E840-7.5K-1').join(' ')} / 注意 ${crossPanels.map((p) => p.title).join('・') || 'なし'}`);
 
 // 窓は大きいほうを基準にしてあるので、A→B が候補なら B→A も候補になる。
 // 後継品リンクだけは片方向の辺（旧機種→後継）なので対象から外す。
@@ -202,7 +277,7 @@ const legacyWrong = legacy.filter((d) => {
   const cs = computeCompatibles(d, cat);
   return cs.length !== 1 || cs[0].id !== d.successorId;
 });
-check('旧機種30件の候補は登録した後継品ちょうど1件',
+check('旧機種31件の候補は登録した後継品ちょうど1件',
   legacyWrong.length === 0,
   legacyWrong.slice(0, 3).map((d) => `${d.model}: ${candidates(d.model).join(',') || '(0件)'}`).join(' / '));
 
@@ -259,7 +334,7 @@ for (const m of all) {
     if (phase(c) !== phase(m)) phaseLeak.push(`${m.model} → ${c.model}`);
   }
 }
-check('全70件を通して電源相数の違う候補が1件も出ない', phaseLeak.length === 0, phaseLeak.slice(0, 3).join(' / '));
+check(`全${all.length}件を通して電源相数の違う候補が1件も出ない`, phaseLeak.length === 0, phaseLeak.slice(0, 3).join(' / '));
 
 /* ---- 5. 判定に使う値と、人が見分ける値を分けている ---- */
 
@@ -316,6 +391,46 @@ check('接触器・電磁開閉器の対称性検査が実際に候補の辺を�
 
 check('接触器・電磁開閉器でも候補の関係が対称（A→B なら B→A。後継品リンクを除く）',
   magnetSymmetry.length === 0, magnetSymmetry.slice(0, 3).join(' / '));
+
+/* ---- 8. 定格使用電流が銘板に無い電磁接触器は、適用モータ容量で比べる（D106） ---- */
+
+/**
+ * 銘板だけで登録した型式（D105）のうち、富士 SC-6N（JEM 220V 30kW）と安川 HI-10-2ETTU（JEM 220V 2.2kW）は
+ * 銘板に AC3 の定格使用電流が無い。電流が両方にある組は今までどおり電流で比べ、
+ * 片方でも無ければ容量で比べる（`comparedQuantity`）。両方とも無い HI-10E5 は候補0件のまま。
+ */
+const ccat = getCategory('contactor');
+const cByModel = new Map(devicesOf('contactor').map((d) => [d.model, d]));
+const cCands = (model) => computeCompatibles(cByModel.get(model), ccat).map((c) => c.model);
+check('SC-6N（容量 30kW だけ）の候補に SC-N6（125A・30kW）が出て、逆向きも出る（D106）',
+  cCands('SC-6N').includes('SC-N6') && cCands('SC-N6').includes('SC-6N'), `SC-6N → ${cCands('SC-6N').join(' ')}`);
+check('容量で比べた候補のカードに「適用モータ容量で比べた候補」の注意が付き、電流で比べた候補には付かない（D106）',
+  ccat.detailPanels(cByModel.get('SC-6N'), { ...cByModel.get('SC-N6'), isSuccessor: false }).some((p) => p.title === '適用モータ容量で比べた候補')
+  && ccat.detailPanels(cByModel.get('SC-N6'), { ...cByModel.get('SC-N5'), isSuccessor: false }).length === 0);
+// 上の「付かない」側は detailPanels を直接呼ぶので、SC-N5 が SC-N6 の候補でなくても空配列で通ってしまう。
+// 電流で比べた候補の組であることを別に確かめ、空振りで PASS しないようにする。
+check('上の検査の「電流で比べた組」SC-N6 → SC-N5 は、実際に候補の組で、比べた量が定格使用電流',
+  cCands('SC-N6').includes('SC-N5') && comparedQuantity(cByModel.get('SC-N6'), cByModel.get('SC-N5')) === 'ratedCurrentA',
+  `SC-N6 → ${cCands('SC-N6').join(' ')}`);
+
+/**
+ * 並び順（D106）。容量で比べた組の差を、無い電流を 0 で補って作ると、SC-6N の候補が
+ * 「候補の電流が小さい順」に並び、カードの「適用モータ容量で比べた」と食い違う（PR #97 のレビューで見つけた）。
+ * 容量で比べた候補は容量の差の小さい順、電流で比べた候補がある基準機ではその後ろに並ぶ。
+ */
+const cCandDevs = (model) => computeCompatibles(cByModel.get(model), ccat);
+const sc6n = cCandDevs('SC-6N');
+const sc6nKwDiffs = sc6n.map((c) => Math.abs(c.specs.ratedPowerKW - cByModel.get('SC-6N').specs.ratedPowerKW));
+check('SC-6N（電流なし・30kW）の候補は2件以上あり、適用モータ容量の差が小さい順に並ぶ（D106）',
+  sc6n.length >= 2 && sc6nKwDiffs.every((d, i) => i === 0 || sc6nKwDiffs[i - 1] <= d),
+  sc6n.map((c) => `${c.model}(${c.specs.ratedPowerKW}kW)`).join(' '));
+const scn6 = cCands('SC-N6');
+check('SC-N6（電流あり）の候補では、容量で比べた SC-6N が電流で比べた候補すべての後ろに並ぶ（D106）',
+  scn6.length >= 2 && scn6.indexOf('SC-6N') === scn6.length - 1, scn6.join(' '));
+
+check('定格が何も無い HI-10E5 は候補0件で、ほかの型式の候補にも出ない（値の不在を一致とみなさない）',
+  cCands('HI-10E5').length === 0 && devicesOf('contactor').every((m) => !cCands(m.model).includes('HI-10E5')),
+  cCands('HI-10E5').join(' '));
 
 console.log('');
 if (failures.length) {

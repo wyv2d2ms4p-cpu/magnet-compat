@@ -2278,5 +2278,135 @@
         "state": "unverified"
       }
     }
+  },
+  {
+    "id": "INV_FRN0p75G2S_4J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.75G2S-4J",
+    "series": "FRENIC-MEGA G2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-400V",
+    "note": "定格出力電流・定格容量は HHD 仕様（重過負荷向け。過負荷電流定格 150%-1min, 200%-3.0s）の値。三菱電機の ND 定格（150% 60s）と同じ扱いで比べている（D108）。HND 仕様の値は登録していない。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 2.5,
+      "ratedCapacityKVA": 1.9,
+      "ratedPowerKW": 0.75,
+      "voltage": "3相380〜480V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html",
+        "srcNote": "富士電機 FRENIC-MEGA（G2）「標準仕様 3相400V系列」ベーシックタイプの重過負荷向け HHD 仕様の表（2026-12-13 に読んだ）。依頼者が撮影した現物の銘板の写真（2026-12-13 受領。D95）にも同じ型式がある。製造番号は書き写していない。",
+        "checkedAt": "2026-12-13"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html",
+        "srcNote": "同じ表の HHD 仕様の「定格容量〔kVA〕」「定格電流〔A〕」「標準適用モータ〔kW〕」。定格電圧・主電源は「3相380～480V」（全機種共通の欄）。電圧クラスは 400V 級として登録した。",
+        "checkedAt": "2026-12-13"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN7p5G2S_4J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN7.5G2S-4J",
+    "series": "FRENIC-MEGA G2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-7.5kW-400V",
+    "note": "定格出力電流・定格容量は HHD 仕様（重過負荷向け。過負荷電流定格 150%-1min, 200%-3.0s）の値。三菱電機の ND 定格（150% 60s）と同じ扱いで比べている（D108）。HND 仕様の値は登録していない。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 18.5,
+      "ratedCapacityKVA": 14,
+      "ratedPowerKW": 7.5,
+      "voltage": "3相380〜480V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html",
+        "srcNote": "富士電機 FRENIC-MEGA（G2）「標準仕様 3相400V系列」ベーシックタイプの重過負荷向け HHD 仕様の表（2026-12-13 に読んだ）。依頼者が撮影した現物の銘板の写真（2026-12-13 受領。D95）にも同じ型式がある。製造番号は書き写していない。",
+        "checkedAt": "2026-12-13"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html",
+        "srcNote": "同じ表の HHD 仕様の「定格容量〔kVA〕」「定格電流〔A〕」「標準適用モータ〔kW〕」。定格電圧・主電源は「3相380～480V」（全機種共通の欄）。電圧クラスは 400V 級として登録した。",
+        "checkedAt": "2026-12-13"
+      }
+    }
+  },
+  {
+    "id": "INV_CIMR_G7A45P5",
+    "category": "inverter",
+    "maker": "安川電機",
+    "model": "CIMR-G7A45P5",
+    "series": "Varispeed G7",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-5.5kW-400V",
+    "note": "本体正面のラベルの表記：400V-5.5kW、MODEL CIMR-G7A45P5（本体の表記は Varispeed G7）。定格出力電流・定格容量・電源の相数はラベルに無いので登録していない。電源の相数の表記が無いので、電源電圧はラベルのまま「400V」とした。候補は適用モータ容量で選んでいる（D106）。公式の仕様書は見つからなかった（2026-12-13）。生産状況は公式の資料で確かめていないので、生産終了の印は付けていない。",
+    "specs": {
+      "ratedPowerKW": 5.5,
+      "voltage": "400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcNote": "依頼者が撮影した現物の写真（2026-12-13 受領。D95）。本体正面のラベルの MODEL の表記 CIMR-G7A45P5 のまま登録した。製造番号・札・撮影場所・貼り紙の書き込みは書き写していない。公式の仕様書・カタログは見つからなかった（2026-12-13 に安川電機の公式サイトを検索）。銘板の情報だけで登録した（D105）。"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図が見つからない（D105）"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "適用モータ容量と電圧はラベルの「400V-5.5kW」の表記だけで、メーカーの資料で確かめていない（D105）。"
+      }
+    }
+  },
+  {
+    "id": "INV_FRA044_0p4K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A044-0.4K",
+    "series": "FREQROL-A024",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRE840_0p4K_1",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-E7AT02"
+    },
+    "specs": {
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/technews/inv/bcn-c21002-225j/bcn-c21002-225.pdf",
+        "srcNote": "FREQROL-A024 シリーズから FREQROL-E800 シリーズへの置換え資料 BCN-C21002-225（2022年8月 初版）p.2「１．寸法」の置換え対応表（電源電圧 3相400V の欄、既設インバータ FR-A044-0.4K(P)*、置換えインバータ FR-E840-0.4K-1、取付け互換アタッチメント FR-E7AT02）。電源電圧は data/legacy/fr-a044-3ph400.tsv（同資料から起こした対応表）の phaseIn / voltageIn 列。適用モータ容量・定格出力電流・定格容量・外形寸法は同資料に記載が無いため未登録。依頼者が撮影した現物の写真（2026-12-13 受領。D95）にも同じ形名と 400V CLASS の表記がある。",
+        "checkedAt": "2026-12-13"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "FREQROL-A024/A044 シリーズの生産中止は 2008年12月末日受注受付分まで、修理・サービス対応は 2015年12月末日受付分まで（三菱電機「三菱インバータ セールスとサービス No.265」2007年12月発行 https://fa-dic.mitsubishielectric.co.jp/fa/document/sales/inv/265/sales265.pdf の「２．スケジュール」。2026-12-14 確認）。置換え資料の表は形名「FR-A044-0.4K(P)」で、P はパラメータユニット付きの機種（同資料の注記）。置換え資料に適用モータ容量の欄が無いので、適用モータ容量は登録していない（形名の 0.4K から読まない。D107）。"
+      }
+    }
   }
 ]

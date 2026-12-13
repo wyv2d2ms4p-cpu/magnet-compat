@@ -4,17 +4,18 @@
  * 移行元の1467件のうち1440件は buildInv/buildServo による組み合わせ生成物で
  * 実在確認が取れていない。data/_seed/ に provisional として凍結してあり、
  * 誤発注防止のため配布物にも入れない。インバータの実データはこの結果0件から
- * 始まり、出典URL付きで昇格したものから順に表示される（現在は三菱 FREQROL のみで、
- * 現行品 FR-E800 と生産終了品 FR-E700 の両方を含む。件数は tools/smoke.mjs と
- * tools/test-compat.mjs が持つ。docs/mitsubishi-fr-e800-verified.md と
- * docs/fr-e700-to-e800-replacement.md 参照）。
+ * 始まり、出典URL付きで昇格したものから順に表示される（三菱 FREQROL の現行品 FR-E800 と
+ * 生産終了品 FR-E700 に、2026-12-13 の写真の4件〔富士 FRENIC-MEGA G2 の2件・安川 Varispeed G7・
+ * 三菱 FR-A044〕を足した。件数は tools/smoke.mjs と tools/test-compat.mjs が持つ。
+ * docs/mitsubishi-fr-e800-verified.md・docs/fr-e700-to-e800-replacement.md・
+ * docs/design-photo-batch-2026-12-13.md 参照）。
  *
  * 昇格したレコードは公式で確認できた項目しか持たない。FR-E800 の40機種は
  * 専用カタログ L(名)06130-J p.81-83 から定格出力電流と定格容量(kVA)を取得済みで、
  * gate が引く主スペック specs.ratedCurrentA が揃ったため互換候補が算出できる。
  * 外形寸法は未取得なので dims 由来のバッジは「要検証」のまま出る。
  *
- * 定格は **ND定格**（Pr.570 多重定格選択の初期設定）で統一する。形名の容量表記と
+ * 三菱の定格は **ND定格**（Pr.570 多重定格選択の初期設定）で統一する（富士は HHD 定格を同じ扱いにする。D108）。形名の容量表記と
  * 4桁電流コード（FR-E820-3.7K-1 ≡ FR-E820-0175 ＝ 17.5A）がND基準なので、
  * 形名から引ける値と specs が一致する。LD定格は登録しない。ratedCurrentA という
  * 名前はどちらの定格かを語らず、多重定格を持たない接触器カテゴリとも共有している
@@ -30,6 +31,25 @@ import { registerCategory, numericStanding } from '../core/registry.mjs';
 import { withinWindow, preferTrue, ascending, logRatio } from '../core/compat.mjs';
 import { evidenceRank } from '../core/evidence.mjs';
 import { num, esc } from '../core/util.mjs';
+
+/**
+ * 比べる量を決める（D106）。定格出力電流が両方にあれば電流で、どちらかに無ければ
+ * 適用モータ容量が両方にあるときだけ容量で比べる。
+ *
+ * 容量で比べるのは、**どちらにも後継の指定（`successorId`）が無い組だけ**。
+ * 旧機種（FR-E700 など）は置換え資料の後継だけを出すと決めている（`tools/test-compat.mjs`
+ * 「旧機種の候補は登録した後継品ちょうど1件」）。旧機種も定格出力電流を持たず容量だけを持つので、
+ * この条件が無いと容量の近い現行品が旧機種の候補に混ざる。条件は両側に同じく掛けるので、
+ * A→B と B→A は同じ結果になる（対称）。
+ * 銘板だけで登録した安川 CIMR-G7A45P5（D105）は銘板に定格出力電流が無く、後継の指定も無い。
+ */
+function invComparedQuantity(a, m) {
+  const has = (d, k) => typeof d.specs?.[k] === 'number';
+  if (has(a, 'ratedCurrentA') && has(m, 'ratedCurrentA')) return 'ratedCurrentA';
+  if (a.successorId || m.successorId) return null;
+  if (has(a, 'ratedPowerKW') && has(m, 'ratedPowerKW')) return 'ratedPowerKW';
+  return null;
+}
 
 /** 電源相数。単相入力機と3相入力機は電圧クラスが同じでも置換できない。 */
 function supplyPhase(d) {
@@ -63,10 +83,48 @@ registerCategory({
     // モータへの出力が3相200Vなので FR-E820(3相200V入力) と同じ 200 クラスだが、
     // 電源が違うので置換できない。voltClass の数値比較に任せると通ってしまう。
     if (supplyPhase(a) !== supplyPhase(m)) return false;
-    return withinWindow(a.specs?.ratedCurrentA, m.specs?.ratedCurrentA, 0.3);
+    const key = invComparedQuantity(a, m);
+    if (!key) return false;
+    return withinWindow(a.specs[key], m.specs[key], 0.3);
   },
   enrich(a, m) {
-    return { currentDiff: Math.abs((a.specs?.ratedCurrentA ?? 0) - (m.specs?.ratedCurrentA ?? 0)) };
+    // 差は、比べた量が両方にあるときだけ持つ（D106）。無い側を 0 で補うと、容量で比べた組の
+    // 並びが「候補の電流が小さい順」になり、カードが言う「適用モータ容量で比べた」と食い違う。
+    const diff = (k) => (typeof a.specs?.[k] === 'number' && typeof m.specs?.[k] === 'number'
+      ? Math.abs(a.specs[k] - m.specs[k]) : null);
+    return {
+      currentDiff: diff('ratedCurrentA'),
+      powerDiff: invComparedQuantity(a, m) === 'ratedPowerKW' ? diff('ratedPowerKW') : null,
+    };
+  },
+  /**
+   * カードの中の注意（D106・D108）。
+   * - 適用モータ容量で比べた候補 … 定格出力電流で比べた候補と同じ顔で並ばないように、比べた量を言う。
+   * - 別メーカー … 富士電機の HHD 定格（過負荷 150% 1分）を三菱電機の ND 定格（150% 60s）と同じ扱いで
+   *   比べている（D108）。定格の名前・過負荷耐量・制御端子・パラメータはメーカーごとに違うので、
+   *   定格出力電流が近いことだけで置き換えられるとは言わない。
+   */
+  detailPanels(m, c) {
+    if (c.isSuccessor) return [];
+    const out = [];
+    if (invComparedQuantity(c, m) === 'ratedPowerKW') {
+      out.push({
+        tone: 'warn',
+        title: '適用モータ容量で比べた候補',
+        body: '定格出力電流がどちらかに登録されていないので、適用モータ容量（kW）で比べています。'
+          + '交換する前に、候補の定格出力電流がモータの定格電流に足りるか、電源の相数が同じかを、カタログ・銘板で確認してください。',
+      });
+    }
+    if (c.maker && m.maker && c.maker !== m.maker) {
+      out.push({
+        tone: 'warn',
+        title: '別メーカーのインバータ',
+        body: `${esc(m.maker)} と ${esc(c.maker)} では、定格の決め方（重負荷・通常負荷など）・過負荷耐量・制御端子の並び・パラメータの番号が違います。`
+          + '定格出力電流は各社の重負荷側の定格（三菱電機は ND、富士電機は HHD）で比べています。'
+          + '交換する前に、主回路と制御回路の配線、パラメータの設定し直し、取付寸法をメーカーの資料で確認してください。',
+      });
+    }
+    return out;
   },
   /**
    * 定格出力電流は接触器と同じく「小さい＝要注意」の一方向なので判定する。
@@ -87,6 +145,7 @@ registerCategory({
     return (
       preferTrue(a.isSuccessor, b.isSuccessor) ||
       ascending(a.currentDiff, b.currentDiff) ||
+      ascending(a.powerDiff, b.powerDiff) ||
       preferTrue(a.sameMaker, b.sameMaker) ||
       evidenceRank(a) - evidenceRank(b) ||
       ascending(a.diff, b.diff)
