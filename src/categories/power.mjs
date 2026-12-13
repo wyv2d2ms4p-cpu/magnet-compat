@@ -233,7 +233,7 @@ registerCategory({
     /*
      * DIN レールの種類。上の段の条件（D111 8-2）に入れたのに確認項目に無いと、DIN レールだけが違う組が
      * 下の段に出て、表はすべて「同じ」に見える（違いがあるのに表に出ない）。上の段の条件と表の行をそろえる
-     * （limitswitch の TIER_KEYS と checkDefs を同じ集合にしているのと同じ理由。PR のレビューで足した）。
+     * （limitswitch の TIER_KEYS と checkDefs を同じ集合にしているのと同じ理由）。
      * 冗長モジュールは上の段の条件を持たない（8-3）ので、DC 電源にだけ出す。
      */
     { key: 'dinRail', label: 'DIN レールの種類', short: 'DIN レール', applies: powerOnlyDC,

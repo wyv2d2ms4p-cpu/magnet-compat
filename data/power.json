@@ -84,7 +84,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://www.phoenixcontact.com/us/products/2907380/pdf",
-        "srcNote": "データシートの値。WebFetch で読み、2回の取得で同じ値が出たものだけを入れた：Input voltage range 10 V DC ... 30 V DC、Nominal input current 2x 10 A、Nominal output current 20 A、Voltage drop, input/output 0.5 V、入力 Push-in connection・出力 Screw connection、DIN rail NS 35, EN 60715（1回目は Mounting position の欄、3回目に同じ欄を読み直して同じ値。2回目は Mounting type「DIN rail mounting」だけを返した）、Installation distance top/bottom 50 mm / 50 mm、Derating 60 °C ... 70 °C (2.5 %/K)。入力の数は上の note のとおり読み取り。",
+        "srcNote": "データシートの値。WebFetch で読み、2回の取得で同じ値が出たものだけを入れた：Input voltage range 10 V DC ... 30 V DC、Nominal input current 2x 10 A、Nominal output current 20 A、Voltage drop, input/output 0.5 V、入力 Push-in connection・出力 Screw connection、DIN rail NS 35, EN 60715（1回目は Mounting position の欄、3回目に同じ欄を読み直して同じ値。2回目は Mounting type「DIN rail mounting」だけを返した）、Installation distance top/bottom 50 mm / 50 mm、Derating 60 °C ... 70 °C (2.5 %/K)。入力の数は上の note のとおり読み取り。定格出力電流は、公称出力電流の欄に 20 A と 10 A が並び、10 A が何を指すかは資料に無い。品名の「1X20」と同じ 20 A を登録した（候補の条件「同じか大きい」に効く値）。",
         "checkedAt": "2026-12-14"
       }
     }
@@ -132,7 +132,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://www.phoenixcontact.com/us/products/1159037/pdf",
-        "srcNote": "データシートの値。WebFetch で読み、2回の取得で同じ値が出たものだけを入れた：Number of phases 1、Input voltage range 100 V AC ... 240 V AC -15 % ... +10 %・100 V DC ... 240 V DC ±10 %、Nominal output voltage 24 V DC、Setting range 24 V DC ... 28 V DC、Nominal output current 5 A、Output power 120 W、2.5 %/K, > 60 °C、Push-in connection（入力・出力）、horizontal DIN rail NS 35, EN 60715、Installation distance top/bottom 50 mm / 50 mm、Connection in parallel yes、Connection in series yes。入力電圧の範囲の下限・上限は note のとおり許容差から求めた。",
+        "srcNote": "データシートの値。WebFetch で読み、2回の取得で同じ値が出たものだけを入れた：Number of phases 1、Input voltage range 100 V AC ... 240 V AC -15 % ... +10 %・100 V DC ... 240 V DC ±10 %、Nominal output voltage 24 V DC、Setting range 24 V DC ... 28 V DC、Nominal output current 5 A、Output power 120 W、2.5 %/K, > 60 °C、Push-in connection（入力・出力）、horizontal DIN rail NS 35, EN 60715、Installation distance top/bottom 50 mm / 50 mm、Connection in parallel yes、Connection in series yes。入力電圧の範囲の下限・上限（交流 85〜264V、直流 90〜264V）は資料に数値の欄が無い。資料の表記「100 V AC ... 240 V AC -15 % ... +10 %」「100 V DC ... 240 V DC ±10 %」の許容差から計算した値（100×0.85＝85、240×1.10＝264、100×0.90＝90）で、2866310 の範囲（85〜264V AC）を含むかの判定はこの計算値に依る（2026-12-14 にチャット側でも同じ表記を WebFetch で確かめた）。",
         "checkedAt": "2026-12-14"
       }
     }

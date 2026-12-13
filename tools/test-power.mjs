@@ -105,6 +105,7 @@ const variant = (base, id, patch, top = {}) => ({ ...base, ...top, id, model: id
 {
   const t = tiersOf.get(trio.id);
   const card = t.classMatch.find((c) => c.id === trio3.id);
+  // 入力の範囲を含むかは、1159037 の範囲（資料の許容差から計算した 85〜264V AC）に依る（data/power.json の srcNote）。
   check('2866310 を基準にすると 1159037（TRIO3）は下の段に出て、上の段には出ない（調整範囲・端子が違うので上の段の条件を満たさない）',
     !!card && !t.exact.some((c) => c.id === trio3.id) && cat.gate(trio3, trio, {}) === false && powerCandidate(trio3, trio) === true,
     `下 ${t.classMatch.map((c) => c.model).join('・') || 'なし'}・上 ${t.exact.map((c) => c.model).join('・') || 'なし'}`);
@@ -194,7 +195,7 @@ const variant = (base, id, patch, top = {}) => ({ ...base, ...top, id, model: id
       && !!pushCard && pushCard.checks.every((r) => (r.key === 'terminal' ? r.state === 'differs' : r.state === 'same')),
     pushCard ? pushCard.checks.map((r) => `${r.key}:${r.state}`).join('・') : `上 ${t.exact.map((c) => c.id)}・下 ${t.classMatch.map((c) => c.id)}`);
   const cc = computeCompatibles(trio, cat, {}).map((c) => c.id);
-  check('上の段は computeCompatibles の結果と同じ（実データで 2866310 の上の段は0件）', cc.length === 0 && tiersOf.get(trio.id).exact.length === 0, cc.join('・'));
+  check('実データで 2866310 の上の段は0件（computeCompatibles と tiers の上の段がどちらも0件）', cc.length === 0 && tiersOf.get(trio.id).exact.length === 0, cc.join('・'));
 }
 
 // ---- 仮のレコード（冗長モジュール） ----
@@ -221,7 +222,7 @@ const variant = (base, id, patch, top = {}) => ({ ...base, ...top, id, model: id
       && dropCard.guide.todos.some((s) => s.includes('負荷側に届く電圧')), dropCard ? dropCard.checks.map((r) => `${r.key}:${r.state}`).join('・') : '');
 }
 {
-  // DC 電源の確認項目は 8-2 の5つ。冗長モジュール側の行（電圧の下がり）を DC 電源の組に出さない
+  // DC 電源の確認項目は 8-2 の5つと、上の段の条件の DIN レールの6つ。冗長モジュール側の行（電圧の下がり）を DC 電源の組に出さない
   const keys = checkRows(cat, trio, trio3).map((r) => r.key).sort();
   check('DC 電源の組の確認項目は、調整範囲・端子の方式・外形・並列直列・出力を下げる温度（8-2）と、上の段の条件の DIN レールの6つ',
     JSON.stringify(keys) === JSON.stringify(['connection', 'deratingFromC', 'dinRail', 'outline', 'outputVoltageAdjustV', 'terminal']), keys.join('・'));
