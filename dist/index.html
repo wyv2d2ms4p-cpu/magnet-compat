@@ -2185,17 +2185,18 @@ registerCategory({
  * 移行元の1467件のうち1440件は buildInv/buildServo による組み合わせ生成物で
  * 実在確認が取れていない。data/_seed/ に provisional として凍結してあり、
  * 誤発注防止のため配布物にも入れない。インバータの実データはこの結果0件から
- * 始まり、出典URL付きで昇格したものから順に表示される（現在は三菱 FREQROL のみで、
- * 現行品 FR-E800 と生産終了品 FR-E700 の両方を含む。件数は tools/smoke.mjs と
- * tools/test-compat.mjs が持つ。docs/mitsubishi-fr-e800-verified.md と
- * docs/fr-e700-to-e800-replacement.md 参照）。
+ * 始まり、出典URL付きで昇格したものから順に表示される（三菱 FREQROL の現行品 FR-E800 と
+ * 生産終了品 FR-E700 に、2026-12-13 の写真の4件〔富士 FRENIC-MEGA G2 の2件・安川 Varispeed G7・
+ * 三菱 FR-A044〕を足した。件数は tools/smoke.mjs と tools/test-compat.mjs が持つ。
+ * docs/mitsubishi-fr-e800-verified.md・docs/fr-e700-to-e800-replacement.md・
+ * docs/design-photo-batch-2026-12-13.md 参照）。
  *
  * 昇格したレコードは公式で確認できた項目しか持たない。FR-E800 の40機種は
  * 専用カタログ L(名)06130-J p.81-83 から定格出力電流と定格容量(kVA)を取得済みで、
  * gate が引く主スペック specs.ratedCurrentA が揃ったため互換候補が算出できる。
  * 外形寸法は未取得なので dims 由来のバッジは「要検証」のまま出る。
  *
- * 定格は **ND定格**（Pr.570 多重定格選択の初期設定）で統一する。形名の容量表記と
+ * 三菱の定格は **ND定格**（Pr.570 多重定格選択の初期設定）で統一する（富士は HHD 定格を同じ扱いにする。D108）。形名の容量表記と
  * 4桁電流コード（FR-E820-3.7K-1 ≡ FR-E820-0175 ＝ 17.5A）がND基準なので、
  * 形名から引ける値と specs が一致する。LD定格は登録しない。ratedCurrentA という
  * 名前はどちらの定格かを語らず、多重定格を持たない接触器カテゴリとも共有している
