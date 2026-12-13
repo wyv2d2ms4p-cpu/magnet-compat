@@ -170,6 +170,27 @@ export const ADDED_SPEC_KEYS = {
     'actuator', 'operatingPositionMM', 'dcRating', 'acRating',
     'terminal', 'protection', 'contactForm',
   ],
+
+  /**
+   * リレー（補助継電器・ミニパワーリレー）。移行元に無いカテゴリなので全キーがここの宣言。
+   * 設計は `docs/design-photo-batch-2026-12-13.md` 7章（D110）。
+   *
+   * - `contacts` … 接点の数 `{ a, b, c }`（整数）。3つとも必ず持つ。b 接点が無い型式の `b: 0` は
+   *   「該当なし」ではなく「数が 0」という値なので、キーの不在で表さない（README「該当なし」は番兵の話）。
+   *   どれかが欠けた・整数でないレコードは `gate` が候補にせず、`tools/test-relay.mjs` が落とす。
+   *   シリーズ単位（SCH4XG）は接点構成を注文の記号で選ぶので、キーごと持たない。
+   * - `coilVoltage` … コイルの交流・直流の別と定格電圧の表記（`DC24V`）。表記どうしで比べる（D110 7-2 の2）。
+   * - `sockets` / `mountHolePatterns` … 取付の形。ソケット形は適用ソケットの形式の配列、取付穴形は
+   *   取付穴のパターン（縦×横の表記）の配列。1つの型式はどちらか一方だけを持つ（`tools/test-relay.mjs`）。
+   *   既存の `holes`（`{w, h}`）を使わないのは、SH-4/G が3通りの取付穴を持ち、1組の縦横で表せないため。
+   * - `contactRating` … 接点の定格の行の配列（資料の表記）。メーカーで試験の条件が違う
+   *   （富士電機は IEC の AC-15・DC-13〔L/R=70ms〕、オムロンは誘導負荷 L/R=7ms・cosφ=0.4）ので、
+   *   数値に分けず表記のまま持ち、表記どうしで比べる（D110 7-2 の確認項目）。
+   * - `coilPolarity` … コイルの極性の表記。資料で極性が読めた型式だけが持つ（読めない型式はキーごと不在）。
+   */
+  relay: [
+    'contacts', 'coilVoltage', 'sockets', 'mountHolePatterns', 'contactRating', 'coilPolarity',
+  ],
 };
 
 /**
