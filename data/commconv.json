@@ -1,0 +1,36 @@
+[
+  {
+    "id": "CMC_PHOENIX_2708274",
+    "category": "commconv",
+    "maker": "Phoenix Contact",
+    "model": "PSI-MOS-PROFIB/FO 850 E",
+    "modelStatus": "catalog-confirmed",
+    "note": "Order No. 2708274。製品ページの説明文：「光診断内蔵のFOコンバータ、アラームコンタクト、最大12 MbpsのPROFIBUS用、FOインターフェース（BFOC）1点を接続した端末デバイス、850 nm、PCF/グラスファイバケーブル用（マルチモード）」（英語のページ：FO converter with integrated optical diagnostics, alarm contact, for PROFIBUS up to 12 Mbps, terminal device with one FO interface (BFOC), 850 nm, for PCF/fiberglass cable (multimode)）。データシートを読んでいないので、伝送距離・電源電圧の範囲・消費電流・外形・電気側のコネクタは持たない。兄弟品（850 T・660 E・1300 E など）の値は流用しない（D112）。生産の状態・後継は持たない。",
+    "specs": {
+      "protocol": "PROFIBUS",
+      "maxDataRateMbps": 12,
+      "opticalWavelengthNM": 850,
+      "opticalConnector": "BFOC",
+      "opticalPortCount": 1,
+      "fiberTypes": ["PCF", "グラスファイバ（マルチモード）"]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.phoenixcontact.com/ja-jp/products/fo-converters-psi-mos-profib-fo-850-e-2708274",
+        "srcNote": "依頼者が撮影した現物の銘板の写真（2026-12-13 受領。D95）に型式が写っている（実在の根拠）。写真の付帯情報は書き写していない。型式の綴りと 2708274 は Phoenix Contact の製品ページ（日本語・英語）の見出しのまま。製品ページは WebFetch で読んだ（サイトはシェルからの取得を 403 で断る。D111・D112）。docs/design-photo-batch-2026-12-13.md 9章",
+        "checkedAt": "2026-12-14"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法は持たない。データシートを読んでいない（D112）。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.phoenixcontact.com/ja-jp/products/fo-converters-psi-mos-profib-fo-850-e-2708274",
+        "srcNote": "製品ページの説明文の値だけ。WebFetch で日本語のページ（上の URL）と英語のページ（https://www.phoenixcontact.com/en-us/products/media-converter-psi-mos-profibfo-850-e-2708274）をそれぞれ2回読み、4回とも同じ値が出たものだけを入れた（4回とも WebFetch の保存済みの写しで、取得日時は同じ）：PROFIBUS、最大 12 Mbps（up to 12 Mbps）、850 nm、BFOC、FO インターフェース1点（one FO interface）、PCF/グラスファイバ（マルチモード）。「マルチモード」が PCF にも掛かるかは説明文から読み取れないので、ファイバの種類は説明文の区切りのまま「PCF」と「グラスファイバ（マルチモード）」の2つにした（9章の「PCF とマルチモードのグラスファイバ用」と同じ読み）。アラームコンタクト・光診断は説明文にあるが、候補の条件（9章）に使わないので note にだけ置いた。ページの技術データの欄は WebFetch では値が出なかった。",
+        "checkedAt": "2026-12-14"
+      }
+    }
+  }
+]
