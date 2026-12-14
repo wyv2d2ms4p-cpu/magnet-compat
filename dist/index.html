@@ -1187,7 +1187,15 @@ const DOC_LINK_KINDS = [
  * 画面の側で知らない種類を「その他」として出すと、表示名の無いボタンが並ぶ。
  */
 function docLinksOf(d, { place } = {}) {
-  const links = Array.isArray(d?.docLinks) ? d.docLinks : [];
+  /*
+   * url が https: で始まらない要素は落とす（大文字・小文字は問わない。`new URL()` もスキームを小文字にして読むので、
+   * verify-data を通る綴りをここで落とさない）。`javascript:`・`data:` の url を href に入れると、押したときに
+   * アプリの画面でスクリプトが動く。verify-data は https 以外を落とすが、`node build.mjs` は verify を通さずに
+   * 配布物を作れるので、画面の側でも止める。頭に空白がある url もここで落ちる（verify-data も空白を落とす）。
+   * 許可ドメインまでは見ない（それは verify-data の仕事で、配布物に一覧を持たせない）。
+   */
+  const links = (Array.isArray(d?.docLinks) ? d.docLinks : [])
+    .filter((l) => typeof l?.url === 'string' && /^https:\/\//i.test(l.url));
   const kinds = DOC_LINK_KINDS.filter((k) => place !== 'confirm' || k.onConfirm);
   return kinds.flatMap((k) => links.filter((l) => l?.kind === k.id).map((l) => ({ ...l, kindLabel: k.label })));
 }

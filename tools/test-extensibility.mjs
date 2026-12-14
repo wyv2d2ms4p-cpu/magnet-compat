@@ -85,7 +85,27 @@ const DOC_CAND = [
     checkedAt: '2026-12-15' },
 ];
 
+/**
+ * 画面の防御を見るための壊れた資料（verify-data を通さずに build だけされた場合の備え。`src/core/doclinks.mjs`）。
+ * 1件目は https で、資料名・節・url に `<`・`"` を含む。画面が壊れずにボタン1つになり、文と href が
+ * データの綴りのまま読めること。残りは javascript:・data:・大文字の JavaScript:・頭に空白の javascript: で、
+ * ボタンにならないこと。トルクは他のダミーの窓（±30%）の外に置き、ほかの画面の候補に混ざらないようにする。
+ */
+const DOC_HOSTILE = [
+  { kind: 'wiring', title: '<b>太字</b> "資料" <img src=x onerror=alert(1)>',
+    url: 'https://www.mitsubishielectric.co.jp/a.pdf?q="><script>alert(1)</script>', page: 'p.1（PDF 1）',
+    section: '<i>節</i>', checkedAt: '2026-12-15' },
+  { kind: 'parameter', title: 'JS の資料', url: 'javascript:alert(1)', page: 'p.2（PDF 2）', checkedAt: '2026-12-15' },
+  { kind: 'parameter', title: 'data の資料', url: 'data:text/html,<script>alert(1)</script>', page: 'p.3（PDF 3）', checkedAt: '2026-12-15' },
+  { kind: 'parameter', title: '大文字の JS の資料', url: 'JavaScript:alert(1)', page: 'p.4（PDF 4）', checkedAt: '2026-12-15' },
+  { kind: 'parameter', title: '空白付きの JS の資料', url: ' javascript:alert(1)', page: 'p.5（PDF 5）', checkedAt: '2026-12-15' },
+];
+
 const DUMMY_DATA = [
+  { id: 'DUMMY-H', category: 'dummy', maker: 'テスト', model: 'DMY-X9', modelStatus: 'catalog-confirmed',
+    dims: { w: 10, h: 20, d: 30 }, mounting: 'DINレール', specs: { torqueNm: 9 },
+    evidence: { model: { state: 'verified' }, dims: { state: 'verified' }, specs: { state: 'verified' } },
+    docLinks: DOC_HOSTILE },
   { id: 'DUMMY-1', category: 'dummy', maker: 'テスト', model: 'DMY-100', modelStatus: 'catalog-confirmed',
     compatKey: 'D-100', dims: { w: 10, h: 20, d: 30 }, mounting: 'DINレール',
     specs: { torqueNm: 100 },
@@ -535,6 +555,30 @@ async function docLinkScreenChecks(page, requests) {
   const noneConfirm = await page.$$eval('.doc-links', (els) => els.length);
   check(`資料の無い型式（DMY-1000）の②と、資料の無い候補カード（${noneCards}枚）には資料ボタンの枠が出ない`,
     noneCards > 0 && noneResult === 0 && noneConfirm === 0, `② ${noneConfirm} / ③ ${noneResult}`);
+
+  // 壊れた資料：画面が壊れず、https の1件だけがボタンになり、文と href がデータの綴りのまま
+  await openResult(page, 'DMY-X9');
+  await page.click('[data-act="step"][data-v="2"]');
+  await page.waitForSelector('.model.big');
+  const hostile = await docButtons(page, '#app');
+  const injected = await page.evaluate(() => ({
+    // 見出しの <b> だけがあるはず。データの <b>・<i>・<img>・<script> が要素として入っていたら壊れている
+    tags: [...document.querySelectorAll('#app .doc-links *')].map((e) => e.tagName.toLowerCase())
+      .filter((t) => !['b', 'a', 'span'].includes(t)),
+    bold: document.querySelectorAll('#app .doc-links b').length,
+    scripts: document.querySelectorAll('#app script, #app img').length,
+    jsHrefs: [...document.querySelectorAll('#app a[href]')].map((a) => a.getAttribute('href'))
+      .filter((h) => !/^https:\/\//i.test(h)),
+  }));
+  const h0 = DOC_HOSTILE[0];
+  check('壊れた資料（< と " を含む https の1件と、javascript:・data:・JavaScript:・頭に空白の javascript: の4件）は、'
+    + 'https の1件だけがボタンになり、文と href がデータの綴りのまま出て、要素が差し込まれない',
+  hostile.length === 1 && hostile[0].href === h0.url && hostile[0].text.includes(h0.title) && hostile[0].text.includes(h0.section)
+    && injected.tags.length === 0 && injected.bold === 1 && injected.scripts === 0 && injected.jsHrefs.length === 0,
+  `${JSON.stringify(hostile)} / ${JSON.stringify(injected)}`);
+  const hostileVerdicts = DOC_HOSTILE.slice(1).map((l) => docLinkProblems([l], DOC_LINK_KINDS.map((k) => k.id)).length > 0);
+  check(`ボタンにならなかった ${hostileVerdicts.length} 件は verify-data の判定（docLinkProblems）でも落ちる（画面の防御は verify の代わりではない）`,
+    hostileVerdicts.every(Boolean), JSON.stringify(hostileVerdicts));
 
   check('資料ボタンを描いてもネットワークへの要求が発生しない（押すまで開かない）', requests.length === 0, requests[0]);
 }

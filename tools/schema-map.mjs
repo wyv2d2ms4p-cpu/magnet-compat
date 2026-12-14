@@ -435,19 +435,23 @@ export const DOC_LINK_OPTIONAL_KEYS = ['docNo', 'section', 'loginRequired'];
  *
  * **サブドメインは許す。** ホスト名が一覧のドメインそのものか、`.` を境にその下にあるもの
  * （`www.mitsubishielectric.co.jp` は `mitsubishielectric.co.jp` の下）を通す。
- * 各メーカーの資料は `www.` などのサブドメインから配られていて、ドメインの持ち主はメーカーなので、
- * サブドメインもメーカーの管理下にある。ホスト名の完全一致にすると、資料を足すたびにサブドメインを
- * 一覧に足すことになり、一覧が「確かめた公式のドメイン」ではなく「使ったホストの記録」になる。
- * 境界を `.` で見るのは、`evilmitsubishielectric.co.jp` のように末尾の綴りだけが同じ別のドメインを
- * 通さないため（`tools/verify-data.mjs` の見本で確かめている）。
+ * ドメインの持ち主はメーカーなので、サブドメインもメーカーの管理下にある。ホスト名の完全一致にすると、
+ * 資料を足すたびにサブドメインを一覧に足すことになり、一覧が「確かめた公式のドメイン」ではなく
+ * 「使ったホストの記録」になる。富士電機の `felib.fujielectric.co.jp` もこの規則で `fujielectric.co.jp` に
+ * 含まれるので一覧に置かない（`tools/verify-data.mjs` の正しい見本の1つがこのホストを通ることを見る）。
  *
- * `felib.fujielectric.co.jp` は上の規則で `fujielectric.co.jp` に含まれるが、依頼で名指しされた
- * 富士電機の資料の置き場なので、一覧から読めるように残す。
+ * ホスト名は `new URL()` が解釈したあとの `hostname` で比べる。そのため、
+ * - 大文字のホスト（`WWW.MITSUBISHIELECTRIC.CO.JP`）は小文字にされてから比べられ、通る（同じホストなので）。
+ * - 末尾に点のあるホスト（`www.mitsubishielectric.co.jp.`）は点が残るので、一覧のどれとも合わず落ちる。
+ * - 国際化ドメイン（`mitsubishiеlectric.co.jp` のように見た目の似た別の文字を含む綴り）は punycode
+ *   （`xn--` で始まる綴り）に直されてから比べられ、一覧のどれとも合わず落ちる。
+ * - `.` を境に見るので、`evilmitsubishielectric.co.jp`（末尾の綴りだけが同じ）や
+ *   `mitsubishielectric.co.jp.example.com`（頭に付けた）は落ちる。
+ * どれも `tools/verify-data.mjs` の見本で確かめている。
  */
 export const DOC_LINK_DOMAINS = [
   'mitsubishielectric.co.jp',
   'fujielectric.co.jp',
-  'felib.fujielectric.co.jp',
   'e-mechatronics.com',
   'yaskawa.co.jp',
 ];
@@ -472,7 +476,8 @@ export function isAllowedDocHost(hostname) {
  */
 export function docLinkProblems(docLinks, kinds) {
   const out = [];
-  // 空配列は「持たない」と見分けがつかない（option と同じ。README「該当なし」はキーの不在）
+  // 空配列は「資料を持たない」と見分けがつかないので落とす。資料が無い型式はキーごと置かない
+  // （README「データの約束」の「該当なし」はキーの不在で表す、と同じ扱い。specs.option を空配列で持たない検査も同じ理由）
   if (!Array.isArray(docLinks) || docLinks.length === 0) {
     return ['docLinks は1件以上の配列にする（持たないならキーごと置かない）'];
   }
@@ -506,6 +511,9 @@ export function docLinkProblems(docLinks, kinds) {
     }
 
     if (typeof l.url === 'string' && l.url.trim()) {
+      // URL の解析は前後の空白とタブ・改行を黙って取り除き、途中の空白は %20 に直す。検査が解析後の値を見て通しても、
+      // 画面の href は data の綴りのままなので、検査したものと開くものが食い違う。解析の前に止める
+      if (/[\s\u0000-\u001f\u007f]/.test(l.url)) out.push(`${at}: url に空白・制御文字（タブ・改行など）がある`);
       let u = null;
       try { u = new URL(l.url); } catch { out.push(`${at}: url "${l.url}" が URL として読めない`); }
       if (u) {
