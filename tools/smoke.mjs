@@ -1883,10 +1883,11 @@ check('②の出典行の検査が、本文を持つレコードと持たない�
   `${withBody?.model}: 本文${withBody?.body.notes}件・リンク${withBody?.body.links}件・${withBody?.body.len}字`
   + ` / ${withoutBody?.model}: 本文${withoutBody?.body.notes}件・リンク${withoutBody?.body.links}件・${withoutBody?.body.len}字`);
 
-/* ---- サーボ: 安川の生産中止シリーズ27件 ---- */
+/* ---- サーボ: 安川の生産中止シリーズ27件と、型式ごとのレコード2件（D117） ---- */
 await gotoCategory('servo');
 const servoCount = await page.$eval('[data-act="cat"][data-v="servo"] .cnt', (e) => Number(e.textContent));
-check('サーボが27件で表示される', servoCount === 27, `実際 ${servoCount}件`);
+// 生産中止一覧のシリーズの行27件と、銘板の値で登録した SGDB-10ADG・CACR-HR20BB の2件（D117）
+check('サーボが29件（生産中止シリーズ27件＋型式ごとの2件）で表示される', servoCount === 29, `実際 ${servoCount}件`);
 check('サーボで「データが未登録」と出ない', !(await page.textContent('#app')).includes('実在確認済みのデータが未登録'));
 
 await search('SGDM');
@@ -2838,6 +2839,37 @@ check('サーボの0件パネルが従来どおり（シリーズ単位の説明
   && servoZeroNote.includes('個別型式を確定させたうえでメーカー選定資料で確認してください')
   && servoLeak.length === 0,
   servoLeak.length ? `他カテゴリの語が混ざった: ${servoLeak.join(' / ')}` : servoZeroNote);
+
+/**
+ * 型式ごとのレコード（D117）の0件パネル。シリーズの行の文は上で見ているので、ここは
+ * 型式ごとのレコードに条件と組み合わせの注意が出ることを見る。
+ *
+ * 2件とも開く。SGDB-10ADG は定格出力を持ち窓で外れる0件、CACR-HR20BB は定格出力を
+ * 持たない0件で、0件になる理由が違う。どちらにも同じ文が出ることを確かめる。
+ * 確認画面の型式名（`.model.big`）が開いた型式と一致することも条件にする。検索が
+ * 曖昧一致や別の行に落ちると、別の画面の文を見て PASS するため。
+ * シリーズの行の文（「シリーズ単位のため」）が出ないことも見る。`modelScope` の分岐が
+ * 逆になる壊れ方は、文が出ること自体では落ちない。
+ */
+const servoModelNotes = [];
+for (const model of ['SGDB-10ADG', 'CACR-HR20BB']) {
+  await gotoCategory('servo');
+  await search(model);
+  await page.waitForSelector('.model.big');
+  const shown = (await page.textContent('.model.big')).trim();
+  await page.click('[data-act="step"][data-v="3"]');
+  await page.waitForTimeout(200);
+  servoModelNotes.push({ model, shown, cards: (await page.$$('.card')).length, note: await emptyNoteText() });
+}
+const servoModelBad = servoModelNotes.filter((x) => !(
+  x.shown.includes(x.model) && x.cards === 0
+  && x.note.includes('電圧クラスが同じ') && x.note.includes('定格出力が ±30%')
+  && x.note.includes('アンプ・モータ・エンコーダ・指令インタフェースの組み合わせ')
+  && !x.note.includes('シリーズ単位のため')
+  && !['出力極性', '配線本数', '電源相数', '判定条件を満たす型式'].some((p) => x.note.includes(p))));
+check('サーボの型式ごとのレコード（SGDB-10ADG・CACR-HR20BB）の0件パネルに、候補にする条件（電圧クラスが同じ・定格出力が ±30%）と組み合わせの注意が出る（D117）',
+  servoModelNotes.length === 2 && servoModelBad.length === 0,
+  servoModelBad.map((x) => `${x.model}（表示 ${x.shown}・カード ${x.cards}件）: ${x.note || '(文なし)'}`).join(' / '));
 
 /* ---- 容量の取り違え防止（normLoose で同じ綴りになる型式） ---- */
 
