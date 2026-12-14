@@ -117,10 +117,10 @@ check('JSエラーなしで起動する', consoleErrors.length === 0, consoleErr
 check('外部ネットワークアクセスが発生しない', external.length === 0, external[0]);
 
 // カテゴリチップが13個出る（リミットスイッチ・マイクロスイッチで11番目。docs/design-limit-switch.md。
-// 電源で12、リレーで13。docs/design-photo-batch-2026-12-13.md 6章の D109。通信変換器はその PR で足す）
+// 電源で12、リレーで13、通信変換器で14。docs/design-photo-batch-2026-12-13.md 6章の D109）
 const chips = await page.$$eval('.chiprow [data-act="cat"]', (els) => els.map((e) => e.textContent.trim()));
-check('カテゴリチップが13個並ぶ', chips.length === 13, `実際: ${chips.length} / ${chips.join(',')}`);
-check('カテゴリチップに件数バッジが付く', (await page.$$('.chiprow.cats .cnt')).length === 13);
+check('カテゴリチップが14個並ぶ', chips.length === 14, `実際: ${chips.length} / ${chips.join(',')}`);
+check('カテゴリチップに件数バッジが付く', (await page.$$('.chiprow.cats .cnt')).length === 14);
 
 // 折り返して全件が見えること（横スクロールだと画面外のカテゴリに気づけない）
 const chipRow = await page.$eval('.chiprow.cats', (e) => ({
@@ -3067,6 +3067,51 @@ check('リミットスイッチの②の出典の欄は「寸法 未確認」の
     shots.length === 3 && confirmBad.length === 0,
     confirmBad.map(({ model, dims, res }) => `${model}: ② ${dims.confirm?.headBadges.join(',')} ③ ${dims.result?.headBadges.join(',')}`
       + ` ／ 警告 ${dims.confirm?.warns.join(' / ')} ／ 電源電圧 ${res.specOf('電源電圧')} ／ 図の場所 ${dims.confirm?.dimNone}`).join(' | '));
+}
+
+/* ---- 通信変換器: 製品ページの説明文だけで登録した PSI-MOS-PROFIB/FO 850 E（docs/design-photo-batch-2026-12-13.md 9章の D112） ---- */
+
+/**
+ * 通信変換器は `alternates`・`checkDefs` を持たず、外形寸法も持たない最初のカテゴリ（9章が決めていないことを作らない）。
+ * 宣言の少ないカテゴリで描画が止まらないことを、②③を実際に開いて見る。
+ *   - 検索して②③に着き、そのあいだに JS の例外が1件も起きない
+ *   - ②の仕様欄に、説明文の値（プロトコル・最大伝送速度・光の波長）が出る（値の読み方の取り違えで「―」になる壊れ方を落とす）
+ *   - ③は候補0件で、0件パネルが候補にする5条件を言う（パネルが無ければ NG。カードが1枚でも出ればパネルは出ない）
+ * 型式に着かなければ NG（名前違いで、見る相手が0のまま PASS しないため）。
+ */
+{
+  const MODEL = 'PSI-MOS-PROFIB/FO 850 E';
+  const errorsBefore = consoleErrors.length;
+  let shot = { reached: false };
+  let walkError = '';
+  let specs = {};
+  let note = '';
+  try {
+    shot = await dimsScreens('commconv', MODEL);
+    if (shot.reached) {
+      // ②の仕様欄は dimsScreens が③へ進んだあとなので、もう一度②を開いて読む
+      await page.click('[data-act="step"][data-v="1"]').catch(() => {});
+      await gotoCategory('commconv');
+      await search(MODEL);
+      await page.waitForSelector('.model.big', { timeout: 3000 });
+      specs = Object.fromEntries(await confirmSpecRows());
+      await page.click('[data-act="step"][data-v="3"]');
+      await page.waitForTimeout(150);
+      note = await emptyNoteText();
+    }
+  } catch (e) {
+    walkError = e.message.split('\n')[0];
+  }
+  const newErrors = [...consoleErrors.slice(errorsBefore), ...(walkError ? [walkError] : [])];
+  check(`通信変換器の ${MODEL} を検索して②③に到達し、そのあいだに JS の例外が起きない`,
+    shot.reached === true && newErrors.length === 0, `到達 ${shot.reached} / 例外: ${newErrors[0] ?? 'なし'}`);
+  check(`通信変換器の ${MODEL} の②の仕様欄に、プロトコル PROFIBUS・最大伝送速度 12 Mbps・光の波長 850 nm が出る`,
+    specs['プロトコル'] === 'PROFIBUS' && specs['最大伝送速度'] === '12 Mbps' && specs['光の波長'] === '850 nm', JSON.stringify(specs));
+  const words = ['プロトコル', '光の波長', '光コネクタ', 'ファイバの種類', '光のポート数'];
+  const missing = words.filter((w) => !note.includes(w));
+  check(`通信変換器の ${MODEL} の③は候補0件で、0件パネルが候補にする5条件（${words.join('・')}）を言う`,
+    shot.reached === true && (shot.result?.cards.length ?? -1) === 0 && note.length > 0 && missing.length === 0,
+    `カード ${shot.result?.cards.length ?? '―'}枚 / パネル「${note || 'なし'}」`);
 }
 
 /* ---- 既知の不具合5件の修正確認 ---- */

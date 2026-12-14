@@ -218,6 +218,22 @@ export const ADDED_SPEC_KEYS = {
     'terminal', 'dinRail', 'installClearanceMM', 'railMountedDepthMM',
     'parallelConnection', 'seriesConnection', 'deratingFromC',
   ],
+
+  /**
+   * 通信変換器（`commconv`。`docs/design-photo-batch-2026-12-13.md` 9章の D112）。移行元に無いカテゴリなので全キーがここの宣言。
+   * 製品ページの説明文にある分だけを持つ（伝送距離・電源電圧の範囲・消費電流・電気側のコネクタはデータシートを
+   * 読んでいないので宣言もしない。宣言しておくと、出典の無い値を入れても検査で止まらない）。
+   *
+   * - `protocol` … プロトコル（資料の表記。`PROFIBUS`）。
+   * - `maxDataRateMbps` … 最大伝送速度。候補は基準機と同じか大きい（D112）。
+   * - `opticalWavelengthNM` … 光の波長。
+   * - `opticalConnector` … 光コネクタ（資料の表記。`BFOC`）。
+   * - `opticalPortCount` … 光のポート数。終端用（E、1点）と中継用（T、2点）をこの値で分ける（9章）。
+   * - `fiberTypes` … 対応するファイバの種類の**配列**。集合として比べる（並べ方の違いを違いにしない）。
+   */
+  commconv: [
+    'protocol', 'maxDataRateMbps', 'opticalWavelengthNM', 'opticalConnector', 'opticalPortCount', 'fiberTypes',
+  ],
 };
 
 /**
