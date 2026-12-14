@@ -190,6 +190,12 @@ header .sub{color:var(--sub);font-size:12px;}
 .todo ol{margin:4px 0 0;padding-left:1.6em;line-height:1.5;} .todo li + li{margin-top:3px;}
 .ck-detail{margin-top:8px;} .ck-detail > summary{cursor:pointer;color:var(--sub);font-size:12px;padding:4px 0;}
 .qty{font-size:13px;color:var(--amber);}
+/* メーカー資料のボタン（D119）。指で押せる高さを取り、長い資料名は折り返す（375px 幅で横にはみ出さない） */
+.doc-links{margin-top:8px;display:flex;flex-direction:column;gap:6px;}
+.doc-links > b{font-size:11px;color:var(--sub);font-weight:600;}
+.doc-link{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;min-height:44px;padding:8px 10px;border-radius:6px;
+  border:1px solid var(--line);background:var(--btn);color:var(--ink);text-decoration:none;font-size:13px;overflow-wrap:anywhere;}
+.dl-kind{color:var(--amber);font-weight:600;white-space:nowrap;} .dl-no{color:var(--sub);font-size:11px;}
 .field-q b{font-size:13px;} .field-q ol{margin:6px 0 0;padding-left:0;list-style:none;font-size:12px;}
 .field-q li + li{margin-top:4px;} .fq-n{color:var(--blue);font-weight:600;margin-right:4px;}
 .tier-none{font-size:13px;color:var(--sub);}

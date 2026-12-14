@@ -143,6 +143,18 @@ if (badStatus.length) {
   throw new Error(`modelStatus が catalog-confirmed でないレコードが ${badStatus.length} 件あります（アプリに表示されません）: ${shown}`);
 }
 
+/**
+ * データを <script> の中へ埋める JSON にする。`<` を `\u003c` に直す。
+ *
+ * バンドルは src/index.html の <script> の中にそのまま入る。データの文字列に `</script>` があると
+ * HTML の解析がそこで <script> を閉じ、残りが画面に文字として出てアプリが起動しない
+ * （資料の url の綴り〔docLinks〕を検査する仮データで起きた。`tools/test-extensibility.mjs`）。
+ * `\u003c` は JSON でも JavaScript でも `<` と同じ文字列になるので、読み込んだ値は変わらない。
+ */
+function embedJson(value) {
+  return JSON.stringify(value).replace(/</g, '\\u003c');
+}
+
 // ---- モジュール ----------------------------------------------------------
 
 const parts = sortByDependency(listModules()).map((rel) => {
@@ -155,8 +167,8 @@ const bundle = [
   '"use strict";',
   ...parts.map(({ file, code }) => `\n/* ===== ${file} ===== */\n${code}`),
   `\n/* ===== データ（ビルド時にインライン展開） ===== */`,
-  `const EMBEDDED_DEVICES = ${JSON.stringify(devices)};`,
-  `const EMBEDDED_REFERENCE = ${JSON.stringify(reference)};`,
+  `const EMBEDDED_DEVICES = ${embedJson(devices)};`,
+  `const EMBEDDED_REFERENCE = ${embedJson(reference)};`,
   `loadDevices(EMBEDDED_DEVICES, EMBEDDED_REFERENCE);`,
   `start();`,
 ].join('\n');

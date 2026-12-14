@@ -22,8 +22,9 @@ import {
   MODEL_STATUS, MODEL_SCOPES, EXPECTED_COUNTS, generatedId, ADDED_SPEC_KEYS,
   DISCONTINUED_SERIES, discontinuedSeriesIds, RECORD_KEYS, ADDED_RECORD_RULES,
   REPLACEMENT_NOTE_KEYS, MITSUBISHI_LEGACY_MODELS, MITSUBISHI_LEGACY_SOURCES, MITSUBISHI_LEGACY_SUCCESSORS,
-  MIGRATED_VALUE_FIXES, withMigratedFixes,
+  MIGRATED_VALUE_FIXES, withMigratedFixes, DOC_LINK_DOMAINS, docLinkProblems,
 } from './schema-map.mjs';
+import { DOC_LINK_KINDS } from '../src/core/doclinks.mjs';
 
 const DATA = join(REPO_ROOT, 'data');
 const failures = [];
@@ -1321,6 +1322,102 @@ check(`社内の品目コード・ロット番号の書式が data/・docs/・sr
     for (const h of findInternalCodes(readFileSync(join(REPO_ROOT, rel), 'utf8'))) {
       fail(`${rel}:${h.line}: ${h.label}の書式 "${h.value}" … 社内情報は公開リポジトリに書かない。`
         + '事実として要るなら「予備品リスト上、別の品目として管理されている」のように値を書かずに記す');
+    }
+  }
+});
+
+// ---- メーカー資料へのリンク（D119） --------------------------------------
+
+/**
+ * `docLinks` の各要素が kind・title・url（https・許可ドメイン）・page・checkedAt をそろえていること
+ * （`docs/design-doc-links.md` の「検査」）。判定は `tools/schema-map.mjs` の `docLinkProblems`。
+ *
+ * **実データに docLinks が1件も無い間も空振りさせない。** 先に仮のレコード（見本）を判定し、
+ * 正しい見本で問題が出ない・壊した見本でそれぞれ狙った問題の文が出ることを確かめてから実データを見る。
+ * 見本は `docLinkProblems` の問題の文（分岐）21個のそれぞれに1つ以上を当ててある（対応は `DOC_SAMPLES_NG` の3つ目の値）。
+ * 分岐を1つずつ消して、実データが0件のままここが落ちることを確かめた（2026-12-15）。18個は狙った見本の文が
+ * 出なくなって落ち、3個（配列でない・要素がオブジェクトでない・PDF の通しページ）は消すと判定の続きが例外を出して落ちる
+ * （例外も `check` は NG に数える）。分岐を消すのではなく条件を書き換えた場合までは確かめていない。
+ * 正しい見本は、サブドメイン（`www.`・`felib.`）・大文字のホスト・`#page=N`・要ログイン・3つの種類が通ることを見る。
+ * 見本の URL は判定にだけ使う文字列で、開かない。
+ *
+ * 綴り違いのキー（`docLink`・`doclinks` など）も落とす。移行由来のレコードには
+ * 「追加レコードの規約」の未知キーの検査が掛からないので、綴りを違えると資料が黙って出ない。
+ */
+const DOC_LINK_KIND_IDS = DOC_LINK_KINDS.map((k) => k.id);
+const DOC_SAMPLE_OK = {
+  kind: 'wiring', title: '見本 取扱説明書（接続編）', docNo: 'SAMPLE-1',
+  url: 'https://www.mitsubishielectric.co.jp/sample.pdf#page=27', page: 'p.25（PDF 27/120）',
+  section: '制御回路端子', checkedAt: '2026-12-15',
+};
+/** [見本の名前, docLinks の値, 問題の文に含まれるべき語] */
+const DOC_SAMPLES_NG = [
+  // 配列とその要素
+  ['空配列', [], '1件以上'],
+  ['配列でない', DOC_SAMPLE_OK, '1件以上'],
+  ['要素がオブジェクトでない', ['https://www.mitsubishielectric.co.jp/sample.pdf'], 'オブジェクトでない'],
+  ['宣言に無いキー', [{ ...DOC_SAMPLE_OK, pages: 'p.25' }], '宣言に無いキー'],
+  ['title 抜け', [{ ...DOC_SAMPLE_OK, title: ' ' }], 'title が無い'],
+  ['page 抜け', [(({ page, ...rest }) => rest)(DOC_SAMPLE_OK)], 'page が無い'],
+  ['docNo が空', [{ ...DOC_SAMPLE_OK, docNo: '' }], 'docNo は空でない'],
+  ['loginRequired が false', [{ ...DOC_SAMPLE_OK, loginRequired: false }], 'loginRequired'],
+  ['kind が宣言に無い', [{ ...DOC_SAMPLE_OK, kind: 'manual' }], 'kind "manual"'],
+  ['checkedAt の書式', [{ ...DOC_SAMPLE_OK, checkedAt: '2026/12/15' }], 'checkedAt'],
+  ['同じ資料が2度', [DOC_SAMPLE_OK, { ...DOC_SAMPLE_OK }], '2度'],
+  // ページ
+  ['page に PDF の通しページが無い', [{ ...DOC_SAMPLE_OK, page: 'p.25', url: 'https://www.mitsubishielectric.co.jp/sample.pdf' }], 'PDF の通しページ'],
+  ['page に印刷のページ番号が無い', [{ ...DOC_SAMPLE_OK, page: 'PDF 27/120' }], '印刷のページ番号'],
+  // url の綴り
+  ['url の途中に空白', [{ ...DOC_SAMPLE_OK, url: 'https://www.mitsubishielectric.co.jp/sam ple.pdf' }], '空白・制御文字'],
+  ['url の頭に空白', [{ ...DOC_SAMPLE_OK, url: ' https://www.mitsubishielectric.co.jp/sample.pdf' }], '空白・制御文字'],
+  ['url に改行', [{ ...DOC_SAMPLE_OK, url: 'https://www.mitsubishi\nelectric.co.jp/sample.pdf' }], '空白・制御文字'],
+  ['url にタブ', [{ ...DOC_SAMPLE_OK, url: 'https://www.mitsubishielectric.co.jp/\tsample.pdf' }], '空白・制御文字'],
+  ['URL として解析できない', [{ ...DOC_SAMPLE_OK, url: 'www.mitsubishielectric.co.jp/sample.pdf' }], 'URL として読めない'],
+  // スキーム・ユーザ情報・ポート
+  ['http', [{ ...DOC_SAMPLE_OK, url: 'http://www.mitsubishielectric.co.jp/sample.pdf' }], 'https でない'],
+  ['javascript:', [{ ...DOC_SAMPLE_OK, url: 'javascript:alert(1)' }], 'https でない'],
+  ['data:', [{ ...DOC_SAMPLE_OK, url: 'data:text/html,<b>x</b>' }], 'https でない'],
+  ['@ の前に許可ドメイン', [{ ...DOC_SAMPLE_OK, url: 'https://mitsubishielectric.co.jp@example.com/sample.pdf' }], 'ユーザ情報'],
+  ['ポート付き', [{ ...DOC_SAMPLE_OK, url: 'https://www.mitsubishielectric.co.jp:8080/sample.pdf#page=27' }], 'ポート番号'],
+  // ホスト
+  ['許可ドメインの外', [{ ...DOC_SAMPLE_OK, url: 'https://www.example.com/sample.pdf' }], '許可ドメイン'],
+  ['末尾の綴りだけが同じ別ドメイン', [{ ...DOC_SAMPLE_OK, url: 'https://evilmitsubishielectric.co.jp/sample.pdf' }], '許可ドメイン'],
+  ['許可ドメインを頭に付けた別ドメイン', [{ ...DOC_SAMPLE_OK, url: 'https://mitsubishielectric.co.jp.example.com/sample.pdf' }], '許可ドメイン'],
+  ['末尾に点のあるホスト', [{ ...DOC_SAMPLE_OK, url: 'https://www.mitsubishielectric.co.jp./sample.pdf' }], '許可ドメイン'],
+  // е はキリル文字。解析で punycode（xn--）に直され、許可ドメインと合わない
+  ['見た目の似た文字を含む国際化ドメイン', [{ ...DOC_SAMPLE_OK, url: 'https://www.mitsubishi\u0435lectric.co.jp/sample.pdf' }], 'xn--'],
+  // # 以降
+  ['#page=N 以外の hash', [{ ...DOC_SAMPLE_OK, url: 'https://www.mitsubishielectric.co.jp/sample.pdf#section3' }], '#page=N の形だけ'],
+  ['#page と page の食い違い', [{ ...DOC_SAMPLE_OK, url: 'https://www.mitsubishielectric.co.jp/sample.pdf#page=28' }], '#page=28'],
+];
+const DOC_SAMPLE_OK_COUNT = 5;
+const docLinkHolders = dataRecords.filter((r) => 'docLinks' in r);
+check(`メーカー資料のリンク（docLinks）は kind・title・url（https・許可ドメイン ${DOC_LINK_DOMAINS.length} 個）・page・checkedAt をそろえる`
+  + `（保有 ${docLinkHolders.length} 件。判定は正しい見本 ${DOC_SAMPLE_OK_COUNT} 件・壊した見本 ${DOC_SAMPLES_NG.length} 件で確かめる）`, (fail) => {
+  const okSamples = [
+    [DOC_SAMPLE_OK],
+    [{ ...DOC_SAMPLE_OK, kind: 'parameter', url: 'https://www.e-mechatronics.com/sample.pdf', loginRequired: true }],
+    [{ ...DOC_SAMPLE_OK, kind: 'replacement', url: 'https://felib.fujielectric.co.jp/sample.pdf', page: '4-12（PDF 88）' }],
+    [{ ...DOC_SAMPLE_OK, url: 'https://yaskawa.co.jp/sample.pdf', page: 'p.3（PDF 5）' }],
+    // 大文字のホストは解析で小文字にされ、同じホストとして通る（schema-map.mjs の DOC_LINK_DOMAINS の JSDoc）
+    [{ ...DOC_SAMPLE_OK, url: 'https://WWW.MITSUBISHIELECTRIC.CO.JP/sample.pdf#page=27' }],
+  ];
+  for (const s of okSamples) {
+    const p = docLinkProblems(s, DOC_LINK_KIND_IDS);
+    if (p.length) fail(`正しい見本 ${s[0].url} で問題が出る … 判定が壊れている: ${p[0]}`);
+  }
+  // 名前の「判定は見本 N 件」が正しい見本の数も含むので、数をここで合わせる（見本を足して名前の数がずれないように）
+  if (okSamples.length !== DOC_SAMPLE_OK_COUNT) fail(`正しい見本の数 ${okSamples.length} が名前の数 ${DOC_SAMPLE_OK_COUNT} と違う`);
+  for (const [name, links, want] of DOC_SAMPLES_NG) {
+    const p = docLinkProblems(links, DOC_LINK_KIND_IDS);
+    if (!p.some((m) => m.includes(want))) fail(`見本「${name}」を「${want}」で落とせない … 判定が壊れている（出た問題: ${p.join(' / ') || 'なし'}）`);
+  }
+  for (const r of docLinkHolders) {
+    for (const p of docLinkProblems(r.docLinks, DOC_LINK_KIND_IDS)) fail(`data/${r.category}.json ${r.id}: ${p}`);
+  }
+  for (const r of allRecords) {
+    for (const k of Object.keys(r)) {
+      if (k !== 'docLinks' && /^doc_?links?$/i.test(k)) fail(`${r.id}: キー "${k}" は綴り違い（docLinks）… 資料が画面に出ない`);
     }
   }
 });

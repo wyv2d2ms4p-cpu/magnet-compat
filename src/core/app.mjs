@@ -6,6 +6,8 @@ import { computeCompatibles } from './compat.mjs';
 import { TIERS, tiersOf, fieldQuestionsOf } from './tiers.mjs';
 import { candidateCard, specGrid, dimDiagram, statusBadges, noteBox, warningBox, scopeNote, discontinuedNote, replacementLine, zoneHead, belowCount, loadCheckNote, fieldQuestionsPanel } from './ui.mjs';
 import { evidenceRow, holdsNoDims } from './evidence.mjs';
+// 検索まわりの変更と同じ行を触らないよう、資料ボタンは別の import 行にしてある
+import { docLinksBlock } from './ui.mjs';
 
 const S = {
   step: 1,
@@ -379,6 +381,7 @@ function viewConfirm() {
         // 持たない値で、取付穴は仕様欄に出して資料で比べているので、その置き場所を案内する
         : holdsNoDims(m) ? '<div class="dim-none">外形寸法は登録していません（取付穴は仕様欄で比べます）。</div>'
         : '<div class="dim-none">外形寸法は未確認のため図を表示しません。</div>'}
+      ${docLinksBlock(m, 'confirm')}
     </div>
     <div class="panel">
       ${options.length ? `<label class="lbl">取付方式（既設に合わせて選択）</label>

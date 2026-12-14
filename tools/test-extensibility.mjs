@@ -36,12 +36,15 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { chromium } from 'playwright';
 import { findChromium } from './find-chromium.mjs';
+import { docLinkProblems } from './schema-map.mjs';
+import { DOC_LINK_KINDS } from '../src/core/doclinks.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA_FILE = join(ROOT, 'data', 'dummy.json');
 const MOD_FILE = join(ROOT, 'src', 'categories', 'dummy.mjs');
 const CORE_FILES = ['src/core/util.mjs', 'src/core/store.mjs', 'src/core/registry.mjs',
   'src/core/compat.mjs', 'src/core/tiers.mjs', 'src/core/evidence.mjs', 'src/core/ui.mjs', 'src/core/app.mjs',
+  'src/core/doclinks.mjs',
   'src/index.html', 'build.mjs'];
 
 const failures = [];
@@ -54,15 +57,65 @@ function check(name, cond, detail) {
 
 const before = new Map(CORE_FILES.map((f) => [f, readFileSync(join(ROOT, f), 'utf8')]));
 
+/**
+ * メーカー資料のボタン（D119）を見るための仮の資料。実データに docLinks が1件も無い間も、
+ * ②③の描画を空振りさせないためにここで持つ（実データは変えない）。DMY-100 が基準機、DMY-110 がその候補。
+ * URL は判定と描画にだけ使う文字列で、開かない（このテストは押さない）。
+ *
+ * - 基準機は配線・パラメータ（要ログイン）・置換えの3件。②に出るのは配線とパラメータの2件だけ
+ *   （置換え資料は後継・候補のカードに出す。`src/core/doclinks.mjs` の `onConfirm`）。
+ * - 候補は配線と置換えの2件。③のカードには置換えも出る。
+ * - 並びはわざと種類の宣言順（配線 → パラメータ → 置換え）と違えて置き、画面が宣言順に並べ直すことを見る。
+ */
+const DOC_BASE = [
+  { kind: 'replacement', title: 'ダミー 置換え資料', docNo: 'DMY-R1',
+    url: 'https://www.mitsubishielectric.co.jp/dummy-replace.pdf', page: 'p.3（PDF 5/20）', checkedAt: '2026-12-15' },
+  { kind: 'parameter', title: 'ダミー 取扱説明書（機能編）',
+    url: 'https://www.e-mechatronics.com/dummy-param.pdf#page=88', page: '4-12（PDF 88/300）', section: 'パラメータ一覧',
+    loginRequired: true, checkedAt: '2026-12-15' },
+  { kind: 'wiring', title: 'ダミー 取扱説明書（接続編）', docNo: 'DMY-W1',
+    url: 'https://www.mitsubishielectric.co.jp/dummy-wiring.pdf#page=27', page: 'p.25（PDF 27/120）', section: '制御回路端子',
+    checkedAt: '2026-12-15' },
+];
+const DOC_CAND = [
+  { kind: 'replacement', title: 'ダミー 候補の置換え資料',
+    url: 'https://felib.fujielectric.co.jp/dummy-cand-replace.pdf', page: 'p.7（PDF 9/40）', checkedAt: '2026-12-15' },
+  { kind: 'wiring', title: 'ダミー 候補の取扱説明書',
+    url: 'https://www.fujielectric.co.jp/dummy-cand-wiring.pdf#page=31', page: 'p.29（PDF 31/200）', section: '主回路端子',
+    checkedAt: '2026-12-15' },
+];
+
+/**
+ * 画面の防御を見るための壊れた資料（verify-data を通さずに build だけされた場合の備え。`src/core/doclinks.mjs`）。
+ * 1件目は https で、資料名・節・url に `<`・`"` を含む。画面が壊れずにボタン1つになり、文と href が
+ * データの綴りのまま読めること。残りは javascript:・data:・大文字の JavaScript:・頭に空白の javascript: で、
+ * ボタンにならないこと。トルクは他のダミーの窓（±30%）の外に置き、ほかの画面の候補に混ざらないようにする。
+ */
+const DOC_HOSTILE = [
+  { kind: 'wiring', title: '<b>太字</b> "資料" <img src=x onerror=alert(1)>',
+    url: 'https://www.mitsubishielectric.co.jp/a.pdf?q="><script>alert(1)</script>', page: 'p.1（PDF 1）',
+    section: '<i>節</i>', checkedAt: '2026-12-15' },
+  { kind: 'parameter', title: 'JS の資料', url: 'javascript:alert(1)', page: 'p.2（PDF 2）', checkedAt: '2026-12-15' },
+  { kind: 'parameter', title: 'data の資料', url: 'data:text/html,<script>alert(1)</script>', page: 'p.3（PDF 3）', checkedAt: '2026-12-15' },
+  { kind: 'parameter', title: '大文字の JS の資料', url: 'JavaScript:alert(1)', page: 'p.4（PDF 4）', checkedAt: '2026-12-15' },
+  { kind: 'parameter', title: '空白付きの JS の資料', url: ' javascript:alert(1)', page: 'p.5（PDF 5）', checkedAt: '2026-12-15' },
+];
+
 const DUMMY_DATA = [
+  { id: 'DUMMY-H', category: 'dummy', maker: 'テスト', model: 'DMY-X9', modelStatus: 'catalog-confirmed',
+    dims: { w: 10, h: 20, d: 30 }, mounting: 'DINレール', specs: { torqueNm: 9 },
+    evidence: { model: { state: 'verified' }, dims: { state: 'verified' }, specs: { state: 'verified' } },
+    docLinks: DOC_HOSTILE },
   { id: 'DUMMY-1', category: 'dummy', maker: 'テスト', model: 'DMY-100', modelStatus: 'catalog-confirmed',
     compatKey: 'D-100', dims: { w: 10, h: 20, d: 30 }, mounting: 'DINレール',
     specs: { torqueNm: 100 },
-    evidence: { model: { state: 'verified' }, dims: { state: 'verified' }, specs: { state: 'verified' } } },
+    evidence: { model: { state: 'verified' }, dims: { state: 'verified' }, specs: { state: 'verified' } },
+    docLinks: DOC_BASE },
   { id: 'DUMMY-2', category: 'dummy', maker: 'テスト', model: 'DMY-110', modelStatus: 'catalog-confirmed',
     compatKey: 'D-100', dims: { w: 10, h: 20, d: 30 }, mounting: 'DINレール',
     specs: { torqueNm: 110 },
-    evidence: { model: { state: 'verified' }, dims: { state: 'verified' }, specs: { state: 'verified' } } },
+    evidence: { model: { state: 'verified' }, dims: { state: 'verified' }, specs: { state: 'verified' } },
+    docLinks: DOC_CAND },
 ];
 
 /**
@@ -436,6 +489,100 @@ async function tierScreenChecks(page) {
     `${JSON.stringify(z60)} / ${card60.slice(0, 300)}`);
 }
 
+/* ---------- メーカー資料のボタン（D119） ---------- */
+
+/** 画面の資料ボタンを読む。`scope` は②なら `#app`、③なら候補カード */
+async function docButtons(page, scope) {
+  return page.$$eval(`${scope} .doc-links a`, (els) => els.map((a) => ({
+    kind: a.dataset.kind, href: a.getAttribute('href'), target: a.getAttribute('target'), rel: a.getAttribute('rel') || '',
+    text: a.textContent.replace(/\s+/g, ' ').trim(),
+  })));
+}
+
+/** データの1件と画面のボタン1つが合っているか。合わない点を文で返す */
+function docMismatch(want, got) {
+  if (!got) return `${want.kind}: ボタンが無い`;
+  const bad = [];
+  if (got.kind !== want.kind) bad.push(`種類 ${got.kind}`);
+  if (got.href !== want.url) bad.push(`href ${got.href}`);
+  if (got.target !== '_blank') bad.push(`target ${got.target}`);
+  if (!got.rel.split(/\s+/).includes('noopener')) bad.push(`rel ${got.rel}`);
+  if (!got.text.includes(want.page)) bad.push('文にページが無い');
+  if (!got.text.includes(want.title)) bad.push('文に資料名が無い');
+  if (want.section && !got.text.includes(want.section)) bad.push('文に節が無い');
+  if (!!want.loginRequired !== got.text.includes('要ログイン')) bad.push('要ログインの表示が合わない');
+  return bad.length ? `${want.kind}: ${bad.join('・')}` : '';
+}
+
+async function docLinkScreenChecks(page, requests) {
+  const order = DOC_LINK_KINDS.map((k) => k.id);
+  const byOrder = (links) => [...links].sort((a, b) => order.indexOf(a.kind) - order.indexOf(b.kind));
+
+  // ②：DMY-100。置換えを除いた2件が、種類の宣言順に出る
+  await page.click('[data-act="step"][data-v="2"]');
+  await page.waitForSelector('.model.big');
+  const confirmWant = byOrder(DOC_BASE.filter((l) => l.kind !== 'replacement'));
+  const confirmGot = await docButtons(page, '#app');
+  const confirmBad = confirmWant.map((w, i) => docMismatch(w, confirmGot[i])).filter(Boolean);
+  check(`②に既設品の資料ボタンが ${confirmWant.length} 個（配線・パラメータ。置換えは出さない）、宣言順で出て、`
+    + 'href がデータの url・target="_blank"・rel="noopener"・文に資料名とページ・要ログインの資料にだけ「要ログイン」',
+  confirmGot.length === confirmWant.length && confirmBad.length === 0,
+  `${confirmBad.join(' / ')} / 画面 ${JSON.stringify(confirmGot)}`);
+
+  // ③：DMY-110 のカードに、置換えを含む2件が宣言順で出る
+  await page.click('[data-act="step"][data-v="3"]');
+  await page.waitForSelector('.card');
+  const cardWant = byOrder(DOC_CAND);
+  const cardGot = await docButtons(page, '#app .card');
+  const cardBad = cardWant.map((w, i) => docMismatch(w, cardGot[i])).filter(Boolean);
+  check(`③の候補カード（DMY-110）に候補の資料ボタンが ${cardWant.length} 個（配線・置換え）、宣言順で出て、href・target・rel・文のページがデータどおり`,
+    cardGot.length === cardWant.length && cardBad.length === 0,
+    `${cardBad.join(' / ')} / 画面 ${JSON.stringify(cardGot)}`);
+  const baseOnCard = cardGot.filter((g) => DOC_BASE.some((b) => b.url === g.href));
+  check('③の候補カードに基準機の資料が混ざらない', baseOnCard.length === 0, JSON.stringify(baseOnCard));
+
+  // 文が置換えの保証を言わない（D119「この資料のとおりに配線すれば使える」とは言わない）
+  const docText = await page.$$eval('.doc-links', (els) => els.map((e) => e.textContent).join(' '));
+  const assertive = (docText.match(/使える|使用可|交換可|互換品です|このとおり|とおりに/) || [])[0];
+  check('資料ボタンの枠が「使える」「このとおり」などの断定を書かない', docText.length > 0 && !assertive, assertive);
+
+  // 資料の無い型式：DMY-1000 と、その③の候補（どれも docLinks を持たない）には枠ごと出ない
+  await openResult(page, 'DMY-1000');
+  const noneResult = await page.$$eval('.doc-links', (els) => els.length);
+  const noneCards = await page.$$eval('#app .card', (els) => els.length);
+  await page.click('[data-act="step"][data-v="2"]');
+  await page.waitForSelector('.model.big');
+  const noneConfirm = await page.$$eval('.doc-links', (els) => els.length);
+  check(`資料の無い型式（DMY-1000）の②と、資料の無い候補カード（${noneCards}枚）には資料ボタンの枠が出ない`,
+    noneCards > 0 && noneResult === 0 && noneConfirm === 0, `② ${noneConfirm} / ③ ${noneResult}`);
+
+  // 壊れた資料：画面が壊れず、https の1件だけがボタンになり、文と href がデータの綴りのまま
+  await openResult(page, 'DMY-X9');
+  await page.click('[data-act="step"][data-v="2"]');
+  await page.waitForSelector('.model.big');
+  const hostile = await docButtons(page, '#app');
+  const injected = await page.evaluate(() => ({
+    // 見出しの <b> だけがあるはず。データの <b>・<i>・<img>・<script> が要素として入っていたら壊れている
+    tags: [...document.querySelectorAll('#app .doc-links *')].map((e) => e.tagName.toLowerCase())
+      .filter((t) => !['b', 'a', 'span'].includes(t)),
+    bold: document.querySelectorAll('#app .doc-links b').length,
+    scripts: document.querySelectorAll('#app script, #app img').length,
+    jsHrefs: [...document.querySelectorAll('#app a[href]')].map((a) => a.getAttribute('href'))
+      .filter((h) => !/^https:\/\//i.test(h)),
+  }));
+  const h0 = DOC_HOSTILE[0];
+  check('壊れた資料（< と " を含む https の1件と、javascript:・data:・JavaScript:・頭に空白の javascript: の4件）は、'
+    + 'https の1件だけがボタンになり、文と href がデータの綴りのまま出て、要素が差し込まれない',
+  hostile.length === 1 && hostile[0].href === h0.url && hostile[0].text.includes(h0.title) && hostile[0].text.includes(h0.section)
+    && injected.tags.length === 0 && injected.bold === 1 && injected.scripts === 0 && injected.jsHrefs.length === 0,
+  `${JSON.stringify(hostile)} / ${JSON.stringify(injected)}`);
+  const hostileVerdicts = DOC_HOSTILE.slice(1).map((l) => docLinkProblems([l], DOC_LINK_KINDS.map((k) => k.id)).length > 0);
+  check(`ボタンにならなかった ${hostileVerdicts.length} 件は verify-data の判定（docLinkProblems）でも落ちる（画面の防御は verify の代わりではない）`,
+    hostileVerdicts.every(Boolean), JSON.stringify(hostileVerdicts));
+
+  check('資料ボタンを描いてもネットワークへの要求が発生しない（押すまで開かない）', requests.length === 0, requests[0]);
+}
+
 let browser;
 try {
   writeFileSync(DATA_FILE, JSON.stringify(DUMMY_DATA, null, 2) + '\n');
@@ -453,6 +600,8 @@ try {
   const page = await browser.newPage();
   const errs = [];
   page.on('pageerror', (e) => errs.push(String(e)));
+  const requests = [];
+  page.on('request', (r) => { if (!r.url().startsWith('file://') && !r.url().startsWith('data:')) requests.push(r.url()); });
   await page.goto(pathToFileURL(join(ROOT, 'dist', 'index.html')).href);
   await page.waitForSelector('.chiprow');
 
@@ -467,6 +616,11 @@ try {
   await page.click('[data-act="step"][data-v="3"]');
   await page.waitForTimeout(200);
   check('互換判定が動く', (await page.$$('.card')).length === 1);
+
+  check('仮の資料（基準機・候補）が verify-data と同じ判定（docLinkProblems）を通る',
+    [DOC_BASE, DOC_CAND].every((l) => docLinkProblems(l, DOC_LINK_KINDS.map((k) => k.id)).length === 0),
+    [DOC_BASE, DOC_CAND].flatMap((l) => docLinkProblems(l, DOC_LINK_KINDS.map((k) => k.id))).join(' / '));
+  await docLinkScreenChecks(page, requests);
 
   await tierScreenChecks(page);
   check('JSエラーが出ない', errs.length === 0, errs[0]);
