@@ -2377,6 +2377,93 @@
     }
   },
   {
+    "id": "INV_CIMR_G7A4015",
+    "category": "inverter",
+    "maker": "安川電機",
+    "model": "CIMR-G7A4015",
+    "series": "Varispeed G7",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-15kW-400V",
+    "note": "本体正面のラベルの表記：400V-15kW、MODEL CIMR-G7A4015（本体の表記は Varispeed G7）。定格出力電流・定格容量・電源の相数はラベルに無いので登録していない（欧州仕様 CIMR-G7C4015 の値は別の型式なので使っていない。D114）。電源の相数の表記が無いので、電源電圧はラベルのまま「400V」とした。候補は適用モータ容量で選んでいる（D106）。生産状況は公式の資料で確かめていないので、生産終了の印は付けていない。",
+    "specs": {
+      "ratedPowerKW": 15,
+      "voltage": "400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcNote": "依頼者が撮影した現物の写真（2026-12-14 受領。D95）。本体正面のラベルの MODEL の表記 CIMR-G7A4015 のまま登録した。製造番号・ロット番号・札（TAG）・盤の名札・修理票・手書きの日付や貼り紙は書き写していない。公式の仕様書・カタログは確かめていない。銘板の情報だけで登録した（D105・D114）。"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない（D105）"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "適用モータ容量と電圧はラベルの「400V-15kW」の表記だけで、メーカーの資料で確かめていない（D105・D114）。"
+      }
+    }
+  },
+  {
+    "id": "INV_VF5140H_7p5",
+    "category": "inverter",
+    "maker": "東洋電機製造",
+    "model": "VF5140H-7.5",
+    "series": "VF5100H",
+    "modelStatus": "catalog-confirmed",
+    "note": "銘板の表記：VF5140H-7.5（銘板の表記は VF5100H）、入力 380・400/440V 3φ 50・60/60Hz、出力 7.5kVA・12A。定格出力電流と定格容量は銘板の出力の欄の値。適用モータ容量は銘板に無いので登録していない（形名の「7.5」から読まない）。VF5140H-7.5 と VF5140H-7.5A の違いは資料が無いので分からない。東洋電機製造の生産終了製品一覧（https://www.toyodenki.co.jp/product/industrial/discon.html、2026-12-14 に読んだ）に「VF5100シリーズ」（生産終了時期 1995.5、部品供給期限・修理対応期限とも受付終了、代替シリーズ VF66シリーズ）があるが、VF5100H を含むとは書かれていないので、生産終了の印と後継は付けていない（D114）。",
+    "specs": {
+      "ratedCurrentA": 12,
+      "ratedCapacityKVA": 7.5,
+      "voltage": "3相380・400/440V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcNote": "依頼者が撮影した現物の写真（2026-12-14 受領。D95）。銘板の型式の表記 VF5140H-7.5 のまま登録した。製造番号・ロット番号・札（TAG）・盤の名札・修理票・手書きの日付や貼り紙は書き写していない。公式の仕様書・カタログは確かめていない。銘板の情報だけで登録した（D105・D114）。"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない（D105）"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "定格出力電流・定格容量・電源電圧は銘板の表記だけで、メーカーの資料で確かめていない（D105・D114）。電圧クラスは入力 380・400/440V の表記から 400V 級として登録した。"
+      }
+    }
+  },
+  {
+    "id": "INV_VF5140H_7p5A",
+    "category": "inverter",
+    "maker": "東洋電機製造",
+    "model": "VF5140H-7.5A",
+    "series": "VF5100H",
+    "modelStatus": "catalog-confirmed",
+    "note": "銘板の表記：VF5140H-7.5A（銘板の表記は VF5100H）、入力 380・400/440V 3φ 50・60/60Hz、出力 7.5kVA・12A。定格出力電流と定格容量は銘板の出力の欄の値。適用モータ容量は銘板に無いので登録していない（形名の「7.5」から読まない）。VF5140H-7.5 と VF5140H-7.5A の違いは資料が無いので分からない。東洋電機製造の生産終了製品一覧（https://www.toyodenki.co.jp/product/industrial/discon.html、2026-12-14 に読んだ）に「VF5100シリーズ」（生産終了時期 1995.5、部品供給期限・修理対応期限とも受付終了、代替シリーズ VF66シリーズ）があるが、VF5100H を含むとは書かれていないので、生産終了の印と後継は付けていない（D114）。",
+    "specs": {
+      "ratedCurrentA": 12,
+      "ratedCapacityKVA": 7.5,
+      "voltage": "3相380・400/440V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcNote": "依頼者が撮影した現物の写真（2026-12-14 受領。D95）。銘板の型式の表記 VF5140H-7.5A のまま登録した。製造番号・ロット番号・札（TAG）・盤の名札・修理票・手書きの日付や貼り紙は書き写していない。公式の仕様書・カタログは確かめていない。銘板の情報だけで登録した（D105・D114）。"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない（D105）"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "定格出力電流・定格容量・電源電圧は銘板の表記だけで、メーカーの資料で確かめていない（D105・D114）。電圧クラスは入力 380・400/440V の表記から 400V 級として登録した。"
+      }
+    }
+  },
+  {
     "id": "INV_FRA044_0p4K",
     "category": "inverter",
     "maker": "三菱電機",
