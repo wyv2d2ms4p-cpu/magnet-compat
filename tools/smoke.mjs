@@ -116,11 +116,11 @@ await page.waitForSelector('#app .chiprow');
 check('JSエラーなしで起動する', consoleErrors.length === 0, consoleErrors[0]);
 check('外部ネットワークアクセスが発生しない', external.length === 0, external[0]);
 
-// カテゴリチップが12個出る（リミットスイッチ・マイクロスイッチで11番目。docs/design-limit-switch.md。
-// 電源で12番目。docs/design-photo-batch-2026-12-13.md 6章の D109）
+// カテゴリチップが13個出る（リミットスイッチ・マイクロスイッチで11番目。docs/design-limit-switch.md。
+// 電源で12、リレーで13。docs/design-photo-batch-2026-12-13.md 6章の D109。通信変換器はその PR で足す）
 const chips = await page.$$eval('.chiprow [data-act="cat"]', (els) => els.map((e) => e.textContent.trim()));
-check('カテゴリチップが12個並ぶ', chips.length === 12, `実際: ${chips.length} / ${chips.join(',')}`);
-check('カテゴリチップに件数バッジが付く', (await page.$$('.chiprow.cats .cnt')).length === 12);
+check('カテゴリチップが13個並ぶ', chips.length === 13, `実際: ${chips.length} / ${chips.join(',')}`);
+check('カテゴリチップに件数バッジが付く', (await page.$$('.chiprow.cats .cnt')).length === 13);
 
 // 折り返して全件が見えること（横スクロールだと画面外のカテゴリに気づけない）
 const chipRow = await page.$eval('.chiprow.cats', (e) => ({
@@ -137,7 +137,7 @@ const hidden = await page.$$eval('.chiprow.cats .chip', (els) => {
     return r.right > row.right + 1 || r.left < row.left - 1;
   }).length;
 });
-check('12カテゴリすべてが行内に収まる（画面外に隠れない）', hidden === 0, `はみ出し ${hidden}件`);
+check('13カテゴリすべてが行内に収まる（画面外に隠れない）', hidden === 0, `はみ出し ${hidden}件`);
 
 // ステータスバーとの重なり対策（black-translucent + viewport-fit=cover）
 const safeTop = await page.evaluate(() => {
@@ -3119,6 +3119,29 @@ await page.waitForSelector('.model.big');
 const noSvg = (await page.$('#app svg')) === null;
 const noticed = (await page.textContent('#app')).includes('外形寸法は未確認');
 check('寸法未確認なら外形図を描かず理由を明示する', noSvg && noticed, `svg無=${noSvg} 文言=${noticed}`);
+
+/**
+ * リレー（D110・7-3）。SH-4/G の後継 SCH4XG はシリーズ単位（`modelScope: "series"`）で、コアの `computeCompatibles` は
+ * シリーズ単位を候補にしない。そのため後継は②の「後継品」の欄と生産終了の注意に出て、③にはカードが出ない。
+ * 後継のカードで言うはずの注意（取付穴・コイルの極性）は、③の「交換前に現場で確かめること」の問いが言う（7-3）。
+ * 登録した型式どうしには候補にする条件（取付の形・コイル・接点）を満たす組が無いので、③はリレーの0件の説明になる。
+ * どちらかが変わったら（後継のカードが出る・候補が出る）この検査を理由ごと直す（`tools/test-relay.mjs` も同じ事実を見る）。
+ */
+{
+  const s = await dimsScreens('relay', 'SH-4/G（DC24V・4a）');
+  const confirmText = s.reached ? s.confirm.warns.join(' / ') : '';
+  const fq = s.reached ? await page.$$eval('.field-q li', (els) => els.map((e) => e.textContent.replace(/\s+/g, ' ').trim())) : [];
+  check('リレーの SH-4/G（DC24V・4a）の②の生産終了の注意に後継 SCH4XG が出て、③は候補カード0枚でリレーの0件の説明（取付の形・コイル・接点）が出る',
+    s.reached && confirmText.includes('生産終了') && confirmText.includes('後継は SCH4XG です')
+      && s.result.cards.length === 0 && (await emptyNoteText()).startsWith('取付の形（ソケット形は共通の適用ソケット'),
+    s.reached ? `②: ${confirmText} ／ ③ カード ${s.result.cards.length}枚・0件の説明: ${(await emptyNoteText()).slice(0, 40)}` : '②に到達しない');
+  check('その③に「交換前に現場で確かめること」が1回だけ出て、問いは接点の数と端子番号・後継 SCH4XG の取付穴（35×60・34×(48〜)52）・後継のコイルの＋・−の3つ',
+    s.reached && (await page.$$('.field-q')).length === 1 && fq.length === 3
+      && fq[0].includes('今使っている接点（a・b・c）の数と、その端子番号')
+      && fq[1].includes('今の取付穴が、後継 SCH4XG の取付穴（35×60・34×(48〜)52）のどれかか')
+      && fq[2].includes('後継 SCH4XG はコイルに＋・−がある'),
+    fq.join(' ／ ') || '問いが無い');
+}
 
 await browser.close();
 
