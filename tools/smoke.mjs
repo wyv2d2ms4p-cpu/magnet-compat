@@ -3601,11 +3601,13 @@ check('寸法未確認なら外形図を描かず理由を明示する', noSvg &
     for (const r of holders) {
       if (!(await openConfirm(r))) { holderBad.push(`${r.model}: ②に到達しない`); continue; }
       const got = await page.$$eval('#app .doc-links a', (els) => els.map((a) => ({
-        href: a.getAttribute('href'), target: a.getAttribute('target'), text: a.textContent })));
+        kind: a.dataset.kind, href: a.getAttribute('href'), target: a.getAttribute('target'), text: a.textContent })));
       // ②に出るのは置換え以外（src/core/doclinks.mjs の onConfirm）
       const want = r.docLinks.filter((l) => l.kind !== 'replacement');
       for (const l of want) {
-        const btn = got.find((g) => g.href === l.url);
+        // 種類と href の組で引く。配線とパラメータが同じ url を指す資料がある（富士電機の資料ページは #page を持てず、
+        // 2件とも同じ url になる）。href だけで引くと先頭のボタンにばかり当たり、もう一方のページの文を見ないまま食い違う
+        const btn = got.find((g) => g.kind === l.kind && g.href === l.url);
         if (!btn || btn.target !== '_blank' || !btn.text.includes(l.page)) holderBad.push(`${r.model}: ${l.url}`);
       }
       if (got.length !== want.length) holderBad.push(`${r.model}: ボタン ${got.length} 個（データ ${want.length} 件）`);
@@ -3614,12 +3616,53 @@ check('寸法未確認なら外形図を描かず理由を明示する', noSvg &
       holderBad.length === 0, holderBad.join(' / '));
   }
   /*
+   * 代表の型式（資料の出どころごとに1台）には、決まった資料の配線・パラメータが1件ずつ付いていて、②のボタンがデータどおり。
+   *
+   * 上の検査は「資料を持つ型式」をデータから拾うので、レコードから docLinks が消えると対象から外れるだけで落ちない。
+   * ここは型式を名指しし、資料番号（docNo）まで固定して、どの型式にどの資料が付くかを仕様として書く。
+   * url とページはデータから取る（URL を検査に直書きすると、メーカーが URL を移したときにデータと検査の両方を直すことになる。
+   * 資料が別物に替わったことは docNo で分かる）。
+   */
+  const DOC_REPS = [
+    { model: 'FR-E720-1.5K', docNo: 'BCN-C21002-214C' },
+    { model: 'FR-A044-0.4K', docNo: 'BCN-C21002-225' },
+    { model: 'FR-E840-7.5K-1', docNo: 'L(名)06130-J' },
+    { model: 'FRN7.5G2S-4J', docNo: '24A1-J-0166h' },
+  ];
+  const repBad = [];
+  for (const { model, docNo } of DOC_REPS) {
+    const r = recs.find((x) => x.model === model);
+    if (!r) { repBad.push(`${model} が data に無い`); continue; }
+    const links = Array.isArray(r.docLinks) ? r.docLinks : [];
+    const kinds = links.map((l) => l.kind).sort().join(',');
+    if (kinds !== 'parameter,wiring') repBad.push(`${model}: 資料の種類が「${kinds || 'なし'}」（配線・パラメータを1件ずつのはず）`);
+    if (links.some((l) => l.docNo !== docNo)) repBad.push(`${model}: 資料番号が ${links.map((l) => l.docNo).join('・')}（${docNo} のはず）`);
+    if (!links.length) continue;
+    if (!(await openConfirm(r))) { repBad.push(`${model}: ②に到達しない`); continue; }
+    const got = await page.$$eval('#app .doc-links a', (els) => els.map((a) => ({
+      kind: a.dataset.kind, href: a.getAttribute('href'), target: a.getAttribute('target'), text: a.textContent })));
+    for (const l of links) {
+      const btn = got.find((g) => g.kind === l.kind);
+      if (!btn) { repBad.push(`${model}: ${l.kind} のボタンが無い`); continue; }
+      if (btn.href !== l.url) repBad.push(`${model}: ${l.kind} の href ${btn.href}（データ ${l.url}）`);
+      if (btn.target !== '_blank') repBad.push(`${model}: ${l.kind} の target ${btn.target}`);
+      if (!btn.text.includes(l.page) || !btn.text.includes(docNo)) repBad.push(`${model}: ${l.kind} の文「${btn.text}」にページ ${l.page}・資料番号が無い`);
+    }
+    if (got.length !== links.length) repBad.push(`${model}: ボタン ${got.length} 個（データ ${links.length} 件）`);
+  }
+  check(`代表の ${DOC_REPS.map((x) => `${x.model}（${x.docNo}）`).join('・')} は配線・パラメータの資料を1件ずつ持ち、`
+    + '②のボタンの href・target="_blank"・文のページと資料番号がデータどおり', repBad.length === 0, repBad.join(' / '));
+  /*
    * 資料を持たない型式。②はサーボ・インバータから1台ずつ。③はインバータの1台だけで見る：
    * 今の実データではサーボのどの型式も③に候補カードが出ない（シリーズ単位は候補にならず、型式ごとの2件は互いの窓の外）ので、
    * サーボの③では見るカードが無い。③の型式は候補が1枚以上出るものにする（0枚なら落とす。空振りさせない）。
+   * インバータは安川電機の型式にする。三菱電機（E700・E800・A044）と富士電機 G2 には資料を付けたので（2026-12-15）、
+   * 資料を持たないのは安川電機・東洋電機製造の型式だけになった。安川電機の資料はログインが要りページを確かめられず、付けていない。
+   * CIMR-G7A45P5 は③の候補がどれも資料を持つ型式になり、資料を持たない候補カードが0枚になるので使えない。
+   * CIMR-G5A4015 は③に後継 CIMR-G7A4015（資料なし）のカードが出る。
    */
   const PROBES = [
-    { cat: 'inverter', model: 'FR-E820-1.5K-1', result: true },
+    { cat: 'inverter', model: 'CIMR-G5A4015', result: true },
     { cat: 'servo', model: 'SGDB-10ADG', result: false },
   ];
   const holderModels = holders.map((h) => h.model);
