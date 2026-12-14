@@ -27,6 +27,10 @@
  * `CACR-SR□□BB/BC` というワイルドカード付きのシリーズ単位マスクなので
  * `modelScope:"series"` が付いており、コアが互換判定から除外する。
  * 「その型式がいつ生産中止になり、いつまで修理できるか」を引くための行。
+ *
+ * このほかに、銘板の値だけで登録した型式ごとのレコードが2件ある（SGDB-10ADG・
+ * CACR-HR20BB。D117）。こちらは `modelScope` を持たないので gate を通る。
+ * 件数は tools/verify-data.mjs・tools/test-compat.mjs・tools/smoke.mjs が持つ。
  */
 import { registerCategory, numericStanding } from '../core/registry.mjs';
 import { withinWindow, preferTrue, ascending, logRatio } from '../core/compat.mjs';
@@ -201,10 +205,10 @@ registerCategory({
   /**
    * 主スペックの定格出力は大小を判定しない。
    *
-   * 登録済みの27件はすべて安川の生産中止一覧の**シリーズ単位マスク**で、
-   * `ratedPowerW` を1件も持たない（`modelScope:"series"` なのでコアが互換判定から
-   * 外し、候補は常に0件になる）。比べる値も、比べる相手も存在しない。
-   * 個別型式が登録されたときに大小を語ってよいかは、アンプ単体ではなく
+   * 安川の生産中止一覧の27件は**シリーズ単位マスク**で、`ratedPowerW` を持たない
+   * （`modelScope:"series"` なのでコアが互換判定から外し、候補は常に0件になる）。
+   * 型式ごとのレコード（D117）で `ratedPowerW` を持つのは SGDB-10ADG の1件だけで、
+   * 比べる相手がまだ無い。大小を語ってよいかは、アンプ単体ではなく
    * モータ・エンコーダ・指令I/F の組み合わせで決まるため、実例が出るまで倒さない。
    */
   primaryStanding: () => null,
@@ -247,8 +251,29 @@ registerCategory({
       { label: 'エンコーダ', value: d.specs?.encoder || '―' },
     ];
   },
+  /**
+   * 0件パネルの文。シリーズの行と型式ごとのレコードで言えることが違う。
+   *
+   * 型式ごとのレコード（D117 の SGDB-10ADG・CACR-HR20BB）は gate を通るので、
+   * 0件の理由は「条件に合う型式が登録データに無い」ことになる。既定文
+   * （「このカテゴリの判定条件を満たす型式が…」）では条件が何かが読めないので、
+   * gate と同じ条件（電圧クラスが同じ・定格出力が ±30%）を文で言う。
+   * 条件の数値は gate の `withinWindow(…, 0.3)` と二重に持つことになるが、
+   * smoke が文の中の「±30%」を見ているので、片方だけ変えると気づける。
+   *
+   * 条件を満たしても、サーボはアンプ単体で置換えが決まらない（モータ・エンコーダ・
+   * 指令インタフェースの組み合わせ）。候補0件の画面で条件だけを言うと「条件に合う型式を
+   * 探せばよい」と読めるので、シリーズの行と同じ注意を型式ごとのレコードにも出す。
+   */
   emptyNote(m) {
-    if (m.modelScope !== 'series') return '';
+    if (m.modelScope !== 'series') {
+      return `<b class="amber">互換品候補は見つかりませんでした。</b>
+      <div>候補にするのは、電圧クラスが同じで、定格出力が ±30% の範囲にある型式です。
+      この条件に合う型式が、登録データの中にありませんでした。
+      置換えできる型式が無いことを意味するものではありません。
+      置換にはアンプ・モータ・エンコーダ・指令インタフェースの組み合わせが関わるため、
+      メーカー選定資料で確認してください。</div>`;
+    }
     const alt = m.specs?.altSeries;
     const lead = alt
       ? `メーカーが案内する代替は <b class="amber">${esc(alt)}</b> です。`

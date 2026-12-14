@@ -408,7 +408,13 @@ check('安川の生産中止シリーズ27件がサーボのレコードにな�
   const D = DISCONTINUED_SERIES;
   const rows = fa.servoDiscontinued;
   const ids = discontinuedSeriesIds(rows);
-  const dst = migrated.servo;
+  /**
+   * 突合の相手は移行由来の行だけ。D117 で型式ごとのレコード（SGDB-10ADG・CACR-HR20BB）を
+   * data/servo.json に足したので、ファイル全体を数えると移行元27行と食い違う。
+   * 追加分を除いたうえで件数の一致は今までどおり要求する（緩めない）。
+   * 追加分の件数は次の検査が別に固定するので、ここで除いた行が黙って増えることはない。
+   */
+  const dst = migrated.servo.filter((r) => !isAdded(r));
 
   if (new Set(ids).size !== ids.length) fail('導出したIDに重複がある');
   if (dst.length !== rows.length) {
@@ -454,6 +460,23 @@ check('安川の生産中止シリーズ27件がサーボのレコードにな�
       }
     }
   });
+});
+
+/**
+ * 検査11が除いた追加分を、件数と ID で固定する（D117）。
+ * ここが無いと、data/servo.json に行を足しても検査11は移行由来の27行しか見ないので、
+ * 増えたことに気づけない。型式ごとのレコードなので modelScope を持たないことも見る
+ * （series が付くとコアが互換判定から外し、0件パネルの文もシリーズの行のものになる）。
+ */
+const SERVO_ADDED_IDS = ['SV_SGDB_10ADG', 'SV_CACR_HR20BB'];
+check(`サーボの追加レコードは型式ごとの ${SERVO_ADDED_IDS.length} 件（${SERVO_ADDED_IDS.join('・')}。D117）で、modelScope を持たない`, (fail) => {
+  const got = addedByCategory.servo.map((r) => r.id);
+  if (got.length !== SERVO_ADDED_IDS.length || SERVO_ADDED_IDS.some((id) => !got.includes(id))) {
+    fail(`期待 ${SERVO_ADDED_IDS.join(' ')} / 実際 ${got.join(' ') || '(0件)'}`);
+  }
+  for (const r of addedByCategory.servo) {
+    if ('modelScope' in r) fail(`${r.id}: modelScope=${JSON.stringify(r.modelScope)}`);
+  }
 });
 
 // ---- 12. 追加レコードの規約 ----------------------------------------------
