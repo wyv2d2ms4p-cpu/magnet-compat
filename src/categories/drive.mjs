@@ -6,7 +6,8 @@
  * 誤発注防止のため配布物にも入れない。インバータの実データはこの結果0件から
  * 始まり、出典URL付きで昇格したものから順に表示される（三菱 FREQROL の現行品 FR-E800 と
  * 生産終了品 FR-E700 に、2026-12-13 の写真の4件〔富士 FRENIC-MEGA G2 の2件・安川 Varispeed G7・
- * 三菱 FR-A044〕を足した。件数は tools/smoke.mjs と tools/test-compat.mjs が持つ。
+ * 三菱 FR-A044〕と、2026-12-14 の写真の4件〔安川 CIMR-G5A4015・CIMR-G7A4015・東洋電機製造 VF5140H-7.5／-7.5A。D114〕を
+ * 足した。件数は tools/smoke.mjs と tools/test-compat.mjs が持つ。
  * docs/mitsubishi-fr-e800-verified.md・docs/fr-e700-to-e800-replacement.md・
  * docs/design-photo-batch-2026-12-13.md 参照）。
  *

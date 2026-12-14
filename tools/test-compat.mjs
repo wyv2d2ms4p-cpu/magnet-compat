@@ -35,7 +35,7 @@ import { readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { loadDevices, devicesOf } from '../src/core/store.mjs';
+import { loadDevices, devicesOf, store } from '../src/core/store.mjs';
 import { getCategory, primarySpec, distinguishingSpec } from '../src/core/registry.mjs';
 import { computeCompatibles, withinWindow } from '../src/core/compat.mjs';
 import '../src/categories/drive.mjs';
@@ -88,25 +88,30 @@ const current = all.filter((d) => !d.discontinued);
 const legacy = all.filter((d) => d.discontinued);
 const hasSpec = (d, key) => typeof d.specs?.[key] === 'number';
 /**
- * 現行品の内訳（2026-12-13）。三菱 FR-E800 40件、富士 FRENIC-MEGA G2 2件（HHD 定格。D108）、
- * 安川 CIMR-G7A45P5 1件（銘板だけで登録。定格出力電流を持たない。D105）。
- * 「現行品は全件が定格を持つ」の要求は、資料から定格を取った FR-E800 と G2 に掛ける。
+ * 現行品の内訳（2026-12-14）。三菱 FR-E800 40件、富士 FRENIC-MEGA G2 2件（HHD 定格。D108）、
+ * 東洋電機製造 VF5100H 2件（銘板の出力の欄の 12A・7.5kVA。D114）、安川 VS-616G5 の CIMR-G5A4015 1件（銘板の 34A・26kVA。D114）、
+ * 安川 CIMR-G7A45P5・CIMR-G7A4015 の2件（銘板だけで登録。定格出力電流を持たない。D105・D114）。
+ * 「現行品は全件が定格を持つ」の要求は、定格を資料か銘板から取った FR-E800・G2・VF5100H・VS-616G5 に掛ける。
+ * VF5100H は生産終了の印を付けていない（公式の一覧の「VF5100シリーズ」に H を含むと書かれていない。D114）ので現行品に数える。
  * 銘板だけの型式を外すのは名指しで行い、外した型式が定格を持たないことも見る
  * （「持たないこと」を要求しないと、銘板に無い値を後から書き足しても気づけない）。
  */
 const e800 = all.filter((d) => d.series === 'FREQROL-E800');
 const g2 = all.filter((d) => d.series === 'FRENIC-MEGA G2');
-const NAMEPLATE_ONLY = ['CIMR-G7A45P5'];
+const vf5100h = all.filter((d) => d.series === 'VF5100H');
+const vs616g5 = all.filter((d) => d.series === 'VS-616G5');
+const NAMEPLATE_ONLY = ['CIMR-G7A45P5', 'CIMR-G7A4015'];
 const nameplateOnly = current.filter((d) => NAMEPLATE_ONLY.includes(d.model));
 const rated = current.filter((d) => !NAMEPLATE_ONLY.includes(d.model));
 
-check('現行品の内訳が FR-E800 40件・FRENIC-MEGA G2 2件・銘板だけの1件で、銘板だけの型式を除く全件が定格出力電流と定格容量を持つ',
-  all.length === 74 && current.length === 43 && e800.length === 40 && g2.length === 2 && nameplateOnly.length === 1
-  && rated.length === 42 && rated.every((d) => hasSpec(d, 'ratedCurrentA') && hasSpec(d, 'ratedCapacityKVA')),
-  `全 ${all.length} / 現行 ${current.length} / E800 ${e800.length} / G2 ${g2.length} / 銘板だけ ${nameplateOnly.length} / 欠け `
+check('現行品の内訳が FR-E800 40件・FRENIC-MEGA G2 2件・VF5100H 2件・VS-616G5 1件・銘板の容量だけの2件で、銘板の容量だけの型式を除く全件が定格出力電流と定格容量を持つ',
+  all.length === 78 && current.length === 47 && e800.length === 40 && g2.length === 2 && vf5100h.length === 2 && vs616g5.length === 1
+  && nameplateOnly.length === 2
+  && rated.length === 45 && rated.every((d) => hasSpec(d, 'ratedCurrentA') && hasSpec(d, 'ratedCapacityKVA')),
+  `全 ${all.length} / 現行 ${current.length} / E800 ${e800.length} / G2 ${g2.length} / VF5100H ${vf5100h.length} / VS-616G5 ${vs616g5.length} / 銘板の容量だけ ${nameplateOnly.length} / 欠け `
   + rated.filter((d) => !hasSpec(d, 'ratedCurrentA') || !hasSpec(d, 'ratedCapacityKVA')).map((d) => d.model).join(' '));
 
-check('銘板だけで登録した CIMR-G7A45P5 は定格出力電流・定格容量をキーごと持たず、適用モータ容量だけを持つ（D105）',
+check('銘板だけで登録した CIMR-G7A45P5・CIMR-G7A4015 は定格出力電流・定格容量をキーごと持たず、適用モータ容量だけを持つ（D105・D114）',
   nameplateOnly.every((d) => !('ratedCurrentA' in d.specs) && !('ratedCapacityKVA' in d.specs) && hasSpec(d, 'ratedPowerKW')),
   nameplateOnly.map((d) => `${d.model}:${JSON.stringify(d.specs)}`).join(' '));
 
@@ -119,6 +124,34 @@ check('富士 FRENIC-MEGA G2 は HHD 仕様の値（FRN0.75G2S-4J 2.5A・1.9kVA�
   && get('FRN7.5G2S-4J').specs.ratedCurrentA === 18.5 && get('FRN7.5G2S-4J').specs.ratedCapacityKVA === 14
   && get('FRN7.5G2S-4J').specs.ratedPowerKW === 7.5,
   g2.map((d) => `${d.model}:${JSON.stringify(d.specs)}`).join(' '));
+
+/**
+ * 東洋電機製造 VF5140H-7.5・-7.5A（D114）。銘板の出力の欄（7.5kVA・12A）だけを持ち、適用モータ容量は持たない
+ * （形名の「7.5」から読むと、kVA の値を kW として入れることになる）。
+ * 公式の生産終了一覧の「VF5100シリーズ」は H を含むと書かれていないので、生産終了の印も後継も付けない。
+ * 印を付けると「旧機種の候補は後継1件」の側に数えられ、後継の無い旧機種になる。
+ */
+check('VF5140H-7.5・-7.5A は銘板の 12A・7.5kVA を持ち、適用モータ容量・生産終了の印・後継をキーごと持たない（D114）',
+  vf5100h.length === 2 && vf5100h.every((d) => d.maker === '東洋電機製造'
+    && d.specs.ratedCurrentA === 12 && d.specs.ratedCapacityKVA === 7.5 && !('ratedPowerKW' in d.specs)
+    && !('discontinued' in d) && !('successorId' in d)),
+  vf5100h.map((d) => `${d.model}:${JSON.stringify(d.specs)} disc=${d.discontinued} succ=${d.successorId}`).join(' '));
+
+/**
+ * 安川 CIMR-G5A4015 → CIMR-G7A4015（D114 12-1 の決め直し）。
+ * 後継は撮影資料（EZZ008677 6/8）と依頼者の置き換え実績が根拠で、生産状況は公式で確かめていないので
+ * 生産終了の印を付けずに後継だけを持つ。`replacementNote` は生産終了品だけの決まり（verify-data）なので使わず、
+ * アタッチメントの手配コードと耐振性の注記は note に置く。note から手配コードが消えると、
+ * 後継の型式だけを見て発注され、取り付けられない。
+ */
+const g5 = byModel.get('CIMR-G5A4015');
+const g5Cands = g5 ? computeCompatibles(g5, cat) : [];
+check('CIMR-G5A4015 の後継は CIMR-G7A4015 で、候補の先頭に後継として出る。生産終了の印と replacementNote は持たない（D114）',
+  g5?.successorId === get('CIMR-G7A4015').id && g5Cands[0]?.model === 'CIMR-G7A4015' && g5Cands[0]?.isSuccessor === true
+  && !('discontinued' in g5) && !('replacementNote' in g5),
+  g5 ? `G5 → ${g5Cands.map((c) => `${c.model}${c.isSuccessor ? '(後継)' : ''}`).join(' ')}` : 'CIMR-G5A4015 が登録されていない');
+check('CIMR-G5A4015 の note にアタッチメントの手配コード EZZ08677D・部品 SPAT34271-1・耐振性の注記がある（D114）',
+  ['EZZ08677D', 'SPAT34271-1', '耐振性'].every((w) => g5?.note?.includes(w)), g5?.note);
 
 /**
  * 旧機種は置換え資料からしか起こせない。FR-E700 の30件は資料（BCN-C21002-214C）に容量の欄があり、
@@ -431,6 +464,36 @@ check('SC-N6（電流あり）の候補では、容量で比べた SC-6N が電�
 check('定格が何も無い HI-10E5 は候補0件で、ほかの型式の候補にも出ない（値の不在を一致とみなさない）',
   cCands('HI-10E5').length === 0 && devicesOf('contactor').every((m) => !cCands(m.model).includes('HI-10E5')),
   cCands('HI-10E5').join(' '));
+
+/* ---- 9. 2026-12-14 の写真の電磁接触器（D114） ---- */
+
+/**
+ * HI-35E は銘板に Ith=75A とコイルしか無い。Ith を定格使用電流として読むと、75A 前後の接触器が候補に出る。
+ * HI-10E5 と同じく、定格をキーごと持たず候補0件のままであること。
+ */
+check('定格が何も無い HI-35E は候補0件で、ほかの型式の候補にも出ない（Ith=75A を定格として読まない。D114）',
+  !!cByModel.get('HI-35E') && cCands('HI-35E').length === 0
+  && devicesOf('contactor').every((m) => !cCands(m.model).includes('HI-35E')),
+  cByModel.get('HI-35E') ? cCands('HI-35E').join(' ') : 'HI-35E が登録されていない');
+
+/**
+ * HI-25ETU は AC3 220V の欄の 5.5kW・26A を持つ。括弧付きの 7.5kW・35A は意味が資料で読めないので持たない。
+ * 括弧の値が入ると、1つ上の容量（7.5kW 級）の接触器が候補に寄る。
+ */
+const hi25 = cByModel.get('HI-25ETU');
+check('HI-25ETU は AC3 220V の欄の 5.5kW・26A を持ち、括弧付きの 7.5kW・35A を持たない（D114）',
+  hi25?.specs.ratedPowerKW === 5.5 && hi25?.specs.ratedCurrentA === 26, JSON.stringify(hi25?.specs));
+
+/**
+ * 三菱 S-K21 は生産終了品のページの表「S-A21 ｜ S-K21 ｜ 推奨代替品 S-T21」の後継。
+ * 定格を持たないので、候補はメーカー指定の後継（バイパス）の1件だけになる。
+ */
+const sk21 = cByModel.get('S-K21');
+const sk21Cands = sk21 ? computeCompatibles(sk21, ccat) : [];
+check('三菱 S-K21 は生産終了で、後継が S-T21。候補は後継の S-T21 の1件だけ（D114）',
+  sk21?.discontinued === true && store.byId.get(sk21?.successorId)?.model === 'S-T21'
+  && sk21Cands.length === 1 && sk21Cands[0].model === 'S-T21' && sk21Cands[0].isSuccessor === true,
+  `S-K21 → ${sk21Cands.map((c) => c.model).join(' ') || '(0件)'}`);
 
 console.log('');
 if (failures.length) {

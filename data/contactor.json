@@ -3135,6 +3135,31 @@
     }
   },
   {
+    "id": "MIT-SK21",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-K21",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST21",
+    "note": "三菱電機の低圧開閉器の旧機種情報（生産終了品）のページの電磁接触器の表で、MS-K シリーズの形名 S-K21 の推奨代替品は S-T21（D114）。定格・補助接点はメーカー資料で確かめていない（外形図は会員限定）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "依頼者が撮影した現物の写真（2026-12-14 受領。D95）。銘板の表記 S-K21 のまま登録した。製造番号・ロット番号・札（TAG）・盤の名札・修理票・手書きの日付や貼り紙は書き写していない。生産終了品として、三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の「電磁接触器」の表、標準形（交流操作）電磁接触器の行「S-A21 ｜ S-K21 ｜ 推奨代替品 S-T21」に形名がある（2026-12-14 に読んだ）。",
+        "checkedAt": "2026-12-14"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
     "id": "MIT-SN11",
     "category": "contactor",
     "maker": "三菱電機",
@@ -3264,6 +3289,59 @@
       "specs": {
         "state": "unverified",
         "srcNote": "定格と操作コイルは銘板の表記だけで、メーカーの資料で確かめていない（D105）。"
+      }
+    }
+  },
+  {
+    "id": "YAS-HI35E",
+    "category": "contactor",
+    "maker": "安川電機",
+    "model": "HI-35E",
+    "modelStatus": "catalog-confirmed",
+    "note": "銘板の表記：Ith=75A、操作コイル 90-100V 50Hz／100-110V 60Hz。銘板に定格使用電流・適用モータ容量の表記が無いので登録していない（Ith の 75A は通電電流で、定格使用電流ではない）。定格が無いため、この型式には互換の候補が出ず、ほかの型式の候補にも出ない。補助接点は銘板に構成の表記が無いので登録していない。資料か定格の分かる写真があれば足す。",
+    "specs": {
+      "coil": "AC90〜100V 50Hz／AC100〜110V 60Hz"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcNote": "依頼者が撮影した現物の写真（2026-12-14 受領。D95）。銘板の TYPE の表記 HI-35E のまま登録した。製造番号・ロット番号・札（TAG）・盤の名札・修理票・手書きの日付や貼り紙は書き写していない。公式の仕様書・カタログは確かめていない。銘板の情報だけで登録した（D105・D114）。"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない（D105）"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "操作コイルは銘板の表記だけで、メーカーの資料で確かめていない（D105・D114）。"
+      }
+    }
+  },
+  {
+    "id": "YAS-HI25ETU",
+    "category": "contactor",
+    "maker": "安川電機",
+    "model": "HI-25ETU",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "C-5.5kW",
+    "note": "銘板の表記：Ith=50A、操作コイル 90-100V 50Hz／100-110V 60Hz、AC3 は 220V 5.5(7.5)kW 26(35)A・440V 11kW 25A・550V 11kW 20A、AC4 は 220V 5.5kW 26A・440V 7.5kW 17A・550V 8kW 16A。適用モータ容量と定格使用電流は AC3 220V の欄の値（HI-10-2ETTU と同じく 220V の欄を使った。D106・D114）。括弧付きの値（7.5kW・35A）は意味が資料で読めないので登録していない。Ith の 50A は通電電流で、定格使用電流ではない。補助接点は銘板に構成の表記が無いので登録していない。",
+    "specs": {
+      "ratedCurrentA": 26,
+      "ratedPowerKW": 5.5,
+      "coil": "AC90〜100V 50Hz／AC100〜110V 60Hz"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcNote": "依頼者が撮影した現物の写真（2026-12-14 受領。D95）。銘板の TYPE の表記 HI-25ETU のまま登録した。製造番号・ロット番号・札（TAG）・盤の名札・修理票・手書きの日付や貼り紙は書き写していない。公式の仕様書・カタログは確かめていない。銘板の情報だけで登録した（D105・D114）。"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない（D105）"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "定格と操作コイルは銘板の表記だけで、メーカーの資料で確かめていない（D105・D114）。"
       }
     }
   }
