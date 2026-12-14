@@ -19,9 +19,10 @@
  * インバータだけでなく同じ関数を使う電磁接触器・電磁開閉器でも成り立つ性質なので、
  * 3カテゴリまとめてここで固定する。窓を `Math.max` から基準値（`b`）基準へ
  * 戻すと、基準が小さいほうの向きだけが落ちて非対称になり、この検査が落ちる。
- * サーボユニットも同じ窓を使うが、登録27件すべてが `modelScope:"series"` で
- * 判定対象が0件のため検査は作らない（対象0件のまま PASS する検査になるため。
- * `docs/design-c-legacy-inverters.md` 6-18 節）。
+ * サーボユニットも同じ窓を使うが、窓の対称の検査は作らない。生産中止一覧の27件は
+ * `modelScope:"series"` で判定対象にならず、型式ごとのレコード（D117）で定格出力を持つのは
+ * SGDB-10ADG の1件だけなので、組が作れず対象0件のまま PASS する検査になる
+ * （`docs/design-c-legacy-inverters.md` 6-18 節）。型式ごとの2件の値と生産中止の扱いは 10 で見る。
  *
  * 生産終了の旧機種（FR-E700）は、置換え資料 BCN-C21002-214C にしか載っておらず
  * 定格出力電流・定格容量を持たない。件数と定格の検査は現行品（FR-E800）と分けて
@@ -58,7 +59,9 @@ const inverters = JSON.parse(readFileSync(join(ROOT, 'data', 'inverter.json'), '
 // 同居させてもインバータの判定結果は変わらない。
 const magnets = ['contactor', 'starter']
   .flatMap((c) => JSON.parse(readFileSync(join(ROOT, 'data', `${c}.json`), 'utf8')));
-loadDevices([...inverters, ...magnets]);
+// サーボ（10）も同じ理由で一緒に読む。候補算出は devicesOf('servo') に閉じている
+const servos = JSON.parse(readFileSync(join(ROOT, 'data', 'servo.json'), 'utf8'));
+loadDevices([...inverters, ...magnets, ...servos]);
 
 const cat = getCategory('inverter');
 const all = devicesOf('inverter');
@@ -494,6 +497,48 @@ check('三菱 S-K21 は生産終了で、後継が S-T21。候補は後継の S-
   sk21?.discontinued === true && store.byId.get(sk21?.successorId)?.model === 'S-T21'
   && sk21Cands.length === 1 && sk21Cands[0].model === 'S-T21' && sk21Cands[0].isSuccessor === true,
   `S-K21 → ${sk21Cands.map((c) => c.model).join(' ') || '(0件)'}`);
+
+/* ---- 10. サーボの型式ごとのレコード（D117） ---- */
+
+/**
+ * SGDB-10ADG・CACR-HR20BB は銘板の値だけで登録した型式ごとのレコード。
+ * 名指しで取り出し、無ければ NG にする（取り出せないまま「値が合わない型式は無い」で
+ * PASS しないように、存在そのものを条件に含める）。
+ */
+const scat = getCategory('servo');
+const sByModel = new Map(devicesOf('servo').map((d) => [d.model, d]));
+const sgdb = sByModel.get('SGDB-10ADG');
+const cacr = sByModel.get('CACR-HR20BB');
+
+/**
+ * 定格出力は銘板の 0.85kW を W で持つ（850）。CACR-HR20BB は kW の表記が写真で読めないので
+ * キーごと持たない（0 や推測の値を入れると、窓の中の型式が候補に出る）。
+ * 電圧クラスは AC-INPUT 200-230V から 200。
+ */
+check('SGDB-10ADG は定格出力 850W・電圧クラス 200、CACR-HR20BB は電圧クラス 200 で定格出力をキーごと持たない（銘板の値。D117）',
+  !!sgdb && !!cacr
+  && sgdb.specs?.ratedPowerW === 850 && sgdb.specs?.voltClass === 200 && sgdb.specs?.voltage === '3相200〜230V'
+  && cacr.specs?.voltClass === 200 && cacr.specs?.voltage === '3相200〜230V' && !('ratedPowerW' in (cacr.specs ?? {}))
+  && !('modelScope' in sgdb) && !('modelScope' in cacr),
+  `SGDB-10ADG:${JSON.stringify(sgdb?.specs)} CACR-HR20BB:${JSON.stringify(cacr?.specs)}`);
+
+/**
+ * CACR-HR20BB は生産中止一覧の行「CACR-HR□□BAB/BB/…」に当たる。メーカー案内の代替は
+ * Σ-Xシリーズというシリーズ名で型式ではないので、successorId を付けない。
+ * 付けると後継バイパスで候補に出て、シリーズの代わりに1型式を発注番号として読ませる。
+ */
+const cacrCands = cacr ? computeCompatibles(cacr, scat) : null;
+check('CACR-HR20BB は生産中止で、後継（successorId）を持たず、候補は0件（D117）',
+  !!cacr && cacr.discontinued === true && !('successorId' in cacr) && cacrCands.length === 0,
+  cacr ? `discontinued=${cacr.discontinued} successorId=${cacr.successorId} 候補=${cacrCands.map((c) => c.model).join(' ') || '(0件)'}` : 'CACR-HR20BB が登録されていない');
+
+/**
+ * 一覧の行「SGDB-□□AD/VD/DD/AN/AM」に末尾の G が含まれるかは読み取れないので、
+ * 生産中止の印を付けない（付けると「新規発注はできません」と断定する）。
+ */
+check('SGDB-10ADG は生産中止の印を持たない（一覧の行に末尾の G が含まれるか読み取れない。D117）',
+  !!sgdb && !('discontinued' in sgdb) && !('successorId' in sgdb),
+  sgdb ? `discontinued=${sgdb.discontinued} successorId=${sgdb.successorId}` : 'SGDB-10ADG が登録されていない');
 
 console.log('');
 if (failures.length) {

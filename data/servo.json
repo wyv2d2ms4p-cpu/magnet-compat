@@ -779,5 +779,59 @@
         "srcNote": "安川電機 サーボ生産中止機種一覧"
       }
     }
+  },
+  {
+    "id": "SV_SGDB_10ADG",
+    "category": "servo",
+    "maker": "安川電機",
+    "model": "SGDB-10ADG",
+    "modelStatus": "catalog-confirmed",
+    "note": "銘板の表記：SGDB-10ADG、AC-INPUT 200-230V 50/60Hz 3相 8.0A、AC-OUTPUT 0-230V 3相 7.0A、0.85kW(1.14HP)。定格出力は銘板の 0.85kW。安川電機 サーボ生産中止機種一覧に「SGDB-□□AD/VD/DD/AN/AM」（Σシリーズ）の行があるが、型式の末尾の G がこの行に含まれるかは一覧から読み取れないので、生産中止の印は付けていない（D117）。シリーズ名は資料で確かめていないので持たない。",
+    "specs": {
+      "ratedPowerW": 850,
+      "voltage": "3相200〜230V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcNote": "依頼者が撮影した現物の写真（D95）。銘板の型式の表記 SGDB-10ADG のまま登録した。製造番号・検査印・盤の名札・基板の写真の内容は書き写していない。公式の仕様書・カタログは確かめていない。銘板の情報だけで登録した（D105・D117）。"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない（D105）"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "定格出力・電源電圧は銘板の表記（AC-INPUT 200-230V 3相、0.85kW）だけで、メーカーの資料で確かめていない（D105・D117）。電圧クラスは AC-INPUT 200-230V の表記から 200V 級として登録した。"
+      }
+    }
+  },
+  {
+    "id": "SV_CACR_HR20BB",
+    "category": "servo",
+    "maker": "安川電機",
+    "model": "CACR-HR20BB",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "銘板の表記：CACR-HR20BB、AC-INPUT 200-230V 50/60Hz 3相 12.0A、AC-OUTPUT 0-230V 3相 18.8A。kW の表記は写真で一部が隠れて読めないので、定格出力は登録していない（候補は0件）。生産中止は、安川電機 サーボ生産中止機種一覧の行「CACR-HR□□BAB/BB/BBC/SB/SBC/CB/AAB/AB」（HRシリーズ）による：生産中止 2004.9.20、修理対応期限 2014.9.20、メーカー案内の代替 Σ-Xシリーズ。代替はシリーズ名で型式ではないので、後継は付けていない（D117）。シリーズ名は銘板で確かめていないので持たない。",
+    "specs": {
+      "voltage": "3相200〜230V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcNote": "依頼者が撮影した現物の写真（D95）。銘板の型式の表記 CACR-HR20BB のまま登録した。製造番号・検査印・盤の名札・基板の写真の内容は書き写していない。公式の仕様書・カタログは確かめていない。銘板の情報だけで登録した（D105・D117）。生産中止の出典は 安川電機 サーボ生産中止機種一覧（data/servo.json の SVD_CACRHRBAB_2004 と同じ行）。"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない（D105）"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は銘板の表記（AC-INPUT 200-230V 3相）だけで、メーカーの資料で確かめていない（D105・D117）。電圧クラスは AC-INPUT 200-230V の表記から 200V 級として登録した。定格出力は銘板の kW の表記が読めないので持たない。"
+      }
+    }
   }
 ]
