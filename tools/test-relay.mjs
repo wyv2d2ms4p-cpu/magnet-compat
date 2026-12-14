@@ -2,7 +2,8 @@
  * リレー（`relay`）の候補の条件と段の振り分けの検査。
  *
  * 設計は `docs/design-photo-batch-2026-12-13.md` 7章（D110）。守っていること：
- * - 登録した型式は 7-1 の4件だけ（多くても少なくても落ちる。写真に無い構成の型式を作っていない）
+ * - 登録した型式は 7-1 の4件と MM2XP-JE の5件だけ（多くても少なくても落ちる。写真に無い構成の型式を作っていない）
+ * - MM2XP-JE は銘板の情報（コイル AC220V）だけで登録し、資料で確かめられない値（取付・接点・定格・極性・外形・シリーズ名）を持たない
  * - 候補にする条件（取付の形・コイル・接点がまかなえる）を満たさない組は、どの段にも出ない
  * - 接点のまかなえる式 `max(0, 基準a−候補a) + max(0, 基準b−候補b) + 基準c ≤ 候補c` の境界（基準の c は 7-3 で足した）
  * - 接点の構成まで同じなら上の段、違えば下の段（配線変更）で、やることに「配線を変える」が出る
@@ -44,28 +45,47 @@ const SH_4A = byId.get('FUJI-SH4G-DC24-4A');
 const SH_2A2B = byId.get('FUJI-SH4G-DC24-2A2B');
 const SCH4XG = byId.get('FUJI-SCH4XG');
 const MY4ZN = byId.get('OMRON-MY4ZN-DC24');
+const MM2XP = byId.get('OMRON-MM2XP-JE');
 
 console.log('リレーの検査\n');
 
 /**
- * 登録件数と id（D110 7-1）。検査の中に書き写すのは、7-1 の表が4行で、型式を足すときに設計文書と一緒に
+ * 登録件数と id（D110 7-1 の4件と、2026-12-14 の写真の MM2XP-JE）。検査の中に書き写すのは、型式を足すときに
  * ここを直す約束にするため（構成表から写真に無い型式を作ると、ここで落ちる）。
  */
-const WANT_IDS = ['FUJI-SH4G-DC24-4A', 'FUJI-SH4G-DC24-2A2B', 'FUJI-SCH4XG', 'OMRON-MY4ZN-DC24'];
-check(`登録は ${WANT_IDS.length} 件で、id は ${WANT_IDS.join('・')}（登録順。D110 7-1）`,
+const WANT_IDS = ['FUJI-SH4G-DC24-4A', 'FUJI-SH4G-DC24-2A2B', 'FUJI-SCH4XG', 'OMRON-MY4ZN-DC24', 'OMRON-MM2XP-JE'];
+check(`登録は ${WANT_IDS.length} 件で、id は ${WANT_IDS.join('・')}（登録順）`,
   JSON.stringify(all.map((d) => d.id)) === JSON.stringify(WANT_IDS), `実際: ${all.map((d) => d.id).join('・')}`);
-check('4件がそろっている（以下の検査の前提）', !!(SH_4A && SH_2A2B && SCH4XG && MY4ZN));
+check('5件がそろっている（以下の検査の前提）', !!(SH_4A && SH_2A2B && SCH4XG && MY4ZN && MM2XP));
 
 {
-  // 型式単位のレコードは、候補の条件に使う3つ（取付・コイル・接点）を必ず持つ。欠けると黙って0件になる
-  const single = all.filter((d) => !isSeriesScope(d));
+  /*
+   * MM2XP-JE は銘板の情報だけで登録した（D105 と同じ扱い）。カタログ「パワーリレー MM」に形MM2XP はあるが -JE の形式は無く、
+   * 形MM2XP の値をこの型式の値にしない。持つ値をキーの一覧で固定するのは、確かめていない値（形MM2XP の接点構成・ソケットなど）を
+   * 後から足したときに、ここで止めるため。
+   */
+  const keys = Object.keys(MM2XP.specs ?? {}).sort();
+  check('MM2XP-JE は登録され、specs はコイル AC220V の1つだけ（接点・取付・接点の定格・極性を持たない）',
+    MM2XP.model === 'MM2XP-JE' && MM2XP.maker === 'オムロン' && JSON.stringify(keys) === JSON.stringify(['coilVoltage'])
+      && MM2XP.specs.coilVoltage === 'AC220V',
+    `model=${MM2XP.model} specs=${JSON.stringify(MM2XP.specs)}`);
+  check('MM2XP-JE は外形・シリーズ名・後継・生産終了の印を持たず、specs・dims の根拠は unverified',
+    !('dims' in MM2XP) && !('series' in MM2XP) && !('successorId' in MM2XP) && !('discontinued' in MM2XP) && !('modelScope' in MM2XP)
+      && MM2XP.evidence?.specs?.state === 'unverified' && MM2XP.evidence?.dims?.state === 'unverified',
+    JSON.stringify(Object.keys(MM2XP)));
+}
+
+{
+  // 型式単位のレコードは、候補の条件に使う3つ（取付・コイル・接点）を必ず持つ。欠けると黙って0件になる。
+  // 例外は銘板の情報だけで登録した MM2XP-JE の1件だけで、名指しで外す（上の検査が、持たないことを確かめている）
+  const single = all.filter((d) => !isSeriesScope(d) && d !== MM2XP);
   const bad = single.filter((d) => {
     const s = d.specs || {};
     const mounts = [Array.isArray(s.sockets) && s.sockets.length > 0, Array.isArray(s.mountHolePatterns) && s.mountHolePatterns.length > 0]
       .filter(Boolean).length;
     return !contactsOf(d) || typeof s.coilVoltage !== 'string' || !s.coilVoltage || mounts !== 1;
   });
-  check(`型式単位の ${single.length} 件はすべて、接点の数 a・b・c（整数）・コイルの表記・取付の形（適用ソケットか取付穴のどちらか一方）を持つ`,
+  check(`型式単位の ${single.length} 件（MM2XP-JE を除く）はすべて、接点の数 a・b・c（整数）・コイルの表記・取付の形（適用ソケットか取付穴のどちらか一方）を持つ`,
     single.length === 3 && bad.length === 0, bad.map((d) => d.model).join('・'));
   const series = all.filter(isSeriesScope);
   check('シリーズ単位は SCH4XG の1件だけで、接点の構成・コイル電圧を持たない（注文の記号で選ぶため。D110 7-1）',
@@ -81,7 +101,7 @@ const tiersById = new Map(all.map((m) => {
     return [m.id, { successor: [], exact: [], classMatch: [], rework: [] }];
   }
 }));
-check(`全 ${all.length} 型式で、段が例外で止まらずに作れる`, all.length === 4 && !tiersError, tiersError);
+check(`全 ${all.length} 型式で、段が例外で止まらずに作れる`, all.length === 5 && !tiersError, tiersError);
 const edges = { successor: [], exact: [], classMatch: [], rework: [] };
 for (const m of all) for (const t of Object.keys(edges)) for (const c of tiersById.get(m.id)[t]) edges[t].push(`${m.model}→${c.model}`);
 
@@ -90,8 +110,19 @@ for (const m of all) for (const t of Object.keys(edges)) for (const c of tiersBy
  * - SH-4/G の 4a と 2a2b は、どちらも c 接点を持たず、互いの b・a をまかなえない（下の検査）
  * - MY4ZN DC24 はソケット形で、SH-4/G は取付穴形（取付の形が違う）
  * - SCH4XG はシリーズ単位で、コアが基準にも候補にもしない（`computeCompatibles`・`tiersOf`）
+ * - MM2XP-JE は取付と接点の値を持たないので、どの組でも候補の条件を満たさない（値が片方に無い組は出さない）
  * 型式が増えて本数が変わったら、この期待値を理由ごと直す。
  */
+{
+  // MM2XP-JE は取付と接点を持たないので、コイルの照合より前に落ちる。同じコイルの写しを相手にしても通らないことで、
+  // 「コイルが違うから出ない」のではなく「値が無いから出ない」ことを確かめる
+  const sameCoilTwin = { ...MY4ZN, id: 'T-AC220', specs: { ...MY4ZN.specs, coilVoltage: 'AC220V' } };
+  const others = [...all.filter((d) => d !== MM2XP), sameCoilTwin];
+  check('MM2XP-JE は、ほかのどの型式（コイル AC220V の写しを含む）とも、どちら向きにも候補にしない（取付・接点の値が無いため）',
+    sameCoil(MM2XP, sameCoilTwin)
+      && others.every((o) => !eligible(MM2XP, o) && !eligible(o, MM2XP) && cat.gate(MM2XP, o, {}) === false && cat.gate(o, MM2XP, {}) === false));
+}
+
 check('実データの段は、後継 0本・すべて一致 0本・分類一致 0本・配線変更 0本',
   Object.values(edges).every((e) => e.length === 0),
   Object.entries(edges).map(([k, v]) => `${k} ${v.length}（${v.join('・')}）`).join(' / '));
