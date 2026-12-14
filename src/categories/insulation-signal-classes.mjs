@@ -17,7 +17,7 @@
  */
 
 /**
- * 分類名の閉じた一覧（12-3。入力20・出力11の31個）。表の行はこの一覧の名前しか使えない。
+ * 分類名の閉じた一覧（12-3。入力21・出力11の32個）。表の行はこの一覧の名前しか使えない。
  * 一覧を別に持つのは、行の分類名の綴り間違いが「どれとも重ならない新しい分類」として
  * 黙って通り、候補が静かに消えるのを検査で落とすため（3-3 の検査4）。
  */
@@ -37,6 +37,9 @@ export const SIGNAL_CLASS_NAMES = {
     // ON-OFFパルス（OFF時5V、ON時1mA）は電圧が同じ 5V なので同じ分類にした（D96）。電流の違いは分類名に入れず、
     // 行の `contactCurrent` と確認項目「接点に流れる電流」で示す。もとの名前「接点入力（検出 5V／10mA）」は WRPP だけの値だった
     '接点・オープンコレクタ入力', '接点入力（検出 5V）', 'ラインドライバ入力',
+    // エムジー AC-AZ4-C の入力（銘板 AC 0-1A）。交流の入力は直流の入力と受ける信号が違うので、どの直流の分類にも
+    // 入れない（D115・D49）。今の登録で同じ分類の型式は他に無く、候補は0件になる（10-1-7 の受け皿と同じ扱い）
+    '交流電流入力 0〜1A',
   ],
   output: [
     '直流電圧出力 0〜10V', '直流電圧出力 0〜5V', '直流電圧出力 1〜5V', '直流電圧出力 ±10V',
@@ -46,7 +49,7 @@ export const SIGNAL_CLASS_NAMES = {
 };
 
 /**
- * 分類表（12-4・12-5 の42行）。1行は「入力か出力か」と「綴り」の組。
+ * 分類表（12-4・12-5 の47行）。1行は「入力か出力か」と「綴り」の組。
  *
  * 出力は `outputSignal`・`output1Signal`・`output2Signal` を1つの欄として扱う（12-2）。
  * 「出力ごとに1台」のとき各台のどちらの出力を使ってもよい（D16）ので、第1出力と第2出力で
@@ -121,6 +124,13 @@ export const SIGNAL_CLASS_ROWS = [
   // 資料に無い値で埋めない（IN-21 の D37 と同じ考え方。比べる組が出たときのカードは「未登録・現物で確認」になる）
   { src: 'IN-26', field: 'input', spelling: '電圧パルス（PEAK TO PEAK電圧検出タイプ、0Vを中心に200mVp-p～50Vp-p）',
     classes: ['電圧パルス入力 0V中心 200mVp-p〜50Vp-p'], mode: 'single' },
+  // 東洋計器 DGP-2・DGP-2F の入力。レンジは型式から決まらず銘板の表記を値にした（D115）ので、綴りも銘板の表記のまま。
+  // 渡辺電機工業の `DC0～10V`・`DC±10V`、エムジーの `0～10V DC` に寄せると、別メーカーが「判定条件がすべて一致」に入る（D49）
+  { src: 'IN-27', field: 'input', spelling: 'DC 0-10V', classes: ['直流電圧入力 0〜10V'], mode: 'single' },
+  { src: 'IN-28', field: 'input', spelling: 'DC -10～0～+10V', classes: ['直流電圧入力 ±10V'], mode: 'single' },
+  // エムジー AC-AZ4-C の入力。型式コード AZ は指定電流レンジで、範囲は銘板の AC 0-1A で確定させた（D115）。
+  // 綴りは同じ型式コード表の電流入力の書き方（`0～500mA AC`）に合わせた（D49）
+  { src: 'IN-29', field: 'input', spelling: '0～1A AC', classes: ['交流電流入力 0〜1A'], mode: 'single' },
   { src: 'OUT-01', field: 'output', spelling: 'DC0～10V', classes: ['直流電圧出力 0〜10V'], mode: 'single' },
   { src: 'OUT-02', field: 'output', spelling: 'DC0～5V', classes: ['直流電圧出力 0〜5V'], mode: 'single' },
   { src: 'OUT-03', field: 'output', spelling: 'DC1～5V', classes: ['直流電圧出力 1〜5V'], mode: 'single' },
@@ -142,6 +152,9 @@ export const SIGNAL_CLASS_ROWS = [
   // M2VS の出力2行。入力と同じく仕様書の表記のまま（D49）。許容負荷抵抗の違いは確認項目で示す（12-7）
   { src: 'OUT-15', field: 'output', spelling: '4～20mA DC', classes: ['直流電流出力 4〜20mA'], mode: 'single' },
   { src: 'OUT-16', field: 'output', spelling: '0～10V DC', classes: ['直流電圧出力 0〜10V'], mode: 'single' },
+  // 東洋計器 DGP-2・DGP-2F の出力。入力（IN-27・IN-28）と同じく銘板の表記のまま（D115・D49）
+  { src: 'OUT-17', field: 'output', spelling: 'DC 0-10V', classes: ['直流電圧出力 0〜10V'], mode: 'single' },
+  { src: 'OUT-18', field: 'output', spelling: 'DC -10～0～+10V', classes: ['直流電圧出力 ±10V'], mode: 'single' },
 ];
 
 /** `specs` のキーから表の欄へ。出力の3つのキーは1つの欄（12-2） */

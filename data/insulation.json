@@ -3381,5 +3381,202 @@
         "srcNote": "電源電圧（AC100V）は銘板の SOURCE の表記だけで、仕様書で確かめていない。仕様書・型式コード表はインターネットで探したが見つからなかった（2026-12-04〜05。docs/sumtak-shc-nameplates.md 2章・3章）。"
       }
     }
+  },
+  {
+    "id": "ISO_DGP_2",
+    "category": "insulation",
+    "maker": "東洋計器",
+    "model": "DGP-2",
+    "series": "DGP",
+    "modelStatus": "catalog-confirmed",
+    "note": "形名の数字（2）は補助電源の記号で、入出力のレンジは注文時に別に指定する（東洋計器 GP シリーズのカタログ p.3・p.6）。同じ形名 DGP-2 で入出力レンジの違う品があるので、交換時は現物の銘板の入出力レンジ（INPUT・OUTPUT）を確かめること。この登録のレンジ（INPUT DC 0-10V・OUTPUT DC 0-10V）は撮影した銘板の表記。",
+    "specs": {
+      "inputSignal": "DC 0-10V",
+      "outputSignal": "DC 0-10V",
+      "outputLoad": "600Ω～∞",
+      "responseUs": 500000,
+      "responseBound": "max",
+      "powerSupply": "AC100/110V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcNote": "依頼者が撮影した現物の銘板の写真（2026-12-14 受領。D95）。銘板の表記 DGP-2、INPUT DC 0-10V（端子 4・5）、OUTPUT DC 0-10V（端子 1・2）、SOURCE AC 100・110V（端子 7・8）、接地 6。形名は銘板の表記のまま登録した。製造番号・TAG・盤の名札は書き写していない。"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcUrl": "https://toyokeiki.co.jp/wp-content/uploads/2025/07/GP_catalogue.pdf",
+        "srcNote": "外形寸法（dims）は持たない。カタログ p.46（GP・MP・HP の本体の外形寸法図）は図で、図の読みは依頼者の確認が済むまで入れない（設計 D59）。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://toyokeiki.co.jp/wp-content/uploads/2025/07/GP_catalogue.pdf",
+        "srcNote": "東洋計器（toyokeiki.co.jp）プラグイン式変換器 GP シリーズのカタログ。p.3 の一覧の注記「□には補助電源の種類を示す記号が入ります」、p.6 アイソレータ DGP-□ の注文時指定事項（補助電源 2＝AC100/110V 50/60Hz、入力 4＝DC0〜10V（入力インピーダンス 1MΩ）、出力 4＝DC0〜10V（負荷抵抗 600Ω〜∞））と性能（応答時間 0.5秒以下 ─ 最終定常値の±1％に収まるまでの時間、許容差 出力スパンの±0.25％以下（周囲温度 23℃））、結線図（1 出力＋・2 出力−・4 入力＋・5 入力−・6 接地・7 電源（＋）・8 電源（−））。入出力のレンジは型式から決まらず、銘板の表記を型式の値として持つ（設計 D115・8-6-6）。信号名は銘板の表記のまま（渡辺電機工業・エムジーの綴りに寄せない。D49）。電源電圧はカタログの表記（AC100/110V）。応答時間は「0.5秒以下」の上限 500000μs を持ち、上限であることを responseBound（max）で示す。入力インピーダンス（1MΩ）は既存の inputResistance と同じ量かを断定できないので持たない（RPPD と同じ扱い）。許容差と端子は持つキーが無いのでここに書いた。"
+      }
+    }
+  },
+  {
+    "id": "ISO_DGP_2F",
+    "category": "insulation",
+    "maker": "東洋計器",
+    "model": "DGP-2F",
+    "series": "DGP-F",
+    "modelStatus": "catalog-confirmed",
+    "note": "形名の数字（2）は補助電源の記号で、入出力のレンジは注文時に別に指定する（東洋計器 GP シリーズのカタログ p.3・p.7）。同じ形名 DGP-2F で入出力レンジの違う品があるので、交換時は現物の銘板の入出力レンジ（INPUT・OUTPUT）を確かめること。この登録のレンジ（INPUT DC -10～0～+10V・OUTPUT DC -10～0～+10V）は撮影した銘板の表記。",
+    "specs": {
+      "inputSignal": "DC -10～0～+10V",
+      "outputSignal": "DC -10～0～+10V",
+      "responseUs": 500,
+      "responseBound": "max",
+      "powerSupply": "AC100/110V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcNote": "依頼者が撮影した現物の銘板の写真（2026-12-13 受領。D95）。銘板の表記 DGP-2F、INPUT DC -10〜0〜+10V、OUTPUT DC -10〜0〜+10V、SOURCE AC 100・110V。形名は銘板の表記のまま登録した。製造番号・TAG・盤の名札は書き写していない。"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcUrl": "https://toyokeiki.co.jp/wp-content/uploads/2025/07/GP_catalogue.pdf",
+        "srcNote": "外形寸法（dims）は持たない。カタログ p.46（GP・MP・HP の本体の外形寸法図）は図で、図の読みは依頼者の確認が済むまで入れない（設計 D59）。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://toyokeiki.co.jp/wp-content/uploads/2025/07/GP_catalogue.pdf",
+        "srcNote": "東洋計器（toyokeiki.co.jp）プラグイン式変換器 GP シリーズのカタログ。p.3 の一覧の注記「□には補助電源の種類を示す記号が入ります」、p.7 高速アイソレータ DGP-□F の注文時指定事項（補助電源 2＝AC100/110V 50/60Hz）と性能（応答時間 500μsec以下（0→90％）、許容差 出力スパンの±0.25％以下（周囲温度 23℃））、結線図（1 出力＋・2 出力−・4 入力＋・5 入力−・6 接地・7 電源（＋）・8 電源（−））。入出力のレンジは型式から決まらず、銘板の表記を型式の値として持つ（設計 D115・8-6-6）。±10V は p.7 の入力・出力の標準の表（1〜8）に無く「9 その他」に当たるので、表の入力インピーダンス・負荷抵抗は当てはめず持たない。信号名は銘板の表記のまま（「～」はこのリポジトリの信号名と同じ U+FF5E。D49）。電源電圧はカタログの表記（AC100/110V）。応答時間は「500μsec以下」の上限 500μs を持ち、上限であることを responseBound（max）で示す。"
+      }
+    }
+  },
+  {
+    "id": "ISO_SVH_44_C",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "SVH-44-C",
+    "series": "SVH",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "ISO_SV_44_C",
+    "specs": {
+      "inputSignal": "0～10V DC",
+      "outputSignal": "0～10V DC",
+      "powerSupply": "AC110V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcNote": "依頼者が撮影した現物の銘板の写真（2026-12-14 受領。D95）。銘板の表記 M・UNIT、SVH-44-C、DC 0-10V → DC 0-10V、AC 110V。形名は銘板の表記のまま登録した。製造番号・TAG・盤の名札は書き写していない。"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。SVH の仕様書・外形図が見つからない。"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=S",
+        "srcNote": "入力・出力・電源は銘板の表記だけで、仕様書で確かめていない（SVH の仕様書が見つからない）。信号名は同じメーカーの後継 SV-44-C と同じ綴り（0～10V DC）、電源電圧は既存の表記（AC110V）で持つ。応答時間は資料が無いので持たない。生産終了と後継は、エムジーの代替機種一覧（生産終了機種 ｜ 代替機種・参考推奨機種）の行「SVH ｜ SV」による（2026-12-14 に確認）。一覧は系列の対応で、型式コードの対応は書かれていない。後継を SV-44-C（同じ型式コード 44-C）にしたのは設計 D115 の決定。"
+      }
+    }
+  },
+  {
+    "id": "ISO_KVS_4A_C",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "KVS-4A-C",
+    "series": "KVS",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "壁取付/DINレール 共用",
+    "specs": {
+      "inputSignal": "0～10V DC",
+      "inputResistance": "1MΩ以上",
+      "outputSignal": "4～20mA DC",
+      "outputLoad": "750Ω以下",
+      "responseUs": 500000,
+      "responseBound": "max",
+      "powerSupply": "AC110V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcNote": "依頼者が撮影した現物の銘板の写真（2026-12-14 受領。D95）。銘板の表記 KVS-4A-C、0-10V DC → 4-20mA DC、110V AC。形名は銘板の表記のまま登録した。製造番号・TAG・盤の名札は書き写していない。"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcUrl": "https://www.mgco.jp/mssjapanese/PDF/NS/K/nskvs.pdf",
+        "srcNote": "外形寸法（dims）は持たない。仕様書 NS-3511 Rev.15 p.1・p.3 の寸法は外形図の中の数値で、図の読みは依頼者の確認が済むまで入れない（設計 D59）。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mgco.jp/mssjapanese/PDF/NS/K/nskvs.pdf",
+        "srcNote": "エムジー 仕様書 KVS（NS-3511 Rev.15）型式コード表（①＝4：0～10V DC（入力抵抗 1MΩ以上）／②＝A：4～20mA DC（負荷抵抗 750Ω以下）／③＝C：110V AC／④＝無記入：標準応答形 0.5s以下（応答時間 0→90%）・オプション仕様なし）。取付は「壁またはDINレール取付」、基準精度 ±0.1％。電源電圧の登録値は既存の表記（AC110V）。応答時間は原文「0.5s以下」の上限 500000μs を持ち、上限であることを responseBound（max）で示す。信号名は型式コード表の表記から括弧の中を除いたもの（D49）。"
+      }
+    }
+  },
+  {
+    "id": "ISO_KVS_A4_C",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "KVS-A4-C",
+    "series": "KVS",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "壁取付/DINレール 共用",
+    "specs": {
+      "inputSignal": "4～20mA DC",
+      "inputResistance": "250Ω",
+      "outputSignal": "0～10V DC",
+      "outputLoad": "1000Ω以上",
+      "responseUs": 500000,
+      "responseBound": "max",
+      "powerSupply": "AC110V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcNote": "依頼者が撮影した現物の銘板の写真（2026-12-14 受領。D95）。銘板の表記 KVS-A4-C、4-20mA DC 250Ω → 0-10V DC、110V AC。形名は銘板の表記のまま登録した。製造番号・TAG・盤の名札は書き写していない。"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcUrl": "https://www.mgco.jp/mssjapanese/PDF/NS/K/nskvs.pdf",
+        "srcNote": "外形寸法（dims）は持たない。仕様書 NS-3511 Rev.15 p.1・p.3 の寸法は外形図の中の数値で、図の読みは依頼者の確認が済むまで入れない（設計 D59）。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mgco.jp/mssjapanese/PDF/NS/K/nskvs.pdf",
+        "srcNote": "エムジー 仕様書 KVS（NS-3511 Rev.15）型式コード表（①＝A：4～20mA DC（入力抵抗 250Ω）／②＝4：0～10V DC（負荷抵抗 1000Ω以上）／③＝C：110V AC／④＝無記入：標準応答形 0.5s以下（応答時間 0→90%）・オプション仕様なし）。入力仕様「電流入力：入力端子取付用の抵抗器（0.5W）が付属します」。取付は「壁またはDINレール取付」、基準精度 ±0.1％。電源電圧の登録値は既存の表記（AC110V）。応答時間は原文「0.5s以下」の上限 500000μs を持ち、上限であることを responseBound（max）で示す。信号名は型式コード表の表記から括弧の中を除いたもの（D49）。"
+      }
+    }
+  },
+  {
+    "id": "ISO_AC_AZ4_C",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "AC-AZ4-C",
+    "series": "AC",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "壁取付/DINレール 共用",
+    "specs": {
+      "inputSignal": "0～1A AC",
+      "inputResistance": "0.5Ω",
+      "outputSignal": "0～10V DC",
+      "outputLoad": "1000Ω以上",
+      "responseUs": 700000,
+      "responseBound": "max",
+      "powerSupply": "AC110V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcNote": "依頼者が撮影した現物の銘板の写真（2026-12-14 受領。D95）。銘板の表記 AC-AZ4-C、AC 0-1A → DC 0-10V、AC 110V。形名は銘板の表記のまま登録した。製造番号・TAG・盤の名札は書き写していない。"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcUrl": "https://www.mgco.jp/mssjapanese/PDF/NS/A/nsac.pdf",
+        "srcNote": "外形寸法（dims）は持たない。仕様書 NS-1361 Rev.19 p.1・p.3 の寸法は外形図の中の数値で、図の読みは依頼者の確認が済むまで入れない（設計 D59）。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mgco.jp/mssjapanese/PDF/NS/A/nsac.pdf",
+        "srcNote": "エムジー 仕様書 AC 交流入力変換器（NS-1361 Rev.19）型式コード表（①＝AZ：指定電流レンジ（0%入力は0mAであること）／②＝4：0～10V DC（負荷抵抗 1000Ω以上）／③＝C：110V AC／④＝無記入：入力指示計なし・オプション仕様なし）。AZ は指定レンジなので、入力レンジ 0～1A は銘板の表記（AC 0-1A）で確定させた（設計 D115。8-6-6 の「銘板でレンジが確定すれば登録できる」）。綴りは同じ型式コード表の電流入力の書き方（例 AD：0～500mA AC）に合わせた（D49）。入力抵抗は入力仕様の表「入力スパン 1A以下：0.5Ω」（製作可能範囲 0～1A AC）。応答時間 0.7s以下（0→90%）の上限 700000μs を持ち、上限であることを responseBound（max）で示す。基準精度 ±0.4%、入力周波数範囲 40Hz～1kHz、実効値演算形。取付は「壁またはDINレール取付」。電源電圧の登録値は既存の表記（AC110V）。"
+      }
+    }
   }
 ]

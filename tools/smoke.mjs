@@ -196,8 +196,8 @@ check('絶縁変換器のカテゴリチップが出る',
   (await page.$('[data-act="cat"][data-v="insulation"]')) !== null, chips.join(','));
 
 const isoCount = await page.$eval('[data-act="cat"][data-v="insulation"] .cnt', (e) => Number(e.textContent));
-check('絶縁変換器が90件で表示される（MTT MS3749 14件 + 渡辺電機工業 WVP-DS/DE/DZ 41件・WVP-FZH 1件・WGP-DS/DE 9件・WGP-FZ 3件・WGP-MS 4件・WGP-FV 2件 + エムジー WRPP 1件・RPPD 5件・M2VS 6件・SV 1件 + サムタク SHC 3件）',
-  isoCount === 90, `実際 ${isoCount}件`);
+check('絶縁変換器が96件で表示される（MTT MS3749 14件 + 渡辺電機工業 WVP-DS/DE/DZ 41件・WVP-FZH 1件・WGP-DS/DE 9件・WGP-FZ 3件・WGP-MS 4件・WGP-FV 2件 + エムジー WRPP 1件・RPPD 5件・M2VS 6件・SV 1件・SVH 1件・KVS 2件・AC 1件 + サムタク SHC 3件 + 東洋計器 DGP 1件・DGP-F 1件）',
+  isoCount === 96, `実際 ${isoCount}件`);
 
 /**
  * ②の仕様欄を「ラベル → 値」の組で DOM 順のまま拾う。
@@ -3067,6 +3067,66 @@ check('リミットスイッチの②の出典の欄は「寸法 未確認」の
     shots.length === 3 && confirmBad.length === 0,
     confirmBad.map(({ model, dims, res }) => `${model}: ② ${dims.confirm?.headBadges.join(',')} ③ ${dims.result?.headBadges.join(',')}`
       + ` ／ 警告 ${dims.confirm?.warns.join(' / ')} ／ 電源電圧 ${res.specOf('電源電圧')} ／ 図の場所 ${dims.confirm?.dimNone}`).join(' | '));
+}
+
+/* ---- 絶縁変換器: 2026-12-14 の写真の型式（docs/design-photo-batch-2026-12-13.md 13章。D115） ---- */
+
+/**
+ * 東洋計器 DGP-2・DGP-2F は、形名の数字が補助電源の記号で、入出力のレンジは注文時に別に指定する（カタログ p.3・p.6・p.7）。
+ * 同じ形名でレンジの違う品があるので、②に「現物の銘板の入出力レンジを確かめる」注意を出す（D115）。
+ * 注意は `note`（②の型式名の直下の枠）で出すので、**その枠から**読む。`#app` 全体の文字列で見ると、
+ * 出典の行（`evidence.specs.srcNote`）にある語で通ってしまう（`confirmSpecRows` の JSDoc と同じ理由）。
+ * あわせて、仕様欄の入力信号・出力信号が銘板のレンジ（綴りは銘板の表記のまま。D49）で出ることを見る。
+ * 注意だけ出てレンジが仕様欄から消えると、現物と何を比べるのかが画面に無くなるため。
+ *
+ * エムジー SVH-44-C は生産終了で、後継は SV-44-C（代替機種一覧の「SVH ｜ SV」。D115）。②の生産終了の注意に
+ * 「後継は SV-44-C です」が出て、後継品の欄が SVH-44-C → SV-44-C になることを見る。
+ * どの型式にも着かなければ NG（型式の名前違いで、見る相手が0のまま PASS しないため）。
+ */
+{
+  const RANGE_NOTE = '現物の銘板の入出力レンジ（INPUT・OUTPUT）を確かめること';
+  const DGP = [
+    { model: 'DGP-2', input: 'DC 0-10V', output: 'DC 0-10V' },
+    { model: 'DGP-2F', input: 'DC -10～0～+10V', output: 'DC -10～0～+10V' },
+  ];
+  const errorsBefore = consoleErrors.length;
+  const walkErrors = [];
+  const readConfirm = async (model) => {
+    await gotoCategory('insulation');
+    await search(model);
+    const reached = await page.waitForSelector('.model.big', { timeout: 3000 })
+      .then(async () => (await page.textContent('.model.big')).trim() === model, () => false);
+    if (!reached) return { reached: false };
+    const view = await page.evaluate(() => ({
+      notes: [...document.querySelectorAll('#app .note')].map((e) => e.textContent.replace(/\s+/g, ' ').trim()),
+      warns: [...document.querySelectorAll('#app .warn')].map((e) => e.textContent.replace(/\s+/g, ' ').trim()),
+      chain: [...document.querySelectorAll('#app .cmp-info')].map((e) => e.textContent.replace(/\s+/g, ' ').trim())
+        .find((t) => t.startsWith('後継品')) ?? null,
+    }));
+    return { reached, ...view, specs: Object.fromEntries(await confirmSpecRows()) };
+  };
+  const dgpShots = [];
+  for (const d of DGP) {
+    try { dgpShots.push({ ...d, v: await readConfirm(d.model) }); } catch (e) {
+      walkErrors.push(`${d.model}: ${e.message.split('\n')[0]}`);
+      dgpShots.push({ ...d, v: { reached: false } });
+    }
+  }
+  let svh = { reached: false };
+  try { svh = await readConfirm('SVH-44-C'); } catch (e) { walkErrors.push(`SVH-44-C: ${e.message.split('\n')[0]}`); }
+  const newErrors = [...consoleErrors.slice(errorsBefore), ...walkErrors];
+  const dgpBad = dgpShots.filter(({ model, input, output, v }) => !(v.reached
+    && v.notes.some((t) => t.includes(RANGE_NOTE) && t.includes(`同じ形名 ${model} で入出力レンジの違う品がある`))
+    && v.specs['入力信号'] === input && v.specs['出力信号'] === output));
+  check(`東洋計器 DGP-2・DGP-2F の②の型式名の下に「${RANGE_NOTE}」（同じ形名でレンジの違う品がある）の注意が出て、`
+    + '仕様欄の入力信号・出力信号が銘板のレンジ（DC 0-10V／DC -10～0～+10V）で出る',
+    dgpShots.length === 2 && dgpBad.length === 0 && newErrors.length === 0,
+    [...dgpBad.map(({ model, v }) => (v.reached ? `${model}: 注意「${v.notes.join(' / ') || 'なし'}」 入力 ${v.specs['入力信号']} 出力 ${v.specs['出力信号']}` : `${model}: 未到達`)),
+      ...(newErrors.length ? [`例外: ${newErrors[0]}`] : [])].join(' | '));
+  check('エムジー SVH-44-C の②に生産終了の注意と「後継は SV-44-C です。」が出て、後継品の欄が SVH-44-C → SV-44-C になる',
+    svh.reached && svh.warns.some((w) => w.includes('この型式は生産終了です。') && w.includes('後継は SV-44-C です。'))
+    && svh.chain === '後継品SVH-44-C → SV-44-C',
+    svh.reached ? `警告: ${svh.warns.join(' / ') || 'なし'} ／ 後継品の欄: ${svh.chain ?? 'なし'}` : '未到達');
 }
 
 /* ---- 通信変換器: 製品ページの説明文だけで登録した PSI-MOS-PROFIB/FO 850 E（docs/design-photo-batch-2026-12-13.md 9章の D112） ---- */

@@ -79,16 +79,17 @@ console.log('見る性質は「候補の応答時間は基準以下（同じか�
  * **その前提そのものを検査にする**。データが減って再び全件同値に戻ったら、
  * 下の非対称性の検査は真になってしまうが、この検査が落ちる。
  *
- * **値の通り数は 3 → 4 → 5 に増えた。** WGP-DE（120μs）を足したため
+ * **値の通り数は 3 → 4 → 5 → 6 に増えた。** WGP-DE（120μs）を足したため
  * （PR #40 時点 1通り → PR #41 で 3通り → PR #41 の後 4通り）、さらにエムジー M2VS の標準応答形
- * （上限 500000μs。`responseBound: 'max'`。D51）を足して5通り。ここを
+ * （上限 500000μs。`responseBound: 'max'`。D51）を足して5通り。エムジー AC-AZ4-C（仕様書 NS-1361 Rev.19 の
+ * 「応答時間：0.7s以下」の上限 700000μs。D115）を足して6通り（同じ PR の DGP-2F の 500μs以下は既存の 500 と同じ値）。ここを
  * `>= 2` のような緩い条件にせず**実数を書く**のは、検査名がそのまま
  * 「いま何段階あるか」の記述になるようにするため。データを足して段階が増えたら
  * この行を数え直して更新する（`npm run check` の出力に検査名として並ぶ）。
  * 通り数だけでなく値の並びも突き合わせる。M2VS の 500000 を別の値に書き換えても通り数は5のままなので、
  * 数だけでは 500000（資料の「0.5s以下」の上限）が落ちたことに気づけない。
  */
-const EXPECTED_RESPONSE_US = [120, 500, 25000, 200000, 500000];
+const EXPECTED_RESPONSE_US = [120, 500, 25000, 200000, 500000, 700000];
 const withResponse = all.filter((d) => typeof d.specs?.responseUs === 'number');
 const distinct = [...new Set(withResponse.map((d) => d.specs.responseUs))].sort((a, b) => a - b);
 check(`応答時間を持つ型式が${EXPECTED_RESPONSE_US.length}通りの値を持つ（${EXPECTED_RESPONSE_US.join('／')}μs。保有 ${withResponse.length} 件）`,

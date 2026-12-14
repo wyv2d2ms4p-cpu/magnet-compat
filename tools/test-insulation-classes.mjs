@@ -110,7 +110,8 @@ check(`絶縁変換器の「判定条件がすべて一致」の辺 ${exactEdges
 /**
  * パルス側は D1（入力 14 は接点を含まない扱い）・D4（coveredBy・overlap も出す）・D5 の組み合わせで2本（12-8）。
  * アナログ側は M2VS と渡辺電機工業の組（`docs/design-insulation-converter.md` 14-9 の表の36本）と、
- * SV-44-C と渡辺電機工業の組（16-2 の5本。SV が基準の向きだけ）。
+ * SV-44-C と渡辺電機工業の組（16-2 の5本。SV が基準の向きだけ）と、2026-12-14 の写真の登録（D115）で足した
+ * 東洋計器 DGP-2・DGP-2F、エムジー KVS-4A-C・KVS-A4-C の組（下の `D115_LOWER_TABLE`）。
  * 本数を名前に入れる。データを足して変わったら数え直して、12-8・14-9 と合わせる。
  *
  * アナログ側は本数だけでなく、14-9 の表の組と集合で突き合わせる。M2VS の行の分類を変えると組が入れ替わっても
@@ -137,14 +138,31 @@ const M2VS_LOWER_TABLE = [
  * M2VS の表とは別の配列にしたのは、どの登録で足した辺かを表の形のまま文書の節と対応させるため。
  */
 const SV_LOWER_TABLE = [
-  [['SV-44-C'], ['WGP-DS-15P-1', 'WVP-DE-15P-4', 'WVP-DS-15P-1', 'WVP-DS-15P-4', 'WVP-DZ-15P-1']],
+  [['SV-44-C'], ['DGP-2', 'WGP-DS-15P-1', 'WVP-DE-15P-4', 'WVP-DS-15P-1', 'WVP-DS-15P-4', 'WVP-DZ-15P-1']],
 ];
-const wantAnalog = new Set([...M2VS_LOWER_TABLE, ...SV_LOWER_TABLE].flatMap(([bases, cands]) => bases.flatMap((b) => cands.map((c) => `${b} → ${c}`))));
+/**
+ * D115（`docs/design-photo-batch-2026-12-13.md` 13章）で足した型式の組。基準 × 候補。
+ * どの組も、分類が同じで（銘板・型式コード表の綴りは寄せていない。D49）、候補の応答時間が基準と同じか速いものだけ。
+ *   - DGP-2（0.5秒以下＝上限 500000μs）は、同じ上限の SV-44-C と両向き、速い渡辺電機工業の DC0～10V の5型式へ片向き
+ *   - DGP-2F（500μs以下）は、500μs の WVP-DE-25R-1 と両向き、120μs の WGP-DE-25R-1 へ片向き、25ms・500μs の WVP の DC±10V から片向き
+ *   - KVS（0.5s以下）は、速い渡辺電機工業の同じ分類の型式へ片向き（逆は KVS が遅いので出ない）。
+ *     同じメーカーの M2VS（約25ms）は綴りが同じなので下の段ではなく判定一致に入り、この表には現れない
+ *   - SVH-44-C は応答時間を持たない（銘板だけ）ので、アナログ側のどの組にも出ない（`responseWithin`）
+ *   - AC-AZ4-C は分類「交流電流入力 0〜1A」の型式が他に無いので、どの組にも出ない（下の専用の検査）
+ */
+const D115_LOWER_TABLE = [
+  [['DGP-2'], ['SV-44-C', 'WGP-DS-15P-1', 'WVP-DE-15P-4', 'WVP-DS-15P-1', 'WVP-DS-15P-4', 'WVP-DZ-15P-1']],
+  [['DGP-2F'], ['WVP-DE-25R-1', 'WGP-DE-25R-1']],
+  [['WVP-DS-25R-1', 'WVP-DS-25R-4', 'WVP-DS-25R-5', 'WVP-DE-25R-1'], ['DGP-2F']],
+  [['KVS-4A-C'], ['WVP-DS-15A-1', 'WVP-DS-15A-4', 'WGP-DS-15A-1']],
+  [['KVS-A4-C'], ['WVP-DS-36P-1', 'WVP-DS-36P-3', 'WVP-DS-36P-4', 'WVP-DS-36P-5', 'WVP-DE-36P-1', 'WGP-DS-36P-1']],
+];
+const wantAnalog = new Set([...M2VS_LOWER_TABLE, ...SV_LOWER_TABLE, ...D115_LOWER_TABLE].flatMap(([bases, cands]) => bases.flatMap((b) => cands.map((c) => `${b} → ${c}`))));
 const gotAnalog = new Set(analogClassEdges.map(edgeName));
 const analogExtra = [...gotAnalog].filter((x) => !wantAnalog.has(x));
 const analogLack = [...wantAnalog].filter((x) => !gotAnalog.has(x));
 check(`分類が一致・違いありの辺は ${classEdges.length} 本（パルス側 ${pulseClassEdges.length} 本＝MS3749-A-D44/H ⇔ WGP-FZ-14FK-1、`
-  + `アナログ側 ${analogClassEdges.length} 本＝M2VS・SV と渡辺電機工業の組で 14-9 と 16-2 の表の ${wantAnalog.size} 本と同じ）`,
+  + `アナログ側 ${analogClassEdges.length} 本＝M2VS・SV・DGP・KVS と渡辺電機工業などの組で 14-9・16-2・D115 の表の ${wantAnalog.size} 本と同じ）`,
   pulseNames.length === 2
   && pulseNames.includes('MS3749-A-D44/H → WGP-FZ-14FK-1') && pulseNames.includes('WGP-FZ-14FK-1 → MS3749-A-D44/H')
   && pulseClassEdges.length + analogClassEdges.length === classEdges.length
@@ -450,12 +468,17 @@ check('下の段でも遅い側へは辿らない：M2VS-A4-R/K/N の下の段�
  * SV-44-C の候補を両向きで固定する（`docs/design-insulation-converter.md` 16-2）。
  * SV は標準応答形（上限 500ms。D51 の `responseBound: 'max'`）なので、同じ分類の5型式はどれも SV より速く、
  * SV を基準にすると下の段に5件が出て、5型式のどれを基準にしても SV は出ない（9-2 の非対称・D5）。
+ * D115 で東洋計器 DGP-2（0.5秒以下＝同じ上限 500000μs、分類も同じ）を足したので、SV と DGP-2 は互いの下の段に出る
+ * （同じ値は「同じか速い」に入る）。SV を候補に出す基準は DGP-2 の1件だけで、それ以外の型式を基準にしても SV は出ない。
+ * 同じ D115 の SVH-44-C は SV を後継に指すが、応答時間を持たないので gate が通さず、SV を候補に出さない（`responseWithin`）。
  * 上の検査（下の段の辺の集合）は SV が基準の向きしか見ないので、逆向きの0件は全件の全段を走査してここで見る。
  * 判定一致の段も見るのは、綴りを渡辺電機工業の `DC0～10V` に寄せると（D49 に反すると）上の段に入るため。
  * SV の応答時間を 25ms などに書き換えると逆向きの辺が生じて落ち、SV を消すと「data に無い」で落ちる。
  */
 const sv = all.find((d) => d.model === 'SV-44-C');
 const SV_WANT = SV_LOWER_TABLE[0][1];
+/** SV を候補に出してよい基準。SV と同じ上限 500000μs で分類が同じ型式（D115 の DGP-2）だけ */
+const SV_REVERSE_WANT = ['DGP-2'];
 const svTiers = sv ? tiersOfModel.get(sv.model) : null;
 const svLowerGot = svTiers ? svTiers.classMatch.map((c) => c.model).sort() : [];
 const svUpperGot = svTiers ? [...svTiers.successor, ...svTiers.exact, ...svTiers.rework].map((c) => c.model) : [];
@@ -464,8 +487,9 @@ const svReverse = sv ? all.filter((m) => m.id !== sv.id).flatMap((m) => {
   return [...t.successor, ...t.exact, ...t.classMatch, ...t.rework].filter((c) => c.id === sv.id).map(() => m.model);
 }) : [];
 check(`SV-44-C の候補は「分類が一致・違いあり」の${SV_WANT.length}件（${SV_WANT.join('・')}）だけで、ほかの段は0件。`
-  + 'どの型式を基準にしても SV-44-C は候補に出ない（SV の上限 500ms が遅い側。9-2・D5）',
-  !!sv && JSON.stringify(svLowerGot) === JSON.stringify([...SV_WANT].sort()) && svUpperGot.length === 0 && svReverse.length === 0,
+  + `SV-44-C を候補に出す基準は同じ上限 500ms の ${SV_REVERSE_WANT.join('・')} だけ（ほかの型式には SV の上限 500ms が遅い側。9-2・D5）`,
+  !!sv && JSON.stringify(svLowerGot) === JSON.stringify([...SV_WANT].sort()) && svUpperGot.length === 0
+  && JSON.stringify(svReverse) === JSON.stringify(SV_REVERSE_WANT),
   !sv ? 'SV-44-C が data に無い'
     : `下の段: ${svLowerGot.join(' / ') || '0件'} / ほかの段: ${svUpperGot.join(' / ') || '0件'} / SV-44-C を候補に出す基準: ${svReverse.join(' / ') || '0件'}`);
 /**
@@ -847,6 +871,64 @@ check(`下の段の全カード（${realLowerCards.length} 枚）の、接点に
   allTodoLines.length === reworkEdges.length && nested.length === 0 && reworkEdges.length === 6 && reworkWithContact.length === reworkEdges.length,
   nested.slice(0, 3).map(({ m, c, t }) => `${m.model} → ${c.model}: ${t}`).join(' / ')
     || `注記が別の文で出るカード ${reworkWithContact.length} 枚`);
+
+
+/* ---- 7. 2026-12-14 の写真の絶縁変換器（docs/design-photo-batch-2026-12-13.md 13章。D115） ---- */
+
+/**
+ * SVH-44-C の後継は SV-44-C（エムジーの代替機種一覧の行「SVH ｜ SV」。D115）。
+ * 型式名ではなく id で指すので、id を打ち間違えると `verify-data` の「successorId が解決する」で落ちるが、
+ * **別の実在の型式を指す打ち間違い**（SV-44-C 以外の id）はそこでは落ちない。後継の先の型式名まで見て固定する。
+ * 生産終了の印が無いと、②の生産終了の注意（後継の文を含む）が出ない（`discontinuedNote`）ので、印も見る。
+ * 後継の SV-44-C 自身が生産終了だと「後継も生産終了」の文に変わるので、SV-44-C が生産終了でないことも見る。
+ *
+ * ③の後継の段にこの組が出ないことも固定する。SVH-44-C は銘板だけの登録で応答時間を持たず、アナログ側の
+ * `responseWithin` は片方が値を持たない組を通さない。絶縁変換器の `gate` は後継品を条件を問わず通す経路を
+ * 持たない（`insulation.mjs` の gate の JSDoc「後継品バイパス … 実例が出てから決める」）。D115 はこの経路を決めて
+ * いないので作らない。経路を作ると決めたら、この検査の後半を書き直す。
+ */
+const svh = all.find((d) => d.model === 'SVH-44-C');
+const svhSucc = svh?.successorId ? all.find((d) => d.id === svh.successorId) : null;
+const svhTiers = svh ? tiersOfModel.get(svh.model) : null;
+const svhShown = svhTiers ? ['successor', 'exact', 'classMatch', 'rework'].flatMap((t) => svhTiers[t].map((c) => `${t}:${c.model}`)) : [];
+check('SVH-44-C は生産終了で、後継（successorId）が SV-44-C を指し、SV-44-C は生産終了でない。'
+  + 'SVH-44-C は応答時間を持たないので、③は4段とも0件（後継の段にも SV-44-C は出ない）',
+  !!svh && svh.discontinued === true && svhSucc?.model === 'SV-44-C' && svhSucc.discontinued !== true
+  && !('responseUs' in (svh.specs ?? {})) && svhShown.length === 0,
+  !svh ? 'SVH-44-C が data に無い'
+    : `生産終了 ${svh.discontinued} / 後継 ${svhSucc?.model ?? 'なし'}（生産終了 ${svhSucc?.discontinued ?? '―'}） / ③ ${svhShown.join(' / ') || '0件'}`);
+
+/**
+ * AC-AZ4-C（交流電流入力 0〜1A。D115）は、分類が同じ型式が他に無いので、基準にしても4段とも0件で、
+ * どの型式を基準にしても候補に出ない（10-1-7 の「候補が0件になる現行品」）。
+ * 分類「交流電流入力 0〜1A」は AC-AZ4-C の行（IN-29）だけが使い、直流のどの分類とも重ならない。
+ * 交流の入力を直流の分類に入れる（綴りを `DC` の行に寄せる、分類を直流電圧・電流の名前にする）と、ここで落ちる。
+ *
+ * 空振りの担保：同じ数え方を、AC-AZ4-C を id と型式名だけ変えて複製した仮想のデータ（`data/` には入れない）に掛けると、
+ * 両向きの辺を見つけること。数え方が辺を拾えない壊れ方や、AC-AZ4-C が gate の別の条件で落ちているだけの形で、
+ * 0本のまま PASS しないため。
+ */
+const AC_MODEL = 'AC-AZ4-C';
+const AC_CLASS = '交流電流入力 0〜1A';
+const ac = all.find((d) => d.model === AC_MODEL);
+const acEdgesOf = (devices, tiersFor, ids) => devices.flatMap((m) => ['successor', 'exact', 'classMatch', 'rework']
+  .flatMap((tier) => tiersFor(m)[tier].filter((c) => ids.has(m.id) || ids.has(c.id)).map((c) => `${m.model} →[${tier}] ${c.model}`)));
+const acGot = ac ? acEdgesOf(all, (m) => tiersOfModel.get(m.model), new Set([ac.id])) : [];
+const acClassUsers = all.filter((d) => typeof d.specs?.inputSignal === 'string'
+  && signalRowOf('input', d.specs.inputSignal).classes.includes(AC_CLASS)).map((d) => d.model);
+const acVirtualGot = (() => {
+  if (!ac) return [];
+  const twin = { ...ac, id: 'VIRTUAL_AC_AZ4_C_TWIN', model: 'AC-AZ4-C（仮想・複製）' };
+  const devices = [...all, twin];
+  loadDevices(devices);
+  try { return acEdgesOf(devices, (m) => computeTiers(m, cat, {}), new Set([ac.id])); } finally { loadDevices(all); }
+})();
+check(`${AC_MODEL} は「${AC_CLASS}」を使う唯一の型式で、基準にしても4段とも0件、どの型式（${all.length} 件）を基準にしても候補に出ない`
+  + '（同じ型式の仮想の複製を足すと両向きに出る）',
+  !!ac && JSON.stringify(acClassUsers) === JSON.stringify([AC_MODEL]) && acGot.length === 0
+  && acVirtualGot.includes(`${AC_MODEL} →[exact] AC-AZ4-C（仮想・複製）`) && acVirtualGot.includes(`AC-AZ4-C（仮想・複製） →[exact] ${AC_MODEL}`),
+  !ac ? `${AC_MODEL} が data に無い`
+    : `分類の使い手: ${acClassUsers.join('・') || '無し'} / 辺: ${acGot.join(' / ') || '0本'} / 仮想の複製での辺: ${acVirtualGot.join(' / ') || '0本'}`);
 
 console.log('');
 if (failures.length) {
