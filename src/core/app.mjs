@@ -16,10 +16,19 @@ const S = {
   mounting: '',
   notFound: false,
   ambiguous: [],
+  // 曖昧一致の切り捨て前の件数。一覧は上限 AMBIGUOUS_MAX 件で切るので、切ったことと本当の件数を言うために持つ
+  ambiguousTotal: 0,
   browse: false,
 };
 
 const ALL = 'すべて';
+
+/**
+ * 曖昧一致の一覧に出す上限。全カテゴリから集めるので短い入力では上限を超えやすい。
+ * 超えたときは黙って切らず、総数と「もう少し入力」を言う（ambiguousPanel）。
+ * 切った先に目的の型式があると、一覧に無いことを「登録が無い」と読まれるため。
+ */
+const AMBIGUOUS_MAX = 20;
 
 function category() {
   return getCategory(S.cat);
@@ -36,15 +45,21 @@ function filtered() {
 /* ---------- 検索 ---------- */
 
 /**
- * 検索欄が見る母集団。
+ * 検索欄が見る母集団。全カテゴリの登録（D118。docs/design-global-search.md）。
+ *
+ * 検索欄は画面の上部に1つだけ置き、選んでいるカテゴリに関わらず全カテゴリから探す
+ * （依頼者の要望「カテゴリに関わらず、型式で全てのカテゴリを検索したい」）。
+ * カテゴリで絞ると、別カテゴリの型式は「見つかりませんでした」になり、登録が無いのか
+ * 選んだカテゴリが違うのかを画面から区別できない。
  *
  * メーカーチップは一覧パネルの絞り込みであって検索欄の絞り込みではない。
  * 以前は lookup() がカテゴリ全体を、suggestions() が絞り込み後を見ており、
  * サジェストに出ない型式が Enter では出るという食い違いがあった。画面外の
- * 絞り込みで候補が消えると取り違えの温床になるので、どちらもカテゴリ全体を見る。
+ * 絞り込みで候補が消えると取り違えの温床になるので、どちらも絞り込みを効かせない。
+ * カテゴリのチップも同じ理由で効かせない（チップは一覧を見るときの絞り込み）。
  */
 function searchPool() {
-  return devicesOf(S.cat);
+  return store.devices;
 }
 
 /**
@@ -54,7 +69,8 @@ function searchPool() {
  * FR-E820-1.5K-1（1.5kW）と FR-E820-15K-1（15kW）が同じ綴りになる。移行元は
  * 先頭一致の1件を無条件に採用していたため、前者では後者の型式に到達できず、
  * インバータでは10倍容量の違う機種を黙って掴んでいた。
- * ここでは複数一致したら確定させず、必ず選ばせる。
+ * ここでは複数一致したら確定させず、必ず選ばせる。カテゴリをまたいでも同じ
+ * （集め方を全カテゴリに広げただけで、完全一致があればそれだけ、という規則は変えない）。
  */
 function lookup(query) {
   const q = normLoose(query);
@@ -65,11 +81,18 @@ function lookup(query) {
   return pool.filter((d) => normLoose(d.model).includes(q));
 }
 
+/** カテゴリの並び順（チップの並び＝登録順）。曖昧一致リストの並べ替えに使う */
+function categoryOrder(d) {
+  return allCategories().findIndex((c) => c.id === d.category);
+}
+
 function doSearch() {
   const hits = lookup(S.q);
   S.ambiguous = [];
+  S.ambiguousTotal = 0;
   S.notFound = false;
   if (hits.length === 1) {
+    // 1件ならそのカテゴリへ切り替えて②へ（切り替えは select が行う）
     select(hits[0].id);
     return;
   }
@@ -78,14 +101,20 @@ function doSearch() {
     // normExact が入力と一致する候補は先頭に出すが、それでも確定はさせない。
     // 小数点を省いた入力（FRE82015K1）は 1.5K ではなく 15K と exact 一致するため、
     // 一致を根拠に確定させると「黙って10倍の機種を掴む」経路が復活する。
+    // 完全一致の中（と外）はカテゴリの並び順にまとめる（D118 の決定）。同じカテゴリの行が
+    // 隣り合うので、行頭のカテゴリ名と合わせて、どのカテゴリの型式かを取り違えにくい。
+    // sort は安定なので、同じカテゴリの中は今までどおり登録順のまま。
     S.ambiguous = [...hits]
-      .sort((a, b) => Number(isExactInput(b)) - Number(isExactInput(a)))
-      .slice(0, 20);
+      .sort((a, b) => (Number(isExactInput(b)) - Number(isExactInput(a)))
+        || (categoryOrder(a) - categoryOrder(b)))
+      .slice(0, AMBIGUOUS_MAX);
+    S.ambiguousTotal = hits.length;
     render();
     return;
   }
+  // 0件。以前はカテゴリの一覧を開いて選ばせたが、全カテゴリで探した結果なので
+  // 開くべきカテゴリが決まらない。今のカテゴリの一覧を開くと、そこに有るかのように読める。
   S.notFound = true;
-  S.browse = true;
   render();
 }
 
@@ -94,10 +123,26 @@ function isExactInput(d) {
   return normExact(d.model) === normExact(S.q);
 }
 
+/**
+ * 型式を確定して②へ。型式のカテゴリへ切り替える。
+ *
+ * ②③はカテゴリの定義（specDefs・gate・rank）で描くので、S.cat を型式のカテゴリに
+ * 合わせずに開くと、別カテゴリの判定で候補を出すことになる。上部の検索欄は全カテゴリから
+ * 集める（D118）ので、Enter の1件一致だけでなく、サジェストや曖昧一致リストの行を
+ * 選んだときも別カテゴリになりうる。だから切り替えは選ぶ経路すべてが通るここで行う。
+ * メーカーの絞り込みと一覧の開閉は前のカテゴリのものなので持ち越さない。
+ */
 function select(id) {
+  const d = store.byId.get(id);
+  if (d && d.category !== S.cat) {
+    S.cat = d.category;
+    S.maker = ALL;
+    S.browse = false;
+  }
   S.matchedId = id;
   S.mounting = '';
   S.ambiguous = [];
+  S.ambiguousTotal = 0;
   S.step = 2;
   render();
 }
@@ -109,6 +154,19 @@ function suggestions() {
   const pre = pool.filter((d) => normLoose(d.model).indexOf(q) === 0);
   const mid = pool.filter((d) => normLoose(d.model).indexOf(q) > 0);
   return [...pre, ...mid].slice(0, 12);
+}
+
+/**
+ * サジェストの行。全カテゴリから出すので、どのカテゴリの型式かを型式より先に出す。
+ *
+ * 曖昧一致の一覧か「見つかりませんでした」が出ている間は出さない。Enter の結果と
+ * 入力中の候補が同じ欄に2つ並ぶと、どちらが検索の結果なのか分からない
+ * （曖昧一致は「選んでください」と言っているのに、上に別の並びの候補が出る）。
+ * 入力が変わると input ハンドラが両方を消すので、そこから先はまたサジェストが出る。
+ */
+function suggestionRows() {
+  if (S.ambiguous.length || S.notFound) return '';
+  return suggestions().map((d) => deviceRow(d, 'pick', { cat: true })).join('');
 }
 
 /* ---------- 画面 ---------- */
@@ -158,9 +216,19 @@ function makerChips() {
  * 曖昧一致リストが「候補どうしで値が割れているスペック」を出すために使う。
  * 主スペック任せにすると、インバータのように主スペック（定格出力電流）が
  * 全件未登録のカテゴリで副表示が系列名に落ち、1.5kW と 15kW が同じ見た目になる。
+ *
+ * opts.cat を真にすると、型式より先にカテゴリ名を出す（「電磁接触器｜S-T100」）。
+ * 上部の検索欄のサジェストと曖昧一致リストは全カテゴリから集めるので、綴りの似た
+ * 別の機器（電磁接触器 S-T100 とサーマルリレー TH-T100 など）が1つの一覧に並ぶ。
+ * カテゴリ名を型式より先に出すのは、D118 で取り違えを防ぐために決めた形。
+ * 主スペックも行の型式のカテゴリで引く。今選んでいるカテゴリの定義で引くと、
+ * 別カテゴリの行に、その行が持たないキーの値（「―」）や別の単位が出る。
  */
 function deviceRow(d, act, opts = {}) {
-  const sd = opts.spec || primarySpec(category());
+  // 登録の無いカテゴリの型式でも行は描く（ラベルの `?.label || d.category`、distinguishingSpec の
+  // `!category` と同じ備え）。primarySpec は undefined で例外になり、一覧ごと描けなくなる
+  const rowCat = getCategory(d.category);
+  const sd = opts.spec || (rowCat ? primarySpec(rowCat) : null);
   const spec = formatSpec(sd, d);
   let sub;
   if (opts.spec) {
@@ -171,8 +239,9 @@ function deviceRow(d, act, opts = {}) {
     sub = esc(spec === '―' && d.series ? d.series : spec);
   }
   const exact = opts.exact ? '<span class="badge b-exact">入力と完全一致</span>' : '';
+  const cat = opts.cat ? `<span class="row-cat">${esc(rowCat?.label || d.category)}</span>｜` : '';
   return `<button class="row" data-act="${act}" data-v="${esc(d.id)}">
-    <span class="row-main"><span class="mono">${esc(d.model)}</span> ${exact}${statusBadges(d)}</span>
+    <span class="row-main">${cat}<span class="mono">${esc(d.model)}</span> ${exact}${statusBadges(d)}</span>
     <span class="row-sub">${esc(d.maker)} ・ ${sub}</span>
   </button>`;
 }
@@ -183,19 +252,34 @@ function deviceRow(d, act, opts = {}) {
  * 「取り違えを防ぐため選んでください」と言う以上、見分ける材料を必ず添える。
  * 候補どうしで値が割れているスペックを1つ選んで全行に併記し、その差が大きい
  * ときは何倍違うのかまで警告文に書く（1.5kW と 15kW の取り違えは誤発注になる）。
+ *
+ * 全カテゴリから集める（D118）ので、見分けるスペックはカテゴリごとに選ぶ。
+ * スペックの定義（キー・単位）はカテゴリのものなので、別カテゴリの行どうしで
+ * 値を比べると、単位の違う数字を並べて「何倍違う」と言うことになる。
+ * 候補が1つのカテゴリに収まるとき（FR-E820 の 1.5K / 15K など）は今までと同じ結果になる。
  */
 function ambiguousPanel() {
   if (!S.ambiguous.length) return '';
-  const sd = distinguishingSpec(category(), S.ambiguous);
+  const groups = new Map();
+  for (const d of S.ambiguous) {
+    if (!groups.has(d.category)) groups.set(d.category, []);
+    groups.get(d.category).push(d);
+  }
+  const specOf = new Map([...groups].map(([id, ds]) => [id, distinguishingSpec(getCategory(id), ds)]));
   // 全候補が完全一致（S-N10 / SN10 のようにハイフン差だけの組）ならバッジは選別の
   // 役に立たないので出さない。一部だけが一致するときに絞り込みの手がかりになる
   const exactCount = S.ambiguous.filter(isExactInput).length;
   const marksExact = exactCount > 0 && exactCount < S.ambiguous.length;
   const rows = S.ambiguous
-    .map((d) => deviceRow(d, 'pick', { spec: sd, exact: marksExact && isExactInput(d) }))
+    .map((d) => deviceRow(d, 'pick', { spec: specOf.get(d.category), exact: marksExact && isExactInput(d), cat: true }))
     .join('');
-  return `<div class="warn"><div>⚠ 入力と同じ綴りに読める型式が ${S.ambiguous.length} 件あります。
-      ${spreadNote(sd, S.ambiguous)}取り違えを防ぐため、目的の型式を選んでください。</div></div>
+  const spread = [...groups].map(([id, ds]) => spreadNote(specOf.get(id), ds)).join('');
+  // 件数の文は切り捨て前の総数を言う。表示した件数を言うと、21件以上でも「20 件あります」になる
+  const total = Math.max(S.ambiguousTotal, S.ambiguous.length);
+  const cut = total > S.ambiguous.length
+    ? `<div class="amber">${total} 件中 ${S.ambiguous.length} 件を表示。型式をもう少し入力してください。</div>` : '';
+  return `<div class="warn"><div>⚠ 入力と同じ綴りに読める型式が ${total} 件あります。
+      ${spread}取り違えを防ぐため、目的の型式を選んでください。</div>${cut}</div>
     <div class="rows">${rows}</div>`;
 }
 
@@ -212,24 +296,33 @@ function spreadNote(sd, devices) {
     約${num(Math.round(ratio * 10) / 10)}倍違います。</b>`;
 }
 
-function viewSearch() {
-  const cat = category();
-  const list = filtered();
-  const sug = suggestions();
-  const empty = devicesOf(S.cat).length === 0;
-
-  let body = `${categoryChips()}
-    <div class="panel">
-      <label class="lbl" for="q">型式を入力</label>
+/**
+ * 上部の検索欄（D118）。
+ *
+ * 型式の欄は画面に1つだけ置き、カテゴリのチップより上に出す（依頼者の要望「型式を記入する欄は
+ * 上部に配置したい」）。チップの下（カテゴリの中）に置くと、選んだカテゴリの中だけを探す欄に読める。
+ * 欄の文言に「全カテゴリから探します」と書くのも同じ理由。
+ */
+function searchPanel() {
+  return `<div class="panel gsearch">
+      <label class="lbl" for="q">型式を入力（全カテゴリから探します）</label>
       <div class="searchbar">
         <input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false"
                value="${esc(S.q)}" placeholder="例: S-T10 / TH-T18 / E2E-X4D1" />
         <button class="btn primary" data-act="search">検索</button>
       </div>
-      <div id="sug">${sug.length ? sug.map((d) => deviceRow(d, 'pick')).join('') : ''}</div>
-      ${S.notFound ? '<div class="warn"><div>該当する型式が見つかりませんでした。下の一覧から選んでください。</div></div>' : ''}
-      ${ambiguousPanel()}
+      <div id="sug">${suggestionRows()}</div>
+      <div id="searchmsg">${S.notFound ? '<div class="warn"><div>全カテゴリで見つかりませんでした。</div></div>' : ''}
+      ${ambiguousPanel()}</div>
     </div>`;
+}
+
+function viewSearch() {
+  const cat = category();
+  const list = filtered();
+  const empty = devicesOf(S.cat).length === 0;
+
+  let body = `${searchPanel()}${categoryChips()}`;
 
   if (empty) {
     body += `<div class="panel empty-note">
@@ -438,9 +531,14 @@ function render() {
       S.q = q.value;
       S.notFound = false;
       S.ambiguous = [];
+      S.ambiguousTotal = 0;
       // iOS Safari 対策: 入力中は全体を再描画せず候補欄だけ差し替える
       const sug = document.getElementById('sug');
-      if (sug) sug.innerHTML = suggestions().map((d) => deviceRow(d, 'pick')).join('');
+      if (sug) sug.innerHTML = suggestionRows();
+      // 前の Enter の結果（曖昧一致の一覧・見つかりませんでした）も消す。状態だけ消して画面に残すと、
+      // 今の入力とは別の入力の結果が、今の入力の結果として読める。再描画はしないので枠ごと空にする
+      const msg = document.getElementById('searchmsg');
+      if (msg) msg.innerHTML = '';
     });
     q.addEventListener('keydown', (e) => {
       if (e.key === 'Enter') { e.preventDefault(); q.blur(); doSearch(); }
@@ -453,7 +551,7 @@ const ACTIONS = {
   cat(v) {
     S.cat = v;
     S.q = ''; S.maker = ALL; S.matchedId = null; S.step = 1;
-    S.notFound = false; S.ambiguous = []; S.browse = false;
+    S.notFound = false; S.ambiguous = []; S.ambiguousTotal = 0; S.browse = false;
   },
   maker(v) { S.maker = v; },
   pick(v) { select(v); return true; },
@@ -461,7 +559,7 @@ const ACTIONS = {
   search() { doSearch(); return true; },
   browse() { S.browse = !S.browse; },
   step(v) { S.step = Number(v); },
-  reset() { S.q = ''; S.matchedId = null; S.mounting = ''; S.step = 1; S.notFound = false; S.ambiguous = []; S.browse = false; },
+  reset() { S.q = ''; S.matchedId = null; S.mounting = ''; S.step = 1; S.notFound = false; S.ambiguous = []; S.ambiguousTotal = 0; S.browse = false; },
 };
 
 export function start() {
