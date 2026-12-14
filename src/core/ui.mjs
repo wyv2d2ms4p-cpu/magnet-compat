@@ -3,6 +3,7 @@ import { esc, num, dimDeltaText, DIM_DELTA_LEAD, successorChain } from './util.m
 import { primarySpec, formatSpec } from './registry.mjs';
 import { evidenceRow, warningFor, stateOf, holdsNoDims } from './evidence.mjs';
 import { CHECK_STATES } from './tiers.mjs';
+import { docLinksOf } from './doclinks.mjs';
 
 export function badge(ok, label, neutralLabel) {
   if (ok === null || ok === undefined) return `<span class="badge ev-dim">? ${esc(neutralLabel || label)}</span>`;
@@ -151,6 +152,37 @@ export function replacementLine(d) {
   if (!r) return '';
   return `<span>置換えには <span class="amber">${esc(r.partType)}</span>
     <span class="amber mono">${esc(r.partModel)}</span> が別途必要です。</span>`;
+}
+
+/**
+ * メーカー公式資料へのボタン（`docs/design-doc-links.md` の D119）。②は既設品、③は候補カードに1つずつ。
+ *
+ * - 資料の無い型式には何も出さない（枠も見出しも）。空の枠を出すと「資料が登録されていない」と
+ *   「資料が無い」の区別が付かないまま、押せない場所が画面に増える。
+ * - 新しいタブで開く（`target="_blank"`）。アプリの画面（②の型式・③の候補）を残したまま資料を読むため。
+ *   `rel="noopener"` は開いた先のページからアプリのタブを操作させないため（出典のリンクと同じ。`evidence.mjs`）。
+ * - 文は「資料名 ページ 節」の形で、ページを必ず入れる。iPhone では `#page=` で目的のページに飛ばない
+ *   ことがあり、ボタンの文だけがページを伝える（D119）。
+ * - 「この資料のとおりに配線すれば使える」とは言わない。資料は確かめるための材料で、置換えの保証ではない。
+ *   見出しの断りは「通信が要る」ことだけにする（アプリはオフラインで動くが、資料はメーカーのサイトにある）。
+ * - 要ログインの資料は、押してからログイン画面に止まって迷わないよう、ボタンに「要ログイン」と出す。
+ *
+ * どのカテゴリでも同じ部品を使う（コア）。出るかどうかはレコードが `docLinks` を持つかだけで決まる。
+ *
+ * @param place `'confirm'`（②）なら置換え資料を出さない（`src/core/doclinks.mjs` の `onConfirm`）
+ */
+export function docLinksBlock(d, place) {
+  const links = docLinksOf(d, { place });
+  if (!links.length) return '';
+  const btn = (l) => {
+    const text = [l.title, l.page, l.section].filter(Boolean).join(' ');
+    return `<a class="doc-link" data-kind="${esc(l.kind)}" href="${esc(l.url)}" target="_blank" rel="noopener">`
+      // 部品の間の空白は文字として残す（flex の行では見た目に出ない）。無いと読み上げやコピーで「配線資料FR-…」と語がつながる
+      + `<span class="dl-kind">${esc(l.kindLabel)}</span> <span class="dl-text">${esc(text)}</span>`
+      + `${l.docNo ? ` <span class="dl-no mono">${esc(l.docNo)}</span>` : ''}`
+      + `${l.loginRequired ? ' <span class="badge ev-warn dl-login">要ログイン</span>' : ''}</a>`;
+  };
+  return `<div class="doc-links"><b>メーカー資料（開くには通信が必要）</b>${links.map(btn).join('')}</div>`;
 }
 
 /** デバイスの note。移行元では一度も描画されていなかった。 */
@@ -408,6 +440,7 @@ export function candidateCard(category, m, c, index) {
     <div class="badges">${badges}</div>
     ${noteBox(c)}
     ${panels}
+    ${docLinksBlock(c, 'card')}
     <div class="evidence">${evidenceRow(c)}</div>
   </div>`;
 }

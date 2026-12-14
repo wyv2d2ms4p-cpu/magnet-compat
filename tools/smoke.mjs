@@ -3309,6 +3309,84 @@ check('寸法未確認なら外形図を描かず理由を明示する', noSvg &
     fq.join(' ／ ') || '問いが無い');
 }
 
+/**
+ * メーカー資料のボタン（D119）を実データの画面で見る。対象は D119 が最初に決めたサーボ・インバータ。
+ *
+ * - 資料を持つ型式（`docLinks`）は、②にボタンが出て href がデータの url・`target="_blank"`・文にページが入る。
+ * - 資料を持たない型式（各カテゴリで候補の出る1台）は、②にも③の全カードにも枠ごと出ない。
+ *
+ * 実データに資料が1件も無い間は前半の対象が0件になるので、件数を名前に出す。ボタンが出ることそのもの
+ * （置換え資料の出し分け・候補カードの描画を含む）は、仮のデータで `tools/test-extensibility.mjs` が見る。
+ * 実データの JSON を node で読むのは、画面の外にある「どの型式が資料を持つか」を決めるため（他の検査と同じ形）。
+ */
+{
+  const { readFileSync: readDocData } = await import('node:fs');
+  const DOC_CATS = ['inverter', 'servo'];
+  const recs = DOC_CATS.flatMap((c) => JSON.parse(readDocData(join(ROOT, 'data', `${c}.json`), 'utf8')))
+    .filter((r) => r.modelScope !== 'series');
+  const holders = recs.filter((r) => Array.isArray(r.docLinks));
+  /**
+   * 型式で②を開く。同じ綴りに読める型式が並ぶ（FR-E820-1.5K-1 と 15K）ときは曖昧一致リストから id で選ぶ。
+   * 入力だけで決めると、別の型式の②を見て検査することになる。
+   */
+  const openConfirm = async (r) => {
+    await gotoCategory(r.category);
+    await search(r.model);
+    const pick = `[data-act="pick"][data-v="${r.id}"]`;
+    await page.waitForSelector(`.model.big, ${pick}`);
+    if (!(await page.$('.model.big'))) await page.click(pick);
+    await page.waitForSelector('.model.big');
+    return (await page.textContent('.model.big')).trim() === r.model;
+  };
+  const holderBad = [];
+  for (const r of holders) {
+    if (!(await openConfirm(r))) { holderBad.push(`${r.model}: ②に到達しない`); continue; }
+    const got = await page.$$eval('#app .doc-links a', (els) => els.map((a) => ({
+      href: a.getAttribute('href'), target: a.getAttribute('target'), text: a.textContent })));
+    // ②に出るのは置換え以外（src/core/doclinks.mjs の onConfirm）
+    const want = r.docLinks.filter((l) => l.kind !== 'replacement');
+    for (const l of want) {
+      const b = got.find((g) => g.href === l.url);
+      if (!b || b.target !== '_blank' || !b.text.includes(l.page)) holderBad.push(`${r.model}: ${l.url}`);
+    }
+    if (got.length !== want.length) holderBad.push(`${r.model}: ボタン ${got.length} 個（データ ${want.length} 件）`);
+  }
+  /*
+   * 資料を持たない型式。②はサーボ・インバータから1台ずつ。③はインバータの1台だけで見る：
+   * 今の実データではサーボのどの型式も③に候補カードが出ない（シリーズ単位は候補にならず、型式ごとの2件は互いの窓の外）ので、
+   * サーボの③では見るカードが無い。③の型式は候補が1枚以上出るものにする（0枚なら落とす。空振りさせない）。
+   */
+  const PROBES = [
+    { cat: 'inverter', model: 'FR-E820-1.5K-1', result: true },
+    { cat: 'servo', model: 'SGDB-10ADG', result: false },
+  ];
+  const holderModels = holders.map((h) => h.model);
+  const noneBad = [];
+  let noneCards = 0;
+  for (const { cat, model, result } of PROBES) {
+    const r = recs.find((x) => x.category === cat && x.model === model);
+    if (!r) { noneBad.push(`${model} が data/${cat}.json に無い`); continue; }
+    if (r.docLinks) { noneBad.push(`${model} は資料を持つ … 資料を持たない型式に替える`); continue; }
+    if (!(await openConfirm(r))) { noneBad.push(`${model}: ②に到達しない`); continue; }
+    const c2 = await page.$$eval('.doc-links', (els) => els.length);
+    if (c2) noneBad.push(`${model}: ②に資料ボタンの枠が ${c2} 個`);
+    if (!result) continue;
+    await page.click('[data-act="step"][data-v="3"]');
+    await page.waitForSelector('#app .card, #app .empty-note');
+    // 資料を持つ型式の候補カードは数えない（候補の資料は候補のカードに出てよい）
+    const plain = await page.$$eval('#app .card', (els, hm) => els
+      .filter((e) => !hm.includes(e.querySelector('.model')?.textContent.trim()))
+      .map((e) => !!e.querySelector('.doc-links')), holderModels);
+    noneCards += plain.length;
+    if (plain.length === 0) noneBad.push(`${model}: ③に資料を持たない候補カードが無い … 候補の出る型式に替える`);
+    if (plain.some(Boolean)) noneBad.push(`${model}: ③の候補カード ${plain.filter(Boolean).length} 枚に資料ボタンの枠`);
+  }
+  check(`サーボ・インバータで資料を持つ型式（${holders.length} 件）の②にボタンが出て href・target="_blank"・文のページがデータどおり`
+    + `／資料を持たない ${PROBES.map((p) => p.model).join('・')} の②と、${PROBES.filter((p) => p.result).map((p) => p.model).join('・')} の③の`
+    + `資料を持たない候補カード（${noneCards} 枚）に枠が出ない`,
+  holderBad.length === 0 && noneBad.length === 0, [...holderBad, ...noneBad].join(' / '));
+}
+
 await browser.close();
 
 console.log('');

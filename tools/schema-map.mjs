@@ -416,8 +416,119 @@ export function discontinuedSeriesIds(rows) {
 export const RECORD_KEYS = [
   'id', 'category', 'maker', 'model', 'series', 'modelStatus', 'modelScope',
   'compatKey', 'dims', 'holes', 'mounting', 'discontinued', 'makerExited',
-  'successorId', 'note', 'replacementNote', 'specs', 'evidence',
+  'successorId', 'note', 'replacementNote', 'specs', 'evidence', 'docLinks',
 ];
+
+/**
+ * メーカー公式資料へのリンク（`docLinks`。`docs/design-doc-links.md` の D119）の要素のキー。
+ *
+ * 必須の5つは、ボタンを押す前に「何の資料の何ページか」が読めるのに要る最小の組。
+ * `page` を必須にするのは、iPhone では `#page=` で目的のページに飛ばないことがあり、
+ * ボタンの文のページ番号だけが頼りになるため（D119）。
+ * 種類（`kind`）の宣言と表示名は画面も使うので `src/core/doclinks.mjs` にある。
+ */
+export const DOC_LINK_REQUIRED_KEYS = ['kind', 'title', 'url', 'page', 'checkedAt'];
+export const DOC_LINK_OPTIONAL_KEYS = ['docNo', 'section', 'loginRequired'];
+
+/**
+ * リンクしてよいドメイン（メーカー公式だけ。販売店・転載サイトは入れない。D119）。
+ *
+ * **サブドメインは許す。** ホスト名が一覧のドメインそのものか、`.` を境にその下にあるもの
+ * （`www.mitsubishielectric.co.jp` は `mitsubishielectric.co.jp` の下）を通す。
+ * 各メーカーの資料は `www.` などのサブドメインから配られていて、ドメインの持ち主はメーカーなので、
+ * サブドメインもメーカーの管理下にある。ホスト名の完全一致にすると、資料を足すたびにサブドメインを
+ * 一覧に足すことになり、一覧が「確かめた公式のドメイン」ではなく「使ったホストの記録」になる。
+ * 境界を `.` で見るのは、`evilmitsubishielectric.co.jp` のように末尾の綴りだけが同じ別のドメインを
+ * 通さないため（`tools/verify-data.mjs` の見本で確かめている）。
+ *
+ * `felib.fujielectric.co.jp` は上の規則で `fujielectric.co.jp` に含まれるが、依頼で名指しされた
+ * 富士電機の資料の置き場なので、一覧から読めるように残す。
+ */
+export const DOC_LINK_DOMAINS = [
+  'mitsubishielectric.co.jp',
+  'fujielectric.co.jp',
+  'felib.fujielectric.co.jp',
+  'e-mechatronics.com',
+  'yaskawa.co.jp',
+];
+
+/** ホスト名が許可ドメインそのものか、`.` を境にその下にあるか */
+export function isAllowedDocHost(hostname) {
+  const h = String(hostname).toLowerCase();
+  return DOC_LINK_DOMAINS.some((d) => h === d || h.endsWith(`.${d}`));
+}
+
+/**
+ * docLinks の1レコード分の問題を文で返す（問題が無ければ空配列）。
+ *
+ * `tools/verify-data.mjs` が実データと仮のレコード（見本）の両方に当て、`tools/test-extensibility.mjs` が
+ * 画面の検査に使う仮のデータにも当てる。同じ関数を通すことで、画面の検査が「検査では落ちるデータ」で
+ * 通っている、という食い違いを作らない。
+ *
+ * 書式に当たらない値は読み飛ばさず問題にする（CLAUDE.md「解析できないから一致とみなす経路を作らない」）。
+ *
+ * @param docLinks レコードの `docLinks` の値
+ * @param kinds    種類の id の一覧（`src/core/doclinks.mjs` の `DOC_LINK_KINDS` から渡す）
+ */
+export function docLinkProblems(docLinks, kinds) {
+  const out = [];
+  // 空配列は「持たない」と見分けがつかない（option と同じ。README「該当なし」はキーの不在）
+  if (!Array.isArray(docLinks) || docLinks.length === 0) {
+    return ['docLinks は1件以上の配列にする（持たないならキーごと置かない）'];
+  }
+  const seen = new Set();
+  docLinks.forEach((l, i) => {
+    const at = `docLinks[${i}]`;
+    if (!l || typeof l !== 'object' || Array.isArray(l)) { out.push(`${at}: オブジェクトでない`); return; }
+    for (const k of Object.keys(l)) {
+      if (!DOC_LINK_REQUIRED_KEYS.includes(k) && !DOC_LINK_OPTIONAL_KEYS.includes(k)) out.push(`${at}: 宣言に無いキー "${k}"`);
+    }
+    for (const k of DOC_LINK_REQUIRED_KEYS) {
+      if (typeof l[k] !== 'string' || !l[k].trim()) out.push(`${at}: ${k} が無い（空でない文字列にする）`);
+    }
+    for (const k of ['docNo', 'section']) {
+      if (k in l && (typeof l[k] !== 'string' || !l[k].trim())) out.push(`${at}: ${k} は空でない文字列にする（無いならキーごと置かない）`);
+    }
+    // false は「要らない」をキーの不在と二重に表すことになるので、持つなら true だけ
+    if ('loginRequired' in l && l.loginRequired !== true) out.push(`${at}: loginRequired は true だけ（要らないならキーごと置かない）`);
+    if (typeof l.kind === 'string' && !kinds.includes(l.kind)) out.push(`${at}: kind "${l.kind}" は宣言に無い（${kinds.join('・')}）`);
+    if (typeof l.checkedAt === 'string' && !/^\d{4}-\d{2}-\d{2}$/.test(l.checkedAt)) {
+      out.push(`${at}: checkedAt "${l.checkedAt}" が YYYY-MM-DD でない`);
+    }
+
+    // ページ：印刷のページ番号と PDF の通しページの両方（D119）。PDF の通しページを抜いた残りに数字が要る
+    let pdfPage = null;
+    if (typeof l.page === 'string' && l.page.trim()) {
+      const m = /PDF\s*(\d+)/.exec(l.page);
+      if (!m) out.push(`${at}: page "${l.page}" に PDF の通しページ（「PDF 27」の形）が無い`);
+      else pdfPage = Number(m[1]);
+      if (!/\d/.test(l.page.replace(/[（(]?PDF[^）)]*[）)]?/, ''))) out.push(`${at}: page "${l.page}" に印刷のページ番号が無い`);
+    }
+
+    if (typeof l.url === 'string' && l.url.trim()) {
+      let u = null;
+      try { u = new URL(l.url); } catch { out.push(`${at}: url "${l.url}" が URL として読めない`); }
+      if (u) {
+        if (u.protocol !== 'https:') out.push(`${at}: url が https でない（${u.protocol}）`);
+        // https://公式ドメイン@別ホスト/ の形は、表示の綴りと開く先が違う
+        if (u.username || u.password) out.push(`${at}: url にユーザ情報（@ の前）がある`);
+        if (u.port) out.push(`${at}: url にポート番号がある`);
+        if (!isAllowedDocHost(u.hostname)) out.push(`${at}: url のホスト "${u.hostname}" は許可ドメイン（${DOC_LINK_DOMAINS.join('・')}）の外`);
+        // #page=N を付けるなら、ボタンの文の PDF 通しページと同じページを指す
+        const hp = /^#page=(\d+)$/.exec(u.hash);
+        if (u.hash && !hp) out.push(`${at}: url の # 以降 "${u.hash}" は #page=N の形だけ`);
+        if (hp && pdfPage !== null && Number(hp[1]) !== pdfPage) {
+          out.push(`${at}: url の #page=${hp[1]} が page の PDF ${pdfPage} と違う`);
+        }
+      }
+    }
+
+    const key = `${l.kind}\t${l.url}\t${l.page}`;
+    if (seen.has(key)) out.push(`${at}: 同じ種類・url・page の資料が2度ある`);
+    seen.add(key);
+  });
+  return out;
+}
 
 /**
  * replacementNote（後継品への置換えに別途必要な部品）のキー。
