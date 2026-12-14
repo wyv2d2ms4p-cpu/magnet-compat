@@ -19,20 +19,18 @@
  * 共通の条件（`eligible`）として実装した。コアの `gate` に3つの条件だけを置くと、構成の違う型式も
  * 上の段に入り、下の段（配線を変える）が空になる。
  *
- * **下の段を `rework` に置く理由**（`docs/design-common-alternates.md` 1-1・4-4 の D17）。
- * `classMatch`（分類が一致・違いあり）は「分類表で同じ分類、登録値に違いあり」の段で、そのまま付け替える候補。
- * このカテゴリの下の段は、c 接点で a・b をまかなうために配線を変えることが前提で、
- * 1-1 の `rework` の見出し「配線変更または台数増が必要」そのものに当たる。D17 も「配線の条件付きなので rework」
- * として1台の候補を `rework` に置いた前例。リミットスイッチの下の段（`classMatch`）は配線を変えずに付け替える
- * 候補なので、同じにしない。
+ * **下の段は `rework`（配線変更または台数増）に置く**（D110 7-3。ルール名「接点の配線を変える」）。
+ * `docs/design-common-alternates.md` 1-1 の見出し「配線変更または台数増が必要」に当たる。リミットスイッチの下の段
+ * （`classMatch`）は配線を変えずに付け替える候補なので、同じにしない。4-3 の決まりで `rework` には現場への問いを
+ * 必ず付ける（`fieldQuestions`）。
  *
  * **上の段のカードには確認項目が出ない**（コアの `tiersOf` は下の段と、`onSuccessor` の行の後継のカードにだけ
  * `checkRows` を呼ぶ）。接点の定格・外形などの違いは、上の段では画面に出ない。これは D110 の段の決め方
  * （「接点の a・b・c の数がすべて同じなら上の段」）どおりで、このモジュールでは変えていない。
  */
 import { registerCategory } from '../core/registry.mjs';
-import { preferTrue } from '../core/compat.mjs';
-import { devicesOf } from '../core/store.mjs';
+import { preferTrue, isSeriesScope } from '../core/compat.mjs';
+import { devicesOf, store } from '../core/store.mjs';
 import { MAKER_TODO } from '../core/tiers.mjs';
 
 /** 空でない配列か。空配列を「共通なし」と「値なし」のどちらにも読まないよう、値なしとして扱う */
@@ -90,16 +88,19 @@ export function contactsOf(d) {
 }
 
 /**
- * 候補の接点で基準機の接点がまかなえるか（D110 7-2 の3）。
- * 基準の a・b のうち、候補の a・b で足りない分を、候補の c（切換接点）で埋められるか。
- * `max(0, 基準a−候補a) + max(0, 基準b−候補b) ≤ 候補c`。
- * 基準の c は数えない（設計の式のとおり）。基準の c を候補の a・b でまかなえるかは式に無い。
+ * 候補の接点で基準機の接点がまかなえるか（D110 7-2 の3、7-3 で基準の c を足した）。
+ * 基準の a・b のうち候補の a・b で足りない分と、基準の c 接点（切換接点）の全部を、候補の c で埋められるか。
+ * `max(0, 基準a−候補a) + max(0, 基準b−候補b) + 基準c ≤ 候補c`。
+ * 基準の c を候補の a・b で代えない（7-3）。a では切換の NC 側が、b では NO 側が作れない。7-2 の式は基準の c を数えず、
+ * 基準 4c に候補 4a が通っていた。
+ * 式は基準機の接点を全部使っている前提で数える。使っていない接点があれば候補の幅は広がるので、③の問いで
+ * 今使っている接点の数を聞く（`fieldQuestions`。7-3）。
  */
 export function contactsCover(base, cand) {
   const b = contactsOf(base);
   const c = contactsOf(cand);
   if (!b || !c) return false;
-  return Math.max(0, b.a - c.a) + Math.max(0, b.b - c.b) <= c.c;
+  return Math.max(0, b.a - c.a) + Math.max(0, b.b - c.b) + b.c <= c.c;
 }
 
 /** 接点の a・b・c の数がすべて同じか（上の段の条件）。数が無ければ false */
@@ -114,11 +115,15 @@ export function eligible(a, m) {
   return sameMounting(a, m) && sameCoil(a, m) && contactsCover(m, a);
 }
 
-/** 接点の構成の表記（`4a`・`2a2b`・`4c`）。数が 0 の記号は書かない（資料の書き方。`2a2b` に `0c` を付けない） */
+/**
+ * 接点の構成の表記（`4a`・`2a2b`・`4c`）。数が 0 の記号は書かない（資料の書き方。`2a2b` に `0c` を付けない）。
+ * 3つの数のどれかが欠けている・整数でないときは「―」にする（`contactsOf` と同じ条件）。欠けた数を 0 とみなして
+ * 表示すると、`{ a: 4 }` だけのレコードが「4a」と出て、b・c が無いことを確かめた値に見える（値の不在を 0 で補わない）。
+ */
 export function formatContacts(k) {
-  if (!k || typeof k !== 'object') return '―';
-  const s = ['a', 'b', 'c'].filter((x) => k[x] > 0).map((x) => `${k[x]}${x}`).join('');
-  return s || '―';
+  const v = contactsOf({ specs: { contacts: k } });
+  if (!v) return '―';
+  return ['a', 'b', 'c'].filter((x) => v[x] > 0).map((x) => `${v[x]}${x}`).join('') || 'なし（a・b・c とも 0）';
 }
 
 const relayLines = (v) => (Array.isArray(v) ? v.join('； ') : String(v));
@@ -177,8 +182,9 @@ registerCategory({
    */
   checkDefs: [
     { key: 'contacts', label: '接点の構成', read: (d) => d.specs?.contacts, compare: 'equal', format: formatContacts,
-      whenDiffers: '接点の構成が違います。候補の接点で基準の a 接点・b 接点をまかなうように配線を変えます。c 接点（切換接点）を使うところは、NO 側・NC 側のどちらにつなぐかを端子番号で確かめてください。',
-      todo: (r) => `配線を変える（候補は ${r.cand}）。c 接点で a・b をまかなうところは、NO 側・NC 側のどちらにつなぐかを端子番号で確かめる`,
+      // 文の向きは `contactsCover` の式と同じ。基準の c は候補の c へ、足りない a・b は候補の余った c の NO 側・NC 側へ
+      whenDiffers: '接点の構成が違います。配線を変えます。基準の c 接点（切換接点）は候補の c 接点につなぎます。候補の a・b で足りない基準の a 接点は候補の残りの c 接点の NO 側に、b 接点は NC 側につなぎます。どの端子がどちらかを端子番号で確かめてください。',
+      todo: (r) => `配線を変える（候補は ${r.cand}）。基準の c 接点は候補の c 接点へ、足りない a 接点・b 接点は候補の残りの c 接点の NO 側・NC 側へつなぎ、端子番号で確かめる`,
       whenMissing: '接点の構成が登録されていません。現物の表示で確認してください。' },
     /*
      * 接点の定格は表記どうしで比べる。数値の大小では比べない。富士電機は IEC の AC-15・DC-13（L/R=70ms）、
@@ -190,6 +196,8 @@ registerCategory({
       whenMissing: '接点の定格が登録されていません。カタログ・現物で確認してください。' },
     /*
      * 取付穴のパターンは、メーカー指定の後継品のカードでも比べる（`onSuccessor`。D110 7-2）。
+     * ただし後継がシリーズ単位（SCH4XG）だとコアがカードを作らないので、この行は出ない。その場合の注意は
+     * ③の問い（`fieldQuestions`）が言う（7-3）。型式単位の後継を登録したときに、この行が働く。
      * SCH4XG の取付穴は 35×60 と 34×(48〜)52 の2通りで 30×48 の記載が無く、SH-4/G を 30×48 で付けている場合に
      * 付くかどうかは資料から言えない。集合で比べ、一部だけ共通なら「現場で確認」にする（今の穴が共通のどれかかを確かめる）。
      * ソケット形の組には取付穴が無いので出さない（`applies`）。
@@ -233,8 +241,41 @@ registerCategory({
     ];
   },
   /**
+   * 交換前に現場で確かめること（③の結果ヘッダの直下に1回だけ。`docs/design-common-alternates.md` 2-5、D110 7-3）。
+   * `rework` の段には問いを必ず付ける（同 4-3）。基準機だけを受け取るので、後継はデータ（`successorId`）から引く。
+   *
+   * - いつも：今使っている接点の数と端子番号。接点の式（`contactsCover`）は基準機の接点を全部使っている前提なので、
+   *   使っていない接点があれば候補の幅が広がる
+   * - 後継がシリーズ単位のとき：コアがシリーズ単位をカードにしない（`computeCompatibles` の `isSeriesScope`）ので、
+   *   後継のカードの確認項目（取付穴の `onSuccessor`）が画面に出ない。その代わりに次の2つを問いにする（7-3）
+   *   - 後継の取付穴のパターンが、基準機のパターンを全部は含まないとき（SH-4/G の 30×48 が SCH4XG に無い）
+   *   - 後継のコイルに極性があり、基準機の極性が登録されていない（資料から読めない・無い）とき
+   *   型式名とパターンはデータから作る（文に直書きしない。データが変われば問いも変わる）。
+   *   取付穴か極性のどちらかが片方に無い組では、その問いは作らない（含むかどうか・極性の有無を言えないため）
+   */
+  fieldQuestions(m) {
+    const qs = ['今使っている接点（a・b・c）の数と、その端子番号'];
+    const succ = m.successorId ? store.byId.get(m.successorId) : null;
+    if (!succ || !isSeriesScope(succ)) return qs;
+    const mine = m.specs?.mountHolePatterns;
+    const theirs = succ.specs?.mountHolePatterns;
+    if (filled(mine) && filled(theirs) && !mine.every((p) => theirs.includes(p))) {
+      qs.push(`今の取付穴が、後継 ${succ.model} の取付穴（${theirs.join('・')}）のどれかか`);
+    }
+    if (typeof succ.specs?.coilPolarity === 'string' && succ.specs.coilPolarity && !m.specs?.coilPolarity) {
+      qs.push(`後継 ${succ.model} はコイルに＋・−がある。付け替えるときに配線の向きを確かめる`);
+    }
+    return qs;
+  },
+  /**
    * 候補0件のときの説明。このカテゴリが候補にする条件（取付の形・コイル・接点）だけを言う
    * （ほかのカテゴリの除外理由を名乗らない。`registerCategory` の emptyNote の既定の JSDoc）。
+   *
+   * 基準機がシリーズ単位（SCH4XG）のときは、0件の理由が条件ではなく「シリーズ単位は基準にしない」こと
+   * （`computeCompatibles` が空を返す）なので、その理由を言う。条件の文を出すと、登録に条件の合う型式が無いと読める。
+   * 「個別の発注可能型式ではない」ことは②の `scopeNote` が言っているので、ここでは基準にしない理由と、次に何をするかだけ。
    */
-  emptyNote: () => '取付の形（ソケット形は共通の適用ソケット、取付穴形は共通の取付穴のパターン）と、コイルの交流・直流の別と定格電圧が同じで、候補の接点で基準機の a 接点・b 接点をまかなえる型式だけを候補にしています。登録の中に、この条件に当たる型式がありません（取付・コイル・接点が登録されていない型式も候補にしません）。',
+  emptyNote: (m) => (isSeriesScope(m)
+    ? 'この行はシリーズ単位の記載で、コイル電圧と接点構成が1つに決まらないので、候補を探す基準にしていません。実機の銘板でコイル電圧と接点構成を確かめてください。'
+    : '取付の形（ソケット形は共通の適用ソケット、取付穴形は共通の取付穴のパターン）と、コイルの交流・直流の別と定格電圧が同じで、候補の接点で基準機の接点（c 接点は候補の c 接点で）をまかなえる型式だけを候補にしています。登録の中に、この条件に当たる型式がありません（取付・コイル・接点が登録されていない型式も候補にしません）。'),
 });

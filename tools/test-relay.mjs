@@ -4,9 +4,9 @@
  * 設計は `docs/design-photo-batch-2026-12-13.md` 7章（D110）。守っていること：
  * - 登録した型式は 7-1 の4件だけ（多くても少なくても落ちる。写真に無い構成の型式を作っていない）
  * - 候補にする条件（取付の形・コイル・接点がまかなえる）を満たさない組は、どの段にも出ない
- * - 接点のまかなえる式 `max(0, 基準a−候補a) + max(0, 基準b−候補b) ≤ 候補c` の境界
+ * - 接点のまかなえる式 `max(0, 基準a−候補a) + max(0, 基準b−候補b) + 基準c ≤ 候補c` の境界（基準の c は 7-3 で足した）
  * - 接点の構成まで同じなら上の段、違えば下の段（配線変更）で、やることに「配線を変える」が出る
- * - SH-4/G 2件の後継は SCH4XG で、後継のカードで比べる取付穴の行は「今の取付穴が 35×60 か 34×(48〜)52 か」を言う
+ * - SH-4/G 2件の後継は SCH4XG（シリーズ単位）で、③にカードが出ない代わりに、取付穴と極性の問いが出る（7-3）
  *
  * 実データに当たる組が無い性質（コイルだけが違う組・まかなえる組など）は、実データのレコードを写して1項目だけを
  * 変えたものを `gate`・`eligible` に直接渡して確かめる（登録〔store〕には入れない）。段の組み立てと並びを見る検査だけは、
@@ -22,7 +22,7 @@ import { getCategory } from '../src/core/registry.mjs';
 import { computeTiers, tiersOf, checkRows } from '../src/core/tiers.mjs';
 import { isSeriesScope } from '../src/core/compat.mjs';
 import { successorChain } from '../src/core/util.mjs';
-import { sameMounting, sameCoil, contactsCover, eligible, contactsOf } from '../src/categories/relay.mjs';
+import { sameMounting, sameCoil, contactsCover, eligible, contactsOf, formatContacts } from '../src/categories/relay.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -132,8 +132,24 @@ check('実データの段は、後継 0本・すべて一致 0本・分類一致
     && card.guide?.todos.includes('今の取付穴が 35×60 か 34×(48〜)52 かを確かめる'));
   check('SH-4/G 2件の後継 SCH4XG のカードには、取付穴のパターンが「現場で確認」で、やることに「今の取付穴が 35×60 か 34×(48〜)52 かを確かめる」が付く',
     ok, cards.map((c) => (c ? `${(c.checks ?? []).map((r) => `${r.key}:${r.state}:${r.cand}`).join('・')} ／ ${c.guide?.todos.join(' ／ ')}` : 'カードなし')).join(' | '));
-  check('ただし実際の③（computeTiers）には、シリーズ単位の後継 SCH4XG のカードは出ない（コアの computeCompatibles がシリーズ単位を候補にしないため。後継のカードを出すにはコアの変更が要る）',
+  check('ただし実際の③（computeTiers）には、シリーズ単位の後継 SCH4XG のカードは出ない（コアの computeCompatibles がシリーズ単位を候補にしないため。注意は下の問いが言う。7-3）',
     [SH_4A, SH_2A2B].every((m) => tiersById.get(m.id).successor.length === 0));
+  // 問いの文はデータから作る（7-3）。期待値もデータから組み、型式名・パターンを検査に書き写さない
+  const want = [
+    '今使っている接点（a・b・c）の数と、その端子番号',
+    `今の取付穴が、後継 ${SCH4XG.model} の取付穴（${SCH4XG.specs.mountHolePatterns.join('・')}）のどれかか`,
+    `後継 ${SCH4XG.model} はコイルに＋・−がある。付け替えるときに配線の向きを確かめる`,
+  ];
+  const got = [SH_4A, SH_2A2B].map((m) => cat.fieldQuestions(m));
+  check(`SH-4/G 2件の③の問いは3つ：接点の数と端子番号・後継の取付穴（30×48 が後継に無い）・後継のコイルの＋・−（SH-4/G は極性が未登録）`,
+    got.every((q) => JSON.stringify(q) === JSON.stringify(want)) && want[1].includes('35×60・34×(48〜)52'),
+    JSON.stringify(got));
+  check('後継がシリーズ単位でない型式（MY4ZN DC24）の問いは、接点の数と端子番号の1つだけ',
+    JSON.stringify(cat.fieldQuestions(MY4ZN)) === JSON.stringify([want[0]]), JSON.stringify(cat.fieldQuestions(MY4ZN)));
+  // 条件が外れたら出ないこと。基準機の取付穴が後継に全部含まれる・基準機に極性がある写しでは、後継の問いを作らない
+  const covered = { ...SH_2A2B, id: 'T-COVERED', specs: { ...SH_2A2B.specs, mountHolePatterns: ['35×60'], coilPolarity: '(+)(−) の表示あり' } };
+  check('写し：取付穴が後継に全部含まれ、極性が登録された基準機には、後継の取付穴・極性の問いを出さない',
+    JSON.stringify(cat.fieldQuestions(covered)) === JSON.stringify([want[0]]), JSON.stringify(cat.fieldQuestions(covered)));
 }
 
 {
@@ -184,6 +200,16 @@ check('実データの段は、後継 0本・すべて一致 0本・分類一致
     ['候補 4a は通らない（0+2=2 ＞ 0）', k(4, 0, 0), false],
   ];
   const got = cases.map(([label, cand, want]) => [label, contactsCover(SH_2A2B, cand), want]);
+  // 基準の c 接点は候補の c でしか代えない（7-3）。基準は実データの MY4ZN DC24（4c）
+  const cCases = [
+    ['候補 4a は通らない（0+0+4=4 ＞ 0。a では切換の NC 側が作れない）', k(4, 0, 0), false],
+    ['候補 2a2b は通らない（0+0+4=4 ＞ 0）', k(2, 2, 0), false],
+    ['候補 4c は通る（0+0+4=4 ≤ 4）', k(0, 0, 4), true],
+    ['候補 3c は通らない（0+0+4=4 ＞ 3）', k(0, 0, 3), false],
+  ];
+  const gotC = cCases.map(([label, cand, want]) => [label, contactsCover(MY4ZN, cand), want]);
+  check(`基準 4c（MY4ZN DC24）に対する接点の式の境界（${cCases.map((c) => c[0]).join('／')}）`,
+    gotC.every(([, g, w]) => g === w), gotC.filter(([, g, w]) => g !== w).map(([l, g]) => `${l}: ${g}`).join('・'));
   check(`基準 2a2b に対する接点の式の境界（${cases.map((c) => c[0]).join('／')}）`,
     got.every(([, g, w]) => g === w), got.filter(([, g, w]) => g !== w).map(([l, g]) => `${l}: ${g}`).join('・'));
   const missingB = { specs: { contacts: { a: 0, c: 4 } } };
@@ -218,8 +244,8 @@ check('実データの段は、後継 0本・すべて一致 0本・分類一致
     !!t && t.rework.map((c) => c.id).join() === 'T-FUJI-4C,T-OMRON-HOLE' && t.classMatch.length === 0,
     t ? `配線変更 ${t.rework.map((c) => c.id).join('・')} ／ 分類一致 ${t.classMatch.map((c) => c.id).join('・')}` : err);
   const fujiCard = t?.rework.find((c) => c.id === 'T-FUJI-4C');
-  check('写し：その段のカードのやることの先頭に「配線を変える（候補は 4c）。…NO 側・NC 側…端子番号で確かめる」が出る',
-    !!fujiCard && /^配線を変える（候補は 4c）。.*NO 側・NC 側.*端子番号で確かめる$/.test(fujiCard.guide.todos[0] || ''),
+  check('写し：その段のカードのやることの先頭に「配線を変える（候補は 4c）。基準の c 接点は候補の c 接点へ、足りない a・b は残りの c 接点の NO 側・NC 側へ…」が出る（式と同じ向き）',
+    !!fujiCard && /^配線を変える（候補は 4c）。基準の c 接点は候補の c 接点へ、足りない a 接点・b 接点は候補の残りの c 接点の NO 側・NC 側へつなぎ、端子番号で確かめる$/.test(fujiCard.guide.todos[0] || ''),
     fujiCard ? fujiCard.guide.todos.join(' ／ ') : '');
   const omronCard = t?.rework.find((c) => c.id === 'T-OMRON-HOLE');
   const st = (card, key) => card?.checks.find((r) => r.key === key)?.state;
@@ -250,7 +276,39 @@ check('実データの段は、後継 0本・すべて一致 0本・分類一致
     ls.applies(MY4ZN, MY4ZN) === false && ls.applies(SH_2A2B, SH_4A) === true);
   const note = cat.emptyNote(SH_4A);
   check('0件の説明は、このカテゴリが候補にする条件（取付の形・コイル・接点）だけを言う',
-    ['取付の形', 'コイル', '接点'].every((w) => note.includes(w)) && !/定格使用電流|出力|検出|容量/.test(note), note);
+    ['取付の形', 'コイル', '接点'].every((w) => note.includes(w)) && !/定格使用電流|出力|検出|容量|シリーズ単位/.test(note), note);
+  const seriesNote = cat.emptyNote(SCH4XG);
+  check('シリーズ単位の基準機（SCH4XG）の0件の説明は、条件ではなく「シリーズ単位なので基準にしていない」ことを言う',
+    seriesNote.includes('シリーズ単位') && seriesNote.includes('基準にしていません') && !seriesNote.includes('取付の形'), seriesNote);
+}
+
+{
+  // 接点の表示は、3つの数がそろっているときだけ（値の不在を 0 で補って「4a」と見せない）
+  check('接点の表示：3つの数がそろえば「4a」「2a2b」「4c」、1つでも欠けたら「―」',
+    formatContacts({ a: 4, b: 0, c: 0 }) === '4a' && formatContacts({ a: 2, b: 2, c: 0 }) === '2a2b' && formatContacts({ a: 0, b: 0, c: 4 }) === '4c'
+      && formatContacts({ a: 4 }) === '―' && formatContacts({ a: 4, b: 0 }) === '―' && formatContacts(undefined) === '―'
+      && formatContacts({ a: 4, b: '0', c: 0 }) === '―',
+    `{a:4} → ${formatContacts({ a: 4 })}`);
+}
+
+{
+  /*
+   * カードのバッジ（`enrich`）。このカテゴリは `mounting` を持たないので、コアの既定（`a.mounting === 基準の mounting`）の
+   * ままだと undefined どうしで「✓ 取付方式」になる。取付の値が片方に無い組では null（「?」）、比べた組では比べた結果。
+   */
+  const noMount = { ...SH_2A2B, id: 'T-NOMOUNT2', specs: { ...SH_2A2B.specs } };
+  delete noMount.specs.mountHolePatterns;
+  const otherSocket = { ...MY4ZN, id: 'T-SOCKET2', specs: { ...MY4ZN.specs, sockets: ['PYF08A'] } };
+  const e1 = cat.enrich(noMount, SH_2A2B, {});
+  const e2 = cat.enrich(SH_4A, SH_2A2B, {});
+  const e3 = cat.enrich(otherSocket, MY4ZN, {});
+  const e4 = cat.enrich(MY4ZN, SH_2A2B, {});
+  check('バッジ：取付の値が片方に無ければ取付方式は null（「✓ 取付方式」にしない）、取付穴形どうしで共通があれば true、ソケット形どうしで共通が無ければ false、ソケット形と取付穴形は false',
+    noMount.mounting === undefined && SH_2A2B.mounting === undefined
+      && e1.mountingMatch === null && e2.mountingMatch === true && e3.mountingMatch === false && e4.mountingMatch === false,
+    JSON.stringify({ e1, e2, e3, e4 }));
+  check('バッジ：取付穴のバッジはソケット形の組では null（「取付穴一致」と言わない）、取付穴形どうしでは比べた結果',
+    e3.holeMatch === null && e4.holeMatch === null && e2.holeMatch === true, JSON.stringify({ e2, e3, e4 }));
 }
 
 console.log('');
