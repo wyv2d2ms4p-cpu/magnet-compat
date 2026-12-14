@@ -16,10 +16,19 @@ const S = {
   mounting: '',
   notFound: false,
   ambiguous: [],
+  // 曖昧一致の切り捨て前の件数。一覧は上限 AMBIGUOUS_MAX 件で切るので、切ったことと本当の件数を言うために持つ
+  ambiguousTotal: 0,
   browse: false,
 };
 
 const ALL = 'すべて';
+
+/**
+ * 曖昧一致の一覧に出す上限。全カテゴリから集めるので短い入力では上限を超えやすい。
+ * 超えたときは黙って切らず、総数と「もう少し入力」を言う（ambiguousPanel）。
+ * 切った先に目的の型式があると、一覧に無いことを「登録が無い」と読まれるため。
+ */
+const AMBIGUOUS_MAX = 20;
 
 function category() {
   return getCategory(S.cat);
@@ -80,6 +89,7 @@ function categoryOrder(d) {
 function doSearch() {
   const hits = lookup(S.q);
   S.ambiguous = [];
+  S.ambiguousTotal = 0;
   S.notFound = false;
   if (hits.length === 1) {
     // 1件ならそのカテゴリへ切り替えて②へ（切り替えは select が行う）
@@ -97,7 +107,8 @@ function doSearch() {
     S.ambiguous = [...hits]
       .sort((a, b) => (Number(isExactInput(b)) - Number(isExactInput(a)))
         || (categoryOrder(a) - categoryOrder(b)))
-      .slice(0, 20);
+      .slice(0, AMBIGUOUS_MAX);
+    S.ambiguousTotal = hits.length;
     render();
     return;
   }
@@ -131,6 +142,7 @@ function select(id) {
   S.matchedId = id;
   S.mounting = '';
   S.ambiguous = [];
+  S.ambiguousTotal = 0;
   S.step = 2;
   render();
 }
@@ -144,8 +156,16 @@ function suggestions() {
   return [...pre, ...mid].slice(0, 12);
 }
 
-/** サジェストの行。全カテゴリから出すので、どのカテゴリの型式かを型式より先に出す */
+/**
+ * サジェストの行。全カテゴリから出すので、どのカテゴリの型式かを型式より先に出す。
+ *
+ * 曖昧一致の一覧か「見つかりませんでした」が出ている間は出さない。Enter の結果と
+ * 入力中の候補が同じ欄に2つ並ぶと、どちらが検索の結果なのか分からない
+ * （曖昧一致は「選んでください」と言っているのに、上に別の並びの候補が出る）。
+ * 入力が変わると input ハンドラが両方を消すので、そこから先はまたサジェストが出る。
+ */
 function suggestionRows() {
+  if (S.ambiguous.length || S.notFound) return '';
   return suggestions().map((d) => deviceRow(d, 'pick', { cat: true })).join('');
 }
 
@@ -205,7 +225,10 @@ function makerChips() {
  * 別カテゴリの行に、その行が持たないキーの値（「―」）や別の単位が出る。
  */
 function deviceRow(d, act, opts = {}) {
-  const sd = opts.spec || primarySpec(getCategory(d.category));
+  // 登録の無いカテゴリの型式でも行は描く（ラベルの `?.label || d.category`、distinguishingSpec の
+  // `!category` と同じ備え）。primarySpec は undefined で例外になり、一覧ごと描けなくなる
+  const rowCat = getCategory(d.category);
+  const sd = opts.spec || (rowCat ? primarySpec(rowCat) : null);
   const spec = formatSpec(sd, d);
   let sub;
   if (opts.spec) {
@@ -216,7 +239,7 @@ function deviceRow(d, act, opts = {}) {
     sub = esc(spec === '―' && d.series ? d.series : spec);
   }
   const exact = opts.exact ? '<span class="badge b-exact">入力と完全一致</span>' : '';
-  const cat = opts.cat ? `<span class="row-cat">${esc(getCategory(d.category)?.label || d.category)}</span>｜` : '';
+  const cat = opts.cat ? `<span class="row-cat">${esc(rowCat?.label || d.category)}</span>｜` : '';
   return `<button class="row" data-act="${act}" data-v="${esc(d.id)}">
     <span class="row-main">${cat}<span class="mono">${esc(d.model)}</span> ${exact}${statusBadges(d)}</span>
     <span class="row-sub">${esc(d.maker)} ・ ${sub}</span>
@@ -251,8 +274,12 @@ function ambiguousPanel() {
     .map((d) => deviceRow(d, 'pick', { spec: specOf.get(d.category), exact: marksExact && isExactInput(d), cat: true }))
     .join('');
   const spread = [...groups].map(([id, ds]) => spreadNote(specOf.get(id), ds)).join('');
-  return `<div class="warn"><div>⚠ 入力と同じ綴りに読める型式が ${S.ambiguous.length} 件あります。
-      ${spread}取り違えを防ぐため、目的の型式を選んでください。</div></div>
+  // 件数の文は切り捨て前の総数を言う。表示した件数を言うと、21件以上でも「20 件あります」になる
+  const total = Math.max(S.ambiguousTotal, S.ambiguous.length);
+  const cut = total > S.ambiguous.length
+    ? `<div class="amber">${total} 件中 ${S.ambiguous.length} 件を表示。型式をもう少し入力してください。</div>` : '';
+  return `<div class="warn"><div>⚠ 入力と同じ綴りに読める型式が ${total} 件あります。
+      ${spread}取り違えを防ぐため、目的の型式を選んでください。</div>${cut}</div>
     <div class="rows">${rows}</div>`;
 }
 
@@ -285,8 +312,8 @@ function searchPanel() {
         <button class="btn primary" data-act="search">検索</button>
       </div>
       <div id="sug">${suggestionRows()}</div>
-      ${S.notFound ? '<div class="warn"><div>全カテゴリで見つかりませんでした。</div></div>' : ''}
-      ${ambiguousPanel()}
+      <div id="searchmsg">${S.notFound ? '<div class="warn"><div>全カテゴリで見つかりませんでした。</div></div>' : ''}
+      ${ambiguousPanel()}</div>
     </div>`;
 }
 
@@ -504,9 +531,14 @@ function render() {
       S.q = q.value;
       S.notFound = false;
       S.ambiguous = [];
+      S.ambiguousTotal = 0;
       // iOS Safari 対策: 入力中は全体を再描画せず候補欄だけ差し替える
       const sug = document.getElementById('sug');
       if (sug) sug.innerHTML = suggestionRows();
+      // 前の Enter の結果（曖昧一致の一覧・見つかりませんでした）も消す。状態だけ消して画面に残すと、
+      // 今の入力とは別の入力の結果が、今の入力の結果として読める。再描画はしないので枠ごと空にする
+      const msg = document.getElementById('searchmsg');
+      if (msg) msg.innerHTML = '';
     });
     q.addEventListener('keydown', (e) => {
       if (e.key === 'Enter') { e.preventDefault(); q.blur(); doSearch(); }
@@ -519,7 +551,7 @@ const ACTIONS = {
   cat(v) {
     S.cat = v;
     S.q = ''; S.maker = ALL; S.matchedId = null; S.step = 1;
-    S.notFound = false; S.ambiguous = []; S.browse = false;
+    S.notFound = false; S.ambiguous = []; S.ambiguousTotal = 0; S.browse = false;
   },
   maker(v) { S.maker = v; },
   pick(v) { select(v); return true; },
@@ -527,7 +559,7 @@ const ACTIONS = {
   search() { doSearch(); return true; },
   browse() { S.browse = !S.browse; },
   step(v) { S.step = Number(v); },
-  reset() { S.q = ''; S.matchedId = null; S.mounting = ''; S.step = 1; S.notFound = false; S.ambiguous = []; S.browse = false; },
+  reset() { S.q = ''; S.matchedId = null; S.mounting = ''; S.step = 1; S.notFound = false; S.ambiguous = []; S.ambiguousTotal = 0; S.browse = false; },
 };
 
 export function start() {

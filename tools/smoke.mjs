@@ -276,6 +276,69 @@ check('どのカテゴリにも無い型式で「全カテゴリで見つかり�
   zeroText.includes('全カテゴリで見つかりませんでした') && zeroBrowse === null && (await page.$('.model.big')) === null,
   `文=${zeroText.slice(0, 80)} / 一覧=${zeroBrowse ? '開いた' : '閉じたまま'}`);
 
+// 曖昧一致・0件の結果が出ている間はサジェストを出さない（Enter の結果と入力中の候補を同じ欄に並べない）。
+// 「T100」は上で曖昧一致の一覧になる入力。0件の入力はサジェストも0件になる（サジェストは一部一致の部分集合）ので、
+// この検査は曖昧一致の側でだけ見る
+await gotoCategory('inverter');
+await search('T100');
+await page.waitForTimeout(120);
+const sugWhileAmb = await page.$$('#sug [data-act="pick"]');
+const ambWhileAmb = await page.$$('.gsearch .rows [data-act="pick"]');
+check('曖昧一致の一覧が出ている間はサジェストを出さない（「T100」）',
+  ambWhileAmb.length >= 2 && sugWhileAmb.length === 0, `一覧 ${ambWhileAmb.length}行 / サジェスト ${sugWhileAmb.length}行`);
+
+// 入力が変わったら、前の Enter の結果（曖昧一致の一覧・見つかりませんでした）を消す。サジェストは戻る
+await page.fill('#q', 'S-T100');
+await page.dispatchEvent('#q', 'input');
+await page.waitForTimeout(60);
+const afterTypeAmb = {
+  rows: (await page.$$('.gsearch .rows [data-act="pick"]')).length,
+  warn: (await gsearchText()).includes('取り違え'),
+  sug: (await page.$$('#sug [data-act="pick"]')).length,
+};
+await search('ZZZZ999');
+await page.waitForTimeout(120);
+const zeroShown = (await gsearchText()).includes('全カテゴリで見つかりませんでした');
+await page.fill('#q', 'ZZZZ99');
+await page.dispatchEvent('#q', 'input');
+await page.waitForTimeout(60);
+const zeroAfterType = (await gsearchText()).includes('見つかりませんでした');
+check('入力が変わると、前の曖昧一致の一覧と「見つかりませんでした」が画面から消え、サジェストが戻る',
+  ambWhileAmb.length >= 2 && afterTypeAmb.rows === 0 && !afterTypeAmb.warn && afterTypeAmb.sug >= 1
+    && zeroShown && !zeroAfterType,
+  `入力後の一覧 ${afterTypeAmb.rows}行・警告 ${afterTypeAmb.warn}・サジェスト ${afterTypeAmb.sug}行 / 0件の文 表示 ${zeroShown}→入力後 ${zeroAfterType}`);
+
+/**
+ * 曖昧一致の一覧は上限で切る。切ったときは黙らず、切り捨て前の総数と「もう少し入力」を言う。
+ *
+ * 期待する総数はアプリと同じ集め方（normLoose。完全一致があればそれだけ）で data から数える。
+ * 件数を直書きすると、data が増えたときに検査だけが古い数を期待する。入力が上限以下しか
+ * 当たらなくなったら、切る経路を見ていないので NG にする（0件・少件数で通る検査にしない）。
+ */
+const { normLoose: smokeNormLoose } = await import(pathToFileURL(join(ROOT, 'src', 'core', 'util.mjs')).href);
+const { readFileSync: readAllData, readdirSync: listDataDir } = await import('node:fs');
+const allConfirmed = listDataDir(join(ROOT, 'data')).filter((f) => f.endsWith('.json'))
+  .flatMap((f) => JSON.parse(readAllData(join(ROOT, 'data', f), 'utf8')))
+  .filter((d) => d.modelStatus === 'catalog-confirmed');
+function expectedHits(q) {
+  const k = smokeNormLoose(q);
+  const exact = allConfirmed.filter((d) => smokeNormLoose(d.model) === k);
+  return exact.length ? exact.length : allConfirmed.filter((d) => smokeNormLoose(d.model).includes(k)).length;
+}
+const CUT_Q = 'WVP';
+const cutTotal = expectedHits(CUT_Q);
+await gotoCategory('contactor');
+await search(CUT_Q);
+await page.waitForTimeout(120);
+const cutRows = (await page.$$('.gsearch .rows [data-act="pick"]')).length;
+const cutText = (await gsearchText()).replace(/\s+/g, ' ');
+check(`21件以上一致する短い入力「${CUT_Q}」（data で数えて ${cutTotal} 件）で、一覧は20行に切り、「${cutTotal} 件中 20 件を表示。型式をもう少し入力してください」と総数を言う`,
+  cutTotal > 20 && cutRows === 20 && cutText.includes(`${cutTotal} 件中 20 件を表示。型式をもう少し入力してください`)
+    && cutText.includes(`同じ綴りに読める型式が ${cutTotal} 件あります`),
+  `一覧 ${cutRows}行 / 文: ${cutText.slice(0, 120)}`);
+check('上限以下の曖昧一致（「T100」）では切った旨の文を出さない',
+  t100Rows.length >= 2 && t100Rows.length <= 20 && !t100Warn.includes('件を表示'), t100Warn.slice(0, 120));
+
 // サジェストも全カテゴリから、カテゴリ名付きで出る
 await gotoCategory('inverter');
 await page.fill('#q', 'T100');
@@ -2988,6 +3051,14 @@ const sugModels = await page.$$eval('#sug [data-act="pick"]', (els) => els.map((
 check('メーカー絞り込み中でも上部の欄のサジェストが絞り込みを効かせない（S-N10・SN10 の両方が電磁接触器の名前付きで出る）',
   sugModels.some((t) => t.startsWith(`${contactorLabel}｜S-N10`)) && sugModels.some((t) => t.startsWith(`${contactorLabel}｜SN10`)),
   sugModels.join(' | '));
+// 同じ絞り込みのまま Enter（lookup）も、パナソニック以外の S-N10 を落とさない（母集団がサジェストと同じ）
+await page.click('[data-act="search"]');
+await page.waitForTimeout(120);
+const enterRows = await labeledRows('.gsearch .rows [data-act="pick"]');
+check('メーカー絞り込み中でも上部の欄の Enter が絞り込みを効かせない（S-N10・SN10 の両方を電磁接触器の名前付きで選ばせる）',
+  (await page.$('.model.big')) === null
+    && ['S-N10', 'SN10'].every((m) => enterRows.some((r) => catLabels[r.cat]?.id === 'contactor' && r.rest.startsWith(m))),
+  enterRows.map((r) => r.text).join(' | ') || '一覧が無い');
 
 /* ---- 三菱 MS-K・MS-N の旧形（docs/design-mitsubishi-legacy-magnets.md 10章） ---- */
 
