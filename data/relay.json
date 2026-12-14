@@ -1,0 +1,215 @@
+[
+  {
+    "id": "FUJI-SH4G-DC24-4A",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "SH-4/G（DC24V・4a）",
+    "series": "新SCシリーズ 補助継電器",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SCH4XG",
+    "note": "直流操作形の補助継電器（電磁接触器と同じ形で、主接点は無い）。コイル電圧と接点構成は注文時の記号で決まる。形式の表（電磁開閉器総合カタログ 62C2-J-0020e p.6-5）とコイル電圧指定コード（E＝DC24V）で読むと、商品コードは SH04AG-E40（構成表で読んだ。注文の前に現物・カタログで確かめる。型式名にはしない）。写真に無い構成（3a1b・8接点品など）は登録していない。取付穴は ①34×(48〜)52 ②30×48 ③35×60 のどれでも取り付けられる（取付ねじ 2-M4、対角線の取付穴2ヵ所）。外形の奥行き 107mm はレールを使わない場合の値（レール高さ15の場合 117mm）。コイル端子は A1・A2 の表示だけで、極性の有無はカタログから読めないので、極性は登録していない。接点の定格の表にある「閉路および遮断電流（交流）」の欄は、後継の SCH4XG の資料に同じ欄が無いので登録していない。",
+    "dims": {
+      "w": 43,
+      "h": 81,
+      "d": 107
+    },
+    "specs": {
+      "contacts": {
+        "a": 4,
+        "b": 0,
+        "c": 0
+      },
+      "coilVoltage": "DC24V",
+      "mountHolePatterns": [
+        "34×(48〜)52",
+        "30×48",
+        "35×60"
+      ],
+      "contactRating": [
+        "開放熱電流 10A",
+        "AC-15（コイル負荷）100〜120V 6A・200〜240V 3A・380〜440V 1.5A・500〜600V 1.2A",
+        "AC-12（抵抗負荷）100〜120V 10A・200〜240V 8A・380〜440V 5A・500〜600V 5A",
+        "DC-13（コイル負荷、L/R=70ms）24V 3A・48V 1.5A・110V 0.55A・220V 0.27A",
+        "DC-12（抵抗負荷）24V 5A・48V 3A・110V 2.5A・220V 1A",
+        "最小使用電圧・電流 DC5V 3mA"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/620e0204-0134-4be0-acd0-bacecd86c1b1?region=jpn",
+        "srcNote": "依頼者が撮影した現物の銘板の写真（D95）。型式・コイル電圧・接点構成の表記だけを使い、製造番号・札・盤の表示・手書きは書き写していない。形式は富士電機 電磁開閉器総合カタログ 62C2-J-0020e p.6-5(245) の形式の表（SH-4/G 4a〔SH04AG-□40〕）。シリーズ名「新SCシリーズ」は、同カタログ p.6-5(245) の章の見出し（6「新SCシリーズ 補助継電器」）。生産終了：富士電機機器制御 REP No.A23008（2024-02-28。https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_FEB_A23008.pdf）p.2 の表で、補助継電器 直流操作形 SH-4/G の新製品形式は SCH4XG。同 p.3「7. その他」に「現行品は 2024 年 4 月から価格を改定し、2025 年 9 月末にラストオーダ受付を終了いたします」とある。REP No.D23082a（2023-11-30。https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_FEB_D23082a.pdf）p.2「2. 対象商品・改定内容」の表に「補助継電器 SH-4, SH-5」があり、p.1 に、対象の現行品は「2025 年 9 月でラストオーダの受付を終了し、ラストオーダ分を生産後に生産終了を予定」とある。SH-4/G 個別の生産終了通知は見つかっていない。",
+        "checkedAt": "2026-12-14"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/620e0204-0134-4be0-acd0-bacecd86c1b1?region=jpn",
+        "srcNote": "電磁開閉器総合カタログ 62C2-J-0020e p.6-6(246)「外形寸法図・接続図」SH-4/G形（4接点）：幅 43・高さ 81・奥行き 107（レール高さ15の場合 117）mm。取付穴 ①34×(48〜)52 ②30×48 ③35×60、取付ねじ 2-M4（同ページ）。",
+        "checkedAt": "2026-12-14"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/620e0204-0134-4be0-acd0-bacecd86c1b1?region=jpn",
+        "srcNote": "電磁開閉器総合カタログ 62C2-J-0020e。接点構成 4a・コイル DC24V（指定コード E）は p.6-5(245)、接続図（A1 A2／13-14 23-24 33-34 43-44）は p.6-6(246)、接点の定格は p.2-7(59) の SH-□形の行（IEC・JIS の欄）。",
+        "checkedAt": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SH4G-DC24-2A2B",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "SH-4/G（DC24V・2a2b）",
+    "series": "新SCシリーズ 補助継電器",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SCH4XG",
+    "note": "直流操作形の補助継電器（電磁接触器と同じ形で、主接点は無い）。コイル電圧と接点構成は注文時の記号で決まる。形式の表（電磁開閉器総合カタログ 62C2-J-0020e p.6-5）とコイル電圧指定コード（E＝DC24V）で読むと、商品コードは SH04AG-E22（構成表で読んだ。注文の前に現物・カタログで確かめる。型式名にはしない）。写真に無い構成（3a1b・8接点品など）は登録していない。取付穴は ①34×(48〜)52 ②30×48 ③35×60 のどれでも取り付けられる（取付ねじ 2-M4、対角線の取付穴2ヵ所）。外形の奥行き 107mm はレールを使わない場合の値（レール高さ15の場合 117mm）。コイル端子は A1・A2 の表示だけで、極性の有無はカタログから読めないので、極性は登録していない。接点の定格の表にある「閉路および遮断電流（交流）」の欄は、後継の SCH4XG の資料に同じ欄が無いので登録していない。",
+    "dims": {
+      "w": 43,
+      "h": 81,
+      "d": 107
+    },
+    "specs": {
+      "contacts": {
+        "a": 2,
+        "b": 2,
+        "c": 0
+      },
+      "coilVoltage": "DC24V",
+      "mountHolePatterns": [
+        "34×(48〜)52",
+        "30×48",
+        "35×60"
+      ],
+      "contactRating": [
+        "開放熱電流 10A",
+        "AC-15（コイル負荷）100〜120V 6A・200〜240V 3A・380〜440V 1.5A・500〜600V 1.2A",
+        "AC-12（抵抗負荷）100〜120V 10A・200〜240V 8A・380〜440V 5A・500〜600V 5A",
+        "DC-13（コイル負荷、L/R=70ms）24V 3A・48V 1.5A・110V 0.55A・220V 0.27A",
+        "DC-12（抵抗負荷）24V 5A・48V 3A・110V 2.5A・220V 1A",
+        "最小使用電圧・電流 DC5V 3mA"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/620e0204-0134-4be0-acd0-bacecd86c1b1?region=jpn",
+        "srcNote": "依頼者が撮影した現物の銘板の写真（D95）。型式・コイル電圧・接点構成の表記だけを使い、製造番号・札・盤の表示・手書きは書き写していない。形式は富士電機 電磁開閉器総合カタログ 62C2-J-0020e p.6-5(245) の形式の表（SH-4/G 2a2b〔SH04AG-□22〕）。シリーズ名「新SCシリーズ」は、同カタログ p.6-5(245) の章の見出し（6「新SCシリーズ 補助継電器」）。生産終了：富士電機機器制御 REP No.A23008（2024-02-28。https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_FEB_A23008.pdf）p.2 の表で、補助継電器 直流操作形 SH-4/G の新製品形式は SCH4XG。同 p.3「7. その他」に「現行品は 2024 年 4 月から価格を改定し、2025 年 9 月末にラストオーダ受付を終了いたします」とある。REP No.D23082a（2023-11-30。https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_FEB_D23082a.pdf）p.2「2. 対象商品・改定内容」の表に「補助継電器 SH-4, SH-5」があり、p.1 に、対象の現行品は「2025 年 9 月でラストオーダの受付を終了し、ラストオーダ分を生産後に生産終了を予定」とある。SH-4/G 個別の生産終了通知は見つかっていない。",
+        "checkedAt": "2026-12-14"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/620e0204-0134-4be0-acd0-bacecd86c1b1?region=jpn",
+        "srcNote": "電磁開閉器総合カタログ 62C2-J-0020e p.6-6(246)「外形寸法図・接続図」SH-4/G形（4接点）：幅 43・高さ 81・奥行き 107（レール高さ15の場合 117）mm。取付穴 ①34×(48〜)52 ②30×48 ③35×60、取付ねじ 2-M4（同ページ）。",
+        "checkedAt": "2026-12-14"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/620e0204-0134-4be0-acd0-bacecd86c1b1?region=jpn",
+        "srcNote": "電磁開閉器総合カタログ 62C2-J-0020e。接点構成 2a2b・コイル DC24V（指定コード E）は p.6-5(245)、接続図（A1 A2／13-14 21-22 31-32 43-44）は p.6-6(246)、接点の定格は p.2-7(59) の SH-□形の行（IEC・JIS の欄）。",
+        "checkedAt": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SCH4XG",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "SCH4XG",
+    "series": "SC-NEXTシリーズ 補助継電器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "直流操作形の補助継電器のシリーズ（SH-4/G・SH-5/G の新製品形式）。発注する形式はコイル電圧指定コードと接点構成の記号で決まる（SCH4XG-□40 など。□はコイル電圧指定コード）。基準機と同じコイル電圧・接点構成の記号を選ぶ。取付穴は ①35×60（IEC用取付穴）②34×(48〜)52（資料に「SH-4/G, SH-5/G と互換性あり」）の2通りで、30×48 の記載は無い。SH-4/G を 30×48 の穴で付けている場合に付くかどうかは、資料から言えない。コイル端子 A1・A2 に (+)(−) の表示がある。4接点品の外形は幅 43・高さ 80・奥行き 96（レール高さ15の場合 106）mm、8接点品は奥行きが違う（129mm）ので、外形はシリーズの値として持たない。",
+    "specs": {
+      "mountHolePatterns": [
+        "35×60",
+        "34×(48〜)52"
+      ],
+      "coilPolarity": "(+)(−) の表示あり（A1 が (+)、A2 が (−)）",
+      "contactRating": [
+        "開放熱電流 10A",
+        "AC-15（コイル負荷）100〜120V 6A・200〜240V 3A・380〜440V 1.5A・500〜600V 1.2A",
+        "AC-12（抵抗負荷）100〜120V 10A・200〜240V 8A・380〜440V 5A・500〜600V 5A",
+        "DC-13（コイル負荷、L/R=70ms）24V 3A・48V 1.5A・110V 0.55A・220V 0.27A",
+        "DC-12（抵抗負荷）24V 5A・48V 3A・110V 2.5A・220V 1A",
+        "最小使用電圧・電流 DC5V 3mA"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_FEB_A23008.pdf",
+        "srcNote": "富士電機機器制御 REP No.A23008（2024-02-28）「（発売通知）新形電磁接触器・電磁開閉器 シリーズ ラインアップ拡充のお知らせ」p.2「3. 発売および受注・供給開始時期」の表：補助継電器 直流操作形 新製品形式 SCH4XG ← 現行品形式 SH-4/G, SH-5/G。形式は REP No.A24001（https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf）p.97「ご注文指定事項（形式＝商品コード）」。 シリーズ名「SC-NEXTシリーズ」は、REP No.A24001 p.97 の見出し（「SC-NEXTシリーズ」「補助継電器」）。",
+        "checkedAt": "2026-12-14"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "シリーズ単位なので外形寸法（dims）は持たない。4接点品の値は note に書いた（REP No.A24001 p.100）。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "REP No.A24001。取付穴（① 35×60：IEC用取付穴、② 34×（48〜）52：SH-4/G, SH-5/G と互換性あり）とコイル端子の (+)(−) は p.100「直流操作形補助継電器 SCH4XG（4接点）」。接点の定格は p.21「補助回路定格」IEC, JIS規格準拠定格（標準：ツイン接点）の SCH4 の行。",
+        "checkedAt": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "OMRON-MY4ZN-DC24",
+    "category": "relay",
+    "maker": "オムロン",
+    "model": "MY4ZN DC24",
+    "series": "MY",
+    "modelStatus": "catalog-confirmed",
+    "note": "ミニパワーリレー。ツイン接点、動作表示 LED、プラグイン端子（ソケットに差して取り付ける）。コイル定格 DC24V 36.3mA。製品ページにコイルの極性・ダイオードの記載が無いので、極性は登録していない。外形寸法は製品ページに文字の記載が無い（端子配置図は画像だけ）ので登録していない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 4
+      },
+      "coilVoltage": "DC24V",
+      "sockets": [
+        "PYF14S",
+        "PYF14T",
+        "PYF-14-PU",
+        "PYF-14-PU-L",
+        "PYFZ-14",
+        "PYFZ-14-E",
+        "PY14",
+        "PY14-Y1",
+        "PY14QN",
+        "PY14QN2",
+        "PY14QN-Y1",
+        "PY14QN2-Y1",
+        "PY14-02"
+      ],
+      "contactRating": [
+        "AC220V 3A（抵抗負荷）",
+        "AC220V 0.8A（誘導負荷 cosφ=0.4）",
+        "DC24V 3A（抵抗負荷）",
+        "DC24V 1.5A（誘導負荷 L/R=7ms）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fa.omron.co.jp/product/item/MY4ZN_DC24/",
+        "srcNote": "依頼者が撮影した現物の写真（D95）。コイル電圧 DC24V は依頼者が銘板で確認した（2026-12-14）。製造番号・札・盤の表示・手書きは書き写していない。オムロンの製品ページ「ミニパワーリレー MY4ZN DC24」に1件として載っている（販売状況「販売中」）。 シリーズ名「MY」は、製品ページのパンくず（「MY」）と見出しの上のリンク「MY ミニパワーリレー 形式仕様一覧」。",
+        "checkedAt": "2026-12-14"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。製品ページに文字の記載が無い。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fa.omron.co.jp/product/item/MY4ZN_DC24/",
+        "srcNote": "オムロン製品ページ MY4ZN DC24：接点構成 4c、接触機構 ツイン、定格負荷（AC220V 3A 抵抗負荷・AC220V 0.8A 誘導負荷 cosφ=0.4・DC24V 3A 抵抗負荷・DC24V 1.5A 誘導負荷 L/R=7ms）、コイル定格 DC24V 36.3mA、動作表示 LED、適用ソケット13種、取りつけ方法 ソケット。",
+        "checkedAt": "2026-12-14"
+      }
+    }
+  }
+]
