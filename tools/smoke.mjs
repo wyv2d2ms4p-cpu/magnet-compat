@@ -150,6 +150,169 @@ const safeTop = await page.evaluate(() => {
 check('上端に safe-area の余白を取る（iOSのステータスバーとタイトルの重なり）',
   safeTop.declared && safeTop.computed === '0px', `宣言=${safeTop.declared} ブラウザでの実値=${safeTop.computed}`);
 
+/* ---- 全カテゴリの型式検索（D118。docs/design-global-search.md） ---- */
+
+/**
+ * カテゴリのチップの表示名を画面から読む。
+ *
+ * 一覧の行頭のカテゴリ名と比べるのに使う。表示名を検査に直書きすると、カテゴリの
+ * 定義（`src/categories/*.mjs` の label）と二重管理になり、名前を変えたときに
+ * 検査だけが古い名前を期待する。チップは同じ label から描くので、そちらを正とする。
+ */
+async function categoryLabels() {
+  return page.$$eval('.chiprow.cats [data-act="cat"]', (els) => els.map((e) => ({
+    id: e.dataset.v,
+    label: [...e.childNodes].filter((n) => n.nodeType === 3).map((n) => n.textContent).join('').trim(),
+  })));
+}
+const catLabels = await categoryLabels();
+
+/**
+ * 一覧（曖昧一致・サジェスト）の行を「カテゴリ名｜型式」に分けて読む。
+ * 行頭に `｜` で区切られたカテゴリ名が無い行は cat を null にする（読み飛ばさず NG にするため）。
+ */
+async function labeledRows(sel) {
+  const rows = await page.$$eval(sel, (els) => els.map((e) => e.querySelector('.row-main').textContent.replace(/\s+/g, ' ').trim()));
+  return rows.map((t) => {
+    const m = /^([^｜]+)｜(.+)$/.exec(t);
+    return { text: t, cat: m ? catLabels.findIndex((c) => c.label === m[1]) : -1, rest: m ? m[2] : t };
+  });
+}
+
+/** 上部の欄の枠の文。②へ進んでしまった（欄が無い）ときは空にする（待ち切りの例外で止めない） */
+async function gsearchText() {
+  const el = await page.$('.gsearch');
+  return el ? el.textContent() : '';
+}
+
+/**
+ * ②へ進んだかを短い待ちで見て、進んでいれば型式と、①へ戻ったときに選ばれているカテゴリを返す。
+ *
+ * 進まない壊れ方（別カテゴリの型式が0件になる・一覧に落ちる）で既定の30秒待ちに任せると、
+ * 例外で止まり、どの検査が何を見て落ちたのかが出力に残らない。進まなければ NG として報告する。
+ */
+async function confirmAndCategory() {
+  const reached = await page.waitForSelector('.model.big', { timeout: 3000 }).then(() => true, () => false);
+  if (!reached) return { model: '（②へ進んでいない）', cat: '' };
+  const model = (await page.textContent('.model.big')).trim();
+  await page.click('[data-act="step"][data-v="1"]');
+  await page.waitForSelector('[data-act="cat"]');
+  return { model, cat: await page.$eval('[data-act="cat"][aria-selected="true"]', (e) => e.dataset.v) };
+}
+
+/**
+ * 欄の数と位置。「上部に1つ」は、型式の入力欄が画面全体で1つで、カテゴリのチップより
+ * 文書順で前にあること。カテゴリの中に欄が残っていれば、チップより後ろの欄として数に出る。
+ */
+async function searchFields() {
+  return page.evaluate(() => {
+    const inputs = [...document.querySelectorAll('#app input[type="search"], #app input#q')];
+    const chips = document.querySelector('.chiprow.cats');
+    return {
+      count: new Set(inputs).size,
+      afterChips: inputs.filter((i) => chips && (chips.compareDocumentPosition(i) & Node.DOCUMENT_POSITION_FOLLOWING)).length,
+    };
+  });
+}
+
+// どのカテゴリを選んでも欄は上部の1つだけ（カテゴリごとに描く画面なので全チップで見る）
+const fieldShots = [];
+for (const c of catLabels) {
+  await page.click(`[data-act="cat"][data-v="${c.id}"]`);
+  await page.waitForSelector('#q');
+  fieldShots.push({ id: c.id, ...(await searchFields()) });
+}
+check(`型式の入力欄は、どのカテゴリを選んでも画面に1つだけで、カテゴリのチップより上にある（${fieldShots.length} カテゴリ）`,
+  fieldShots.length === catLabels.length && catLabels.length > 0 && fieldShots.every((f) => f.count === 1 && f.afterChips === 0),
+  fieldShots.filter((f) => f.count !== 1 || f.afterChips !== 0).map((f) => `${f.id}: 欄 ${f.count}個・チップより後ろ ${f.afterChips}個`).join(' / ') || `カテゴリ ${catLabels.length}`);
+check('カテゴリの中に型式の検索欄が無い（チップより後ろの入力欄が0個。全カテゴリで確認）',
+  fieldShots.length > 0 && fieldShots.every((f) => f.afterChips === 0),
+  fieldShots.map((f) => `${f.id}:${f.afterChips}`).join(' '));
+
+// インバータを選んだまま電磁接触器の型式を入れると、電磁接触器に切り替わって②に進む
+const contactorLabel = catLabels.find((c) => c.id === 'contactor')?.label;
+await gotoCategory('inverter');
+await search('SC-05');
+const { model: crossJump, cat: crossCat } = await confirmAndCategory();
+check('インバータを選んだまま SC-05 を検索すると、電磁接触器の SC-05 の②に進み、カテゴリも電磁接触器に切り替わる',
+  crossJump === 'SC-05' && crossCat === 'contactor', `②=${crossJump} / 戻ったときのカテゴリ=${crossCat}`);
+
+// 複数カテゴリの一致：カテゴリ名付きの一覧で選ばせ、自動で決めない。並びはカテゴリの並び順
+await gotoCategory('inverter');
+await search('T100');
+await page.waitForTimeout(120);
+const t100Confirm = await page.$('.model.big');
+const t100Rows = await labeledRows('.gsearch .rows [data-act="pick"]');
+const t100Warn = (await gsearchText()).replace(/\s+/g, ' ');
+const t100Cats = new Set(t100Rows.map((r) => r.cat));
+check(`複数カテゴリに一致する「T100」で、②へ進まず、行頭にカテゴリ名の付いた一覧（${t100Rows.length} 行・${t100Cats.size} カテゴリ）で選ばせる`,
+  t100Confirm === null && t100Warn.includes('取り違え') && t100Rows.length >= 2 && t100Cats.size >= 2
+    && t100Rows.every((r) => r.cat >= 0 && r.rest.includes('T100')),
+  t100Rows.map((r) => r.text).join(' | ') || '一覧が無い');
+check('その一覧はカテゴリのチップの並び順に並ぶ（同じカテゴリの行がまとまる）',
+  t100Rows.length >= 2 && t100Rows.every((r, i) => i === 0 || t100Rows[i - 1].cat <= r.cat),
+  t100Rows.map((r) => catLabels[r.cat]?.label || '?').join(' → '));
+// 選んだ行のカテゴリへ切り替わる（選ぶ経路でもカテゴリを合わせる）
+// 最後の行を選ぶ（先頭より後ろのカテゴリになるので、選ぶ前のインバータとも先頭の行とも違うカテゴリになりやすい）
+const pickLast = t100Rows[t100Rows.length - 1];
+let picked = { model: '（一覧が無く選べない）', cat: '' };
+if (pickLast && t100Confirm === null) {
+  await page.click(`.gsearch .rows [data-act="pick"] >> nth=${t100Rows.length - 1}`);
+  picked = await confirmAndCategory();
+}
+const { model: pickedModel, cat: pickedCat } = picked;
+check('一覧で別カテゴリの行を選ぶと、そのカテゴリに切り替わって②を開く',
+  !!pickLast && pickLast.cat >= 0 && catLabels[pickLast.cat].id !== 'inverter'
+    && pickLast.rest.startsWith(pickedModel) && pickedCat === catLabels[pickLast.cat].id,
+  `選んだ行=${pickLast?.text} / ②=${pickedModel} / カテゴリ=${pickedCat}`);
+
+// 0件：全カテゴリで見つからない旨を言い、カテゴリの一覧は開かない
+await gotoCategory('inverter');
+await search('ZZZZ999');
+await page.waitForTimeout(120);
+const zeroText = (await gsearchText()).replace(/\s+/g, ' ');
+const zeroBrowse = await page.$('.rows.scroll');
+check('どのカテゴリにも無い型式で「全カテゴリで見つかりませんでした」と出し、①に留まり、カテゴリの一覧を開かない',
+  zeroText.includes('全カテゴリで見つかりませんでした') && zeroBrowse === null && (await page.$('.model.big')) === null,
+  `文=${zeroText.slice(0, 80)} / 一覧=${zeroBrowse ? '開いた' : '閉じたまま'}`);
+
+// サジェストも全カテゴリから、カテゴリ名付きで出る
+await gotoCategory('inverter');
+await page.fill('#q', 'T100');
+await page.dispatchEvent('#q', 'input');
+await page.waitForTimeout(60);
+const t100Sug = await labeledRows('#sug [data-act="pick"]');
+check(`入力中のサジェストが全カテゴリから出て、行頭にカテゴリ名が付く（「T100」で ${t100Sug.length} 行・${new Set(t100Sug.map((r) => r.cat)).size} カテゴリ）`,
+  t100Sug.length >= 2 && new Set(t100Sug.map((r) => r.cat)).size >= 2 && t100Sug.every((r) => r.cat >= 0),
+  t100Sug.map((r) => r.text).join(' | ') || 'サジェストが無い');
+
+// iPhone の幅で、欄が最初の画面の上部に見え、横にはみ出さない（smoke が使う 375px・390px の両方）
+const gsViewport = page.viewportSize();
+const gsShots = [];
+for (const vp of [{ width: 375, height: 812 }, { width: 390, height: 844 }]) {
+  await page.setViewportSize(vp);
+  await gotoCategory('inverter');
+  await page.evaluate(() => window.scrollTo(0, 0));
+  gsShots.push({ w: vp.width, ...(await page.evaluate(() => {
+    const q = document.getElementById('q').getBoundingClientRect();
+    const btn = document.querySelector('.gsearch [data-act="search"]').getBoundingClientRect();
+    const chips = document.querySelector('.chiprow.cats').getBoundingClientRect();
+    const cw = document.documentElement.clientWidth;
+    return {
+      qTop: Math.round(q.top), qBottom: Math.round(q.bottom), chipsTop: Math.round(chips.top),
+      vh: window.innerHeight, qLeft: q.left, btnRight: btn.right, cw,
+      scrollW: document.documentElement.scrollWidth,
+    };
+  })) });
+}
+await page.setViewportSize(gsViewport);
+check(`iPhone の幅（${gsShots.map((s) => `${s.w}px`).join('・')}）で、型式の欄がスクロールせずに見える位置にあり、カテゴリのチップより上で、欄も検索ボタンも横にはみ出さない`,
+  gsShots.length === 2 && gsShots.every((s) => s.qTop >= 0 && s.qBottom <= s.vh && s.qBottom <= s.chipsTop
+    && s.qLeft >= 0 && s.btnRight <= s.cw && s.scrollW <= s.cw),
+  gsShots.map((s) => `${s.w}px: 欄 ${s.qTop}〜${s.qBottom}px（画面高 ${s.vh}）・チップ ${s.chipsTop}px・ボタン右端 ${Math.round(s.btnRight)}/${s.cw}・scrollWidth ${s.scrollW}`).join(' / '));
+
+await gotoCategory('contactor');
+
 /* ---- 接触器: 検索 → 確認 → 結果 ---- */
 await page.fill('#q', 'S-T10');
 await page.click('[data-act="search"]');
@@ -2686,40 +2849,51 @@ check('サーボの0件パネルが従来どおり（シリーズ単位の説明
  * 型式に入るため、8A / 60A より 1.5kW / 15kW のほうが即断できる。
  */
 async function ambiguousRows() {
-  await page.waitForSelector('.rows [data-act="pick"]');
+  // 一覧に落ちない壊れ方（黙って確定する）で既定の30秒待ちに任せると例外で止まるので、短く待って空で返す
+  if (!(await page.waitForSelector('.gsearch .rows [data-act="pick"]', { timeout: 3000 }).then(() => true, () => false))) return [];
   return page.$$eval('.rows [data-act="pick"]', (els) => els.map((e) => e.textContent.replace(/\s+/g, ' ').trim()));
 }
 
+/**
+ * 上部の欄（D118）は選んでいるカテゴリに関わらず全カテゴリから探す。以下の検索の検査は、
+ * 型式のカテゴリとは別のカテゴリを選んだまま上部の欄に入れて、カテゴリの中の欄だった
+ * ころと同じこと（確定させない・見分ける材料が出る・直行する）が守られるかを見る。
+ * 型式のカテゴリを選んでから入れると、全カテゴリから探していなくても通ってしまう。
+ */
+const invLabel = catLabels.find((c) => c.id === 'inverter')?.label;
 for (const q of ['FR-E820-15K-1', 'FR-E820-1.5K-1']) {
-  await gotoCategory('inverter');
+  await gotoCategory('contactor');
   await search(q);
   const rows = await ambiguousRows();
   const text = (await page.textContent('#app')).replace(/\s+/g, ' ');
-  check(`「${q}」で確定させず選ばせる`, text.includes('取り違え') && rows.length >= 2, `候補 ${rows.length}件`);
+  check(`電磁接触器を選んだまま上部の欄に「${q}」を入れても確定させず、インバータの名前を付けて選ばせる`,
+    text.includes('取り違え') && rows.length >= 2 && (await page.$('.model.big')) === null && !!invLabel
+      && rows.every((t) => t.startsWith(`${invLabel}｜`)), `候補 ${rows.length}件: ${rows.join(' | ')}`);
   check(`「${q}」の候補に 1.5kW と 15kW が併記される`,
     rows.some((t) => t.includes('1.5kW')) && rows.some((t) => t.includes('15kW')), rows.join(' | '));
   check(`「${q}」で何倍違うのかを警告に書く`, text.includes('10倍違います'), text.slice(0, 200));
   // 判定に使う主スペックは定格出力電流のまま。識別材料だけを容量にしている
   check(`「${q}」の識別材料が電流ではなく容量で出る`,
-    rows.every((t) => t.includes('適用モータ容量')) && !rows.some((t) => /\d+A\b/.test(t)), rows.join(' | '));
-  check(`「${q}」に完全一致する候補へバッジが付く`,
-    rows[0].includes('入力と完全一致') && rows[0].includes(q), rows[0]);
+    rows.length >= 2 && rows.every((t) => t.includes('適用モータ容量')) && !rows.some((t) => /\d+A\b/.test(t)), rows.join(' | ') || '一覧が無い');
+  check(`「${q}」に完全一致する候補へバッジが付き、先頭に出る`,
+    !!rows[0] && rows[0].includes('入力と完全一致') && rows[0].includes(q), rows[0] || '一覧が無い');
 }
 
 // 小数点を省いた入力は 15K と完全一致するが、それを根拠に確定させてはいけない
-await gotoCategory('inverter');
+await gotoCategory('contactor');
 await search('FRE82015K1');
 const dotless = await ambiguousRows();
-check('小数点を省いた入力でも確定させず両方を見せる',
-  dotless.length >= 2 && dotless.some((t) => t.includes('1.5kW')) && dotless.some((t) => t.includes('15kW')),
+check('小数点を省いた入力でも確定させず両方を見せる（電磁接触器を選んだまま上部の欄で）',
+  dotless.length >= 2 && dotless.some((t) => t.includes('1.5kW')) && dotless.some((t) => t.includes('15kW'))
+    && (await page.$('.model.big')) === null,
   dotless.join(' | '));
 
 // 曖昧一致（うろ覚え入力）は維持されていること。ドットを省いても引ける
-await gotoCategory('proximity');
+await gotoCategory('contactor');
 await search('I21031');
-await page.waitForSelector('.model.big');
-check('ドットを省いた入力で I-210.31 に到達できる（曖昧一致の維持）',
-  (await page.textContent('.model.big')).includes('I-210.31'));
+const dotJump = await jumpsToConfirm();
+check('ドットを省いた入力で I-210.31 に到達できる（曖昧一致の維持。電磁接触器を選んだまま上部の欄で）',
+  dotJump.model.includes('I-210.31'), `型式=${dotJump.model}`);
 
 /* ---- O（英字）と 0（数字）の読み違い（normLoose だけで同一視する） ---- */
 
@@ -2744,30 +2918,31 @@ async function jumpsToConfirm() {
 }
 
 for (const q of ['MS3749-A-025', 'MS3749-A-O25']) {
-  await gotoCategory('insulation');
+  await gotoCategory('contactor');
   await search(q);
   const r = await jumpsToConfirm();
-  check(`絶縁変換器で「${q}」が MS3749-A-O25 の②に直行する`,
+  check(`電磁接触器を選んだまま上部の欄に「${q}」を入れると、絶縁変換器の MS3749-A-O25 の②に直行する`,
     r.model.includes('MS3749-A-O25') && r.ambiguous === 0,
     `型式=${r.model} / 曖昧一致 ${r.ambiguous}件`);
 }
 
 // 特定カテゴリの細工ではなく正規化そのものの変更であること（他カテゴリでも効く）
-await gotoCategory('photo');
+await gotoCategory('insulation');
 await search('06H200');
 const ifm = await jumpsToConfirm();
-check('フォトスイッチで「06H200」が O6H200 の②に直行する（他カテゴリでも効く）',
+check('絶縁変換器を選んだまま上部の欄に「06H200」を入れると、フォトスイッチの O6H200 の②に直行する（他カテゴリでも効く）',
   ifm.model.includes('O6H200') && ifm.ambiguous === 0,
   `型式=${ifm.model} / 曖昧一致 ${ifm.ambiguous}件`);
 
 // 打ち切りの途中でサジェストが消えないこと（0件だと候補ごと見えなくなる）
-await gotoCategory('insulation');
+await gotoCategory('contactor');
 await page.fill('#q', 'MS3749-A-0');
 await page.dispatchEvent('#q', 'input');
 await page.waitForTimeout(60);
+const isoLabel = catLabels.find((c) => c.id === 'insulation')?.label;
 const zeroSug = await page.$$eval('#sug [data-act="pick"]', (els) => els.map((e) => e.textContent.replace(/\s+/g, ' ').trim()));
-check('入力途中の「MS3749-A-0」でサジェストが0件にならない',
-  zeroSug.length > 0 && zeroSug.some((t) => t.includes('MS3749-A-O25')),
+check('入力途中の「MS3749-A-0」でサジェストが0件にならない（電磁接触器を選んだまま上部の欄で。行頭に絶縁変換器の名前）',
+  zeroSug.length > 0 && zeroSug.some((t) => t.startsWith(`${isoLabel}｜MS3749-A-O25`)),
   `サジェスト ${zeroSug.length}件: ${zeroSug.join(' | ')}`);
 
 // サジェストと Enter の母集団が一致していること（メーカー絞り込みに引きずられない）
@@ -2777,9 +2952,9 @@ await page.click('[data-act="maker"][data-v="パナソニック"]');
 await page.fill('#q', 'S-N10');
 await page.dispatchEvent('#q', 'input');
 await page.waitForTimeout(60);
-const sugModels = await page.$$eval('#sug [data-act="pick"]', (els) => els.map((e) => e.textContent));
-check('メーカー絞り込み中でもサジェストがカテゴリ全体を見る',
-  sugModels.some((t) => t.includes('S-N10')) && sugModels.some((t) => t.includes('SN10')),
+const sugModels = await page.$$eval('#sug [data-act="pick"]', (els) => els.map((e) => e.textContent.replace(/\s+/g, ' ').trim()));
+check('メーカー絞り込み中でも上部の欄のサジェストが絞り込みを効かせない（S-N10・SN10 の両方が電磁接触器の名前付きで出る）',
+  sugModels.some((t) => t.startsWith(`${contactorLabel}｜S-N10`)) && sugModels.some((t) => t.startsWith(`${contactorLabel}｜SN10`)),
   sugModels.join(' | '));
 
 /* ---- 三菱 MS-K・MS-N の旧形（docs/design-mitsubishi-legacy-magnets.md 10章） ---- */
@@ -2798,18 +2973,21 @@ const LEGACY_CAT = {
   'TH-N20': 'thermal', 'TH-N60': 'thermal',
 };
 async function legacyJump(q) {
-  await gotoCategory(LEGACY_CAT[q]);
+  // 上部の欄は全カテゴリから探すので、型式のカテゴリ（LEGACY_CAT）とは別のカテゴリを選んだまま入れる（D118）。
+  // KP の付く型式に黙って着かないことが、カテゴリを先に選ばなくても守られるかを見る。
+  // 別のカテゴリには接触器とサーマルを互いに使う（TH-K60 を接触器から、S-K65 をサーマルから引く）
+  await gotoCategory(LEGACY_CAT[q] === 'contactor' ? 'thermal' : 'contactor');
   await search(q);
   return jumpsToConfirm();
 }
 const listJumps = [];
 for (const q of ['S-K65', 'S-N11', 'TH-K60KP', 'TH-N20KP', 'TH-N20TAKP']) listJumps.push({ q, ...(await legacyJump(q)) });
-check('設備リストの表記 S-K65・S-N11・TH-K60KP・TH-N20KP・TH-N20TAKP で検索すると、それぞれの②に直行する',
+check('設備リストの表記 S-K65・S-N11・TH-K60KP・TH-N20KP・TH-N20TAKP を別のカテゴリを選んだまま上部の欄で検索すると、それぞれの②に直行する',
   listJumps.every((r) => r.model === r.q && r.ambiguous === 0),
   listJumps.map((r) => `${r.q}→${r.model}（曖昧一致 ${r.ambiguous}件）`).join(' / '));
 const baseJumps = [];
 for (const q of ['TH-K60', 'TH-N20TA']) baseJumps.push({ q, ...(await legacyJump(q)) });
-check('TH-K60・TH-N20TA で検索すると、KP の付いた型式ではなく、それぞれの②に直行する',
+check('TH-K60・TH-N20TA を別のカテゴリを選んだまま上部の欄で検索すると、KP の付いた型式ではなく、それぞれの②に直行する',
   baseJumps.every((r) => r.model === r.q && r.ambiguous === 0),
   baseJumps.map((r) => `${r.q}→${r.model}（曖昧一致 ${r.ambiguous}件）`).join(' / '));
 
@@ -3223,13 +3401,16 @@ const noteText = noteEl ? (await noteEl.textContent()).trim() : '';
 check('デバイスの note が実際に描画される',
   noteText.includes('電気的耐久性100万回'), `取得: "${noteText}"`);
 
-// (c) S-N10 / SN10 の取り違え防止
-await gotoCategory('contactor');
+// (c) S-N10 / SN10 の取り違え防止（インバータを選んだまま上部の欄で。D118）
+await gotoCategory('inverter');
 await search('SN10');
 await page.waitForTimeout(120);
-const ambiguous = await page.$$('[data-act="pick"]');
-const warnText = (await page.textContent('#app')) || '';
-check('SN10 が曖昧なとき確定せず選ばせる', warnText.includes('取り違え') && ambiguous.length >= 2, `候補 ${ambiguous.length}件`);
+const ambiguous = await labeledRows('.gsearch .rows [data-act="pick"]');
+const warnText = (await gsearchText()) || '';
+check('SN10 が曖昧なとき確定せず、電磁接触器の名前を付けて S-N10・SN10 を選ばせる（インバータを選んだまま上部の欄で）',
+  warnText.includes('取り違え') && ambiguous.length >= 2 && (await page.$('.model.big')) === null
+    && ['S-N10', 'SN10'].every((m) => ambiguous.some((r) => catLabels[r.cat]?.id === 'contactor' && r.rest.startsWith(m))),
+  `候補 ${ambiguous.length}件: ${ambiguous.map((r) => r.text).join(' | ')}`);
 
 // (d) NPN/PNP のハードフィルタ
 await gotoCategory('proximity');
