@@ -89,9 +89,9 @@ const legacy = all.filter((d) => d.discontinued);
 const hasSpec = (d, key) => typeof d.specs?.[key] === 'number';
 /**
  * 現行品の内訳（2026-12-14）。三菱 FR-E800 40件、富士 FRENIC-MEGA G2 2件（HHD 定格。D108）、
- * 東洋電機製造 VF5100H 2件（銘板の出力の欄の 12A・7.5kVA。D114）、
+ * 東洋電機製造 VF5100H 2件（銘板の出力の欄の 12A・7.5kVA。D114）、安川 VS-616G5 の CIMR-G5A4015 1件（銘板の 34A・26kVA。D114）、
  * 安川 CIMR-G7A45P5・CIMR-G7A4015 の2件（銘板だけで登録。定格出力電流を持たない。D105・D114）。
- * 「現行品は全件が定格を持つ」の要求は、定格を資料か銘板から取った FR-E800・G2・VF5100H に掛ける。
+ * 「現行品は全件が定格を持つ」の要求は、定格を資料か銘板から取った FR-E800・G2・VF5100H・VS-616G5 に掛ける。
  * VF5100H は生産終了の印を付けていない（公式の一覧の「VF5100シリーズ」に H を含むと書かれていない。D114）ので現行品に数える。
  * 銘板だけの型式を外すのは名指しで行い、外した型式が定格を持たないことも見る
  * （「持たないこと」を要求しないと、銘板に無い値を後から書き足しても気づけない）。
@@ -99,14 +99,16 @@ const hasSpec = (d, key) => typeof d.specs?.[key] === 'number';
 const e800 = all.filter((d) => d.series === 'FREQROL-E800');
 const g2 = all.filter((d) => d.series === 'FRENIC-MEGA G2');
 const vf5100h = all.filter((d) => d.series === 'VF5100H');
+const vs616g5 = all.filter((d) => d.series === 'VS-616G5');
 const NAMEPLATE_ONLY = ['CIMR-G7A45P5', 'CIMR-G7A4015'];
 const nameplateOnly = current.filter((d) => NAMEPLATE_ONLY.includes(d.model));
 const rated = current.filter((d) => !NAMEPLATE_ONLY.includes(d.model));
 
-check('現行品の内訳が FR-E800 40件・FRENIC-MEGA G2 2件・VF5100H 2件・銘板の容量だけの2件で、銘板の容量だけの型式を除く全件が定格出力電流と定格容量を持つ',
-  all.length === 77 && current.length === 46 && e800.length === 40 && g2.length === 2 && vf5100h.length === 2 && nameplateOnly.length === 2
-  && rated.length === 44 && rated.every((d) => hasSpec(d, 'ratedCurrentA') && hasSpec(d, 'ratedCapacityKVA')),
-  `全 ${all.length} / 現行 ${current.length} / E800 ${e800.length} / G2 ${g2.length} / VF5100H ${vf5100h.length} / 銘板の容量だけ ${nameplateOnly.length} / 欠け `
+check('現行品の内訳が FR-E800 40件・FRENIC-MEGA G2 2件・VF5100H 2件・VS-616G5 1件・銘板の容量だけの2件で、銘板の容量だけの型式を除く全件が定格出力電流と定格容量を持つ',
+  all.length === 78 && current.length === 47 && e800.length === 40 && g2.length === 2 && vf5100h.length === 2 && vs616g5.length === 1
+  && nameplateOnly.length === 2
+  && rated.length === 45 && rated.every((d) => hasSpec(d, 'ratedCurrentA') && hasSpec(d, 'ratedCapacityKVA')),
+  `全 ${all.length} / 現行 ${current.length} / E800 ${e800.length} / G2 ${g2.length} / VF5100H ${vf5100h.length} / VS-616G5 ${vs616g5.length} / 銘板の容量だけ ${nameplateOnly.length} / 欠け `
   + rated.filter((d) => !hasSpec(d, 'ratedCurrentA') || !hasSpec(d, 'ratedCapacityKVA')).map((d) => d.model).join(' '));
 
 check('銘板だけで登録した CIMR-G7A45P5・CIMR-G7A4015 は定格出力電流・定格容量をキーごと持たず、適用モータ容量だけを持つ（D105・D114）',
@@ -134,6 +136,22 @@ check('VF5140H-7.5・-7.5A は銘板の 12A・7.5kVA を持ち、適用モータ
     && d.specs.ratedCurrentA === 12 && d.specs.ratedCapacityKVA === 7.5 && !('ratedPowerKW' in d.specs)
     && !('discontinued' in d) && !('successorId' in d)),
   vf5100h.map((d) => `${d.model}:${JSON.stringify(d.specs)} disc=${d.discontinued} succ=${d.successorId}`).join(' '));
+
+/**
+ * 安川 CIMR-G5A4015 → CIMR-G7A4015（D114 12-1 の決め直し）。
+ * 後継は撮影資料（EZZ008677 6/8）と依頼者の置き換え実績が根拠で、生産状況は公式で確かめていないので
+ * 生産終了の印を付けずに後継だけを持つ。`replacementNote` は生産終了品だけの決まり（verify-data）なので使わず、
+ * アタッチメントの手配コードと耐振性の注記は note に置く。note から手配コードが消えると、
+ * 後継の型式だけを見て発注され、取り付けられない。
+ */
+const g5 = byModel.get('CIMR-G5A4015');
+const g5Cands = g5 ? computeCompatibles(g5, cat) : [];
+check('CIMR-G5A4015 の後継は CIMR-G7A4015 で、候補の先頭に後継として出る。生産終了の印と replacementNote は持たない（D114）',
+  g5?.successorId === get('CIMR-G7A4015').id && g5Cands[0]?.model === 'CIMR-G7A4015' && g5Cands[0]?.isSuccessor === true
+  && !('discontinued' in g5) && !('replacementNote' in g5),
+  g5 ? `G5 → ${g5Cands.map((c) => `${c.model}${c.isSuccessor ? '(後継)' : ''}`).join(' ')}` : 'CIMR-G5A4015 が登録されていない');
+check('CIMR-G5A4015 の note にアタッチメントの手配コード EZZ08677D・部品 SPAT34271-1・耐振性の注記がある（D114）',
+  ['EZZ08677D', 'SPAT34271-1', '耐振性'].every((w) => g5?.note?.includes(w)), g5?.note);
 
 /**
  * 旧機種は置換え資料からしか起こせない。FR-E700 の30件は資料（BCN-C21002-214C）に容量の欄があり、
