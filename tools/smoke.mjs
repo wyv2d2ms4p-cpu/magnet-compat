@@ -339,6 +339,103 @@ check(`21件以上一致する短い入力「${CUT_Q}」（data で数えて ${c
 check('上限以下の曖昧一致（「T100」）では切った旨の文を出さない',
   t100Rows.length >= 2 && t100Rows.length <= 20 && !t100Warn.includes('件を表示'), t100Warn.slice(0, 120));
 
+/* ---- シリーズ名でも探す（D118 追記。docs/design-global-search.md「追記：シリーズ名でも探す」） ---- */
+
+/**
+ * 期待する件数は data から、アプリと同じ規則で数える（件数を直書きしない）。
+ * 型式名で当たる入力はシリーズ名を見ない、という規則もここに書いて、期待値の側でも守る。
+ * 数えた件数が0や、型式名で当たる入力を選んでしまったときは、検査の前提が崩れているので NG にする。
+ */
+function expectedSeriesHits(q) {
+  const k = smokeNormLoose(q);
+  if (expectedHits(q) > 0) return [];
+  return allConfirmed.filter((d) => d.series && smokeNormLoose(d.series).includes(k));
+}
+/** 一覧（曖昧一致・サジェスト）の行から、型式とシリーズ名の添え書きを読む */
+async function seriesRows(sel) {
+  return page.$$eval(sel, (els) => els.map((e) => ({
+    model: e.querySelector('.row-main .mono')?.textContent.trim() || '',
+    series: e.querySelector('.row-series')?.textContent.replace(/\s+/g, ' ').trim() || '',
+  })));
+}
+const sameModels = (rows, devs) => rows.length === devs.length
+  && devs.every((d) => rows.some((r) => r.model === d.model && r.series === `シリーズ名で一致（${d.series}）`));
+
+// 「FRENIC」：型式名には無く、シリーズ名 FRENIC-MEGA G2 に当たる。②へ進まず一覧で選ばせる
+const frenicExpect = expectedSeriesHits('FRENIC');
+await gotoCategory('contactor');
+await search('FRENIC');
+await page.waitForTimeout(120);
+const frenicRows = await seriesRows('.gsearch .rows [data-act="pick"]');
+check(`「FRENIC」で②へ進まず、FRN0.75G2S-4J と FRN7.5G2S-4J が「シリーズ名で一致（シリーズ名）」を添えた一覧に出る（data で数えて ${frenicExpect.length} 件）`,
+  (await page.$('.model.big')) === null && frenicExpect.length >= 2
+    && ['FRN0.75G2S-4J', 'FRN7.5G2S-4J'].every((m) => frenicExpect.some((d) => d.model === m))
+    && sameModels(frenicRows, frenicExpect),
+  frenicRows.map((r) => `${r.model}［${r.series}］`).join(' | ') || '一覧が無い');
+// シリーズ名だけの一致で「同じ綴りの型式」と言わない（型式名は違うので事実と合わない）
+const frenicWarn = await page.$eval('.gsearch .warn', (e) => e.textContent).catch(() => '');
+check('シリーズ名だけの一致の警告文は「シリーズ名に入力を含む型式」と言い、「同じ綴りに読める」と言わない',
+  frenicWarn.includes(`シリーズ名に入力を含む型式が ${frenicExpect.length} 件`) && !frenicWarn.includes('同じ綴りに読める'),
+  frenicWarn.replace(/\s+/g, ' ').slice(0, 80));
+
+// シリーズ名だけで1件に当たる入力も、②へ自動で進まない（同じシリーズは後から増えうる）
+const SINGLE_SERIES_Q = 'FREQROL-A024';
+const singleExpect = expectedSeriesHits(SINGLE_SERIES_Q);
+await gotoCategory('contactor');
+await search(SINGLE_SERIES_Q);
+await page.waitForTimeout(120);
+const singleRows = await seriesRows('.gsearch .rows [data-act="pick"]');
+check(`シリーズ名だけで1件に当たる「${SINGLE_SERIES_Q}」（data で数えて ${singleExpect.length} 件）でも、②へ自動で進まず一覧で選ばせる`,
+  singleExpect.length === 1 && (await page.$('.model.big')) === null && sameModels(singleRows, singleExpect),
+  singleRows.map((r) => `${r.model}［${r.series}］`).join(' | ') || '一覧が無い');
+
+// 型式名で当たる入力は今までどおり。1件なら②へ直行し、複数でもシリーズ名の一致を混ぜない
+const directJumps = [];
+for (const q of ['FRN7.5G2S-4J', 'SC-05']) {
+  await gotoCategory('inverter');
+  await search(q);
+  const r = await confirmAndCategory();
+  directJumps.push({ q, model: r.model, n: expectedHits(q) });
+}
+check('型式名で1件に当たる FRN7.5G2S-4J・SC-05 は、今までどおり②へ直行する（data で数えて型式名の一致が各1件）',
+  directJumps.every((r) => r.n === 1 && r.model === r.q),
+  directJumps.map((r) => `${r.q}→${r.model}（型式名の一致 ${r.n}件）`).join(' / '));
+// 「SC」は型式名で複数、シリーズ名でも別の型式に当たる。一覧は型式名の一致だけで、添え書きが無い
+const MIX_Q = 'SC';
+const mixModel = expectedHits(MIX_Q);
+const mixSeriesOnly = allConfirmed.filter((d) => d.series && smokeNormLoose(d.series).includes(smokeNormLoose(MIX_Q))
+  && !smokeNormLoose(d.model).includes(smokeNormLoose(MIX_Q)));
+await gotoCategory('inverter');
+await search(MIX_Q);
+await page.waitForTimeout(120);
+const mixRows = await seriesRows('.gsearch .rows [data-act="pick"]');
+const mixText = (await gsearchText()).replace(/\s+/g, ' ');
+check(`型式名で当たる「${MIX_Q}」（型式名 ${mixModel} 件・シリーズ名だけの一致 ${mixSeriesOnly.length} 件）では、シリーズ名の一致を混ぜない（件数の文が型式名の件数で、添え書きの行が0）`,
+  mixModel > 1 && mixSeriesOnly.length > 0 && mixRows.length > 0
+    && mixText.includes(`型式が ${mixModel} 件あります`) && mixRows.every((r) => r.series === '')
+    && !mixRows.some((r) => mixSeriesOnly.some((d) => d.model === r.model)),
+  `一覧 ${mixRows.length}行・添え書き ${mixRows.filter((r) => r.series).length}行 / ${mixText.slice(0, 80)}`);
+
+// 型式名にもシリーズ名にも当たらない入力は、今までどおり「全カテゴリで見つかりませんでした」
+const NONE_Q = 'ZZZZ999';
+await gotoCategory('inverter');
+await search(NONE_Q);
+await page.waitForTimeout(120);
+check(`型式名にもシリーズ名にも当たらない「${NONE_Q}」（data で数えて型式名 ${expectedHits(NONE_Q)} 件・シリーズ名 ${expectedSeriesHits(NONE_Q).length} 件）は、「全カテゴリで見つかりませんでした」`,
+  expectedHits(NONE_Q) === 0 && expectedSeriesHits(NONE_Q).length === 0
+    && (await gsearchText()).includes('全カテゴリで見つかりませんでした') && (await page.$('.model.big')) === null,
+  (await gsearchText()).replace(/\s+/g, ' ').slice(0, 80));
+
+// サジェストも、型式名で0件のときはシリーズ名で当たった型式を同じ添え書きで出す
+await gotoCategory('contactor');
+await page.fill('#q', 'FRENIC');
+await page.dispatchEvent('#q', 'input');
+await page.waitForTimeout(60);
+const frenicSug = await seriesRows('#sug [data-act="pick"]');
+check(`入力中の「FRENIC」のサジェストに、シリーズ名で当たった型式が「シリーズ名で一致（シリーズ名）」を添えて出る（data で数えて ${frenicExpect.length} 件）`,
+  frenicExpect.length >= 1 && sameModels(frenicSug, frenicExpect.slice(0, 12)),
+  frenicSug.map((r) => `${r.model}［${r.series}］`).join(' | ') || 'サジェストが無い');
+
 // サジェストも全カテゴリから、カテゴリ名付きで出る
 await gotoCategory('inverter');
 await page.fill('#q', 'T100');
