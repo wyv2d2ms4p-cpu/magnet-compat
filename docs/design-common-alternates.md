@@ -978,6 +978,7 @@ D 番号は通し番号。D76 以降は、決めた対象の設計文書に正�
 | D117 | `docs/design-photo-batch-2026-12-13.md` 16章（サーボを型式ごとに登録） |
 | D118 | `docs/design-global-search.md`（上部の1つの欄で全カテゴリの型式を探す） |
 | D119 | `docs/design-doc-links.md`（メーカー公式資料の配線・パラメータのページへのリンクボタン） |
+| D120 | `docs/registration-queue.md`（メーカー公式の生産終了品・推奨代替品の表による登録の決まりと順番） |
 
 ## 8. 検査の方針と PR の順序
 
