@@ -89,6 +89,8 @@ header .sub{color:var(--sub);font-size:12px;}
 .row-main{font-size:14px;overflow-wrap:anywhere;} .row-sub{color:var(--sub);font-size:11px;}
 /* 全カテゴリ検索の行頭のカテゴリ名（D118）。型式と同じ大きさにして読み落とさせない */
 .row-cat{color:var(--amber);font-weight:600;}
+/* シリーズ名で一致した行の添え書き（D118 追記）。長いシリーズ名でも折り返して枠に収める */
+.row-series{color:var(--blue);font-size:11px;overflow-wrap:anywhere;}
 #sug:not(:empty){display:flex;flex-direction:column;gap:4px;margin-top:8px;}
 
 .card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px;margin-bottom:10px;}
@@ -1668,6 +1670,9 @@ const S = {
   ambiguous: [],
   // 曖昧一致の切り捨て前の件数。一覧は上限 AMBIGUOUS_MAX 件で切るので、切ったことと本当の件数を言うために持つ
   ambiguousTotal: 0,
+  // 曖昧一致の一覧が型式名の一致か、シリーズ名の一致か（D118 追記）。行の添え書きと、
+  // 1件でも②へ進まない扱いを決める。'model' | 'series'
+  ambiguousBy: 'model',
   browse: false,
 };
 
@@ -1731,22 +1736,42 @@ function lookup(query) {
   return pool.filter((d) => normLoose(d.model).includes(q));
 }
 
+/**
+ * シリーズ名（`series`）で引く（D118 追記。「FRENIC」で FRN7.5G2S-4J が出なかった指摘）。
+ *
+ * 呼ぶのは型式名で1件も当たらなかったときだけ（doSearch・suggestions）。型式名で当たった
+ * 入力に混ぜると、型式名で1件に決まって②へ直行していた入力が一覧に落ちる（SC-05 など）。
+ * 綴りの規則は型式名と同じ normLoose で、一部一致だけを見る。シリーズ名は型式を決めない
+ * ので、完全一致を特別扱いする理由が無い。
+ */
+function lookupSeries(query) {
+  const q = normLoose(query);
+  if (!q) return [];
+  return searchPool().filter((d) => d.series && normLoose(d.series).includes(q));
+}
+
 /** カテゴリの並び順（チップの並び＝登録順）。曖昧一致リストの並べ替えに使う */
 function categoryOrder(d) {
   return allCategories().findIndex((c) => c.id === d.category);
 }
 
 function doSearch() {
-  const hits = lookup(S.q);
+  const byModel = lookup(S.q);
+  // 型式名で0件のときに限ってシリーズ名で探す（lookupSeries の JSDoc）
+  const bySeries = byModel.length ? [] : lookupSeries(S.q);
+  const hits = byModel.length ? byModel : bySeries;
   S.ambiguous = [];
   S.ambiguousTotal = 0;
+  S.ambiguousBy = byModel.length ? 'model' : 'series';
   S.notFound = false;
-  if (hits.length === 1) {
+  // シリーズ名だけの一致は1件でも②へ進まず一覧で選ばせる。同じシリーズには容量違いが並び、
+  // 今1件でも登録が増えれば別の型式になる。シリーズ名は型式を決めない（D118 追記）
+  if (hits.length === 1 && S.ambiguousBy === 'model') {
     // 1件ならそのカテゴリへ切り替えて②へ（切り替えは select が行う）
     select(hits[0].id);
     return;
   }
-  if (hits.length > 1) {
+  if (hits.length > 1 || (hits.length === 1 && S.ambiguousBy === 'series')) {
     // loose では同じ綴りになる型式が複数ある。取り違えを防ぐため選ばせる。
     // normExact が入力と一致する候補は先頭に出すが、それでも確定はさせない。
     // 小数点を省いた入力（FRE82015K1）は 1.5K ではなく 15K と exact 一致するため、
@@ -1797,13 +1822,18 @@ function select(id) {
   render();
 }
 
+/**
+ * 入力中の候補。型式名で0件のときだけ、シリーズ名で当たった型式を出す（Enter と同じ規則。
+ * D118 追記）。どちらで当たったかを行の添え書きに使うので、`by` を一緒に返す。
+ */
 function suggestions() {
   const q = normLoose(S.q);
-  if (q.length < 2) return [];
+  if (q.length < 2) return { by: 'model', list: [] };
   const pool = searchPool();
   const pre = pool.filter((d) => normLoose(d.model).indexOf(q) === 0);
   const mid = pool.filter((d) => normLoose(d.model).indexOf(q) > 0);
-  return [...pre, ...mid].slice(0, 12);
+  if (pre.length || mid.length) return { by: 'model', list: [...pre, ...mid].slice(0, 12) };
+  return { by: 'series', list: lookupSeries(S.q).slice(0, 12) };
 }
 
 /**
@@ -1816,7 +1846,8 @@ function suggestions() {
  */
 function suggestionRows() {
   if (S.ambiguous.length || S.notFound) return '';
-  return suggestions().map((d) => deviceRow(d, 'pick', { cat: true })).join('');
+  const { by, list } = suggestions();
+  return list.map((d) => deviceRow(d, 'pick', { cat: true, series: by === 'series' })).join('');
 }
 
 /* ---------- 画面 ---------- */
@@ -1890,9 +1921,13 @@ function deviceRow(d, act, opts = {}) {
   }
   const exact = opts.exact ? '<span class="badge b-exact">入力と完全一致</span>' : '';
   const cat = opts.cat ? `<span class="row-cat">${esc(rowCat?.label || d.category)}</span>｜` : '';
+  // シリーズ名で当たった行は、型式名では当たっていないことを行ごとに言う（D118 追記）。
+  // 書かないと、入力した綴りを含まない型式がなぜ並んでいるのか分からず、型式名の一致と読まれる。
+  // `.badge`（折り返さない）にしないのは、シリーズ名が長いと狭い画面で行の枠からはみ出すため
+  const series = opts.series ? `<span class="row-series">シリーズ名で一致（${esc(d.series || '')}）</span>` : '';
   return `<button class="row" data-act="${act}" data-v="${esc(d.id)}">
     <span class="row-main">${cat}<span class="mono">${esc(d.model)}</span> ${exact}${statusBadges(d)}</span>
-    <span class="row-sub">${esc(d.maker)} ・ ${sub}</span>
+    ${series}<span class="row-sub">${esc(d.maker)} ・ ${sub}</span>
   </button>`;
 }
 
@@ -1921,7 +1956,8 @@ function ambiguousPanel() {
   const exactCount = S.ambiguous.filter(isExactInput).length;
   const marksExact = exactCount > 0 && exactCount < S.ambiguous.length;
   const rows = S.ambiguous
-    .map((d) => deviceRow(d, 'pick', { spec: specOf.get(d.category), exact: marksExact && isExactInput(d), cat: true }))
+    .map((d) => deviceRow(d, 'pick', { spec: specOf.get(d.category), exact: marksExact && isExactInput(d), cat: true,
+      series: S.ambiguousBy === 'series' }))
     .join('');
   const spread = [...groups].map(([id, ds]) => spreadNote(specOf.get(id), ds)).join('');
   // 件数の文は切り捨て前の総数を言う。表示した件数を言うと、21件以上でも「20 件あります」になる
