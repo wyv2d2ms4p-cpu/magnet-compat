@@ -314,7 +314,11 @@ function ambiguousPanel() {
   const total = Math.max(S.ambiguousTotal, S.ambiguous.length);
   const cut = total > S.ambiguous.length
     ? `<div class="amber">${total} 件中 ${S.ambiguous.length} 件を表示。型式をもう少し入力してください。</div>` : '';
-  return `<div class="warn"><div>⚠ 入力と同じ綴りに読める型式が ${total} 件あります。
+  // シリーズ名だけの一致は「同じ綴りの型式」ではない（型式名は違う）ので、事実どおりに言い分ける
+  const lead = S.ambiguousBy === 'series'
+    ? `型式名には一致せず、シリーズ名に入力を含む型式が ${total} 件あります。`
+    : `入力と同じ綴りに読める型式が ${total} 件あります。`;
+  return `<div class="warn"><div>⚠ ${lead}
       ${spread}取り違えを防ぐため、目的の型式を選んでください。</div>${cut}</div>
     <div class="rows">${rows}</div>`;
 }

@@ -372,6 +372,11 @@ check(`「FRENIC」で②へ進まず、FRN0.75G2S-4J と FRN7.5G2S-4J が「シ
     && ['FRN0.75G2S-4J', 'FRN7.5G2S-4J'].every((m) => frenicExpect.some((d) => d.model === m))
     && sameModels(frenicRows, frenicExpect),
   frenicRows.map((r) => `${r.model}［${r.series}］`).join(' | ') || '一覧が無い');
+// シリーズ名だけの一致で「同じ綴りの型式」と言わない（型式名は違うので事実と合わない）
+const frenicWarn = await page.$eval('.gsearch .warn', (e) => e.textContent).catch(() => '');
+check('シリーズ名だけの一致の警告文は「シリーズ名に入力を含む型式」と言い、「同じ綴りに読める」と言わない',
+  frenicWarn.includes(`シリーズ名に入力を含む型式が ${frenicExpect.length} 件`) && !frenicWarn.includes('同じ綴りに読める'),
+  frenicWarn.replace(/\s+/g, ' ').slice(0, 80));
 
 // シリーズ名だけで1件に当たる入力も、②へ自動で進まない（同じシリーズは後から増えうる）
 const SINGLE_SERIES_Q = 'FREQROL-A024';
