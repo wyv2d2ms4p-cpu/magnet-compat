@@ -142,8 +142,14 @@ header .sub{color:var(--sub);font-size:12px;}
  * したがって折り返してよいのは、長い本文を持つ evidence のバッジだけ。
  * 一覧・②のヘッダ・③のカードのバッジが1行のままであることは tools/smoke.mjs が検査する
  * （この規則を消すと横はみ出しの検査が、nowrap を normal に広げると一覧の検査が落ちる）。
+ *
+ * `overflow-wrap:anywhere` は、srcNote に書いた URL のための指定。`white-space:normal` だけでは、
+ * 空白の無い URL（`https://www.fujielectric.co.jp/fcs/search/php/discontinue.php` など）は
+ * 1語のまま折り返されず、375px 幅の③で S-T12・TH-T18 の画面が横に 482px まで伸びた
+ * （候補の富士 SC-0・SC-05・TR-0N などの srcNote に、生産終了の資料の URL を足したとき）。
+ * 出典の URL は削らない約束なので、ここも直すのは折り返しの側。
  */
-.evidence .badge{white-space:normal;}
+.evidence .badge{white-space:normal;overflow-wrap:anywhere;}
 
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px;}
 .spec{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:7px 9px;min-width:0;}
