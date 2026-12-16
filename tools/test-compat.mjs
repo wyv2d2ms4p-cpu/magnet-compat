@@ -540,6 +540,56 @@ check('SGDB-10ADG は生産中止の印を持たない（一覧の行に末尾�
   !!sgdb && !('discontinued' in sgdb) && !('successorId' in sgdb),
   sgdb ? `discontinued=${sgdb.discontinued} successorId=${sgdb.successorId}` : 'SGDB-10ADG が登録されていない');
 
+/* ---- 11. 三菱 MR-J3-□A → MR-J4-□A（D120 順番表4） ---- */
+
+/**
+ * 三菱電機「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」の表の行どおりの対応。
+ * data から作らずにここへ書き写すのは、data の successorId を書き換えたときに落とすため
+ * （data から期待値を作ると、間違った後継でも自分自身と一致して PASS する）。
+ * MR-J3-200AN だけ代替が末尾の N の無い MR-J4-200A なのも、表のとおり。
+ */
+const MRJ3_TO_MRJ4 = [
+  ['MR-J3-10A', 'MR-J4-10A'], ['MR-J3-20A', 'MR-J4-20A'], ['MR-J3-40A', 'MR-J4-40A'],
+  ['MR-J3-60A', 'MR-J4-60A'], ['MR-J3-70A', 'MR-J4-70A'], ['MR-J3-100A', 'MR-J4-100A'],
+  ['MR-J3-200AN', 'MR-J4-200A'], ['MR-J3-350A', 'MR-J4-350A'], ['MR-J3-500A', 'MR-J4-500A'],
+  ['MR-J3-700A', 'MR-J4-700A'], ['MR-J3-11KA', 'MR-J4-11KA'], ['MR-J3-15KA', 'MR-J4-15KA'],
+  ['MR-J3-22KA', 'MR-J4-22KA'],
+];
+
+/**
+ * 旧形は生産終了で、後継は表の代替機種。候補は後継ちょうど1件。
+ * 名指しで取り出し、無い型式は NG にする（取り出せないまま0件で PASS しないように）。
+ */
+const mrj3Bad = MRJ3_TO_MRJ4.flatMap(([from, to]) => {
+  const d = sByModel.get(from);
+  if (!d) return [`${from} が登録されていない`];
+  const cands = computeCompatibles(d, scat);
+  const ok = d.discontinued === true && store.byId.get(d.successorId)?.model === to
+    && cands.length === 1 && cands[0].model === to && cands[0].isSuccessor === true;
+  return ok ? [] : [`${from}: discontinued=${d.discontinued} 後継=${store.byId.get(d.successorId)?.model} 候補=${cands.map((c) => c.model).join(' ') || '(0件)'}`];
+});
+check(`三菱 MR-J3-□A ${MRJ3_TO_MRJ4.length} 件は生産終了で、後継は生産終了品（代替機種）の表の MR-J4-□A。候補は後継ちょうど1件（D120 順番表4）`,
+  mrj3Bad.length === 0, mrj3Bad.join(' / '));
+
+/**
+ * 26件とも定格出力（ratedPowerW）を持たない。持たせると gate の定格出力の窓で、表の代替以外の
+ * 容量（MR-J4-60A と MR-J4-70A など）や他社の型式（SGDB-10ADG の 850W と MR-J4-70A・-100A）が
+ * 候補に出る。サーボで別容量・別メーカーを候補に出すかは設計で決まっていないので、容量は note に
+ * だけ書いた。依頼者が決めるまでこの状態を固定する。代替の MR-J4 は生産終了の印を持たない
+ * （仕様ページの発売状況が「発売中」）。
+ */
+const mrjAll = MRJ3_TO_MRJ4.flatMap(([from, to]) => [from, to]).map((m) => [m, sByModel.get(m)]);
+const mrjBad = mrjAll.flatMap(([m, d]) => {
+  if (!d) return [`${m} が登録されていない`];
+  const isJ4 = m.startsWith('MR-J4-');
+  const ok = d.maker === '三菱電機' && !('ratedPowerW' in (d.specs ?? {})) && d.specs?.voltClass === 200
+    && d.specs?.iface === '汎用インタフェース' && !('modelScope' in d)
+    && (!isJ4 || (!('discontinued' in d) && !('successorId' in d) && computeCompatibles(d, scat).length === 0));
+  return ok ? [] : [`${m}: ${JSON.stringify(d.specs)} discontinued=${d.discontinued}`];
+});
+check(`三菱 MR-J3-□A・MR-J4-□A の ${mrjAll.length} 件は電圧クラス 200・汎用インタフェースで、定格出力をキーごと持たない。MR-J4 側は生産終了の印・後継を持たず候補0件（D120 順番表4）`,
+  mrjBad.length === 0, mrjBad.join(' / '));
+
 console.log('');
 if (failures.length) {
   console.error(`互換判定テスト失敗: ${failures.length} / ${n} 項目が NG`);
