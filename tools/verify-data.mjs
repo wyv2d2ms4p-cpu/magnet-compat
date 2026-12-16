@@ -468,9 +468,17 @@ check('安川の生産中止シリーズ27件がサーボのレコードにな�
  * ここが無いと、data/servo.json に行を足しても検査11は移行由来の27行しか見ないので、
  * 増えたことに気づけない。型式ごとのレコードなので modelScope を持たないことも見る
  * （series が付くとコアが互換判定から外し、0件パネルの文もシリーズの行のものになる）。
+ *
+ * D120 順番表4 で、三菱電機の生産終了品（代替機種）の表に1件ずつ載る MR-J3-□A（200V 級）13件と、
+ * その代替機種 MR-J4-□A 13件を足した。ID を名前に全部並べると出力の1行が読めなくなるので、
+ * 名前には内訳の件数を出し、ID の一致は中で全件見る（件数だけにすると、同じ件数で別の行に
+ * 入れ替わっても気づけない）。
  */
-const SERVO_ADDED_IDS = ['SV_SGDB_10ADG', 'SV_CACR_HR20BB'];
-check(`サーボの追加レコードは型式ごとの ${SERVO_ADDED_IDS.length} 件（${SERVO_ADDED_IDS.join('・')}。D117）で、modelScope を持たない`, (fail) => {
+const SERVO_D117_IDS = ['SV_SGDB_10ADG', 'SV_CACR_HR20BB'];
+const SERVO_MRJ3_SUFFIXES = ['10A', '20A', '40A', '60A', '70A', '100A', '200AN', '350A', '500A', '700A', '11KA', '15KA', '22KA'];
+const SERVO_D120_IDS = SERVO_MRJ3_SUFFIXES.flatMap((s) => [`SV_MR_J3_${s}`, `SV_MR_J4_${s.replace(/N$/, '')}`]);
+const SERVO_ADDED_IDS = [...SERVO_D117_IDS, ...SERVO_D120_IDS];
+check(`サーボの追加レコードは型式ごとの ${SERVO_ADDED_IDS.length} 件（D117 の ${SERVO_D117_IDS.join('・')} と、D120 順番表4 の三菱 MR-J3-□A ${SERVO_MRJ3_SUFFIXES.length} 件・代替の MR-J4-□A ${SERVO_D120_IDS.length - SERVO_MRJ3_SUFFIXES.length} 件）で、modelScope を持たない`, (fail) => {
   const got = addedByCategory.servo.map((r) => r.id);
   if (got.length !== SERVO_ADDED_IDS.length || SERVO_ADDED_IDS.some((id) => !got.includes(id))) {
     fail(`期待 ${SERVO_ADDED_IDS.join(' ')} / 実際 ${got.join(' ') || '(0件)'}`);

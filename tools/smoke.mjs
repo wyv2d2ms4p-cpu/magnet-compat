@@ -2043,11 +2043,12 @@ check('②の出典行の検査が、本文を持つレコードと持たない�
   `${withBody?.model}: 本文${withBody?.body.notes}件・リンク${withBody?.body.links}件・${withBody?.body.len}字`
   + ` / ${withoutBody?.model}: 本文${withoutBody?.body.notes}件・リンク${withoutBody?.body.links}件・${withoutBody?.body.len}字`);
 
-/* ---- サーボ: 安川の生産中止シリーズ27件と、型式ごとのレコード2件（D117） ---- */
+/* ---- サーボ: 安川の生産中止シリーズ27件と、型式ごとのレコード28件（D117・D120 順番表4） ---- */
 await gotoCategory('servo');
 const servoCount = await page.$eval('[data-act="cat"][data-v="servo"] .cnt', (e) => Number(e.textContent));
-// 生産中止一覧のシリーズの行27件と、銘板の値で登録した SGDB-10ADG・CACR-HR20BB の2件（D117）
-check('サーボが29件（生産中止シリーズ27件＋型式ごとの2件）で表示される', servoCount === 29, `実際 ${servoCount}件`);
+// 生産中止一覧のシリーズの行27件と、銘板の値で登録した SGDB-10ADG・CACR-HR20BB の2件（D117）と、
+// 三菱電機の生産終了品（代替機種）の表による MR-J3-□A 13件・代替の MR-J4-□A 13件（D120 順番表4）
+check('サーボが55件（生産中止シリーズ27件＋型式ごとの28件）で表示される', servoCount === 55, `実際 ${servoCount}件`);
 check('サーボで「データが未登録」と出ない', !(await page.textContent('#app')).includes('実在確認済みのデータが未登録'));
 
 await search('SGDM');

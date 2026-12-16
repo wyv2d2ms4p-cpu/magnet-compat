@@ -30,6 +30,10 @@
  *
  * このほかに、銘板の値だけで登録した型式ごとのレコードが2件ある（SGDB-10ADG・
  * CACR-HR20BB。D117）。こちらは `modelScope` を持たないので gate を通る。
+ * 三菱電機の生産終了品（代替機種）の表による MR-J3-□A と、その代替の MR-J4-□A も
+ * 型式ごとのレコードとして持つ（D120 順番表4）。こちらは定格出力（ratedPowerW）を持たないので、
+ * 窓では候補にならず、旧形の候補は後継バイパスの1件だけになる。別容量・別メーカーを
+ * 窓で候補に出すかが決まるまで、定格出力を持たせない（tools/test-compat.mjs の 11）。
  * 件数は tools/verify-data.mjs・tools/test-compat.mjs・tools/smoke.mjs が持つ。
  */
 import { registerCategory, numericStanding } from '../core/registry.mjs';
