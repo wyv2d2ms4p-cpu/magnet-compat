@@ -2146,6 +2146,44 @@
     }
   },
   {
+    "id": "MIT-THN60TA",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N60TA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT100",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N60TA は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T100（D120 順番表7）。仕様から探すの概要は「過負荷保護形　整定電流調整範囲 54～100A　3極2素子　電磁開閉器用」。仕様ページの整定電流調整範囲は 54〜100A で、ヒータ呼びは 67A と 82A の2区分。ヒータ呼びごとの目盛範囲はこのページに無い。組み合わせる接触器はヒータ呼びで変わり、67A は N80・N95、82A は N95（仕様ページの「組合せる電磁接触器フレームサイズ」）。代替 TH-T100 の取付先は S-T80・S-T100（登録値）。",
+    "specs": {
+      "protect": "1E",
+      "mountsOn": [
+        "S-N80",
+        "S-N95"
+      ],
+      "setRangeA": {
+        "min": 54,
+        "max": 100
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-N60TA_4212",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）の「サーマルリレー」の表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N60TA｜2017/01/31｜2017/02/28｜TH-T100｜109」（関連資料の欄は上の行と結合した表示。表の discon.js は結合を上の枠線を消して表す）（2026-12-17 に読んだ）。同じ型式の三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-N60TA_4212）の基本情報「発売状況 生産終了｜受注終了日 2017年01月｜生産終了日 2017年02月｜代替品 TH-T100」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N60TA_4212&category=ex&id=spec",
+        "checkedAt": "2026-12-17",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の TH-N60TA の仕様ページ（2026-12-17 取得）：「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」54～100、「ヒータ呼び [A]」区分① 67・区分② 82、「組合せる電磁接触器フレームサイズ」区分① N80,N95・区分② N95。整定範囲は形名ごとに1つ載る値で、ヒータ呼びごとの目盛範囲はこのページに無い。保護方式は2素子・過負荷保護を 1E として登録した（TH-N20TA と同じ読み）。取付先はフレームサイズ N80・N95 を S-N80・S-N95 と読んだ。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。"
+      }
+    }
+  },
+  {
     "id": "YAS-RH18-2P2P",
     "category": "thermal",
     "maker": "安川電機",
