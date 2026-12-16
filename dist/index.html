@@ -1390,7 +1390,7 @@ function replacementLine(d) {
  * @param place `'confirm'`（②）なら置換え資料を出さない（`src/core/doclinks.mjs` の `onConfirm`）
  */
 function docLinksBlock(d, place) {
-  const links = docLinksOf(d, { place }).filter((l) => l.kind !== 'spec');
+  const links = docLinksOf(d, { place });
   if (!links.length) return '';
   const btn = (l) => {
     const text = [l.title, l.page, l.section].filter(Boolean).join(' ');
