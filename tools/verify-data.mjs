@@ -473,12 +473,20 @@ check('安川の生産中止シリーズ27件がサーボのレコードにな�
  * その代替機種 MR-J4-□A 13件を足した。ID を名前に全部並べると出力の1行が読めなくなるので、
  * 名前には内訳の件数を出し、ID の一致は中で全件見る（件数だけにすると、同じ件数で別の行に
  * 入れ替わっても気づけない）。
+ *
+ * 続けて、同じ表の MR-J3-□A4（400V 級）9件と代替の MR-J4-□A4 9件、MR-J3-□A-LR・□A4-LR 4件を足した。
+ * -LR の代替は表で -LR の無い MR-J4（-11KA・-15KA は #123 で登録済み、-11KA4・-15KA4 は今回の9件の中）
+ * なので、-LR の側には MR-J4 の ID が増えない。ID を旧形と代替の組で作らず別に並べるのはそのため
+ * （組で作ると MR-J4-11KA などを2回数え、期待の件数が実際より多くなる）。
  */
 const SERVO_D117_IDS = ['SV_SGDB_10ADG', 'SV_CACR_HR20BB'];
 const SERVO_MRJ3_SUFFIXES = ['10A', '20A', '40A', '60A', '70A', '100A', '200AN', '350A', '500A', '700A', '11KA', '15KA', '22KA'];
-const SERVO_D120_IDS = SERVO_MRJ3_SUFFIXES.flatMap((s) => [`SV_MR_J3_${s}`, `SV_MR_J4_${s.replace(/N$/, '')}`]);
-const SERVO_ADDED_IDS = [...SERVO_D117_IDS, ...SERVO_D120_IDS];
-check(`サーボの追加レコードは型式ごとの ${SERVO_ADDED_IDS.length} 件（D117 の ${SERVO_D117_IDS.join('・')} と、D120 順番表4 の三菱 MR-J3-□A ${SERVO_MRJ3_SUFFIXES.length} 件・代替の MR-J4-□A ${SERVO_D120_IDS.length - SERVO_MRJ3_SUFFIXES.length} 件）で、modelScope を持たない`, (fail) => {
+const SERVO_MRJ3_A4_SUFFIXES = ['60A4', '100A4', '200A4', '350A4', '500A4', '700A4', '11KA4', '15KA4', '22KA4'];
+const SERVO_MRJ3_LR_SUFFIXES = ['11KA_LR', '15KA_LR', '11KA4_LR', '15KA4_LR'];
+const SERVO_D120_J3_IDS = [...SERVO_MRJ3_SUFFIXES, ...SERVO_MRJ3_A4_SUFFIXES, ...SERVO_MRJ3_LR_SUFFIXES].map((s) => `SV_MR_J3_${s}`);
+const SERVO_D120_J4_IDS = [...SERVO_MRJ3_SUFFIXES, ...SERVO_MRJ3_A4_SUFFIXES].map((s) => `SV_MR_J4_${s.replace(/N$/, '')}`);
+const SERVO_ADDED_IDS = [...SERVO_D117_IDS, ...SERVO_D120_J3_IDS, ...SERVO_D120_J4_IDS];
+check(`サーボの追加レコードは型式ごとの ${SERVO_ADDED_IDS.length} 件（D117 の ${SERVO_D117_IDS.join('・')} と、D120 順番表4 の三菱 MR-J3 ${SERVO_D120_J3_IDS.length} 件〔□A ${SERVO_MRJ3_SUFFIXES.length}・□A4 ${SERVO_MRJ3_A4_SUFFIXES.length}・-LR ${SERVO_MRJ3_LR_SUFFIXES.length}〕・代替の MR-J4 ${SERVO_D120_J4_IDS.length} 件）で、modelScope を持たない`, (fail) => {
   const got = addedByCategory.servo.map((r) => r.id);
   if (got.length !== SERVO_ADDED_IDS.length || SERVO_ADDED_IDS.some((id) => !got.includes(id))) {
     fail(`期待 ${SERVO_ADDED_IDS.join(' ')} / 実際 ${got.join(' ') || '(0件)'}`);
