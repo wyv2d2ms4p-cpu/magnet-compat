@@ -744,7 +744,10 @@
     },
     "evidence": {
       "model": {
-        "state": "verified"
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "生産終了と代替：富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-16 に読んだ）の行 number 3764「形式 SW-｜件名 新SC，NEO SCシリーズ電磁開閉器生産終了(改定版)｜発表時期 2026/04｜終了時期 2027/03｜代替機種 SC-NEXTシリーズ（詳細は添付資料）｜Rep No. C25030a」。この行の形式欄は SW-（電磁開閉器）だけだが、行の関連資料 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）の表紙の「形式」欄に「サーマルリレー：TR-0N ～ TR-N2, TK-0N ～ TK-N2」、「生産終了時期 2027年3月末日」「ラストオーダ対応 2026年9月末日 受付終了」とある。代替は同資料 添付資料4 の行 「TR-0N■ … TR18X2■-□」（組合せ電磁接触器 SC-03・SC-0・SC-05 → SC09X・SC12X）。",
+        "checkedAt": "2026-12-16"
       },
       "dims": {
         "state": "estimated"
@@ -752,7 +755,10 @@
       "specs": {
         "state": "unverified"
       }
-    }
+    },
+    "discontinued": true,
+    "successorId": "FUJI-TR18X2",
+    "note": "Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は TR18X2（同資料 添付資料4 ■標準形サーマルリレー、速動形サーマルリレー の行 「TR-0N■ … TR18X2■-□」（組合せ電磁接触器 SC-03・SC-0・SC-05 → SC09X・SC12X）。■は動作特性〔標準形：なし、速動形：Q〕、□はヒートエレメント定格コード）。ヒートエレメント定格は新旧で範囲が違うものがある（例：5-8A → 5-7.5A）ので、整定電流を含むコードを同資料の表で選ぶ。"
   },
   {
     "id": "FUJI-TR0NH",
@@ -783,7 +789,10 @@
     },
     "evidence": {
       "model": {
-        "state": "verified"
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "生産終了と代替：富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-16 に読んだ）の行 number 3764「形式 SW-｜件名 新SC，NEO SCシリーズ電磁開閉器生産終了(改定版)｜発表時期 2026/04｜終了時期 2027/03｜代替機種 SC-NEXTシリーズ（詳細は添付資料）｜Rep No. C25030a」。この行の形式欄は SW-（電磁開閉器）だけだが、行の関連資料 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）の表紙の「形式」欄に「サーマルリレー：TR-0N ～ TR-N2, TK-0N ～ TK-N2」、「生産終了時期 2027年3月末日」「ラストオーダ対応 2026年9月末日 受付終了」とある。代替は同資料 添付資料4 の行 「TR-0N■H … TR18X2H■-□」（組合せ電磁接触器 SC-03・SC-0・SC-05 → SC09X・SC12X）。",
+        "checkedAt": "2026-12-16"
       },
       "dims": {
         "state": "estimated"
@@ -791,7 +800,10 @@
       "specs": {
         "state": "unverified"
       }
-    }
+    },
+    "discontinued": true,
+    "successorId": "FUJI-TR18X2H",
+    "note": "Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は TR18X2H（同資料 添付資料4 ■標準形サーマルリレー、速動形サーマルリレー の行 「TR-0N■H … TR18X2H■-□」（組合せ電磁接触器 SC-03・SC-0・SC-05 → SC09X・SC12X）。■は動作特性〔標準形：なし、速動形：Q〕、□はヒートエレメント定格コード）。ヒートエレメント定格は新旧で範囲が違うものがある（例：5-8A → 5-7.5A）ので、整定電流を含むコードを同資料の表で選ぶ。"
   },
   {
     "id": "FUJI-TRN2",
@@ -824,7 +836,10 @@
     },
     "evidence": {
       "model": {
-        "state": "verified"
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "生産終了と代替：富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-16 に読んだ）の行 number 3764「形式 SW-｜件名 新SC，NEO SCシリーズ電磁開閉器生産終了(改定版)｜発表時期 2026/04｜終了時期 2027/03｜代替機種 SC-NEXTシリーズ（詳細は添付資料）｜Rep No. C25030a」。この行の形式欄は SW-（電磁開閉器）だけだが、行の関連資料 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）の表紙の「形式」欄に「サーマルリレー：TR-0N ～ TR-N2, TK-0N ～ TK-N2」、「生産終了時期 2027年3月末日」「ラストオーダ対応 2026年9月末日 受付終了」とある。代替は同資料 添付資料4 の行 「TR-N2■ … TR38X2■-□」（組合せ電磁接触器 SC-N1・SC-N2 → SC26X・SC26D・SC38X・SC38D）。",
+        "checkedAt": "2026-12-16"
       },
       "dims": {
         "state": "estimated"
@@ -832,7 +847,10 @@
       "specs": {
         "state": "unverified"
       }
-    }
+    },
+    "discontinued": true,
+    "successorId": "FUJI-TR38X2",
+    "note": "Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は TR38X2（同資料 添付資料4 ■標準形サーマルリレー、速動形サーマルリレー の行 「TR-N2■ … TR38X2■-□」（組合せ電磁接触器 SC-N1・SC-N2 → SC26X・SC26D・SC38X・SC38D）。■は動作特性〔標準形：なし、速動形：Q〕、□はヒートエレメント定格コード）。ヒートエレメント定格は新旧で範囲が違うものがある（例：5-8A → 5-7.5A）ので、整定電流を含むコードを同資料の表で選ぶ。"
   },
   {
     "id": "FUJI-TRN6",
@@ -913,6 +931,108 @@
       },
       "specs": {
         "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-TR18X2",
+    "category": "thermal",
+    "maker": "富士電機",
+    "model": "TR18X2",
+    "series": "SC-NEXTシリーズ サーマルリレー",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "TR18X 形・2素子・電磁開閉器用のサーマルリレーのシリーズ。TR-0N の代替機種（Rep No.C25030a 添付資料4）。発注する形式（＝商品コード）はヒートエレメント定格コードで決まる（TR18X2-□。□はヒートエレメント定格コード P10（0.1-0.15）〜015（15-18））。基準機の整定電流を含むコードを選ぶ。C25030a 添付資料4 の「組合せ電磁接触器」の欄では SC09X・SC12X・SC18X。保護方式（1E・2E）はカタログに「2素子」「2E（欠相検出機能付）」の区分で書かれていて、2素子品を 1E と書いた箇所が無いので、保護方式は登録していない。取付先の電磁接触器（mountsOn）も登録していない。整定電流調整範囲は、シリーズのヒートエレメント定格の最小〜最大で、1台の調整範囲ではない。",
+    "specs": {
+      "setRangeA": {
+        "min": 0.1,
+        "max": 18
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ ラインアップ拡充のお知らせ」の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）。形式 TR18X2-□ は p.72（PDF p.75）「形式（＝商品コード）・価格（税抜き）・納期」の TR18X 2素子 電磁開閉器用 の行。形式の記号（⑥ヒートエレメント数 2：2素子、⑦設置区分 無し：電磁開閉器用・H：単独設置用）は p.17（PDF p.20）「形式説明」。シリーズ名「SC-NEXTシリーズ」は同カタログ p.17 の見出し。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料4「代替機種（新製品SC-NEXTシリーズサーマルリレー）」■標準形サーマルリレー、速動形サーマルリレー。",
+        "checkedAt": "2026-12-16"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "シリーズ単位なので外形寸法（dims）は持たない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "整定電流調整範囲（0.1〜18A）は、カタログ 62C1-J-0307c p.14（PDF p.17）「製作機種一覧表」●サーマルリレー の TR18X のヒートエレメント定格〔A〕の最小（0.1-0.15）と最大（15-18）。p.17（PDF p.20）「形式説明」⑧⑨⑩ヒートエレメント定格の表でも TR18X の欄は同じ範囲。C25030a 添付資料4 の TR18X2-□ の形式（＝商品コード）の欄にも同じ範囲のコードが1件ずつ載る。",
+        "checkedAt": "2026-12-16"
+      }
+    }
+  },
+  {
+    "id": "FUJI-TR18X2H",
+    "category": "thermal",
+    "maker": "富士電機",
+    "model": "TR18X2H",
+    "series": "SC-NEXTシリーズ サーマルリレー",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "TR18X 形・2素子・単独設置用のサーマルリレーのシリーズ。TR-0NH の代替機種（Rep No.C25030a 添付資料4）。発注する形式（＝商品コード）はヒートエレメント定格コードで決まる（TR18X2H-□。□はヒートエレメント定格コード P10（0.1-0.15）〜015（15-18））。基準機の整定電流を含むコードを選ぶ。保護方式（1E・2E）はカタログに「2素子」「2E（欠相検出機能付）」の区分で書かれていて、2素子品を 1E と書いた箇所が無いので、保護方式は登録していない。取付先の電磁接触器（mountsOn）も登録していない。整定電流調整範囲は、シリーズのヒートエレメント定格の最小〜最大で、1台の調整範囲ではない。",
+    "specs": {
+      "setRangeA": {
+        "min": 0.1,
+        "max": 18
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ ラインアップ拡充のお知らせ」の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）。形式 TR18X2H-□ は p.72（PDF p.75）「形式（＝商品コード）・価格（税抜き）・納期」の TR18X 2素子 単独設置用 の行。形式の記号（⑥ヒートエレメント数 2：2素子、⑦設置区分 無し：電磁開閉器用・H：単独設置用）は p.17（PDF p.20）「形式説明」。シリーズ名「SC-NEXTシリーズ」は同カタログ p.17 の見出し。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料4「代替機種（新製品SC-NEXTシリーズサーマルリレー）」■標準形サーマルリレー、速動形サーマルリレー。",
+        "checkedAt": "2026-12-16"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "シリーズ単位なので外形寸法（dims）は持たない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "整定電流調整範囲（0.1〜18A）は、カタログ 62C1-J-0307c p.14（PDF p.17）「製作機種一覧表」●サーマルリレー の TR18X のヒートエレメント定格〔A〕の最小（0.1-0.15）と最大（15-18）。p.17（PDF p.20）「形式説明」⑧⑨⑩ヒートエレメント定格の表でも TR18X の欄は同じ範囲。TR18X2H-□ のヒートエレメント呼びは p.72 の表で「0.1～9A」「13, 15A」と TR18X2-□ と同じ。",
+        "checkedAt": "2026-12-16"
+      }
+    }
+  },
+  {
+    "id": "FUJI-TR38X2",
+    "category": "thermal",
+    "maker": "富士電機",
+    "model": "TR38X2",
+    "series": "SC-NEXTシリーズ サーマルリレー",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "TR38X 形・2素子・電磁開閉器用のサーマルリレーのシリーズ。TR-N2 の代替機種（Rep No.C25030a 添付資料4）。発注する形式（＝商品コード）はヒートエレメント定格コードで決まる（TR38X2-□。□はヒートエレメント定格コード P10（0.1-0.15）〜032（32-38））。基準機の整定電流を含むコードを選ぶ。C25030a 添付資料4 の「組合せ電磁接触器」の欄では SC20X・SC20D・SC26X・SC26D・SC38X・SC38D。保護方式（1E・2E）はカタログに「2素子」「2E（欠相検出機能付）」の区分で書かれていて、2素子品を 1E と書いた箇所が無いので、保護方式は登録していない。取付先の電磁接触器（mountsOn）も登録していない。整定電流調整範囲は、シリーズのヒートエレメント定格の最小〜最大で、1台の調整範囲ではない。",
+    "specs": {
+      "setRangeA": {
+        "min": 0.1,
+        "max": 38
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ ラインアップ拡充のお知らせ」の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）。形式 TR38X2-□ は p.72（PDF p.75）「形式（＝商品コード）・価格（税抜き）・納期」の TR38X 2素子 電磁開閉器用 の行。形式の記号（⑥ヒートエレメント数 2：2素子、⑦設置区分 無し：電磁開閉器用・H：単独設置用）は p.17（PDF p.20）「形式説明」。シリーズ名「SC-NEXTシリーズ」は同カタログ p.17 の見出し。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料4「代替機種（新製品SC-NEXTシリーズサーマルリレー）」■標準形サーマルリレー、速動形サーマルリレー。",
+        "checkedAt": "2026-12-16"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "シリーズ単位なので外形寸法（dims）は持たない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "整定電流調整範囲（0.1〜38A）は、カタログ 62C1-J-0307c p.14（PDF p.17）「製作機種一覧表」●サーマルリレー の TR38X のヒートエレメント定格〔A〕の最小（0.1-0.15）と最大（32-38）。p.17（PDF p.20）「形式説明」⑧⑨⑩ヒートエレメント定格の表でも TR38X の欄は同じ範囲。C25030a 添付資料4 の TR38X2-□ の形式（＝商品コード）の欄にも同じ範囲のコードが1件ずつ載る。",
+        "checkedAt": "2026-12-16"
       }
     }
   },
