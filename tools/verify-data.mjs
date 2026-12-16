@@ -1338,7 +1338,13 @@ check(`社内の品目コード・ロット番号の書式が data/・docs/・sr
  * 分岐を1つずつ消して、実データが0件のままここが落ちることを確かめた（2026-12-15）。18個は狙った見本の文が
  * 出なくなって落ち、3個（配列でない・要素がオブジェクトでない・PDF の通しページ）は消すと判定の続きが例外を出して落ちる
  * （例外も `check` は NG に数える）。分岐を消すのではなく条件を書き換えた場合までは確かめていない。
- * 正しい見本は、サブドメイン（`www.`・`felib.`）・大文字のホスト・`#page=N`・要ログイン・3つの種類が通ることを見る。
+ * 正しい見本は、サブドメイン（`www.`・`felib.`）・大文字のホスト・`#page=N`・要ログイン・4つの種類が通ることを見る。
+ *
+ * **仕様資料（`spec`。D119 追記 2026-12-16）は、正しい見本を1件足して通ることを見る。** 実データに spec が入るより先に
+ * 種類の宣言を足すので、実データでは spec が通るかを確かめられない。この見本が無いと、宣言から spec を消しても
+ * （spec のデータが入るまで）ここは通り続ける。壊した見本には spec に似た綴り（`Spec`・`specs`）を足す。
+ * 種類の判定は宣言との完全一致で、大文字・小文字を寄せない（寄せると画面の `docLinksOf` が拾わず、検査は通るのに
+ * ボタンが出ない）。宣言に無い種類が NG のままであることを、元からある `manual` と合わせて3つで見る。
  * 見本の URL は判定にだけ使う文字列で、開かない。
  *
  * 綴り違いのキー（`docLink`・`doclinks` など）も落とす。移行由来のレコードには
@@ -1362,6 +1368,8 @@ const DOC_SAMPLES_NG = [
   ['docNo が空', [{ ...DOC_SAMPLE_OK, docNo: '' }], 'docNo は空でない'],
   ['loginRequired が false', [{ ...DOC_SAMPLE_OK, loginRequired: false }], 'loginRequired'],
   ['kind が宣言に無い', [{ ...DOC_SAMPLE_OK, kind: 'manual' }], 'kind "manual"'],
+  ['kind が spec の大文字違い', [{ ...DOC_SAMPLE_OK, kind: 'Spec' }], 'kind "Spec"'],
+  ['kind が spec の複数形', [{ ...DOC_SAMPLE_OK, kind: 'specs' }], 'kind "specs"'],
   ['checkedAt の書式', [{ ...DOC_SAMPLE_OK, checkedAt: '2026/12/15' }], 'checkedAt'],
   ['同じ資料が2度', [DOC_SAMPLE_OK, { ...DOC_SAMPLE_OK }], '2度'],
   // ページ
@@ -1390,15 +1398,19 @@ const DOC_SAMPLES_NG = [
   ['#page=N 以外の hash', [{ ...DOC_SAMPLE_OK, url: 'https://www.mitsubishielectric.co.jp/sample.pdf#section3' }], '#page=N の形だけ'],
   ['#page と page の食い違い', [{ ...DOC_SAMPLE_OK, url: 'https://www.mitsubishielectric.co.jp/sample.pdf#page=28' }], '#page=28'],
 ];
-const DOC_SAMPLE_OK_COUNT = 5;
+const DOC_SAMPLE_OK_COUNT = 6;
 const docLinkHolders = dataRecords.filter((r) => 'docLinks' in r);
-check(`メーカー資料のリンク（docLinks）は kind・title・url（https・許可ドメイン ${DOC_LINK_DOMAINS.length} 個）・page・checkedAt をそろえる`
+// 名前に種類の一覧を出す。種類を足した・消したことが check の出力の差分で分かるように
+check(`メーカー資料のリンク（docLinks）は kind（${DOC_LINK_KIND_IDS.join('・')}）・title・url（https・許可ドメイン ${DOC_LINK_DOMAINS.length} 個）・page・checkedAt をそろえる`
   + `（保有 ${docLinkHolders.length} 件。判定は正しい見本 ${DOC_SAMPLE_OK_COUNT} 件・壊した見本 ${DOC_SAMPLES_NG.length} 件で確かめる）`, (fail) => {
   const okSamples = [
     [DOC_SAMPLE_OK],
     [{ ...DOC_SAMPLE_OK, kind: 'parameter', url: 'https://www.e-mechatronics.com/sample.pdf', loginRequired: true }],
     [{ ...DOC_SAMPLE_OK, kind: 'replacement', url: 'https://felib.fujielectric.co.jp/sample.pdf', page: '4-12（PDF 88）' }],
     [{ ...DOC_SAMPLE_OK, url: 'https://yaskawa.co.jp/sample.pdf', page: 'p.3（PDF 5）' }],
+    // 仕様資料（カタログの定格・外形のページ）。ボタンの文は「仕様資料 ○○カタログ p.12 定格・外形」の形になる
+    [{ ...DOC_SAMPLE_OK, kind: 'spec', title: '見本 カタログ', url: 'https://www.fujielectric.co.jp/sample-catalog.pdf#page=14',
+      page: 'p.12（PDF 14/60）', section: '定格・外形' }],
     // 大文字のホストは解析で小文字にされ、同じホストとして通る（schema-map.mjs の DOC_LINK_DOMAINS の JSDoc）
     [{ ...DOC_SAMPLE_OK, url: 'https://WWW.MITSUBISHIELECTRIC.CO.JP/sample.pdf#page=27' }],
   ];

@@ -426,6 +426,9 @@ export const RECORD_KEYS = [
  * `page` を必須にするのは、iPhone では `#page=` で目的のページに飛ばないことがあり、
  * ボタンの文のページ番号だけが頼りになるため（D119）。
  * 種類（`kind`）の宣言と表示名は画面も使うので `src/core/doclinks.mjs` にある。
+ * 種類を足しても（2026-12-16 の仕様資料 `spec`）ここのキーは変えない。仕様資料も「何の資料の何ページか」で
+ * 読む資料で、要るものは配線・パラメータと同じ。種類ごとに必須のキーを変えると、
+ * 同じボタンの文（資料名・ページ・節）が種類によって欠けることになる。
  */
 export const DOC_LINK_REQUIRED_KEYS = ['kind', 'title', 'url', 'page', 'checkedAt'];
 export const DOC_LINK_OPTIONAL_KEYS = ['docNo', 'section', 'loginRequired'];

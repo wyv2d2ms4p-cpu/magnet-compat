@@ -3786,6 +3786,112 @@ check('寸法未確認なら外形図を描かず理由を明示する', noSvg &
   check(`資料を持たない ${PROBES.map((p) => p.model).join('・')} の②と、${PROBES.filter((p) => p.result).map((p) => p.model).join('・')} の③の`
     + `資料を持たない候補カード（${noneCards} 枚）に資料ボタンの枠が出ない`,
   noneBad.length === 0, noneBad.join(' / '));
+
+  /*
+   * 仕様資料（`spec`。D119 追記 2026-12-16）を、配布物そのものの画面で見る。
+   *
+   * 実データに spec はまだ1件も無い（別の作業で入る）。実データだけを見ると「spec のボタンを出す」ことは
+   * 確かめようがなく、宣言から spec を消しても smoke は通る。そこで dist/index.html の写しを一時フォルダに作り、
+   * 埋め込みデータ（EMBEDDED_DEVICES）のインバータ全件に仮の仕様資料を1件ずつ足して開く。
+   * dist/ と data/ は書き換えない（写しは最後に消す）。
+   *
+   * test:ext の仮データ（ダミーのカテゴリ）ではなくここでも見るのは、実データのレコードは既に配線・パラメータを
+   * 持っていて、そこに仕様資料が加わったときに既にある2つのボタンの並びと文が崩れないかは実データでしか見られないため。
+   * 基準機は代表の FR-E720-1.5K（配線・パラメータを持つ）。③は出た候補カードをすべて見る（0枚なら落とす。空振りさせない）。
+   * 仮の資料の url は型式ごとに変え（id を入れる）、③のカードに出たのがそのカードの型式の資料であることまで見る。
+   */
+  const fsMod = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const { docLinkProblems } = await import('./schema-map.mjs');
+  const { DOC_LINK_KINDS } = await import('../src/core/doclinks.mjs');
+  // 並びは宣言から作らずに書き下す（test-extensibility.mjs の DOC_KIND_ORDER と同じ理由：宣言から作ると並びを検査しない）
+  const KIND_ORDER = ['spec', 'wiring', 'parameter', 'replacement'];
+  const specOf = (r) => ({
+    kind: 'spec', title: `スモーク用 仕様 ${r.model}`,
+    url: `https://www.mitsubishielectric.co.jp/smoke-spec/${encodeURIComponent(r.id)}.pdf#page=14`,
+    page: 'p.12（PDF 14/60）', section: '定格・外形', checkedAt: '2026-12-16',
+  });
+  const distHtml = readDocData(join(ROOT, 'dist', 'index.html'), 'utf8');
+  const EMB = /const EMBEDDED_DEVICES = (.*?);\nconst EMBEDDED_REFERENCE/s;
+  const embMatch = EMB.exec(distHtml);
+  const specBad = [];
+  let specCards = 0;
+  if (!embMatch) specBad.push('dist/index.html に EMBEDDED_DEVICES の行が見つからない … build.mjs の埋め込みの形が変わった');
+  else {
+    const devs = JSON.parse(embMatch[1]);
+    const specByModel = new Map();
+    for (const d of devs) {
+      if (d.category !== 'inverter') continue;
+      const s = specOf(d);
+      // 仕様資料を末尾に足す。データの順のまま出す実装なら仕様が最後に出て、下の並びの検査で落ちる
+      d.docLinks = [...(Array.isArray(d.docLinks) ? d.docLinks : []), s];
+      specByModel.set(d.model, s);
+      // 検査では落ちるデータで画面が通る、という食い違いを作らない（verify-data と同じ判定）
+      for (const p of docLinkProblems(d.docLinks, DOC_LINK_KINDS.map((k) => k.id))) specBad.push(`仮の資料 ${d.model}: ${p}`);
+    }
+    const specDir = fsMod.mkdtempSync(join(tmpdir(), 'magnet-smoke-spec-'));
+    // 途中で例外が出ても写しを残さない
+    try {
+      const specFile = join(specDir, 'index.html');
+      // build.mjs の embedJson と同じく `<` を `\u003c` に直す（</script> で埋め込みが切れないように）
+      fsMod.writeFileSync(specFile, distHtml.replace(embMatch[1], () => JSON.stringify(devs).replace(/</g, '\\u003c')));
+      // JSエラーの検査はこれより前に済んでいるので、写しの画面で出たエラーはここで拾う
+      const errsBefore = consoleErrors.length;
+      await page.goto(pathToFileURL(specFile).href);
+      await page.waitForSelector('.chiprow');
+
+      const base = recs.find((x) => x.model === 'FR-E720-1.5K');
+      const readBtns = (scope) => page.$$eval(`${scope} .doc-links a`, (els) => els.map((a) => ({
+        kind: a.dataset.kind, href: a.getAttribute('href'), target: a.getAttribute('target'),
+        text: a.textContent.replace(/\s+/g, ' ').trim() })));
+      const line = (label, l) => `${label} ${[l.title, l.page, l.section].filter(Boolean).join(' ')}`;
+      /** 1枠分のボタンを見る。want は宣言の種類ごとのデータ（仕様は仮の資料） */
+      const judge = (where, got, want) => {
+        const kinds = got.map((g) => g.kind);
+        const order = KIND_ORDER.filter((k) => kinds.includes(k));
+        if (kinds.join(',') !== order.join(',')) specBad.push(`${where}: 並び ${kinds.join('→')}（${order.join('→')} のはず）`);
+        if (kinds[0] !== 'spec') specBad.push(`${where}: 先頭が ${kinds[0] || 'なし'}（仕様資料のはず）`);
+        if (got.length !== want.length) specBad.push(`${where}: ボタン ${got.length} 個（データ ${want.length} 件）`);
+        for (const l of want) {
+          const btn = got.find((g) => g.kind === l.kind && g.href === l.url);
+          if (!btn) { specBad.push(`${where}: ${l.kind} のボタンが無い（${l.url}）`); continue; }
+          if (btn.target !== '_blank') specBad.push(`${where}: ${l.kind} の target ${btn.target}`);
+          if (l.kind === 'spec' && !btn.text.startsWith(line('仕様資料', l))) {
+            specBad.push(`${where}: 文「${btn.text}」が「${line('仕様資料', l)}」で始まらない`);
+          }
+          if (l.kind !== 'spec' && !btn.text.includes(l.page)) specBad.push(`${where}: ${l.kind} の文にページ ${l.page} が無い`);
+        }
+      };
+      if (!base) specBad.push('FR-E720-1.5K が data/inverter.json に無い');
+      else if (!(await openConfirm(base))) specBad.push('FR-E720-1.5K: ②に到達しない');
+      else {
+        // ②：仕様（仮）＋実データの配線・パラメータ。既にある2つは実データのまま、仕様の後ろに出る
+        judge('② FR-E720-1.5K', await readBtns('#app'), [specByModel.get(base.model), ...base.docLinks.filter((l) => l.kind !== 'replacement')]);
+        await page.click('[data-act="step"][data-v="3"]');
+        await page.waitForSelector('#app .card, #app .empty-note');
+        // カードごとにボタンを読む（カードの中だけを見る。基準機の②のボタンや他のカードの資料を数えない）
+        const cards = await page.$$eval('#app .card', (els) => els.map((e) => ({
+          model: e.querySelector('.model')?.textContent.trim(),
+          btns: [...e.querySelectorAll('.doc-links a')].map((a) => ({
+            kind: a.dataset.kind, href: a.getAttribute('href'), target: a.getAttribute('target'),
+            text: a.textContent.replace(/\s+/g, ' ').trim() })),
+        })));
+        specCards = cards.length;
+        if (!cards.length) specBad.push('FR-E720-1.5K: ③に候補カードが無い … 候補の出る型式に替える');
+        for (const c of cards) {
+          const r = recs.find((x) => x.model === c.model);
+          if (!r) { specBad.push(`③ ${c.model}: data/inverter.json に無い`); continue; }
+          judge(`③ ${c.model}`, c.btns, [specByModel.get(r.model), ...(r.docLinks || [])]);
+        }
+      }
+      if (consoleErrors.length > errsBefore) specBad.push(`写しの画面で JS エラー: ${consoleErrors[errsBefore]}`);
+    } finally {
+      fsMod.rmSync(specDir, { recursive: true, force: true });
+    }
+  }
+  check(`仕様資料（spec）を足した写しの画面で、FR-E720-1.5K の②と③の候補カード（${specCards} 枚）に仕様資料のボタンが先頭に出て`
+    + `（${KIND_ORDER.join(' → ')}）、文が「仕様資料 資料名 ページ 節」の形、既にある配線・パラメータのボタンはデータどおり`,
+  specBad.length === 0, specBad.join(' / '));
 }
 
 await browser.close();
