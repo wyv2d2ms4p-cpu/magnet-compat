@@ -19,16 +19,20 @@
 
 | 順 | 内容 | カテゴリ（data） | 出典 | 状態 |
 |---|---|---|---|---|
-| 1 | 三菱 TH-N20KP→TH-T25KP、TH-N60KP→TH-T65KP、TH-N20TAKP→TH-T50KP の後継を足す（両側登録済み） | thermal | 三菱 生産終了品（代替機種）DB | 未 |
-| 2 | 富士 SC-2SN→SC-N2S、SC-6N→SC-N6 の後継を足す（両側登録済み） | contactor | 富士 生産終了品と代替品 | 未 |
-| 3 | 富士 新SC・NEO SC → SC-NEXT（2027年3月生産終了、ラストオーダ2026年9月）。登録済み12件に後継、SC-NEXT 側を登録 | contactor・starter・thermal・relay | 富士 C25030a、SC-NEXT の仕様書 | 未 |
-| 4 | 三菱 MR-J3 → MR-J4（アンプ）。サーボの型式ごとのレコード（D117） | servo | 三菱 MR-J3 生産終了品 | 未 |
-| 5 | 三菱 FR-A700 → A800（置換資料 BCN-C21002-162h） | inverter | 同 | 未 |
+| 1 | 三菱 TH-N20KP→TH-T25KP、TH-N60KP→TH-T65KP、TH-N20TAKP→TH-T50KP の後継を足す（両側登録済み） | thermal | 三菱 生産終了品（代替機種）DB | 保留：D75（`docs/design-mitsubishi-legacy-magnets.md` 3-1）が「KP の後継はメーカー資料に書かれていないので successorId を持たせない」と決めている。DB の KP の行を使ってよいか依頼者に確認中 |
+| 2 | 富士 SC-2SN→SC-N2S、SC-6N→SC-N6 の後継を足す（両側登録済み） | contactor | 富士 生産終了品と代替品 | 済（#122） |
+| 3 | 富士 新SC・NEO SC → SC-NEXT（2027年3月生産終了、ラストオーダ2026年9月）。登録済み12件に後継、SC-NEXT 側を登録 | contactor・starter・thermal・relay | 富士 C25030a、SC-NEXT の仕様書 | 済（#124）：接触器9・サーマル3に後継、代替11形式をシリーズ単位で登録。残り：TK-N3H（表紙の範囲と添付資料4が食い違う）、SC-N3（継続供給）、starter は富士の登録なし |
+| 4 | 三菱 MR-J3 → MR-J4（アンプ）。サーボの型式ごとのレコード（D117） | servo | 三菱 MR-J3 生産終了品 | 一部済（#123）：MR-J3-□A 200V 級13件と代替 MR-J4 13件。定格出力は持たせていない（依頼者に確認中）。残り：□A1・□A4・-LR/-LW・□B・□T など |
+| 5 | 三菱 FR-A700 → A800（置換資料 BCN-C21002-162h） | inverter | 同 | 保留：置換表に容量が無く、容量なしで登録すると 1.5K/15K などが検査14で見分けられない。旧形の容量の取り方と代替形の -1 の綴りを依頼者に確認中（値は集め済み：BCN-C21002-162H p.2、セールスとサービス No.423C、カタログ L(名)06074-R p.37・38） |
 | 6 | 三菱 FR-D700 → D800（BCN-C21002-229B） | inverter | 同 | 未 |
 | 7 | 三菱 MS-N 系の残り（DB 781行のうち未登録） | contactor・starter・thermal | 三菱 DB・faspec | 未 |
 | 8 | 三菱 SR-N → SR-T（補助継電器） | relay | 三菱 DB・faspec | 未 |
 | 9 | 三菱 MS-A/MS-K → MS-T（旧機種情報） | contactor・starter・thermal | 三菱 旧機種情報 | 未 |
-| 10 | 渡辺電機工業 WVP-FZ → WVP-FZH など（型式が1件ずつ載るものだけ） | insulation | 渡辺 生産終了・取扱終了 | 未 |
+| 10 | 渡辺電機工業 WVP-FZ → WVP-FZH など（型式が1件ずつ載るものだけ） | insulation | 渡辺 生産終了・取扱終了 | 済（#125）：公式の対応は系列単位だけ。登録済みの WGP-FV 2件の note に「2026年12月末に生産終了、推奨代替 WSP-FV」を追記。WVP-FZ は型式が未登録 |
+
+## 進み具合の記録
+
+- 2026-12-16 12時の回：#123（順番表4の一部）・#124（3）・#125（10）をマージ。5 は依頼者の判断待ちで止めた。
 
 ## 後回し（理由）
 
