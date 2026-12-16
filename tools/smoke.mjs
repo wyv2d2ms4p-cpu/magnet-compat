@@ -2348,6 +2348,8 @@ check('後継が生産中の S-N18 の②の注意書きは「後継は S-T20 �
  * **連鎖の終わりまで生産終了なら、その先の登録が無いことを言う（設計 4章）。**
  *
  * 今の実データには当たる型式が無い（PR-B2 の TH-K60KP → TH-N60KP で初めて現れる）。
+ * （2026-12-17）TH-N60KP に後継 TH-T65KP を付けた（D121）ので、TH-K60KP の形も実データから無くなった。
+ * 仮想のレコードで見る作りは、この変化でも対象0件にならないためにも要る。
  * 実データを歩く形にすると対象0件で通ってしまうので、`phasesMatch`・`dims` の検査と同じく
  * 仮想のレコードを検査の中だけで作り（`data/` には入れない）、`discontinuedNote` に直接掛ける。
  * S-2S と S-N10 を複製し、S-N10 の後継だけを外して「S-N10 で連鎖が終わる」形にする。
@@ -3213,28 +3215,40 @@ check('S-K65 の②の後継品の欄が S-K65 → S-N65 → S-T65 で、③は�
   `欄: ${sk65Chain} / ③: ${sk65Cards.map((c) => `${c.model}${c.succ ? '（後継）' : ''}`).join(', ') || '0件'}`);
 
 /**
- * **KP の3型式の③は全段0件で、0件パネルが出る（検査8）。**
+ * **KP の3型式の後継は三菱の生産終了品（代替機種）の表どおりで、③はその1件だけ（検査8。D121）。**
  *
- * KP の後継（KP どうしの代替形名）は資料に無く、整定範囲も資料で確かめていない（設計 3-1・3-2）。
- * そのどちらかを推測で足すと③に候補が出るので、ここで落ちる。
- * カードが無いことだけを見ると、画面に着けなかったときも0件で通るので、0件パネルが出ていることも要求する。
+ * 以前は「KP の後継は資料に無い」ので③は全段0件だった（設計 3-1）。生産終了品（代替機種）の表（S11）に
+ * KP の行が1件ずつ載っていたので、依頼者の決定（2026-12-17）で後継を付けた（設計 18章）。
+ * 整定範囲は今も資料で確かめていないので、判定による候補は出ない。推測の整定範囲を足すと③に
+ * 候補が並び、ここで落ちる（以前の検査8 が止めていた壊れ方を引き続き止める）。
+ * ②の注記には、表の受注終了日・生産終了日と、TH-N20KP・TH-N20TAKP の行だけにある補足
+ * 「TH-T形とS-N形を組合せて電磁開閉器とすることはできません」が出ることも見る。補足の無い TH-N60KP に
+ * 補足を書くと、表に無いことを画面が言うので落とす。
  */
-const kpEmpty = [];
-for (const q of ['TH-N20KP', 'TH-N20TAKP', 'TH-N60KP']) {
+const KP_SUCC = [['TH-N20KP', 'TH-T25KP', true], ['TH-N20TAKP', 'TH-T50KP', true], ['TH-N60KP', 'TH-T65KP', false]];
+const KP_HOSOKU = 'TH-T形とS-N形を組合せて電磁開閉器とすることはできません';
+const kpSucc = [];
+for (const [q, succ, hosoku] of KP_SUCC) {
   await legacyJump(q);
+  const note = await confirmNote();
+  const chain = (await page.textContent('.cmp-info > span')).replace(/\s+/g, ' ').trim();
   await page.click('[data-act="step"][data-v="3"]');
   await page.waitForSelector('.result-head');
-  kpEmpty.push({
-    q,
-    head: (await page.textContent('.result-head .mono')).trim(),
-    cards: (await page.$$('#app .card')).length,
-    zones: (await page.$$('#app .zone-head')).length,
-    panel: await emptyNoteText(),
-  });
+  const cards = await page.$$eval('.card', (els) => els.map((e) => ({
+    model: e.querySelector('.model').textContent.trim(),
+    succ: !!e.querySelector('.badge.b-succ'),
+  })));
+  kpSucc.push({ q, succ, hosoku, note, chain, cards, head: (await page.textContent('.result-head .mono')).trim() });
 }
-check('TH-N20KP・TH-N20TAKP・TH-N60KP の③は全段0件で0件パネルが出る',
-  kpEmpty.every((r) => r.head === r.q && r.cards === 0 && r.zones === 0 && r.panel.includes('互換品候補は見つかりませんでした')),
-  kpEmpty.map((r) => `${r.q}: 画面 ${r.head} / カード ${r.cards} / 見出し ${r.zones} / パネル ${r.panel ? 'あり' : 'なし'}`).join(' / '));
+check('TH-N20KP・TH-N20TAKP・TH-N60KP の後継品の欄が生産終了品（代替機種）の表の代替品（TH-T25KP・TH-T50KP・TH-T65KP）を指し、③はメーカー指定の後継品の1件だけ',
+  kpSucc.every((r) => r.head === r.q && r.chain === `${r.q} → ${r.succ}`
+    && r.cards.length === 1 && r.cards[0].model === r.succ && r.cards[0].succ),
+  kpSucc.map((r) => `${r.q}: 欄 ${r.chain} / ③ ${r.cards.map((c) => `${c.model}${c.succ ? '（後継）' : ''}`).join(', ') || '0件'}`).join(' / '));
+check('KP の3型式の②の注記が受注終了日 2017/01/31・生産終了日 2017/02/28 を言い、表の補足は補足のある TH-N20KP・TH-N20TAKP にだけ出る',
+  kpSucc.every((r) => r.note.includes('受注終了日は 2017/01/31、生産終了日は 2017/02/28')
+    && r.note.includes(KP_HOSOKU) === r.hosoku
+    && !r.note.includes('という記載から読んだもの')),
+  kpSucc.map((r) => `${r.q}: ${r.note || '注記なし'}`).join(' / '));
 
 /** ②の note 枠（`.note`）の全文。枠が無ければ空文字 */
 async function confirmNote() {
@@ -3297,7 +3311,8 @@ check(`新しく登録した旧形 ${legacyDims.filter((r) => r.inData).length} 
 /**
  * **KP の3型式の注記が、母体の型式で検索するよう案内し、その案内が実際に当たること（D75）。**
  *
- * KP の型式の③は全段0件（検査8）なので、KP を打った人は②の注記の最後の1文で母体の画面へ向かう。
+ * KP の型式の③は後継の1件だけで、整定範囲の近い候補は出ない（検査8）。整定範囲で比べた候補を見たい人は、
+ * ②の注記の最後の1文で母体の画面へ向かう（D75。後継を付けた D121 のあとも残した。設計 18-3）。
  * 文があることに加えて、案内どおりに母体を打つと母体の②に直行し（KP の付いた型式や曖昧一致リストに
  * 落ちない）、その後継が文の名乗る代替であることまで見る。母体の後継が変われば文が嘘になるので落とす。
  * 案内の文の型式名は、文を書いた依頼者の決定（設計 D75）のとおりにここで持つ。
