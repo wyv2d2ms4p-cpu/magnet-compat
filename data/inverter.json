@@ -2160,6 +2160,1626 @@
     ]
   },
   {
+    "id": "INV_FRD820_0p1K_008",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-D820-0.1K-008",
+    "series": "FREQROL-D800",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.1kW-200V",
+    "note": "定格出力電流・定格容量はND定格（カタログの「ND（初期設定）」。過負荷 150% 60s / 200% 0.5s）の値。SLD定格は登録していない。外形寸法・取付穴ピッチ・質量・取付方式は未登録。",
+    "specs": {
+      "ratedCurrentA": 0.8,
+      "ratedCapacityKVA": 0.3,
+      "ratedPowerKW": 0.1,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-229j/bcn-c21002-229B.pdf",
+        "srcNote": "FR-D700 シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-229B（2026年1月 版B）p.2「1．寸法」の置換え対応表の「置換えインバータ」欄（3相200V）。形名と容量の対応は FR-D800カタログ L(名)06152-D（2025年12月発行）p.36 ラインアップ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf",
+        "srcNote": "FR-D800カタログ L(名)06152-D（2025年12月発行）p.38-40「標準仕様 定格」のうち p.38（3相200V電源）。適用モータ容量・定格容量・定格電流は ND 定格の値で、SLD 定格と括弧付きの低減値（周囲温度30℃超・PWM 3kHz以上）は含まない。",
+        "checkedAt": "2026-12-17"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=55",
+        "page": "p.55〜57（PDF 55〜57）",
+        "section": "端子結線図、端子仕様説明",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=45",
+        "page": "p.45〜49（PDF 45〜49）",
+        "section": "パラメータリスト",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRD820_0p2K_014",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-D820-0.2K-014",
+    "series": "FREQROL-D800",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.2kW-200V",
+    "note": "定格出力電流・定格容量はND定格（カタログの「ND（初期設定）」。過負荷 150% 60s / 200% 0.5s）の値。SLD定格は登録していない。外形寸法・取付穴ピッチ・質量・取付方式は未登録。",
+    "specs": {
+      "ratedCurrentA": 1.4,
+      "ratedCapacityKVA": 0.5,
+      "ratedPowerKW": 0.2,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-229j/bcn-c21002-229B.pdf",
+        "srcNote": "FR-D700 シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-229B（2026年1月 版B）p.2「1．寸法」の置換え対応表の「置換えインバータ」欄（3相200V）。形名と容量の対応は FR-D800カタログ L(名)06152-D（2025年12月発行）p.36 ラインアップ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf",
+        "srcNote": "FR-D800カタログ L(名)06152-D（2025年12月発行）p.38-40「標準仕様 定格」のうち p.38（3相200V電源）。適用モータ容量・定格容量・定格電流は ND 定格の値で、SLD 定格と括弧付きの低減値（周囲温度30℃超・PWM 3kHz以上）は含まない。",
+        "checkedAt": "2026-12-17"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=55",
+        "page": "p.55〜57（PDF 55〜57）",
+        "section": "端子結線図、端子仕様説明",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=45",
+        "page": "p.45〜49（PDF 45〜49）",
+        "section": "パラメータリスト",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRD820_0p4K_025",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-D820-0.4K-025",
+    "series": "FREQROL-D800",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-200V",
+    "note": "定格出力電流・定格容量はND定格（カタログの「ND（初期設定）」。過負荷 150% 60s / 200% 0.5s）の値。SLD定格は登録していない。外形寸法・取付穴ピッチ・質量・取付方式は未登録。",
+    "specs": {
+      "ratedCurrentA": 2.5,
+      "ratedCapacityKVA": 1.0,
+      "ratedPowerKW": 0.4,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-229j/bcn-c21002-229B.pdf",
+        "srcNote": "FR-D700 シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-229B（2026年1月 版B）p.2「1．寸法」の置換え対応表の「置換えインバータ」欄（3相200V）。形名と容量の対応は FR-D800カタログ L(名)06152-D（2025年12月発行）p.36 ラインアップ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf",
+        "srcNote": "FR-D800カタログ L(名)06152-D（2025年12月発行）p.38-40「標準仕様 定格」のうち p.38（3相200V電源）。適用モータ容量・定格容量・定格電流は ND 定格の値で、SLD 定格と括弧付きの低減値（周囲温度30℃超・PWM 3kHz以上）は含まない。",
+        "checkedAt": "2026-12-17"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=55",
+        "page": "p.55〜57（PDF 55〜57）",
+        "section": "端子結線図、端子仕様説明",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=45",
+        "page": "p.45〜49（PDF 45〜49）",
+        "section": "パラメータリスト",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRD820_0p75K_042",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-D820-0.75K-042",
+    "series": "FREQROL-D800",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-200V",
+    "note": "定格出力電流・定格容量はND定格（カタログの「ND（初期設定）」。過負荷 150% 60s / 200% 0.5s）の値。SLD定格は登録していない。外形寸法・取付穴ピッチ・質量・取付方式は未登録。",
+    "specs": {
+      "ratedCurrentA": 4.2,
+      "ratedCapacityKVA": 1.6,
+      "ratedPowerKW": 0.75,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-229j/bcn-c21002-229B.pdf",
+        "srcNote": "FR-D700 シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-229B（2026年1月 版B）p.2「1．寸法」の置換え対応表の「置換えインバータ」欄（3相200V）。形名と容量の対応は FR-D800カタログ L(名)06152-D（2025年12月発行）p.36 ラインアップ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf",
+        "srcNote": "FR-D800カタログ L(名)06152-D（2025年12月発行）p.38-40「標準仕様 定格」のうち p.38（3相200V電源）。適用モータ容量・定格容量・定格電流は ND 定格の値で、SLD 定格と括弧付きの低減値（周囲温度30℃超・PWM 3kHz以上）は含まない。",
+        "checkedAt": "2026-12-17"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=55",
+        "page": "p.55〜57（PDF 55〜57）",
+        "section": "端子結線図、端子仕様説明",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=45",
+        "page": "p.45〜49（PDF 45〜49）",
+        "section": "パラメータリスト",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRD820_1p5K_070",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-D820-1.5K-070",
+    "series": "FREQROL-D800",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-200V",
+    "note": "定格出力電流・定格容量はND定格（カタログの「ND（初期設定）」。過負荷 150% 60s / 200% 0.5s）の値。SLD定格は登録していない。外形寸法・取付穴ピッチ・質量・取付方式は未登録。",
+    "specs": {
+      "ratedCurrentA": 7,
+      "ratedCapacityKVA": 2.7,
+      "ratedPowerKW": 1.5,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-229j/bcn-c21002-229B.pdf",
+        "srcNote": "FR-D700 シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-229B（2026年1月 版B）p.2「1．寸法」の置換え対応表の「置換えインバータ」欄（3相200V）。形名と容量の対応は FR-D800カタログ L(名)06152-D（2025年12月発行）p.36 ラインアップ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf",
+        "srcNote": "FR-D800カタログ L(名)06152-D（2025年12月発行）p.38-40「標準仕様 定格」のうち p.38（3相200V電源）。適用モータ容量・定格容量・定格電流は ND 定格の値で、SLD 定格と括弧付きの低減値（周囲温度30℃超・PWM 3kHz以上）は含まない。",
+        "checkedAt": "2026-12-17"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=55",
+        "page": "p.55〜57（PDF 55〜57）",
+        "section": "端子結線図、端子仕様説明",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=45",
+        "page": "p.45〜49（PDF 45〜49）",
+        "section": "パラメータリスト",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRD820_2p2K_100",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-D820-2.2K-100",
+    "series": "FREQROL-D800",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-200V",
+    "note": "定格出力電流・定格容量はND定格（カタログの「ND（初期設定）」。過負荷 150% 60s / 200% 0.5s）の値。SLD定格は登録していない。外形寸法・取付穴ピッチ・質量・取付方式は未登録。",
+    "specs": {
+      "ratedCurrentA": 10,
+      "ratedCapacityKVA": 3.8,
+      "ratedPowerKW": 2.2,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-229j/bcn-c21002-229B.pdf",
+        "srcNote": "FR-D700 シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-229B（2026年1月 版B）p.2「1．寸法」の置換え対応表の「置換えインバータ」欄（3相200V）。形名と容量の対応は FR-D800カタログ L(名)06152-D（2025年12月発行）p.36 ラインアップ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf",
+        "srcNote": "FR-D800カタログ L(名)06152-D（2025年12月発行）p.38-40「標準仕様 定格」のうち p.38（3相200V電源）。適用モータ容量・定格容量・定格電流は ND 定格の値で、SLD 定格と括弧付きの低減値（周囲温度30℃超・PWM 3kHz以上）は含まない。",
+        "checkedAt": "2026-12-17"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=55",
+        "page": "p.55〜57（PDF 55〜57）",
+        "section": "端子結線図、端子仕様説明",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=45",
+        "page": "p.45〜49（PDF 45〜49）",
+        "section": "パラメータリスト",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRD820_3p7K_165",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-D820-3.7K-165",
+    "series": "FREQROL-D800",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-3.7kW-200V",
+    "note": "定格出力電流・定格容量はND定格（カタログの「ND（初期設定）」。過負荷 150% 60s / 200% 0.5s）の値。SLD定格は登録していない。外形寸法・取付穴ピッチ・質量・取付方式は未登録。",
+    "specs": {
+      "ratedCurrentA": 16.5,
+      "ratedCapacityKVA": 6.3,
+      "ratedPowerKW": 3.7,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-229j/bcn-c21002-229B.pdf",
+        "srcNote": "FR-D700 シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-229B（2026年1月 版B）p.2「1．寸法」の置換え対応表の「置換えインバータ」欄（3相200V）。形名と容量の対応は FR-D800カタログ L(名)06152-D（2025年12月発行）p.36 ラインアップ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf",
+        "srcNote": "FR-D800カタログ L(名)06152-D（2025年12月発行）p.38-40「標準仕様 定格」のうち p.38（3相200V電源）。適用モータ容量・定格容量・定格電流は ND 定格の値で、SLD 定格と括弧付きの低減値（周囲温度30℃超・PWM 3kHz以上）は含まない。",
+        "checkedAt": "2026-12-17"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=55",
+        "page": "p.55〜57（PDF 55〜57）",
+        "section": "端子結線図、端子仕様説明",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=45",
+        "page": "p.45〜49（PDF 45〜49）",
+        "section": "パラメータリスト",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRD820_5p5K_238",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-D820-5.5K-238",
+    "series": "FREQROL-D800",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-5.5kW-200V",
+    "note": "定格出力電流・定格容量はND定格（カタログの「ND（初期設定）」。過負荷 150% 60s / 200% 0.5s）の値。SLD定格は登録していない。外形寸法・取付穴ピッチ・質量・取付方式は未登録。",
+    "specs": {
+      "ratedCurrentA": 23.8,
+      "ratedCapacityKVA": 9.1,
+      "ratedPowerKW": 5.5,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-229j/bcn-c21002-229B.pdf",
+        "srcNote": "FR-D700 シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-229B（2026年1月 版B）p.2「1．寸法」の置換え対応表の「置換えインバータ」欄（3相200V）。形名と容量の対応は FR-D800カタログ L(名)06152-D（2025年12月発行）p.36 ラインアップ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf",
+        "srcNote": "FR-D800カタログ L(名)06152-D（2025年12月発行）p.38-40「標準仕様 定格」のうち p.38（3相200V電源）。適用モータ容量・定格容量・定格電流は ND 定格の値で、SLD 定格と括弧付きの低減値（周囲温度30℃超・PWM 3kHz以上）は含まない。",
+        "checkedAt": "2026-12-17"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=55",
+        "page": "p.55〜57（PDF 55〜57）",
+        "section": "端子結線図、端子仕様説明",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=45",
+        "page": "p.45〜49（PDF 45〜49）",
+        "section": "パラメータリスト",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRD820_7p5K_318",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-D820-7.5K-318",
+    "series": "FREQROL-D800",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-7.5kW-200V",
+    "note": "定格出力電流・定格容量はND定格（カタログの「ND（初期設定）」。過負荷 150% 60s / 200% 0.5s）の値。SLD定格は登録していない。外形寸法・取付穴ピッチ・質量・取付方式は未登録。",
+    "specs": {
+      "ratedCurrentA": 31.8,
+      "ratedCapacityKVA": 12.1,
+      "ratedPowerKW": 7.5,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-229j/bcn-c21002-229B.pdf",
+        "srcNote": "FR-D700 シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-229B（2026年1月 版B）p.2「1．寸法」の置換え対応表の「置換えインバータ」欄（3相200V）。形名と容量の対応は FR-D800カタログ L(名)06152-D（2025年12月発行）p.36 ラインアップ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf",
+        "srcNote": "FR-D800カタログ L(名)06152-D（2025年12月発行）p.38-40「標準仕様 定格」のうち p.38（3相200V電源）。適用モータ容量・定格容量・定格電流は ND 定格の値で、SLD 定格と括弧付きの低減値（周囲温度30℃超・PWM 3kHz以上）は含まない。",
+        "checkedAt": "2026-12-17"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=55",
+        "page": "p.55〜57（PDF 55〜57）",
+        "section": "端子結線図、端子仕様説明",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=45",
+        "page": "p.45〜49（PDF 45〜49）",
+        "section": "パラメータリスト",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRD820_11K_450",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-D820-11K-450",
+    "series": "FREQROL-D800",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-11kW-200V",
+    "note": "定格出力電流・定格容量はND定格（カタログの「ND（初期設定）」。過負荷 150% 60s / 200% 0.5s）の値。SLD定格は登録していない。外形寸法・取付穴ピッチ・質量・取付方式は未登録。",
+    "specs": {
+      "ratedCurrentA": 45,
+      "ratedCapacityKVA": 17.1,
+      "ratedPowerKW": 11,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-229j/bcn-c21002-229B.pdf",
+        "srcNote": "FR-D700 シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-229B（2026年1月 版B）p.2「1．寸法」の置換え対応表の「置換えインバータ」欄（3相200V）。形名と容量の対応は FR-D800カタログ L(名)06152-D（2025年12月発行）p.36 ラインアップ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf",
+        "srcNote": "FR-D800カタログ L(名)06152-D（2025年12月発行）p.38-40「標準仕様 定格」のうち p.38（3相200V電源）。適用モータ容量・定格容量・定格電流は ND 定格の値で、SLD 定格と括弧付きの低減値（周囲温度30℃超・PWM 3kHz以上）は含まない。",
+        "checkedAt": "2026-12-17"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=55",
+        "page": "p.55〜57（PDF 55〜57）",
+        "section": "端子結線図、端子仕様説明",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=45",
+        "page": "p.45〜49（PDF 45〜49）",
+        "section": "パラメータリスト",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRD820_15K_580",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-D820-15K-580",
+    "series": "FREQROL-D800",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-15kW-200V",
+    "note": "定格出力電流・定格容量はND定格（カタログの「ND（初期設定）」。過負荷 150% 60s / 200% 0.5s）の値。SLD定格は登録していない。外形寸法・取付穴ピッチ・質量・取付方式は未登録。",
+    "specs": {
+      "ratedCurrentA": 58,
+      "ratedCapacityKVA": 22.1,
+      "ratedPowerKW": 15,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-229j/bcn-c21002-229B.pdf",
+        "srcNote": "FR-D700 シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-229B（2026年1月 版B）p.2「1．寸法」の置換え対応表の「置換えインバータ」欄（3相200V）。形名と容量の対応は FR-D800カタログ L(名)06152-D（2025年12月発行）p.36 ラインアップ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf",
+        "srcNote": "FR-D800カタログ L(名)06152-D（2025年12月発行）p.38-40「標準仕様 定格」のうち p.38（3相200V電源）。適用モータ容量・定格容量・定格電流は ND 定格の値で、SLD 定格と括弧付きの低減値（周囲温度30℃超・PWM 3kHz以上）は含まない。",
+        "checkedAt": "2026-12-17"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=55",
+        "page": "p.55〜57（PDF 55〜57）",
+        "section": "端子結線図、端子仕様説明",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=45",
+        "page": "p.45〜49（PDF 45〜49）",
+        "section": "パラメータリスト",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRD840_0p4K_012",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-D840-0.4K-012",
+    "series": "FREQROL-D800",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-400V",
+    "note": "定格出力電流・定格容量はND定格（カタログの「ND（初期設定）」。過負荷 150% 60s / 200% 0.5s）の値。SLD定格は登録していない。外形寸法・取付穴ピッチ・質量・取付方式は未登録。",
+    "specs": {
+      "ratedCurrentA": 1.2,
+      "ratedCapacityKVA": 0.9,
+      "ratedPowerKW": 0.4,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-229j/bcn-c21002-229B.pdf",
+        "srcNote": "FR-D700 シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-229B（2026年1月 版B）p.2「1．寸法」の置換え対応表の「置換えインバータ」欄（3相400V）。形名と容量の対応は FR-D800カタログ L(名)06152-D（2025年12月発行）p.36 ラインアップ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf",
+        "srcNote": "FR-D800カタログ L(名)06152-D（2025年12月発行）p.38-40「標準仕様 定格」のうち p.39（3相400V電源）。適用モータ容量・定格容量・定格電流は ND 定格の値で、SLD 定格と括弧付きの低減値（周囲温度30℃超・PWM 3kHz以上）は含まない。",
+        "checkedAt": "2026-12-17"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=55",
+        "page": "p.55〜57（PDF 55〜57）",
+        "section": "端子結線図、端子仕様説明",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=45",
+        "page": "p.45〜49（PDF 45〜49）",
+        "section": "パラメータリスト",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRD840_0p75K_022",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-D840-0.75K-022",
+    "series": "FREQROL-D800",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-400V",
+    "note": "定格出力電流・定格容量はND定格（カタログの「ND（初期設定）」。過負荷 150% 60s / 200% 0.5s）の値。SLD定格は登録していない。外形寸法・取付穴ピッチ・質量・取付方式は未登録。",
+    "specs": {
+      "ratedCurrentA": 2.2,
+      "ratedCapacityKVA": 1.7,
+      "ratedPowerKW": 0.75,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-229j/bcn-c21002-229B.pdf",
+        "srcNote": "FR-D700 シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-229B（2026年1月 版B）p.2「1．寸法」の置換え対応表の「置換えインバータ」欄（3相400V）。形名と容量の対応は FR-D800カタログ L(名)06152-D（2025年12月発行）p.36 ラインアップ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf",
+        "srcNote": "FR-D800カタログ L(名)06152-D（2025年12月発行）p.38-40「標準仕様 定格」のうち p.39（3相400V電源）。適用モータ容量・定格容量・定格電流は ND 定格の値で、SLD 定格と括弧付きの低減値（周囲温度30℃超・PWM 3kHz以上）は含まない。",
+        "checkedAt": "2026-12-17"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=55",
+        "page": "p.55〜57（PDF 55〜57）",
+        "section": "端子結線図、端子仕様説明",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=45",
+        "page": "p.45〜49（PDF 45〜49）",
+        "section": "パラメータリスト",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRD840_1p5K_037",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-D840-1.5K-037",
+    "series": "FREQROL-D800",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-400V",
+    "note": "定格出力電流・定格容量はND定格（カタログの「ND（初期設定）」。過負荷 150% 60s / 200% 0.5s）の値。SLD定格は登録していない。外形寸法・取付穴ピッチ・質量・取付方式は未登録。",
+    "specs": {
+      "ratedCurrentA": 3.7,
+      "ratedCapacityKVA": 2.8,
+      "ratedPowerKW": 1.5,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-229j/bcn-c21002-229B.pdf",
+        "srcNote": "FR-D700 シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-229B（2026年1月 版B）p.2「1．寸法」の置換え対応表の「置換えインバータ」欄（3相400V）。形名と容量の対応は FR-D800カタログ L(名)06152-D（2025年12月発行）p.36 ラインアップ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf",
+        "srcNote": "FR-D800カタログ L(名)06152-D（2025年12月発行）p.38-40「標準仕様 定格」のうち p.39（3相400V電源）。適用モータ容量・定格容量・定格電流は ND 定格の値で、SLD 定格と括弧付きの低減値（周囲温度30℃超・PWM 3kHz以上）は含まない。",
+        "checkedAt": "2026-12-17"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=55",
+        "page": "p.55〜57（PDF 55〜57）",
+        "section": "端子結線図、端子仕様説明",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=45",
+        "page": "p.45〜49（PDF 45〜49）",
+        "section": "パラメータリスト",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRD840_2p2K_050",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-D840-2.2K-050",
+    "series": "FREQROL-D800",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-400V",
+    "note": "定格出力電流・定格容量はND定格（カタログの「ND（初期設定）」。過負荷 150% 60s / 200% 0.5s）の値。SLD定格は登録していない。外形寸法・取付穴ピッチ・質量・取付方式は未登録。",
+    "specs": {
+      "ratedCurrentA": 5,
+      "ratedCapacityKVA": 3.8,
+      "ratedPowerKW": 2.2,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-229j/bcn-c21002-229B.pdf",
+        "srcNote": "FR-D700 シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-229B（2026年1月 版B）p.2「1．寸法」の置換え対応表の「置換えインバータ」欄（3相400V）。形名と容量の対応は FR-D800カタログ L(名)06152-D（2025年12月発行）p.36 ラインアップ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf",
+        "srcNote": "FR-D800カタログ L(名)06152-D（2025年12月発行）p.38-40「標準仕様 定格」のうち p.39（3相400V電源）。適用モータ容量・定格容量・定格電流は ND 定格の値で、SLD 定格と括弧付きの低減値（周囲温度30℃超・PWM 3kHz以上）は含まない。",
+        "checkedAt": "2026-12-17"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=55",
+        "page": "p.55〜57（PDF 55〜57）",
+        "section": "端子結線図、端子仕様説明",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=45",
+        "page": "p.45〜49（PDF 45〜49）",
+        "section": "パラメータリスト",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRD840_3p7K_081",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-D840-3.7K-081",
+    "series": "FREQROL-D800",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-3.7kW-400V",
+    "note": "定格出力電流・定格容量はND定格（カタログの「ND（初期設定）」。過負荷 150% 60s / 200% 0.5s）の値。SLD定格は登録していない。外形寸法・取付穴ピッチ・質量・取付方式は未登録。",
+    "specs": {
+      "ratedCurrentA": 8.1,
+      "ratedCapacityKVA": 6.2,
+      "ratedPowerKW": 3.7,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-229j/bcn-c21002-229B.pdf",
+        "srcNote": "FR-D700 シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-229B（2026年1月 版B）p.2「1．寸法」の置換え対応表の「置換えインバータ」欄（3相400V）。形名と容量の対応は FR-D800カタログ L(名)06152-D（2025年12月発行）p.36 ラインアップ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf",
+        "srcNote": "FR-D800カタログ L(名)06152-D（2025年12月発行）p.38-40「標準仕様 定格」のうち p.39（3相400V電源）。適用モータ容量・定格容量・定格電流は ND 定格の値で、SLD 定格と括弧付きの低減値（周囲温度30℃超・PWM 3kHz以上）は含まない。",
+        "checkedAt": "2026-12-17"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=55",
+        "page": "p.55〜57（PDF 55〜57）",
+        "section": "端子結線図、端子仕様説明",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=45",
+        "page": "p.45〜49（PDF 45〜49）",
+        "section": "パラメータリスト",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRD840_5p5K_120",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-D840-5.5K-120",
+    "series": "FREQROL-D800",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-5.5kW-400V",
+    "note": "定格出力電流・定格容量はND定格（カタログの「ND（初期設定）」。過負荷 150% 60s / 200% 0.5s）の値。SLD定格は登録していない。外形寸法・取付穴ピッチ・質量・取付方式は未登録。",
+    "specs": {
+      "ratedCurrentA": 12,
+      "ratedCapacityKVA": 9.1,
+      "ratedPowerKW": 5.5,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-229j/bcn-c21002-229B.pdf",
+        "srcNote": "FR-D700 シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-229B（2026年1月 版B）p.2「1．寸法」の置換え対応表の「置換えインバータ」欄（3相400V）。形名と容量の対応は FR-D800カタログ L(名)06152-D（2025年12月発行）p.36 ラインアップ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf",
+        "srcNote": "FR-D800カタログ L(名)06152-D（2025年12月発行）p.38-40「標準仕様 定格」のうち p.39（3相400V電源）。適用モータ容量・定格容量・定格電流は ND 定格の値で、SLD 定格と括弧付きの低減値（周囲温度30℃超・PWM 3kHz以上）は含まない。",
+        "checkedAt": "2026-12-17"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=55",
+        "page": "p.55〜57（PDF 55〜57）",
+        "section": "端子結線図、端子仕様説明",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=45",
+        "page": "p.45〜49（PDF 45〜49）",
+        "section": "パラメータリスト",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRD840_7p5K_163",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-D840-7.5K-163",
+    "series": "FREQROL-D800",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-7.5kW-400V",
+    "note": "定格出力電流・定格容量はND定格（カタログの「ND（初期設定）」。過負荷 150% 60s / 200% 0.5s）の値。SLD定格は登録していない。外形寸法・取付穴ピッチ・質量・取付方式は未登録。",
+    "specs": {
+      "ratedCurrentA": 16.3,
+      "ratedCapacityKVA": 12.4,
+      "ratedPowerKW": 7.5,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-229j/bcn-c21002-229B.pdf",
+        "srcNote": "FR-D700 シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-229B（2026年1月 版B）p.2「1．寸法」の置換え対応表の「置換えインバータ」欄（3相400V）。形名と容量の対応は FR-D800カタログ L(名)06152-D（2025年12月発行）p.36 ラインアップ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf",
+        "srcNote": "FR-D800カタログ L(名)06152-D（2025年12月発行）p.38-40「標準仕様 定格」のうち p.39（3相400V電源）。適用モータ容量・定格容量・定格電流は ND 定格の値で、SLD 定格と括弧付きの低減値（周囲温度30℃超・PWM 3kHz以上）は含まない。",
+        "checkedAt": "2026-12-17"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=55",
+        "page": "p.55〜57（PDF 55〜57）",
+        "section": "端子結線図、端子仕様説明",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=45",
+        "page": "p.45〜49（PDF 45〜49）",
+        "section": "パラメータリスト",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRD840_11K_230",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-D840-11K-230",
+    "series": "FREQROL-D800",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-11kW-400V",
+    "note": "定格出力電流・定格容量はND定格（カタログの「ND（初期設定）」。過負荷 150% 60s / 200% 0.5s）の値。SLD定格は登録していない。外形寸法・取付穴ピッチ・質量・取付方式は未登録。",
+    "specs": {
+      "ratedCurrentA": 23,
+      "ratedCapacityKVA": 17.5,
+      "ratedPowerKW": 11,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-229j/bcn-c21002-229B.pdf",
+        "srcNote": "FR-D700 シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-229B（2026年1月 版B）p.2「1．寸法」の置換え対応表の「置換えインバータ」欄（3相400V）。形名と容量の対応は FR-D800カタログ L(名)06152-D（2025年12月発行）p.36 ラインアップ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf",
+        "srcNote": "FR-D800カタログ L(名)06152-D（2025年12月発行）p.38-40「標準仕様 定格」のうち p.39（3相400V電源）。適用モータ容量・定格容量・定格電流は ND 定格の値で、SLD 定格と括弧付きの低減値（周囲温度30℃超・PWM 3kHz以上）は含まない。",
+        "checkedAt": "2026-12-17"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=55",
+        "page": "p.55〜57（PDF 55〜57）",
+        "section": "端子結線図、端子仕様説明",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=45",
+        "page": "p.45〜49（PDF 45〜49）",
+        "section": "パラメータリスト",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRD840_15K_295",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-D840-15K-295",
+    "series": "FREQROL-D800",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-15kW-400V",
+    "note": "定格出力電流・定格容量はND定格（カタログの「ND（初期設定）」。過負荷 150% 60s / 200% 0.5s）の値。SLD定格は登録していない。外形寸法・取付穴ピッチ・質量・取付方式は未登録。",
+    "specs": {
+      "ratedCurrentA": 29.5,
+      "ratedCapacityKVA": 22.5,
+      "ratedPowerKW": 15,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-229j/bcn-c21002-229B.pdf",
+        "srcNote": "FR-D700 シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-229B（2026年1月 版B）p.2「1．寸法」の置換え対応表の「置換えインバータ」欄（3相400V）。形名と容量の対応は FR-D800カタログ L(名)06152-D（2025年12月発行）p.36 ラインアップ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf",
+        "srcNote": "FR-D800カタログ L(名)06152-D（2025年12月発行）p.38-40「標準仕様 定格」のうち p.39（3相400V電源）。適用モータ容量・定格容量・定格電流は ND 定格の値で、SLD 定格と括弧付きの低減値（周囲温度30℃超・PWM 3kHz以上）は含まない。",
+        "checkedAt": "2026-12-17"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=55",
+        "page": "p.55〜57（PDF 55〜57）",
+        "section": "端子結線図、端子仕様説明",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=45",
+        "page": "p.45〜49（PDF 45〜49）",
+        "section": "パラメータリスト",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRD820S_0p1K_008",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-D820S-0.1K-008",
+    "series": "FREQROL-D800",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.1kW-単相200V",
+    "note": "電源は単相入力だが、モータへの出力は3相200V。定格出力電流・定格容量はND定格の値（カタログの単相電源の定格表は ND 定格だけ）。外形寸法・取付穴ピッチ・質量・取付方式は未登録。",
+    "specs": {
+      "ratedCurrentA": 0.8,
+      "ratedCapacityKVA": 0.3,
+      "ratedPowerKW": 0.1,
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-229j/bcn-c21002-229B.pdf",
+        "srcNote": "FR-D700 シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-229B（2026年1月 版B）p.2「1．寸法」の置換え対応表の「置換えインバータ」欄（単相200V）。形名と容量の対応は FR-D800カタログ L(名)06152-D（2025年12月発行）p.36 ラインアップ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf",
+        "srcNote": "FR-D800カタログ L(名)06152-D（2025年12月発行）p.38-40「標準仕様 定格」のうち p.40（単相200V電源）。適用モータ容量・定格容量・定格電流は ND 定格の値で、SLD 定格と括弧付きの低減値（周囲温度30℃超・PWM 3kHz以上）は含まない。",
+        "checkedAt": "2026-12-17"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=55",
+        "page": "p.55〜57（PDF 55〜57）",
+        "section": "端子結線図、端子仕様説明",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=45",
+        "page": "p.45〜49（PDF 45〜49）",
+        "section": "パラメータリスト",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRD820S_0p2K_014",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-D820S-0.2K-014",
+    "series": "FREQROL-D800",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.2kW-単相200V",
+    "note": "電源は単相入力だが、モータへの出力は3相200V。定格出力電流・定格容量はND定格の値（カタログの単相電源の定格表は ND 定格だけ）。外形寸法・取付穴ピッチ・質量・取付方式は未登録。",
+    "specs": {
+      "ratedCurrentA": 1.4,
+      "ratedCapacityKVA": 0.5,
+      "ratedPowerKW": 0.2,
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-229j/bcn-c21002-229B.pdf",
+        "srcNote": "FR-D700 シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-229B（2026年1月 版B）p.2「1．寸法」の置換え対応表の「置換えインバータ」欄（単相200V）。形名と容量の対応は FR-D800カタログ L(名)06152-D（2025年12月発行）p.36 ラインアップ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf",
+        "srcNote": "FR-D800カタログ L(名)06152-D（2025年12月発行）p.38-40「標準仕様 定格」のうち p.40（単相200V電源）。適用モータ容量・定格容量・定格電流は ND 定格の値で、SLD 定格と括弧付きの低減値（周囲温度30℃超・PWM 3kHz以上）は含まない。",
+        "checkedAt": "2026-12-17"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=55",
+        "page": "p.55〜57（PDF 55〜57）",
+        "section": "端子結線図、端子仕様説明",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=45",
+        "page": "p.45〜49（PDF 45〜49）",
+        "section": "パラメータリスト",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRD820S_0p4K_025",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-D820S-0.4K-025",
+    "series": "FREQROL-D800",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-単相200V",
+    "note": "電源は単相入力だが、モータへの出力は3相200V。定格出力電流・定格容量はND定格の値（カタログの単相電源の定格表は ND 定格だけ）。外形寸法・取付穴ピッチ・質量・取付方式は未登録。",
+    "specs": {
+      "ratedCurrentA": 2.5,
+      "ratedCapacityKVA": 1.0,
+      "ratedPowerKW": 0.4,
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-229j/bcn-c21002-229B.pdf",
+        "srcNote": "FR-D700 シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-229B（2026年1月 版B）p.2「1．寸法」の置換え対応表の「置換えインバータ」欄（単相200V）。形名と容量の対応は FR-D800カタログ L(名)06152-D（2025年12月発行）p.36 ラインアップ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf",
+        "srcNote": "FR-D800カタログ L(名)06152-D（2025年12月発行）p.38-40「標準仕様 定格」のうち p.40（単相200V電源）。適用モータ容量・定格容量・定格電流は ND 定格の値で、SLD 定格と括弧付きの低減値（周囲温度30℃超・PWM 3kHz以上）は含まない。",
+        "checkedAt": "2026-12-17"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=55",
+        "page": "p.55〜57（PDF 55〜57）",
+        "section": "端子結線図、端子仕様説明",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=45",
+        "page": "p.45〜49（PDF 45〜49）",
+        "section": "パラメータリスト",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRD820S_0p75K_042",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-D820S-0.75K-042",
+    "series": "FREQROL-D800",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-単相200V",
+    "note": "電源は単相入力だが、モータへの出力は3相200V。定格出力電流・定格容量はND定格の値（カタログの単相電源の定格表は ND 定格だけ）。外形寸法・取付穴ピッチ・質量・取付方式は未登録。",
+    "specs": {
+      "ratedCurrentA": 4.2,
+      "ratedCapacityKVA": 1.6,
+      "ratedPowerKW": 0.75,
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-229j/bcn-c21002-229B.pdf",
+        "srcNote": "FR-D700 シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-229B（2026年1月 版B）p.2「1．寸法」の置換え対応表の「置換えインバータ」欄（単相200V）。形名と容量の対応は FR-D800カタログ L(名)06152-D（2025年12月発行）p.36 ラインアップ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf",
+        "srcNote": "FR-D800カタログ L(名)06152-D（2025年12月発行）p.38-40「標準仕様 定格」のうち p.40（単相200V電源）。適用モータ容量・定格容量・定格電流は ND 定格の値で、SLD 定格と括弧付きの低減値（周囲温度30℃超・PWM 3kHz以上）は含まない。",
+        "checkedAt": "2026-12-17"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=55",
+        "page": "p.55〜57（PDF 55〜57）",
+        "section": "端子結線図、端子仕様説明",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=45",
+        "page": "p.45〜49（PDF 45〜49）",
+        "section": "パラメータリスト",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRD820S_1p5K_070",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-D820S-1.5K-070",
+    "series": "FREQROL-D800",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-単相200V",
+    "note": "電源は単相入力だが、モータへの出力は3相200V。定格出力電流・定格容量はND定格の値（カタログの単相電源の定格表は ND 定格だけ）。外形寸法・取付穴ピッチ・質量・取付方式は未登録。",
+    "specs": {
+      "ratedCurrentA": 7,
+      "ratedCapacityKVA": 2.7,
+      "ratedPowerKW": 1.5,
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-229j/bcn-c21002-229B.pdf",
+        "srcNote": "FR-D700 シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-229B（2026年1月 版B）p.2「1．寸法」の置換え対応表の「置換えインバータ」欄（単相200V）。形名と容量の対応は FR-D800カタログ L(名)06152-D（2025年12月発行）p.36 ラインアップ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf",
+        "srcNote": "FR-D800カタログ L(名)06152-D（2025年12月発行）p.38-40「標準仕様 定格」のうち p.40（単相200V電源）。適用モータ容量・定格容量・定格電流は ND 定格の値で、SLD 定格と括弧付きの低減値（周囲温度30℃超・PWM 3kHz以上）は含まない。",
+        "checkedAt": "2026-12-17"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=55",
+        "page": "p.55〜57（PDF 55〜57）",
+        "section": "端子結線図、端子仕様説明",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=45",
+        "page": "p.45〜49（PDF 45〜49）",
+        "section": "パラメータリスト",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRD820S_2p2K_100",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-D820S-2.2K-100",
+    "series": "FREQROL-D800",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-単相200V",
+    "note": "電源は単相入力だが、モータへの出力は3相200V。定格出力電流・定格容量はND定格の値（カタログの単相電源の定格表は ND 定格だけ）。外形寸法・取付穴ピッチ・質量・取付方式は未登録。",
+    "specs": {
+      "ratedCurrentA": 10,
+      "ratedCapacityKVA": 3.8,
+      "ratedPowerKW": 2.2,
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-229j/bcn-c21002-229B.pdf",
+        "srcNote": "FR-D700 シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-229B（2026年1月 版B）p.2「1．寸法」の置換え対応表の「置換えインバータ」欄（単相200V）。形名と容量の対応は FR-D800カタログ L(名)06152-D（2025年12月発行）p.36 ラインアップ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf",
+        "srcNote": "FR-D800カタログ L(名)06152-D（2025年12月発行）p.38-40「標準仕様 定格」のうち p.40（単相200V電源）。適用モータ容量・定格容量・定格電流は ND 定格の値で、SLD 定格と括弧付きの低減値（周囲温度30℃超・PWM 3kHz以上）は含まない。",
+        "checkedAt": "2026-12-17"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=55",
+        "page": "p.55〜57（PDF 55〜57）",
+        "section": "端子結線図、端子仕様説明",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=45",
+        "page": "p.45〜49（PDF 45〜49）",
+        "section": "パラメータリスト",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRD810W_0p1K_008",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-D810W-0.1K-008",
+    "series": "FREQROL-D800",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.1kW-単相100V",
+    "note": "電源は単相入力だが、モータへの出力は3相200V。定格出力電流・定格容量はND定格の値（カタログの単相電源の定格表は ND 定格だけ）。外形寸法・取付穴ピッチ・質量・取付方式は未登録。",
+    "specs": {
+      "ratedCurrentA": 0.8,
+      "ratedCapacityKVA": 0.3,
+      "ratedPowerKW": 0.1,
+      "voltage": "単相100V",
+      "voltClass": 100
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-229j/bcn-c21002-229B.pdf",
+        "srcNote": "FR-D700 シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-229B（2026年1月 版B）p.2「1．寸法」の置換え対応表の「置換えインバータ」欄（単相100V）。形名と容量の対応は FR-D800カタログ L(名)06152-D（2025年12月発行）p.36 ラインアップ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf",
+        "srcNote": "FR-D800カタログ L(名)06152-D（2025年12月発行）p.38-40「標準仕様 定格」のうち p.40（単相100V電源）。適用モータ容量・定格容量・定格電流は ND 定格の値で、SLD 定格と括弧付きの低減値（周囲温度30℃超・PWM 3kHz以上）は含まない。",
+        "checkedAt": "2026-12-17"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=55",
+        "page": "p.55〜57（PDF 55〜57）",
+        "section": "端子結線図、端子仕様説明",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=45",
+        "page": "p.45〜49（PDF 45〜49）",
+        "section": "パラメータリスト",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRD810W_0p2K_014",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-D810W-0.2K-014",
+    "series": "FREQROL-D800",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.2kW-単相100V",
+    "note": "電源は単相入力だが、モータへの出力は3相200V。定格出力電流・定格容量はND定格の値（カタログの単相電源の定格表は ND 定格だけ）。外形寸法・取付穴ピッチ・質量・取付方式は未登録。",
+    "specs": {
+      "ratedCurrentA": 1.4,
+      "ratedCapacityKVA": 0.5,
+      "ratedPowerKW": 0.2,
+      "voltage": "単相100V",
+      "voltClass": 100
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-229j/bcn-c21002-229B.pdf",
+        "srcNote": "FR-D700 シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-229B（2026年1月 版B）p.2「1．寸法」の置換え対応表の「置換えインバータ」欄（単相100V）。形名と容量の対応は FR-D800カタログ L(名)06152-D（2025年12月発行）p.36 ラインアップ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf",
+        "srcNote": "FR-D800カタログ L(名)06152-D（2025年12月発行）p.38-40「標準仕様 定格」のうち p.40（単相100V電源）。適用モータ容量・定格容量・定格電流は ND 定格の値で、SLD 定格と括弧付きの低減値（周囲温度30℃超・PWM 3kHz以上）は含まない。",
+        "checkedAt": "2026-12-17"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=55",
+        "page": "p.55〜57（PDF 55〜57）",
+        "section": "端子結線図、端子仕様説明",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=45",
+        "page": "p.45〜49（PDF 45〜49）",
+        "section": "パラメータリスト",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRD810W_0p4K_025",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-D810W-0.4K-025",
+    "series": "FREQROL-D800",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-単相100V",
+    "note": "電源は単相入力だが、モータへの出力は3相200V。定格出力電流・定格容量はND定格の値（カタログの単相電源の定格表は ND 定格だけ）。外形寸法・取付穴ピッチ・質量・取付方式は未登録。",
+    "specs": {
+      "ratedCurrentA": 2.5,
+      "ratedCapacityKVA": 1.0,
+      "ratedPowerKW": 0.4,
+      "voltage": "単相100V",
+      "voltClass": 100
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-229j/bcn-c21002-229B.pdf",
+        "srcNote": "FR-D700 シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-229B（2026年1月 版B）p.2「1．寸法」の置換え対応表の「置換えインバータ」欄（単相100V）。形名と容量の対応は FR-D800カタログ L(名)06152-D（2025年12月発行）p.36 ラインアップ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf",
+        "srcNote": "FR-D800カタログ L(名)06152-D（2025年12月発行）p.38-40「標準仕様 定格」のうち p.40（単相100V電源）。適用モータ容量・定格容量・定格電流は ND 定格の値で、SLD 定格と括弧付きの低減値（周囲温度30℃超・PWM 3kHz以上）は含まない。",
+        "checkedAt": "2026-12-17"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=55",
+        "page": "p.55〜57（PDF 55〜57）",
+        "section": "端子結線図、端子仕様説明",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=45",
+        "page": "p.45〜49（PDF 45〜49）",
+        "section": "パラメータリスト",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRD810W_0p75K_042",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-D810W-0.75K-042",
+    "series": "FREQROL-D800",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-単相100V",
+    "note": "電源は単相入力だが、モータへの出力は3相200V。定格出力電流・定格容量はND定格の値（カタログの単相電源の定格表は ND 定格だけ）。外形寸法・取付穴ピッチ・質量・取付方式は未登録。",
+    "specs": {
+      "ratedCurrentA": 4.2,
+      "ratedCapacityKVA": 1.6,
+      "ratedPowerKW": 0.75,
+      "voltage": "単相100V",
+      "voltClass": 100
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-229j/bcn-c21002-229B.pdf",
+        "srcNote": "FR-D700 シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-229B（2026年1月 版B）p.2「1．寸法」の置換え対応表の「置換えインバータ」欄（単相100V）。形名と容量の対応は FR-D800カタログ L(名)06152-D（2025年12月発行）p.36 ラインアップ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf",
+        "srcNote": "FR-D800カタログ L(名)06152-D（2025年12月発行）p.38-40「標準仕様 定格」のうち p.40（単相100V電源）。適用モータ容量・定格容量・定格電流は ND 定格の値で、SLD 定格と括弧付きの低減値（周囲温度30℃超・PWM 3kHz以上）は含まない。",
+        "checkedAt": "2026-12-17"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=55",
+        "page": "p.55〜57（PDF 55〜57）",
+        "section": "端子結線図、端子仕様説明",
+        "checkedAt": "2026-12-17"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-D800カタログ",
+        "docNo": "L(名)06152-D",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l-06152/l06152d.pdf#page=45",
+        "page": "p.45〜49（PDF 45〜49）",
+        "section": "パラメータリスト",
+        "checkedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "INV_FRE720_0p1K",
     "category": "inverter",
     "maker": "三菱電機",

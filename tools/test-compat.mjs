@@ -94,12 +94,14 @@ const hasSpec = (d, key) => typeof d.specs?.[key] === 'number';
  * 現行品の内訳（2026-12-14）。三菱 FR-E800 40件、富士 FRENIC-MEGA G2 2件（HHD 定格。D108）、
  * 東洋電機製造 VF5100H 2件（銘板の出力の欄の 12A・7.5kVA。D114）、安川 VS-616G5 の CIMR-G5A4015 1件（銘板の 34A・26kVA。D114）、
  * 安川 CIMR-G7A45P5・CIMR-G7A4015 の2件（銘板だけで登録。定格出力電流を持たない。D105・D114）。
- * 「現行品は全件が定格を持つ」の要求は、定格を資料か銘板から取った FR-E800・G2・VF5100H・VS-616G5 に掛ける。
+ * 2026-12-17 に三菱 FR-D800 30件（置換え資料 BCN-C21002-229B の置換え先。値は FR-D800カタログ L(名)06152-D の ND 定格。D120 順番表6）を足した。
+ * 「現行品は全件が定格を持つ」の要求は、定格を資料か銘板から取った FR-E800・FR-D800・G2・VF5100H・VS-616G5 に掛ける。
  * VF5100H は生産終了の印を付けていない（公式の一覧の「VF5100シリーズ」に H を含むと書かれていない。D114）ので現行品に数える。
  * 銘板だけの型式を外すのは名指しで行い、外した型式が定格を持たないことも見る
  * （「持たないこと」を要求しないと、銘板に無い値を後から書き足しても気づけない）。
  */
 const e800 = all.filter((d) => d.series === 'FREQROL-E800');
+const d800 = all.filter((d) => d.series === 'FREQROL-D800');
 const g2 = all.filter((d) => d.series === 'FRENIC-MEGA G2');
 const vf5100h = all.filter((d) => d.series === 'VF5100H');
 const vs616g5 = all.filter((d) => d.series === 'VS-616G5');
@@ -107,11 +109,11 @@ const NAMEPLATE_ONLY = ['CIMR-G7A45P5', 'CIMR-G7A4015'];
 const nameplateOnly = current.filter((d) => NAMEPLATE_ONLY.includes(d.model));
 const rated = current.filter((d) => !NAMEPLATE_ONLY.includes(d.model));
 
-check('現行品の内訳が FR-E800 40件・FRENIC-MEGA G2 2件・VF5100H 2件・VS-616G5 1件・銘板の容量だけの2件で、銘板の容量だけの型式を除く全件が定格出力電流と定格容量を持つ',
-  all.length === 78 && current.length === 47 && e800.length === 40 && g2.length === 2 && vf5100h.length === 2 && vs616g5.length === 1
+check('現行品の内訳が FR-E800 40件・FR-D800 30件・FRENIC-MEGA G2 2件・VF5100H 2件・VS-616G5 1件・銘板の容量だけの2件で、銘板の容量だけの型式を除く全件が定格出力電流と定格容量を持つ',
+  all.length === 108 && current.length === 77 && e800.length === 40 && d800.length === 30 && g2.length === 2 && vf5100h.length === 2 && vs616g5.length === 1
   && nameplateOnly.length === 2
-  && rated.length === 45 && rated.every((d) => hasSpec(d, 'ratedCurrentA') && hasSpec(d, 'ratedCapacityKVA')),
-  `全 ${all.length} / 現行 ${current.length} / E800 ${e800.length} / G2 ${g2.length} / VF5100H ${vf5100h.length} / VS-616G5 ${vs616g5.length} / 銘板の容量だけ ${nameplateOnly.length} / 欠け `
+  && rated.length === 75 && rated.every((d) => hasSpec(d, 'ratedCurrentA') && hasSpec(d, 'ratedCapacityKVA')),
+  `全 ${all.length} / 現行 ${current.length} / E800 ${e800.length} / D800 ${d800.length} / G2 ${g2.length} / VF5100H ${vf5100h.length} / VS-616G5 ${vs616g5.length} / 銘板の容量だけ ${nameplateOnly.length} / 欠け `
   + rated.filter((d) => !hasSpec(d, 'ratedCurrentA') || !hasSpec(d, 'ratedCapacityKVA')).map((d) => d.model).join(' '));
 
 check('銘板だけで登録した CIMR-G7A45P5・CIMR-G7A4015 は定格出力電流・定格容量をキーごと持たず、適用モータ容量だけを持つ（D105・D114）',
@@ -358,9 +360,14 @@ check('相数条件が無ければ3相機が混ざる（この条件が実際に
   withoutPhaseGate.some((d) => /^FR-E820-/.test(d.model)),
   withoutPhaseGate.map((d) => d.model).join(' '));
 
-// 単相100V入力（FR-E810W）は voltClass=100 なので、そもそも 200V 機と交わらない
-check('FR-E810W（単相100V入力）の候補は FR-E810W だけ',
-  candidates('FR-E810W-0.75K-1').every((m) => /^FR-E810W-/.test(m)), candidates('FR-E810W-0.75K-1').join(' '));
+// 単相100V入力（FR-E810W・FR-D810W）は voltClass=100 なので、そもそも 200V 機と交わらない。
+// FR-D810W（D120 順番表6）を足したので、同じ単相100V入力の FR-D810W は候補に出てよい。
+// 綴りの並びで名指しするのは、電源の欄（specs.voltage）だけで見ると、その欄を書き違えた 200V 機が混ざっても通るため。
+// 空振り（候補0件で every が真）を防ぐため、FR-D810W が実際に候補に出ることも見る。
+check('FR-E810W（単相100V入力）の候補は単相100V入力の FR-E810W・FR-D810W だけで、FR-D810W が実際に出る',
+  candidates('FR-E810W-0.75K-1').every((m) => /^FR-(E810W|D810W)-/.test(m))
+  && candidates('FR-E810W-0.75K-1').some((m) => /^FR-D810W-/.test(m)),
+  candidates('FR-E810W-0.75K-1').join(' '));
 
 // 全件通しで、相数の違う組が1つも候補になっていないこと
 const phase = (d) => (/単相/.test(d.specs.voltage) ? 1 : 3);

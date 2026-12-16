@@ -2087,8 +2087,9 @@ await gotoCategory('inverter');
 const invCount = await page.$eval('[data-act="cat"][data-v="inverter"] .cnt', (e) => Number(e.textContent));
 // 現行品 FR-E800 が40件、生産終了の旧機種 FR-E700 が30件、写真から登録した7件
 // （2026-12-13 の4件〔富士 FRENIC-MEGA G2 の2件・安川 Varispeed G7 の1件・旧機種 FR-A044 の1件。設計 D105〜D108〕と、
-// 2026-12-14 の4件〔安川 CIMR-G5A4015・CIMR-G7A4015・東洋電機製造 VF5140H-7.5／-7.5A。設計 D114〕）
-check('インバータが実在確認済み78件で表示される', invCount === 78, `実際 ${invCount}件`);
+// 2026-12-14 の4件〔安川 CIMR-G5A4015・CIMR-G7A4015・東洋電機製造 VF5140H-7.5／-7.5A。設計 D114〕）、
+// 現行品 FR-D800 が30件（置換え資料 BCN-C21002-229B の置換え先。D120 順番表6）
+check('インバータが実在確認済み108件で表示される', invCount === 108, `実際 ${invCount}件`);
 check('インバータで「データが未登録」と出ない', !(await page.textContent('#app')).includes('実在確認済みのデータが未登録'));
 
 await page.click('[data-act="browse"]');
@@ -2110,10 +2111,17 @@ const PHOTO_INVERTERS = [
   'FR-A044-0.4K', 'FRN0.75G2S-4J', 'FRN7.5G2S-4J', 'CIMR-G7A45P5',
   'CIMR-G5A4015', 'CIMR-G7A4015', 'VF5140H-7.5', 'VF5140H-7.5A',
 ];
-const otherInv = invModels.filter((m) => !/^FR-E[78]/.test(m));
-check('公式形名で登録されている（FR-E800 は末尾 -1 まで／FR-E700 は容量記号まで／写真の8件は銘板どおり）',
-  invModels.length === 78
+/**
+ * FR-D800 は容量記号の後ろに ND 定格電流の3桁コード（0.1A 単位）まで含めるのが公式形名
+ * （置換え資料 BCN-C21002-229B p.2・カタログ L(名)06152-D p.36）。基板コーティング品の `-60` は登録していない。
+ * 3桁コードの欠けた `FR-D820-0.1K` は、容量だけでは定格電流が決まらない綴りなので通さない。
+ */
+const d800Models = invModels.filter((m) => /^FR-D8/.test(m));
+const otherInv = invModels.filter((m) => !/^FR-E[78]/.test(m) && !/^FR-D8/.test(m));
+check('公式形名で登録されている（FR-E800 は末尾 -1 まで／FR-D800 は末尾の3桁の定格電流コードまで／FR-E700 は容量記号まで／写真の8件は銘板どおり）',
+  invModels.length === 108
   && e800Models.length === 40 && e800Models.every((m) => /^FR-E8(20|40|60|20S|10W)-[\d.]+K-1$/.test(m))
+  && d800Models.length === 30 && d800Models.every((m) => /^FR-D8(20|40|20S|10W)-[\d.]+K-\d{3}$/.test(m))
   && e700Models.length === 30 && e700Models.every((m) => /^FR-E7(20|40|20S|10W)-[\d.]+K$/.test(m))
   && otherInv.length === PHOTO_INVERTERS.length && PHOTO_INVERTERS.every((m) => otherInv.includes(m)),
   invModels.join(' '));
@@ -2128,6 +2136,11 @@ check('旧機種も電圧クラス別の機種数が置換え資料と一致す�
   invByClass(/^FR-E720-/) === 11 && invByClass(/^FR-E740-/) === 9
   && invByClass(/^FR-E720S-/) === 6 && invByClass(/^FR-E710W-/) === 4,
   `E720 ${invByClass(/^FR-E720-/)} / E740 ${invByClass(/^FR-E740-/)} / E720S ${invByClass(/^FR-E720S-/)} / E710W ${invByClass(/^FR-E710W-/)}`);
+// FR-D800 は置換え資料 BCN-C21002-229B p.2 の「置換えインバータ」欄の行数（3相200V 11・3相400V 9・単相200V 6・単相100V 4）
+check('FR-D800 の電圧クラス別の機種数が置換え資料と一致する',
+  invByClass(/^FR-D820-/) === 11 && invByClass(/^FR-D840-/) === 9
+  && invByClass(/^FR-D820S-/) === 6 && invByClass(/^FR-D810W-/) === 4,
+  `D820 ${invByClass(/^FR-D820-/)} / D840 ${invByClass(/^FR-D840-/)} / D820S ${invByClass(/^FR-D820S-/)} / D810W ${invByClass(/^FR-D810W-/)}`);
 // FR-E846 は SCE 仕様のみで末尾 -1 の標準仕様品が無い
 check('ラインアップに無い FR-E846 を出さない', !invModels.some((m) => /^FR-E846-/.test(m)));
 // _seed の生成データは末尾 -1 が欠けている。昇格時にそれをコピーしていないことを見る。
@@ -2153,8 +2166,9 @@ await page.click('[data-act="step"][data-v="3"]');
 await page.waitForTimeout(200);
 const invCards = await page.$$eval('.card', (els) => els.map((e) => e.textContent.replace(/\s+/g, ' ')));
 check('インバータで互換候補が表示される', invCards.length > 0, `${invCards.length}件`);
+// FR-D800（D120 順番表6）の 3相200V 機 FR-D820 も同じ電圧クラス・同じ電源相数なので候補に出てよい
 check('候補は同じ電圧クラス(3相200V)の型式だけ',
-  invCards.every((t) => /FR-E820-/.test(t) && !/FR-E8(40|60|20S|10W)-/.test(t)), invCards.join(' | '));
+  invCards.every((t) => /FR-[ED]820-/.test(t) && !/FR-[ED]8(40|60|20S|10W)-/.test(t)), invCards.join(' | '));
 check('寸法未確認の候補には「寸法未確認」と出る', invCards.every((t) => t.includes('寸法未確認')));
 
 // 単相入力機は電源相数が違う。出力が3相200Vであることを注記から読めること
@@ -2177,9 +2191,10 @@ await page.waitForTimeout(200);
 const singleCards = await page.$$eval('.card', (els) => els.map((e) => e.textContent.replace(/\s+/g, ' ')));
 check('単相200V入力機でも候補が出る', singleCards.length > 0, `${singleCards.length}件`);
 check('単相入力機の候補に3相入力の FR-E820 が混ざらない（電源相数の一致条件）',
-  singleCards.every((t) => !/FR-E820-\d/.test(t)), singleCards.join(' | '));
+  singleCards.every((t) => !/FR-[ED]820-\d/.test(t)), singleCards.join(' | '));
+// FR-D820S（単相200V入力。D120 順番表6）も単相入力機なので候補に出てよい
 check('単相入力機の候補は単相入力機だけ',
-  singleCards.every((t) => /FR-E820S-/.test(t)), singleCards.join(' | '));
+  singleCards.every((t) => /FR-[ED]820S-/.test(t)), singleCards.join(' | '));
 
 /* ---- 生産終了品の表示（発注してはいけない型式を目立たせる） ---- */
 
@@ -2867,18 +2882,21 @@ async function emptyNoteText() {
 }
 
 /**
- * インバータの0件画面（FR-E820-0.1K-1 ＝ 3相200V・0.8A）。
+ * インバータの0件画面（FR-E860-0.75K-1 ＝ 3相575V・1.7A）。
  *
  * この画面が0件なのは、登録が無いからでも電気的に成立しないからでもない。
- * 同じ電圧クラス・同じ電源相数の型式は12件登録済みで、定格出力電流が gate の窓に
- * 入らないだけ（隣の FR-E820-0.2K-1 は 1.5A）。コアの既定文は `sensorGate` にしか
+ * 同じ電圧クラス・同じ電源相数の型式は5件登録済みで、定格出力電流が gate の窓に
+ * 入らないだけ（隣の FR-E860-1.5K-1 は 2.7A）。
+ * 以前は FR-E820-0.1K-1（3相200V・0.8A）を使っていたが、D120 順番表6 で同じ 0.8A の
+ * FR-D820-0.1K-008 を登録して候補が1件付いたため、0件のまま残る 575V 機に替えた
+ * （575V 機は FR-D800 に無く、置換えの登録で候補が付きにくい）。コアの既定文は `sensorGate` にしか
  * 無い2条件（出力極性・配線本数）を9カテゴリ共通で名乗っていたため、
  * インバータの0件20件はここで「実際には使っていない除外理由」を読まされていた。
  */
-const invZeroCards = await standingCards('inverter', 'FR-E820-0.1K-1');
+const invZeroCards = await standingCards('inverter', 'FR-E860-0.75K-1');
 const invZeroNote = await emptyNoteText();
 const invZeroScreen = (await page.textContent('#app')).replace(/\s+/g, ' ');
-check('FR-E820-0.1K-1 の③が候補0件で、0件パネルが出る（以下4件の足場）',
+check('FR-E860-0.75K-1 の③が候補0件で、0件パネルが出る（以下4件の足場）',
   invZeroCards.length === 0 && invZeroNote.length > 0,
   `候補 ${invZeroCards.length}件 / パネル「${invZeroNote || 'なし'}」`);
 
