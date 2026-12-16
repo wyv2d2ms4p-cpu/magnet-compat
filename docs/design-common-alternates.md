@@ -979,6 +979,7 @@ D 番号は通し番号。D76 以降は、決めた対象の設計文書に正�
 | D118 | `docs/design-global-search.md`（上部の1つの欄で全カテゴリの型式を探す） |
 | D119 | `docs/design-doc-links.md`（メーカー公式資料の配線・パラメータのページへのリンクボタン） |
 | D120 | `docs/registration-queue.md`（メーカー公式の生産終了品・推奨代替品の表による登録の決まりと順番） |
+| D121 | `docs/design-mitsubishi-legacy-magnets.md` 18章（三菱 KP の3型式に、生産終了品（代替機種）DB を出典として後継を付ける。D66・D75・3-1 の前提を上書き） |
 
 ## 8. 検査の方針と PR の順序
 
