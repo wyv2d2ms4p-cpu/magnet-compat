@@ -14,6 +14,7 @@
 | S8 | 同 TH-N20 の仕様ページ | https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=%2Flvsw&formNm=THERMAL_TH-N20_4189&category=ex&id=spec | 2026-10-21 |
 | S9 | セールスとサービス 063「S-KR11形 可逆式電磁接触器 生産終了のお知らせ」（2010年8月、改定A 2012年7月） | https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/063/063A.PDF | 2026-10-21 |
 | S10 | 三菱電磁開閉器 技術資料集「MS－Nシリーズ 電磁開閉器・接触器」SH(NA)3539（資料番号の版・発行年月は抽出テキストで読めない） | https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/lvsw/sh3539/SH(NA)3539.pdf | 2026-10-21 |
+| S11 | 三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の分類「サーマルリレー」の表（2026-12-17 追記） | https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=サーマルリレー （`bunrui1` は URL エンコードして渡す） | 2026-12-16・2026-12-17 |
 
 **取得方法**：web_fetch による PDF・ページのテキスト抽出。多くは要約で受け取った。表の組みが崩れて抽出されたものがあり、そのときは下に「表の配置から読んだ」と書いた。「」内は抽出テキストの引用。
 
@@ -82,6 +83,10 @@
 | TH-K20TAKP | TH-N20TAKP | S2 |
 
 - **KP（2E式）の代替形名は、S4・S5 に書かれていない。** S5 は「上記形名品を母体とした特殊仕様品(MSO-N35KP 等)についても対象となります」と書くだけ。TH-N20KP → TH-T25KP、TH-N60KP → TH-T65KP のような KP どうしの対応は、**メーカー資料では確かめていない**。
+  - **（2026-12-17 追記）** S11 の表に KP の行が1件ずつある。表の見出しは「形名｜受注終了日｜生産終了日｜代替品｜関連資料」。
+    「TH-N20KP｜2017/01/31｜2017/02/28｜TH-T25KP」「TH-N20TAKP｜2017/01/31｜2017/02/28｜TH-T50KP」「TH-N60KP｜2017/01/31｜2017/02/28｜TH-T65KP」。
+    TH-N20KP・TH-N20TAKP の代替品の欄には「補足内容 TH-T形とS-N形を組合せて電磁開閉器とすることはできません」がある。TH-N60KP の行には補足が無い。関連資料の欄は3行とも空。
+    後継の付け方は `docs/design-mitsubishi-legacy-magnets.md` 18章（D121）。
 - **TH-N12 の代替形名は、S4・S5 で確かめていない**（S4 のサーマルの行は TH-N18 → TH-T18 だけ）。S6 には TH-N12 の整定範囲の変更「0.12～11A ⇒ 0.12～15A」があるが、新しい形名との対応は抽出テキストで読み取れない。
 - S6 の整定範囲の変更（どの形名の組かは読み取れない）：「0.12～11A ⇒ 0.12～15A」「1.3～15A ⇒ 0.12～15A」「0.24～15A ⇒ 0.24～22A」。
 
