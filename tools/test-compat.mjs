@@ -590,6 +590,53 @@ const mrjBad = mrjAll.flatMap(([m, d]) => {
 check(`三菱 MR-J3-□A・MR-J4-□A の ${mrjAll.length} 件は電圧クラス 200・汎用インタフェースで、定格出力をキーごと持たない。MR-J4 側は生産終了の印・後継を持たず候補0件（D120 順番表4）`,
   mrjBad.length === 0, mrjBad.join(' / '));
 
+/* ---- 12. 三菱 MR-J3-□A4（400V 級）・-LR → MR-J4（D120 順番表4 の続き） ---- */
+
+/**
+ * 11 と同じ表の、400V 級（□A4）と -LR の行。11 と同じく表の行を書き写し、電圧クラスも
+ * 仕様の表の値を書き写す（data から作ると、voltClass を取り違えても自分自身と一致して PASS する）。
+ * 11 の検査は電圧クラス 200 を前提にしているので、400V 級を混ぜずにここで別に見る。
+ *
+ * -LR の代替は、表で -LR の無い標準形名（MR-J3-11KA-LR → MR-J4-11KA）。代替の MR-J4 が
+ * 旧形2件（□A と □A-LR）の後継を兼ねるので、どちらの旧形からも候補が後継ちょうど1件になることを見る。
+ */
+const MRJ3_REST_TO_MRJ4 = [
+  ['MR-J3-60A4', 'MR-J4-60A4', 400], ['MR-J3-100A4', 'MR-J4-100A4', 400], ['MR-J3-200A4', 'MR-J4-200A4', 400],
+  ['MR-J3-350A4', 'MR-J4-350A4', 400], ['MR-J3-500A4', 'MR-J4-500A4', 400], ['MR-J3-700A4', 'MR-J4-700A4', 400],
+  ['MR-J3-11KA4', 'MR-J4-11KA4', 400], ['MR-J3-15KA4', 'MR-J4-15KA4', 400], ['MR-J3-22KA4', 'MR-J4-22KA4', 400],
+  ['MR-J3-11KA-LR', 'MR-J4-11KA', 200], ['MR-J3-15KA-LR', 'MR-J4-15KA', 200],
+  ['MR-J3-11KA4-LR', 'MR-J4-11KA4', 400], ['MR-J3-15KA4-LR', 'MR-J4-15KA4', 400],
+];
+
+const mrj3RestBad = MRJ3_REST_TO_MRJ4.flatMap(([from, to]) => {
+  const d = sByModel.get(from);
+  if (!d) return [`${from} が登録されていない`];
+  const cands = computeCompatibles(d, scat);
+  const ok = d.discontinued === true && store.byId.get(d.successorId)?.model === to
+    && cands.length === 1 && cands[0].model === to && cands[0].isSuccessor === true;
+  return ok ? [] : [`${from}: discontinued=${d.discontinued} 後継=${store.byId.get(d.successorId)?.model} 候補=${cands.map((c) => c.model).join(' ') || '(0件)'}`];
+});
+check(`三菱 MR-J3-□A4・-LR ${MRJ3_REST_TO_MRJ4.length} 件は生産終了で、後継は生産終了品（代替機種）の表の MR-J4。候補は後継ちょうど1件（D120 順番表4）`,
+  mrj3RestBad.length === 0, mrj3RestBad.join(' / '));
+
+/**
+ * 11 と同じく、定格出力を持たせない状態を固定する（理由は 11 の JSDoc）。旧形と代替で
+ * 電圧クラスが同じであることも見る（400V 級の旧形の代替が 200V 級に化けていないこと）。
+ * 代替の MR-J4 は重複を除いて数える（MR-J4-11KA・-15KA は 11 の対象とも重なる）。
+ */
+const mrjRest = [...new Map(MRJ3_REST_TO_MRJ4.flatMap(([from, to, vc]) => [[from, vc], [to, vc]])).entries()];
+const mrjRestBad = mrjRest.flatMap(([m, vc]) => {
+  const d = sByModel.get(m);
+  if (!d) return [`${m} が登録されていない`];
+  const isJ4 = m.startsWith('MR-J4-');
+  const ok = d.maker === '三菱電機' && !('ratedPowerW' in (d.specs ?? {})) && d.specs?.voltClass === vc
+    && d.specs?.iface === '汎用インタフェース' && !('modelScope' in d)
+    && (!isJ4 || (!('discontinued' in d) && !('successorId' in d) && computeCompatibles(d, scat).length === 0));
+  return ok ? [] : [`${m}: 期待 voltClass=${vc} / ${JSON.stringify(d.specs)} discontinued=${d.discontinued}`];
+});
+check(`三菱 MR-J3-□A4・-LR と代替の MR-J4 の ${mrjRest.length} 件は表どおりの電圧クラス（400 / -LR の 200V 級は 200）・汎用インタフェースで、定格出力をキーごと持たない。MR-J4 側は生産終了の印・後継を持たず候補0件（D120 順番表4）`,
+  mrjRestBad.length === 0, mrjRestBad.join(' / '));
+
 console.log('');
 if (failures.length) {
   console.error(`互換判定テスト失敗: ${failures.length} / ${n} 項目が NG`);
