@@ -1535,7 +1535,7 @@
     "model": "MR-J4-11KA",
     "series": "MELSERVO-J4シリーズ",
     "modelStatus": "catalog-confirmed",
-    "note": "MR-J3-11KA の代替機種として登録した（三菱電機「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」）。仕様ページの発売状況は「発売中」（2026-12-16 時点）。容量は仕様の表で 11kW（概要「サーボアンプ 汎用インタフェース 11 kW用 三相AC200 V～240 V」）。定格出力（ratedPowerW）は持たせていない：持たせると、サーボの比べ方（電圧クラスが同じ・定格出力の窓）で、メーカー指定の代替以外の容量・他社の型式も候補に出る。その扱いは設計で決まっていないので、容量は note にだけ書いた（D120 順番表4）。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "note": "MR-J3-11KA・MR-J3-11KA-LR の代替機種として登録した（三菱電機「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」）。仕様ページの発売状況は「発売中」（2026-12-16 時点）。容量は仕様の表で 11kW（概要「サーボアンプ 汎用インタフェース 11 kW用 三相AC200 V～240 V」）。定格出力（ratedPowerW）は持たせていない：持たせると、サーボの比べ方（電圧クラスが同じ・定格出力の窓）で、メーカー指定の代替以外の容量・他社の型式も候補に出る。その扱いは設計で決まっていないので、容量は note にだけ書いた（D120 順番表4）。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
     "specs": {
       "voltage": "3相200〜240V",
       "voltClass": 200,
@@ -1601,7 +1601,7 @@
     "model": "MR-J4-15KA",
     "series": "MELSERVO-J4シリーズ",
     "modelStatus": "catalog-confirmed",
-    "note": "MR-J3-15KA の代替機種として登録した（三菱電機「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」）。仕様ページの発売状況は「発売中」（2026-12-16 時点）。容量は仕様の表で 15kW（概要「サーボアンプ 汎用インタフェース 15 kW用 三相AC200 V～240 V」）。定格出力（ratedPowerW）は持たせていない：持たせると、サーボの比べ方（電圧クラスが同じ・定格出力の窓）で、メーカー指定の代替以外の容量・他社の型式も候補に出る。その扱いは設計で決まっていないので、容量は note にだけ書いた（D120 順番表4）。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "note": "MR-J3-15KA・MR-J3-15KA-LR の代替機種として登録した（三菱電機「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」）。仕様ページの発売状況は「発売中」（2026-12-16 時点）。容量は仕様の表で 15kW（概要「サーボアンプ 汎用インタフェース 15 kW用 三相AC200 V～240 V」）。定格出力（ratedPowerW）は持たせていない：持たせると、サーボの比べ方（電圧クラスが同じ・定格出力の窓）で、メーカー指定の代替以外の容量・他社の型式も候補に出る。その扱いは設計で決まっていないので、容量は note にだけ書いた（D120 順番表4）。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
     "specs": {
       "voltage": "3相200〜240V",
       "voltClass": 200,
@@ -1689,6 +1689,736 @@
         "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/servo&formNm=J4A_MR-J4-22KA_5394&category=ex&id=spec",
         "srcNote": "三菱電機 FA サイト 仕様から探す「MR-J4-22KA 仕様」の表の 電圧クラス「AC200 V」・容量 [kW]「22」・指令インタフェース「汎用インタフェース」・主回路電源入力 電圧・周波数「三相AC200 V～240 V, 50 Hz/60 Hz」。電源電圧は周波数を除いて書いた。",
         "checkedAt": "2026-12-16"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J3_11KA_LR",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J3-11KA-LR",
+    "series": "MELSERVO-J3シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_11KA",
+    "note": "三菱電機の「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」のサーボアンプの表で、MR-J3-11KA-LR の代替機種は MR-J4-11KA。生産終了時期 2019年5月、修理・部品供給時期 2026年5月、備考「修理、部品供給すべてのサービスを終了しました。」。同じ型式の仕様ページ（特長）でも、受注終了日 2019年05月・生産終了日 2019年05月・修理対応期限 2026年05月・代替品 MR-J4-11KA。容量は仕様の表で 11kW（ページの概要の表記は「サーボアンプ 汎用インタフェース 11kW用 三相AC200～230V HF-JP11K1M専用」）。概要の表記のとおり HF-JP11K1M 専用のアンプ。代替機種 MR-J4-11KA の仕様ページの概要（「サーボアンプ 汎用インタフェース 11 kW用 三相AC200 V～240 V」）には専用の表記は無い。MR-J4-11KA と HF-JP11K1M の組み合わせは、このアプリでは確かめていない。定格出力（ratedPowerW）は持たせていない：持たせると、サーボの比べ方（電圧クラスが同じ・定格出力の窓）で、メーカー指定の代替以外の容量・他社の型式も候補に出る。その扱いは設計で決まっていないので、容量は note にだけ書いた（D120 順番表4）。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "voltage": "3相200〜230V",
+      "voltClass": 200,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_mrj3.html",
+        "srcNote": "三菱電機 FA サイト「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」（https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_mrj3.html）の「サーボアンプ」の表（見出し「品名・生産終了機種・生産終了時期・代替機種・修理・部品供給時期・備考」、品名 MR-J3シリーズ）の行「MR-J3-11KA-LR｜2019年5月｜MR-J4-11KA｜2026年5月」。同じ型式の仕様ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/servo&formNm=MR-J3-11KA-LR）の基本情報の「発売状況 生産終了｜受注終了日 2019年05月｜生産終了日 2019年05月｜修理対応期限 2026年05月｜代替品 MR-J4-11KA」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/servo&formNm=J3A-LR_MR-J3-11KA-LR_1&category=ex&id=spec",
+        "srcNote": "三菱電機 FA サイト 仕様から探す「MR-J3-11KA-LR 仕様」の表の 電圧クラス「200V」・容量 [kW]「11」・指令インタフェース「汎用インタフェース」・主回路電源入力 電圧・周波数「三相AC200～230V／50, 60Hz」。電源電圧は周波数を除いて書いた。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J3_15KA_LR",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J3-15KA-LR",
+    "series": "MELSERVO-J3シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_15KA",
+    "note": "三菱電機の「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」のサーボアンプの表で、MR-J3-15KA-LR の代替機種は MR-J4-15KA。生産終了時期 2019年5月、修理・部品供給時期 2026年5月、備考「修理、部品供給すべてのサービスを終了しました。」。同じ型式の仕様ページ（特長）でも、受注終了日 2019年05月・生産終了日 2019年05月・修理対応期限 2026年05月・代替品 MR-J4-15KA。容量は仕様の表で 15kW（ページの概要の表記は「サーボアンプ 汎用インタフェース 15kW用 三相AC200～230V HF-JP15K1M専用」）。概要の表記のとおり HF-JP15K1M 専用のアンプ。代替機種 MR-J4-15KA の仕様ページの概要（「サーボアンプ 汎用インタフェース 15 kW用 三相AC200 V～240 V」）には専用の表記は無い。MR-J4-15KA と HF-JP15K1M の組み合わせは、このアプリでは確かめていない。定格出力（ratedPowerW）は持たせていない：持たせると、サーボの比べ方（電圧クラスが同じ・定格出力の窓）で、メーカー指定の代替以外の容量・他社の型式も候補に出る。その扱いは設計で決まっていないので、容量は note にだけ書いた（D120 順番表4）。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "voltage": "3相200〜230V",
+      "voltClass": 200,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_mrj3.html",
+        "srcNote": "三菱電機 FA サイト「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」（https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_mrj3.html）の「サーボアンプ」の表（見出し「品名・生産終了機種・生産終了時期・代替機種・修理・部品供給時期・備考」、品名 MR-J3シリーズ）の行「MR-J3-15KA-LR｜2019年5月｜MR-J4-15KA｜2026年5月」。同じ型式の仕様ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/servo&formNm=MR-J3-15KA-LR）の基本情報の「発売状況 生産終了｜受注終了日 2019年05月｜生産終了日 2019年05月｜修理対応期限 2026年05月｜代替品 MR-J4-15KA」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/servo&formNm=J3A-LR_MR-J3-15KA-LR_4458&category=ex&id=spec",
+        "srcNote": "三菱電機 FA サイト 仕様から探す「MR-J3-15KA-LR 仕様」の表の 電圧クラス「200V」・容量 [kW]「15」・指令インタフェース「汎用インタフェース」・主回路電源入力 電圧・周波数「三相AC200～230V／50, 60Hz」。電源電圧は周波数を除いて書いた。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J3_60A4",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J3-60A4",
+    "series": "MELSERVO-J3シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_60A4",
+    "note": "三菱電機の「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」のサーボアンプの表で、MR-J3-60A4 の代替機種は MR-J4-60A4。生産終了時期 2019年5月、修理・部品供給時期 2026年5月、備考「修理、部品供給すべてのサービスを終了しました。」。同じ型式の仕様ページ（特長）でも、受注終了日 2019年05月・生産終了日 2019年05月・修理対応期限 2026年05月・代替品 MR-J4-60A4。容量は仕様の表で 0.6kW（ページの概要の表記は「サーボアンプ 汎用インタフェース 0.5kW用 三相AC380～480V」）。定格出力（ratedPowerW）は持たせていない：持たせると、サーボの比べ方（電圧クラスが同じ・定格出力の窓）で、メーカー指定の代替以外の容量・他社の型式も候補に出る。その扱いは設計で決まっていないので、容量は note にだけ書いた（D120 順番表4）。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "voltage": "3相380〜480V",
+      "voltClass": 400,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_mrj3.html",
+        "srcNote": "三菱電機 FA サイト「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」（https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_mrj3.html）の「サーボアンプ」の表（見出し「品名・生産終了機種・生産終了時期・代替機種・修理・部品供給時期・備考」、品名 MR-J3シリーズ）の行「MR-J3-60A4｜2019年5月｜MR-J4-60A4｜2026年5月」。同じ型式の仕様ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/servo&formNm=MR-J3-60A4）の基本情報の「発売状況 生産終了｜受注終了日 2019年05月｜生産終了日 2019年05月｜修理対応期限 2026年05月｜代替品 MR-J4-60A4」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/servo&formNm=J3A4_MR-J3-60A4_1&category=ex&id=spec",
+        "srcNote": "三菱電機 FA サイト 仕様から探す「MR-J3-60A4 仕様」の表の 電圧クラス「400V」・容量 [kW]「0.6」・指令インタフェース「汎用インタフェース」・主回路電源入力 電圧・周波数「三相AC380～480V／50, 60Hz」。電源電圧は周波数を除いて書いた。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J4_60A4",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J4-60A4",
+    "series": "MELSERVO-J4シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "note": "MR-J3-60A4 の代替機種として登録した（三菱電機「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」）。仕様ページの発売状況は「発売中」（2026-12-17 時点）。容量は仕様の表で 0.6kW（概要「サーボアンプ 汎用インタフェース 0.6 kW用 三相AC380 V～480 V」）。定格出力（ratedPowerW）は持たせていない：持たせると、サーボの比べ方（電圧クラスが同じ・定格出力の窓）で、メーカー指定の代替以外の容量・他社の型式も候補に出る。その扱いは設計で決まっていないので、容量は note にだけ書いた（D120 順番表4）。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "voltage": "3相380〜480V",
+      "voltClass": 400,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/servo&formNm=MR-J4-60A4",
+        "srcNote": "三菱電機 FA サイト 仕様から探す「MR-J4-60A4 特長」の基本情報（形名 MR-J4-60A4、発売状況「発売中」）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/servo&formNm=J4A4_MR-J4-60A4_1&category=ex&id=spec",
+        "srcNote": "三菱電機 FA サイト 仕様から探す「MR-J4-60A4 仕様」の表の 電圧クラス「AC400 V」・容量 [kW]「0.6」・指令インタフェース「汎用インタフェース」・主回路電源入力 電圧・周波数「三相AC380 V～480 V, 50 Hz/60 Hz」。電源電圧は周波数を除いて書いた。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J3_100A4",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J3-100A4",
+    "series": "MELSERVO-J3シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_100A4",
+    "note": "三菱電機の「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」のサーボアンプの表で、MR-J3-100A4 の代替機種は MR-J4-100A4。生産終了時期 2019年5月、修理・部品供給時期 2026年5月、備考「修理、部品供給すべてのサービスを終了しました。」。同じ型式の仕様ページ（特長）でも、受注終了日 2019年05月・生産終了日 2019年05月・修理対応期限 2026年05月・代替品 MR-J4-100A4。容量は仕様の表で 1kW（ページの概要の表記は「サーボアンプ 汎用インタフェース 1kW用 三相AC380～480V」）。定格出力（ratedPowerW）は持たせていない：持たせると、サーボの比べ方（電圧クラスが同じ・定格出力の窓）で、メーカー指定の代替以外の容量・他社の型式も候補に出る。その扱いは設計で決まっていないので、容量は note にだけ書いた（D120 順番表4）。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "voltage": "3相380〜480V",
+      "voltClass": 400,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_mrj3.html",
+        "srcNote": "三菱電機 FA サイト「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」（https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_mrj3.html）の「サーボアンプ」の表（見出し「品名・生産終了機種・生産終了時期・代替機種・修理・部品供給時期・備考」、品名 MR-J3シリーズ）の行「MR-J3-100A4｜2019年5月｜MR-J4-100A4｜2026年5月」。同じ型式の仕様ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/servo&formNm=MR-J3-100A4）の基本情報の「発売状況 生産終了｜受注終了日 2019年05月｜生産終了日 2019年05月｜修理対応期限 2026年05月｜代替品 MR-J4-100A4」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/servo&formNm=J3A4_MR-J3-100A4_4460&category=ex&id=spec",
+        "srcNote": "三菱電機 FA サイト 仕様から探す「MR-J3-100A4 仕様」の表の 電圧クラス「400V」・容量 [kW]「1」・指令インタフェース「汎用インタフェース」・主回路電源入力 電圧・周波数「三相AC380～480V／50, 60Hz」。電源電圧は周波数を除いて書いた。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J4_100A4",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J4-100A4",
+    "series": "MELSERVO-J4シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "note": "MR-J3-100A4 の代替機種として登録した（三菱電機「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」）。仕様ページの発売状況は「発売中」（2026-12-17 時点）。容量は仕様の表で 1kW（概要「サーボアンプ 汎用インタフェース 1 kW用 三相AC380 V～480 V」）。定格出力（ratedPowerW）は持たせていない：持たせると、サーボの比べ方（電圧クラスが同じ・定格出力の窓）で、メーカー指定の代替以外の容量・他社の型式も候補に出る。その扱いは設計で決まっていないので、容量は note にだけ書いた（D120 順番表4）。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "voltage": "3相380〜480V",
+      "voltClass": 400,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/servo&formNm=MR-J4-100A4",
+        "srcNote": "三菱電機 FA サイト 仕様から探す「MR-J4-100A4 特長」の基本情報（形名 MR-J4-100A4、発売状況「発売中」）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/servo&formNm=J4A4_MR-J4-100A4_5377&category=ex&id=spec",
+        "srcNote": "三菱電機 FA サイト 仕様から探す「MR-J4-100A4 仕様」の表の 電圧クラス「AC400 V」・容量 [kW]「1」・指令インタフェース「汎用インタフェース」・主回路電源入力 電圧・周波数「三相AC380 V～480 V, 50 Hz/60 Hz」。電源電圧は周波数を除いて書いた。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J3_200A4",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J3-200A4",
+    "series": "MELSERVO-J3シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_200A4",
+    "note": "三菱電機の「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」のサーボアンプの表で、MR-J3-200A4 の代替機種は MR-J4-200A4。生産終了時期 2019年5月、修理・部品供給時期 2026年5月、備考「修理、部品供給すべてのサービスを終了しました。」。同じ型式の仕様ページ（特長）でも、受注終了日 2019年05月・生産終了日 2019年05月・修理対応期限 2026年05月・代替品 MR-J4-200A4。容量は仕様の表で 2kW（ページの概要の表記は「サーボアンプ 汎用インタフェース 2kW用 三相AC380～480V」）。定格出力（ratedPowerW）は持たせていない：持たせると、サーボの比べ方（電圧クラスが同じ・定格出力の窓）で、メーカー指定の代替以外の容量・他社の型式も候補に出る。その扱いは設計で決まっていないので、容量は note にだけ書いた（D120 順番表4）。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "voltage": "3相380〜480V",
+      "voltClass": 400,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_mrj3.html",
+        "srcNote": "三菱電機 FA サイト「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」（https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_mrj3.html）の「サーボアンプ」の表（見出し「品名・生産終了機種・生産終了時期・代替機種・修理・部品供給時期・備考」、品名 MR-J3シリーズ）の行「MR-J3-200A4｜2019年5月｜MR-J4-200A4｜2026年5月」。同じ型式の仕様ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/servo&formNm=MR-J3-200A4）の基本情報の「発売状況 生産終了｜受注終了日 2019年05月｜生産終了日 2019年05月｜修理対応期限 2026年05月｜代替品 MR-J4-200A4」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/servo&formNm=J3A4_MR-J3-200A4_4461&category=ex&id=spec",
+        "srcNote": "三菱電機 FA サイト 仕様から探す「MR-J3-200A4 仕様」の表の 電圧クラス「400V」・容量 [kW]「2」・指令インタフェース「汎用インタフェース」・主回路電源入力 電圧・周波数「三相AC380～480V／50, 60Hz」。電源電圧は周波数を除いて書いた。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J4_200A4",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J4-200A4",
+    "series": "MELSERVO-J4シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "note": "MR-J3-200A4 の代替機種として登録した（三菱電機「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」）。仕様ページの発売状況は「発売中」（2026-12-17 時点）。容量は仕様の表で 2kW（概要「サーボアンプ 汎用インタフェース 2 kW用 三相AC380 V～480 V」）。定格出力（ratedPowerW）は持たせていない：持たせると、サーボの比べ方（電圧クラスが同じ・定格出力の窓）で、メーカー指定の代替以外の容量・他社の型式も候補に出る。その扱いは設計で決まっていないので、容量は note にだけ書いた（D120 順番表4）。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "voltage": "3相380〜480V",
+      "voltClass": 400,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/servo&formNm=MR-J4-200A4",
+        "srcNote": "三菱電機 FA サイト 仕様から探す「MR-J4-200A4 特長」の基本情報（形名 MR-J4-200A4、発売状況「発売中」）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/servo&formNm=J4A4_MR-J4-200A4_5378&category=ex&id=spec",
+        "srcNote": "三菱電機 FA サイト 仕様から探す「MR-J4-200A4 仕様」の表の 電圧クラス「AC400 V」・容量 [kW]「2」・指令インタフェース「汎用インタフェース」・主回路電源入力 電圧・周波数「三相AC380 V～480 V, 50 Hz/60 Hz」。電源電圧は周波数を除いて書いた。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J3_350A4",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J3-350A4",
+    "series": "MELSERVO-J3シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_350A4",
+    "note": "三菱電機の「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」のサーボアンプの表で、MR-J3-350A4 の代替機種は MR-J4-350A4。生産終了時期 2019年5月、修理・部品供給時期 2026年5月、備考「修理、部品供給すべてのサービスを終了しました。」。同じ型式の仕様ページ（特長）でも、受注終了日 2019年05月・生産終了日 2019年05月・修理対応期限 2026年05月・代替品 MR-J4-350A4。容量は仕様の表で 3.5kW（ページの概要の表記は「サーボアンプ 汎用インタフェース 3.5kW用 三相AC380～480V」）。定格出力（ratedPowerW）は持たせていない：持たせると、サーボの比べ方（電圧クラスが同じ・定格出力の窓）で、メーカー指定の代替以外の容量・他社の型式も候補に出る。その扱いは設計で決まっていないので、容量は note にだけ書いた（D120 順番表4）。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "voltage": "3相380〜480V",
+      "voltClass": 400,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_mrj3.html",
+        "srcNote": "三菱電機 FA サイト「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」（https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_mrj3.html）の「サーボアンプ」の表（見出し「品名・生産終了機種・生産終了時期・代替機種・修理・部品供給時期・備考」、品名 MR-J3シリーズ）の行「MR-J3-350A4｜2019年5月｜MR-J4-350A4｜2026年5月」。同じ型式の仕様ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/servo&formNm=MR-J3-350A4）の基本情報の「発売状況 生産終了｜受注終了日 2019年05月｜生産終了日 2019年05月｜修理対応期限 2026年05月｜代替品 MR-J4-350A4」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/servo&formNm=J3A4_MR-J3-350A4_4462&category=ex&id=spec",
+        "srcNote": "三菱電機 FA サイト 仕様から探す「MR-J3-350A4 仕様」の表の 電圧クラス「400V」・容量 [kW]「3.5」・指令インタフェース「汎用インタフェース」・主回路電源入力 電圧・周波数「三相AC380～480V／50, 60Hz」。電源電圧は周波数を除いて書いた。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J4_350A4",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J4-350A4",
+    "series": "MELSERVO-J4シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "note": "MR-J3-350A4 の代替機種として登録した（三菱電機「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」）。仕様ページの発売状況は「発売中」（2026-12-17 時点）。容量は仕様の表で 3.5kW（概要「サーボアンプ 汎用インタフェース 3.5 kW用 三相AC380 V～480 V」）。定格出力（ratedPowerW）は持たせていない：持たせると、サーボの比べ方（電圧クラスが同じ・定格出力の窓）で、メーカー指定の代替以外の容量・他社の型式も候補に出る。その扱いは設計で決まっていないので、容量は note にだけ書いた（D120 順番表4）。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "voltage": "3相380〜480V",
+      "voltClass": 400,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/servo&formNm=MR-J4-350A4",
+        "srcNote": "三菱電機 FA サイト 仕様から探す「MR-J4-350A4 特長」の基本情報（形名 MR-J4-350A4、発売状況「発売中」）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/servo&formNm=J4A4_MR-J4-350A4_5379&category=ex&id=spec",
+        "srcNote": "三菱電機 FA サイト 仕様から探す「MR-J4-350A4 仕様」の表の 電圧クラス「AC400 V」・容量 [kW]「3.5」・指令インタフェース「汎用インタフェース」・主回路電源入力 電圧・周波数「三相AC380 V～480 V, 50 Hz/60 Hz」。電源電圧は周波数を除いて書いた。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J3_500A4",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J3-500A4",
+    "series": "MELSERVO-J3シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_500A4",
+    "note": "三菱電機の「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」のサーボアンプの表で、MR-J3-500A4 の代替機種は MR-J4-500A4。生産終了時期 2019年5月、修理・部品供給時期 2026年5月、備考「修理、部品供給すべてのサービスを終了しました。」。同じ型式の仕様ページ（特長）でも、受注終了日 2019年05月・生産終了日 2019年05月・修理対応期限 2026年05月・代替品 MR-J4-500A4。容量は仕様の表で 5kW（ページの概要の表記は「サーボアンプ 汎用インタフェース 5kW用 三相AC380～480V」）。定格出力（ratedPowerW）は持たせていない：持たせると、サーボの比べ方（電圧クラスが同じ・定格出力の窓）で、メーカー指定の代替以外の容量・他社の型式も候補に出る。その扱いは設計で決まっていないので、容量は note にだけ書いた（D120 順番表4）。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "voltage": "3相380〜480V",
+      "voltClass": 400,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_mrj3.html",
+        "srcNote": "三菱電機 FA サイト「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」（https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_mrj3.html）の「サーボアンプ」の表（見出し「品名・生産終了機種・生産終了時期・代替機種・修理・部品供給時期・備考」、品名 MR-J3シリーズ）の行「MR-J3-500A4｜2019年5月｜MR-J4-500A4｜2026年5月」。同じ型式の仕様ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/servo&formNm=MR-J3-500A4）の基本情報の「発売状況 生産終了｜受注終了日 2019年05月｜生産終了日 2019年05月｜修理対応期限 2026年05月｜代替品 MR-J4-500A4」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/servo&formNm=J3A4_MR-J3-500A4_4463&category=ex&id=spec",
+        "srcNote": "三菱電機 FA サイト 仕様から探す「MR-J3-500A4 仕様」の表の 電圧クラス「400V」・容量 [kW]「5」・指令インタフェース「汎用インタフェース」・主回路電源入力 電圧・周波数「三相AC380～480V／50, 60Hz」。電源電圧は周波数を除いて書いた。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J4_500A4",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J4-500A4",
+    "series": "MELSERVO-J4シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "note": "MR-J3-500A4 の代替機種として登録した（三菱電機「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」）。仕様ページの発売状況は「発売中」（2026-12-17 時点）。容量は仕様の表で 5kW（概要「サーボアンプ 汎用インタフェース 5 kW用 三相AC380 V～480 V」）。定格出力（ratedPowerW）は持たせていない：持たせると、サーボの比べ方（電圧クラスが同じ・定格出力の窓）で、メーカー指定の代替以外の容量・他社の型式も候補に出る。その扱いは設計で決まっていないので、容量は note にだけ書いた（D120 順番表4）。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "voltage": "3相380〜480V",
+      "voltClass": 400,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/servo&formNm=MR-J4-500A4",
+        "srcNote": "三菱電機 FA サイト 仕様から探す「MR-J4-500A4 特長」の基本情報（形名 MR-J4-500A4、発売状況「発売中」）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/servo&formNm=J4A4_MR-J4-500A4_5380&category=ex&id=spec",
+        "srcNote": "三菱電機 FA サイト 仕様から探す「MR-J4-500A4 仕様」の表の 電圧クラス「AC400 V」・容量 [kW]「5」・指令インタフェース「汎用インタフェース」・主回路電源入力 電圧・周波数「三相AC380 V～480 V, 50 Hz/60 Hz」。電源電圧は周波数を除いて書いた。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J3_700A4",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J3-700A4",
+    "series": "MELSERVO-J3シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_700A4",
+    "note": "三菱電機の「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」のサーボアンプの表で、MR-J3-700A4 の代替機種は MR-J4-700A4。生産終了時期 2019年5月、修理・部品供給時期 2026年5月、備考「修理、部品供給すべてのサービスを終了しました。」。同じ型式の仕様ページ（特長）でも、受注終了日 2019年05月・生産終了日 2019年05月・修理対応期限 2026年05月・代替品 MR-J4-700A4。容量は仕様の表で 7kW（ページの概要の表記は「サーボアンプ 汎用インタフェース 7kW用 三相AC380～480V」）。定格出力（ratedPowerW）は持たせていない：持たせると、サーボの比べ方（電圧クラスが同じ・定格出力の窓）で、メーカー指定の代替以外の容量・他社の型式も候補に出る。その扱いは設計で決まっていないので、容量は note にだけ書いた（D120 順番表4）。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "voltage": "3相380〜480V",
+      "voltClass": 400,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_mrj3.html",
+        "srcNote": "三菱電機 FA サイト「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」（https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_mrj3.html）の「サーボアンプ」の表（見出し「品名・生産終了機種・生産終了時期・代替機種・修理・部品供給時期・備考」、品名 MR-J3シリーズ）の行「MR-J3-700A4｜2019年5月｜MR-J4-700A4｜2026年5月」。同じ型式の仕様ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/servo&formNm=MR-J3-700A4）の基本情報の「発売状況 生産終了｜受注終了日 2019年05月｜生産終了日 2019年05月｜修理対応期限 2026年05月｜代替品 MR-J4-700A4」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/servo&formNm=J3A4_MR-J3-700A4_4464&category=ex&id=spec",
+        "srcNote": "三菱電機 FA サイト 仕様から探す「MR-J3-700A4 仕様」の表の 電圧クラス「400V」・容量 [kW]「7」・指令インタフェース「汎用インタフェース」・主回路電源入力 電圧・周波数「三相AC380～480V／50, 60Hz」。電源電圧は周波数を除いて書いた。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J4_700A4",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J4-700A4",
+    "series": "MELSERVO-J4シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "note": "MR-J3-700A4 の代替機種として登録した（三菱電機「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」）。仕様ページの発売状況は「発売中」（2026-12-17 時点）。容量は仕様の表で 7kW（概要「サーボアンプ 汎用インタフェース 7 kW用 三相AC380 V～480 V」）。定格出力（ratedPowerW）は持たせていない：持たせると、サーボの比べ方（電圧クラスが同じ・定格出力の窓）で、メーカー指定の代替以外の容量・他社の型式も候補に出る。その扱いは設計で決まっていないので、容量は note にだけ書いた（D120 順番表4）。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "voltage": "3相380〜480V",
+      "voltClass": 400,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/servo&formNm=MR-J4-700A4",
+        "srcNote": "三菱電機 FA サイト 仕様から探す「MR-J4-700A4 特長」の基本情報（形名 MR-J4-700A4、発売状況「発売中」）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/servo&formNm=J4A4_MR-J4-700A4_5381&category=ex&id=spec",
+        "srcNote": "三菱電機 FA サイト 仕様から探す「MR-J4-700A4 仕様」の表の 電圧クラス「AC400 V」・容量 [kW]「7」・指令インタフェース「汎用インタフェース」・主回路電源入力 電圧・周波数「三相AC380 V～480 V, 50 Hz/60 Hz」。電源電圧は周波数を除いて書いた。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J3_11KA4",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J3-11KA4",
+    "series": "MELSERVO-J3シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_11KA4",
+    "note": "三菱電機の「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」のサーボアンプの表で、MR-J3-11KA4 の代替機種は MR-J4-11KA4。生産終了時期 2019年5月、修理・部品供給時期 2026年5月、備考「修理、部品供給すべてのサービスを終了しました。」。同じ型式の仕様ページ（特長）でも、受注終了日 2019年05月・生産終了日 2019年05月・修理対応期限 2026年05月・代替品 MR-J4-11KA4。容量は仕様の表で 11kW（ページの概要の表記は「サーボアンプ 汎用インタフェース 11kW用 三相AC380～480V」）。定格出力（ratedPowerW）は持たせていない：持たせると、サーボの比べ方（電圧クラスが同じ・定格出力の窓）で、メーカー指定の代替以外の容量・他社の型式も候補に出る。その扱いは設計で決まっていないので、容量は note にだけ書いた（D120 順番表4）。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "voltage": "3相380〜480V",
+      "voltClass": 400,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_mrj3.html",
+        "srcNote": "三菱電機 FA サイト「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」（https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_mrj3.html）の「サーボアンプ」の表（見出し「品名・生産終了機種・生産終了時期・代替機種・修理・部品供給時期・備考」、品名 MR-J3シリーズ）の行「MR-J3-11KA4｜2019年5月｜MR-J4-11KA4｜2026年5月」。同じ型式の仕様ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/servo&formNm=MR-J3-11KA4）の基本情報の「発売状況 生産終了｜受注終了日 2019年05月｜生産終了日 2019年05月｜修理対応期限 2026年05月｜代替品 MR-J4-11KA4」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/servo&formNm=J3A4_MR-J3-11KA4_4465&category=ex&id=spec",
+        "srcNote": "三菱電機 FA サイト 仕様から探す「MR-J3-11KA4 仕様」の表の 電圧クラス「400V」・容量 [kW]「11」・指令インタフェース「汎用インタフェース」・主回路電源入力 電圧・周波数「三相AC380～480V／50, 60Hz」。電源電圧は周波数を除いて書いた。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J4_11KA4",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J4-11KA4",
+    "series": "MELSERVO-J4シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "note": "MR-J3-11KA4・MR-J3-11KA4-LR の代替機種として登録した（三菱電機「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」）。仕様ページの発売状況は「発売中」（2026-12-17 時点）。容量は仕様の表で 11kW（概要「サーボアンプ 汎用インタフェース 11 kW用 三相AC380 V～480 V」）。定格出力（ratedPowerW）は持たせていない：持たせると、サーボの比べ方（電圧クラスが同じ・定格出力の窓）で、メーカー指定の代替以外の容量・他社の型式も候補に出る。その扱いは設計で決まっていないので、容量は note にだけ書いた（D120 順番表4）。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "voltage": "3相380〜480V",
+      "voltClass": 400,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/servo&formNm=MR-J4-11KA4",
+        "srcNote": "三菱電機 FA サイト 仕様から探す「MR-J4-11KA4 特長」の基本情報（形名 MR-J4-11KA4、発売状況「発売中」）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/servo&formNm=J4A4_MR-J4-11KA4_5382&category=ex&id=spec",
+        "srcNote": "三菱電機 FA サイト 仕様から探す「MR-J4-11KA4 仕様」の表の 電圧クラス「AC400 V」・容量 [kW]「11」・指令インタフェース「汎用インタフェース」・主回路電源入力 電圧・周波数「三相AC380 V～480 V, 50 Hz/60 Hz」。電源電圧は周波数を除いて書いた。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J3_15KA4",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J3-15KA4",
+    "series": "MELSERVO-J3シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_15KA4",
+    "note": "三菱電機の「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」のサーボアンプの表で、MR-J3-15KA4 の代替機種は MR-J4-15KA4。生産終了時期 2019年5月、修理・部品供給時期 2026年5月、備考「修理、部品供給すべてのサービスを終了しました。」。同じ型式の仕様ページ（特長）でも、受注終了日 2019年05月・生産終了日 2019年05月・修理対応期限 2026年05月・代替品 MR-J4-15KA4。容量は仕様の表で 15kW（ページの概要の表記は「サーボアンプ 汎用インタフェース 15kW用 三相AC380～480V」）。定格出力（ratedPowerW）は持たせていない：持たせると、サーボの比べ方（電圧クラスが同じ・定格出力の窓）で、メーカー指定の代替以外の容量・他社の型式も候補に出る。その扱いは設計で決まっていないので、容量は note にだけ書いた（D120 順番表4）。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "voltage": "3相380〜480V",
+      "voltClass": 400,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_mrj3.html",
+        "srcNote": "三菱電機 FA サイト「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」（https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_mrj3.html）の「サーボアンプ」の表（見出し「品名・生産終了機種・生産終了時期・代替機種・修理・部品供給時期・備考」、品名 MR-J3シリーズ）の行「MR-J3-15KA4｜2019年5月｜MR-J4-15KA4｜2026年5月」。同じ型式の仕様ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/servo&formNm=MR-J3-15KA4）の基本情報の「発売状況 生産終了｜受注終了日 2019年05月｜生産終了日 2019年05月｜修理対応期限 2026年05月｜代替品 MR-J4-15KA4」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/servo&formNm=J3A4_MR-J3-15KA4_4466&category=ex&id=spec",
+        "srcNote": "三菱電機 FA サイト 仕様から探す「MR-J3-15KA4 仕様」の表の 電圧クラス「400V」・容量 [kW]「15」・指令インタフェース「汎用インタフェース」・主回路電源入力 電圧・周波数「三相AC380～480V／50, 60Hz」。電源電圧は周波数を除いて書いた。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J4_15KA4",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J4-15KA4",
+    "series": "MELSERVO-J4シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "note": "MR-J3-15KA4・MR-J3-15KA4-LR の代替機種として登録した（三菱電機「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」）。仕様ページの発売状況は「発売中」（2026-12-17 時点）。容量は仕様の表で 15kW（概要「サーボアンプ 汎用インタフェース 15 kW用 三相AC380 V～480 V」）。定格出力（ratedPowerW）は持たせていない：持たせると、サーボの比べ方（電圧クラスが同じ・定格出力の窓）で、メーカー指定の代替以外の容量・他社の型式も候補に出る。その扱いは設計で決まっていないので、容量は note にだけ書いた（D120 順番表4）。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "voltage": "3相380〜480V",
+      "voltClass": 400,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/servo&formNm=MR-J4-15KA4",
+        "srcNote": "三菱電機 FA サイト 仕様から探す「MR-J4-15KA4 特長」の基本情報（形名 MR-J4-15KA4、発売状況「発売中」）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/servo&formNm=J4A4_MR-J4-15KA4_5383&category=ex&id=spec",
+        "srcNote": "三菱電機 FA サイト 仕様から探す「MR-J4-15KA4 仕様」の表の 電圧クラス「AC400 V」・容量 [kW]「15」・指令インタフェース「汎用インタフェース」・主回路電源入力 電圧・周波数「三相AC380 V～480 V, 50 Hz/60 Hz」。電源電圧は周波数を除いて書いた。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J3_22KA4",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J3-22KA4",
+    "series": "MELSERVO-J3シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_22KA4",
+    "note": "三菱電機の「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」のサーボアンプの表で、MR-J3-22KA4 の代替機種は MR-J4-22KA4。生産終了時期 2019年5月、修理・部品供給時期 2026年5月、備考「修理、部品供給すべてのサービスを終了しました。」。同じ型式の仕様ページ（特長）でも、受注終了日 2019年05月・生産終了日 2019年05月・修理対応期限 2026年05月・代替品 MR-J4-22KA4。容量は仕様の表で 22kW（ページの概要の表記は「サーボアンプ 汎用インタフェース 22kW用 三相AC380～480V」）。定格出力（ratedPowerW）は持たせていない：持たせると、サーボの比べ方（電圧クラスが同じ・定格出力の窓）で、メーカー指定の代替以外の容量・他社の型式も候補に出る。その扱いは設計で決まっていないので、容量は note にだけ書いた（D120 順番表4）。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "voltage": "3相380〜480V",
+      "voltClass": 400,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_mrj3.html",
+        "srcNote": "三菱電機 FA サイト「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」（https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_mrj3.html）の「サーボアンプ」の表（見出し「品名・生産終了機種・生産終了時期・代替機種・修理・部品供給時期・備考」、品名 MR-J3シリーズ）の行「MR-J3-22KA4｜2019年5月｜MR-J4-22KA4｜2026年5月」。同じ型式の仕様ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/servo&formNm=MR-J3-22KA4）の基本情報の「発売状況 生産終了｜受注終了日 2019年05月｜生産終了日 2019年05月｜修理対応期限 2026年05月｜代替品 MR-J4-22KA4」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/servo&formNm=J3A4_MR-J3-22KA4_4467&category=ex&id=spec",
+        "srcNote": "三菱電機 FA サイト 仕様から探す「MR-J3-22KA4 仕様」の表の 電圧クラス「400V」・容量 [kW]「22」・指令インタフェース「汎用インタフェース」・主回路電源入力 電圧・周波数「三相AC380～480V／50, 60Hz」。電源電圧は周波数を除いて書いた。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J4_22KA4",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J4-22KA4",
+    "series": "MELSERVO-J4シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "note": "MR-J3-22KA4 の代替機種として登録した（三菱電機「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」）。仕様ページの発売状況は「発売中」（2026-12-17 時点）。容量は仕様の表で 22kW（概要「サーボアンプ 汎用インタフェース 22 kW用 三相AC380 V～480 V」）。定格出力（ratedPowerW）は持たせていない：持たせると、サーボの比べ方（電圧クラスが同じ・定格出力の窓）で、メーカー指定の代替以外の容量・他社の型式も候補に出る。その扱いは設計で決まっていないので、容量は note にだけ書いた（D120 順番表4）。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "voltage": "3相380〜480V",
+      "voltClass": 400,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/servo&formNm=MR-J4-22KA4",
+        "srcNote": "三菱電機 FA サイト 仕様から探す「MR-J4-22KA4 特長」の基本情報（形名 MR-J4-22KA4、発売状況「発売中」）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/servo&formNm=J4A4_MR-J4-22KA4_5384&category=ex&id=spec",
+        "srcNote": "三菱電機 FA サイト 仕様から探す「MR-J4-22KA4 仕様」の表の 電圧クラス「AC400 V」・容量 [kW]「22」・指令インタフェース「汎用インタフェース」・主回路電源入力 電圧・周波数「三相AC380 V～480 V, 50 Hz/60 Hz」。電源電圧は周波数を除いて書いた。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J3_11KA4_LR",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J3-11KA4-LR",
+    "series": "MELSERVO-J3シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_11KA4",
+    "note": "三菱電機の「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」のサーボアンプの表で、MR-J3-11KA4-LR の代替機種は MR-J4-11KA4。生産終了時期 2019年5月、修理・部品供給時期 2026年5月、備考「修理、部品供給すべてのサービスを終了しました。」。同じ型式の仕様ページ（特長）でも、受注終了日 2019年05月・生産終了日 2019年05月・修理対応期限 2026年05月・代替品 MR-J4-11KA4。容量は仕様の表で 11kW（ページの概要の表記は「サーボアンプ 汎用インタフェース 11kW用 三相AC380～480V HF-JP11K1M4専用」）。概要の表記のとおり HF-JP11K1M4 専用のアンプ。代替機種 MR-J4-11KA4 の仕様ページの概要（「サーボアンプ 汎用インタフェース 11 kW用 三相AC380 V～480 V」）には専用の表記は無い。MR-J4-11KA4 と HF-JP11K1M4 の組み合わせは、このアプリでは確かめていない。定格出力（ratedPowerW）は持たせていない：持たせると、サーボの比べ方（電圧クラスが同じ・定格出力の窓）で、メーカー指定の代替以外の容量・他社の型式も候補に出る。その扱いは設計で決まっていないので、容量は note にだけ書いた（D120 順番表4）。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "voltage": "3相380〜480V",
+      "voltClass": 400,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_mrj3.html",
+        "srcNote": "三菱電機 FA サイト「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」（https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_mrj3.html）の「サーボアンプ」の表（見出し「品名・生産終了機種・生産終了時期・代替機種・修理・部品供給時期・備考」、品名 MR-J3シリーズ）の行「MR-J3-11KA4-LR｜2019年5月｜MR-J4-11KA4｜2026年5月」。同じ型式の仕様ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/servo&formNm=MR-J3-11KA4-LR）の基本情報の「発売状況 生産終了｜受注終了日 2019年05月｜生産終了日 2019年05月｜修理対応期限 2026年05月｜代替品 MR-J4-11KA4」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/servo&formNm=J3A4-LR_MR-J3-11KA4-LR_1&category=ex&id=spec",
+        "srcNote": "三菱電機 FA サイト 仕様から探す「MR-J3-11KA4-LR 仕様」の表の 電圧クラス「400V」・容量 [kW]「11」・指令インタフェース「汎用インタフェース」・主回路電源入力 電圧・周波数「三相AC380～480V／50, 60Hz」。電源電圧は周波数を除いて書いた。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J3_15KA4_LR",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J3-15KA4-LR",
+    "series": "MELSERVO-J3シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_15KA4",
+    "note": "三菱電機の「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」のサーボアンプの表で、MR-J3-15KA4-LR の代替機種は MR-J4-15KA4。生産終了時期 2019年5月、修理・部品供給時期 2026年5月、備考「修理、部品供給すべてのサービスを終了しました。」。同じ型式の仕様ページ（特長）でも、受注終了日 2019年05月・生産終了日 2019年05月・修理対応期限 2026年05月・代替品 MR-J4-15KA4。容量は仕様の表で 15kW（ページの概要の表記は「サーボアンプ 汎用インタフェース 15kW用 三相AC380～480V HF-JP15K1M4専用」）。概要の表記のとおり HF-JP15K1M4 専用のアンプ。代替機種 MR-J4-15KA4 の仕様ページの概要（「サーボアンプ 汎用インタフェース 15 kW用 三相AC380 V～480 V」）には専用の表記は無い。MR-J4-15KA4 と HF-JP15K1M4 の組み合わせは、このアプリでは確かめていない。定格出力（ratedPowerW）は持たせていない：持たせると、サーボの比べ方（電圧クラスが同じ・定格出力の窓）で、メーカー指定の代替以外の容量・他社の型式も候補に出る。その扱いは設計で決まっていないので、容量は note にだけ書いた（D120 順番表4）。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "voltage": "3相380〜480V",
+      "voltClass": 400,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_mrj3.html",
+        "srcNote": "三菱電機 FA サイト「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」（https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_mrj3.html）の「サーボアンプ」の表（見出し「品名・生産終了機種・生産終了時期・代替機種・修理・部品供給時期・備考」、品名 MR-J3シリーズ）の行「MR-J3-15KA4-LR｜2019年5月｜MR-J4-15KA4｜2026年5月」。同じ型式の仕様ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/servo&formNm=MR-J3-15KA4-LR）の基本情報の「発売状況 生産終了｜受注終了日 2019年05月｜生産終了日 2019年05月｜修理対応期限 2026年05月｜代替品 MR-J4-15KA4」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/servo&formNm=J3A4-LR_MR-J3-15KA4-LR_4461&category=ex&id=spec",
+        "srcNote": "三菱電機 FA サイト 仕様から探す「MR-J3-15KA4-LR 仕様」の表の 電圧クラス「400V」・容量 [kW]「15」・指令インタフェース「汎用インタフェース」・主回路電源入力 電圧・周波数「三相AC380～480V／50, 60Hz」。電源電圧は周波数を除いて書いた。",
+        "checkedAt": "2026-12-17"
       }
     }
   }

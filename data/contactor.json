@@ -983,7 +983,10 @@
     },
     "evidence": {
       "model": {
-        "state": "verified"
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/165a/165A.pdf",
+        "srcNote": "生産終了と新形品：三菱電機 セールスとサービス 165A（2020年10月）「S-N600AB/N800AB 形 発売(受注開始) 及び S-N600/N800 形 生産中止のお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/165a/165A.pdf）の「1．対象機種」の表（1/7 ページ）の交流操作形の電磁接触器の行「新形品 S-N600AB｜生産中止品 S-N600」と、「3．生産中止品（S-N600/N800 形）」の「受注停止：2021 年 3 月末日」「生産中止：2021 年 4 月末日」。三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）の「電磁接触器」の表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「S-N600｜2021/03/31｜2021/04/30｜（空欄）｜165A・136」は、代替品の欄が空欄で、関連資料の欄にこの 165A がある。三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-N600_4440）の基本情報も「発売状況 生産終了｜受注終了日 2021年03月｜生産終了日 2021年04月」で、代替品の行が無い（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
       },
       "dims": {
         "state": "unverified"
@@ -991,7 +994,10 @@
       "specs": {
         "state": "unverified"
       }
-    }
+    },
+    "discontinued": true,
+    "successorId": "MIT-SN600AB",
+    "note": "三菱電機 セールスとサービス 165A（2020年10月）「S-N600AB/N800AB 形 発売(受注開始) 及び S-N600/N800 形 生産中止のお知らせ」で生産中止（受注停止 2021年3月末日、生産中止 2021年4月末日。予備品は生産中止後7年間供給）。同資料の「1．対象機種」の表で、S-N600 の新形品は S-N600AB。同資料は新形品について「生産中止品と同一の定格、取付け寸法、配線端子寸法」と書き、外形図の比較（2/7 ページ）には「外形小形化 235→230」とある。三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁接触器の表では、S-N600 の代替品の欄は空欄（D120 順番表7。代替は表の関連資料に挙がる 165A の対応による）。"
   },
   {
     "id": "MIT-SN800",
@@ -1021,7 +1027,10 @@
     },
     "evidence": {
       "model": {
-        "state": "verified"
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/165a/165A.pdf",
+        "srcNote": "生産終了と新形品：三菱電機 セールスとサービス 165A（2020年10月）「S-N600AB/N800AB 形 発売(受注開始) 及び S-N600/N800 形 生産中止のお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/165a/165A.pdf）の「1．対象機種」の表（1/7 ページ）の交流操作形の電磁接触器の行「新形品 S-N800AB｜生産中止品 S-N800」と、「3．生産中止品（S-N600/N800 形）」の「受注停止：2021 年 3 月末日」「生産中止：2021 年 4 月末日」。三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）の「電磁接触器」の表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「S-N800｜2021/03/31｜2021/04/30｜（空欄）｜165A・136」（代替品・関連資料の欄は上の行 S-N600 と結合した表示）は、代替品の欄が空欄で、関連資料の欄にこの 165A がある。三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-N800_4441）の基本情報も「発売状況 生産終了｜受注終了日 2021年03月｜生産終了日 2021年04月」で、代替品の行が無い（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
       },
       "dims": {
         "state": "unverified"
@@ -1029,7 +1038,10 @@
       "specs": {
         "state": "unverified"
       }
-    }
+    },
+    "discontinued": true,
+    "successorId": "MIT-SN800AB",
+    "note": "三菱電機 セールスとサービス 165A（2020年10月）「S-N600AB/N800AB 形 発売(受注開始) 及び S-N600/N800 形 生産中止のお知らせ」で生産中止（受注停止 2021年3月末日、生産中止 2021年4月末日。予備品は生産中止後7年間供給）。同資料の「1．対象機種」の表で、S-N800 の新形品は S-N800AB。同資料は新形品について「生産中止品と同一の定格、取付け寸法、配線端子寸法」と書き、外形図の比較（2/7 ページ）には「外形小形化 235→230」とある。三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁接触器の表では、S-N800 の代替品の欄は空欄（D120 順番表7。代替は表の関連資料に挙がる 165A の対応による）。"
   },
   {
     "id": "FUJI-SC03",
@@ -3234,6 +3246,915 @@
       },
       "specs": {
         "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SN12",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-N12",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST12",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁接触器の表で、S-N12 は受注終了日 2015/09/30・生産終了日 2015/10/31、代替品は S-T12（D120 順番表7）。表の S-T12 の補足内容「S-Tシリーズに専用のアダプタ（別部品で用意）を追加することにより取付互換性が可能」。仕様から探すの概要は「代表定格13A(AC-3級　AC200V)　AC操作」。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 13,
+      "ratedPowerKW": 2.7,
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-N12_4425",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）の「電磁接触器」の表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「S-N12｜2015/09/30｜2015/10/31｜S-T12｜095・076・136」（関連資料の欄は上の行と結合した表示。表の discon.js は結合を上の枠線を消して表す）（2026-12-17 に読んだ）。同じ型式の三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-N12_4425）の基本情報「発売状況 生産終了｜受注終了日 2015年09月｜生産終了日 2015年10月｜代替品 S-T12 S-Tシリーズに専用のアダプタ（別部品で用意）を追加することにより取付互換性が可能」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_S-N12_4425&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の S-N12 の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」13、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」2.7、「接点構成（有効） / 補助接点（標準）」1a1b。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-SN28",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-N28",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST32",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁接触器の表で、S-N28 は受注終了日 2015/09/30・生産終了日 2015/10/31、代替品は S-T32（D120 順番表7）。仕様から探すの概要は「代表定格26A(AC-3級　AC200V)　AC操作」。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 26,
+      "ratedPowerKW": 5.5
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-N28_4374",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）の「電磁接触器」の表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「S-N28｜2015/09/30｜2015/10/31｜S-T32｜095・1・136」（関連資料の欄は上の行と結合した表示。表の discon.js は結合を上の枠線を消して表す）（2026-12-17 に読んだ）。同じ型式の三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-N28_4374）の基本情報「発売状況 生産終了｜受注終了日 2015年09月｜生産終了日 2015年10月｜代替品 S-T32」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_S-N28_4374&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の S-N28 の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」26、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」5.5、「接点構成（有効） / 補助接点（標準）」-。補助接点（標準）の欄が「-」なので補助接点は登録していない。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-SN10CX",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-N10CX",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST10BC",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁接触器の表で、S-N10CX は受注終了日 2015/09/30・生産終了日 2015/10/31、代替品は S-T10BC（D120 順番表7）。表の S-T10BC の補足内容「S-Tシリーズに専用のアダプタ（別部品で用意）を追加することにより取付互換性が可能／S-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。仕様から探すの概要は「代表定格11A(AC-3級　AC200V)　AC操作　端子カバー（配線合理化端子機能付）」。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 11,
+      "ratedPowerKW": 2.2,
+      "aux": {
+        "a": 1,
+        "b": 0
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-N10CX_4546",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）の「電磁接触器」の表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「S-N10CX｜2015/09/30｜2015/10/31｜S-T10BC｜095・076・136」（2026-12-17 に読んだ）。同じ型式の三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-N10CX_4546）の基本情報「発売状況 生産終了｜受注終了日 2015年09月｜生産終了日 2015年10月｜代替品 S-T10BC S-Tシリーズに専用のアダプタ（別部品で用意）を追加することにより取付互換性が可能 S-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_S-N10CX_4546&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の S-N10CX の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」11、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」2.2、「接点構成（有効） / 補助接点（標準）」1a。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-SN11CX",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-N11CX",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST12BC",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁接触器の表で、S-N11CX は受注終了日 2015/09/30・生産終了日 2015/10/31、代替品は S-T12BC（D120 順番表7）。表の S-T12BC の補足内容「S-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。仕様から探すの概要は「代表定格13A(AC-3級　AC200V)　AC操作　端子カバー（配線合理化端子機能付）」。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 13,
+      "ratedPowerKW": 2.7,
+      "aux": {
+        "a": 1,
+        "b": 0
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-N11CX_4547",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）の「電磁接触器」の表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「S-N11CX｜2015/09/30｜2015/10/31｜S-T12BC｜076・095・136」（2026-12-17 に読んだ）。同じ型式の三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-N11CX_4547）の基本情報「発売状況 生産終了｜受注終了日 2015年09月｜生産終了日 2015年10月｜代替品 S-T12BC S-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_S-N11CX_4547&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の S-N11CX の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」13、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」2.7、「接点構成（有効） / 補助接点（標準）」1a。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-SN12CX",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-N12CX",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST12BC",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁接触器の表で、S-N12CX は受注終了日 2015/09/30・生産終了日 2015/10/31、代替品は S-T12BC（D120 順番表7）。表の S-T12BC の補足内容「S-Tシリーズに専用のアダプタ（別部品で用意）を追加することにより取付互換性が可能／S-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。仕様から探すの概要は「代表定格13A(AC-3級　AC200V)　AC操作　端子カバー（配線合理化端子機能付）」。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 13,
+      "ratedPowerKW": 2.7,
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-N12CX_4548",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）の「電磁接触器」の表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「S-N12CX｜2015/09/30｜2015/10/31｜S-T12BC｜076・095・136」（関連資料の欄は上の行と結合した表示。表の discon.js は結合を上の枠線を消して表す）（2026-12-17 に読んだ）。同じ型式の三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-N12CX_4548）の基本情報「発売状況 生産終了｜受注終了日 2015年09月｜生産終了日 2015年10月｜代替品 S-T12BC S-Tシリーズに専用のアダプタ（別部品で用意）を追加することにより取付互換性が可能 S-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_S-N12CX_4548&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の S-N12CX の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」13、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」2.7、「接点構成（有効） / 補助接点（標準）」1a1b。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-SN18CX",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-N18CX",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST20BC",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁接触器の表で、S-N18CX は受注終了日 2015/09/30・生産終了日 2015/10/31、代替品は S-T20BC（D120 順番表7）。表の S-T20BC の補足内容「S-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。仕様から探すの概要は「代表定格18A(AC-3級　AC200V)　AC操作　端子カバー（配線合理化端子機能付）」。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 18,
+      "ratedPowerKW": 3.7
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-N18CX_4377",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）の「電磁接触器」の表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「S-N18CX｜2015/09/30｜2015/10/31｜S-T20BC｜076・095・1・136」（2026-12-17 に読んだ）。同じ型式の三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-N18CX_4377）の基本情報「発売状況 生産終了｜受注終了日 2015年09月｜生産終了日 2015年10月｜代替品 S-T20BC S-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_S-N18CX_4377&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の S-N18CX の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」18、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」3.7、「接点構成（有効） / 補助接点（標準）」-。補助接点（標準）の欄が「-」なので補助接点は登録していない。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-SN20CX",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-N20CX",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST21BC",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁接触器の表で、S-N20CX は受注終了日 2015/09/30・生産終了日 2015/10/31、代替品は S-T21BC（D120 順番表7）。表の S-T21BC の補足内容「S-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。仕様から探すの概要は「代表定格20A(AC-3級　AC200V)　AC操作　端子カバー（配線合理化端子機能付）」。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 20,
+      "ratedPowerKW": 4,
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-N20CX_4549",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）の「電磁接触器」の表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「S-N20CX｜2015/09/30｜2015/10/31｜S-T21BC｜095・076・1・136」（2026-12-17 に読んだ）。同じ型式の三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-N20CX_4549）の基本情報「発売状況 生産終了｜受注終了日 2015年09月｜生産終了日 2015年10月｜代替品 S-T21BC S-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_S-N20CX_4549&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の S-N20CX の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」20、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」4、「接点構成（有効） / 補助接点（標準）」1a1b。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-SN21CX",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-N21CX",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST21BC",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁接触器の表で、S-N21CX は受注終了日 2015/09/30・生産終了日 2015/10/31、代替品は S-T21BC（D120 順番表7）。表の S-T21BC の補足内容「S-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。仕様から探すの概要は「代表定格20A(AC-3級　AC200V)　AC操作　端子カバー（配線合理化端子機能付）」。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 20,
+      "ratedPowerKW": 4,
+      "aux": {
+        "a": 2,
+        "b": 2
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-N21CX_4550",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）の「電磁接触器」の表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「S-N21CX｜2015/09/30｜2015/10/31｜S-T21BC｜076・095・136」（代替品の欄は上の行と結合した表示。表の discon.js は結合を上の枠線を消して表す）（2026-12-17 に読んだ）。同じ型式の三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-N21CX_4550）の基本情報「発売状況 生産終了｜受注終了日 2015年09月｜生産終了日 2015年10月｜代替品 S-T21BC S-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_S-N21CX_4550&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の S-N21CX の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」20、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」4、「接点構成（有効） / 補助接点（標準）」2a2b。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-SN25CX",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-N25CX",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST25BC",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁接触器の表で、S-N25CX は受注終了日 2015/09/30・生産終了日 2015/10/31、代替品は S-T25BC・S-T35BC（欄に2つ並ぶ。このアプリの後継は1つ目の S-T25BC）（D120 順番表7）。表の S-T25BC の補足内容「S-Tシリーズに専用のアダプタ（別部品で用意）を追加することにより取付互換性が可能／抵抗負荷への適用時、負荷電流によってはS-T35BCの適用をご検討ください／S-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」、S-T35BC の補足内容「S-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。仕様から探すの概要は「代表定格26A(AC-3級　AC200V)　AC操作　端子カバー（配線合理化端子機能付）」。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 26,
+      "ratedPowerKW": 5.5,
+      "aux": {
+        "a": 2,
+        "b": 2
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-N25CX_4551",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）の「電磁接触器」の表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「S-N25CX｜2015/09/30｜2015/10/31｜S-T25BC・S-T35BC｜076・095・1・136」（2026-12-17 に読んだ）。同じ型式の三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-N25CX_4551）の基本情報「発売状況 生産終了｜受注終了日 2015年09月｜生産終了日 2015年10月｜代替品 S-T25BC S-Tシリーズに専用のアダプタ（別部品で用意）を追加することにより取付互換性が可能 抵抗負荷への適用時、負荷電流によってはS-T35BCの適用をご検討ください S-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能 S-T35BC S-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_S-N25CX_4551&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の S-N25CX の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」26、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」5.5、「接点構成（有効） / 補助接点（標準）」2a2b。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-SN28CX",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-N28CX",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST32BC",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁接触器の表で、S-N28CX は受注終了日 2015/09/30・生産終了日 2015/10/31、代替品は S-T32BC（D120 順番表7）。表の S-T32BC の補足内容「S-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。仕様から探すの概要は「代表定格26A(AC-3級　AC200V)　AC操作　端子カバー（配線合理化端子機能付）」。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 26,
+      "ratedPowerKW": 5.5
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-N28CX_4378",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）の「電磁接触器」の表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「S-N28CX｜2015/09/30｜2015/10/31｜S-T32BC｜076・095・1・136」（関連資料の欄は上の行と結合した表示。表の discon.js は結合を上の枠線を消して表す）（2026-12-17 に読んだ）。同じ型式の三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-N28CX_4378）の基本情報「発売状況 生産終了｜受注終了日 2015年09月｜生産終了日 2015年10月｜代替品 S-T32BC S-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_S-N28CX_4378&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の S-N28CX の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」26、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」5.5、「接点構成（有効） / 補助接点（標準）」-。補助接点（標準）の欄が「-」なので補助接点は登録していない。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-SN35CX",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-N35CX",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST35BC",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁接触器の表で、S-N35CX は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は S-T35BC（D120 順番表7）。表の S-T35BC の補足内容「S-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。仕様から探すの概要は「代表定格35A(AC-3級　AC200V)　AC操作　端子カバー（配線合理化端子機能付）」。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 35,
+      "ratedPowerKW": 7.5,
+      "aux": {
+        "a": 2,
+        "b": 2
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-N35CX_4552",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）の「電磁接触器」の表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「S-N35CX｜2017/01/31｜2017/02/28｜S-T35BC｜109・1・136」（2026-12-17 に読んだ）。同じ型式の三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-N35CX_4552）の基本情報「発売状況 生産終了｜受注終了日 2017年01月｜生産終了日 2017年02月｜代替品 S-T35BC S-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_S-N35CX_4552&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の S-N35CX の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」35、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」7.5、「接点構成（有効） / 補助接点（標準）」2a2b。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-SN50CX",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-N50CX",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST50",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁接触器の表で、S-N50CX は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は S-T50（D120 順番表7）。表の S-T50 の補足内容「S-Tシリーズに専用のアダプタ（別部品で用意）を追加することにより取付互換性が可能」。仕様から探すの概要は「代表定格50A(AC-3級　AC200V)　AC操作　端子カバー」。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 50,
+      "ratedPowerKW": 11,
+      "aux": {
+        "a": 2,
+        "b": 2
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-N50CX_4442",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）の「電磁接触器」の表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「S-N50CX｜2017/01/31｜2017/02/28｜S-T50｜109・136」（2026-12-17 に読んだ）。同じ型式の三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-N50CX_4442）の基本情報「発売状況 生産終了｜受注終了日 2017年01月｜生産終了日 2017年02月｜代替品 S-T50 S-Tシリーズに専用のアダプタ（別部品で用意）を追加することにより取付互換性が可能」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_S-N50CX_4442&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の S-N50CX の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」50、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」11、「接点構成（有効） / 補助接点（標準）」2a2b。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-SN65CX",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-N65CX",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST65CW",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁接触器の表で、S-N65CX は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は S-T65CW（D120 順番表7）。仕様から探すの概要は「代表定格65A(AC-3級　AC200V)　AC操作　端子カバー」。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 65,
+      "ratedPowerKW": 15,
+      "aux": {
+        "a": 2,
+        "b": 2
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-N65CX_4443",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）の「電磁接触器」の表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「S-N65CX｜2017/01/31｜2017/02/28｜S-T65CW｜109・136」（関連資料の欄は上の行と結合した表示。表の discon.js は結合を上の枠線を消して表す）（2026-12-17 に読んだ）。同じ型式の三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-N65CX_4443）の基本情報「発売状況 生産終了｜受注終了日 2017年01月｜生産終了日 2017年02月｜代替品 S-T65CW」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_S-N65CX_4443&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の S-N65CX の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」65、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」15、「接点構成（有効） / 補助接点（標準）」2a2b。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-SHV160",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SH-V160",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SN180",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁接触器の表で、SH-V160 は受注終了日 2025/09/30・生産終了日 2026/07/31、代替品は S-N180（D120 順番表7）。同じ代替は 三菱電機 セールスとサービス No.211A（改訂版。初版 2024年11月、発行 2026年3月）「真空電磁接触器 SH(L)(D)-V□形および関連製品 生産終了に関するお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/211/211a.pdf） の「4．生産終了機種および代替機種」の表（1/5 ページ）にもある。同資料は受注終了時期 2025年9月末日、生産終了時期 2026年7月末日、注2「主回路定格使用電圧 AC690V～AC1500V に対応可能な代替推奨機種はございません」と書く。仕様から探すの概要は「代表定格180A(AC-3級　AC200V)　AC操作　真空形」。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 180,
+      "ratedPowerKW": 45,
+      "aux": {
+        "a": 2,
+        "b": 2
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_YOUTO_SH-V160_4208",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）の「電磁接触器」の表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「SH-V160｜2025/09/30｜2026/07/31｜S-N180｜211A」（2026-12-17 に読んだ）。同じ型式の三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_YOUTO_SH-V160_4208）の基本情報「発売状況 生産終了｜受注終了日 2025年09月｜生産終了日 2026年07月｜代替品 S-N180」。代替は 三菱電機 セールスとサービス No.211A（改訂版。初版 2024年11月、発行 2026年3月）「真空電磁接触器 SH(L)(D)-V□形および関連製品 生産終了に関するお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/211/211a.pdf） の「4．生産終了機種および代替機種」の表（1/5 ページ）でも同じ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_YOUTO_SH-V160_4208&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の SH-V160 の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形　真空電磁接触器、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」180、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」45、「接点構成（有効） / 補助接点（標準）」2a2b。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-SHV320",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SH-V320",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SN400",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁接触器の表で、SH-V320 は受注終了日 2025/09/30・生産終了日 2026/07/31、代替品は S-N400（D120 順番表7）。同じ代替は 三菱電機 セールスとサービス No.211A（改訂版。初版 2024年11月、発行 2026年3月）「真空電磁接触器 SH(L)(D)-V□形および関連製品 生産終了に関するお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/211/211a.pdf） の「4．生産終了機種および代替機種」の表（1/5 ページ）にもある。同資料は受注終了時期 2025年9月末日、生産終了時期 2026年7月末日、注2「主回路定格使用電圧 AC690V～AC1500V に対応可能な代替推奨機種はございません」と書く。仕様から探すの概要は「代表定格320A(AC-3級　AC200V)　AC操作　真空形」。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 320,
+      "ratedPowerKW": 75,
+      "aux": {
+        "a": 2,
+        "b": 2
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_YOUTO_SH-V320_4209",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）の「電磁接触器」の表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「SH-V320｜2025/09/30｜2026/07/31｜S-N400｜211A」（関連資料の欄は上の行と結合した表示。表の discon.js は結合を上の枠線を消して表す）（2026-12-17 に読んだ）。同じ型式の三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_YOUTO_SH-V320_4209）の基本情報「発売状況 生産終了｜受注終了日 2025年09月｜生産終了日 2026年07月｜代替品 S-N400」。代替は 三菱電機 セールスとサービス No.211A（改訂版。初版 2024年11月、発行 2026年3月）「真空電磁接触器 SH(L)(D)-V□形および関連製品 生産終了に関するお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/211/211a.pdf） の「4．生産終了機種および代替機種」の表（1/5 ページ）でも同じ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_YOUTO_SH-V320_4209&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の SH-V320 の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形　真空電磁接触器、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」320、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」75、「接点構成（有効） / 補助接点（標準）」2a2b。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-SHV400",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SH-V400",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SN400",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁接触器の表で、SH-V400 は受注終了日 2025/09/30・生産終了日 2026/07/31、代替品は S-N400（D120 順番表7）。同じ代替は 三菱電機 セールスとサービス No.211A（改訂版。初版 2024年11月、発行 2026年3月）「真空電磁接触器 SH(L)(D)-V□形および関連製品 生産終了に関するお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/211/211a.pdf） の「4．生産終了機種および代替機種」の表（1/5 ページ）にもある。同資料は受注終了時期 2025年9月末日、生産終了時期 2026年7月末日、注2「主回路定格使用電圧 AC690V～AC1500V に対応可能な代替推奨機種はございません」と書く。仕様から探すの概要は「代表定格400A(AC-3級　AC200V)　AC操作　真空形」。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 400,
+      "ratedPowerKW": 95,
+      "aux": {
+        "a": 2,
+        "b": 2
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_YOUTO_SH-V400_4210",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）の「電磁接触器」の表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「SH-V400｜2025/09/30｜2026/07/31｜S-N400｜211A」（代替品・関連資料の欄は上の行と結合した表示。表の discon.js は結合を上の枠線を消して表す）（2026-12-17 に読んだ）。同じ型式の三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_YOUTO_SH-V400_4210）の基本情報「発売状況 生産終了｜受注終了日 2025年09月｜生産終了日 2026年07月｜代替品 S-N400」。代替は 三菱電機 セールスとサービス No.211A（改訂版。初版 2024年11月、発行 2026年3月）「真空電磁接触器 SH(L)(D)-V□形および関連製品 生産終了に関するお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/211/211a.pdf） の「4．生産終了機種および代替機種」の表（1/5 ページ）でも同じ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_YOUTO_SH-V400_4210&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の SH-V400 の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形　真空電磁接触器、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」400、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」95、「接点構成（有効） / 補助接点（標準）」2a2b。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-SHV600",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SH-V600",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SN600AB",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁接触器の表で、SH-V600 は受注終了日 2025/09/30・生産終了日 2026/07/31、代替品は S-N600AB（D120 順番表7）。同じ代替は 三菱電機 セールスとサービス No.211A（改訂版。初版 2024年11月、発行 2026年3月）「真空電磁接触器 SH(L)(D)-V□形および関連製品 生産終了に関するお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/211/211a.pdf） の「4．生産終了機種および代替機種」の表（1/5 ページ）にもある。同資料は受注終了時期 2025年9月末日、生産終了時期 2026年7月末日、注2「主回路定格使用電圧 AC690V～AC1500V に対応可能な代替推奨機種はございません」と書く。仕様から探すの概要は「代表定格630A(AC-3級　AC200V)　AC操作　真空形」。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 630,
+      "ratedPowerKW": 160,
+      "aux": {
+        "a": 2,
+        "b": 2
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_YOUTO_SH-V600_4211",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）の「電磁接触器」の表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「SH-V600｜2025/09/30｜2026/07/31｜S-N600AB｜211A」（関連資料の欄は上の行と結合した表示。表の discon.js は結合を上の枠線を消して表す）（2026-12-17 に読んだ）。同じ型式の三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_YOUTO_SH-V600_4211）の基本情報「発売状況 生産終了｜受注終了日 2025年09月｜生産終了日 2026年07月｜代替品 S-N600AB」。代替は 三菱電機 セールスとサービス No.211A（改訂版。初版 2024年11月、発行 2026年3月）「真空電磁接触器 SH(L)(D)-V□形および関連製品 生産終了に関するお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/211/211a.pdf） の「4．生産終了機種および代替機種」の表（1/5 ページ）でも同じ。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_YOUTO_SH-V600_4211&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の SH-V600 の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形　真空電磁接触器、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」630、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」160、「接点構成（有効） / 補助接点（標準）」2a2b。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-ST10BC",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-T10BC",
+    "modelStatus": "catalog-confirmed",
+    "note": "S-N10CX の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁接触器の表、D120 順番表7）。仕様から探すの特長ページの発売状況は「発売中」（2026-12-17 時点）、概要は「代表定格11A(AC-3級　AC200V)　AC操作　端子カバー（配線合理化端子機能付）」。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 11,
+      "ratedPowerKW": 2.2,
+      "aux": {
+        "a": 1,
+        "b": 0
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-T10BC_4522",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）の「電磁接触器」の表で、S-N10CX の行の代替品の欄に形名がある（2026-12-17 に読んだ）。型式の実在は三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-T10BC_4522）の基本情報「発売状況 発売中」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_S-T10BC_4522&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の S-T10BC の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」11、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」2.2、「接点構成（有効） / 補助接点（標準）」1a。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-ST12BC",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-T12BC",
+    "modelStatus": "catalog-confirmed",
+    "note": "S-N11CX・S-N12CX の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁接触器の表、D120 順番表7）。仕様から探すの特長ページの発売状況は「発売中」（2026-12-17 時点）、概要は「代表定格13A(AC-3級　AC200V)　AC操作　端子カバー（配線合理化端子機能付）」。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 13,
+      "ratedPowerKW": 2.7,
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-T12BC_4524",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）の「電磁接触器」の表で、S-N11CX・S-N12CX の行の代替品の欄に形名がある（2026-12-17 に読んだ）。型式の実在は三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-T12BC_4524）の基本情報「発売状況 発売中」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_S-T12BC_4524&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の S-T12BC の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」13、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」2.7、「接点構成（有効） / 補助接点（標準）」1a1b。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-ST20BC",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-T20BC",
+    "modelStatus": "catalog-confirmed",
+    "note": "S-N18CX の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁接触器の表、D120 順番表7）。仕様から探すの特長ページの発売状況は「発売中」（2026-12-17 時点）、概要は「代表定格18A(AC-3級　AC200V)　AC操作　端子カバー（配線合理化端子機能付）」。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 18,
+      "ratedPowerKW": 3.7,
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-T20BC_4526",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）の「電磁接触器」の表で、S-N18CX の行の代替品の欄に形名がある（2026-12-17 に読んだ）。型式の実在は三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-T20BC_4526）の基本情報「発売状況 発売中」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_S-T20BC_4526&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の S-T20BC の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」18、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」3.7、「接点構成（有効） / 補助接点（標準）」1a1b。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-ST21BC",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-T21BC",
+    "modelStatus": "catalog-confirmed",
+    "note": "S-N20CX・S-N21CX の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁接触器の表、D120 順番表7）。仕様から探すの特長ページの発売状況は「発売中」（2026-12-17 時点）、概要は「代表定格20A(AC-3級　AC200V)　AC操作　端子カバー（配線合理化端子機能付）」。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 20,
+      "ratedPowerKW": 4,
+      "aux": {
+        "a": 2,
+        "b": 2
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-T21BC_4528",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）の「電磁接触器」の表で、S-N20CX・S-N21CX の行の代替品の欄に形名がある（2026-12-17 に読んだ）。型式の実在は三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-T21BC_4528）の基本情報「発売状況 発売中」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_S-T21BC_4528&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の S-T21BC の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」20、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」4、「接点構成（有効） / 補助接点（標準）」2a2b。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-ST25BC",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-T25BC",
+    "modelStatus": "catalog-confirmed",
+    "note": "S-N25CX の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁接触器の表、D120 順番表7）。仕様から探すの特長ページの発売状況は「発売中」（2026-12-17 時点）、概要は「代表定格26A(AC-3級　AC200V)　AC操作　端子カバー（配線合理化端子機能付）」。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 26,
+      "ratedPowerKW": 5.5,
+      "aux": {
+        "a": 2,
+        "b": 2
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-T25BC_4530",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）の「電磁接触器」の表で、S-N25CX の行の代替品の欄に形名がある（2026-12-17 に読んだ）。型式の実在は三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-T25BC_4530）の基本情報「発売状況 発売中」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_S-T25BC_4530&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の S-T25BC の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」26、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」5.5、「接点構成（有効） / 補助接点（標準）」2a2b。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-ST35BC",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-T35BC",
+    "modelStatus": "catalog-confirmed",
+    "note": "S-N25CX・S-N35CX の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁接触器の表、D120 順番表7）。仕様から探すの特長ページの発売状況は「発売中」（2026-12-17 時点）、概要は「代表定格35A(AC-3級　AC200V)　AC操作　端子カバー（配線合理化端子機能付）」。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 35,
+      "ratedPowerKW": 7.5,
+      "aux": {
+        "a": 2,
+        "b": 2
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-T35BC_4532",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）の「電磁接触器」の表で、S-N25CX・S-N35CX の行の代替品の欄に形名がある（2026-12-17 に読んだ）。型式の実在は三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-T35BC_4532）の基本情報「発売状況 発売中」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_S-T35BC_4532&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の S-T35BC の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」35、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」7.5、「接点構成（有効） / 補助接点（標準）」2a2b。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-ST32BC",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-T32BC",
+    "modelStatus": "catalog-confirmed",
+    "note": "S-N28CX の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁接触器の表、D120 順番表7）。仕様から探すの特長ページの発売状況は「発売中」（2026-12-17 時点）、概要は「代表定格32A(AC-3級　AC200V)　AC操作　端子カバー（配線合理化端子機能付）」。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 32,
+      "ratedPowerKW": 7.5
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-T32BC_4366",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）の「電磁接触器」の表で、S-N28CX の行の代替品の欄に形名がある（2026-12-17 に読んだ）。型式の実在は三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-T32BC_4366）の基本情報「発売状況 発売中」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_S-T32BC_4366&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の S-T32BC の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」32、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」7.5、「接点構成（有効） / 補助接点（標準）」-。補助接点（標準）の欄が「-」なので補助接点は登録していない。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-ST65CW",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-T65CW",
+    "modelStatus": "catalog-confirmed",
+    "note": "S-N65CX の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁接触器の表、D120 順番表7）。仕様から探すの特長ページの発売状況は「発売中」（2026-12-17 時点）、概要は「代表定格65A(AC-3級　AC200V)　AC操作　端子カバー」。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 65,
+      "ratedPowerKW": 15,
+      "aux": {
+        "a": 2,
+        "b": 2
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-T65CW_4404",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）の「電磁接触器」の表で、S-N65CX の行の代替品の欄に形名がある（2026-12-17 に読んだ）。型式の実在は三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-T65CW_4404）の基本情報「発売状況 発売中」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_S-T65CW_4404&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の S-T65CW の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」65、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」15、「接点構成（有効） / 補助接点（標準）」2a2b。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-SN600AB",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-N600AB",
+    "modelStatus": "catalog-confirmed",
+    "note": "SH-V600 の代替品（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁接触器の表。三菱電機 セールスとサービス No.211A（改訂版。初版 2024年11月、発行 2026年3月）「真空電磁接触器 SH(L)(D)-V□形および関連製品 生産終了に関するお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/211/211a.pdf） でも同じ）で、S-N600 の新形品（三菱電機 セールスとサービス 165A（2020年10月）「S-N600AB/N800AB 形 発売(受注開始) 及び S-N600/N800 形 生産中止のお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/165a/165A.pdf） の「1．対象機種」の表）でもあるので登録した（D120 順番表7）。仕様から探すの特長ページの発売状況は「発売中」（2026-12-17 時点）、概要は「代表定格630A(AC-3級　AC200V)　AC操作」。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 630,
+      "ratedPowerKW": 160,
+      "aux": {
+        "a": 2,
+        "b": 2
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-N600AB_4969",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）の「電磁接触器」の表で、SH-V600 の行の代替品の欄に形名がある。三菱電機 セールスとサービス 165A（2020年10月）「S-N600AB/N800AB 形 発売(受注開始) 及び S-N600/N800 形 生産中止のお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/165a/165A.pdf） の「1．対象機種」の表（1/7 ページ）の交流操作形の電磁接触器の行に「新形品 S-N600AB｜生産中止品 S-N600」。型式の実在は三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-N600AB_4969）の基本情報「発売状況 発売中」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_S-N600AB_4969&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の S-N600AB の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」630、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」160、「接点構成（有効） / 補助接点（標準）」2a2b。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-SN800AB",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-N800AB",
+    "modelStatus": "catalog-confirmed",
+    "note": "S-N800 の新形品として登録した（三菱電機 セールスとサービス 165A（2020年10月）「S-N600AB/N800AB 形 発売(受注開始) 及び S-N600/N800 形 生産中止のお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/165a/165A.pdf） の「1．対象機種」の表。D120 順番表7）。仕様から探すの特長ページの発売状況は「発売中」（2026-12-17 時点）、概要は「代表定格800A(AC-3級　AC200V)　AC操作」。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 800,
+      "ratedPowerKW": 200,
+      "aux": {
+        "a": 2,
+        "b": 2
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-N800AB_4970",
+        "srcNote": "三菱電機 セールスとサービス 165A（2020年10月）「S-N600AB/N800AB 形 発売(受注開始) 及び S-N600/N800 形 生産中止のお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/165a/165A.pdf） の「1．対象機種」の表（1/7 ページ）の交流操作形の電磁接触器の行に「新形品 S-N800AB｜生産中止品 S-N800」。型式の実在は三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_S-N800AB_4970）の基本情報「発売状況 発売中」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_S-N800AB_4970&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の S-N800AB の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」800、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」200、「接点構成（有効） / 補助接点（標準）」2a2b。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
       }
     }
   },
