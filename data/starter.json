@@ -570,6 +570,317 @@
     }
   },
   {
+    "id": "MIT-MSON11",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-N11",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSOT12",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁開閉器の表で、MSO-N11 は受注終了日 2015/09/30・生産終了日 2015/10/31、代替品は MSO-T12（D120 順番表7）。仕様から探すの概要は「代表定格13A(AC-3級　AC200V)　AC操作　サーマル2素子」。サーマルリレー保護モードは「2素子付（過負荷・拘束保護）」（仕様ページ）。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 13,
+      "ratedPowerKW": 2.7,
+      "aux": {
+        "a": 1,
+        "b": 0
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=STARTOR_MSO-N11_4532",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E9%96%8B%E9%96%89%E5%99%A8）の「電磁開閉器」の表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「MSO-N11｜2015/09/30｜2015/10/31｜MSO-T12｜076・095・136」（2026-12-17 に読んだ）。同じ型式の三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=STARTOR_MSO-N11_4532）の基本情報「発売状況 生産終了｜受注終了日 2015年09月｜生産終了日 2015年10月｜代替品 MSO-T12」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=STARTOR_MSO-N11_4532&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の MSO-N11 の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」13、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」2.7、「接点構成（有効） / 補助接点（標準）」1a。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSON12",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-N12",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSOT12",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁開閉器の表で、MSO-N12 は受注終了日 2015/09/30・生産終了日 2015/10/31、代替品は MSO-T12（D120 順番表7）。表の MSO-T12 の補足内容「MSO-Tシリーズに専用のアダプタ（別部品で用意）を追加することにより取付互換性が可能」。仕様から探すの概要は「代表定格13A(AC-3級　AC200V)　AC操作　サーマル2素子」。サーマルリレー保護モードは「2素子付（過負荷・拘束保護）」（仕様ページ）。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 13,
+      "ratedPowerKW": 2.7,
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=STARTOR_MSO-N12_4533",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E9%96%8B%E9%96%89%E5%99%A8）の「電磁開閉器」の表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「MSO-N12｜2015/09/30｜2015/10/31｜MSO-T12｜095・076・136」（2026-12-17 に読んだ）。同じ型式の三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=STARTOR_MSO-N12_4533）の基本情報「発売状況 生産終了｜受注終了日 2015年09月｜生産終了日 2015年10月｜代替品 MSO-T12 MSO-Tシリーズに専用のアダプタ（別部品で用意）を追加することにより取付互換性が可能」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=STARTOR_MSO-N12_4533&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の MSO-N12 の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」13、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」2.7、「接点構成（有効） / 補助接点（標準）」1a1b。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSON18",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-N18",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSOT20",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁開閉器の表で、MSO-N18 は受注終了日 2015/09/30・生産終了日 2015/10/31、代替品は MSO-T20（D120 順番表7）。仕様から探すの概要は「代表定格18A(AC-3級　AC200V)　AC操作　サーマル2素子」。サーマルリレー保護モードは「2素子付（過負荷・拘束保護）」（仕様ページ）。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 18,
+      "ratedPowerKW": 3.7
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=STARTOR_MSO-N18_4534",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E9%96%8B%E9%96%89%E5%99%A8）の「電磁開閉器」の表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「MSO-N18｜2015/09/30｜2015/10/31｜MSO-T20｜076・095・136」（2026-12-17 に読んだ）。同じ型式の三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=STARTOR_MSO-N18_4534）の基本情報「発売状況 生産終了｜受注終了日 2015年09月｜生産終了日 2015年10月｜代替品 MSO-T20」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=STARTOR_MSO-N18_4534&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の MSO-N18 の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」18、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」3.7、「接点構成（有効） / 補助接点（標準）」-。補助接点（標準）の欄が「-」なので補助接点は登録していない。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSON21",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-N21",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSOT21",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁開閉器の表で、MSO-N21 は受注終了日 2015/09/30・生産終了日 2015/10/31、代替品は MSO-T21（D120 順番表7）。仕様から探すの概要は「代表定格18A(AC-3級　AC200V)　AC操作　サーマル2素子」。サーマルリレー保護モードは「2素子付（過負荷・拘束保護）」（仕様ページ）。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 18,
+      "ratedPowerKW": 4,
+      "aux": {
+        "a": 2,
+        "b": 2
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=STARTOR_MSO-N21_4536",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E9%96%8B%E9%96%89%E5%99%A8）の「電磁開閉器」の表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「MSO-N21｜2015/09/30｜2015/10/31｜MSO-T21｜076・095・136」（関連資料の欄は上の行と結合した表示。表の discon.js は結合を上の枠線を消して表す）（2026-12-17 に読んだ）。同じ型式の三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=STARTOR_MSO-N21_4536）の基本情報「発売状況 生産終了｜受注終了日 2015年09月｜生産終了日 2015年10月｜代替品 MSO-T21」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=STARTOR_MSO-N21_4536&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の MSO-N21 の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」18、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」4、「接点構成（有効） / 補助接点（標準）」2a2b。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSON35",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-N35",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSOT35",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁開閉器の表で、MSO-N35 は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は MSO-T35（D120 順番表7）。仕様から探すの概要は「代表定格34A(AC-3級　AC200V)　AC操作　サーマル2素子」。サーマルリレー保護モードは「2素子付（過負荷・拘束保護）」（仕様ページ）。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 34,
+      "ratedPowerKW": 7.5,
+      "aux": {
+        "a": 2,
+        "b": 2
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=STARTOR_MSO-N35_4538",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E9%96%8B%E9%96%89%E5%99%A8）の「電磁開閉器」の表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「MSO-N35｜2017/01/31｜2017/02/28｜MSO-T35｜109・136」（2026-12-17 に読んだ）。同じ型式の三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=STARTOR_MSO-N35_4538）の基本情報「発売状況 生産終了｜受注終了日 2017年01月｜生産終了日 2017年02月｜代替品 MSO-T35」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=STARTOR_MSO-N35_4538&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の MSO-N35 の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」34、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」7.5、「接点構成（有効） / 補助接点（標準）」2a2b。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSON50",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-N50",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSOT50",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁開閉器の表で、MSO-N50 は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は MSO-T50（D120 順番表7）。表の MSO-T50 の補足内容「MSO-Tシリーズに専用のアダプタ（別部品で用意）を追加することにより取付互換性が可能」。仕様から探すの概要は「代表定格50A(AC-3級　AC200V)　AC操作　サーマル2素子」。サーマルリレー保護モードは「2素子付（過負荷・拘束保護）」（仕様ページ）。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 50,
+      "ratedPowerKW": 11,
+      "aux": {
+        "a": 2,
+        "b": 2
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=STARTOR_MSO-N50_4539",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E9%96%8B%E9%96%89%E5%99%A8）の「電磁開閉器」の表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「MSO-N50｜2017/01/31｜2017/02/28｜MSO-T50｜109・136」（関連資料の欄は上の行と結合した表示。表の discon.js は結合を上の枠線を消して表す）（2026-12-17 に読んだ）。同じ型式の三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=STARTOR_MSO-N50_4539）の基本情報「発売状況 生産終了｜受注終了日 2017年01月｜生産終了日 2017年02月｜代替品 MSO-T50 MSO-Tシリーズに専用のアダプタ（別部品で用意）を追加することにより取付互換性が可能」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=STARTOR_MSO-N50_4539&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の MSO-N50 の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」50、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」11、「接点構成（有効） / 補助接点（標準）」2a2b。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSON65",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-N65",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSOT65",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁開閉器の表で、MSO-N65 は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は MSO-T65（D120 順番表7）。仕様から探すの概要は「代表定格65A(AC-3級　AC200V)　AC操作　サーマル2素子」。サーマルリレー保護モードは「2素子付（過負荷・拘束保護）」（仕様ページ）。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 65,
+      "ratedPowerKW": 15,
+      "aux": {
+        "a": 2,
+        "b": 2
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=STARTOR_MSO-N65_4540",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E9%96%8B%E9%96%89%E5%99%A8）の「電磁開閉器」の表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「MSO-N65｜2017/01/31｜2017/02/28｜MSO-T65｜109・136」（関連資料の欄は上の行と結合した表示。表の discon.js は結合を上の枠線を消して表す）（2026-12-17 に読んだ）。同じ型式の三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=STARTOR_MSO-N65_4540）の基本情報「発売状況 生産終了｜受注終了日 2017年01月｜生産終了日 2017年02月｜代替品 MSO-T65」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=STARTOR_MSO-N65_4540&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の MSO-N65 の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」65、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」15、「接点構成（有効） / 補助接点（標準）」2a2b。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSON80",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-N80",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSOT80",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁開閉器の表で、MSO-N80 は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は MSO-T80（D120 順番表7）。表の MSO-T80 の補足内容「MSO-Tシリーズに専用のアダプタ（別部品で用意）を追加することにより取付互換性が可能」。仕様から探すの概要は「代表定格80A(AC-3級　AC200V)　AC操作　サーマル2素子」。サーマルリレー保護モードは「2素子付（過負荷・拘束保護）」（仕様ページ）。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 80,
+      "ratedPowerKW": 19,
+      "aux": {
+        "a": 2,
+        "b": 2
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=STARTOR_MSO-N80_4541",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E9%96%8B%E9%96%89%E5%99%A8）の「電磁開閉器」の表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「MSO-N80｜2017/01/31｜2017/02/28｜MSO-T80｜109・136」（関連資料の欄は上の行と結合した表示。表の discon.js は結合を上の枠線を消して表す）（2026-12-17 に読んだ）。同じ型式の三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=STARTOR_MSO-N80_4541）の基本情報「発売状況 生産終了｜受注終了日 2017年01月｜生産終了日 2017年02月｜代替品 MSO-T80 MSO-Tシリーズに専用のアダプタ（別部品で用意）を追加することにより取付互換性が可能」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=STARTOR_MSO-N80_4541&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の MSO-N80 の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」80、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」19、「接点構成（有効） / 補助接点（標準）」2a2b。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSON95",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-N95",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSOT100",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の電磁開閉器の表で、MSO-N95 は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は MSO-T100（D120 順番表7）。仕様から探すの概要は「代表定格100A(AC-3級　AC200V)　AC操作　サーマル2素子」。サーマルリレー保護モードは「2素子付（過負荷・拘束保護）」（仕様ページ）。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 100,
+      "ratedPowerKW": 22,
+      "aux": {
+        "a": 2,
+        "b": 2
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=STARTOR_MSO-N95_4542",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E9%96%8B%E9%96%89%E5%99%A8）の「電磁開閉器」の表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「MSO-N95｜2017/01/31｜2017/02/28｜MSO-T100｜109・136」（関連資料の欄は上の行と結合した表示。表の discon.js は結合を上の枠線を消して表す）（2026-12-17 に読んだ）。同じ型式の三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=STARTOR_MSO-N95_4542）の基本情報「発売状況 生産終了｜受注終了日 2017年01月｜生産終了日 2017年02月｜代替品 MSO-T100」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=STARTOR_MSO-N95_4542&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の MSO-N95 の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」100、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」22、「接点構成（有効） / 補助接点（標準）」2a2b。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
     "id": "KSG-MUD5H",
     "category": "starter",
     "maker": "春日電機",
