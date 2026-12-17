@@ -62,10 +62,12 @@ const before = new Map(CORE_FILES.map((f) => [f, readFileSync(join(ROOT, f), 'ut
  * ②③の描画を空振りさせないためにここで持つ（実データは変えない）。DMY-100 が基準機、DMY-110 がその候補。
  * URL は判定と描画にだけ使う文字列で、開かない（このテストは押さない）。
  *
- * - 基準機は配線・パラメータ（要ログイン）・置換えの3件。②に出るのは配線とパラメータの2件だけ
+ * - 基準機は仕様・配線・パラメータ（要ログイン）・置換えの4件。②に出るのは仕様・配線・パラメータの3件だけ
  *   （置換え資料は後継・候補のカードに出す。`src/core/doclinks.mjs` の `onConfirm`）。
- * - 候補は配線と置換えの2件。③のカードには置換えも出る。
- * - 並びはわざと種類の宣言順（配線 → パラメータ → 置換え）と違えて置き、画面が宣言順に並べ直すことを見る。
+ * - 候補は仕様・配線・置換えの3件。③のカードには置換えも出る。
+ * - 並びはわざと種類の宣言順（仕様 → 配線 → パラメータ → 置換え）と違えて置き、画面が宣言順に並べ直すことを見る。
+ *   仕様資料（D119 追記 2026-12-16）は両方とも末尾に置く。データの順のまま出す実装なら仕様が最後に出て落ちる。
+ * - 仕様資料は実データにまだ1件も無い。②③に出ることは、ここの仮の資料と smoke の仮の注入（実データの画面に足す）で見る。
  */
 const DOC_BASE = [
   { kind: 'replacement', title: 'ダミー 置換え資料', docNo: 'DMY-R1',
@@ -76,6 +78,9 @@ const DOC_BASE = [
   { kind: 'wiring', title: 'ダミー 取扱説明書（接続編）', docNo: 'DMY-W1',
     url: 'https://www.mitsubishielectric.co.jp/dummy-wiring.pdf#page=27', page: 'p.25（PDF 27/120）', section: '制御回路端子',
     checkedAt: '2026-12-15' },
+  { kind: 'spec', title: 'ダミー カタログ',
+    url: 'https://www.mitsubishielectric.co.jp/dummy-catalog.pdf#page=14', page: 'p.12（PDF 14/60）', section: '定格・外形',
+    checkedAt: '2026-12-16' },
 ];
 const DOC_CAND = [
   { kind: 'replacement', title: 'ダミー 候補の置換え資料',
@@ -83,7 +88,18 @@ const DOC_CAND = [
   { kind: 'wiring', title: 'ダミー 候補の取扱説明書',
     url: 'https://www.fujielectric.co.jp/dummy-cand-wiring.pdf#page=31', page: 'p.29（PDF 31/200）', section: '主回路端子',
     checkedAt: '2026-12-15' },
+  { kind: 'spec', title: 'ダミー 候補のカタログ', docNo: 'DMY-S2',
+    url: 'https://www.fujielectric.co.jp/dummy-cand-catalog.pdf#page=9', page: 'p.7（PDF 9/48）', section: '定格・取付寸法',
+    checkedAt: '2026-12-16' },
 ];
+
+/**
+ * 画面に出る資料の種類の並び（D119 追記 2026-12-16 の推奨：仕様 → 配線 → パラメータ → 置換え）。
+ *
+ * `DOC_LINK_KINDS` から作らずに書き下す。宣言から作ると、宣言の並びを入れ替えても「画面が宣言どおり」で通り、
+ * 並びそのものは検査されない。宣言を変えるときはここも変えることになり、それが並びを変えた記録になる。
+ */
+const DOC_KIND_ORDER = ['spec', 'wiring', 'parameter', 'replacement'];
 
 /**
  * 画面の防御を見るための壊れた資料（verify-data を通さずに build だけされた場合の備え。`src/core/doclinks.mjs`）。
@@ -524,7 +540,7 @@ async function docLinkScreenChecks(page, requests) {
   const confirmWant = byOrder(DOC_BASE.filter((l) => l.kind !== 'replacement'));
   const confirmGot = await docButtons(page, '#app');
   const confirmBad = confirmWant.map((w, i) => docMismatch(w, confirmGot[i])).filter(Boolean);
-  check(`②に既設品の資料ボタンが ${confirmWant.length} 個（配線・パラメータ。置換えは出さない）、宣言順で出て、`
+  check(`②に既設品の資料ボタンが ${confirmWant.length} 個（仕様・配線・パラメータ。置換えは出さない）、宣言順で出て、`
     + 'href がデータの url・target="_blank"・rel="noopener"・文に資料名とページ・要ログインの資料にだけ「要ログイン」',
   confirmGot.length === confirmWant.length && confirmBad.length === 0,
   `${confirmBad.join(' / ')} / 画面 ${JSON.stringify(confirmGot)}`);
@@ -535,9 +551,31 @@ async function docLinkScreenChecks(page, requests) {
   const cardWant = byOrder(DOC_CAND);
   const cardGot = await docButtons(page, '#app .card');
   const cardBad = cardWant.map((w, i) => docMismatch(w, cardGot[i])).filter(Boolean);
-  check(`③の候補カード（DMY-110）に候補の資料ボタンが ${cardWant.length} 個（配線・置換え）、宣言順で出て、href・target・rel・文のページがデータどおり`,
+  check(`③の候補カード（DMY-110）に候補の資料ボタンが ${cardWant.length} 個（仕様・配線・置換え）、宣言順で出て、href・target・rel・文のページがデータどおり`,
     cardGot.length === cardWant.length && cardBad.length === 0,
     `${cardBad.join(' / ')} / 画面 ${JSON.stringify(cardGot)}`);
+
+  /*
+   * 仕様資料（D119 追記）。上の2つは並びを宣言から作るので、ここで書き下した並びと文の形を見る。
+   * - ②③とも、出た種類の並びが DOC_KIND_ORDER の部分列で、先頭が仕様資料。
+   * - 文は「仕様資料 資料名 ページ 節」の形（追記の「仕様資料 ○○カタログ p.12 定格・外形」）。
+   *   上の docMismatch は資料名・ページ・節を「含む」かしか見ないので、種類の表示名と並びはここで見る。
+   */
+  const specLine = (l) => `仕様資料 ${[l.title, l.page, l.section].filter(Boolean).join(' ')}`;
+  const specBad = [];
+  for (const [where, links, got] of [['②', DOC_BASE, confirmGot], ['③', DOC_CAND, cardGot]]) {
+    const kinds = got.map((g) => g.kind);
+    const want = DOC_KIND_ORDER.filter((k) => kinds.includes(k));
+    if (kinds.join(',') !== want.join(',')) specBad.push(`${where} の並び ${kinds.join('→')}（${want.join('→')} のはず）`);
+    if (kinds[0] !== 'spec') specBad.push(`${where} の先頭が ${kinds[0] || 'なし'}（仕様資料のはず）`);
+    const spec = links.find((l) => l.kind === 'spec');
+    const btn = got.find((g) => g.kind === 'spec');
+    if (!btn) { specBad.push(`${where} に仕様資料のボタンが無い`); continue; }
+    if (!btn.text.startsWith(specLine(spec))) specBad.push(`${where} の文「${btn.text}」が「${specLine(spec)}」で始まらない`);
+    if (btn.href !== spec.url) specBad.push(`${where} の href ${btn.href}`);
+  }
+  check(`仕様資料のボタンが②（既設品）にも③（候補カード）にも出て先頭に並び（${DOC_KIND_ORDER.join(' → ')}）、`
+    + '文が「仕様資料 資料名 ページ 節」の形', specBad.length === 0, specBad.join(' / '));
   const baseOnCard = cardGot.filter((g) => DOC_BASE.some((b) => b.url === g.href));
   check('③の候補カードに基準機の資料が混ざらない', baseOnCard.length === 0, JSON.stringify(baseOnCard));
 
