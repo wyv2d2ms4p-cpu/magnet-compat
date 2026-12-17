@@ -2,7 +2,9 @@
  * リレー（`relay`）の候補の条件と段の振り分けの検査。
  *
  * 設計は `docs/design-photo-batch-2026-12-13.md` 7章（D110）。守っていること：
- * - 登録した型式は 7-1 の4件と MM2XP-JE の5件だけ（多くても少なくても落ちる。写真に無い構成の型式を作っていない）
+ * - 登録した型式は 7-1 の4件・MM2XP-JE・三菱 SR-N 系の旧形と代替（D120 順番表8）だけ（多くても少なくても落ちる。
+ *   写真に無い構成の型式を作っていない。三菱は生産終了品〔代替機種〕の表に1行ずつ載る形名だけ）
+ * - 三菱の旧形の後継は、表の代替品と1本ずつ一致する（`MIT_SR_SUCCESSORS`）
  * - MM2XP-JE は銘板の情報（コイル AC220V）だけで登録し、資料で確かめられない値（取付・接点・定格・極性・外形・シリーズ名）を持たない
  * - 候補にする条件（取付の形・コイル・接点がまかなえる）を満たさない組は、どの段にも出ない
  * - 接点のまかなえる式 `max(0, 基準a−候補a) + max(0, 基準b−候補b) + 基準c ≤ 候補c` の境界（基準の c は 7-3 で足した）
@@ -53,9 +55,42 @@ console.log('リレーの検査\n');
  * 登録件数と id（D110 7-1 の4件と、2026-12-14 の写真の MM2XP-JE）。検査の中に書き写すのは、型式を足すときに
  * ここを直す約束にするため（構成表から写真に無い型式を作ると、ここで落ちる）。
  */
-const WANT_IDS = ['FUJI-SH4G-DC24-4A', 'FUJI-SH4G-DC24-2A2B', 'FUJI-SCH4XG', 'OMRON-MY4ZN-DC24', 'OMRON-MM2XP-JE'];
-check(`登録は ${WANT_IDS.length} 件で、id は ${WANT_IDS.join('・')}（登録順）`,
-  JSON.stringify(all.map((d) => d.id)) === JSON.stringify(WANT_IDS), `実際: ${all.map((d) => d.id).join('・')}`);
+const FIRST_IDS = ['FUJI-SH4G-DC24-4A', 'FUJI-SH4G-DC24-2A2B', 'FUJI-SCH4XG', 'OMRON-MY4ZN-DC24', 'OMRON-MM2XP-JE'];
+
+/**
+ * 三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の「電磁継電器」の表の、代替品のある行（D120 順番表8。2026-12-17 に読んだ）。
+ * `旧形→代替品` を表の順に書き写す。data から作らずここに書くのは、data の successorId を書き換えたとき・表に無い対応を
+ * 足したときに、表との食い違いとして落とすため（`tools/schema-map.mjs` の `MITSUBISHI_LEGACY_SUCCESSORS` と同じ考え）。
+ * 代替品の欄が空の行（SRD-N4LC など13行）は、比べる値の無いシリーズ単位になるので登録していない（D120「代替機種無」）。
+ */
+const MIT_SR_SUCCESSORS = [
+  'SR-N4→SR-T5', 'SR-N5→SR-T5', 'SR-N8→SR-T9', 'SR-N4CX→SR-T5BC',
+  'SR-N5CX→SR-T5BC', 'SR-N8CX→SR-T9BC', 'SR-N4SA→SR-T5SA', 'SR-N5SA→SR-T5SA',
+  'SR-N8SA→SR-T9SA', 'SR-N4CXSA→SR-T5BCSA', 'SR-N5CXSA→SR-T5BCSA', 'SR-N8CXSA→SR-T9BCSA',
+  'SRD-N4→SRD-T5', 'SRD-N5→SRD-T5', 'SRD-N8→SRD-T9', 'SRD-N4CX→SRD-T5BC',
+  'SRD-N5CX→SRD-T5BC', 'SRD-N8CX→SRD-T9BC', 'SRD-N4SA→SRD-T5SA', 'SRD-N5SA→SRD-T5SA',
+  'SRD-N8SA→SRD-T9SA', 'SRD-N4CXSA→SRD-T5BCSA', 'SRD-N5CXSA→SRD-T5BCSA', 'SRD-N8CXSA→SRD-T9BCSA',
+  'SRL-N4→SRL-T5', 'SRL-N4CX→SRL-T5BC', 'SRLD-N4→SRLD-T5', 'SRLD-N4CX→SRLD-T5BC',
+  'SR-N4JH→SR-T5JH', 'SR-N5JH→SR-T5JH', 'SR-N8JH→SR-T9JH', 'SR-N4CXJH→SR-T5BCJH',
+  'SR-N5CXJH→SR-T5BCJH', 'SR-N8CXJH→SR-T9BCJH', 'SR-N4JHSA→SR-T5JHSA', 'SR-N5JHSA→SR-T5JHSA',
+  'SR-N8JHSA→SR-T9JHSA', 'SR-N4CXJHSA→SR-T5BCJHSA', 'SR-N5CXJHSA→SR-T5BCJHSA', 'SR-N8CXJHSA→SR-T9BCJHSA',
+  'SRD-N4JH→SRD-T5JH', 'SRD-N5JH→SRD-T5JH', 'SRD-N8JH→SRD-T9JH', 'SRD-N4CXJH→SRD-T5BCJH',
+  'SRD-N5CXJH→SRD-T5BCJH', 'SRD-N8CXJH→SRD-T9BCJH', 'SRD-N4JHSA→SRD-T5JHSA', 'SRD-N5JHSA→SRD-T5JHSA',
+  'SRD-N8JHSA→SRD-T9JHSA', 'SRD-N4CXJHSA→SRD-T5BCJHSA', 'SRD-N5CXJHSA→SRD-T5BCJHSA', 'SRD-N8CXJHSA→SRD-T9BCJHSA',
+  'SR-N4LC→SR-T5LC', 'SR-N5LC→SR-T5LC', 'SR-N8LC→SR-T9LC', 'SR-N4CXLC→SR-T5BCLC',
+  'SR-N5CXLC→SR-T5BCLC', 'SR-N8CXLC→SR-T9BCLC', 'SR-N4LCSA→SR-T5LCSA', 'SR-N5LCSA→SR-T5LCSA',
+  'SR-N8LCSA→SR-T9LCSA', 'SR-N4CXLCSA→SR-T5BCLCSA', 'SR-N5CXLCSA→SR-T5BCLCSA', 'SR-N8CXLCSA→SR-T9BCLCSA',
+  'SR-N4DL→SR-T5DL', 'SR-N8DL→SR-T9DL', 'SR-N4FN→SR-T5FN', 'SR-N8FN→SR-T9FN',
+  'SRL-N4FN→SRL-T5FN', 'SRLD-N4FN→SRLD-T5FN',
+];
+const mitPairs = MIT_SR_SUCCESSORS.map((p) => p.split('→'));
+const mitId = (model) => `MIT-${model.replace(/[^A-Z0-9]/g, '')}`;
+const MIT_OLD_IDS = mitPairs.map(([from]) => mitId(from));
+const MIT_NEW_IDS = [...new Set(mitPairs.map(([, to]) => mitId(to)))];
+const WANT_IDS = [...FIRST_IDS, ...MIT_OLD_IDS, ...MIT_NEW_IDS];
+check(`登録は ${WANT_IDS.length} 件（D110 の4件・MM2XP-JE・三菱の旧形 ${MIT_OLD_IDS.length} 件・代替 ${MIT_NEW_IDS.length} 件）で、id は宣言どおり（登録順）`,
+  JSON.stringify(all.map((d) => d.id)) === JSON.stringify(WANT_IDS),
+  `宣言に無い: ${all.map((d) => d.id).filter((id) => !WANT_IDS.includes(id)).join('・')} ／ data に無い: ${WANT_IDS.filter((id) => !byId.has(id)).join('・')}`);
 check('5件がそろっている（以下の検査の前提）', !!(SH_4A && SH_2A2B && SCH4XG && MY4ZN && MM2XP));
 
 {
@@ -88,9 +123,48 @@ check('5件がそろっている（以下の検査の前提）', !!(SH_4A && SH_
   check(`型式単位の ${single.length} 件（MM2XP-JE を除く）はすべて、接点の数 a・b・c（整数）・コイルの表記・取付の形（適用ソケットか取付穴のどちらか一方）を持つ`,
     single.length === 3 && bad.length === 0, bad.map((d) => d.model).join('・'));
   const series = all.filter(isSeriesScope);
-  check('シリーズ単位は SCH4XG の1件だけで、接点の構成・コイル電圧を持たない（注文の記号で選ぶため。D110 7-1）',
-    series.length === 1 && series[0] === SCH4XG && !('contacts' in SCH4XG.specs) && !('coilVoltage' in SCH4XG.specs),
-    series.map((d) => d.model).join('・'));
+  // 三菱の SR 系は、形名だけではコイル電圧と接点の構成が決まらない（仕様ページの接点構成が複数・コイル電圧の記載なし）ので
+  // シリーズ単位。SCH4XG と同じく、決まらない値（接点の構成・コイル電圧・取付）を持たせない
+  const wantSeries = [SCH4XG, ...[...MIT_OLD_IDS, ...MIT_NEW_IDS].map((id) => byId.get(id))];
+  const holdsUndetermined = series.filter((d) => ['contacts', 'coilVoltage', 'sockets', 'mountHolePatterns'].some((k) => k in (d.specs ?? {}))
+    && d !== SCH4XG);
+  check(`シリーズ単位は SCH4XG と三菱の SR 系 ${wantSeries.length - 1} 件だけで、接点の構成・コイル電圧を持たない（注文の記号で選ぶため。D110 7-1）。三菱の分は取付も持たない`,
+    series.length === wantSeries.length && wantSeries.every((d) => series.includes(d))
+      && series.every((d) => !('contacts' in d.specs) && !('coilVoltage' in d.specs)) && holdsUndetermined.length === 0,
+    `${series.length} 件 ／ 値を持つ: ${holdsUndetermined.map((d) => d.model).join('・')}`);
+}
+
+{
+  /*
+   * 三菱 SR-N 系の旧形と代替（D120 順番表8）。旧形はすべて生産終了で、後継は表の代替品。
+   * 向きは2つ見る：宣言 → data（宣言した旧形が data にあり、後継が宣言の代替品）と、data → 宣言（三菱のリレーで後継を持つものは
+   * すべて宣言にある。表に無い対応を足すと落ちる）。代替品は現行品（仕様ページで発売中）なので、生産終了・後継の印を持たない。
+   */
+  const mit = all.filter((d) => d.maker === '三菱電機');
+  const wrong = mitPairs.filter(([from, to]) => {
+    const r = byId.get(mitId(from));
+    return !r || r.model !== from || r.discontinued !== true || byId.get(r.successorId)?.model !== to;
+  });
+  const undeclared = mit.filter((d) => d.successorId && !MIT_SR_SUCCESSORS.includes(`${d.model}→${byId.get(d.successorId)?.model}`));
+  check(`三菱の旧形 ${MIT_OLD_IDS.length} 件はすべて生産終了で、後継は表の代替品（宣言 ${MIT_SR_SUCCESSORS.length} 本と一致。宣言に無い後継 0 本）`,
+    MIT_SR_SUCCESSORS.length > 0 && wrong.length === 0 && undeclared.length === 0,
+    `食い違い: ${wrong.map((p) => p.join('→')).join('・')} ／ 宣言に無い: ${undeclared.map((d) => d.model).join('・')}`);
+  const newBad = MIT_NEW_IDS.map((id) => byId.get(id)).filter((d) => !d || 'discontinued' in d || 'successorId' in d);
+  check(`三菱の代替 ${MIT_NEW_IDS.length} 件は生産終了・後継の印を持たない（仕様ページで発売中）`,
+    MIT_NEW_IDS.length > 0 && newBad.length === 0, newBad.map((d) => d?.model).join('・'));
+  /*
+   * 出典はメーカー公式だけ（D120）。三菱の全件で、型式と仕様の根拠が verified で、URL が三菱電機のサイトであることを見る。
+   * 仕様の URL は形名ごとの仕様ページ（detail.page の id=spec）で、型式の URL とは別に持つ。
+   */
+  const MIT_SITE = 'https://www.mitsubishielectric.co.jp/fa/products/';
+  const srcBad = mit.filter((d) => d.evidence?.model?.state !== 'verified' || !String(d.evidence.model.srcUrl).startsWith(MIT_SITE)
+    || d.evidence?.specs?.state !== 'verified' || !String(d.evidence.specs.srcUrl).startsWith(`${MIT_SITE}faspec/detail.page?kisyu=/lvsw&formNm=`)
+    || !String(d.evidence.specs.srcUrl).endsWith('&id=spec') || !d.evidence.specs.srcNote.includes(`${d.model} の仕様ページ`));
+  check(`三菱の ${mit.length} 件は、型式と仕様の根拠が verified で、出典は三菱電機 FA のページ（仕様は形名ごとの仕様ページ）`,
+    mit.length === WANT_IDS.length - FIRST_IDS.length && srcBad.length === 0, srcBad.map((d) => d.model).join('・'));
+  // 生産終了の日付は表の値を note に書く（D120。専用のキーはまだ無い）
+  const noDate = MIT_OLD_IDS.map((id) => byId.get(id)).filter((d) => !/受注終了日 \d{4}\/\d{2}\/\d{2}・生産終了日 \d{4}\/\d{2}\/\d{2}/.test(d?.note ?? ''));
+  check(`三菱の旧形 ${MIT_OLD_IDS.length} 件の note に、表の受注終了日・生産終了日がある`, noDate.length === 0, noDate.map((d) => d?.model).join('・'));
 }
 
 /** 全型式で段を作る。例外（`todoOrder` の抜けなど）はここで1回だけ拾う */
@@ -101,7 +175,7 @@ const tiersById = new Map(all.map((m) => {
     return [m.id, { successor: [], exact: [], classMatch: [], rework: [] }];
   }
 }));
-check(`全 ${all.length} 型式で、段が例外で止まらずに作れる`, all.length === 5 && !tiersError, tiersError);
+check(`全 ${all.length} 型式で、段が例外で止まらずに作れる`, all.length === WANT_IDS.length && !tiersError, tiersError);
 const edges = { successor: [], exact: [], classMatch: [], rework: [] };
 for (const m of all) for (const t of Object.keys(edges)) for (const c of tiersById.get(m.id)[t]) edges[t].push(`${m.model}→${c.model}`);
 
@@ -109,7 +183,7 @@ for (const m of all) for (const t of Object.keys(edges)) for (const c of tiersBy
  * 段の本数（実データ）。全部 0 本になる理由：
  * - SH-4/G の 4a と 2a2b は、どちらも c 接点を持たず、互いの b・a をまかなえない（下の検査）
  * - MY4ZN DC24 はソケット形で、SH-4/G は取付穴形（取付の形が違う）
- * - SCH4XG はシリーズ単位で、コアが基準にも候補にもしない（`computeCompatibles`・`tiersOf`）
+ * - SCH4XG と三菱の SR 系はシリーズ単位で、コアが基準にも候補にもしない（`computeCompatibles`・`tiersOf`）
  * - MM2XP-JE は取付と接点の値を持たないので、どの組でも候補の条件を満たさない（値が片方に無い組は出さない）
  * 型式が増えて本数が変わったら、この期待値を理由ごと直す。
  */
@@ -311,6 +385,17 @@ check('実データの段は、後継 0本・すべて一致 0本・分類一致
   const seriesNote = cat.emptyNote(SCH4XG);
   check('シリーズ単位の基準機（SCH4XG）の0件の説明は、条件ではなく「シリーズ単位なので基準にしていない」ことを言う',
     seriesNote.includes('シリーズ単位') && seriesNote.includes('基準にしていません') && !seriesNote.includes('取付の形'), seriesNote);
+  /*
+   * 三菱の旧形はシリーズ単位どうしの後継（SR-N4 → SR-T5）。③は候補0件で、0件の説明はシリーズ単位の文になる。
+   * 問いは接点の数と端子番号の1つだけ（旧形も代替も取付穴・極性を持たないので、後継の取付穴・極性の問いは作れない）。
+   */
+  const srn4 = byId.get('MIT-SRN4');
+  const t = tiersById.get('MIT-SRN4');
+  const qs = srn4 ? cat.fieldQuestions(srn4) : [];
+  check('三菱 SR-N4（シリーズ単位・後継 SR-T5）の③は全段0件、0件の説明はシリーズ単位の文、問いは接点の数と端子番号の1つだけ',
+    !!srn4 && byId.get(srn4.successorId)?.model === 'SR-T5' && !!t && Object.values(t).every((v) => v.length === 0)
+      && cat.emptyNote(srn4) === seriesNote && qs.length === 1 && qs[0] === '今使っている接点（a・b・c）の数と、その端子番号',
+    `問い: ${qs.join(' ／ ')}`);
 }
 
 {
