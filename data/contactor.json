@@ -4591,5 +4591,1055 @@
         "srcNote": "定格と操作コイルは銘板の表記だけで、メーカーの資料で確かめていない（D105・D114）。"
       }
     }
+  },
+  {
+    "id": "MIT-SA10",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-A10",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST10",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-A シリーズの形名 S-A10 の推奨代替品は S-T10（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A10｜S-K10｜S-T10」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SK10",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-K10",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST10",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-K シリーズの形名 S-K10 の推奨代替品は S-T10（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A10｜S-K10｜S-T10」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SA11",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-A11",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST12",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-A シリーズの形名 S-A11 の推奨代替品は S-T12（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A11｜S-K11｜S-T12」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SK11",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-K11",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST12",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-K シリーズの形名 S-K11 の推奨代替品は S-T12（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A11｜S-K11｜S-T12」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SA12",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-A12",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST12",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-A シリーズの形名 S-A12 の推奨代替品は S-T12（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A12｜S-K12｜S-T12」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SK12",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-K12",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST12",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-K シリーズの形名 S-K12 の推奨代替品は S-T12（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A12｜S-K12｜S-T12」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SK18",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-K18",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST20",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-K シリーズの形名 S-K18 の推奨代替品は S-T20（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「-｜S-K18｜S-T20」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SK19",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-K19",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST20",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-K シリーズの形名 S-K19 の推奨代替品は S-T20（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「-｜S-K19｜S-T20」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SA20",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-A20",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST20",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-A シリーズの形名 S-A20 の推奨代替品は S-T20（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A20｜S-K20｜S-T20」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SK20",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-K20",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST20",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-K シリーズの形名 S-K20 の推奨代替品は S-T20（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A20｜S-K20｜S-T20」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SA21",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-A21",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST21",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-A シリーズの形名 S-A21 の推奨代替品は S-T21（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A21｜S-K21｜S-T21」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SA25",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-A25",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST25",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-A シリーズの形名 S-A25 の推奨代替品は S-T25（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A25｜S-K25｜S-T25」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SK25",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-K25",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST25",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-K シリーズの形名 S-K25 の推奨代替品は S-T25（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A25｜S-K25｜S-T25」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SK28",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-K28",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST32",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-K シリーズの形名 S-K28 の推奨代替品は S-T32（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「-｜S-K28｜S-T32」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SA35",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-A35",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST35",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-A シリーズの形名 S-A35 の推奨代替品は S-T35（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A35｜S-K35｜S-T35」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SK35",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-K35",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST35",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-K シリーズの形名 S-K35 の推奨代替品は S-T35（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A35｜S-K35｜S-T35」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SK38",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-K38",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST35",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-K シリーズの形名 S-K38 の推奨代替品は S-T35（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「-｜S-K38｜S-T35」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SK48",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-K48",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST50",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-K シリーズの形名 S-K48 の推奨代替品は S-T50（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「-｜S-K48｜S-T50」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SA50",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-A50",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST50",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-A シリーズの形名 S-A50 の推奨代替品は S-T50（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A50｜S-K50｜S-T50」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SK50",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-K50",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST50",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-K シリーズの形名 S-K50 の推奨代替品は S-T50（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A50｜S-K50｜S-T50」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SA60",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-A60",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST65",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-A シリーズの形名 S-A60 の推奨代替品は S-T65（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A60｜-｜S-T65」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SA65",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-A65",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST65",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-A シリーズの形名 S-A65 の推奨代替品は S-T65（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A65｜S-K65｜S-T65」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SA80",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-A80",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST80",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-A シリーズの形名 S-A80 の推奨代替品は S-T80（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A80｜S-K80｜S-T80」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SK80",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-K80",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST80",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-K シリーズの形名 S-K80 の推奨代替品は S-T80（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A80｜S-K80｜S-T80」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SK95",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-K95",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-ST100",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-K シリーズの形名 S-K95 の推奨代替品は S-T100（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「-｜S-K95｜S-T100」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SA100",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-A100",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SN125",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-A シリーズの形名 S-A100 の推奨代替品は S-N125（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A100｜S-K100｜S-N125」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SK100",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-K100",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SN125",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-K シリーズの形名 S-K100 の推奨代替品は S-N125（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A100｜S-K100｜S-N125」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SA120",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-A120",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SN125",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-A シリーズの形名 S-A120 の推奨代替品は S-N125（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A120｜-｜S-N125」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SA150",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-A150",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SN150",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-A シリーズの形名 S-A150 の推奨代替品は S-N150（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A150｜S-K150｜S-N150」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SK150",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-K150",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SN150",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-K シリーズの形名 S-K150 の推奨代替品は S-N150（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A150｜S-K150｜S-N150」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SK180",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-K180",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SN180",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-K シリーズの形名 S-K180 の推奨代替品は S-N180（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「-｜S-K180｜S-N180」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SA220",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-A220",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SN220",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-A シリーズの形名 S-A220 の推奨代替品は S-N220（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A220｜S-K220｜S-N220」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SK220",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-K220",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SN220",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-K シリーズの形名 S-K220 の推奨代替品は S-N220（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A220｜S-K220｜S-N220」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SA300",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-A300",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SN300",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-A シリーズの形名 S-A300 の推奨代替品は S-N300（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A300｜S-K300｜S-N300」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SK300",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-K300",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SN300",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-K シリーズの形名 S-K300 の推奨代替品は S-N300（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A300｜S-K300｜S-N300」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SA400",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-A400",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SN400",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-A シリーズの形名 S-A400 の推奨代替品は S-N400（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A400｜S-K400｜S-N400」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SK400",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-K400",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SN400",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-K シリーズの形名 S-K400 の推奨代替品は S-N400（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A400｜S-K400｜S-N400」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SA401",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-A401",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SN400",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-A シリーズの形名 S-A401 の推奨代替品は S-N400（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A401｜-｜S-N400」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SA600",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-A600",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SN600AB",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-A シリーズの形名 S-A600 の推奨代替品は S-N600AB（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A600｜S-K600｜S-N600AB」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SK600",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-K600",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SN600AB",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-K シリーズの形名 S-K600 の推奨代替品は S-N600AB（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A600｜S-K600｜S-N600AB」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SA800",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-A800",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SN800AB",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-A シリーズの形名 S-A800 の推奨代替品は S-N800AB（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A800｜S-K800｜S-N800AB」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SK800",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-K800",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SN800AB",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表で、MS-K シリーズの形名 S-K800 の推奨代替品は S-N800AB（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁接触器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁接触器」の行「S-A800｜S-K800｜S-N800AB」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
   }
 ]
