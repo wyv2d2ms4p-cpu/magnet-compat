@@ -2349,6 +2349,8 @@ check('後継が生産中の S-N18 の②の注意書きは「後継は S-T20 �
  * **連鎖の終わりまで生産終了なら、その先の登録が無いことを言う（設計 4章）。**
  *
  * 今の実データには当たる型式が無い（PR-B2 の TH-K60KP → TH-N60KP で初めて現れる）。
+ * （2026-12-17）TH-N60KP に後継 TH-T65KP を付けた（D121）ので、TH-K60KP の形も実データから無くなった。
+ * 仮想のレコードで見る作りは、この変化でも対象0件にならないためにも要る。
  * 実データを歩く形にすると対象0件で通ってしまうので、`phasesMatch`・`dims` の検査と同じく
  * 仮想のレコードを検査の中だけで作り（`data/` には入れない）、`discontinuedNote` に直接掛ける。
  * S-2S と S-N10 を複製し、S-N10 の後継だけを外して「S-N10 で連鎖が終わる」形にする。
@@ -3214,28 +3216,40 @@ check('S-K65 の②の後継品の欄が S-K65 → S-N65 → S-T65 で、③は�
   `欄: ${sk65Chain} / ③: ${sk65Cards.map((c) => `${c.model}${c.succ ? '（後継）' : ''}`).join(', ') || '0件'}`);
 
 /**
- * **KP の3型式の③は全段0件で、0件パネルが出る（検査8）。**
+ * **KP の3型式の後継は三菱の生産終了品（代替機種）の表どおりで、③はその1件だけ（検査8。D121）。**
  *
- * KP の後継（KP どうしの代替形名）は資料に無く、整定範囲も資料で確かめていない（設計 3-1・3-2）。
- * そのどちらかを推測で足すと③に候補が出るので、ここで落ちる。
- * カードが無いことだけを見ると、画面に着けなかったときも0件で通るので、0件パネルが出ていることも要求する。
+ * 以前は「KP の後継は資料に無い」ので③は全段0件だった（設計 3-1）。生産終了品（代替機種）の表（S11）に
+ * KP の行が1件ずつ載っていたので、依頼者の決定（2026-12-17）で後継を付けた（設計 18章）。
+ * 整定範囲は今も資料で確かめていないので、判定による候補は出ない。推測の整定範囲を足すと③に
+ * 候補が並び、ここで落ちる（以前の検査8 が止めていた壊れ方を引き続き止める）。
+ * ②の注記には、表の受注終了日・生産終了日と、TH-N20KP・TH-N20TAKP の行だけにある補足
+ * 「TH-T形とS-N形を組合せて電磁開閉器とすることはできません」が出ることも見る。補足の無い TH-N60KP に
+ * 補足を書くと、表に無いことを画面が言うので落とす。
  */
-const kpEmpty = [];
-for (const q of ['TH-N20KP', 'TH-N20TAKP', 'TH-N60KP']) {
+const KP_SUCC = [['TH-N20KP', 'TH-T25KP', true], ['TH-N20TAKP', 'TH-T50KP', true], ['TH-N60KP', 'TH-T65KP', false]];
+const KP_HOSOKU = 'TH-T形とS-N形を組合せて電磁開閉器とすることはできません';
+const kpSucc = [];
+for (const [q, succ, hosoku] of KP_SUCC) {
   await legacyJump(q);
+  const note = await confirmNote();
+  const chain = (await page.textContent('.cmp-info > span')).replace(/\s+/g, ' ').trim();
   await page.click('[data-act="step"][data-v="3"]');
   await page.waitForSelector('.result-head');
-  kpEmpty.push({
-    q,
-    head: (await page.textContent('.result-head .mono')).trim(),
-    cards: (await page.$$('#app .card')).length,
-    zones: (await page.$$('#app .zone-head')).length,
-    panel: await emptyNoteText(),
-  });
+  const cards = await page.$$eval('.card', (els) => els.map((e) => ({
+    model: e.querySelector('.model').textContent.trim(),
+    succ: !!e.querySelector('.badge.b-succ'),
+  })));
+  kpSucc.push({ q, succ, hosoku, note, chain, cards, head: (await page.textContent('.result-head .mono')).trim() });
 }
-check('TH-N20KP・TH-N20TAKP・TH-N60KP の③は全段0件で0件パネルが出る',
-  kpEmpty.every((r) => r.head === r.q && r.cards === 0 && r.zones === 0 && r.panel.includes('互換品候補は見つかりませんでした')),
-  kpEmpty.map((r) => `${r.q}: 画面 ${r.head} / カード ${r.cards} / 見出し ${r.zones} / パネル ${r.panel ? 'あり' : 'なし'}`).join(' / '));
+check('TH-N20KP・TH-N20TAKP・TH-N60KP の後継品の欄が生産終了品（代替機種）の表の代替品（TH-T25KP・TH-T50KP・TH-T65KP）を指し、③はメーカー指定の後継品の1件だけ',
+  kpSucc.every((r) => r.head === r.q && r.chain === `${r.q} → ${r.succ}`
+    && r.cards.length === 1 && r.cards[0].model === r.succ && r.cards[0].succ),
+  kpSucc.map((r) => `${r.q}: 欄 ${r.chain} / ③ ${r.cards.map((c) => `${c.model}${c.succ ? '（後継）' : ''}`).join(', ') || '0件'}`).join(' / '));
+check('KP の3型式の②の注記が受注終了日 2017/01/31・生産終了日 2017/02/28 を言い、表の補足は補足のある TH-N20KP・TH-N20TAKP にだけ出る',
+  kpSucc.every((r) => r.note.includes('受注終了日は 2017/01/31、生産終了日は 2017/02/28')
+    && r.note.includes(KP_HOSOKU) === r.hosoku
+    && !r.note.includes('という記載から読んだもの')),
+  kpSucc.map((r) => `${r.q}: ${r.note || '注記なし'}`).join(' / '));
 
 /** ②の note 枠（`.note`）の全文。枠が無ければ空文字 */
 async function confirmNote() {
@@ -3298,7 +3312,8 @@ check(`新しく登録した旧形 ${legacyDims.filter((r) => r.inData).length} 
 /**
  * **KP の3型式の注記が、母体の型式で検索するよう案内し、その案内が実際に当たること（D75）。**
  *
- * KP の型式の③は全段0件（検査8）なので、KP を打った人は②の注記の最後の1文で母体の画面へ向かう。
+ * KP の型式の③は後継の1件だけで、整定範囲の近い候補は出ない（検査8）。整定範囲で比べた候補を見たい人は、
+ * ②の注記の最後の1文で母体の画面へ向かう（D75。後継を付けた D121 のあとも残した。設計 18-3）。
  * 文があることに加えて、案内どおりに母体を打つと母体の②に直行し（KP の付いた型式や曖昧一致リストに
  * 落ちない）、その後継が文の名乗る代替であることまで見る。母体の後継が変われば文が嘘になるので落とす。
  * 案内の文の型式名は、文を書いた依頼者の決定（設計 D75）のとおりにここで持つ。
@@ -3788,6 +3803,112 @@ check('寸法未確認なら外形図を描かず理由を明示する', noSvg &
   check(`資料を持たない ${PROBES.map((p) => p.model).join('・')} の②と、${PROBES.filter((p) => p.result).map((p) => p.model).join('・')} の③の`
     + `資料を持たない候補カード（${noneCards} 枚）に資料ボタンの枠が出ない`,
   noneBad.length === 0, noneBad.join(' / '));
+
+  /*
+   * 仕様資料（`spec`。D119 追記 2026-12-16）を、配布物そのものの画面で見る。
+   *
+   * 実データに spec はまだ1件も無い（別の作業で入る）。実データだけを見ると「spec のボタンを出す」ことは
+   * 確かめようがなく、宣言から spec を消しても smoke は通る。そこで dist/index.html の写しを一時フォルダに作り、
+   * 埋め込みデータ（EMBEDDED_DEVICES）のインバータ全件に仮の仕様資料を1件ずつ足して開く。
+   * dist/ と data/ は書き換えない（写しは最後に消す）。
+   *
+   * test:ext の仮データ（ダミーのカテゴリ）ではなくここでも見るのは、実データのレコードは既に配線・パラメータを
+   * 持っていて、そこに仕様資料が加わったときに既にある2つのボタンの並びと文が崩れないかは実データでしか見られないため。
+   * 基準機は代表の FR-E720-1.5K（配線・パラメータを持つ）。③は出た候補カードをすべて見る（0枚なら落とす。空振りさせない）。
+   * 仮の資料の url は型式ごとに変え（id を入れる）、③のカードに出たのがそのカードの型式の資料であることまで見る。
+   */
+  const fsMod = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const { docLinkProblems } = await import('./schema-map.mjs');
+  const { DOC_LINK_KINDS } = await import('../src/core/doclinks.mjs');
+  // 並びは宣言から作らずに書き下す（test-extensibility.mjs の DOC_KIND_ORDER と同じ理由：宣言から作ると並びを検査しない）
+  const KIND_ORDER = ['spec', 'wiring', 'parameter', 'replacement'];
+  const specOf = (r) => ({
+    kind: 'spec', title: `スモーク用 仕様 ${r.model}`,
+    url: `https://www.mitsubishielectric.co.jp/smoke-spec/${encodeURIComponent(r.id)}.pdf#page=14`,
+    page: 'p.12（PDF 14/60）', section: '定格・外形', checkedAt: '2026-12-16',
+  });
+  const distHtml = readDocData(join(ROOT, 'dist', 'index.html'), 'utf8');
+  const EMB = /const EMBEDDED_DEVICES = (.*?);\nconst EMBEDDED_REFERENCE/s;
+  const embMatch = EMB.exec(distHtml);
+  const specBad = [];
+  let specCards = 0;
+  if (!embMatch) specBad.push('dist/index.html に EMBEDDED_DEVICES の行が見つからない … build.mjs の埋め込みの形が変わった');
+  else {
+    const devs = JSON.parse(embMatch[1]);
+    const specByModel = new Map();
+    for (const d of devs) {
+      if (d.category !== 'inverter') continue;
+      const s = specOf(d);
+      // 仕様資料を末尾に足す。データの順のまま出す実装なら仕様が最後に出て、下の並びの検査で落ちる
+      d.docLinks = [...(Array.isArray(d.docLinks) ? d.docLinks : []), s];
+      specByModel.set(d.model, s);
+      // 検査では落ちるデータで画面が通る、という食い違いを作らない（verify-data と同じ判定）
+      for (const p of docLinkProblems(d.docLinks, DOC_LINK_KINDS.map((k) => k.id))) specBad.push(`仮の資料 ${d.model}: ${p}`);
+    }
+    const specDir = fsMod.mkdtempSync(join(tmpdir(), 'magnet-smoke-spec-'));
+    // 途中で例外が出ても写しを残さない
+    try {
+      const specFile = join(specDir, 'index.html');
+      // build.mjs の embedJson と同じく `<` を `\u003c` に直す（</script> で埋め込みが切れないように）
+      fsMod.writeFileSync(specFile, distHtml.replace(embMatch[1], () => JSON.stringify(devs).replace(/</g, '\\u003c')));
+      // JSエラーの検査はこれより前に済んでいるので、写しの画面で出たエラーはここで拾う
+      const errsBefore = consoleErrors.length;
+      await page.goto(pathToFileURL(specFile).href);
+      await page.waitForSelector('.chiprow');
+
+      const base = recs.find((x) => x.model === 'FR-E720-1.5K');
+      const readBtns = (scope) => page.$$eval(`${scope} .doc-links a`, (els) => els.map((a) => ({
+        kind: a.dataset.kind, href: a.getAttribute('href'), target: a.getAttribute('target'),
+        text: a.textContent.replace(/\s+/g, ' ').trim() })));
+      const line = (label, l) => `${label} ${[l.title, l.page, l.section].filter(Boolean).join(' ')}`;
+      /** 1枠分のボタンを見る。want は宣言の種類ごとのデータ（仕様は仮の資料） */
+      const judge = (where, got, want) => {
+        const kinds = got.map((g) => g.kind);
+        const order = KIND_ORDER.filter((k) => kinds.includes(k));
+        if (kinds.join(',') !== order.join(',')) specBad.push(`${where}: 並び ${kinds.join('→')}（${order.join('→')} のはず）`);
+        if (kinds[0] !== 'spec') specBad.push(`${where}: 先頭が ${kinds[0] || 'なし'}（仕様資料のはず）`);
+        if (got.length !== want.length) specBad.push(`${where}: ボタン ${got.length} 個（データ ${want.length} 件）`);
+        for (const l of want) {
+          const btn = got.find((g) => g.kind === l.kind && g.href === l.url);
+          if (!btn) { specBad.push(`${where}: ${l.kind} のボタンが無い（${l.url}）`); continue; }
+          if (btn.target !== '_blank') specBad.push(`${where}: ${l.kind} の target ${btn.target}`);
+          if (l.kind === 'spec' && !btn.text.startsWith(line('仕様資料', l))) {
+            specBad.push(`${where}: 文「${btn.text}」が「${line('仕様資料', l)}」で始まらない`);
+          }
+          if (l.kind !== 'spec' && !btn.text.includes(l.page)) specBad.push(`${where}: ${l.kind} の文にページ ${l.page} が無い`);
+        }
+      };
+      if (!base) specBad.push('FR-E720-1.5K が data/inverter.json に無い');
+      else if (!(await openConfirm(base))) specBad.push('FR-E720-1.5K: ②に到達しない');
+      else {
+        // ②：仕様（仮）＋実データの配線・パラメータ。既にある2つは実データのまま、仕様の後ろに出る
+        judge('② FR-E720-1.5K', await readBtns('#app'), [specByModel.get(base.model), ...base.docLinks.filter((l) => l.kind !== 'replacement')]);
+        await page.click('[data-act="step"][data-v="3"]');
+        await page.waitForSelector('#app .card, #app .empty-note');
+        // カードごとにボタンを読む（カードの中だけを見る。基準機の②のボタンや他のカードの資料を数えない）
+        const cards = await page.$$eval('#app .card', (els) => els.map((e) => ({
+          model: e.querySelector('.model')?.textContent.trim(),
+          btns: [...e.querySelectorAll('.doc-links a')].map((a) => ({
+            kind: a.dataset.kind, href: a.getAttribute('href'), target: a.getAttribute('target'),
+            text: a.textContent.replace(/\s+/g, ' ').trim() })),
+        })));
+        specCards = cards.length;
+        if (!cards.length) specBad.push('FR-E720-1.5K: ③に候補カードが無い … 候補の出る型式に替える');
+        for (const c of cards) {
+          const r = recs.find((x) => x.model === c.model);
+          if (!r) { specBad.push(`③ ${c.model}: data/inverter.json に無い`); continue; }
+          judge(`③ ${c.model}`, c.btns, [specByModel.get(r.model), ...(r.docLinks || [])]);
+        }
+      }
+      if (consoleErrors.length > errsBefore) specBad.push(`写しの画面で JS エラー: ${consoleErrors[errsBefore]}`);
+    } finally {
+      fsMod.rmSync(specDir, { recursive: true, force: true });
+    }
+  }
+  check(`仕様資料（spec）を足した写しの画面で、FR-E720-1.5K の②と③の候補カード（${specCards} 枚）に仕様資料のボタンが先頭に出て`
+    + `（${KIND_ORDER.join(' → ')}）、文が「仕様資料 資料名 ページ 節」の形、既にある配線・パラメータのボタンはデータどおり`,
+  specBad.length === 0, specBad.join(' / '));
 }
 
 await browser.close();
