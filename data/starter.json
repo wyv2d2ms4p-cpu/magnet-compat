@@ -1274,5 +1274,1095 @@
         "state": "verified"
       }
     }
+  },
+  {
+    "id": "MIT-MSON150",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-N150",
+    "modelStatus": "catalog-confirmed",
+    "note": "MSO-A150・MSO-K150 の代替品として登録した（三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表、D120 順番表9）。仕様から探すの特長ページの発売状況は「発売中」（2026-12-17 時点）、概要は「代表定格150A(AC-3級　AC200V)　AC操作　サーマル2素子」。サーマルリレー保護モードは「2素子付（過負荷・拘束保護）」（仕様ページ）。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 150,
+      "ratedPowerKW": 37,
+      "aux": {
+        "a": 2,
+        "b": 2
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=STARTOR_MSO-N150_4544",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）の「電磁開閉器」の表で、MSO-A150・MSO-K150 の行の推奨代替品の欄に形名がある（2026-12-17 に読んだ）。型式の実在は三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=STARTOR_MSO-N150_4544）の基本情報「発売状況 発売中」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=STARTOR_MSO-N150_4544&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の MSO-N150 の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」150、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」37、「接点構成（有効） / 補助接点（標準）」2a2b。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSON180",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-N180",
+    "modelStatus": "catalog-confirmed",
+    "note": "MSO-K180 の代替品として登録した（三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表、D120 順番表9）。仕様から探すの特長ページの発売状況は「発売中」（2026-12-17 時点）、概要は「代表定格180A(AC-3級　AC200V)　AC操作　サーマル2素子」。サーマルリレー保護モードは「2素子付（過負荷・拘束保護）」（仕様ページ）。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 180,
+      "ratedPowerKW": 45,
+      "aux": {
+        "a": 2,
+        "b": 2
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=STARTOR_MSO-N180_4545",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）の「電磁開閉器」の表で、MSO-K180 の行の推奨代替品の欄に形名がある（2026-12-17 に読んだ）。型式の実在は三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=STARTOR_MSO-N180_4545）の基本情報「発売状況 発売中」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=STARTOR_MSO-N180_4545&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の MSO-N180 の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」180、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」45、「接点構成（有効） / 補助接点（標準）」2a2b。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSON220",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-N220",
+    "modelStatus": "catalog-confirmed",
+    "note": "MSO-A220・MSO-K220 の代替品として登録した（三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表、D120 順番表9）。仕様から探すの特長ページの発売状況は「発売中」（2026-12-17 時点）、概要は「代表定格220A(AC-3級　AC200V)　AC操作　サーマル2素子」。サーマルリレー保護モードは「2素子付（過負荷・拘束保護）」（仕様ページ）。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 220,
+      "ratedPowerKW": 55,
+      "aux": {
+        "a": 2,
+        "b": 2
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=STARTOR_MSO-N220_4546",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）の「電磁開閉器」の表で、MSO-A220・MSO-K220 の行の推奨代替品の欄に形名がある（2026-12-17 に読んだ）。型式の実在は三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=STARTOR_MSO-N220_4546）の基本情報「発売状況 発売中」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=STARTOR_MSO-N220_4546&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の MSO-N220 の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」220、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」55、「接点構成（有効） / 補助接点（標準）」2a2b。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSON300",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-N300",
+    "modelStatus": "catalog-confirmed",
+    "note": "MSO-A300・MSO-K300 の代替品として登録した（三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表、D120 順番表9）。仕様から探すの特長ページの発売状況は「発売中」（2026-12-17 時点）、概要は「代表定格300A(AC-3級　AC200V)　AC操作　サーマル2素子」。サーマルリレー保護モードは「2素子付（過負荷・拘束保護）」（仕様ページ）。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 300,
+      "ratedPowerKW": 75,
+      "aux": {
+        "a": 2,
+        "b": 2
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=STARTOR_MSO-N300_4577",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）の「電磁開閉器」の表で、MSO-A300・MSO-K300 の行の推奨代替品の欄に形名がある（2026-12-17 に読んだ）。型式の実在は三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=STARTOR_MSO-N300_4577）の基本情報「発売状況 発売中」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=STARTOR_MSO-N300_4577&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の MSO-N300 の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」300、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」75、「接点構成（有効） / 補助接点（標準）」2a2b。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSON400",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-N400",
+    "modelStatus": "catalog-confirmed",
+    "note": "MSO-A400・MSO-K400・MSO-A401 の代替品として登録した（三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表、D120 順番表9）。仕様から探すの特長ページの発売状況は「発売中」（2026-12-17 時点）、概要は「代表定格400A(AC-3級　AC200V)　AC操作　サーマル2素子」。サーマルリレー保護モードは「2素子付（過負荷・拘束保護）」（仕様ページ）。定格は仕様ページの AC-3級（国内定格）AC200～220V の値。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 400,
+      "ratedPowerKW": 110,
+      "aux": {
+        "a": 2,
+        "b": 2
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=STARTOR_MSO-N400_4578",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）の「電磁開閉器」の表で、MSO-A400・MSO-K400・MSO-A401 の行の推奨代替品の欄に形名がある（2026-12-17 に読んだ）。型式の実在は三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=STARTOR_MSO-N400_4578）の基本情報「発売状況 発売中」。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=STARTOR_MSO-N400_4578&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の MSO-N400 の仕様ページ（2026-12-17 取得）の「製品仕様」交流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」400、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」110、「接点構成（有効） / 補助接点（標準）」2a2b。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。",
+        "checkedAt": "2026-12-17"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOA10",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-A10",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSOT10",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-A シリーズの形名 MSO-A10 の推奨代替品は MSO-T10（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「MSO-A10｜MSO-K10｜MSO-T10」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOK10",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-K10",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSOT10",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-K シリーズの形名 MSO-K10 の推奨代替品は MSO-T10（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「MSO-A10｜MSO-K10｜MSO-T10」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOA11",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-A11",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSOT12",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-A シリーズの形名 MSO-A11 の推奨代替品は MSO-T12（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「MSO-A11｜MSO-K11｜MSO-T12」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOK11",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-K11",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSOT12",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-K シリーズの形名 MSO-K11 の推奨代替品は MSO-T12（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「MSO-A11｜MSO-K11｜MSO-T12」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOA12",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-A12",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSOT12",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-A シリーズの形名 MSO-A12 の推奨代替品は MSO-T12（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「MSO-A12｜MSO-K12｜MSO-T12」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOK12",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-K12",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSOT12",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-K シリーズの形名 MSO-K12 の推奨代替品は MSO-T12（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「MSO-A12｜MSO-K12｜MSO-T12」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOK18",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-K18",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSOT20",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-K シリーズの形名 MSO-K18 の推奨代替品は MSO-T20（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「-｜MSO-K18｜MSO-T20」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOK19",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-K19",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSOT20",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-K シリーズの形名 MSO-K19 の推奨代替品は MSO-T20（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「-｜MSO-K19｜MSO-T20」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOA20",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-A20",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSOT20",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-A シリーズの形名 MSO-A20 の推奨代替品は MSO-T20（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「MSO-A20｜MSO-K20｜MSO-T20」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOK20",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-K20",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSOT20",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-K シリーズの形名 MSO-K20 の推奨代替品は MSO-T20（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「MSO-A20｜MSO-K20｜MSO-T20」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOA21",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-A21",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSOT21",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-A シリーズの形名 MSO-A21 の推奨代替品は MSO-T21（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「MSO-A21｜MSO-K21｜MSO-T21」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOK21",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-K21",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSOT21",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-K シリーズの形名 MSO-K21 の推奨代替品は MSO-T21（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「MSO-A21｜MSO-K21｜MSO-T21」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOA25",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-A25",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSOT25",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-A シリーズの形名 MSO-A25 の推奨代替品は MSO-T25（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「MSO-A25｜MSO-K25｜MSO-T25」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOK25",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-K25",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSOT25",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-K シリーズの形名 MSO-K25 の推奨代替品は MSO-T25（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「MSO-A25｜MSO-K25｜MSO-T25」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOA35",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-A35",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSOT35",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-A シリーズの形名 MSO-A35 の推奨代替品は MSO-T35（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「MSO-A35｜MSO-K35｜MSO-T35」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOK35",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-K35",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSOT35",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-K シリーズの形名 MSO-K35 の推奨代替品は MSO-T35（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「MSO-A35｜MSO-K35｜MSO-T35」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOA50",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-A50",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSOT50",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-A シリーズの形名 MSO-A50 の推奨代替品は MSO-T50（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「MSO-A50｜MSO-K50｜MSO-T50」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOK50",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-K50",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSOT50",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-K シリーズの形名 MSO-K50 の推奨代替品は MSO-T50（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「MSO-A50｜MSO-K50｜MSO-T50」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOA60",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-A60",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSOT65",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-A シリーズの形名 MSO-A60 の推奨代替品は MSO-T65（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「MSO-A60｜-｜MSO-T65」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOA65",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-A65",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSOT65",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-A シリーズの形名 MSO-A65 の推奨代替品は MSO-T65（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「MSO-A65｜MSO-K65｜MSO-T65」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOK65",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-K65",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSOT65",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-K シリーズの形名 MSO-K65 の推奨代替品は MSO-T65（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「MSO-A65｜MSO-K65｜MSO-T65」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOA80",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-A80",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSOT80",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-A シリーズの形名 MSO-A80 の推奨代替品は MSO-T80（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「MSO-A80｜MSO-K80｜MSO-T80」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOK80",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-K80",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSOT80",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-K シリーズの形名 MSO-K80 の推奨代替品は MSO-T80（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「MSO-A80｜MSO-K80｜MSO-T80」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOK95",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-K95",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSOT100",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-K シリーズの形名 MSO-K95 の推奨代替品は MSO-T100（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「-｜MSO-K95｜MSO-T100」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOA100",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-A100",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSON125",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-A シリーズの形名 MSO-A100 の推奨代替品は MSO-N125（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「MSO-A100｜MSO-K100｜MSO-N125」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOK100",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-K100",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSON125",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-K シリーズの形名 MSO-K100 の推奨代替品は MSO-N125（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「MSO-A100｜MSO-K100｜MSO-N125」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOA120",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-A120",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSON125",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-A シリーズの形名 MSO-A120 の推奨代替品は MSO-N125（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「MSO-A120｜-｜MSO-N125」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOA150",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-A150",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSON150",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-A シリーズの形名 MSO-A150 の推奨代替品は MSO-N150（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「MSO-A150｜MSO-K150｜MSO-N150」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOK150",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-K150",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSON150",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-K シリーズの形名 MSO-K150 の推奨代替品は MSO-N150（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「MSO-A150｜MSO-K150｜MSO-N150」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOK180",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-K180",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSON180",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-K シリーズの形名 MSO-K180 の推奨代替品は MSO-N180（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「-｜MSO-K180｜MSO-N180」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOA220",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-A220",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSON220",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-A シリーズの形名 MSO-A220 の推奨代替品は MSO-N220（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「MSO-A220｜MSO-K220｜MSO-N220」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOK220",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-K220",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSON220",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-K シリーズの形名 MSO-K220 の推奨代替品は MSO-N220（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「MSO-A220｜MSO-K220｜MSO-N220」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOA300",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-A300",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSON300",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-A シリーズの形名 MSO-A300 の推奨代替品は MSO-N300（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「MSO-A300｜MSO-K300｜MSO-N300」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOK300",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-K300",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSON300",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-K シリーズの形名 MSO-K300 の推奨代替品は MSO-N300（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「MSO-A300｜MSO-K300｜MSO-N300」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOA400",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-A400",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSON400",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-A シリーズの形名 MSO-A400 の推奨代替品は MSO-N400（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「MSO-A400｜MSO-K400｜MSO-N400」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOK400",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-K400",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSON400",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-K シリーズの形名 MSO-K400 の推奨代替品は MSO-N400（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「MSO-A400｜MSO-K400｜MSO-N400」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-MSOA401",
+    "category": "starter",
+    "maker": "三菱電機",
+    "model": "MSO-A401",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-MSON400",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁開閉器の表で、MS-A シリーズの形名 MSO-A401 の推奨代替品は MSO-N400（D120 順番表9）。表に受注終了日・生産終了日・修理期限は載っていない。定格・補助接点はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（ページの見出し「旧機種情報」「生産終了品」）の「電磁開閉器」の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「標準形（交流操作）電磁開閉器」の行「MSO-A401｜-｜MSO-N400」（2026-12-17 に読んだ）。",
+        "checkedAt": "2026-12-17"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
   }
 ]
