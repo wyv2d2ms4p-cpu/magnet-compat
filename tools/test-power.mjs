@@ -2,7 +2,8 @@
  * 電源（`power`）の候補と段の振り分けの検査。
  *
  * 設計は `docs/design-photo-batch-2026-12-13.md` 8章（D111）。守っていること：
- * - 登録した型式は 8-1 の3型式だけ（多くても少なくても落ちる）。生産の状態も後継も持たない
+ * - 登録した型式は、8-1 の3型式（生産の状態も後継も持たない）と、オムロンの推奨代替品の資料の旧形・代替だけ（多くても少なくても落ちる）
+ * - 後継は候補の条件を問わず先頭に出て、入力電圧・出力電流・外形・端子の違いがカードの確認項目に出る（D120 追記14）
  * - 種類（DC 電源・冗長モジュール）が違う組は、どの段にも出ない
  * - DC 電源：出力電圧（公称）が同じ／入力の種類と範囲が基準機を含む／定格出力電流が同じか大きい、の組だけが出る。
  *   定格出力電流が小さい組・入力の範囲を含まない組・値が片方に無い組は出ない
@@ -49,12 +50,62 @@ const EXPECTED = [
   ['PWR_PHOENIX_2866310', 'TRIO-PS/1AC/24DC/ 5'],
   ['PWR_PHOENIX_2907380', 'TRIO2-DIODE/12-24DC/2X10/1X20'],
 ];
+/*
+ * オムロン GSCC-312B p.1〜4 の表の書き写し（D120 追記14）。データから作ると、旧形と代替の行がずれても通るため、別に持つ。
+ * 直取付の旧形は 推奨代替① S8FS-G100□□C、DIN レール取付の旧形（末尾 D 付き）は ② …CD が後継。
+ * `S82J-10012BD` は表が DC12V の行に DC24V 品を書いているので登録しない（誤記とみられ、12V の負荷に 24V を案内するおそれ）。
+ * `S82J-10015F2` は表に無い。`10005F`・`10012F` には 2 の付く形があるので、そろえて作りたくなるが作らない。
+ */
+const S82J_TABLE = {
+  5: ['A A1 A2 B B1 B2 C C1 C2 D D1 D2 E E1 E2 F F1 F2', 'AD BD CD DD ED FD'],
+  12: ['A A1 A2 B B1 B2 C C1 C2 D D1 D2 E E1 E2 F F1 F2', 'AD CD DD ED FD'],
+  15: ['A A1 A2 B B1 B2 C C1 C2 D D1 D2 E E1 E2 F F1', 'AD BD CD DD ED FD'],
+  24: ['A D', 'AD DD'],
+};
+const S82J_PAIRS = Object.entries(S82J_TABLE).flatMap(([v, cols]) => cols.flatMap((col, i) => {
+  const vv = String(v).padStart(2, '0');
+  return col.split(' ').map((x) => [`S82J-100${vv}${x}`, `S8FS-G100${vv}C${i ? 'D' : ''}`]);
+}));
+/** 旧形 → 資料の推奨代替（後継）。登録の件数の期待値もここから数える */
+const OMRON_PAIRS = [...S82J_PAIRS];
+const OMRON_OLD = OMRON_PAIRS.map(([m]) => m);
+const OMRON_NEW = [...new Set(OMRON_PAIRS.map(([, c]) => c))];
+const TOTAL = EXPECTED.length + OMRON_OLD.length + OMRON_NEW.length;
+const phoenix = all.filter((d) => EXPECTED.some(([id]) => id === d.id));
+const omron = all.filter((d) => d.maker === 'オムロン');
+const byModel = new Map(all.map((d) => [d.model, d]));
 {
-  const got = all.map((d) => [d.id, d.model]).sort((x, y) => x[0].localeCompare(y[0]));
-  check(`登録は 8-1 の3型式（id と型式の綴り）だけ（登録 ${all.length} 件）`, JSON.stringify(got) === JSON.stringify(EXPECTED), JSON.stringify(got));
-  const flagged = all.filter((d) => 'discontinued' in d || 'successorId' in d);
-  check(`全 ${all.length} 型式が生産の状態（discontinued）と後継（successorId）をキーごと持たない（D111）`,
-    all.length === 3 && flagged.length === 0, flagged.map((d) => d.model).join('・'));
+  const got = phoenix.map((d) => [d.id, d.model]).sort((x, y) => x[0].localeCompare(y[0]));
+  const gotOmron = omron.map((d) => d.model).sort();
+  const want = [...OMRON_OLD, ...OMRON_NEW].sort();
+  check(`登録は 8-1 の3型式（id と型式の綴り）と、オムロンの資料の表の旧形 ${OMRON_OLD.length}・代替 ${OMRON_NEW.length} 型式だけ（登録 ${all.length} 件）`,
+    all.length === TOTAL && JSON.stringify(got) === JSON.stringify(EXPECTED) && JSON.stringify(gotOmron) === JSON.stringify(want),
+    [...gotOmron.filter((m) => !want.includes(m)).map((m) => `表に無い ${m}`), ...want.filter((m) => !gotOmron.includes(m)).map((m) => `登録に無い ${m}`), JSON.stringify(got)].join('・'));
+  const flagged = phoenix.filter((d) => 'discontinued' in d || 'successorId' in d);
+  check(`8-1 の ${phoenix.length} 型式は生産の状態（discontinued）と後継（successorId）をキーごと持たない（D111）`,
+    phoenix.length === 3 && flagged.length === 0, flagged.map((d) => d.model).join('・'));
+  const badPair = OMRON_PAIRS.filter(([m, c]) => byModel.get(m)?.discontinued !== true || byId.get(byModel.get(m)?.successorId)?.model !== c);
+  const badNew = OMRON_NEW.filter((m) => !byModel.has(m) || 'discontinued' in byModel.get(m) || 'successorId' in byModel.get(m));
+  check(`オムロンの旧形 ${OMRON_OLD.length} 型式は生産終了で、後継が資料の表の推奨代替と一致する。代替 ${OMRON_NEW.length} 型式は生産の状態も後継も持たない`,
+    OMRON_OLD.length > 0 && badPair.length === 0 && badNew.length === 0, [...badPair.map((x) => x.join('→')), ...badNew].join('・'));
+  check('S82J-10012BD（表の誤記とみられる行）と S82J-10015F2（表に無い形）は登録していない（D120 追記14）',
+    byModel.has('S82J-10012B') && byModel.has('S82J-10015F1') && !byModel.has('S82J-10012BD') && !byModel.has('S82J-10015F2'));
+  const badVolt = S82J_PAIRS.filter(([m, c]) => {
+    const v = Number(/^S82J-100(\d\d)/.exec(m)[1]);
+    return byModel.get(m)?.specs.outputVoltageV !== v || byModel.get(c)?.specs.outputVoltageV !== v;
+  });
+  check(`S82J の ${S82J_PAIRS.length} 組は、旧形と後継の出力電圧が同じ（DC12V の行に 24V 品が混ざる表の誤記を取り込まない）`,
+    S82J_PAIRS.length === 74 && badVolt.length === 0, badVolt.map((x) => x.join('→')).join('・'));
+  /*
+   * 資料に形式ごとの定格出力電流の欄が無い。5V だけ p.5 に「20A → 16A」とある。容量と電圧から計算して足すと、
+   * 下の段の候補の条件（電流が同じか大きい）が、資料に無い値で通るようになる。
+   */
+  const badA = omron.filter((d) => (d.specs.outputVoltageV === 5 ? d.specs.ratedOutputCurrentA !== (d.discontinued ? 20 : 16) : 'ratedOutputCurrentA' in d.specs));
+  const noteA = omron.filter((d) => !('ratedOutputCurrentA' in d.specs) && !/定格出力電流は(、形式ごとに書いた欄が)?資料に無いので登録していない|定格出力電流は、形式ごとに書いた欄が資料に無いので登録していない/.test(d.evidence.specs.srcNote));
+  check('オムロンの定格出力電流は、資料に値がある DC5V タイプだけが持ち（旧形 20A・S8FS-G 16A）、ほかは持たない理由が出典の文にある',
+    omron.length > 0 && badA.length === 0 && noteA.length === 0, [...badA, ...noteA].map((d) => d.model).join('・'));
+}
+{
   const kinds = all.map((d) => `${d.model}:${powerKindOf(d)}`);
   check('種類は 2866310・1159037 が DC 電源、2907380 が冗長モジュール',
     powerKindOf(byId.get('PWR_PHOENIX_2866310')) === POWER_DC && powerKindOf(byId.get('PWR_PHOENIX_1159037')) === POWER_DC
@@ -69,20 +120,80 @@ const tiersOf = new Map(all.map((m) => {
     return [m.id, { successor: [], exact: [], classMatch: [], rework: [] }];
   }
 }));
-check(`全 ${all.length} 型式で、段とカード（確認項目・やること）が例外で止まらずに作れる`, all.length === 3 && !tiersError, tiersError);
+check(`全 ${all.length} 型式で、段とカード（確認項目・やること）が例外で止まらずに作れる`, all.length === TOTAL && !tiersError, tiersError);
 
 const edges = { successor: [], exact: [], classMatch: [], rework: [] };
 for (const m of all) for (const tier of Object.keys(edges)) for (const c of tiersOf.get(m.id)[tier]) edges[tier].push([m, c]);
-check('段の本数は 上の段 0本・下の段 1本（2866310 → 1159037）・後継 0本・配線変更 0本',
-  edges.exact.length === 0 && edges.successor.length === 0 && edges.rework.length === 0 && edges.classMatch.length === 1
-    && edges.classMatch[0][0].id === 'PWR_PHOENIX_2866310' && edges.classMatch[0][1].id === 'PWR_PHOENIX_1159037',
-  `上 ${edges.exact.length}・下 ${edges.classMatch.map(([m, c]) => `${m.model}→${c.model}`).join('・') || 'なし'}・後継 ${edges.successor.length}・配線変更 ${edges.rework.length}`);
+/** 5V の旧形どうしの下の段の組。入力の範囲が基準機を含む形だけ（記号なし＝両方の AC、1＝AC100V 系と DC、2＝AC200V 系） */
+const same5V = (m, c) => {
+  const kind = (d) => /^S82J-10005[A-F]([12]?)D?$/.exec(d.model)?.[1];
+  const [a, b] = [kind(m), kind(c)];
+  return a !== undefined && b !== undefined && (a === b || (a === '2' && b === ''));
+};
+{
+  const low = edges.classMatch;
+  const phx = low.filter(([m, c]) => m.maker !== 'オムロン' || c.maker !== 'オムロン');
+  const other = low.filter(([m, c]) => m.maker === 'オムロン' && c.maker === 'オムロン' && !same5V(m, c)).map(([m, c]) => `${m.model}→${c.model}`);
+  const old5 = omron.filter((d) => /^S82J-10005/.test(d.model));
+  const want5 = old5.flatMap((m) => old5.filter((c) => c.id !== m.id && same5V(m, c))).length;
+  check(`段の本数は 上の段 0本・配線変更 0本・後継 ${OMRON_PAIRS.length}本（旧形1件に1本）で、Phoenix Contact が入る下の段は 2866310 → 1159037 の1本だけ（オムロンとの他社の組は 0）`,
+    edges.exact.length === 0 && edges.rework.length === 0 && edges.successor.length === OMRON_PAIRS.length
+      && phx.length === 1 && phx[0][0].id === 'PWR_PHOENIX_2866310' && phx[0][1].id === 'PWR_PHOENIX_1159037',
+    `上 ${edges.exact.length}・下 ${phx.map(([m, c]) => `${m.model}→${c.model}`).join('・') || 'なし'}・後継 ${edges.successor.length}・配線変更 ${edges.rework.length}`);
+  check(`オムロンどうしの下の段は、定格出力電流が分かる DC5V だけ：入力の範囲を含む旧形どうし ${want5}本と、S8FS-G10005C ⇔ S8FS-G10005CD`,
+    want5 > 0 && low.length === want5 + 3 && JSON.stringify(other.sort()) === JSON.stringify(['S8FS-G10005C→S8FS-G10005CD', 'S8FS-G10005CD→S8FS-G10005C'].sort()),
+    `下 ${low.length}・${other.join('・')}`);
+}
+
+// ---- 後継のカード（D120 追記14） ----
+{
+  const bad = [];
+  const seen = { input: 0, current: 0, terminal: 0, body: 0 };
+  for (const [from, to] of OMRON_PAIRS) {
+    const m = byModel.get(from);
+    const t = tiersOf.get(m.id);
+    const c = t.successor[0];
+    if (t.successor.length !== 1 || c.model !== to || computeCompatibles(m, cat, {})[0]?.id !== c.id || t.classMatch.some((x) => x.id === c.id)) { bad.push(`${from}: 先頭の後継が ${c?.model}`); continue; }
+    const st = (k) => c.checks?.find((x) => x.key === k)?.state;
+    const eq = (f) => JSON.stringify(f(m)) === JSON.stringify(f(byModel.get(to)));
+    // 資料で違うと分かっている値は「違う」、値が無ければ「登録の無い項目」。「同じ」に倒れていたら違いが隠れる
+    if (!eq((d) => d.specs.inputRanges)) { seen.input++; if (st('inputRanges') !== 'differs') bad.push(`${from}: 入力電圧 ${st('inputRanges')}`); }
+    if (!eq((d) => d.specs.terminal)) { seen.terminal++; if (st('terminal') !== 'differs') bad.push(`${from}: 端子 ${st('terminal')}`); }
+    if (st('body') !== (m.dims ? 'differs' : 'missing')) bad.push(`${from}: 外形 ${st('body')}`); else if (m.dims) seen.body++;
+    const wantA = m.specs.outputVoltageV === 5 ? 'field' : 'missing';
+    if (st('ratedOutputCurrentA') !== wantA) bad.push(`${from}: 出力電流 ${st('ratedOutputCurrentA')}`); else if (wantA === 'field') seen.current++;
+    if (/使え|互換/.test([...c.checks.map((x) => x.note), ...c.guide.todos].join(''))) bad.push(`${from}: 使える・互換と言っている`);
+  }
+  check(`旧形 ${OMRON_PAIRS.length} 型式の先頭は資料の推奨代替で、カードに違いが出る（入力電圧 ${seen.input}・端子 ${seen.terminal}・外形 ${seen.body}・出力電流が小さくなる ${seen.current} 枚。値の無い項目は「登録の無い項目」）`,
+    OMRON_PAIRS.length > 0 && bad.length === 0 && Object.values(seen).every((x) => x > 0), bad.slice(0, 5).join('・'));
+  check('後継のカードで比べる行（onSuccessor）は 入力電圧・定格出力電流・外形・端子の方式の4つだけ',
+    JSON.stringify(cat.checkDefs.filter((d) => d.onSuccessor === true).map((d) => d.key)) === JSON.stringify(['inputRanges', 'ratedOutputCurrentA', 'body', 'terminal']));
+  const lowKeys = edges.classMatch.flatMap(([, c]) => c.checks.map((x) => x.key)).filter((k) => ['inputRanges', 'ratedOutputCurrentA', 'body'].includes(k));
+  check(`入力電圧・定格出力電流・外形（上下の空きを見ない）の行は後継のカードだけで、下の段のカード ${edges.classMatch.length} 枚に出ない`,
+    edges.classMatch.length > 0 && lowKeys.length === 0, lowKeys.slice(0, 3).join('・'));
+}
+{
+  // 旧形の note は、誤配線・直流での給電・電流の不足につながる違いを言っていること
+  const need = [];
+  for (const m of omron.filter((d) => /^S82J-/.test(d.model))) {
+    const conn = m.specs.terminal.input === 'コネクタ';
+    if (conn ? !m.note.startsWith('旧形はコネクタ、後継はねじ端子台') : !m.note.startsWith('端子の並びが後継では入力と出力で逆になる')) need.push(`${m.model}: 端子`);
+    if (m.specs.inputRanges.some((r) => r.kind === '直流') !== /DC で給電しているときは/.test(m.note)) need.push(`${m.model}: DC 入力`);
+    if ((m.specs.outputVoltageV === 5) !== /20A から 16A に下がる/.test(m.note)) need.push(`${m.model}: 出力電流`);
+    if (!/外付けダイオードが要る/.test(m.note)) need.push(`${m.model}: 直列運転`);
+    // 直取付の旧形は DIN レールに付けていることがあるので、もう一方の推奨代替を書く。DIN レール取付の旧形の代替は1つだけ
+    const other = `S8FS-G100${String(m.specs.outputVoltageV).padStart(2, '0')}CD`;
+    if (/D$/.test(m.model) && m.mounting === 'DINレール' ? m.note.includes(other) : !(m.mounting === '直接取付' && m.note.includes(`もう一方の推奨代替 ${other}`) && m.note.includes('S82Y-FSG-F32'))) need.push(`${m.model}: もう一方の代替・金具`);
+  }
+  check('S82J の note は端子の並び（コネクタは線の処理）で始まり、DC 入力・5V の電流・直列運転のダイオード・もう一方の代替と金具の注意を、当てはまる型式だけに言う',
+    omron.length > 0 && need.length === 0, need.slice(0, 5).join('・'));
+}
 
 {
   const crossPairs = all.flatMap((m) => all.filter((c) => c.id !== m.id && powerKindOf(c) !== powerKindOf(m)).map((c) => [m, c]));
   const shown = crossPairs.filter(([m, c]) => Object.values(tiersOf.get(m.id)).flat().some((x) => x.id === c.id) || cat.gate(c, m, {}) || powerCandidate(c, m));
   check(`種類が違う組（DC 電源と冗長モジュール、${crossPairs.length} 組）は、どの段にも出ない（出た組 ${shown.length}）`,
-    crossPairs.length === 4 && shown.length === 0, shown.map(([m, c]) => `${m.model}→${c.model}`).join('・'));
+    crossPairs.length === 2 * (TOTAL - 1) && shown.length === 0, shown.map(([m, c]) => `${m.model}→${c.model}`).join('・'));
 }
 
 // ---- 2866310 → 1159037（実データの下の段の組） ----
@@ -240,7 +351,7 @@ const variant = (base, id, patch, top = {}) => ({ ...base, ...top, id, model: id
 {
   const notes = all.map((m) => cat.emptyNote(m));
   check(`候補0件の説明は、基準機の種類の条件だけを言う（全 ${all.length} 型式）`,
-    notes.length === 3 && notes.every((s) => typeof s === 'string' && s.includes('候補にしています'))
+    notes.length === TOTAL && notes.every((s) => typeof s === 'string' && s.includes('候補にしています'))
       && cat.emptyNote(diode).includes('冗長モジュール') && cat.emptyNote(trio3).includes('DC 電源'), notes.join(' ／ '));
 }
 
