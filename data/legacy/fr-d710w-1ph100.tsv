@@ -1,0 +1,5 @@
+model	series	phaseIn	voltageIn	phaseOut	voltageOut	motorKW	ratedCurrentA	capacityKVA	successors	srcModel	srcSpec	note
+FR-D710W-0.1K	FR-D700	1	100			0.1			FR-D810W-0.1K-008	BCN-C21002-229B	形名の容量記号	
+FR-D710W-0.2K	FR-D700	1	100			0.2			FR-D810W-0.2K-014	BCN-C21002-229B	形名の容量記号	
+FR-D710W-0.4K	FR-D700	1	100			0.4			FR-D810W-0.4K-025	BCN-C21002-229B	形名の容量記号	
+FR-D710W-0.75K	FR-D700	1	100			0.75			FR-D810W-0.75K-042	BCN-C21002-229B	形名の容量記号	
