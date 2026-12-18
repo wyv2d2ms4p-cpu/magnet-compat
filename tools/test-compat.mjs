@@ -463,6 +463,8 @@ const F700PJ_TO_D800 = [
     if (!at && !k?.note) errs.push(`${from}: note が無い`);
     if (/BFP2/.test(JSON.stringify(k ?? {}))) errs.push(`${from}: フィルタパックの付かない機種に FR-BFP2 の記載がある`);
     if (!kf?.note?.includes('別途フィルタパック FR-BFP2 の購入が必要')) errs.push(`${from}F: note に FR-BFP2 が無い`);
+    // 生産年月の区別が落ちると、使える FR-BFP2 まで背面取付けできないと読まれる
+    if (!kf?.note?.includes('2024年10月以前の生産品だけ') || !kf.note.includes('2024年11月以降の生産品は使用できる')) errs.push(`${from}F: note に FR-BFP2 の生産年月の区別が無い`);
     const inNote = /アタッチメント (FR-[A-Z\d]+)/.exec(kf?.note ?? '')?.[1];
     if (inNote !== at) errs.push(`${from}F: note のアタッチメント ${inNote} 期待 ${at}`);
     return errs;

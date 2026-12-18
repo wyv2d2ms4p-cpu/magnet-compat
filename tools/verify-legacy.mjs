@@ -374,7 +374,8 @@ check(`容量を形名から取った行（資料 ${SOURCES_KW_FROM_NAME.join('�
     if (!fromName) continue;
     seen++;
     // 末尾の F は FR-F700PJ のフィルタパック付の記号で、容量記号はその手前まで（No.832「４．後継機種」の FR-F720PJ-□KF）
-    const m = /-(\d+(?:\.\d+)?)KF?$/.exec(rec.model);
+    // ほかのシリーズの形名に F が紛れ込んだら読めないまま落とすため、F を許すのは FR-F700PJ だけにする
+    const m = (rec.series === 'FREQROL-F700PJ' ? /-(\d+(?:\.\d+)?)KF?$/ : /-(\d+(?:\.\d+)?)K$/).exec(rec.model);
     if (!m) { fail(`${rec.model}: 形名から容量記号を読めない`); continue; }
     if (row.get('motorKW') !== m[1]) fail(`${rec.model}: motorKW=${row.get('motorKW')} ≠ 形名の容量記号 ${m[1]}`);
     if (!rec.evidence?.specs?.srcNote?.includes('容量は形名の容量記号から')) fail(`${rec.model}: evidence.specs.srcNote に「容量は形名の容量記号から」が無い`);
