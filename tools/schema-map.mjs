@@ -653,10 +653,15 @@ export const MITSUBISHI_LEGACY_SUCCESSORS = [
  * パナソニックの GX-8M・EQ-502（D120 追記26）は `note` も宣言する。移行元の文が直す前の値
  * （「検出距離は要確認」「最大2.5m」）を書いていて、残すとカードの中で値と注意が食い違うため。
  *
+ * 移行元にあるキーが、公式ではその型式に無いものだと分かったときは、`to` の代わりに `remove: true` を書く
+ * （EQ-502 の電線の被覆色。端子台接続でリード線が無い）。「該当なし」はキーの不在で表す（README「データの約束」）ので、
+ * 直した先が「キーが無い」になる。`to: null` や `to` の書き忘れを「消す」と読まないよう、別の印にする。
+ *
  * `regress.mjs` はこの宣言を戻した状態でも候補を取り、宣言で生じた差分を分類 D として数える。
  * `extract.mjs` も移行元を読むときにこの宣言を当てる（作り直しで黙って元の値に戻らないように）。
  */
 export const MIGRATED_VALUE_FIXES = (() => {
+  const REMOVE = Symbol('remove');
   // 三菱電機 FA「低圧開閉器 仕様から探す」の各形名の仕様ページ（2026-12-12 取得）の「整定電流調整範囲 [A]」。
   // 移行元の 0.12〜15・0.24〜22 は同じページの「ヒータ呼び [A]」の範囲（D104）。
   const faspec = (formNm) =>
@@ -668,7 +673,7 @@ export const MIGRATED_VALUE_FIXES = (() => {
   // パナソニックの公式の製品ページの「仕様」の表（2026-12-19 に読んだ）。EQ-502 の移行元の 2500mm は、
   // 同じ表の隣の形 EQ-501 の値。出力は EQ-50□ がリレー接点1a で、トランジスタ出力は EQ-51□ だけ。
   const panasonic = (id, page, fixes) => fixes.map(([key, from, to]) => ({
-    id, key, from, to, srcUrl: `https://industry.panasonic.com/jp/ja/products/fasys/sensor/${page}`, decision: 'D120 追記26',
+    id, key, from, ...(to === REMOVE ? { remove: true } : { to }), srcUrl: `https://industry.panasonic.com/jp/ja/products/fasys/sensor/${page}`, decision: 'D120 追記26',
   }));
   return [
     ...range('MIT-THT18', 'THERMAL_TH-T18_1', [0.12, 15], [0.1, 18]),
@@ -685,8 +690,10 @@ export const MIGRATED_VALUE_FIXES = (() => {
       ['ratedA', 2500, 1000],
       ['voltage', 'AC/DC24-240V', 'AC24-240V/DC12-240V'],
       ['outputSpec', 'NPN NO(3線式)', 'リレー接点1a NO/NC(端子台)'],
+      ['dims', { w: 20, h: 44, d: 25 }, { w: 26, h: 68, d: 68 }], // 同じページの寸法図
+      ['cableColors', { plus: '茶', minus: '青', out: '黒' }, REMOVE], // 端子台接続式でリード線が無い
       ['note', '距離設定・最大2.5m・フリー電源',
-        '距離設定反射型・フリー電源。検出距離は 0.1〜1.0m（距離設定範囲 0.2〜1.0m）。200×200mm 白色無光沢紙での値。出力はリレー接点1a（開閉容量は抵抗負荷で 250V AC 3A・30V DC 3A）。接続は端子台（φ9〜φ11mm の丸型ケーブル）。出力動作は検出時ON／非検出時ON を切換スイッチで選ぶ。【訂正】以前の登録の検出距離 2.5m（EQ-501 の値）・NPN トランジスタ出力は誤り。登録の外形（20×44×25mm）と電線の被覆色は以前のままで、公式の寸法図（幅 26・高さ 68・奥行 68mm）・端子台接続と合わない。'],
+        '距離設定反射型・フリー電源。検出距離は 0.1〜1.0m（距離設定範囲 0.2〜1.0m）。200×200mm 白色無光沢紙での値。出力はリレー接点1a（開閉容量は抵抗負荷で 250V AC 3A・30V DC 3A）。接続は端子台（φ9〜φ11mm の丸型ケーブル）。出力動作は検出時ON／非検出時ON を切換スイッチで選ぶ。【訂正】以前の登録の検出距離 2.5m（EQ-501 の値）・NPN トランジスタ出力・外形 20×44×25mm・電線の被覆色は誤り（端子台接続で、リード線は付いていない）。'],
     ]),
   ];
 })();
@@ -701,10 +708,12 @@ export function withMigratedFixes(src) {
   if (!fixes.length) return src;
   const out = { ...src };
   for (const f of fixes) {
-    if (out[f.key] !== f.from) {
-      throw new Error(`MIGRATED_VALUE_FIXES: ${f.id}.${f.key} の from=${f.from} が移行元の値 ${out[f.key]} と違う`);
+    // 外形・被覆色はオブジェクトなので、中身で比べる
+    if (JSON.stringify(out[f.key]) !== JSON.stringify(f.from)) {
+      throw new Error(`MIGRATED_VALUE_FIXES: ${f.id}.${f.key} の from=${JSON.stringify(f.from)} が移行元の値 ${JSON.stringify(out[f.key])} と違う`);
     }
-    out[f.key] = f.to;
+    if (f.remove) delete out[f.key];
+    else out[f.key] = f.to;
   }
   return out;
 }

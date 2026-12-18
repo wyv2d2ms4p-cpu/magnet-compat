@@ -41,7 +41,7 @@
  *   node tools/regress.mjs
  */
 import { readFileSync } from 'node:fs';
-import { MIGRATED_VALUE_FIXES, SPEC_MAP } from './schema-map.mjs';
+import { MIGRATED_VALUE_FIXES, SPEC_MAP, TOP_LEVEL } from './schema-map.mjs';
 import { createContext, runInContext } from 'node:vm';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -102,28 +102,29 @@ loadDevices(devices);
 /**
  * `MIGRATED_VALUE_FIXES` を戻した写し（宣言のあるレコードだけ値を移行元に戻す）。
  * 移行元のキーと data のキーの対応は、thermal の整定範囲（rangeMin/rangeMax → setRangeA）のほかは
- * `SPEC_MAP` から引く（対応をここに書き写すと、片方だけ直したときに戻し損ねる）。`note` は判定に使わないが、
- * 宣言を丸ごと戻した写しにするため一緒に戻す。どれにも当たらないキーは、黙って戻し損ねないように投げる。
+ * `SPEC_MAP`・`TOP_LEVEL` から引く（対応をここに書き写すと、片方だけ直したときに戻し損ねる）。`note` は判定に使わないが、
+ * 宣言を丸ごと戻した写しにするため一緒に戻す。消す宣言（`remove`）も、`from` を書き戻せばキーごと戻る。
+ * どれにも当たらないキーは、黙って戻し損ねないように投げる。
  */
 function revertFixes(list) {
   const fixedIds = new Set(MIGRATED_VALUE_FIXES.map((f) => f.id));
   return list.map((d) => {
     if (!fixedIds.has(d.id)) return d;
     const specs = { ...d.specs };
-    let { note } = d;
+    const top = {};
     for (const f of MIGRATED_VALUE_FIXES.filter((x) => x.id === d.id)) {
       if (d.category === 'thermal' && ['rangeMin', 'rangeMax'].includes(f.key)) {
         const side = f.key === 'rangeMin' ? 'min' : 'max';
         specs.setRangeA = { ...specs.setRangeA, [side]: f.from };
       } else if (SPEC_MAP[d.category]?.[f.key]) {
         specs[SPEC_MAP[d.category][f.key]] = f.from;
-      } else if (f.key === 'note') {
-        note = f.from;
+      } else if (TOP_LEVEL[f.key]) {
+        top[TOP_LEVEL[f.key]] = f.from;
       } else {
         throw new Error(`regress: ${f.id}.${f.key} の宣言を戻す方法が無い（revertFixes に足す）`);
       }
     }
-    return { ...d, note, specs };
+    return { ...d, ...top, specs };
   });
 }
 

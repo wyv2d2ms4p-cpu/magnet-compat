@@ -129,6 +129,8 @@ const NO_SPECS = [
   ...TABLE[2017].map((p) => p.split('→')[0]).filter((m) => m.endsWith('-C3')),
   'GS-3S-C5', 'GS-5S-C5', 'GS-8S-C8',
 ];
+/** -C3 の 17件と GS の 3件。`TABLE` から拾っているので、件数を固定しないと、表の写しが欠けたとき一緒に減って気づけない */
+const NO_SPECS_COUNT = 17 + 3;
 
 /**
  * 互換系列を持つ代替（標準の 2m ケーブル〔EQ-500 は端子台〕で、近接センサは接近時ON のねじ型）。移行由来の CX-411・413・421・441 を含む。
@@ -200,8 +202,8 @@ check(`仕様が確かめられない ${HELD.length} 件（${HELD.join('・')}�
     ? d.evidence.specs.state !== 'verified' || !d.evidence.specs.srcUrl?.startsWith('https://industry.panasonic.com/')
     : d.evidence.specs.state !== 'unverified'));
   const empty = added.filter((d) => Object.keys(d.specs).length === 0).map((d) => d.model);
-  check(`仕様の値を持つ形は公式の仕様の表を根拠に持ち、値を持たないのは仕様ページに形名の無い ${NO_SPECS.length} 件（PM-24・PM-44 の -C3 と GS の -C5・-C8）だけ`,
-    specBad.length === 0 && JSON.stringify(empty) === JSON.stringify(NO_SPECS),
+  check(`仕様の値を持つ形は公式の仕様の表を根拠に持ち、値を持たないのは仕様ページに形名の無い ${NO_SPECS_COUNT} 件（PM-24・PM-44 の -C3 と GS の -C5・-C8）だけ`,
+    NO_SPECS.length === NO_SPECS_COUNT && specBad.length === 0 && JSON.stringify(empty) === JSON.stringify(NO_SPECS),
     `${specBad.map((d) => d.model).join('・')} ／ 値なし: ${empty.join('・')}`);
 }
 
@@ -231,6 +233,22 @@ check(`仕様が確かめられない ${HELD.length} 件（${HELD.join('・')}�
     `違い: ${[...holders.filter((m) => !STANDARD_ALTS.includes(m)), ...STANDARD_ALTS.filter((m) => !holders.includes(m))].join('・')}`);
   const none = STANDARD_ALTS.filter((m) => candidates(byModel.get(m)).length === 0);
   check('互換系列を持つ代替は、すべて候補が1件以上ある', none.length === 0, none.join('・'));
+}
+
+/* ---------- 端子台の形の配線の表示 ---------- */
+
+{
+  // 端子台の形にはリード線が無い。移行元の EQ-502 は茶・青・黒を持っていて、詳細の「電線の被覆色」が
+  // 3線式の相手に「既設品と同一です。」と出していた（リレー出力・AC 電源の形を色のとおりに結ぶおそれ）
+  const terminal = pana.filter((d) => /端子台/.test(d.specs.outputSpec ?? ''));
+  const panels = (m, c) => getCategory(m.category).detailPanels(m, c).filter((p) => p.title === '電線の被覆色');
+  const photos = devicesOf('photo');
+  const shown = terminal.flatMap((t) => photos.filter((x) => x.id !== t.id && (panels(t, x).length || panels(x, t).length)).map((x) => `${t.model} と ${x.model}`));
+  // 被覆色どうしの組では今までどおり出ること（パネルごと消えて通るのを防ぐ）
+  const wired = panels(byModel.get('CX-441'), byModel.get('CX-411'));
+  check(`端子台接続の ${terminal.length} 件（${terminal.map((d) => d.model).join('・')}）は、基準機でも候補でも「電線の被覆色」（既設品と同一です）を出さない`,
+    terminal.some((d) => d.model === 'EQ-502') && shown.length === 0 && wired.length === 1 && wired[0].body.includes('既設品と同一'),
+    `${shown.slice(0, 5).join('・')} ／ 被覆色のある組のパネル: ${wired.length}`);
 }
 
 console.log(failures.length
