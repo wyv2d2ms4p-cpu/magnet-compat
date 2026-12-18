@@ -66,8 +66,50 @@ const S82J_PAIRS = Object.entries(S82J_TABLE).flatMap(([v, cols]) => cols.flatMa
   const vv = String(v).padStart(2, '0');
   return col.split(' ').map((x) => [`S82J-100${vv}${x}`, `S8FS-G100${vv}C${i ? 'D' : ''}`]);
 }));
+/*
+ * オムロン 2006198.pdf p.2 の2つの表の書き写し（S8E1 → S8VM。D120 追記14）。1行が表の1行で、左が旧形、右が推奨代替。
+ * 資料は画面の写しの画像なので、表を2回別々に読み取って突き合わせたものを書き写した。
+ * コネクタ（C・F・H）は一部の行にしか無い。空欄の行にそろえて作らない。
+ */
+const S8E1_PAIRS = `
+01005 A B G H > 01505
+01012 A B C G H > 01512
+01015 A B G > 01515
+01024 A B G > 01524
+01505 A B C G > 01505
+01512 A B G > 01512
+01515 A B G > 01515
+01524 A B G > 01524
+02505 A B G > 03005
+02512 A B G H > 03012
+02515 A B G > 03015
+02524 A B G > 03024
+05005 A B G > 05005
+05012 A B G > 05012
+05015 A B G > 05015
+05024 A B G > 05024
+01005 D E > 01505C
+01012 D E F > 01512C
+01015 D E > 01515C
+01024 D E > 01524C
+01505 D E > 01505C
+01512 D E > 01512C
+01515 D E > 01515C
+01524 D E > 01524C
+02505 D E F > 03005C
+02512 D E F > 03012C
+02515 D E > 03015C
+02524 D E > 03024C
+05005 D E > 05005C
+05012 D E > 05012C
+05015 D E > 05015C
+05024 D E F > 05024C`.trim().split('\n').flatMap((line) => {
+  const [left, to] = line.split(' > ');
+  const [code, ...types] = left.split(' ');
+  return types.map((t) => [`S8E1-${code}${t}`, `S8VM-${to}`]);
+});
 /** 旧形 → 資料の推奨代替（後継）。登録の件数の期待値もここから数える */
-const OMRON_PAIRS = [...S82J_PAIRS];
+const OMRON_PAIRS = [...S82J_PAIRS, ...S8E1_PAIRS];
 const OMRON_OLD = OMRON_PAIRS.map(([m]) => m);
 const OMRON_NEW = [...new Set(OMRON_PAIRS.map(([, c]) => c))];
 const TOTAL = EXPECTED.length + OMRON_OLD.length + OMRON_NEW.length;
@@ -171,6 +213,34 @@ const same5V = (m, c) => {
   const lowKeys = edges.classMatch.flatMap(([, c]) => c.checks.map((x) => x.key)).filter((k) => ['inputRanges', 'ratedOutputCurrentA', 'body'].includes(k));
   check(`入力電圧・定格出力電流・外形（上下の空きを見ない）の行は後継のカードだけで、下の段のカード ${edges.classMatch.length} 枚に出ない`,
     edges.classMatch.length > 0 && lowKeys.length === 0, lowKeys.slice(0, 3).join('・'));
+}
+{
+  // S8E1 の note（D120 追記14）。基板・端子上向き・コネクタが後継に無いこと、DC 入力不可、終了は「予定」の資料であること
+  const old = omron.filter((d) => /^S8E1-/.test(d.model));
+  const need = [];
+  for (const m of old) {
+    const t = m.model.at(-1);
+    const want = {
+      端子: 'CFH'.includes(t) ? m.note.startsWith('旧形はコネクタ、後継はねじ端子台だけ') : m.note.startsWith('端子の並びが変わる'),
+      上向き: 'BEG'.includes(t) === /端子上向きのタイプは後継に無く/.test(m.note),
+      基板: 'GH'.includes(t) === /基板タイプは後継に無く/.test(m.note),
+      DC入力: /後継は DC 入力不可/.test(m.note) && m.specs.inputRanges.some((r) => r.kind === '直流'),
+      外形: /外形・取付寸法が違う/.test(m.note),
+      終了予定: /2007年3月末生産終了予定/.test(m.note),
+      販売状況: /S8VM は今の販売状況が未確認/.test(m.note),
+    };
+    for (const [k, ok] of Object.entries(want)) if (!ok) need.push(`${m.model}: ${k}`);
+  }
+  const vm = omron.filter((d) => /^S8VM-/.test(d.model));
+  const badVm = vm.filter((d) => !d.note.startsWith('今の販売状況は未確認') || d.specs.inputRanges.some((r) => r.kind === '直流'));
+  check(`S8E1 の ${old.length} 型式の note は、端子・後継に無いタイプ・DC 入力不可・外形・生産終了「予定」の資料であることを言い、代替の S8VM ${vm.length} 型式の note は「今の販売状況は未確認」で始まる`,
+    old.length === S8E1_PAIRS.length && old.length === 89 && vm.length === 24 && need.length === 0 && badVm.length === 0, [...need.slice(0, 5), ...badVm.map((d) => d.model)].join('・'));
+  /*
+   * 資料に形式ごとの出力電圧の欄が無い（形式の数字とみられるが、書いた場所が無い）。数字から読んで足すと、
+   * 下の段の候補の条件に使われるので、持たないことと、その理由が出典に書いてあることを見る。
+   */
+  const v = [...old, ...vm].filter((d) => 'outputVoltageV' in d.specs || !/出力電圧・定格出力電流は、形式ごとに書いた欄が資料に無いので登録していない/.test(d.evidence.specs.srcNote));
+  check(`S8E1・S8VM の ${old.length + vm.length} 型式は出力電圧を持たず、持たない理由が出典の文にある`, old.length + vm.length > 0 && v.length === 0, v.map((d) => d.model).join('・'));
 }
 {
   // 旧形の note は、誤配線・直流での給電・電流の不足につながる違いを言っていること
