@@ -7,6 +7,8 @@
  * - 三菱の旧形の後継は、表の代替品と1本ずつ一致する（`MIT_SR_SUCCESSORS`）
  * - 富士 HH63・HH64 の後継は、富士の資料が挙げる IDEC の形式と1本ずつ一致する（`FUJI_HH_SUCCESSORS`。D120 順番表18）。
  *   富士 RN は代替（オムロン）を後継にせず、資料の代替形名を note に持つ（`FUJI_RN_ALTERNATIVES`）
+ * - 富士 RN40 の補助接点付は、補助接点を主接点と別の項目（`aux`）に持ち（`FUJI_RN_AUX_ALTERNATIVES`。D120 追記21）、
+ *   補助接点を持つ基準機には同じ構成の補助接点を持つ型式だけが出る。登録の無い基準機には補助接点付も出て、カードに違いが出る
  * - 富士 HH22P・HH23P の鉄道車両向け特殊品は、代替 RL3600号リレーを後継にせず、表の形式を note に持つ（`FUJI_HH2_ALTERNATIVES`）。
  *   資料に適用ソケットが無いので取付の値を持たず、どの段にも出ない
  * - MM2XP-JE は銘板の情報（コイル AC220V）だけで登録し、資料で確かめられない値（取付・接点・定格・極性・外形・シリーズ名）を持たない
@@ -29,7 +31,8 @@ import { getCategory } from '../src/core/registry.mjs';
 import { computeTiers, tiersOf, checkRows } from '../src/core/tiers.mjs';
 import { isSeriesScope } from '../src/core/compat.mjs';
 import { successorChain } from '../src/core/util.mjs';
-import { sameMounting, sameCoil, contactsCover, eligible, contactsOf, formatContacts } from '../src/categories/relay.mjs';
+import { candidateCard } from '../src/core/ui.mjs';
+import { sameMounting, sameCoil, contactsCover, eligible, contactsOf, formatContacts, auxOf, auxCovers, formatAux } from '../src/categories/relay.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -105,8 +108,7 @@ const FUJI_HH_SUCCESSORS = [
 ];
 /**
  * 同 Rep No.C22021 添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の、補助接点の無い本体の行。代替はオムロンで、値を
- * 公式の資料で確かめていないので後継にしない（D120 本文）。補助接点付の18行（RN4040-DB20 など）は、本体と補助で定格の違う接点を
- * `contacts` に表す決まりが無く、本体だけを書くと補助の無い型式と「判定条件がすべて一致」になるので登録していない。
+ * 公式の資料で確かめていないので後継にしない（D120 本文）。補助接点付の18行は下の `FUJI_RN_AUX_ALTERNATIVES`。
  */
 const FUJI_RN_ALTERNATIVES = [
   'RN2540-DB→G7J-4A-B DC12V', 'RN2540-DE→G7J-4A-B DC24V', 'RN2540-A1→G7J-4A-B AC100-120V', 'RN2540-A2→G7J-4A-B AC200-240V',
@@ -114,6 +116,18 @@ const FUJI_RN_ALTERNATIVES = [
   'RN2522-DB→G7J-2A2B-B DC12V', 'RN2522-DE→G7J-2A2B-B DC24V', 'RN2522-A1→G7J-2A2B-B AC100-120V', 'RN2522-A2→G7J-2A2B-B AC200-240V',
   'RN4040-DB→G7Z-4A DC12V', 'RN4040-DE→G7Z-4A DC24V', 'RN4031-DB→G7Z-3A1B DC12V', 'RN4031-DE→G7Z-3A1B DC24V',
   'RN4022-DB→G7Z-2A2B DC12V', 'RN4022-DE→G7Z-2A2B DC24V',
+];
+/**
+ * 同じ表の、補助接点付の18行（D120 追記21。2026-12-19 に読んだ）。形式の末尾2桁が補助接点の構成（20=2a、11=1a1b、02=2b）。
+ * 代替の綴りは表のまま（3a1b は `-20Z-R`、2a2b は `-Z20-R` と並びが違う）。代替を後継にしないのは補助接点なしと同じ理由。
+ */
+const FUJI_RN_AUX_ALTERNATIVES = [
+  'RN4040-DB20→G7Z-4A-20Z DC12V', 'RN4040-DE20→G7Z-4A-20Z DC24V', 'RN4040-DB11→G7Z-4A-11Z DC12V',
+  'RN4040-DE11→G7Z-4A-11Z DC24V', 'RN4040-DB02→G7Z-4A-02Z DC12V', 'RN4040-DE02→G7Z-4A-02Z DC24V',
+  'RN4031-DB20→G7Z-3A1B-20Z-R DC12V', 'RN4031-DE20→G7Z-3A1B-20Z-R DC24V', 'RN4031-DB11→G7Z-3A1B-11Z-R DC12V',
+  'RN4031-DE11→G7Z-3A1B-11Z-R DC24V', 'RN4031-DB02→G7Z-3A1B-02Z-R DC12V', 'RN4031-DE02→G7Z-3A1B-02Z-R DC24V',
+  'RN4022-DB20→G7Z-2A2B-Z20-R DC12V', 'RN4022-DE20→G7Z-2A2B-Z20-R DC24V', 'RN4022-DB11→G7Z-2A2B-Z11-R DC12V',
+  'RN4022-DE11→G7Z-2A2B-Z11-R DC24V', 'RN4022-DB02→G7Z-2A2B-Z02-R DC12V', 'RN4022-DE02→G7Z-2A2B-Z02-R DC24V',
 ];
 /**
  * 同 Rep No.C17001A 添付資料1「形式置換え表」（D120 順番表21。2026-12-19 に読んだ）。`形式 コイル→RL3600号リレーの形式`。
@@ -142,6 +156,7 @@ const FUJI_HH2_ALTERNATIVES = [
 ];
 const hhPairs = FUJI_HH_SUCCESSORS.map((p) => p.split('→'));
 const rnPairs = FUJI_RN_ALTERNATIVES.map((p) => p.split('→'));
+const rnAuxPairs = FUJI_RN_AUX_ALTERNATIVES.map((p) => p.split('→'));
 // HH は「HH63P DC24V」の形。id は電圧の V を落とす（FUJI-HH63P-DC24）
 const hhId = (model) => `FUJI-${model.split(' ')[0].replace('-', '')}-${model.split(' ')[1].replace(/V$/, '')}`;
 const idecId = (model) => `IDEC-${model.replace('-', '')}`;
@@ -153,8 +168,9 @@ const HH2_IDS = hh2Pairs.map(({ from }) => hh2Id(from));
 const HH_IDS = hhPairs.map(([from]) => hhId(from));
 const IDEC_IDS = hhPairs.map(([, to]) => idecId(to));
 const RN_IDS = rnPairs.map(([from]) => rnId(from));
-const WANT_IDS = [...FIRST_IDS, ...MIT_OLD_IDS, ...MIT_NEW_IDS, ...HH_IDS, ...IDEC_IDS, ...RN_IDS, ...HH2_IDS];
-check(`登録は ${WANT_IDS.length} 件（D110 の4件・MM2XP-JE・三菱の旧形 ${MIT_OLD_IDS.length} 件・代替 ${MIT_NEW_IDS.length} 件・富士 HH63/HH64 ${HH_IDS.length} 件・代替の IDEC RH ${IDEC_IDS.length} 件・富士 RN ${RN_IDS.length} 件・富士 HH22P/HH23P 特殊品 ${HH2_IDS.length} 件）で、id は宣言どおり（登録順）`,
+const RN_AUX_IDS = rnAuxPairs.map(([from]) => rnId(from));
+const WANT_IDS = [...FIRST_IDS, ...MIT_OLD_IDS, ...MIT_NEW_IDS, ...HH_IDS, ...IDEC_IDS, ...RN_IDS, ...RN_AUX_IDS, ...HH2_IDS];
+check(`登録は ${WANT_IDS.length} 件（D110 の4件・MM2XP-JE・三菱の旧形 ${MIT_OLD_IDS.length} 件・代替 ${MIT_NEW_IDS.length} 件・富士 HH63/HH64 ${HH_IDS.length} 件・代替の IDEC RH ${IDEC_IDS.length} 件・富士 RN ${RN_IDS.length} 件・補助接点付 ${RN_AUX_IDS.length} 件・富士 HH22P/HH23P 特殊品 ${HH2_IDS.length} 件）で、id は宣言どおり（登録順）`,
   JSON.stringify(all.map((d) => d.id)) === JSON.stringify(WANT_IDS),
   `宣言に無い: ${all.map((d) => d.id).filter((id) => !WANT_IDS.includes(id)).join('・')} ／ data に無い: ${WANT_IDS.filter((id) => !byId.has(id)).join('・')}`);
 check('5件がそろっている（以下の検査の前提）', !!(SH_4A && SH_2A2B && SCH4XG && MY4ZN && MM2XP));
@@ -188,7 +204,7 @@ check('5件がそろっている（以下の検査の前提）', !!(SH_4A && SH_
     return !contactsOf(d) || typeof s.coilVoltage !== 'string' || !s.coilVoltage || mounts !== 1;
   });
   check(`型式単位の ${single.length} 件（MM2XP-JE と富士 HH22P/HH23P 特殊品を除く）はすべて、接点の数 a・b・c（整数）・コイルの表記・取付の形（適用ソケットか取付穴のどちらか一方）を持つ`,
-    single.length === 3 + HH_IDS.length + IDEC_IDS.length + RN_IDS.length && bad.length === 0, bad.map((d) => d.model).join('・'));
+    single.length === 3 + HH_IDS.length + IDEC_IDS.length + RN_IDS.length + RN_AUX_IDS.length && bad.length === 0, bad.map((d) => d.model).join('・'));
   const series = all.filter(isSeriesScope);
   // 三菱の SR 系は、形名だけではコイル電圧と接点の構成が決まらない（仕様ページの接点構成が複数・コイル電圧の記載なし）ので
   // シリーズ単位。SCH4XG と同じく、決まらない値（接点の構成・コイル電圧・取付）を持たせない
@@ -271,13 +287,33 @@ check('5件がそろっている（以下の検査の前提）', !!(SH_4A && SH_
     return !d || d.model !== from || d.discontinued !== true || 'successorId' in d || !d.note.includes(`オムロンの ${to}。`)
       || d.specs.coilVoltage !== coils[from.slice(-2)] || !k || `${k.a}${k.b}${k.c}` !== `${from.slice(4, 6)}0`;
   });
-  const rnInData = all.filter((d) => d.maker === '富士電機' && d.model.startsWith('RN'));
+  const rnInData = all.filter((d) => d.maker === '富士電機' && d.model.startsWith('RN') && !RN_AUX_IDS.includes(d.id));
   check(`富士 RN の ${RN_IDS.length} 件は生産終了で、後継を持たず、Rep No.C22021 の代替形名を note に持つ（形式の記号とコイル・接点の構成も一致。宣言に無い RN 0 件）`,
     rnBad.length === 0 && rnInData.length === RN_IDS.length, rnBad.map((p) => p.join('→')).join('・'));
+  /*
+   * 補助接点付の18件。補助接点の構成・主接点・コイルを形式の記号と照合する。補助接点を `contacts` に足した（4a+2a を 6a と書く）とき、
+   * 補助接点の構成を取り違えたとき、外形を補助接点なしの値（奥行き 60mm）のまま写したときに、ここで止める。
+   */
+  const auxBad = rnAuxPairs.filter(([from, to]) => {
+    const d = byId.get(rnId(from));
+    const k = contactsOf(d);
+    const x = auxOf(d);
+    const plain = byId.get(rnId(from.slice(0, -2)));
+    return !d || !plain || d.model !== from || d.discontinued !== true || 'successorId' in d || !d.note.includes(`オムロンの ${to}。`)
+      || d.specs.coilVoltage !== coils[from.slice(7, 9)] || !k || `${k.a}${k.b}${k.c}` !== `${from.slice(4, 6)}0`
+      || !x || `${x.a}${x.b}` !== from.slice(-2) || JSON.stringify(d.dims) !== '{"w":45,"h":62,"d":84}'
+      || JSON.stringify(plain.dims) !== '{"w":45,"h":62,"d":60}'
+      || JSON.stringify(d.specs.mountHolePatterns) !== JSON.stringify(plain.specs.mountHolePatterns)
+      || JSON.stringify(d.specs.contactRating) !== JSON.stringify(plain.specs.contactRating);
+  });
+  const auxInData = all.filter((d) => 'aux' in (d.specs ?? {}));
+  check(`富士 RN40 の補助接点付 ${RN_AUX_IDS.length} 件は生産終了で、後継を持たず代替形名を note に持ち、補助接点を主接点の数に足さず別の項目に持つ（形式の記号と一致。外形の奥行きは補助接点なしの 60mm でなく 84mm。宣言のほかに補助接点を持つリレー 0 件）`,
+    RN_AUX_IDS.length === 18 && auxBad.length === 0 && auxInData.length === 18 && auxInData.every((d) => RN_AUX_IDS.includes(d.id)),
+    auxBad.map((p) => p.join('→')).join('・'));
   // 出典はメーカー公式だけ（D120）。社名のドメインで固定する
   const FUJI = 'https://www.fujielectric.co.jp/';
   const IDEC = 'https://www.idec.com/';
-  const srcBad = [...HH_IDS, ...IDEC_IDS, ...RN_IDS].map((id) => byId.get(id)).filter((d) => !d
+  const srcBad = [...HH_IDS, ...IDEC_IDS, ...RN_IDS, ...RN_AUX_IDS].map((id) => byId.get(id)).filter((d) => !d
     || ['model', 'dims', 'specs'].some((k) => d.evidence?.[k]?.state !== 'verified'
       || !String(d.evidence[k].srcUrl).startsWith(d.maker === 'IDEC' ? IDEC : FUJI)));
   check('富士 HH・RN と IDEC RH の型式・外形・仕様の根拠は verified で、出典はそれぞれのメーカーの公式サイト',
@@ -318,9 +354,11 @@ const edges = { successor: [], exact: [], classMatch: [], rework: [] };
 for (const m of all) for (const t of Object.keys(edges)) for (const c of tiersById.get(m.id)[t]) edges[t].push(`${m.model}→${c.model}`);
 
 /**
- * 段の本数（実データ）。出るのは富士 HH と IDEC RH だけ：
+ * 段の本数（実データ）。出るのは富士 HH と IDEC RH、富士 RN40 の補助接点なし → 補助接点付だけ：
  * - 後継 … HH63・HH64 の各形式 → IDEC RH（型式単位なのでカードになる）
  * - すべて一致 … 同じコイル・同じ極数の、標準形と表示灯付（HH63P と HH63P-L、RH3B-UW と RH3B-ULW など）。両向き
+ * - すべて一致 … RN40 の補助接点なし → 主接点とコイルが同じ補助接点付（D120 追記21）。片向きだけ（補助接点を持つ基準機に、
+ *   登録の無い型式は出さない）。補助接点付どうしは、主接点・コイル・補助接点がすべて同じ型式がほかに無いので出ない
  * HH と RH は適用ソケットに共通が無いので、後継のほかの組は出ない。RN は c 接点が無く、RN25 と RN40 は取付穴が違うので出ない。
  * 残りが 0 本になる理由：
  * - SH-4/G の 4a と 2a2b は、どちらも c 接点を持たず、互いの b・a をまかなえない（下の検査）
@@ -345,11 +383,60 @@ const lampPairs = [...hhPairs.map(([from]) => from), ...hhPairs.map(([, to]) => 
   .filter((m) => /^HH6\dP-L |^RH\dB-ULW/.test(m))
   .map((m) => [m.replace('P-L ', 'P ').replace('-ULW', '-UW'), m]);
 const wantExact = lampPairs.flatMap(([x, y]) => [`${x}→${y}`, `${y}→${x}`]);
+const wantAux = rnAuxPairs.map(([from]) => `${from.slice(0, -2)}→${from}`);
 const sameSet = (x, y) => JSON.stringify([...x].sort()) === JSON.stringify([...y].sort());
-check(`実データの段は、後継 ${FUJI_HH_SUCCESSORS.length}本（富士 HH → IDEC RH）・すべて一致 ${wantExact.length}本（標準形と表示灯付の組の両向き）・分類一致 0本・配線変更 0本`,
-  wantExact.length === 24 && sameSet(edges.successor, FUJI_HH_SUCCESSORS) && sameSet(edges.exact, wantExact)
+check(`実データの段は、後継 ${FUJI_HH_SUCCESSORS.length}本（富士 HH → IDEC RH）・すべて一致 ${wantExact.length + wantAux.length}本（標準形と表示灯付の組の両向き ${wantExact.length}本・RN40 の補助接点なし → 補助接点付 ${wantAux.length}本）・分類一致 0本・配線変更 0本`,
+  wantExact.length === 24 && wantAux.length === 18 && sameSet(edges.successor, FUJI_HH_SUCCESSORS) && sameSet(edges.exact, [...wantExact, ...wantAux])
     && edges.classMatch.length === 0 && edges.rework.length === 0,
   Object.entries(edges).map(([k, v]) => `${k} ${v.length}（${v.join('・')}）`).join(' / '));
+
+{
+  /*
+   * 補助接点（D120 追記21）。RN4040-DE（登録なし）・RN4040-DE20（2a）・RN4040-DE11（1a1b）は、主接点・コイル・取付が同じで
+   * 補助接点だけが違う実データの組なので、出る・出ないは補助接点の条件だけによる。
+   */
+  const [plain, aux20, aux11] = ['RN4040-DE', 'RN4040-DE20', 'RN4040-DE11'].map((m) => byId.get(rnId(m)));
+  const twin20 = { ...aux20, id: 'T-AUX20', model: 'T-AUX20' };
+  const othersSame = [[aux20, plain], [aux20, aux11], [aux20, twin20]].every(([m, c]) => sameMounting(c, m) && sameCoil(c, m) && contactsCover(m, c));
+  check('補助接点 2a を持つ RN4040-DE20 には、同じ 2a の写しだけが候補になり、1a1b の RN4040-DE11 も、補助接点の登録が無い RN4040-DE も出ない（ほかの条件はどれも同じ）',
+    othersSame && cat.gate(twin20, aux20) === true && cat.gate(aux11, aux20) === false && cat.gate(plain, aux20) === false
+      && tiersById.get(aux20.id).exact.length === 0 && tiersById.get(aux20.id).rework.length === 0);
+  // 下の段（配線変更）も同じ条件を通る。主接点を 4c に変えた写しで、補助接点の違う型式・登録の無い型式が配線変更の段から漏れないことを見る
+  const c4 = (d, id) => ({ ...d, id, model: id, specs: { ...d.specs, contacts: { a: 0, b: 0, c: 4 } } });
+  loadDevices([...DATA, c4(aux20, 'T-4C-20'), c4(aux11, 'T-4C-11'), c4(plain, 'T-4C-NONE')]);
+  let low;
+  let lowPlain;
+  try {
+    low = computeTiers(store.byId.get(aux20.id), cat, {}).rework;
+    lowPlain = computeTiers(store.byId.get(plain.id), cat, {}).rework;
+  } finally { loadDevices(DATA); }
+  check('写し：配線変更の段でも、補助接点 2a を持つ基準機には同じ 2a の写しだけが出る。登録の無い基準機には3つとも出て、補助接点付の2つは確認項目の補助接点が「未登録・現物で確認」、両方に登録の無い写しにはその行が無い',
+    low.map((c) => c.id).join() === 'T-4C-20' && low[0].checks.find((r) => r.key === 'aux')?.state === 'same'
+      && lowPlain.map((c) => `${c.id}:${c.checks.find((r) => r.key === 'aux')?.state}`).join() === 'T-4C-20:missing,T-4C-11:missing,T-4C-NONE:undefined',
+    `${low.map((c) => c.id).join('・')} ／ ${lowPlain.map((c) => c.id).join('・')}`);
+
+  const bad = (aux) => ({ ...aux20, id: 'T-BADAUX', specs: { ...aux20.specs, aux } });
+  check('補助接点の数が欠けた・0 だけの・整数でない基準機は「登録なし」とみなさず、補助接点の条件を通さない（欠けを 0 で補わない）',
+    [{ a: 2 }, { a: 0, b: 0 }, { a: 2, b: '0' }, '2a'].every((v) => auxOf(bad(v)) === null && !auxCovers(bad(v), aux20) && !auxCovers(bad(v), plain) && !auxCovers(aux20, bad(v))));
+
+  // 実際のカードの HTML で見る（枠を返しても画面に出なければ意味が無いため）
+  const cards = RN_IDS.map((id) => byId.get(id)).filter((d) => d.model.startsWith('RN40'))
+    .flatMap((m) => tiersById.get(m.id).exact.map((c) => ({ m, c, html: candidateCard(cat, m, c, 0) })));
+  const unread = cards.filter(({ c, html }) => !html.includes(`今の機器：登録なし ／ 候補：${c.model.slice(-2).replace(/^20$/, '2a').replace(/^11$/, '1a1b').replace(/^02$/, '2b')}。`)
+    || !html.includes('? 補助接点') || !html.includes('奥行き +24mm') || html.includes('補助接点なし。') || html.includes('✓ 補助接点'));
+  check(`RN40 の補助接点なし 6件に出る補助接点付のカード ${cards.length} 枚はすべて、補助接点が「今の機器：登録なし ／ 候補：2a（1a1b・2b）」と読め、一致の印を付けず、奥行きの差 +24mm が出る`,
+    cards.length === 18 && unread.length === 0, unread.slice(0, 2).map((x) => `${x.c.model}: ${x.html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').slice(0, 300)}`).join(' | '));
+  const hh = tiersById.get(hhId('HH63P DC24V')).exact[0];
+  check('どちらにも補助接点の登録が無い組（HH63P と HH63P-L）のカードには、補助接点の枠もバッジも出さない',
+    !!hh && cat.detailPanels(byId.get(hhId('HH63P DC24V')), hh).length === 0 && !candidateCard(cat, byId.get(hhId('HH63P DC24V')), hh, 0).includes('補助接点'));
+
+  const shownAux = (d) => cat.summary(d).find((r) => r.label === '補助接点')?.value;
+  check('②の補助接点の欄は、登録のある型式で「2a」「1a1b」「2b」、項目の無い型式は「登録なし」（「なし」と言い切らない）',
+    shownAux(aux20) === '2a' && shownAux(aux11) === '1a1b' && formatAux({ a: 0, b: 2 }) === '2b' && shownAux(plain) === '登録なし' && shownAux(MY4ZN) === '登録なし' && formatAux({ a: 2 }) === '―');
+  check('0件の説明は、補助接点を持つ基準機でだけ「同じ構成の補助接点が登録された型式だけに絞っている」ことを言う',
+    cat.emptyNote(aux20).includes('補助接点（2a）付き') && cat.emptyNote(aux20).includes('同じ構成の補助接点') && !cat.emptyNote(plain).includes('補助接点'),
+    cat.emptyNote(aux20));
+}
 
 {
   const f1 = contactsCover(SH_4A, SH_2A2B);
