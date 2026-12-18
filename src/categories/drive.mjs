@@ -31,9 +31,10 @@
  * このほかに、銘板の値だけで登録した型式ごとのレコードが2件ある（SGDB-10ADG・
  * CACR-HR20BB。D117）。こちらは `modelScope` を持たないので gate を通る。
  * 三菱電機の生産終了品（代替機種）の表による MR-J3-□A・□A4・-LR と、その代替の MR-J4-□A・□A4 も
- * 型式ごとのレコードとして持つ（D120 順番表4）。こちらは定格出力（ratedPowerW）を持たないので、
- * 窓では候補にならず、旧形の候補は後継バイパスの1件だけになる。別容量・別メーカーを
- * 窓で候補に出すかが決まるまで、定格出力を持たせない（tools/test-compat.mjs の 11・12）。
+ * 型式ごとのレコードとして持つ（D120 順番表4）。こちらは仕様ページの容量 [kW] を定格出力
+ * （ratedPowerW）として持ち、電圧クラスと定格出力の窓で、別容量・別メーカーの型式も候補に出す
+ * （依頼者の決定。D120 追記7）。窓で出た候補はメーカー指定の代替ではないので、後継以外の
+ * 全カードに注意書きを付ける（detailPanels。tools/test-compat.mjs の 11〜13）。
  * 件数は tools/verify-data.mjs・tools/test-compat.mjs・tools/smoke.mjs が持つ。
  */
 import { registerCategory, numericStanding } from '../core/registry.mjs';
@@ -195,6 +196,22 @@ registerCategory({
   },
 });
 
+/**
+ * 指令インタフェースが同じか。true / false / null（どちらかに登録が無く、比べていない）。
+ *
+ * 無い値どうしを `===` で比べると「一致」になり、確かめていないものに ✓ が付く。銘板だけで登録した
+ * SGDB-10ADG（D117）は指令インタフェースを持たず、三菱 MR-J3・MR-J4 と互いに候補に出るようになったので
+ * （D120 追記7）、「違う」とも「同じ」とも言わない3つ目の値が要る。
+ */
+function servoIfaceMatch(a, m) {
+  const x = a.specs?.iface;
+  const y = m.specs?.iface;
+  return x && y ? x === y : null;
+}
+
+/** 並び順：同じ → 比べていない → 違う。`preferTrue` は null と false の前後を決められない。 */
+const ifaceOrder = (c) => (c.ifaceMatch ? 0 : c.ifaceMatch === null ? 1 : 2);
+
 registerCategory({
   id: 'servo',
   label: 'サーボユニット',
@@ -211,9 +228,11 @@ registerCategory({
    *
    * 安川の生産中止一覧の27件は**シリーズ単位マスク**で、`ratedPowerW` を持たない
    * （`modelScope:"series"` なのでコアが互換判定から外し、候補は常に0件になる）。
-   * 型式ごとのレコード（D117）で `ratedPowerW` を持つのは SGDB-10ADG の1件だけで、
-   * 比べる相手がまだ無い。大小を語ってよいかは、アンプ単体ではなく
-   * モータ・エンコーダ・指令I/F の組み合わせで決まるため、実例が出るまで倒さない。
+   * 型式ごとのレコードでは、三菱 MR-J3・MR-J4 に定格出力を持たせて（D120 追記7）、容量の違う候補が
+   * 実際に並ぶようになった。それでも「基準より小さい」は出さない：容量が足りるかは、アンプどうしの
+   * 大小ではなく組み合わせるモータで決まり、サーボでその表示を出すことは設計で決まっていない。
+   * 値はカードの右上に出るので、違うこと自体は読める。確かめることは後継以外の全カードの注意書き
+   * （detailPanels）が言う。
    */
   primaryStanding: () => null,
   gate(a, m) {
@@ -223,14 +242,17 @@ registerCategory({
   },
   enrich(a, m) {
     return {
-      ifaceMatch: a.specs?.ikey === m.specs?.ikey,
+      ifaceMatch: servoIfaceMatch(a, m),
+      // サーボのレコードは `mounting` を持たない。コアの `a.mounting === 基準の mounting` に任せると、無い値どうしで
+      // 「✓ 取付方式」と出る。取付寸法は確かめていないので「要検証」（null）にする（limitswitch.mjs と同じ扱い）
+      ...(a.mounting && m.mounting ? {} : { mountingMatch: null }),
       powerGap: logRatio(a.specs?.ratedPowerW, m.specs?.ratedPowerW) ?? Infinity,
     };
   },
   rank(a, b) {
     return (
       preferTrue(a.isSuccessor, b.isSuccessor) ||
-      preferTrue(a.ifaceMatch, b.ifaceMatch) ||
+      ascending(ifaceOrder(a), ifaceOrder(b)) ||
       ascending(a.powerGap, b.powerGap) ||
       preferTrue(a.sameMaker, b.sameMaker) ||
       evidenceRank(a) - evidenceRank(b) ||
@@ -258,7 +280,7 @@ registerCategory({
   /**
    * 0件パネルの文。シリーズの行と型式ごとのレコードで言えることが違う。
    *
-   * 型式ごとのレコード（D117 の SGDB-10ADG・CACR-HR20BB）は gate を通るので、
+   * 型式ごとのレコードは gate を通るので（今0件になるのは、定格出力を持たない CACR-HR20BB だけ。D117）、
    * 0件の理由は「条件に合う型式が登録データに無い」ことになる。既定文
    * （「このカテゴリの判定条件を満たす型式が…」）では条件が何かが読めないので、
    * gate と同じ条件（電圧クラスが同じ・定格出力が ±30%）を文で言う。
@@ -287,12 +309,40 @@ registerCategory({
       置換にはアンプ・モータ・エンコーダ・指令インタフェースの組み合わせが関わるため、
       現物の銘板から個別型式を確定させたうえでメーカー選定資料で確認してください。</div>`;
   },
+  /**
+   * カードの中の注意（D120 追記7）。
+   *
+   * 後継以外の全カードに、メーカー指定の代替ではないことと、確かめることを出す。段の見出し
+   * （「メーカーが後継として指定した型式ではありません。」）に任せないのは、後継を持たない基準機
+   * （MR-J4・SGDB-10ADG）では段が分かれず、見出しが出ないため。
+   *
+   * 新しい型式から旧い型式を引いたとき（基準 MR-J4-10A・候補 MR-J3-10A）も注意書きを出す。メーカーの表が
+   * 指定しているのは旧→新だけで、`successorId` も旧形の側にしか無い。対応表に載っている組なので
+   * 「指定の代替の組」と読まれやすく、向きが逆であることを1文で言う。
+   */
   detailPanels(m, c) {
-    if (c.ifaceMatch) return [];
-    return [{
-      tone: 'warn',
-      title: '指令インタフェース',
-      body: `${m.specs?.iface || '不明'} → ${c.specs?.iface || '不明'} と異なります。アンプ単体では置換できません。`,
-    }];
+    const out = [];
+    if (!c.isSuccessor) {
+      const reverse = c.successorId === m.id
+        ? `メーカーが指定しているのは ${esc(c.model)} の代替を ${esc(m.model)} とする向きだけです。` : '';
+      out.push({
+        tone: 'warn',
+        title: 'メーカー指定の代替ではない候補',
+        body: `メーカー指定の代替ではありません。${reverse}`
+          + '電圧クラスと定格出力が近いことだけで選んでいます。'
+          + '交換する前に、モータの組み合わせ・エンコーダ・ケーブル・パラメータの置換えを確かめてください。',
+      });
+    }
+    if (c.ifaceMatch !== true) {
+      const name = (d) => esc(d.specs?.iface || '登録なし');
+      out.push({
+        tone: 'warn',
+        title: '指令インタフェース',
+        body: c.ifaceMatch === false
+          ? `${name(m)} → ${name(c)} と異なります。アンプ単体では置換できません。`
+          : `${name(m)} → ${name(c)}。登録が無いので比べていません。交換する前に、銘板とメーカーの資料で確かめてください。`,
+      });
+    }
+    return out;
   },
 });

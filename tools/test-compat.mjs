@@ -19,10 +19,9 @@
  * インバータだけでなく同じ関数を使う電磁接触器・電磁開閉器でも成り立つ性質なので、
  * 3カテゴリまとめてここで固定する。窓を `Math.max` から基準値（`b`）基準へ
  * 戻すと、基準が小さいほうの向きだけが落ちて非対称になり、この検査が落ちる。
- * サーボユニットも同じ窓を使うが、窓の対称の検査は作らない。生産中止一覧の27件は
- * `modelScope:"series"` で判定対象にならず、型式ごとのレコード（D117）で定格出力を持つのは
- * SGDB-10ADG の1件だけなので、組が作れず対象0件のまま PASS する検査になる
- * （`docs/design-c-legacy-inverters.md` 6-18 節）。型式ごとの2件の値と生産中止の扱いは 10 で見る。
+ * サーボユニットも同じ窓を使う。三菱 MR-J3・MR-J4 に定格出力を持たせて組が作れるようになったので
+ * （D120 追記7）、サーボの窓の対称は 13 で見る。生産中止一覧の27件は `modelScope:"series"` で判定対象に
+ * ならない。銘板で登録した2件の値と生産中止の扱いは 10 で見る。
  *
  * 生産終了の旧機種（FR-E700）は、置換え資料 BCN-C21002-214C にしか載っておらず
  * 定格出力電流・定格容量を持たない。件数と定格の検査は現行品（FR-E800）と分けて
@@ -564,37 +563,52 @@ const MRJ3_TO_MRJ4 = [
 ];
 
 /**
- * 旧形は生産終了で、後継は表の代替機種。候補は後継ちょうど1件。
+ * 仕様ページの表の 容量 [kW] を W にした値（形名の容量記号 → W）。data から作らずにここへ書き写す
+ * （理由は上の表と同じ）。形名の数字から計算もしない：70A は 0.75kW で、数字どおりの 700W ではない。
+ */
+const MRJ_POWER_W = {
+  '10A': 100, '20A': 200, '40A': 400, '60A': 600, '70A': 750, '100A': 1000, '200A': 2000, '200AN': 2000,
+  '350A': 3500, '500A': 5000, '700A': 7000, '11KA': 11000, '15KA': 15000, '22KA': 22000,
+  '60A4': 600, '100A4': 1000, '200A4': 2000, '350A4': 3500, '500A4': 5000, '700A4': 7000,
+  '11KA4': 11000, '15KA4': 15000, '22KA4': 22000,
+  '11KA-LR': 11000, '15KA-LR': 15000, '11KA4-LR': 11000, '15KA4-LR': 15000,
+};
+const mrjPower = (model) => MRJ_POWER_W[model.replace(/^MR-J[34]-/, '')];
+
+/**
+ * 旧形は生産終了で、後継は表の代替機種。後継は候補の先頭で、「後継」を名乗るのはその1件だけ。
+ * 別容量・別メーカーの候補は後ろに並んでよい（D120 追記7）。その候補の注意書きは 13 で見る。
  * 名指しで取り出し、無い型式は NG にする（取り出せないまま0件で PASS しないように）。
  */
-const mrj3Bad = MRJ3_TO_MRJ4.flatMap(([from, to]) => {
+const successorProblems = (pairs) => pairs.flatMap(([from, to]) => {
   const d = sByModel.get(from);
   if (!d) return [`${from} が登録されていない`];
   const cands = computeCompatibles(d, scat);
   const ok = d.discontinued === true && store.byId.get(d.successorId)?.model === to
-    && cands.length === 1 && cands[0].model === to && cands[0].isSuccessor === true;
+    && cands[0]?.model === to && cands.filter((c) => c.isSuccessor).map((c) => c.model).join() === to;
   return ok ? [] : [`${from}: discontinued=${d.discontinued} 後継=${store.byId.get(d.successorId)?.model} 候補=${cands.map((c) => c.model).join(' ') || '(0件)'}`];
 });
-check(`三菱 MR-J3-□A ${MRJ3_TO_MRJ4.length} 件は生産終了で、後継は生産終了品（代替機種）の表の MR-J4-□A。候補は後継ちょうど1件（D120 順番表4）`,
+const mrj3Bad = successorProblems(MRJ3_TO_MRJ4);
+check(`三菱 MR-J3-□A ${MRJ3_TO_MRJ4.length} 件は生産終了で、後継は生産終了品（代替機種）の表の MR-J4-□A。候補の先頭がその後継で、後継を名乗る候補はほかに無い（D120 順番表4）`,
   mrj3Bad.length === 0, mrj3Bad.join(' / '));
 
 /**
- * 26件とも定格出力（ratedPowerW）を持たない。持たせると gate の定格出力の窓で、表の代替以外の
- * 容量（MR-J4-60A と MR-J4-70A など）や他社の型式（SGDB-10ADG の 850W と MR-J4-70A・-100A）が
- * 候補に出る。サーボで別容量・別メーカーを候補に出すかは設計で決まっていないので、容量は note に
- * だけ書いた。依頼者が決めるまでこの状態を固定する。代替の MR-J4 は生産終了の印を持たない
- * （仕様ページの発売状況が「発売中」）。
+ * 26件とも仕様ページの容量を定格出力として持つ（D120 追記7）。代替の MR-J4 は生産終了の印を
+ * 持たない（仕様ページの発売状況が「発売中」）。後継も持たないので、その候補に後継を名乗るものは無い。
  */
-const mrjAll = MRJ3_TO_MRJ4.flatMap(([from, to]) => [from, to]).map((m) => [m, sByModel.get(m)]);
-const mrjBad = mrjAll.flatMap(([m, d]) => {
+const mrjRecordProblems = (entries) => entries.flatMap(([m, vc]) => {
+  const d = sByModel.get(m);
   if (!d) return [`${m} が登録されていない`];
   const isJ4 = m.startsWith('MR-J4-');
-  const ok = d.maker === '三菱電機' && !('ratedPowerW' in (d.specs ?? {})) && d.specs?.voltClass === 200
+  const ok = d.maker === '三菱電機' && d.specs?.voltClass === vc
+    && mrjPower(m) > 0 && d.specs?.ratedPowerW === mrjPower(m)
     && d.specs?.iface === '汎用インタフェース' && !('modelScope' in d)
-    && (!isJ4 || (!('discontinued' in d) && !('successorId' in d) && computeCompatibles(d, scat).length === 0));
-  return ok ? [] : [`${m}: ${JSON.stringify(d.specs)} discontinued=${d.discontinued}`];
+    && (!isJ4 || (!('discontinued' in d) && !('successorId' in d) && !computeCompatibles(d, scat).some((c) => c.isSuccessor)));
+  return ok ? [] : [`${m}: 期待 voltClass=${vc} ratedPowerW=${mrjPower(m)} / ${JSON.stringify(d.specs)} discontinued=${d.discontinued}`];
 });
-check(`三菱 MR-J3-□A・MR-J4-□A の ${mrjAll.length} 件は電圧クラス 200・汎用インタフェースで、定格出力をキーごと持たない。MR-J4 側は生産終了の印・後継を持たず候補0件（D120 順番表4）`,
+const mrjAll = MRJ3_TO_MRJ4.flat().map((m) => [m, 200]);
+const mrjBad = mrjRecordProblems(mrjAll);
+check(`三菱 MR-J3-□A・MR-J4-□A の ${mrjAll.length} 件は電圧クラス 200・汎用インタフェースで、定格出力が仕様ページの容量どおり。MR-J4 側は生産終了の印・後継を持たない（D120 順番表4・追記7）`,
   mrjBad.length === 0, mrjBad.join(' / '));
 
 /* ---- 12. 三菱 MR-J3-□A4（400V 級）・-LR → MR-J4（D120 順番表4 の続き） ---- */
@@ -605,7 +619,7 @@ check(`三菱 MR-J3-□A・MR-J4-□A の ${mrjAll.length} 件は電圧クラス
  * 11 の検査は電圧クラス 200 を前提にしているので、400V 級を混ぜずにここで別に見る。
  *
  * -LR の代替は、表で -LR の無い標準形名（MR-J3-11KA-LR → MR-J4-11KA）。代替の MR-J4 が
- * 旧形2件（□A と □A-LR）の後継を兼ねるので、どちらの旧形からも候補が後継ちょうど1件になることを見る。
+ * 旧形2件（□A と □A-LR）の後継を兼ねるので、どちらの旧形からも後継が候補の先頭に1件だけ出ることを見る。
  */
 const MRJ3_REST_TO_MRJ4 = [
   ['MR-J3-60A4', 'MR-J4-60A4', 400], ['MR-J3-100A4', 'MR-J4-100A4', 400], ['MR-J3-200A4', 'MR-J4-200A4', 400],
@@ -615,34 +629,113 @@ const MRJ3_REST_TO_MRJ4 = [
   ['MR-J3-11KA4-LR', 'MR-J4-11KA4', 400], ['MR-J3-15KA4-LR', 'MR-J4-15KA4', 400],
 ];
 
-const mrj3RestBad = MRJ3_REST_TO_MRJ4.flatMap(([from, to]) => {
-  const d = sByModel.get(from);
-  if (!d) return [`${from} が登録されていない`];
-  const cands = computeCompatibles(d, scat);
-  const ok = d.discontinued === true && store.byId.get(d.successorId)?.model === to
-    && cands.length === 1 && cands[0].model === to && cands[0].isSuccessor === true;
-  return ok ? [] : [`${from}: discontinued=${d.discontinued} 後継=${store.byId.get(d.successorId)?.model} 候補=${cands.map((c) => c.model).join(' ') || '(0件)'}`];
-});
-check(`三菱 MR-J3-□A4・-LR ${MRJ3_REST_TO_MRJ4.length} 件は生産終了で、後継は生産終了品（代替機種）の表の MR-J4。候補は後継ちょうど1件（D120 順番表4）`,
+const mrj3RestBad = successorProblems(MRJ3_REST_TO_MRJ4);
+check(`三菱 MR-J3-□A4・-LR ${MRJ3_REST_TO_MRJ4.length} 件は生産終了で、後継は生産終了品（代替機種）の表の MR-J4。候補の先頭がその後継で、後継を名乗る候補はほかに無い（D120 順番表4）`,
   mrj3RestBad.length === 0, mrj3RestBad.join(' / '));
 
 /**
- * 11 と同じく、定格出力を持たせない状態を固定する（理由は 11 の JSDoc）。旧形と代替で
+ * 11 と同じく、定格出力が仕様ページの容量どおりであることを見る。旧形と代替で
  * 電圧クラスが同じであることも見る（400V 級の旧形の代替が 200V 級に化けていないこと）。
  * 代替の MR-J4 は重複を除いて数える（MR-J4-11KA・-15KA は 11 の対象とも重なる）。
  */
 const mrjRest = [...new Map(MRJ3_REST_TO_MRJ4.flatMap(([from, to, vc]) => [[from, vc], [to, vc]])).entries()];
-const mrjRestBad = mrjRest.flatMap(([m, vc]) => {
-  const d = sByModel.get(m);
-  if (!d) return [`${m} が登録されていない`];
-  const isJ4 = m.startsWith('MR-J4-');
-  const ok = d.maker === '三菱電機' && !('ratedPowerW' in (d.specs ?? {})) && d.specs?.voltClass === vc
-    && d.specs?.iface === '汎用インタフェース' && !('modelScope' in d)
-    && (!isJ4 || (!('discontinued' in d) && !('successorId' in d) && computeCompatibles(d, scat).length === 0));
-  return ok ? [] : [`${m}: 期待 voltClass=${vc} / ${JSON.stringify(d.specs)} discontinued=${d.discontinued}`];
-});
-check(`三菱 MR-J3-□A4・-LR と代替の MR-J4 の ${mrjRest.length} 件は表どおりの電圧クラス（400 / -LR の 200V 級は 200）・汎用インタフェースで、定格出力をキーごと持たない。MR-J4 側は生産終了の印・後継を持たず候補0件（D120 順番表4）`,
+const mrjRestBad = mrjRecordProblems(mrjRest);
+check(`三菱 MR-J3-□A4・-LR と代替の MR-J4 の ${mrjRest.length} 件は表どおりの電圧クラス（400 / -LR の 200V 級は 200）・汎用インタフェースで、定格出力が仕様ページの容量どおり。MR-J4 側は生産終了の印・後継を持たない（D120 順番表4・追記7）`,
   mrjRestBad.length === 0, mrjRestBad.join(' / '));
+
+/* ---- 13. サーボの窓の候補と注意書き（D120 追記7） ---- */
+
+/**
+ * 基準機と候補の全部の組を、カードを作るのと同じ値（`computeCompatibles` の戻り値）で見る。
+ * 後継かどうかは `isSuccessor` ではなく 11・12 の表で決める：`isSuccessor` が壊れて全部の候補が後継扱いになると、
+ * 注意書きが全部消えるのに「後継以外には必ず出る」は対象0件で通ってしまうため。
+ */
+const MAKER_PAIRS = new Map([...MRJ3_TO_MRJ4, ...MRJ3_REST_TO_MRJ4].map(([from, to]) => [from, to]));
+const NOT_DESIGNATED = 'メーカー指定の代替ではない候補';
+const servoEdges = devicesOf('servo').flatMap((m) => computeCompatibles(m, scat).map((c) => ({
+  m, c, designated: MAKER_PAIRS.get(m.model) === c.model,
+  notice: scat.detailPanels(m, c).find((p) => p.title === NOT_DESIGNATED),
+})));
+const edgeName = (e) => `${e.m.model} → ${e.c.model}`;
+const windowEdges = servoEdges.filter((e) => !e.designated);
+const designatedEdges = servoEdges.filter((e) => e.designated);
+
+const noticeMissing = windowEdges.filter((e) => e.notice?.tone !== 'warn'
+  || !['メーカー指定の代替ではありません', 'モータの組み合わせ', 'エンコーダ', 'ケーブル', 'パラメータの置換えを確かめて'].every((t) => e.notice.body.includes(t)));
+check(`サーボの窓の候補（${windowEdges.length} 組。0組なら NG）の全カードに「メーカー指定の代替ではない」と、確かめること（モータ・エンコーダ・ケーブル・パラメータ）が出る（D120 追記7）`,
+  windowEdges.length > 0 && noticeMissing.length === 0, noticeMissing.slice(0, 3).map(edgeName).join(' / ') || '窓の候補が0組');
+
+const noticeOnSuccessor = designatedEdges.filter((e) => e.notice);
+check(`サーボのメーカー指定の後継（${MAKER_PAIRS.size} 組が全部候補に出ている）のカードには、その注意書きが出ない（D120 追記7）`,
+  designatedEdges.length === MAKER_PAIRS.size && noticeOnSuccessor.length === 0,
+  `候補に出た後継 ${designatedEdges.length} 組 / 注意書きが出た組 ${noticeOnSuccessor.map(edgeName).join(' ') || 'なし'}`);
+
+/**
+ * 表の代替を逆に引いた組（基準 MR-J4・候補 MR-J3）。対応表に載っている2型式なので指定の代替と読まれやすい。
+ * 逆向きの組の全部に向きの1文が出て、それ以外の窓の候補には出ない（別容量の候補に出ると、
+ * 表に無い組を「指定の向きがある」と言うことになる）ことを見る。
+ */
+const REVERSE = /メーカーが指定しているのは \S+ の代替を \S+ とする向きだけです/;
+const isReverse = (e) => MAKER_PAIRS.get(e.c.model) === e.m.model;
+const reverseBad = windowEdges.filter((e) => REVERSE.test(e.notice?.body ?? '') !== isReverse(e)
+  || (isReverse(e) && !e.notice.body.includes(`${e.c.model} の代替を ${e.m.model} とする`)));
+check(`新しい MR-J4 から旧い MR-J3 を引いた組（${windowEdges.filter(isReverse).length} 組。表の ${MAKER_PAIRS.size} 組の逆がすべて候補に出る）にだけ、メーカーの指定が旧→新の向きだけであることを言う（D120 追記7）`,
+  windowEdges.filter(isReverse).length === MAKER_PAIRS.size && reverseBad.length === 0, reverseBad.slice(0, 3).map(edgeName).join(' / '));
+
+/**
+ * 別容量・他社の型式が実際に候補に出ること。件数だけでは、同じ容量の旧形しか出ない壊れ方
+ * （窓が狭くなる・メーカーで絞る）に気づけないので、代表の基準機の候補を全部書き下す。
+ * 並びも見る：後継 → 指令インタフェースが同じもの（容量の近い順）→ 比べていない SGDB-10ADG。
+ */
+const SERVO_CANDIDATES = {
+  'MR-J3-70A': 'MR-J4-70A MR-J3-60A MR-J4-60A MR-J3-100A MR-J4-100A SGDB-10ADG',
+  'MR-J4-10A': 'MR-J3-10A',
+  'MR-J3-500A4': 'MR-J4-500A4 MR-J3-700A4 MR-J4-700A4 MR-J3-350A4 MR-J4-350A4',
+  'MR-J3-11KA-LR': 'MR-J4-11KA MR-J3-11KA MR-J3-15KA MR-J4-15KA MR-J3-15KA-LR',
+  'SGDB-10ADG': 'MR-J3-70A MR-J4-70A MR-J3-100A MR-J4-100A MR-J3-60A MR-J4-60A',
+};
+const servoCandBad = Object.entries(SERVO_CANDIDATES).flatMap(([model, want]) => {
+  const d = sByModel.get(model);
+  const got = d ? computeCompatibles(d, scat).map((c) => c.model).join(' ') : '(未登録)';
+  return got === want ? [] : [`${model}: 期待 ${want} / 実際 ${got}`];
+});
+check(`サーボで別容量・他社の型式も候補に出て、後継 → 容量の近い順に並ぶ（${Object.keys(SERVO_CANDIDATES).join('・')} の候補を全部見る。D120 追記7）`,
+  servoCandBad.length === 0, servoCandBad.join(' / '));
+
+/**
+ * 電圧クラスが違う組は出ない。`voltClass` の比較が消えると MR-J3-60A（200V 級）に MR-J4-60A4（400V 級）が並ぶ。
+ * 窓の対称は 7 と同じ理由で見る（後継品リンクは一方向の辺なので外す）。
+ */
+const crossVolt = servoEdges.filter((e) => e.m.specs.voltClass !== e.c.specs.voltClass);
+const servoIdsOf = new Map(devicesOf('servo').map((m) => [m.id, new Set(computeCompatibles(m, scat).map((c) => c.id))]));
+const servoAsym = windowEdges.filter((e) => !servoIdsOf.get(e.c.id)?.has(e.m.id));
+check(`サーボの候補（${servoEdges.length} 組）は電圧クラスが同じで、窓の候補の関係が対称（A→B なら B→A。後継品リンクを除く）`,
+  servoEdges.length > 0 && crossVolt.length === 0 && servoAsym.length === 0,
+  [...crossVolt, ...servoAsym].slice(0, 3).map(edgeName).join(' / '));
+
+/**
+ * 登録の無い値どうしを「一致」と言わない。SGDB-10ADG は指令インタフェースを持たず、サーボのどのレコードも
+ * 取付方式を持たない。以前は両方とも無い値どうしを `===` で比べ、カードに「✓ 指令I/F」「✓ 取付方式」が出ていた。
+ * 指令インタフェースは、true（両方にあって同じ）・false（両方にあって違う）・null（比べていない）の3つを分けて見る。
+ * 違う組は実データに無いので、仮の値を当てて確かめる。
+ */
+const ifaceUnknown = servoEdges.filter((e) => !(e.m.specs.iface && e.c.specs.iface));
+const ifaceWrong = servoEdges.filter((e) => {
+  const want = e.m.specs.iface && e.c.specs.iface ? e.m.specs.iface === e.c.specs.iface : null;
+  const panel = scat.detailPanels(e.m, e.c).find((p) => p.title === '指令インタフェース');
+  return e.c.ifaceMatch !== want || (want === true ? !!panel : !panel)
+    || (want === null && !/登録が無いので比べていません/.test(panel.body));
+});
+const sscnet = { ...sByModel.get('MR-J4-70A'), specs: { ...sByModel.get('MR-J4-70A').specs, iface: 'SSCNET III/H' } };
+const ifaceDiff = scat.enrich(sscnet, sByModel.get('MR-J3-70A')).ifaceMatch;
+const ifaceSorted = [{ ifaceMatch: false }, { ifaceMatch: null }, { ifaceMatch: true }]
+  .map((x) => ({ ...x, powerGap: 0, sameMaker: true })).sort(scat.rank).map((x) => String(x.ifaceMatch)).join(' ');
+check(`サーボで指令インタフェースがどちらかに無い組（${ifaceUnknown.length} 組。0組なら NG）は「一致」とせず比べていないと言い、並びは 同じ → 比べていない → 違う の順`,
+  ifaceUnknown.length > 0 && ifaceWrong.length === 0 && ifaceDiff === false && ifaceSorted === 'true null false',
+  `${ifaceWrong.slice(0, 3).map(edgeName).join(' / ')} 違う組の判定=${ifaceDiff} 並び=${ifaceSorted}`);
+const mountClaimed = servoEdges.filter((e) => !(e.m.mounting && e.c.mounting) && e.c.mountingMatch !== null);
+check(`サーボの候補（${servoEdges.length} 組）で、取付方式が登録されていない組に「取付方式が同じ」と言わない（mountingMatch が null）`,
+  servoEdges.length > 0 && mountClaimed.length === 0, mountClaimed.slice(0, 3).map(edgeName).join(' / '));
 
 console.log('');
 if (failures.length) {
