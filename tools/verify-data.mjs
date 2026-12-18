@@ -496,6 +496,31 @@ check(`サーボの追加レコードは型式ごとの ${SERVO_ADDED_IDS.length
   }
 });
 
+/**
+ * 三菱 MR-J3・MR-J4 の定格出力と、その根拠の文が食い違わないこと（D120 追記7）。
+ *
+ * 定格出力は仕様ページの 容量 [kW] を W にした値で、kW の値は `evidence.specs.srcNote`（表の引用）と
+ * `note` の両方に書いてある。1000倍の付け忘れ（0.75kW → 0.75・75）や、値だけ・文だけの直し忘れを落とす。
+ * 文から kW を読めないレコードは読み飛ばさず NG にする。値が無いという以前の文が残っていないことも見る
+ * （値を持つのに「持たせていない」と画面の note に出る）。
+ */
+check(`三菱 MR-J3・MR-J4 の ${SERVO_D120_J3_IDS.length + SERVO_D120_J4_IDS.length} 件は、定格出力（W）が note と出典の文の容量（kW）と一致し、「持たせていない」の文が残っていない（D120 追記7）`, (fail) => {
+  for (const id of [...SERVO_D120_J3_IDS, ...SERVO_D120_J4_IDS]) {
+    const d = byId.get(id);
+    if (!d) { fail(`${id} が無い`); continue; }
+    const w = d.specs?.ratedPowerW;
+    const src = d.evidence?.specs?.srcNote ?? '';
+    const quoted = src.match(/容量 \[kW\]「([\d.]+)」・/)?.[1];
+    const written = src.match(/定格出力はこの表の 容量 \[kW\]「([\d.]+)」を W にして (\d+)W/);
+    const noted = (d.note ?? '').match(/容量は仕様の表で ([\d.]+)kW/)?.[1];
+    if (!quoted || !written || !noted) { fail(`${id}: 容量が文から読めない（引用 ${quoted}・換算 ${written?.[0]}・note ${noted}）`); continue; }
+    if (![quoted, written[1], noted].every((k) => Math.round(Number(k) * 1000) === w) || Number(written[2]) !== w) {
+      fail(`${id}: ratedPowerW=${w} / 引用 ${quoted}kW・換算 ${written[1]}kW ${written[2]}W・note ${noted}kW`);
+    }
+    if (/持たせていない/.test(d.note)) fail(`${id}: note に「持たせていない」が残っている`);
+  }
+});
+
 // ---- 12. 追加レコードの規約 ----------------------------------------------
 
 /**

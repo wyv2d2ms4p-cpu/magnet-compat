@@ -5,9 +5,9 @@
  * data/*.json のようにスキーマで守られていない。どこからも読まれないまま
  * 内容が壊れていくのを防ぐため、規約だけを独立に検査する（検査1〜7）。
  *
- * さらに、同じ情報が TSV と data/inverter.json の旧機種30件の2箇所にある。
+ * さらに、同じ情報が TSV と data/inverter.json の旧機種（後継を持つ三菱の型式）の2箇所にある。
  * 片方だけ更新されても画面は動いてしまうので、TSV を単一の情報源として
- * JSON 側を機械照合する（検査8〜13）。TSV の綴りが資料どおりであることは
+ * JSON 側を機械照合する（検査8〜14）。TSV の綴りが資料どおりであることは
  * 人が資料と見比べて担保し、そこから先の写し崩れはこの検査が止める。
  *
  * 1項目でも落ちたら非ゼロ終了。data/legacy と data/*.json は読み取りのみで変更しない。
@@ -99,7 +99,7 @@ for (const f of jsonFiles) {
 /**
  * 突合相手。TSV は資料 BCN-C21002-214C p.2 の対応表を写した原文台帳で、
  * data/inverter.json の旧機種はそこから起こした表示用データ。同じ情報が2箇所にある。
- * TSV を単一の情報源として、JSON 側が写し崩れていないことを以下の検査8〜13で見る。
+ * TSV を単一の情報源として、JSON 側が写し崩れていないことを以下の検査8〜14で見る。
  */
 const inverterRecords = JSON.parse(readFileSync(join(DATA, 'inverter.json'), 'utf8'));
 const inverterById = new Map(inverterRecords.map((r) => [r.id, r]));
@@ -351,6 +351,34 @@ check('TSV の note 列と replacementNote が一致する', (fail) => {
   if (tsvNotes !== jsonNotes) {
     fail(`note 列が非空の TSV 行 ${tsvNotes} 件 ≠ replacementNote を持つレコード ${jsonNotes} 件`);
   }
+});
+
+// ---- 14. 形名から取った容量 --------------------------------------------
+
+/**
+ * 置換え資料に容量の欄が無く、依頼者の決定（D120 追記5）で容量を形名の容量記号から取った資料。
+ * 資料から読んだ値と混ざらないように、TSV は srcSpec に、JSON は evidence.specs.srcNote に由来を書く。
+ * 形名から取ってよいのはこの資料の行だけ（D107 の BCN-C21002-225 などに広げない）。
+ * 形名の書式が違って容量記号を読めない行は、読み飛ばさず NG にする。
+ */
+const SOURCES_KW_FROM_NAME = ['BCN-C21002-229B', 'BCN-C21002-162H'];
+const KW_FROM_NAME = '形名の容量記号';
+
+check(`容量を形名から取った行（資料 ${SOURCES_KW_FROM_NAME.join('・')}）は motorKW が形名の容量記号と同じで、TSV と JSON の両方にその由来が書いてある`, (fail) => {
+  let seen = 0;
+  for (const { row, rec } of paired) {
+    const fromName = SOURCES_KW_FROM_NAME.includes(row.get('srcModel'));
+    if ((row.get('srcSpec') === KW_FROM_NAME) !== fromName) {
+      fail(`${row.file}:${row.lineNo}: ${rec.model}: srcSpec="${row.get('srcSpec')}" が資料 ${row.get('srcModel')} と合わない`);
+    }
+    if (!fromName) continue;
+    seen++;
+    const m = /-(\d+(?:\.\d+)?)K$/.exec(rec.model);
+    if (!m) { fail(`${rec.model}: 形名から容量記号を読めない`); continue; }
+    if (row.get('motorKW') !== m[1]) fail(`${rec.model}: motorKW=${row.get('motorKW')} ≠ 形名の容量記号 ${m[1]}`);
+    if (!rec.evidence?.specs?.srcNote?.includes('容量は形名の容量記号から')) fail(`${rec.model}: evidence.specs.srcNote に「容量は形名の容量記号から」が無い`);
+  }
+  if (seen === 0) fail('対象の行が0件');
 });
 
 // ---- 結果 ----------------------------------------------------------------
