@@ -13695,5 +13695,134 @@
         "checkedAt": "2026-12-19"
       }
     }
+  },
+  {
+    "id": "PANA-MQW3ADC1224V",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "MQ-W3A-DC12-24V",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PANA-CX441",
+    "dims": {
+      "w": 12.6,
+      "h": 32,
+      "d": 32
+    },
+    "mounting": "ブラケット取付",
+    "note": "受注終了品（受注終了時期 2018年9月末）。パナソニックの「2018年受注終了品」の表の代替型式名は CX-441 と CX-443 の2つ。後継は CX-441 にした。CX-443 も受注終了品（受注終了時期 2020年9月末日）のため。CX-441 の距離設定範囲は 20〜50mm で、旧形の設定距離（20〜40mm）を含む。外形・取付穴が違う。代替の電源電圧は DC12-24V（旧形は DC9.6-30V）。代替は4芯で、検出モード切換入力（桃）を 0V（BGS）か ＋V（FGS）へ必ずつなぐ。検出距離（定格）は 40mm（10×10mm 白色無光沢紙）、設定距離（最適）は 20〜40mm。出力動作は入光時ON／非入光時ON をコントロール入力の処理で選ぶ。",
+    "specs": {
+      "sensingDistanceMM": 40,
+      "voltage": "DC9.6-30V",
+      "outputSpec": "NPN NO/NC(4芯)",
+      "tempMaxC": 55,
+      "detectMethod": "距離設定形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/ac/cdn/j/service/production_completion/pdf/sunx/completion_2018.pdf",
+        "srcNote": "パナソニック株式会社 メカトロニクス事業部「2018年受注終了品」（completion_2018.pdf）p.1「ビームセンサ（光電センサ）」の表（見出し「対象品｜対象型式名｜対象品番｜代替商品｜代替型式名｜代替品番｜受注終了理由｜受注終了時期」）の行「対象型式名 MQ-W3A-DC12-24V → 代替型式名 CX-441・CX-443」、受注終了時期 2018年9月末（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/mq-w",
+        "srcNote": "パナソニック インダストリー「MQ-W（終了品）」のページの寸法図の40mmタイプの図（幅 12.6・高さ 32・奥行 3.3+25.4+3.3=32）。単位 mm。",
+        "checkedAt": "2026-12-19"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/mq-w",
+        "srcNote": "パナソニック インダストリー「MQ-W（終了品）」のページの「仕様」の表の基本型式名 MQ-W3A□ の欄（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "PANA-MQW3ARDC1224V",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "MQ-W3AR-DC12-24V",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PANA-CX441",
+    "dims": {
+      "w": 12.6,
+      "h": 32,
+      "d": 32
+    },
+    "mounting": "ブラケット取付",
+    "note": "受注終了品（受注終了時期 2018年9月末）。パナソニックの「2018年受注終了品」の表の代替型式名は CX-441 と CX-443 の2つ。後継は CX-441 にした。CX-443 も受注終了品（受注終了時期 2020年9月末日）のため。CX-441 の距離設定範囲は 20〜50mm で、旧形の設定距離（20〜40mm）を含む。外形・取付穴が違う。代替の電源電圧は DC12-24V（旧形は DC9.6-30V）。代替は4芯で、検出モード切換入力（桃）を 0V（BGS）か ＋V（FGS）へ必ずつなぐ。検出距離（定格）は 40mm（10×10mm 白色無光沢紙）、設定距離（最適）は 20〜40mm。出力動作は入光時ON／非入光時ON をコントロール入力の処理で選ぶ。",
+    "specs": {
+      "sensingDistanceMM": 40,
+      "voltage": "DC9.6-30V",
+      "outputSpec": "NPN NO/NC(4芯)",
+      "tempMaxC": 55,
+      "detectMethod": "距離設定形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/ac/cdn/j/service/production_completion/pdf/sunx/completion_2018.pdf",
+        "srcNote": "パナソニック株式会社 メカトロニクス事業部「2018年受注終了品」（completion_2018.pdf）p.1「ビームセンサ（光電センサ）」の表（見出し「対象品｜対象型式名｜対象品番｜代替商品｜代替型式名｜代替品番｜受注終了理由｜受注終了時期」）の行「対象型式名 MQ-W3AR-DC12-24V → 代替型式名 CX-441・CX-443」、受注終了時期 2018年9月末（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/mq-w",
+        "srcNote": "パナソニック インダストリー「MQ-W（終了品）」のページの寸法図の40mmタイプの図（幅 12.6・高さ 32・奥行 3.3+25.4+3.3=32）。単位 mm。",
+        "checkedAt": "2026-12-19"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/mq-w",
+        "srcNote": "パナソニック インダストリー「MQ-W（終了品）」のページの「仕様」の表の基本型式名 MQ-W3AR□ の欄（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "PANA-MQWN3ADC1224V",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "MQ-WN3A-DC12-24V",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PANA-CX441",
+    "dims": {
+      "w": 12.6,
+      "h": 32,
+      "d": 32
+    },
+    "mounting": "ブラケット取付",
+    "note": "受注終了品（受注終了時期 2018年9月末）。パナソニックの「2018年受注終了品」の表の代替型式名は CX-441 と CX-443 の2つ。後継は CX-441 にした。CX-443 も受注終了品（受注終了時期 2020年9月末日）のため。CX-441 の距離設定範囲は 20〜50mm で、旧形の設定距離（20〜40mm）を含む。外形・取付穴が違う。代替の電源電圧は DC12-24V（旧形は DC9.6-30V）。代替は4芯で、検出モード切換入力（桃）を 0V（BGS）か ＋V（FGS）へ必ずつなぐ。検出距離（定格）は 40mm（10×10mm 白色無光沢紙）、設定距離（最適）は 20〜40mm。出力動作は入光時ON／非入光時ON をコントロール入力の処理で選ぶ。",
+    "specs": {
+      "sensingDistanceMM": 40,
+      "voltage": "DC9.6-30V",
+      "outputSpec": "NPN NO/NC(4芯)",
+      "tempMaxC": 55,
+      "detectMethod": "距離設定形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/ac/cdn/j/service/production_completion/pdf/sunx/completion_2018.pdf",
+        "srcNote": "パナソニック株式会社 メカトロニクス事業部「2018年受注終了品」（completion_2018.pdf）p.1「ビームセンサ（光電センサ）」の表（見出し「対象品｜対象型式名｜対象品番｜代替商品｜代替型式名｜代替品番｜受注終了理由｜受注終了時期」）の行「対象型式名 MQ-WN3A-DC12-24V → 代替型式名 CX-441・CX-443」、受注終了時期 2018年9月末（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/mq-w",
+        "srcNote": "パナソニック インダストリー「MQ-W（終了品）」のページの寸法図の40mmタイプの図（幅 12.6・高さ 32・奥行 3.3+25.4+3.3=32）。単位 mm。",
+        "checkedAt": "2026-12-19"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/mq-w",
+        "srcNote": "パナソニック インダストリー「MQ-W（終了品）」のページの「仕様」の表の基本型式名 MQ-WN3A□ の欄（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
   }
 ]

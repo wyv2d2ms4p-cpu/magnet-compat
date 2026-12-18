@@ -36,6 +36,7 @@ function check(name, cond, detail) {
 /**
  * 受注終了品の表の対応（2018・2020〜2024 は 2026-12-18、2017 は 2026-12-19 に読んだ）。キーは PDF の年、値は `対象型式名→代替型式名`（表の順）。
  * 2018 の MQ-W は代替が2形名ある行で、既設品に近い方だけを後継にする（D120 追記1）。もう一方は `OTHER_ALT` で note を見る。
+ * MQ-W3A・W3AR・WN3A は、もう一方の CX-443 も受注終了品なので CX-441 にした（D120 追記27）。
  */
 const TABLE = {
   2017: [
@@ -57,6 +58,7 @@ const TABLE = {
     'PM-Y44P-C3→PM-Y45-P-C3',
   ],
   2018: [
+    'MQ-W3A-DC12-24V→CX-441', 'MQ-W3AR-DC12-24V→CX-441', 'MQ-WN3A-DC12-24V→CX-441',
     'MQ-W20A-DC12-24V→CX-442', 'MQ-W20AR-DC12-24V→CX-442', 'MQ-W20AR-C5→CX-442', 'MQ-WN20A-DC12-24V→CX-442',
     'MQ-W70A-DC12-24V→EQ-512', 'MQ-WN70A-DC12-24V→EQ-512',
   ],
@@ -108,16 +110,15 @@ const TABLE = {
 
 /** 代替が2形名ある行の、後継にしなかった方。旧形の note に書いてあること */
 const OTHER_ALT = {
+  'MQ-W3A-DC12-24V': 'CX-443', 'MQ-W3AR-DC12-24V': 'CX-443', 'MQ-WN3A-DC12-24V': 'CX-443',
   'MQ-W20A-DC12-24V': 'CX-444', 'MQ-W20AR-DC12-24V': 'CX-444', 'MQ-W20AR-C5': 'CX-444', 'MQ-WN20A-DC12-24V': 'CX-444',
   'MQ-W70A-DC12-24V': 'EQ-502', 'MQ-WN70A-DC12-24V': 'EQ-502',
 };
 
 /**
- * 表に載っているが登録しない形（理由は PR の本文）。近い方を公式の値で決められない・仕様ページに欄が無い。
+ * 表に載っているが登録しない形。公式の MQ-W のページの仕様の表に MQ-W70C の欄が無く、比べる値が無い。
  */
-const HELD = [
-  'MQ-W3A-DC12-24V', 'MQ-W3AR-DC12-24V', 'MQ-WN3A-DC12-24V', 'MQ-W70C-DC12-24V',
-];
+const HELD = ['MQ-W70C-DC12-24V'];
 
 /**
  * 仕様の値を持たない旧形。公式の仕様ページに形名が無く、末尾の無い形の値がそのまま当てはまるかを確かめられないので、
@@ -130,12 +131,12 @@ const NO_SPECS = [
 ];
 
 /**
- * 互換系列を持つ代替（標準の 2m ケーブル〔EQ-500 は端子台〕で、近接センサは接近時ON のねじ型）。移行由来の CX-411・413・421 を含む。
+ * 互換系列を持つ代替（標準の 2m ケーブル〔EQ-500 は端子台〕で、近接センサは接近時ON のねじ型）。移行由来の CX-411・413・421・441 を含む。
  * PM-25・PM-45・PM-65 は持たせない。登録済みのコの字形は溝幅が 2〜50mm で、取付の形も違うので、6mm 固定の形を
  * 系列に入れると、それらの候補が使えない形で埋まるため。
  */
 const STANDARD_ALTS = [
-  'CX-411', 'CX-413', 'CX-421', 'CX-411-P', 'CX-412', 'CX-412-P', 'CX-413-P', 'CX-491-P', 'CX-491', 'CX-493',
+  'CX-411', 'CX-413', 'CX-421', 'CX-441', 'CX-411-P', 'CX-412', 'CX-412-P', 'CX-413-P', 'CX-491-P', 'CX-491', 'CX-493',
   'CX-493-P', 'CX-481', 'CX-481-P', 'CX-482', 'CX-482-P', 'CX-483', 'CX-483-P', 'CX-421-P', 'CX-422', 'CX-422-P',
   'CX-423', 'CX-423-P', 'CX-424', 'CX-424-P', 'EX-43', 'CX-444', 'CX-444-P', 'CX-442', 'EQ-512', 'EX-L212',
   'EX-L212-P', 'EX-L221', 'EX-L221-P', 'EQ-511', 'GX-312MK-A-N', 'GX-318MK-A-N', 'GX-330M-A-N', 'GX-312MLK-A-N',
@@ -175,7 +176,7 @@ check(`後継にしなかった代替型式名（${Object.keys(OTHER_ALT).length
   Object.entries(OTHER_ALT).every(([from, other]) => byModel.get(from)?.note.includes(other)),
   Object.keys(OTHER_ALT).filter((f) => !byModel.get(f)?.note.includes(OTHER_ALT[f])).join('・'));
 
-check(`近い方の代替を決められない・仕様が確かめられない ${HELD.length} 件（${HELD.join('・')}）は登録していない`,
+check(`仕様が確かめられない ${HELD.length} 件（${HELD.join('・')}）は登録していない`,
   HELD.every((m) => !byModel.has(m)), HELD.filter((m) => byModel.has(m)).join('・'));
 
 {
