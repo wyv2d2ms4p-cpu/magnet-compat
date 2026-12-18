@@ -4936,5 +4936,2212 @@
         "checkedAt": "2026-12-17"
       }
     }
+  },
+  {
+    "id": "FUJI-HH63P-DC24",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH63P DC24V",
+    "series": "HH6シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "IDEC-RH3BUWDC24",
+    "note": "パワーリレー（標準）。プラグイン（ソケットに差して取り付ける）、単接点。コイル電圧 DC24V。生産終了：富士電機機器制御 Rep No.C22020（2022年10月11日）で、生産終了時期 2023年9月末日、ラストオーダ 2023年4月末日、補用品なし。後継は富士電機の生産終了品の資料が推奨する他社品（同資料の添付「HH63、HH64他社相当製品仕様一覧」で、HH63P の DC24V に並ぶのは IDEC RH3B-UW の DC24V）。資料には「弊社製品での代替製品はございません。他社相当製品をご検討ください」「詳細についてはメーカのカタログをご確認願います」とある。ソケットも変わる：同じ一覧で TP611X2 に当たるのは SH3B-05B。今の TP611X2 に RH3B-UWDC24 が差せるかどうかは資料に記載が無い。耐振金具は FX101 に当たるのが SFA101。外形の奥行き 42mm は、一覧の外形図の本体 35.6mm（以下）と端子 6.4mm の合計で、ソケットの高さは含まない。",
+    "dims": {
+      "w": 31,
+      "h": 27.5,
+      "d": 42
+    },
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC24V",
+      "sockets": [
+        "TP611X2"
+      ],
+      "contactRating": [
+        "接点容量 10A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C22020（2022年10月11日）「パワーリレー HH63, HH64シリーズ 生産終了のお知らせ」p.2 添付「HH63、HH64他社相当製品仕様一覧」：リレー形式 HH63P（標準）の列の DC24V → IDEC RH3B-UW の列の DC24V。p.1 の形式の欄は「HH63P□」（□はコイル定格電圧指定）。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-18 に読んだ）の行 number 3652「パワーリレー HH63、HH64シリーズ生産終了｜Rep No. C22020」。シリーズ名「HH6シリーズ」は富士電機機器制御の製品ページ（https://www.fujielectric.co.jp/products/industrial_control_relay/hh56/hh63p_/）の見出し。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf",
+        "srcNote": "Rep No.C22020 p.2 の HH63形 リレーの外形図：31×27.5、本体 35.6以下、端子 6.4（画像にして目で確かめた）。幅・高さの向きは、ソケット TP611X2 に差したときの向き（極が横に並ぶ向き）にそろえた。奥行き 42 は 35.6＋6.4。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/industrial_control_relay/hh56/hh63p_/",
+        "srcNote": "富士電機機器制御の製品ページ「HH63P□」の共通スペック情報：接点構成 3C・取付方法 プラグイン・機能 標準形・接点容量 10A・接点 単接点。コイル電圧 DC24V とソケット形式 TP611X2 は Rep No.C22020 p.2 の一覧（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf）。接点容量の電圧・負荷の条件は製品ページに記載が無い。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH63P-AC100",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH63P AC100V",
+    "series": "HH6シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "IDEC-RH3BUWAC100",
+    "note": "パワーリレー（標準）。プラグイン（ソケットに差して取り付ける）、単接点。コイル電圧 AC100V。生産終了：富士電機機器制御 Rep No.C22020（2022年10月11日）で、生産終了時期 2023年9月末日、ラストオーダ 2023年4月末日、補用品なし。後継は富士電機の生産終了品の資料が推奨する他社品（同資料の添付「HH63、HH64他社相当製品仕様一覧」で、HH63P の AC100V に並ぶのは IDEC RH3B-UW の AC100V）。資料には「弊社製品での代替製品はございません。他社相当製品をご検討ください」「詳細についてはメーカのカタログをご確認願います」とある。ソケットも変わる：同じ一覧で TP611X2 に当たるのは SH3B-05B。今の TP611X2 に RH3B-UWAC100 が差せるかどうかは資料に記載が無い。耐振金具は FX101 に当たるのが SFA101。外形の奥行き 42mm は、一覧の外形図の本体 35.6mm（以下）と端子 6.4mm の合計で、ソケットの高さは含まない。",
+    "dims": {
+      "w": 31,
+      "h": 27.5,
+      "d": 42
+    },
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "AC100V",
+      "sockets": [
+        "TP611X2"
+      ],
+      "contactRating": [
+        "接点容量 10A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C22020（2022年10月11日）「パワーリレー HH63, HH64シリーズ 生産終了のお知らせ」p.2 添付「HH63、HH64他社相当製品仕様一覧」：リレー形式 HH63P（標準）の列の AC100V → IDEC RH3B-UW の列の AC100V。p.1 の形式の欄は「HH63P□」（□はコイル定格電圧指定）。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-18 に読んだ）の行 number 3652「パワーリレー HH63、HH64シリーズ生産終了｜Rep No. C22020」。シリーズ名「HH6シリーズ」は富士電機機器制御の製品ページ（https://www.fujielectric.co.jp/products/industrial_control_relay/hh56/hh63p_/）の見出し。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf",
+        "srcNote": "Rep No.C22020 p.2 の HH63形 リレーの外形図：31×27.5、本体 35.6以下、端子 6.4（画像にして目で確かめた）。幅・高さの向きは、ソケット TP611X2 に差したときの向き（極が横に並ぶ向き）にそろえた。奥行き 42 は 35.6＋6.4。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/industrial_control_relay/hh56/hh63p_/",
+        "srcNote": "富士電機機器制御の製品ページ「HH63P□」の共通スペック情報：接点構成 3C・取付方法 プラグイン・機能 標準形・接点容量 10A・接点 単接点。コイル電圧 AC100V とソケット形式 TP611X2 は Rep No.C22020 p.2 の一覧（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf）。接点容量の電圧・負荷の条件は製品ページに記載が無い。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH63P-AC200",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH63P AC200V",
+    "series": "HH6シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "IDEC-RH3BUWAC200",
+    "note": "パワーリレー（標準）。プラグイン（ソケットに差して取り付ける）、単接点。コイル電圧 AC200V。生産終了：富士電機機器制御 Rep No.C22020（2022年10月11日）で、生産終了時期 2023年9月末日、ラストオーダ 2023年4月末日、補用品なし。後継は富士電機の生産終了品の資料が推奨する他社品（同資料の添付「HH63、HH64他社相当製品仕様一覧」で、HH63P の AC200V に並ぶのは IDEC RH3B-UW の AC200V）。資料には「弊社製品での代替製品はございません。他社相当製品をご検討ください」「詳細についてはメーカのカタログをご確認願います」とある。ソケットも変わる：同じ一覧で TP611X2 に当たるのは SH3B-05B。今の TP611X2 に RH3B-UWAC200 が差せるかどうかは資料に記載が無い。耐振金具は FX101 に当たるのが SFA101。外形の奥行き 42mm は、一覧の外形図の本体 35.6mm（以下）と端子 6.4mm の合計で、ソケットの高さは含まない。",
+    "dims": {
+      "w": 31,
+      "h": 27.5,
+      "d": 42
+    },
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "AC200V",
+      "sockets": [
+        "TP611X2"
+      ],
+      "contactRating": [
+        "接点容量 10A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C22020（2022年10月11日）「パワーリレー HH63, HH64シリーズ 生産終了のお知らせ」p.2 添付「HH63、HH64他社相当製品仕様一覧」：リレー形式 HH63P（標準）の列の AC200V → IDEC RH3B-UW の列の AC200V。p.1 の形式の欄は「HH63P□」（□はコイル定格電圧指定）。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-18 に読んだ）の行 number 3652「パワーリレー HH63、HH64シリーズ生産終了｜Rep No. C22020」。シリーズ名「HH6シリーズ」は富士電機機器制御の製品ページ（https://www.fujielectric.co.jp/products/industrial_control_relay/hh56/hh63p_/）の見出し。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf",
+        "srcNote": "Rep No.C22020 p.2 の HH63形 リレーの外形図：31×27.5、本体 35.6以下、端子 6.4（画像にして目で確かめた）。幅・高さの向きは、ソケット TP611X2 に差したときの向き（極が横に並ぶ向き）にそろえた。奥行き 42 は 35.6＋6.4。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/industrial_control_relay/hh56/hh63p_/",
+        "srcNote": "富士電機機器制御の製品ページ「HH63P□」の共通スペック情報：接点構成 3C・取付方法 プラグイン・機能 標準形・接点容量 10A・接点 単接点。コイル電圧 AC200V とソケット形式 TP611X2 は Rep No.C22020 p.2 の一覧（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf）。接点容量の電圧・負荷の条件は製品ページに記載が無い。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH63PL-DC24",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH63P-L DC24V",
+    "series": "HH6シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "IDEC-RH3BULWDC24",
+    "note": "パワーリレー（動作表示ランプ付）。プラグイン（ソケットに差して取り付ける）、単接点。コイル電圧 DC24V。生産終了：富士電機機器制御 Rep No.C22020（2022年10月11日）で、生産終了時期 2023年9月末日、ラストオーダ 2023年4月末日、補用品なし。後継は富士電機の生産終了品の資料が推奨する他社品（同資料の添付「HH63、HH64他社相当製品仕様一覧」で、HH63P-L の DC24V に並ぶのは IDEC RH3B-ULW の DC24V）。資料には「弊社製品での代替製品はございません。他社相当製品をご検討ください」「詳細についてはメーカのカタログをご確認願います」とある。ソケットも変わる：同じ一覧で TP611X2 に当たるのは SH3B-05B。今の TP611X2 に RH3B-ULWDC24 が差せるかどうかは資料に記載が無い。耐振金具は FX101 に当たるのが SFA101。外形の奥行き 42mm は、一覧の外形図の本体 35.6mm（以下）と端子 6.4mm の合計で、ソケットの高さは含まない。",
+    "dims": {
+      "w": 31,
+      "h": 27.5,
+      "d": 42
+    },
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC24V",
+      "sockets": [
+        "TP611X2"
+      ],
+      "contactRating": [
+        "接点容量 10A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C22020（2022年10月11日）「パワーリレー HH63, HH64シリーズ 生産終了のお知らせ」p.2 添付「HH63、HH64他社相当製品仕様一覧」：リレー形式 HH63P-L（動作表示ランプ付）の列の DC24V → IDEC RH3B-ULW の列の DC24V。p.1 の形式の欄は「HH63P-L□」（□はコイル定格電圧指定）。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-18 に読んだ）の行 number 3652「パワーリレー HH63、HH64シリーズ生産終了｜Rep No. C22020」。シリーズ名「HH6シリーズ」は富士電機機器制御の製品ページ（https://www.fujielectric.co.jp/products/industrial_control_relay/hh56/hh63pl_/）の見出し。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf",
+        "srcNote": "Rep No.C22020 p.2 の HH63形 リレーの外形図：31×27.5、本体 35.6以下、端子 6.4（画像にして目で確かめた）。幅・高さの向きは、ソケット TP611X2 に差したときの向き（極が横に並ぶ向き）にそろえた。奥行き 42 は 35.6＋6.4。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/industrial_control_relay/hh56/hh63pl_/",
+        "srcNote": "富士電機機器制御の製品ページ「HH63P-L□」の共通スペック情報：接点構成 3C・取付方法 プラグイン・機能 動作表示ランプ付・接点容量 10A・接点 単接点。コイル電圧 DC24V とソケット形式 TP611X2 は Rep No.C22020 p.2 の一覧（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf）。接点容量の電圧・負荷の条件は製品ページに記載が無い。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH63PL-AC100",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH63P-L AC100V",
+    "series": "HH6シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "IDEC-RH3BULWAC100",
+    "note": "パワーリレー（動作表示ランプ付）。プラグイン（ソケットに差して取り付ける）、単接点。コイル電圧 AC100V。生産終了：富士電機機器制御 Rep No.C22020（2022年10月11日）で、生産終了時期 2023年9月末日、ラストオーダ 2023年4月末日、補用品なし。後継は富士電機の生産終了品の資料が推奨する他社品（同資料の添付「HH63、HH64他社相当製品仕様一覧」で、HH63P-L の AC100V に並ぶのは IDEC RH3B-ULW の AC100V）。資料には「弊社製品での代替製品はございません。他社相当製品をご検討ください」「詳細についてはメーカのカタログをご確認願います」とある。ソケットも変わる：同じ一覧で TP611X2 に当たるのは SH3B-05B。今の TP611X2 に RH3B-ULWAC100 が差せるかどうかは資料に記載が無い。耐振金具は FX101 に当たるのが SFA101。外形の奥行き 42mm は、一覧の外形図の本体 35.6mm（以下）と端子 6.4mm の合計で、ソケットの高さは含まない。",
+    "dims": {
+      "w": 31,
+      "h": 27.5,
+      "d": 42
+    },
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "AC100V",
+      "sockets": [
+        "TP611X2"
+      ],
+      "contactRating": [
+        "接点容量 10A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C22020（2022年10月11日）「パワーリレー HH63, HH64シリーズ 生産終了のお知らせ」p.2 添付「HH63、HH64他社相当製品仕様一覧」：リレー形式 HH63P-L（動作表示ランプ付）の列の AC100V → IDEC RH3B-ULW の列の AC100V。p.1 の形式の欄は「HH63P-L□」（□はコイル定格電圧指定）。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-18 に読んだ）の行 number 3652「パワーリレー HH63、HH64シリーズ生産終了｜Rep No. C22020」。シリーズ名「HH6シリーズ」は富士電機機器制御の製品ページ（https://www.fujielectric.co.jp/products/industrial_control_relay/hh56/hh63pl_/）の見出し。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf",
+        "srcNote": "Rep No.C22020 p.2 の HH63形 リレーの外形図：31×27.5、本体 35.6以下、端子 6.4（画像にして目で確かめた）。幅・高さの向きは、ソケット TP611X2 に差したときの向き（極が横に並ぶ向き）にそろえた。奥行き 42 は 35.6＋6.4。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/industrial_control_relay/hh56/hh63pl_/",
+        "srcNote": "富士電機機器制御の製品ページ「HH63P-L□」の共通スペック情報：接点構成 3C・取付方法 プラグイン・機能 動作表示ランプ付・接点容量 10A・接点 単接点。コイル電圧 AC100V とソケット形式 TP611X2 は Rep No.C22020 p.2 の一覧（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf）。接点容量の電圧・負荷の条件は製品ページに記載が無い。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH63PL-AC200",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH63P-L AC200V",
+    "series": "HH6シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "IDEC-RH3BULWAC200",
+    "note": "パワーリレー（動作表示ランプ付）。プラグイン（ソケットに差して取り付ける）、単接点。コイル電圧 AC200V。生産終了：富士電機機器制御 Rep No.C22020（2022年10月11日）で、生産終了時期 2023年9月末日、ラストオーダ 2023年4月末日、補用品なし。後継は富士電機の生産終了品の資料が推奨する他社品（同資料の添付「HH63、HH64他社相当製品仕様一覧」で、HH63P-L の AC200V に並ぶのは IDEC RH3B-ULW の AC200V）。資料には「弊社製品での代替製品はございません。他社相当製品をご検討ください」「詳細についてはメーカのカタログをご確認願います」とある。ソケットも変わる：同じ一覧で TP611X2 に当たるのは SH3B-05B。今の TP611X2 に RH3B-ULWAC200 が差せるかどうかは資料に記載が無い。耐振金具は FX101 に当たるのが SFA101。外形の奥行き 42mm は、一覧の外形図の本体 35.6mm（以下）と端子 6.4mm の合計で、ソケットの高さは含まない。",
+    "dims": {
+      "w": 31,
+      "h": 27.5,
+      "d": 42
+    },
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "AC200V",
+      "sockets": [
+        "TP611X2"
+      ],
+      "contactRating": [
+        "接点容量 10A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C22020（2022年10月11日）「パワーリレー HH63, HH64シリーズ 生産終了のお知らせ」p.2 添付「HH63、HH64他社相当製品仕様一覧」：リレー形式 HH63P-L（動作表示ランプ付）の列の AC200V → IDEC RH3B-ULW の列の AC200V。p.1 の形式の欄は「HH63P-L□」（□はコイル定格電圧指定）。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-18 に読んだ）の行 number 3652「パワーリレー HH63、HH64シリーズ生産終了｜Rep No. C22020」。シリーズ名「HH6シリーズ」は富士電機機器制御の製品ページ（https://www.fujielectric.co.jp/products/industrial_control_relay/hh56/hh63pl_/）の見出し。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf",
+        "srcNote": "Rep No.C22020 p.2 の HH63形 リレーの外形図：31×27.5、本体 35.6以下、端子 6.4（画像にして目で確かめた）。幅・高さの向きは、ソケット TP611X2 に差したときの向き（極が横に並ぶ向き）にそろえた。奥行き 42 は 35.6＋6.4。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/industrial_control_relay/hh56/hh63pl_/",
+        "srcNote": "富士電機機器制御の製品ページ「HH63P-L□」の共通スペック情報：接点構成 3C・取付方法 プラグイン・機能 動作表示ランプ付・接点容量 10A・接点 単接点。コイル電圧 AC200V とソケット形式 TP611X2 は Rep No.C22020 p.2 の一覧（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf）。接点容量の電圧・負荷の条件は製品ページに記載が無い。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH64P-DC24",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH64P DC24V",
+    "series": "HH6シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "IDEC-RH4BUWDC24",
+    "note": "パワーリレー（標準）。プラグイン（ソケットに差して取り付ける）、単接点。コイル電圧 DC24V。生産終了：富士電機機器制御 Rep No.C22020（2022年10月11日）で、生産終了時期 2023年9月末日、ラストオーダ 2023年4月末日、補用品なし。後継は富士電機の生産終了品の資料が推奨する他社品（同資料の添付「HH63、HH64他社相当製品仕様一覧」で、HH64P の DC24V に並ぶのは IDEC RH4B-UW の DC24V）。資料には「弊社製品での代替製品はございません。他社相当製品をご検討ください」「詳細についてはメーカのカタログをご確認願います」とある。ソケットも変わる：同じ一覧で TP614X2 に当たるのは SH4B-05B。今の TP614X2 に RH4B-UWDC24 が差せるかどうかは資料に記載が無い。耐振金具は FX101 に当たるのが SFA101。フィンガープロテクタ RZ64X2 は IDEC に単体が無く、フィンガープロテクト形のソケット SH4B-05C を選ぶ、とある。外形の奥行き 42mm は、一覧の外形図の本体 35.6mm（以下）と端子 6.4mm の合計で、ソケットの高さは含まない。",
+    "dims": {
+      "w": 41,
+      "h": 27.5,
+      "d": 42
+    },
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 4
+      },
+      "coilVoltage": "DC24V",
+      "sockets": [
+        "TP614X2"
+      ],
+      "contactRating": [
+        "接点容量 10A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C22020（2022年10月11日）「パワーリレー HH63, HH64シリーズ 生産終了のお知らせ」p.2 添付「HH63、HH64他社相当製品仕様一覧」：リレー形式 HH64P（標準）の列の DC24V → IDEC RH4B-UW の列の DC24V。p.1 の形式の欄は「HH64P□」（□はコイル定格電圧指定）。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-18 に読んだ）の行 number 3652「パワーリレー HH63、HH64シリーズ生産終了｜Rep No. C22020」。シリーズ名「HH6シリーズ」は富士電機機器制御の製品ページ（https://www.fujielectric.co.jp/products/industrial_control_relay/hh56/hh64p_/）の見出し。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf",
+        "srcNote": "Rep No.C22020 p.2 の HH64形 リレーの外形図：41×27.5、本体 35.6以下、端子 6.4（画像にして目で確かめた）。幅・高さの向きは、ソケット TP614X2 に差したときの向き（極が横に並ぶ向き）にそろえた。奥行き 42 は 35.6＋6.4。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/industrial_control_relay/hh56/hh64p_/",
+        "srcNote": "富士電機機器制御の製品ページ「HH64P□」の共通スペック情報：接点構成 4C・取付方法 プラグイン・機能 標準形・接点容量 10A・接点 単接点。コイル電圧 DC24V とソケット形式 TP614X2 は Rep No.C22020 p.2 の一覧（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf）。接点容量の電圧・負荷の条件は製品ページに記載が無い。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH64P-AC100",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH64P AC100V",
+    "series": "HH6シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "IDEC-RH4BUWAC100",
+    "note": "パワーリレー（標準）。プラグイン（ソケットに差して取り付ける）、単接点。コイル電圧 AC100V。生産終了：富士電機機器制御 Rep No.C22020（2022年10月11日）で、生産終了時期 2023年9月末日、ラストオーダ 2023年4月末日、補用品なし。後継は富士電機の生産終了品の資料が推奨する他社品（同資料の添付「HH63、HH64他社相当製品仕様一覧」で、HH64P の AC100V に並ぶのは IDEC RH4B-UW の AC100V）。資料には「弊社製品での代替製品はございません。他社相当製品をご検討ください」「詳細についてはメーカのカタログをご確認願います」とある。ソケットも変わる：同じ一覧で TP614X2 に当たるのは SH4B-05B。今の TP614X2 に RH4B-UWAC100 が差せるかどうかは資料に記載が無い。耐振金具は FX101 に当たるのが SFA101。フィンガープロテクタ RZ64X2 は IDEC に単体が無く、フィンガープロテクト形のソケット SH4B-05C を選ぶ、とある。外形の奥行き 42mm は、一覧の外形図の本体 35.6mm（以下）と端子 6.4mm の合計で、ソケットの高さは含まない。",
+    "dims": {
+      "w": 41,
+      "h": 27.5,
+      "d": 42
+    },
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 4
+      },
+      "coilVoltage": "AC100V",
+      "sockets": [
+        "TP614X2"
+      ],
+      "contactRating": [
+        "接点容量 10A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C22020（2022年10月11日）「パワーリレー HH63, HH64シリーズ 生産終了のお知らせ」p.2 添付「HH63、HH64他社相当製品仕様一覧」：リレー形式 HH64P（標準）の列の AC100V → IDEC RH4B-UW の列の AC100V。p.1 の形式の欄は「HH64P□」（□はコイル定格電圧指定）。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-18 に読んだ）の行 number 3652「パワーリレー HH63、HH64シリーズ生産終了｜Rep No. C22020」。シリーズ名「HH6シリーズ」は富士電機機器制御の製品ページ（https://www.fujielectric.co.jp/products/industrial_control_relay/hh56/hh64p_/）の見出し。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf",
+        "srcNote": "Rep No.C22020 p.2 の HH64形 リレーの外形図：41×27.5、本体 35.6以下、端子 6.4（画像にして目で確かめた）。幅・高さの向きは、ソケット TP614X2 に差したときの向き（極が横に並ぶ向き）にそろえた。奥行き 42 は 35.6＋6.4。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/industrial_control_relay/hh56/hh64p_/",
+        "srcNote": "富士電機機器制御の製品ページ「HH64P□」の共通スペック情報：接点構成 4C・取付方法 プラグイン・機能 標準形・接点容量 10A・接点 単接点。コイル電圧 AC100V とソケット形式 TP614X2 は Rep No.C22020 p.2 の一覧（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf）。接点容量の電圧・負荷の条件は製品ページに記載が無い。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH64P-AC200",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH64P AC200V",
+    "series": "HH6シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "IDEC-RH4BUWAC200",
+    "note": "パワーリレー（標準）。プラグイン（ソケットに差して取り付ける）、単接点。コイル電圧 AC200V。生産終了：富士電機機器制御 Rep No.C22020（2022年10月11日）で、生産終了時期 2023年9月末日、ラストオーダ 2023年4月末日、補用品なし。後継は富士電機の生産終了品の資料が推奨する他社品（同資料の添付「HH63、HH64他社相当製品仕様一覧」で、HH64P の AC200V に並ぶのは IDEC RH4B-UW の AC200V）。資料には「弊社製品での代替製品はございません。他社相当製品をご検討ください」「詳細についてはメーカのカタログをご確認願います」とある。ソケットも変わる：同じ一覧で TP614X2 に当たるのは SH4B-05B。今の TP614X2 に RH4B-UWAC200 が差せるかどうかは資料に記載が無い。耐振金具は FX101 に当たるのが SFA101。フィンガープロテクタ RZ64X2 は IDEC に単体が無く、フィンガープロテクト形のソケット SH4B-05C を選ぶ、とある。外形の奥行き 42mm は、一覧の外形図の本体 35.6mm（以下）と端子 6.4mm の合計で、ソケットの高さは含まない。",
+    "dims": {
+      "w": 41,
+      "h": 27.5,
+      "d": 42
+    },
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 4
+      },
+      "coilVoltage": "AC200V",
+      "sockets": [
+        "TP614X2"
+      ],
+      "contactRating": [
+        "接点容量 10A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C22020（2022年10月11日）「パワーリレー HH63, HH64シリーズ 生産終了のお知らせ」p.2 添付「HH63、HH64他社相当製品仕様一覧」：リレー形式 HH64P（標準）の列の AC200V → IDEC RH4B-UW の列の AC200V。p.1 の形式の欄は「HH64P□」（□はコイル定格電圧指定）。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-18 に読んだ）の行 number 3652「パワーリレー HH63、HH64シリーズ生産終了｜Rep No. C22020」。シリーズ名「HH6シリーズ」は富士電機機器制御の製品ページ（https://www.fujielectric.co.jp/products/industrial_control_relay/hh56/hh64p_/）の見出し。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf",
+        "srcNote": "Rep No.C22020 p.2 の HH64形 リレーの外形図：41×27.5、本体 35.6以下、端子 6.4（画像にして目で確かめた）。幅・高さの向きは、ソケット TP614X2 に差したときの向き（極が横に並ぶ向き）にそろえた。奥行き 42 は 35.6＋6.4。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/industrial_control_relay/hh56/hh64p_/",
+        "srcNote": "富士電機機器制御の製品ページ「HH64P□」の共通スペック情報：接点構成 4C・取付方法 プラグイン・機能 標準形・接点容量 10A・接点 単接点。コイル電圧 AC200V とソケット形式 TP614X2 は Rep No.C22020 p.2 の一覧（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf）。接点容量の電圧・負荷の条件は製品ページに記載が無い。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH64P-AC240",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH64P AC240V",
+    "series": "HH6シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "IDEC-RH4BUWAC240",
+    "note": "パワーリレー（標準）。プラグイン（ソケットに差して取り付ける）、単接点。コイル電圧 AC240V（資料の表では「特定顧客向」）。生産終了：富士電機機器制御 Rep No.C22020（2022年10月11日）で、生産終了時期 2023年9月末日、ラストオーダ 2023年4月末日、補用品なし。後継は富士電機の生産終了品の資料が推奨する他社品（同資料の添付「HH63、HH64他社相当製品仕様一覧」で、HH64P の AC240V に並ぶのは IDEC RH4B-UW の AC240V）。資料には「弊社製品での代替製品はございません。他社相当製品をご検討ください」「詳細についてはメーカのカタログをご確認願います」とある。ソケットも変わる：同じ一覧で TP614X2 に当たるのは SH4B-05B。今の TP614X2 に RH4B-UWAC240 が差せるかどうかは資料に記載が無い。耐振金具は FX101 に当たるのが SFA101。フィンガープロテクタ RZ64X2 は IDEC に単体が無く、フィンガープロテクト形のソケット SH4B-05C を選ぶ、とある。外形の奥行き 42mm は、一覧の外形図の本体 35.6mm（以下）と端子 6.4mm の合計で、ソケットの高さは含まない。",
+    "dims": {
+      "w": 41,
+      "h": 27.5,
+      "d": 42
+    },
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 4
+      },
+      "coilVoltage": "AC240V",
+      "sockets": [
+        "TP614X2"
+      ],
+      "contactRating": [
+        "接点容量 10A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C22020（2022年10月11日）「パワーリレー HH63, HH64シリーズ 生産終了のお知らせ」p.2 添付「HH63、HH64他社相当製品仕様一覧」：リレー形式 HH64P（標準）の列の AC240V（資料の表では「特定顧客向」） → IDEC RH4B-UW の列の AC240V。p.1 の形式の欄は「HH64P□」（□はコイル定格電圧指定）。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-18 に読んだ）の行 number 3652「パワーリレー HH63、HH64シリーズ生産終了｜Rep No. C22020」。シリーズ名「HH6シリーズ」は富士電機機器制御の製品ページ（https://www.fujielectric.co.jp/products/industrial_control_relay/hh56/hh64p_/）の見出し。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf",
+        "srcNote": "Rep No.C22020 p.2 の HH64形 リレーの外形図：41×27.5、本体 35.6以下、端子 6.4（画像にして目で確かめた）。幅・高さの向きは、ソケット TP614X2 に差したときの向き（極が横に並ぶ向き）にそろえた。奥行き 42 は 35.6＋6.4。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/industrial_control_relay/hh56/hh64p_/",
+        "srcNote": "富士電機機器制御の製品ページ「HH64P□」の共通スペック情報：接点構成 4C・取付方法 プラグイン・機能 標準形・接点容量 10A・接点 単接点。コイル電圧 AC240V とソケット形式 TP614X2 は Rep No.C22020 p.2 の一覧（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf）。接点容量の電圧・負荷の条件は製品ページに記載が無い。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH64PL-DC24",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH64P-L DC24V",
+    "series": "HH6シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "IDEC-RH4BULWDC24",
+    "note": "パワーリレー（動作表示ランプ付）。プラグイン（ソケットに差して取り付ける）、単接点。コイル電圧 DC24V。生産終了：富士電機機器制御 Rep No.C22020（2022年10月11日）で、生産終了時期 2023年9月末日、ラストオーダ 2023年4月末日、補用品なし。後継は富士電機の生産終了品の資料が推奨する他社品（同資料の添付「HH63、HH64他社相当製品仕様一覧」で、HH64P-L の DC24V に並ぶのは IDEC RH4B-ULW の DC24V）。資料には「弊社製品での代替製品はございません。他社相当製品をご検討ください」「詳細についてはメーカのカタログをご確認願います」とある。ソケットも変わる：同じ一覧で TP614X2 に当たるのは SH4B-05B。今の TP614X2 に RH4B-ULWDC24 が差せるかどうかは資料に記載が無い。耐振金具は FX101 に当たるのが SFA101。フィンガープロテクタ RZ64X2 は IDEC に単体が無く、フィンガープロテクト形のソケット SH4B-05C を選ぶ、とある。外形の奥行き 42mm は、一覧の外形図の本体 35.6mm（以下）と端子 6.4mm の合計で、ソケットの高さは含まない。",
+    "dims": {
+      "w": 41,
+      "h": 27.5,
+      "d": 42
+    },
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 4
+      },
+      "coilVoltage": "DC24V",
+      "sockets": [
+        "TP614X2"
+      ],
+      "contactRating": [
+        "接点容量 10A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C22020（2022年10月11日）「パワーリレー HH63, HH64シリーズ 生産終了のお知らせ」p.2 添付「HH63、HH64他社相当製品仕様一覧」：リレー形式 HH64P-L（動作表示ランプ付）の列の DC24V → IDEC RH4B-ULW の列の DC24V。p.1 の形式の欄は「HH64P-L□」（□はコイル定格電圧指定）。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-18 に読んだ）の行 number 3652「パワーリレー HH63、HH64シリーズ生産終了｜Rep No. C22020」。シリーズ名「HH6シリーズ」は富士電機機器制御の製品ページ（https://www.fujielectric.co.jp/products/industrial_control_relay/hh56/hh64pl_/）の見出し。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf",
+        "srcNote": "Rep No.C22020 p.2 の HH64形 リレーの外形図：41×27.5、本体 35.6以下、端子 6.4（画像にして目で確かめた）。幅・高さの向きは、ソケット TP614X2 に差したときの向き（極が横に並ぶ向き）にそろえた。奥行き 42 は 35.6＋6.4。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/industrial_control_relay/hh56/hh64pl_/",
+        "srcNote": "富士電機機器制御の製品ページ「HH64P-L□」の共通スペック情報：接点構成 4C・取付方法 プラグイン・機能 動作表示ランプ付・接点容量 10A・接点 単接点。コイル電圧 DC24V とソケット形式 TP614X2 は Rep No.C22020 p.2 の一覧（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf）。接点容量の電圧・負荷の条件は製品ページに記載が無い。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH64PL-AC100",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH64P-L AC100V",
+    "series": "HH6シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "IDEC-RH4BULWAC100",
+    "note": "パワーリレー（動作表示ランプ付）。プラグイン（ソケットに差して取り付ける）、単接点。コイル電圧 AC100V。生産終了：富士電機機器制御 Rep No.C22020（2022年10月11日）で、生産終了時期 2023年9月末日、ラストオーダ 2023年4月末日、補用品なし。後継は富士電機の生産終了品の資料が推奨する他社品（同資料の添付「HH63、HH64他社相当製品仕様一覧」で、HH64P-L の AC100V に並ぶのは IDEC RH4B-ULW の AC100V）。資料には「弊社製品での代替製品はございません。他社相当製品をご検討ください」「詳細についてはメーカのカタログをご確認願います」とある。ソケットも変わる：同じ一覧で TP614X2 に当たるのは SH4B-05B。今の TP614X2 に RH4B-ULWAC100 が差せるかどうかは資料に記載が無い。耐振金具は FX101 に当たるのが SFA101。フィンガープロテクタ RZ64X2 は IDEC に単体が無く、フィンガープロテクト形のソケット SH4B-05C を選ぶ、とある。外形の奥行き 42mm は、一覧の外形図の本体 35.6mm（以下）と端子 6.4mm の合計で、ソケットの高さは含まない。",
+    "dims": {
+      "w": 41,
+      "h": 27.5,
+      "d": 42
+    },
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 4
+      },
+      "coilVoltage": "AC100V",
+      "sockets": [
+        "TP614X2"
+      ],
+      "contactRating": [
+        "接点容量 10A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C22020（2022年10月11日）「パワーリレー HH63, HH64シリーズ 生産終了のお知らせ」p.2 添付「HH63、HH64他社相当製品仕様一覧」：リレー形式 HH64P-L（動作表示ランプ付）の列の AC100V → IDEC RH4B-ULW の列の AC100V。p.1 の形式の欄は「HH64P-L□」（□はコイル定格電圧指定）。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-18 に読んだ）の行 number 3652「パワーリレー HH63、HH64シリーズ生産終了｜Rep No. C22020」。シリーズ名「HH6シリーズ」は富士電機機器制御の製品ページ（https://www.fujielectric.co.jp/products/industrial_control_relay/hh56/hh64pl_/）の見出し。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf",
+        "srcNote": "Rep No.C22020 p.2 の HH64形 リレーの外形図：41×27.5、本体 35.6以下、端子 6.4（画像にして目で確かめた）。幅・高さの向きは、ソケット TP614X2 に差したときの向き（極が横に並ぶ向き）にそろえた。奥行き 42 は 35.6＋6.4。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/industrial_control_relay/hh56/hh64pl_/",
+        "srcNote": "富士電機機器制御の製品ページ「HH64P-L□」の共通スペック情報：接点構成 4C・取付方法 プラグイン・機能 動作表示ランプ付・接点容量 10A・接点 単接点。コイル電圧 AC100V とソケット形式 TP614X2 は Rep No.C22020 p.2 の一覧（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf）。接点容量の電圧・負荷の条件は製品ページに記載が無い。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH64PL-AC200",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH64P-L AC200V",
+    "series": "HH6シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "IDEC-RH4BULWAC200",
+    "note": "パワーリレー（動作表示ランプ付）。プラグイン（ソケットに差して取り付ける）、単接点。コイル電圧 AC200V。生産終了：富士電機機器制御 Rep No.C22020（2022年10月11日）で、生産終了時期 2023年9月末日、ラストオーダ 2023年4月末日、補用品なし。後継は富士電機の生産終了品の資料が推奨する他社品（同資料の添付「HH63、HH64他社相当製品仕様一覧」で、HH64P-L の AC200V に並ぶのは IDEC RH4B-ULW の AC200V）。資料には「弊社製品での代替製品はございません。他社相当製品をご検討ください」「詳細についてはメーカのカタログをご確認願います」とある。ソケットも変わる：同じ一覧で TP614X2 に当たるのは SH4B-05B。今の TP614X2 に RH4B-ULWAC200 が差せるかどうかは資料に記載が無い。耐振金具は FX101 に当たるのが SFA101。フィンガープロテクタ RZ64X2 は IDEC に単体が無く、フィンガープロテクト形のソケット SH4B-05C を選ぶ、とある。外形の奥行き 42mm は、一覧の外形図の本体 35.6mm（以下）と端子 6.4mm の合計で、ソケットの高さは含まない。",
+    "dims": {
+      "w": 41,
+      "h": 27.5,
+      "d": 42
+    },
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 4
+      },
+      "coilVoltage": "AC200V",
+      "sockets": [
+        "TP614X2"
+      ],
+      "contactRating": [
+        "接点容量 10A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C22020（2022年10月11日）「パワーリレー HH63, HH64シリーズ 生産終了のお知らせ」p.2 添付「HH63、HH64他社相当製品仕様一覧」：リレー形式 HH64P-L（動作表示ランプ付）の列の AC200V → IDEC RH4B-ULW の列の AC200V。p.1 の形式の欄は「HH64P-L□」（□はコイル定格電圧指定）。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-18 に読んだ）の行 number 3652「パワーリレー HH63、HH64シリーズ生産終了｜Rep No. C22020」。シリーズ名「HH6シリーズ」は富士電機機器制御の製品ページ（https://www.fujielectric.co.jp/products/industrial_control_relay/hh56/hh64pl_/）の見出し。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf",
+        "srcNote": "Rep No.C22020 p.2 の HH64形 リレーの外形図：41×27.5、本体 35.6以下、端子 6.4（画像にして目で確かめた）。幅・高さの向きは、ソケット TP614X2 に差したときの向き（極が横に並ぶ向き）にそろえた。奥行き 42 は 35.6＋6.4。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/industrial_control_relay/hh56/hh64pl_/",
+        "srcNote": "富士電機機器制御の製品ページ「HH64P-L□」の共通スペック情報：接点構成 4C・取付方法 プラグイン・機能 動作表示ランプ付・接点容量 10A・接点 単接点。コイル電圧 AC200V とソケット形式 TP614X2 は Rep No.C22020 p.2 の一覧（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf）。接点容量の電圧・負荷の条件は製品ページに記載が無い。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "IDEC-RH3BUWDC24",
+    "category": "relay",
+    "maker": "IDEC",
+    "model": "RH3B-UWDC24",
+    "series": "RH形パワーリレー",
+    "modelStatus": "catalog-confirmed",
+    "note": "パワーリレー（標準形、ブレード端子、シングル接点、カドミウムフリー接点）。富士電機の生産終了品 HH63P DC24V の、富士電機の資料（Rep No.C22020）が挙げる他社相当品。適用ソケットのうち SH3B-05B は富士電機の資料の一覧にある組み合わせで、SH3B-05C・SH3B-51・SH3B-62 は IDEC の選定ガイドの RH3B の行。接点の定格は「10A」だけが読め、電圧・負荷の条件は製品ページに無い（製品ページのカタログ PDF はログインなしのシェルからは取れなかった）。使う回路の電圧・負荷での定格はカタログで確かめる。外形の奥行き 42mm は端子を含む高さで、ソケットの高さは含まない。",
+    "dims": {
+      "w": 31,
+      "h": 27.5,
+      "d": 42
+    },
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC24V",
+      "sockets": [
+        "SH3B-05B",
+        "SH3B-05C",
+        "SH3B-51",
+        "SH3B-62"
+      ],
+      "contactRating": [
+        "接点許容電流 10A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/rh3b-uwdc24",
+        "srcNote": "IDEC の製品ページ RH3B-UWDC24「RH形パワーリレー 3極 ブレード端子（標準形） カドミウムフリー接点 DC24V」（1件として載っている。販売中止の表示なし）。富士電機 Rep No.C22020（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf）p.2 の一覧の IDEC RH3B-UW の DC24V。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/en-eu/3VFjOzs5bXPbzMqv69rlvK/RelaySelectionGuide200910-apem.pdf",
+        "srcNote": "IDEC「Relay Selection Guide」（2021年8月作成の PDF）p.6 RH Series の表「Dimensions (W x D x H) mm」：RH3 は 31 x 27.5 x 42。盤の面から見た向きに直して、幅 31・高さ 27.5・奥行き 42 とした。富士電機 Rep No.C22020 p.2 の RH3形の外形図（31×27.5、本体 35.6以下、端子 6.4）とも合う。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/rh3b-uwdc24",
+        "srcNote": "IDEC の製品ページ RH3B-UWDC24 の仕様：接点許容電流 10A、コイル定格電圧 DC 24V、端子形状 ブレード端子、極数 3、接点構造 シングル接点、接点構成 3c。適用ソケットは、SH3B-05C・SH3B-51・SH3B-62 が IDEC「Relay Selection Guide」p.6 の表「Sockets (for Blade Terminal Models)」の RH3B の行（https://www.idec.com/api/asset/en-eu/3VFjOzs5bXPbzMqv69rlvK/RelaySelectionGuide200910-apem.pdf）、SH3B-05B が富士電機 Rep No.C22020 p.2 の一覧（SH3B-05B は IDEC の製品ページ https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/sh3b-05b に「表面配線形 標準形 3極」として載る）。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "IDEC-RH3BUWAC100",
+    "category": "relay",
+    "maker": "IDEC",
+    "model": "RH3B-UWAC100",
+    "series": "RH形パワーリレー",
+    "modelStatus": "catalog-confirmed",
+    "note": "パワーリレー（標準形、ブレード端子、シングル接点、カドミウムフリー接点）。富士電機の生産終了品 HH63P AC100V の、富士電機の資料（Rep No.C22020）が挙げる他社相当品。適用ソケットのうち SH3B-05B は富士電機の資料の一覧にある組み合わせで、SH3B-05C・SH3B-51・SH3B-62 は IDEC の選定ガイドの RH3B の行。接点の定格は「10A」だけが読め、電圧・負荷の条件は製品ページに無い（製品ページのカタログ PDF はログインなしのシェルからは取れなかった）。使う回路の電圧・負荷での定格はカタログで確かめる。外形の奥行き 42mm は端子を含む高さで、ソケットの高さは含まない。",
+    "dims": {
+      "w": 31,
+      "h": 27.5,
+      "d": 42
+    },
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "AC100V",
+      "sockets": [
+        "SH3B-05B",
+        "SH3B-05C",
+        "SH3B-51",
+        "SH3B-62"
+      ],
+      "contactRating": [
+        "接点許容電流 10A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/rh3b-uwac100",
+        "srcNote": "IDEC の製品ページ RH3B-UWAC100「RH形パワーリレー 3極 ブレード端子（標準形） カドミウムフリー接点 AC100V」（1件として載っている。販売中止の表示なし）。富士電機 Rep No.C22020（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf）p.2 の一覧の IDEC RH3B-UW の AC100V。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/en-eu/3VFjOzs5bXPbzMqv69rlvK/RelaySelectionGuide200910-apem.pdf",
+        "srcNote": "IDEC「Relay Selection Guide」（2021年8月作成の PDF）p.6 RH Series の表「Dimensions (W x D x H) mm」：RH3 は 31 x 27.5 x 42。盤の面から見た向きに直して、幅 31・高さ 27.5・奥行き 42 とした。富士電機 Rep No.C22020 p.2 の RH3形の外形図（31×27.5、本体 35.6以下、端子 6.4）とも合う。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/rh3b-uwac100",
+        "srcNote": "IDEC の製品ページ RH3B-UWAC100 の仕様：接点許容電流 10A、コイル定格電圧 AC 100V、端子形状 ブレード端子、極数 3、接点構造 シングル接点、接点構成 3c。適用ソケットは、SH3B-05C・SH3B-51・SH3B-62 が IDEC「Relay Selection Guide」p.6 の表「Sockets (for Blade Terminal Models)」の RH3B の行（https://www.idec.com/api/asset/en-eu/3VFjOzs5bXPbzMqv69rlvK/RelaySelectionGuide200910-apem.pdf）、SH3B-05B が富士電機 Rep No.C22020 p.2 の一覧（SH3B-05B は IDEC の製品ページ https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/sh3b-05b に「表面配線形 標準形 3極」として載る）。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "IDEC-RH3BUWAC200",
+    "category": "relay",
+    "maker": "IDEC",
+    "model": "RH3B-UWAC200",
+    "series": "RH形パワーリレー",
+    "modelStatus": "catalog-confirmed",
+    "note": "パワーリレー（標準形、ブレード端子、シングル接点、カドミウムフリー接点）。富士電機の生産終了品 HH63P AC200V の、富士電機の資料（Rep No.C22020）が挙げる他社相当品。適用ソケットのうち SH3B-05B は富士電機の資料の一覧にある組み合わせで、SH3B-05C・SH3B-51・SH3B-62 は IDEC の選定ガイドの RH3B の行。接点の定格は「10A」だけが読め、電圧・負荷の条件は製品ページに無い（製品ページのカタログ PDF はログインなしのシェルからは取れなかった）。使う回路の電圧・負荷での定格はカタログで確かめる。外形の奥行き 42mm は端子を含む高さで、ソケットの高さは含まない。",
+    "dims": {
+      "w": 31,
+      "h": 27.5,
+      "d": 42
+    },
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "AC200V",
+      "sockets": [
+        "SH3B-05B",
+        "SH3B-05C",
+        "SH3B-51",
+        "SH3B-62"
+      ],
+      "contactRating": [
+        "接点許容電流 10A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/rh3b-uwac200",
+        "srcNote": "IDEC の製品ページ RH3B-UWAC200「RH形パワーリレー 3極 ブレード端子（標準形） カドミウムフリー接点 AC200V」（1件として載っている。販売中止の表示なし）。富士電機 Rep No.C22020（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf）p.2 の一覧の IDEC RH3B-UW の AC200V。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/en-eu/3VFjOzs5bXPbzMqv69rlvK/RelaySelectionGuide200910-apem.pdf",
+        "srcNote": "IDEC「Relay Selection Guide」（2021年8月作成の PDF）p.6 RH Series の表「Dimensions (W x D x H) mm」：RH3 は 31 x 27.5 x 42。盤の面から見た向きに直して、幅 31・高さ 27.5・奥行き 42 とした。富士電機 Rep No.C22020 p.2 の RH3形の外形図（31×27.5、本体 35.6以下、端子 6.4）とも合う。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/rh3b-uwac200",
+        "srcNote": "IDEC の製品ページ RH3B-UWAC200 の仕様：接点許容電流 10A、コイル定格電圧 AC 200V、端子形状 ブレード端子、極数 3、接点構造 シングル接点、接点構成 3c。適用ソケットは、SH3B-05C・SH3B-51・SH3B-62 が IDEC「Relay Selection Guide」p.6 の表「Sockets (for Blade Terminal Models)」の RH3B の行（https://www.idec.com/api/asset/en-eu/3VFjOzs5bXPbzMqv69rlvK/RelaySelectionGuide200910-apem.pdf）、SH3B-05B が富士電機 Rep No.C22020 p.2 の一覧（SH3B-05B は IDEC の製品ページ https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/sh3b-05b に「表面配線形 標準形 3極」として載る）。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "IDEC-RH3BULWDC24",
+    "category": "relay",
+    "maker": "IDEC",
+    "model": "RH3B-ULWDC24",
+    "series": "RH形パワーリレー",
+    "modelStatus": "catalog-confirmed",
+    "note": "パワーリレー（表示灯付、ブレード端子、シングル接点、カドミウムフリー接点）。富士電機の生産終了品 HH63P-L DC24V の、富士電機の資料（Rep No.C22020）が挙げる他社相当品。適用ソケットのうち SH3B-05B は富士電機の資料の一覧にある組み合わせで、SH3B-05C・SH3B-51・SH3B-62 は IDEC の選定ガイドの RH3B の行。接点の定格は「10A」だけが読め、電圧・負荷の条件は製品ページに無い（製品ページのカタログ PDF はログインなしのシェルからは取れなかった）。使う回路の電圧・負荷での定格はカタログで確かめる。外形の奥行き 42mm は端子を含む高さで、ソケットの高さは含まない。",
+    "dims": {
+      "w": 31,
+      "h": 27.5,
+      "d": 42
+    },
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC24V",
+      "sockets": [
+        "SH3B-05B",
+        "SH3B-05C",
+        "SH3B-51",
+        "SH3B-62"
+      ],
+      "contactRating": [
+        "接点許容電流 10A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/rh3b-ulwdc24",
+        "srcNote": "IDEC の製品ページ RH3B-ULWDC24「RH形パワーリレー 3極 ブレード端子（表示灯付） カドミウムフリー接点 DC24V」（1件として載っている。販売中止の表示なし）。富士電機 Rep No.C22020（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf）p.2 の一覧の IDEC RH3B-ULW の DC24V。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/en-eu/3VFjOzs5bXPbzMqv69rlvK/RelaySelectionGuide200910-apem.pdf",
+        "srcNote": "IDEC「Relay Selection Guide」（2021年8月作成の PDF）p.6 RH Series の表「Dimensions (W x D x H) mm」：RH3 は 31 x 27.5 x 42。盤の面から見た向きに直して、幅 31・高さ 27.5・奥行き 42 とした。富士電機 Rep No.C22020 p.2 の RH3形の外形図（31×27.5、本体 35.6以下、端子 6.4）とも合う。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/rh3b-ulwdc24",
+        "srcNote": "IDEC の製品ページ RH3B-ULWDC24 の仕様：接点許容電流 10A、コイル定格電圧 DC 24V、端子形状 ブレード端子、極数 3、接点構造 シングル接点、接点構成 3c。適用ソケットは、SH3B-05C・SH3B-51・SH3B-62 が IDEC「Relay Selection Guide」p.6 の表「Sockets (for Blade Terminal Models)」の RH3B の行（https://www.idec.com/api/asset/en-eu/3VFjOzs5bXPbzMqv69rlvK/RelaySelectionGuide200910-apem.pdf）、SH3B-05B が富士電機 Rep No.C22020 p.2 の一覧（SH3B-05B は IDEC の製品ページ https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/sh3b-05b に「表面配線形 標準形 3極」として載る）。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "IDEC-RH3BULWAC100",
+    "category": "relay",
+    "maker": "IDEC",
+    "model": "RH3B-ULWAC100",
+    "series": "RH形パワーリレー",
+    "modelStatus": "catalog-confirmed",
+    "note": "パワーリレー（表示灯付、ブレード端子、シングル接点、カドミウムフリー接点）。富士電機の生産終了品 HH63P-L AC100V の、富士電機の資料（Rep No.C22020）が挙げる他社相当品。適用ソケットのうち SH3B-05B は富士電機の資料の一覧にある組み合わせで、SH3B-05C・SH3B-51・SH3B-62 は IDEC の選定ガイドの RH3B の行。接点の定格は「10A」だけが読め、電圧・負荷の条件は製品ページに無い（製品ページのカタログ PDF はログインなしのシェルからは取れなかった）。使う回路の電圧・負荷での定格はカタログで確かめる。外形の奥行き 42mm は端子を含む高さで、ソケットの高さは含まない。",
+    "dims": {
+      "w": 31,
+      "h": 27.5,
+      "d": 42
+    },
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "AC100V",
+      "sockets": [
+        "SH3B-05B",
+        "SH3B-05C",
+        "SH3B-51",
+        "SH3B-62"
+      ],
+      "contactRating": [
+        "接点許容電流 10A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/rh3b-ulwac100",
+        "srcNote": "IDEC の製品ページ RH3B-ULWAC100「RH形パワーリレー 3極 ブレード端子（表示灯付） カドミウムフリー接点 AC100V」（1件として載っている。販売中止の表示なし）。富士電機 Rep No.C22020（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf）p.2 の一覧の IDEC RH3B-ULW の AC100V。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/en-eu/3VFjOzs5bXPbzMqv69rlvK/RelaySelectionGuide200910-apem.pdf",
+        "srcNote": "IDEC「Relay Selection Guide」（2021年8月作成の PDF）p.6 RH Series の表「Dimensions (W x D x H) mm」：RH3 は 31 x 27.5 x 42。盤の面から見た向きに直して、幅 31・高さ 27.5・奥行き 42 とした。富士電機 Rep No.C22020 p.2 の RH3形の外形図（31×27.5、本体 35.6以下、端子 6.4）とも合う。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/rh3b-ulwac100",
+        "srcNote": "IDEC の製品ページ RH3B-ULWAC100 の仕様：接点許容電流 10A、コイル定格電圧 AC 100V、端子形状 ブレード端子、極数 3、接点構造 シングル接点、接点構成 3c。適用ソケットは、SH3B-05C・SH3B-51・SH3B-62 が IDEC「Relay Selection Guide」p.6 の表「Sockets (for Blade Terminal Models)」の RH3B の行（https://www.idec.com/api/asset/en-eu/3VFjOzs5bXPbzMqv69rlvK/RelaySelectionGuide200910-apem.pdf）、SH3B-05B が富士電機 Rep No.C22020 p.2 の一覧（SH3B-05B は IDEC の製品ページ https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/sh3b-05b に「表面配線形 標準形 3極」として載る）。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "IDEC-RH3BULWAC200",
+    "category": "relay",
+    "maker": "IDEC",
+    "model": "RH3B-ULWAC200",
+    "series": "RH形パワーリレー",
+    "modelStatus": "catalog-confirmed",
+    "note": "パワーリレー（表示灯付、ブレード端子、シングル接点、カドミウムフリー接点）。富士電機の生産終了品 HH63P-L AC200V の、富士電機の資料（Rep No.C22020）が挙げる他社相当品。適用ソケットのうち SH3B-05B は富士電機の資料の一覧にある組み合わせで、SH3B-05C・SH3B-51・SH3B-62 は IDEC の選定ガイドの RH3B の行。接点の定格は「10A」だけが読め、電圧・負荷の条件は製品ページに無い（製品ページのカタログ PDF はログインなしのシェルからは取れなかった）。使う回路の電圧・負荷での定格はカタログで確かめる。外形の奥行き 42mm は端子を含む高さで、ソケットの高さは含まない。",
+    "dims": {
+      "w": 31,
+      "h": 27.5,
+      "d": 42
+    },
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "AC200V",
+      "sockets": [
+        "SH3B-05B",
+        "SH3B-05C",
+        "SH3B-51",
+        "SH3B-62"
+      ],
+      "contactRating": [
+        "接点許容電流 10A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/rh3b-ulwac200",
+        "srcNote": "IDEC の製品ページ RH3B-ULWAC200「RH形パワーリレー 3極 ブレード端子（表示灯付） カドミウムフリー接点 AC200V」（1件として載っている。販売中止の表示なし）。富士電機 Rep No.C22020（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf）p.2 の一覧の IDEC RH3B-ULW の AC200V。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/en-eu/3VFjOzs5bXPbzMqv69rlvK/RelaySelectionGuide200910-apem.pdf",
+        "srcNote": "IDEC「Relay Selection Guide」（2021年8月作成の PDF）p.6 RH Series の表「Dimensions (W x D x H) mm」：RH3 は 31 x 27.5 x 42。盤の面から見た向きに直して、幅 31・高さ 27.5・奥行き 42 とした。富士電機 Rep No.C22020 p.2 の RH3形の外形図（31×27.5、本体 35.6以下、端子 6.4）とも合う。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/rh3b-ulwac200",
+        "srcNote": "IDEC の製品ページ RH3B-ULWAC200 の仕様：接点許容電流 10A、コイル定格電圧 AC 200V、端子形状 ブレード端子、極数 3、接点構造 シングル接点、接点構成 3c。適用ソケットは、SH3B-05C・SH3B-51・SH3B-62 が IDEC「Relay Selection Guide」p.6 の表「Sockets (for Blade Terminal Models)」の RH3B の行（https://www.idec.com/api/asset/en-eu/3VFjOzs5bXPbzMqv69rlvK/RelaySelectionGuide200910-apem.pdf）、SH3B-05B が富士電機 Rep No.C22020 p.2 の一覧（SH3B-05B は IDEC の製品ページ https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/sh3b-05b に「表面配線形 標準形 3極」として載る）。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "IDEC-RH4BUWDC24",
+    "category": "relay",
+    "maker": "IDEC",
+    "model": "RH4B-UWDC24",
+    "series": "RH形パワーリレー",
+    "modelStatus": "catalog-confirmed",
+    "note": "パワーリレー（標準形、ブレード端子、シングル接点、カドミウムフリー接点）。富士電機の生産終了品 HH64P DC24V の、富士電機の資料（Rep No.C22020）が挙げる他社相当品。適用ソケットのうち SH4B-05B は富士電機の資料の一覧にある組み合わせで、SH4B-05C・SH4B-51・SH4B-62 は IDEC の選定ガイドの RH4B の行。接点の定格は「10A」だけが読め、電圧・負荷の条件は製品ページに無い（製品ページのカタログ PDF はログインなしのシェルからは取れなかった）。使う回路の電圧・負荷での定格はカタログで確かめる。外形の奥行き 42mm は端子を含む高さで、ソケットの高さは含まない。",
+    "dims": {
+      "w": 41,
+      "h": 27.5,
+      "d": 42
+    },
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 4
+      },
+      "coilVoltage": "DC24V",
+      "sockets": [
+        "SH4B-05B",
+        "SH4B-05C",
+        "SH4B-51",
+        "SH4B-62"
+      ],
+      "contactRating": [
+        "接点許容電流 10A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/rh4b-uwdc24",
+        "srcNote": "IDEC の製品ページ RH4B-UWDC24「RH形パワーリレー 4極 ブレード端子（標準形） カドミウムフリー接点 DC24V」（1件として載っている。販売中止の表示なし）。富士電機 Rep No.C22020（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf）p.2 の一覧の IDEC RH4B-UW の DC24V。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/en-eu/3VFjOzs5bXPbzMqv69rlvK/RelaySelectionGuide200910-apem.pdf",
+        "srcNote": "IDEC「Relay Selection Guide」（2021年8月作成の PDF）p.6 RH Series の表「Dimensions (W x D x H) mm」：RH4 は 41 x 27.5 x 42。盤の面から見た向きに直して、幅 41・高さ 27.5・奥行き 42 とした。富士電機 Rep No.C22020 p.2 の RH4形の外形図（41×27.5、本体 35.6以下、端子 6.4）とも合う。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/rh4b-uwdc24",
+        "srcNote": "IDEC の製品ページ RH4B-UWDC24 の仕様：接点許容電流 10A、コイル定格電圧 DC 24V、端子形状 ブレード端子、極数 4、接点構造 シングル接点、接点構成 4c。適用ソケットは、SH4B-05C・SH4B-51・SH4B-62 が IDEC「Relay Selection Guide」p.6 の表「Sockets (for Blade Terminal Models)」の RH4B の行（https://www.idec.com/api/asset/en-eu/3VFjOzs5bXPbzMqv69rlvK/RelaySelectionGuide200910-apem.pdf）、SH4B-05B が富士電機 Rep No.C22020 p.2 の一覧（SH4B-05B は IDEC の製品ページ https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/sh4b-05b に「表面配線形 標準形 4極」として載る）。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "IDEC-RH4BUWAC100",
+    "category": "relay",
+    "maker": "IDEC",
+    "model": "RH4B-UWAC100",
+    "series": "RH形パワーリレー",
+    "modelStatus": "catalog-confirmed",
+    "note": "パワーリレー（標準形、ブレード端子、シングル接点、カドミウムフリー接点）。富士電機の生産終了品 HH64P AC100V の、富士電機の資料（Rep No.C22020）が挙げる他社相当品。適用ソケットのうち SH4B-05B は富士電機の資料の一覧にある組み合わせで、SH4B-05C・SH4B-51・SH4B-62 は IDEC の選定ガイドの RH4B の行。接点の定格は「10A」だけが読め、電圧・負荷の条件は製品ページに無い（製品ページのカタログ PDF はログインなしのシェルからは取れなかった）。使う回路の電圧・負荷での定格はカタログで確かめる。外形の奥行き 42mm は端子を含む高さで、ソケットの高さは含まない。",
+    "dims": {
+      "w": 41,
+      "h": 27.5,
+      "d": 42
+    },
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 4
+      },
+      "coilVoltage": "AC100V",
+      "sockets": [
+        "SH4B-05B",
+        "SH4B-05C",
+        "SH4B-51",
+        "SH4B-62"
+      ],
+      "contactRating": [
+        "接点許容電流 10A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/rh4b-uwac100",
+        "srcNote": "IDEC の製品ページ RH4B-UWAC100「RH形パワーリレー 4極 ブレード端子（標準形） カドミウムフリー接点 AC100V」（1件として載っている。販売中止の表示なし）。富士電機 Rep No.C22020（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf）p.2 の一覧の IDEC RH4B-UW の AC100V。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/en-eu/3VFjOzs5bXPbzMqv69rlvK/RelaySelectionGuide200910-apem.pdf",
+        "srcNote": "IDEC「Relay Selection Guide」（2021年8月作成の PDF）p.6 RH Series の表「Dimensions (W x D x H) mm」：RH4 は 41 x 27.5 x 42。盤の面から見た向きに直して、幅 41・高さ 27.5・奥行き 42 とした。富士電機 Rep No.C22020 p.2 の RH4形の外形図（41×27.5、本体 35.6以下、端子 6.4）とも合う。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/rh4b-uwac100",
+        "srcNote": "IDEC の製品ページ RH4B-UWAC100 の仕様：接点許容電流 10A、コイル定格電圧 AC 100V、端子形状 ブレード端子、極数 4、接点構造 シングル接点、接点構成 4c。適用ソケットは、SH4B-05C・SH4B-51・SH4B-62 が IDEC「Relay Selection Guide」p.6 の表「Sockets (for Blade Terminal Models)」の RH4B の行（https://www.idec.com/api/asset/en-eu/3VFjOzs5bXPbzMqv69rlvK/RelaySelectionGuide200910-apem.pdf）、SH4B-05B が富士電機 Rep No.C22020 p.2 の一覧（SH4B-05B は IDEC の製品ページ https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/sh4b-05b に「表面配線形 標準形 4極」として載る）。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "IDEC-RH4BUWAC200",
+    "category": "relay",
+    "maker": "IDEC",
+    "model": "RH4B-UWAC200",
+    "series": "RH形パワーリレー",
+    "modelStatus": "catalog-confirmed",
+    "note": "パワーリレー（標準形、ブレード端子、シングル接点、カドミウムフリー接点）。富士電機の生産終了品 HH64P AC200V の、富士電機の資料（Rep No.C22020）が挙げる他社相当品。適用ソケットのうち SH4B-05B は富士電機の資料の一覧にある組み合わせで、SH4B-05C・SH4B-51・SH4B-62 は IDEC の選定ガイドの RH4B の行。接点の定格は「10A」だけが読め、電圧・負荷の条件は製品ページに無い（製品ページのカタログ PDF はログインなしのシェルからは取れなかった）。使う回路の電圧・負荷での定格はカタログで確かめる。外形の奥行き 42mm は端子を含む高さで、ソケットの高さは含まない。",
+    "dims": {
+      "w": 41,
+      "h": 27.5,
+      "d": 42
+    },
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 4
+      },
+      "coilVoltage": "AC200V",
+      "sockets": [
+        "SH4B-05B",
+        "SH4B-05C",
+        "SH4B-51",
+        "SH4B-62"
+      ],
+      "contactRating": [
+        "接点許容電流 10A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/rh4b-uwac200",
+        "srcNote": "IDEC の製品ページ RH4B-UWAC200「RH形パワーリレー 4極 ブレード端子（標準形） カドミウムフリー接点 AC200V」（1件として載っている。販売中止の表示なし）。富士電機 Rep No.C22020（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf）p.2 の一覧の IDEC RH4B-UW の AC200V。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/en-eu/3VFjOzs5bXPbzMqv69rlvK/RelaySelectionGuide200910-apem.pdf",
+        "srcNote": "IDEC「Relay Selection Guide」（2021年8月作成の PDF）p.6 RH Series の表「Dimensions (W x D x H) mm」：RH4 は 41 x 27.5 x 42。盤の面から見た向きに直して、幅 41・高さ 27.5・奥行き 42 とした。富士電機 Rep No.C22020 p.2 の RH4形の外形図（41×27.5、本体 35.6以下、端子 6.4）とも合う。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/rh4b-uwac200",
+        "srcNote": "IDEC の製品ページ RH4B-UWAC200 の仕様：接点許容電流 10A、コイル定格電圧 AC 200V、端子形状 ブレード端子、極数 4、接点構造 シングル接点、接点構成 4c。適用ソケットは、SH4B-05C・SH4B-51・SH4B-62 が IDEC「Relay Selection Guide」p.6 の表「Sockets (for Blade Terminal Models)」の RH4B の行（https://www.idec.com/api/asset/en-eu/3VFjOzs5bXPbzMqv69rlvK/RelaySelectionGuide200910-apem.pdf）、SH4B-05B が富士電機 Rep No.C22020 p.2 の一覧（SH4B-05B は IDEC の製品ページ https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/sh4b-05b に「表面配線形 標準形 4極」として載る）。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "IDEC-RH4BUWAC240",
+    "category": "relay",
+    "maker": "IDEC",
+    "model": "RH4B-UWAC240",
+    "series": "RH形パワーリレー",
+    "modelStatus": "catalog-confirmed",
+    "note": "パワーリレー（標準形、ブレード端子、シングル接点、カドミウムフリー接点）。富士電機の生産終了品 HH64P AC240V の、富士電機の資料（Rep No.C22020）が挙げる他社相当品。適用ソケットのうち SH4B-05B は富士電機の資料の一覧にある組み合わせで、SH4B-05C・SH4B-51・SH4B-62 は IDEC の選定ガイドの RH4B の行。接点の定格は「10A」だけが読め、電圧・負荷の条件は製品ページに無い（製品ページのカタログ PDF はログインなしのシェルからは取れなかった）。使う回路の電圧・負荷での定格はカタログで確かめる。外形の奥行き 42mm は端子を含む高さで、ソケットの高さは含まない。",
+    "dims": {
+      "w": 41,
+      "h": 27.5,
+      "d": 42
+    },
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 4
+      },
+      "coilVoltage": "AC240V",
+      "sockets": [
+        "SH4B-05B",
+        "SH4B-05C",
+        "SH4B-51",
+        "SH4B-62"
+      ],
+      "contactRating": [
+        "接点許容電流 10A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/rh4b-uwac240",
+        "srcNote": "IDEC の製品ページ RH4B-UWAC240「RH形パワーリレー 4極 ブレード端子（標準形） カドミウムフリー接点 AC240V」（1件として載っている。販売中止の表示なし）。富士電機 Rep No.C22020（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf）p.2 の一覧の IDEC RH4B-UW の AC240V。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/en-eu/3VFjOzs5bXPbzMqv69rlvK/RelaySelectionGuide200910-apem.pdf",
+        "srcNote": "IDEC「Relay Selection Guide」（2021年8月作成の PDF）p.6 RH Series の表「Dimensions (W x D x H) mm」：RH4 は 41 x 27.5 x 42。盤の面から見た向きに直して、幅 41・高さ 27.5・奥行き 42 とした。富士電機 Rep No.C22020 p.2 の RH4形の外形図（41×27.5、本体 35.6以下、端子 6.4）とも合う。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/rh4b-uwac240",
+        "srcNote": "IDEC の製品ページ RH4B-UWAC240 の仕様：接点許容電流 10A、コイル定格電圧 AC 240V、端子形状 ブレード端子、極数 4、接点構造 シングル接点、接点構成 4c。適用ソケットは、SH4B-05C・SH4B-51・SH4B-62 が IDEC「Relay Selection Guide」p.6 の表「Sockets (for Blade Terminal Models)」の RH4B の行（https://www.idec.com/api/asset/en-eu/3VFjOzs5bXPbzMqv69rlvK/RelaySelectionGuide200910-apem.pdf）、SH4B-05B が富士電機 Rep No.C22020 p.2 の一覧（SH4B-05B は IDEC の製品ページ https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/sh4b-05b に「表面配線形 標準形 4極」として載る）。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "IDEC-RH4BULWDC24",
+    "category": "relay",
+    "maker": "IDEC",
+    "model": "RH4B-ULWDC24",
+    "series": "RH形パワーリレー",
+    "modelStatus": "catalog-confirmed",
+    "note": "パワーリレー（表示灯付、ブレード端子、シングル接点、カドミウムフリー接点）。富士電機の生産終了品 HH64P-L DC24V の、富士電機の資料（Rep No.C22020）が挙げる他社相当品。適用ソケットのうち SH4B-05B は富士電機の資料の一覧にある組み合わせで、SH4B-05C・SH4B-51・SH4B-62 は IDEC の選定ガイドの RH4B の行。接点の定格は「10A」だけが読め、電圧・負荷の条件は製品ページに無い（製品ページのカタログ PDF はログインなしのシェルからは取れなかった）。使う回路の電圧・負荷での定格はカタログで確かめる。外形の奥行き 42mm は端子を含む高さで、ソケットの高さは含まない。",
+    "dims": {
+      "w": 41,
+      "h": 27.5,
+      "d": 42
+    },
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 4
+      },
+      "coilVoltage": "DC24V",
+      "sockets": [
+        "SH4B-05B",
+        "SH4B-05C",
+        "SH4B-51",
+        "SH4B-62"
+      ],
+      "contactRating": [
+        "接点許容電流 10A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/rh4b-ulwdc24",
+        "srcNote": "IDEC の製品ページ RH4B-ULWDC24「RH形パワーリレー 4極 ブレード端子（表示灯付） カドミウムフリー接点 DC24V」（1件として載っている。販売中止の表示なし）。富士電機 Rep No.C22020（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf）p.2 の一覧の IDEC RH4B-ULW の DC24V。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/en-eu/3VFjOzs5bXPbzMqv69rlvK/RelaySelectionGuide200910-apem.pdf",
+        "srcNote": "IDEC「Relay Selection Guide」（2021年8月作成の PDF）p.6 RH Series の表「Dimensions (W x D x H) mm」：RH4 は 41 x 27.5 x 42。盤の面から見た向きに直して、幅 41・高さ 27.5・奥行き 42 とした。富士電機 Rep No.C22020 p.2 の RH4形の外形図（41×27.5、本体 35.6以下、端子 6.4）とも合う。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/rh4b-ulwdc24",
+        "srcNote": "IDEC の製品ページ RH4B-ULWDC24 の仕様：接点許容電流 10A、コイル定格電圧 DC 24V、端子形状 ブレード端子、極数 4、接点構造 シングル接点、接点構成 4c。適用ソケットは、SH4B-05C・SH4B-51・SH4B-62 が IDEC「Relay Selection Guide」p.6 の表「Sockets (for Blade Terminal Models)」の RH4B の行（https://www.idec.com/api/asset/en-eu/3VFjOzs5bXPbzMqv69rlvK/RelaySelectionGuide200910-apem.pdf）、SH4B-05B が富士電機 Rep No.C22020 p.2 の一覧（SH4B-05B は IDEC の製品ページ https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/sh4b-05b に「表面配線形 標準形 4極」として載る）。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "IDEC-RH4BULWAC100",
+    "category": "relay",
+    "maker": "IDEC",
+    "model": "RH4B-ULWAC100",
+    "series": "RH形パワーリレー",
+    "modelStatus": "catalog-confirmed",
+    "note": "パワーリレー（表示灯付、ブレード端子、シングル接点、カドミウムフリー接点）。富士電機の生産終了品 HH64P-L AC100V の、富士電機の資料（Rep No.C22020）が挙げる他社相当品。適用ソケットのうち SH4B-05B は富士電機の資料の一覧にある組み合わせで、SH4B-05C・SH4B-51・SH4B-62 は IDEC の選定ガイドの RH4B の行。接点の定格は「10A」だけが読め、電圧・負荷の条件は製品ページに無い（製品ページのカタログ PDF はログインなしのシェルからは取れなかった）。使う回路の電圧・負荷での定格はカタログで確かめる。外形の奥行き 42mm は端子を含む高さで、ソケットの高さは含まない。",
+    "dims": {
+      "w": 41,
+      "h": 27.5,
+      "d": 42
+    },
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 4
+      },
+      "coilVoltage": "AC100V",
+      "sockets": [
+        "SH4B-05B",
+        "SH4B-05C",
+        "SH4B-51",
+        "SH4B-62"
+      ],
+      "contactRating": [
+        "接点許容電流 10A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/rh4b-ulwac100",
+        "srcNote": "IDEC の製品ページ RH4B-ULWAC100「RH形パワーリレー 4極 ブレード端子（表示灯付） カドミウムフリー接点 AC100V」（1件として載っている。販売中止の表示なし）。富士電機 Rep No.C22020（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf）p.2 の一覧の IDEC RH4B-ULW の AC100V。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/en-eu/3VFjOzs5bXPbzMqv69rlvK/RelaySelectionGuide200910-apem.pdf",
+        "srcNote": "IDEC「Relay Selection Guide」（2021年8月作成の PDF）p.6 RH Series の表「Dimensions (W x D x H) mm」：RH4 は 41 x 27.5 x 42。盤の面から見た向きに直して、幅 41・高さ 27.5・奥行き 42 とした。富士電機 Rep No.C22020 p.2 の RH4形の外形図（41×27.5、本体 35.6以下、端子 6.4）とも合う。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/rh4b-ulwac100",
+        "srcNote": "IDEC の製品ページ RH4B-ULWAC100 の仕様：接点許容電流 10A、コイル定格電圧 AC 100V、端子形状 ブレード端子、極数 4、接点構造 シングル接点、接点構成 4c。適用ソケットは、SH4B-05C・SH4B-51・SH4B-62 が IDEC「Relay Selection Guide」p.6 の表「Sockets (for Blade Terminal Models)」の RH4B の行（https://www.idec.com/api/asset/en-eu/3VFjOzs5bXPbzMqv69rlvK/RelaySelectionGuide200910-apem.pdf）、SH4B-05B が富士電機 Rep No.C22020 p.2 の一覧（SH4B-05B は IDEC の製品ページ https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/sh4b-05b に「表面配線形 標準形 4極」として載る）。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "IDEC-RH4BULWAC200",
+    "category": "relay",
+    "maker": "IDEC",
+    "model": "RH4B-ULWAC200",
+    "series": "RH形パワーリレー",
+    "modelStatus": "catalog-confirmed",
+    "note": "パワーリレー（表示灯付、ブレード端子、シングル接点、カドミウムフリー接点）。富士電機の生産終了品 HH64P-L AC200V の、富士電機の資料（Rep No.C22020）が挙げる他社相当品。適用ソケットのうち SH4B-05B は富士電機の資料の一覧にある組み合わせで、SH4B-05C・SH4B-51・SH4B-62 は IDEC の選定ガイドの RH4B の行。接点の定格は「10A」だけが読め、電圧・負荷の条件は製品ページに無い（製品ページのカタログ PDF はログインなしのシェルからは取れなかった）。使う回路の電圧・負荷での定格はカタログで確かめる。外形の奥行き 42mm は端子を含む高さで、ソケットの高さは含まない。",
+    "dims": {
+      "w": 41,
+      "h": 27.5,
+      "d": 42
+    },
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 4
+      },
+      "coilVoltage": "AC200V",
+      "sockets": [
+        "SH4B-05B",
+        "SH4B-05C",
+        "SH4B-51",
+        "SH4B-62"
+      ],
+      "contactRating": [
+        "接点許容電流 10A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/rh4b-ulwac200",
+        "srcNote": "IDEC の製品ページ RH4B-ULWAC200「RH形パワーリレー 4極 ブレード端子（表示灯付） カドミウムフリー接点 AC200V」（1件として載っている。販売中止の表示なし）。富士電機 Rep No.C22020（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_OCT_C22020.pdf）p.2 の一覧の IDEC RH4B-ULW の AC200V。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/en-eu/3VFjOzs5bXPbzMqv69rlvK/RelaySelectionGuide200910-apem.pdf",
+        "srcNote": "IDEC「Relay Selection Guide」（2021年8月作成の PDF）p.6 RH Series の表「Dimensions (W x D x H) mm」：RH4 は 41 x 27.5 x 42。盤の面から見た向きに直して、幅 41・高さ 27.5・奥行き 42 とした。富士電機 Rep No.C22020 p.2 の RH4形の外形図（41×27.5、本体 35.6以下、端子 6.4）とも合う。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/rh4b-ulwac200",
+        "srcNote": "IDEC の製品ページ RH4B-ULWAC200 の仕様：接点許容電流 10A、コイル定格電圧 AC 200V、端子形状 ブレード端子、極数 4、接点構造 シングル接点、接点構成 4c。適用ソケットは、SH4B-05C・SH4B-51・SH4B-62 が IDEC「Relay Selection Guide」p.6 の表「Sockets (for Blade Terminal Models)」の RH4B の行（https://www.idec.com/api/asset/en-eu/3VFjOzs5bXPbzMqv69rlvK/RelaySelectionGuide200910-apem.pdf）、SH4B-05B が富士電機 Rep No.C22020 p.2 の一覧（SH4B-05B は IDEC の製品ページ https://www.idec.com/ja-jp/industrial-components/relays-timers/relays/rh-power-relay/sh4b-05b に「表面配線形 標準形 4極」として載る）。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "FUJI-RN2540DB",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "RN2540-DB",
+    "series": "RNシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "パワーリレー（電源断路用、定格 25A）。取付はねじ（2-M4）で、別売の取付金具 RZ25-P1 が必要。取付穴はコイル端子を下にした向きで縦に 35mm ピッチの2穴。外形 34.5×53.5×64mm は取付金具を含む値。生産終了：富士電機機器制御 Rep No.C22021（2022年11月14日）で、生産終了時期 2023年10月末日、ラストオーダ 2023年7月末日、補用品なし。同資料の添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の代替品は、オムロンの G7J-4A-B DC12V。代替品の値をオムロンの公式資料で確かめていないので、後継としては登録していない。",
+    "dims": {
+      "w": 34.5,
+      "h": 53.5,
+      "d": 64
+    },
+    "specs": {
+      "contacts": {
+        "a": 4,
+        "b": 0,
+        "c": 0
+      },
+      "coilVoltage": "DC12V",
+      "mountHolePatterns": [
+        "縦35（2穴）"
+      ],
+      "contactRating": [
+        "a接点 AC220V 25A（抵抗負荷）・AC220V 25A（誘導負荷 cosφ=0.4）・DC30V 25A（抵抗負荷）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_NOV_C22021.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C22021（2022年11月14日）「パワーリレー RNシリーズ 生産終了のお知らせ」p.2 添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の行 RN2540-DB → G7J-4A-B DC12V（オムロン製）。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-18 に読んだ）の行 number 3653「パワーリレー RNシリーズ 生産終了｜Rep No. C22021」。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "富士電機機器制御 Report No. A19007（2019年7月31日）の説明資料（資料No.19067a）p.3（PDF の5枚目）「外形(W*H*D)」：34.5*53.5*64（RZ25-P1含む）。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "Report No. A19007 に付くカタログ「パワーリレー RN シリーズ RN25, RN40 形」62C9-J-0242（PDF の32〜35枚目）：形式・価格一覧の RN2540-DB（本体接点構成 4A、コイル定格電圧 DC12V〔DB〕）、性能・仕様の接点定格、外形寸法図の取りつけ穴加工寸法（2-M4 または φ4.5、35±0.1。画像にして目で確かめた）。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "FUJI-RN2540DE",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "RN2540-DE",
+    "series": "RNシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "パワーリレー（電源断路用、定格 25A）。取付はねじ（2-M4）で、別売の取付金具 RZ25-P1 が必要。取付穴はコイル端子を下にした向きで縦に 35mm ピッチの2穴。外形 34.5×53.5×64mm は取付金具を含む値。生産終了：富士電機機器制御 Rep No.C22021（2022年11月14日）で、生産終了時期 2023年10月末日、ラストオーダ 2023年7月末日、補用品なし。同資料の添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の代替品は、オムロンの G7J-4A-B DC24V。代替品の値をオムロンの公式資料で確かめていないので、後継としては登録していない。",
+    "dims": {
+      "w": 34.5,
+      "h": 53.5,
+      "d": 64
+    },
+    "specs": {
+      "contacts": {
+        "a": 4,
+        "b": 0,
+        "c": 0
+      },
+      "coilVoltage": "DC24V",
+      "mountHolePatterns": [
+        "縦35（2穴）"
+      ],
+      "contactRating": [
+        "a接点 AC220V 25A（抵抗負荷）・AC220V 25A（誘導負荷 cosφ=0.4）・DC30V 25A（抵抗負荷）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_NOV_C22021.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C22021（2022年11月14日）「パワーリレー RNシリーズ 生産終了のお知らせ」p.2 添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の行 RN2540-DE → G7J-4A-B DC24V（オムロン製）。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-18 に読んだ）の行 number 3653「パワーリレー RNシリーズ 生産終了｜Rep No. C22021」。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "富士電機機器制御 Report No. A19007（2019年7月31日）の説明資料（資料No.19067a）p.3（PDF の5枚目）「外形(W*H*D)」：34.5*53.5*64（RZ25-P1含む）。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "Report No. A19007 に付くカタログ「パワーリレー RN シリーズ RN25, RN40 形」62C9-J-0242（PDF の32〜35枚目）：形式・価格一覧の RN2540-DE（本体接点構成 4A、コイル定格電圧 DC24V〔DE〕）、性能・仕様の接点定格、外形寸法図の取りつけ穴加工寸法（2-M4 または φ4.5、35±0.1。画像にして目で確かめた）。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "FUJI-RN2540A1",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "RN2540-A1",
+    "series": "RNシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "パワーリレー（電源断路用、定格 25A）。取付はねじ（2-M4）で、別売の取付金具 RZ25-P1 が必要。取付穴はコイル端子を下にした向きで縦に 35mm ピッチの2穴。外形 34.5×53.5×64mm は取付金具を含む値。生産終了：富士電機機器制御 Rep No.C22021（2022年11月14日）で、生産終了時期 2023年10月末日、ラストオーダ 2023年7月末日、補用品なし。同資料の添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の代替品は、オムロンの G7J-4A-B AC100-120V。代替品の値をオムロンの公式資料で確かめていないので、後継としては登録していない。",
+    "dims": {
+      "w": 34.5,
+      "h": 53.5,
+      "d": 64
+    },
+    "specs": {
+      "contacts": {
+        "a": 4,
+        "b": 0,
+        "c": 0
+      },
+      "coilVoltage": "AC100-120V",
+      "mountHolePatterns": [
+        "縦35（2穴）"
+      ],
+      "contactRating": [
+        "a接点 AC220V 25A（抵抗負荷）・AC220V 25A（誘導負荷 cosφ=0.4）・DC30V 25A（抵抗負荷）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_NOV_C22021.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C22021（2022年11月14日）「パワーリレー RNシリーズ 生産終了のお知らせ」p.2 添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の行 RN2540-A1 → G7J-4A-B AC100-120V（オムロン製）。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-18 に読んだ）の行 number 3653「パワーリレー RNシリーズ 生産終了｜Rep No. C22021」。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "富士電機機器制御 Report No. A19007（2019年7月31日）の説明資料（資料No.19067a）p.3（PDF の5枚目）「外形(W*H*D)」：34.5*53.5*64（RZ25-P1含む）。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "Report No. A19007 に付くカタログ「パワーリレー RN シリーズ RN25, RN40 形」62C9-J-0242（PDF の32〜35枚目）：形式・価格一覧の RN2540-A1（本体接点構成 4A、コイル定格電圧 AC100-120V〔A1〕）、性能・仕様の接点定格、外形寸法図の取りつけ穴加工寸法（2-M4 または φ4.5、35±0.1。画像にして目で確かめた）。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "FUJI-RN2540A2",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "RN2540-A2",
+    "series": "RNシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "パワーリレー（電源断路用、定格 25A）。取付はねじ（2-M4）で、別売の取付金具 RZ25-P1 が必要。取付穴はコイル端子を下にした向きで縦に 35mm ピッチの2穴。外形 34.5×53.5×64mm は取付金具を含む値。生産終了：富士電機機器制御 Rep No.C22021（2022年11月14日）で、生産終了時期 2023年10月末日、ラストオーダ 2023年7月末日、補用品なし。同資料の添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の代替品は、オムロンの G7J-4A-B AC200-240V。代替品の値をオムロンの公式資料で確かめていないので、後継としては登録していない。",
+    "dims": {
+      "w": 34.5,
+      "h": 53.5,
+      "d": 64
+    },
+    "specs": {
+      "contacts": {
+        "a": 4,
+        "b": 0,
+        "c": 0
+      },
+      "coilVoltage": "AC200-240V",
+      "mountHolePatterns": [
+        "縦35（2穴）"
+      ],
+      "contactRating": [
+        "a接点 AC220V 25A（抵抗負荷）・AC220V 25A（誘導負荷 cosφ=0.4）・DC30V 25A（抵抗負荷）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_NOV_C22021.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C22021（2022年11月14日）「パワーリレー RNシリーズ 生産終了のお知らせ」p.2 添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の行 RN2540-A2 → G7J-4A-B AC200-240V（オムロン製）。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-18 に読んだ）の行 number 3653「パワーリレー RNシリーズ 生産終了｜Rep No. C22021」。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "富士電機機器制御 Report No. A19007（2019年7月31日）の説明資料（資料No.19067a）p.3（PDF の5枚目）「外形(W*H*D)」：34.5*53.5*64（RZ25-P1含む）。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "Report No. A19007 に付くカタログ「パワーリレー RN シリーズ RN25, RN40 形」62C9-J-0242（PDF の32〜35枚目）：形式・価格一覧の RN2540-A2（本体接点構成 4A、コイル定格電圧 AC200-240V〔A2〕）、性能・仕様の接点定格、外形寸法図の取りつけ穴加工寸法（2-M4 または φ4.5、35±0.1。画像にして目で確かめた）。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "FUJI-RN2531DB",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "RN2531-DB",
+    "series": "RNシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "パワーリレー（電源断路用、定格 25A）。取付はねじ（2-M4）で、別売の取付金具 RZ25-P1 が必要。取付穴はコイル端子を下にした向きで縦に 35mm ピッチの2穴。外形 34.5×53.5×64mm は取付金具を含む値。生産終了：富士電機機器制御 Rep No.C22021（2022年11月14日）で、生産終了時期 2023年10月末日、ラストオーダ 2023年7月末日、補用品なし。同資料の添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の代替品は、オムロンの G7J-3A1B-B DC12V。代替品の値をオムロンの公式資料で確かめていないので、後継としては登録していない。",
+    "dims": {
+      "w": 34.5,
+      "h": 53.5,
+      "d": 64
+    },
+    "specs": {
+      "contacts": {
+        "a": 3,
+        "b": 1,
+        "c": 0
+      },
+      "coilVoltage": "DC12V",
+      "mountHolePatterns": [
+        "縦35（2穴）"
+      ],
+      "contactRating": [
+        "a接点 AC220V 25A（抵抗負荷）・AC220V 25A（誘導負荷 cosφ=0.4）・DC30V 25A（抵抗負荷）",
+        "b接点 AC220V 8A（抵抗負荷）・AC220V 8A（誘導負荷 cosφ=0.4）・DC30V 8A（抵抗負荷）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_NOV_C22021.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C22021（2022年11月14日）「パワーリレー RNシリーズ 生産終了のお知らせ」p.2 添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の行 RN2531-DB → G7J-3A1B-B DC12V（オムロン製）。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-18 に読んだ）の行 number 3653「パワーリレー RNシリーズ 生産終了｜Rep No. C22021」。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "富士電機機器制御 Report No. A19007（2019年7月31日）の説明資料（資料No.19067a）p.3（PDF の5枚目）「外形(W*H*D)」：34.5*53.5*64（RZ25-P1含む）。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "Report No. A19007 に付くカタログ「パワーリレー RN シリーズ RN25, RN40 形」62C9-J-0242（PDF の32〜35枚目）：形式・価格一覧の RN2531-DB（本体接点構成 3A1B、コイル定格電圧 DC12V〔DB〕）、性能・仕様の接点定格、外形寸法図の取りつけ穴加工寸法（2-M4 または φ4.5、35±0.1。画像にして目で確かめた）。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "FUJI-RN2531DE",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "RN2531-DE",
+    "series": "RNシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "パワーリレー（電源断路用、定格 25A）。取付はねじ（2-M4）で、別売の取付金具 RZ25-P1 が必要。取付穴はコイル端子を下にした向きで縦に 35mm ピッチの2穴。外形 34.5×53.5×64mm は取付金具を含む値。生産終了：富士電機機器制御 Rep No.C22021（2022年11月14日）で、生産終了時期 2023年10月末日、ラストオーダ 2023年7月末日、補用品なし。同資料の添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の代替品は、オムロンの G7J-3A1B-B DC24V。代替品の値をオムロンの公式資料で確かめていないので、後継としては登録していない。",
+    "dims": {
+      "w": 34.5,
+      "h": 53.5,
+      "d": 64
+    },
+    "specs": {
+      "contacts": {
+        "a": 3,
+        "b": 1,
+        "c": 0
+      },
+      "coilVoltage": "DC24V",
+      "mountHolePatterns": [
+        "縦35（2穴）"
+      ],
+      "contactRating": [
+        "a接点 AC220V 25A（抵抗負荷）・AC220V 25A（誘導負荷 cosφ=0.4）・DC30V 25A（抵抗負荷）",
+        "b接点 AC220V 8A（抵抗負荷）・AC220V 8A（誘導負荷 cosφ=0.4）・DC30V 8A（抵抗負荷）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_NOV_C22021.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C22021（2022年11月14日）「パワーリレー RNシリーズ 生産終了のお知らせ」p.2 添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の行 RN2531-DE → G7J-3A1B-B DC24V（オムロン製）。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-18 に読んだ）の行 number 3653「パワーリレー RNシリーズ 生産終了｜Rep No. C22021」。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "富士電機機器制御 Report No. A19007（2019年7月31日）の説明資料（資料No.19067a）p.3（PDF の5枚目）「外形(W*H*D)」：34.5*53.5*64（RZ25-P1含む）。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "Report No. A19007 に付くカタログ「パワーリレー RN シリーズ RN25, RN40 形」62C9-J-0242（PDF の32〜35枚目）：形式・価格一覧の RN2531-DE（本体接点構成 3A1B、コイル定格電圧 DC24V〔DE〕）、性能・仕様の接点定格、外形寸法図の取りつけ穴加工寸法（2-M4 または φ4.5、35±0.1。画像にして目で確かめた）。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "FUJI-RN2531A1",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "RN2531-A1",
+    "series": "RNシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "パワーリレー（電源断路用、定格 25A）。取付はねじ（2-M4）で、別売の取付金具 RZ25-P1 が必要。取付穴はコイル端子を下にした向きで縦に 35mm ピッチの2穴。外形 34.5×53.5×64mm は取付金具を含む値。生産終了：富士電機機器制御 Rep No.C22021（2022年11月14日）で、生産終了時期 2023年10月末日、ラストオーダ 2023年7月末日、補用品なし。同資料の添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の代替品は、オムロンの G7J-3A1B-B AC100-120V。代替品の値をオムロンの公式資料で確かめていないので、後継としては登録していない。",
+    "dims": {
+      "w": 34.5,
+      "h": 53.5,
+      "d": 64
+    },
+    "specs": {
+      "contacts": {
+        "a": 3,
+        "b": 1,
+        "c": 0
+      },
+      "coilVoltage": "AC100-120V",
+      "mountHolePatterns": [
+        "縦35（2穴）"
+      ],
+      "contactRating": [
+        "a接点 AC220V 25A（抵抗負荷）・AC220V 25A（誘導負荷 cosφ=0.4）・DC30V 25A（抵抗負荷）",
+        "b接点 AC220V 8A（抵抗負荷）・AC220V 8A（誘導負荷 cosφ=0.4）・DC30V 8A（抵抗負荷）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_NOV_C22021.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C22021（2022年11月14日）「パワーリレー RNシリーズ 生産終了のお知らせ」p.2 添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の行 RN2531-A1 → G7J-3A1B-B AC100-120V（オムロン製）。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-18 に読んだ）の行 number 3653「パワーリレー RNシリーズ 生産終了｜Rep No. C22021」。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "富士電機機器制御 Report No. A19007（2019年7月31日）の説明資料（資料No.19067a）p.3（PDF の5枚目）「外形(W*H*D)」：34.5*53.5*64（RZ25-P1含む）。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "Report No. A19007 に付くカタログ「パワーリレー RN シリーズ RN25, RN40 形」62C9-J-0242（PDF の32〜35枚目）：形式・価格一覧の RN2531-A1（本体接点構成 3A1B、コイル定格電圧 AC100-120V〔A1〕）、性能・仕様の接点定格、外形寸法図の取りつけ穴加工寸法（2-M4 または φ4.5、35±0.1。画像にして目で確かめた）。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "FUJI-RN2531A2",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "RN2531-A2",
+    "series": "RNシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "パワーリレー（電源断路用、定格 25A）。取付はねじ（2-M4）で、別売の取付金具 RZ25-P1 が必要。取付穴はコイル端子を下にした向きで縦に 35mm ピッチの2穴。外形 34.5×53.5×64mm は取付金具を含む値。生産終了：富士電機機器制御 Rep No.C22021（2022年11月14日）で、生産終了時期 2023年10月末日、ラストオーダ 2023年7月末日、補用品なし。同資料の添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の代替品は、オムロンの G7J-3A1B-B AC200-240V。代替品の値をオムロンの公式資料で確かめていないので、後継としては登録していない。",
+    "dims": {
+      "w": 34.5,
+      "h": 53.5,
+      "d": 64
+    },
+    "specs": {
+      "contacts": {
+        "a": 3,
+        "b": 1,
+        "c": 0
+      },
+      "coilVoltage": "AC200-240V",
+      "mountHolePatterns": [
+        "縦35（2穴）"
+      ],
+      "contactRating": [
+        "a接点 AC220V 25A（抵抗負荷）・AC220V 25A（誘導負荷 cosφ=0.4）・DC30V 25A（抵抗負荷）",
+        "b接点 AC220V 8A（抵抗負荷）・AC220V 8A（誘導負荷 cosφ=0.4）・DC30V 8A（抵抗負荷）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_NOV_C22021.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C22021（2022年11月14日）「パワーリレー RNシリーズ 生産終了のお知らせ」p.2 添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の行 RN2531-A2 → G7J-3A1B-B AC200-240V（オムロン製）。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-18 に読んだ）の行 number 3653「パワーリレー RNシリーズ 生産終了｜Rep No. C22021」。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "富士電機機器制御 Report No. A19007（2019年7月31日）の説明資料（資料No.19067a）p.3（PDF の5枚目）「外形(W*H*D)」：34.5*53.5*64（RZ25-P1含む）。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "Report No. A19007 に付くカタログ「パワーリレー RN シリーズ RN25, RN40 形」62C9-J-0242（PDF の32〜35枚目）：形式・価格一覧の RN2531-A2（本体接点構成 3A1B、コイル定格電圧 AC200-240V〔A2〕）、性能・仕様の接点定格、外形寸法図の取りつけ穴加工寸法（2-M4 または φ4.5、35±0.1。画像にして目で確かめた）。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "FUJI-RN2522DB",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "RN2522-DB",
+    "series": "RNシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "パワーリレー（電源断路用、定格 25A）。取付はねじ（2-M4）で、別売の取付金具 RZ25-P1 が必要。取付穴はコイル端子を下にした向きで縦に 35mm ピッチの2穴。外形 34.5×53.5×64mm は取付金具を含む値。生産終了：富士電機機器制御 Rep No.C22021（2022年11月14日）で、生産終了時期 2023年10月末日、ラストオーダ 2023年7月末日、補用品なし。同資料の添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の代替品は、オムロンの G7J-2A2B-B DC12V。代替品の値をオムロンの公式資料で確かめていないので、後継としては登録していない。",
+    "dims": {
+      "w": 34.5,
+      "h": 53.5,
+      "d": 64
+    },
+    "specs": {
+      "contacts": {
+        "a": 2,
+        "b": 2,
+        "c": 0
+      },
+      "coilVoltage": "DC12V",
+      "mountHolePatterns": [
+        "縦35（2穴）"
+      ],
+      "contactRating": [
+        "a接点 AC220V 25A（抵抗負荷）・AC220V 25A（誘導負荷 cosφ=0.4）・DC30V 25A（抵抗負荷）",
+        "b接点 AC220V 8A（抵抗負荷）・AC220V 8A（誘導負荷 cosφ=0.4）・DC30V 8A（抵抗負荷）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_NOV_C22021.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C22021（2022年11月14日）「パワーリレー RNシリーズ 生産終了のお知らせ」p.2 添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の行 RN2522-DB → G7J-2A2B-B DC12V（オムロン製）。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-18 に読んだ）の行 number 3653「パワーリレー RNシリーズ 生産終了｜Rep No. C22021」。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "富士電機機器制御 Report No. A19007（2019年7月31日）の説明資料（資料No.19067a）p.3（PDF の5枚目）「外形(W*H*D)」：34.5*53.5*64（RZ25-P1含む）。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "Report No. A19007 に付くカタログ「パワーリレー RN シリーズ RN25, RN40 形」62C9-J-0242（PDF の32〜35枚目）：形式・価格一覧の RN2522-DB（本体接点構成 2A2B、コイル定格電圧 DC12V〔DB〕）、性能・仕様の接点定格、外形寸法図の取りつけ穴加工寸法（2-M4 または φ4.5、35±0.1。画像にして目で確かめた）。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "FUJI-RN2522DE",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "RN2522-DE",
+    "series": "RNシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "パワーリレー（電源断路用、定格 25A）。取付はねじ（2-M4）で、別売の取付金具 RZ25-P1 が必要。取付穴はコイル端子を下にした向きで縦に 35mm ピッチの2穴。外形 34.5×53.5×64mm は取付金具を含む値。生産終了：富士電機機器制御 Rep No.C22021（2022年11月14日）で、生産終了時期 2023年10月末日、ラストオーダ 2023年7月末日、補用品なし。同資料の添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の代替品は、オムロンの G7J-2A2B-B DC24V。代替品の値をオムロンの公式資料で確かめていないので、後継としては登録していない。",
+    "dims": {
+      "w": 34.5,
+      "h": 53.5,
+      "d": 64
+    },
+    "specs": {
+      "contacts": {
+        "a": 2,
+        "b": 2,
+        "c": 0
+      },
+      "coilVoltage": "DC24V",
+      "mountHolePatterns": [
+        "縦35（2穴）"
+      ],
+      "contactRating": [
+        "a接点 AC220V 25A（抵抗負荷）・AC220V 25A（誘導負荷 cosφ=0.4）・DC30V 25A（抵抗負荷）",
+        "b接点 AC220V 8A（抵抗負荷）・AC220V 8A（誘導負荷 cosφ=0.4）・DC30V 8A（抵抗負荷）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_NOV_C22021.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C22021（2022年11月14日）「パワーリレー RNシリーズ 生産終了のお知らせ」p.2 添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の行 RN2522-DE → G7J-2A2B-B DC24V（オムロン製）。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-18 に読んだ）の行 number 3653「パワーリレー RNシリーズ 生産終了｜Rep No. C22021」。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "富士電機機器制御 Report No. A19007（2019年7月31日）の説明資料（資料No.19067a）p.3（PDF の5枚目）「外形(W*H*D)」：34.5*53.5*64（RZ25-P1含む）。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "Report No. A19007 に付くカタログ「パワーリレー RN シリーズ RN25, RN40 形」62C9-J-0242（PDF の32〜35枚目）：形式・価格一覧の RN2522-DE（本体接点構成 2A2B、コイル定格電圧 DC24V〔DE〕）、性能・仕様の接点定格、外形寸法図の取りつけ穴加工寸法（2-M4 または φ4.5、35±0.1。画像にして目で確かめた）。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "FUJI-RN2522A1",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "RN2522-A1",
+    "series": "RNシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "パワーリレー（電源断路用、定格 25A）。取付はねじ（2-M4）で、別売の取付金具 RZ25-P1 が必要。取付穴はコイル端子を下にした向きで縦に 35mm ピッチの2穴。外形 34.5×53.5×64mm は取付金具を含む値。生産終了：富士電機機器制御 Rep No.C22021（2022年11月14日）で、生産終了時期 2023年10月末日、ラストオーダ 2023年7月末日、補用品なし。同資料の添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の代替品は、オムロンの G7J-2A2B-B AC100-120V。代替品の値をオムロンの公式資料で確かめていないので、後継としては登録していない。",
+    "dims": {
+      "w": 34.5,
+      "h": 53.5,
+      "d": 64
+    },
+    "specs": {
+      "contacts": {
+        "a": 2,
+        "b": 2,
+        "c": 0
+      },
+      "coilVoltage": "AC100-120V",
+      "mountHolePatterns": [
+        "縦35（2穴）"
+      ],
+      "contactRating": [
+        "a接点 AC220V 25A（抵抗負荷）・AC220V 25A（誘導負荷 cosφ=0.4）・DC30V 25A（抵抗負荷）",
+        "b接点 AC220V 8A（抵抗負荷）・AC220V 8A（誘導負荷 cosφ=0.4）・DC30V 8A（抵抗負荷）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_NOV_C22021.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C22021（2022年11月14日）「パワーリレー RNシリーズ 生産終了のお知らせ」p.2 添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の行 RN2522-A1 → G7J-2A2B-B AC100-120V（オムロン製）。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-18 に読んだ）の行 number 3653「パワーリレー RNシリーズ 生産終了｜Rep No. C22021」。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "富士電機機器制御 Report No. A19007（2019年7月31日）の説明資料（資料No.19067a）p.3（PDF の5枚目）「外形(W*H*D)」：34.5*53.5*64（RZ25-P1含む）。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "Report No. A19007 に付くカタログ「パワーリレー RN シリーズ RN25, RN40 形」62C9-J-0242（PDF の32〜35枚目）：形式・価格一覧の RN2522-A1（本体接点構成 2A2B、コイル定格電圧 AC100-120V〔A1〕）、性能・仕様の接点定格、外形寸法図の取りつけ穴加工寸法（2-M4 または φ4.5、35±0.1。画像にして目で確かめた）。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "FUJI-RN2522A2",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "RN2522-A2",
+    "series": "RNシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "パワーリレー（電源断路用、定格 25A）。取付はねじ（2-M4）で、別売の取付金具 RZ25-P1 が必要。取付穴はコイル端子を下にした向きで縦に 35mm ピッチの2穴。外形 34.5×53.5×64mm は取付金具を含む値。生産終了：富士電機機器制御 Rep No.C22021（2022年11月14日）で、生産終了時期 2023年10月末日、ラストオーダ 2023年7月末日、補用品なし。同資料の添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の代替品は、オムロンの G7J-2A2B-B AC200-240V。代替品の値をオムロンの公式資料で確かめていないので、後継としては登録していない。",
+    "dims": {
+      "w": 34.5,
+      "h": 53.5,
+      "d": 64
+    },
+    "specs": {
+      "contacts": {
+        "a": 2,
+        "b": 2,
+        "c": 0
+      },
+      "coilVoltage": "AC200-240V",
+      "mountHolePatterns": [
+        "縦35（2穴）"
+      ],
+      "contactRating": [
+        "a接点 AC220V 25A（抵抗負荷）・AC220V 25A（誘導負荷 cosφ=0.4）・DC30V 25A（抵抗負荷）",
+        "b接点 AC220V 8A（抵抗負荷）・AC220V 8A（誘導負荷 cosφ=0.4）・DC30V 8A（抵抗負荷）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_NOV_C22021.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C22021（2022年11月14日）「パワーリレー RNシリーズ 生産終了のお知らせ」p.2 添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の行 RN2522-A2 → G7J-2A2B-B AC200-240V（オムロン製）。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-18 に読んだ）の行 number 3653「パワーリレー RNシリーズ 生産終了｜Rep No. C22021」。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "富士電機機器制御 Report No. A19007（2019年7月31日）の説明資料（資料No.19067a）p.3（PDF の5枚目）「外形(W*H*D)」：34.5*53.5*64（RZ25-P1含む）。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "Report No. A19007 に付くカタログ「パワーリレー RN シリーズ RN25, RN40 形」62C9-J-0242（PDF の32〜35枚目）：形式・価格一覧の RN2522-A2（本体接点構成 2A2B、コイル定格電圧 AC200-240V〔A2〕）、性能・仕様の接点定格、外形寸法図の取りつけ穴加工寸法（2-M4 または φ4.5、35±0.1。画像にして目で確かめた）。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "FUJI-RN4040DB",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "RN4040-DB",
+    "series": "RNシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "パワーリレー（電源断路用、定格 40A）。取付はねじ（2-M4）か 35mm レール。取付穴はコイル端子を上にした向きで幅方向に 39mm ピッチの2穴。外形 45×62×60mm はレールを使わない値（レール高さ7.5mm では奥行き 64.3mm）。補助接点なしの形式（補助接点付の RN40□-○20・11・02 は登録していない）。生産終了：富士電機機器制御 Rep No.C22021（2022年11月14日）で、生産終了時期 2023年10月末日、ラストオーダ 2023年7月末日、補用品なし。同資料の添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の代替品は、オムロンの G7Z-4A DC12V。代替品の値をオムロンの公式資料で確かめていないので、後継としては登録していない。",
+    "dims": {
+      "w": 45,
+      "h": 62,
+      "d": 60
+    },
+    "specs": {
+      "contacts": {
+        "a": 4,
+        "b": 0,
+        "c": 0
+      },
+      "coilVoltage": "DC12V",
+      "mountHolePatterns": [
+        "横39（2穴）"
+      ],
+      "contactRating": [
+        "a接点 AC440V 40A（抵抗負荷）・AC440V 22A（誘導負荷 cosφ=0.3）・DC110V 5A（抵抗負荷）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_NOV_C22021.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C22021（2022年11月14日）「パワーリレー RNシリーズ 生産終了のお知らせ」p.2 添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の行 RN4040-DB → G7Z-4A DC12V（オムロン製）。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-18 に読んだ）の行 number 3653「パワーリレー RNシリーズ 生産終了｜Rep No. C22021」。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "富士電機機器制御 Report No. A19007（2019年7月31日）の説明資料（資料No.19067a）p.4・5（PDF の6・7枚目）「外形(W*H*D)」：補助接点なし品 45*62*60。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "Report No. A19007 に付くカタログ「パワーリレー RN シリーズ RN25, RN40 形」62C9-J-0242（PDF の32〜35枚目）：形式・価格一覧の RN4040-DB（本体接点構成 4A、コイル定格電圧 DC12V〔DB〕）、性能・仕様の接点定格、外形寸法図の取りつけ穴加工寸法（2-M4、39±0.2。画像にして目で確かめた）。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "FUJI-RN4040DE",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "RN4040-DE",
+    "series": "RNシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "パワーリレー（電源断路用、定格 40A）。取付はねじ（2-M4）か 35mm レール。取付穴はコイル端子を上にした向きで幅方向に 39mm ピッチの2穴。外形 45×62×60mm はレールを使わない値（レール高さ7.5mm では奥行き 64.3mm）。補助接点なしの形式（補助接点付の RN40□-○20・11・02 は登録していない）。生産終了：富士電機機器制御 Rep No.C22021（2022年11月14日）で、生産終了時期 2023年10月末日、ラストオーダ 2023年7月末日、補用品なし。同資料の添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の代替品は、オムロンの G7Z-4A DC24V。代替品の値をオムロンの公式資料で確かめていないので、後継としては登録していない。",
+    "dims": {
+      "w": 45,
+      "h": 62,
+      "d": 60
+    },
+    "specs": {
+      "contacts": {
+        "a": 4,
+        "b": 0,
+        "c": 0
+      },
+      "coilVoltage": "DC24V",
+      "mountHolePatterns": [
+        "横39（2穴）"
+      ],
+      "contactRating": [
+        "a接点 AC440V 40A（抵抗負荷）・AC440V 22A（誘導負荷 cosφ=0.3）・DC110V 5A（抵抗負荷）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_NOV_C22021.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C22021（2022年11月14日）「パワーリレー RNシリーズ 生産終了のお知らせ」p.2 添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の行 RN4040-DE → G7Z-4A DC24V（オムロン製）。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-18 に読んだ）の行 number 3653「パワーリレー RNシリーズ 生産終了｜Rep No. C22021」。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "富士電機機器制御 Report No. A19007（2019年7月31日）の説明資料（資料No.19067a）p.4・5（PDF の6・7枚目）「外形(W*H*D)」：補助接点なし品 45*62*60。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "Report No. A19007 に付くカタログ「パワーリレー RN シリーズ RN25, RN40 形」62C9-J-0242（PDF の32〜35枚目）：形式・価格一覧の RN4040-DE（本体接点構成 4A、コイル定格電圧 DC24V〔DE〕）、性能・仕様の接点定格、外形寸法図の取りつけ穴加工寸法（2-M4、39±0.2。画像にして目で確かめた）。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "FUJI-RN4031DB",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "RN4031-DB",
+    "series": "RNシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "パワーリレー（電源断路用、定格 40A）。取付はねじ（2-M4）か 35mm レール。取付穴はコイル端子を上にした向きで幅方向に 39mm ピッチの2穴。外形 45×62×60mm はレールを使わない値（レール高さ7.5mm では奥行き 64.3mm）。補助接点なしの形式（補助接点付の RN40□-○20・11・02 は登録していない）。生産終了：富士電機機器制御 Rep No.C22021（2022年11月14日）で、生産終了時期 2023年10月末日、ラストオーダ 2023年7月末日、補用品なし。同資料の添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の代替品は、オムロンの G7Z-3A1B DC12V。代替品の値をオムロンの公式資料で確かめていないので、後継としては登録していない。",
+    "dims": {
+      "w": 45,
+      "h": 62,
+      "d": 60
+    },
+    "specs": {
+      "contacts": {
+        "a": 3,
+        "b": 1,
+        "c": 0
+      },
+      "coilVoltage": "DC12V",
+      "mountHolePatterns": [
+        "横39（2穴）"
+      ],
+      "contactRating": [
+        "a接点 AC440V 40A（抵抗負荷）・AC440V 22A（誘導負荷 cosφ=0.3）・DC110V 5A（抵抗負荷）",
+        "b接点 AC440V 25A（抵抗負荷）・AC440V 10A（誘導負荷 cosφ=0.3）・DC110V 5A（抵抗負荷）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_NOV_C22021.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C22021（2022年11月14日）「パワーリレー RNシリーズ 生産終了のお知らせ」p.2 添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の行 RN4031-DB → G7Z-3A1B DC12V（オムロン製）。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-18 に読んだ）の行 number 3653「パワーリレー RNシリーズ 生産終了｜Rep No. C22021」。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "富士電機機器制御 Report No. A19007（2019年7月31日）の説明資料（資料No.19067a）p.4・5（PDF の6・7枚目）「外形(W*H*D)」：補助接点なし品 45*62*60。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "Report No. A19007 に付くカタログ「パワーリレー RN シリーズ RN25, RN40 形」62C9-J-0242（PDF の32〜35枚目）：形式・価格一覧の RN4031-DB（本体接点構成 3A1B、コイル定格電圧 DC12V〔DB〕）、性能・仕様の接点定格、外形寸法図の取りつけ穴加工寸法（2-M4、39±0.2。画像にして目で確かめた）。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "FUJI-RN4031DE",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "RN4031-DE",
+    "series": "RNシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "パワーリレー（電源断路用、定格 40A）。取付はねじ（2-M4）か 35mm レール。取付穴はコイル端子を上にした向きで幅方向に 39mm ピッチの2穴。外形 45×62×60mm はレールを使わない値（レール高さ7.5mm では奥行き 64.3mm）。補助接点なしの形式（補助接点付の RN40□-○20・11・02 は登録していない）。生産終了：富士電機機器制御 Rep No.C22021（2022年11月14日）で、生産終了時期 2023年10月末日、ラストオーダ 2023年7月末日、補用品なし。同資料の添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の代替品は、オムロンの G7Z-3A1B DC24V。代替品の値をオムロンの公式資料で確かめていないので、後継としては登録していない。",
+    "dims": {
+      "w": 45,
+      "h": 62,
+      "d": 60
+    },
+    "specs": {
+      "contacts": {
+        "a": 3,
+        "b": 1,
+        "c": 0
+      },
+      "coilVoltage": "DC24V",
+      "mountHolePatterns": [
+        "横39（2穴）"
+      ],
+      "contactRating": [
+        "a接点 AC440V 40A（抵抗負荷）・AC440V 22A（誘導負荷 cosφ=0.3）・DC110V 5A（抵抗負荷）",
+        "b接点 AC440V 25A（抵抗負荷）・AC440V 10A（誘導負荷 cosφ=0.3）・DC110V 5A（抵抗負荷）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_NOV_C22021.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C22021（2022年11月14日）「パワーリレー RNシリーズ 生産終了のお知らせ」p.2 添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の行 RN4031-DE → G7Z-3A1B DC24V（オムロン製）。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-18 に読んだ）の行 number 3653「パワーリレー RNシリーズ 生産終了｜Rep No. C22021」。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "富士電機機器制御 Report No. A19007（2019年7月31日）の説明資料（資料No.19067a）p.4・5（PDF の6・7枚目）「外形(W*H*D)」：補助接点なし品 45*62*60。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "Report No. A19007 に付くカタログ「パワーリレー RN シリーズ RN25, RN40 形」62C9-J-0242（PDF の32〜35枚目）：形式・価格一覧の RN4031-DE（本体接点構成 3A1B、コイル定格電圧 DC24V〔DE〕）、性能・仕様の接点定格、外形寸法図の取りつけ穴加工寸法（2-M4、39±0.2。画像にして目で確かめた）。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "FUJI-RN4022DB",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "RN4022-DB",
+    "series": "RNシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "パワーリレー（電源断路用、定格 40A）。取付はねじ（2-M4）か 35mm レール。取付穴はコイル端子を上にした向きで幅方向に 39mm ピッチの2穴。外形 45×62×60mm はレールを使わない値（レール高さ7.5mm では奥行き 64.3mm）。補助接点なしの形式（補助接点付の RN40□-○20・11・02 は登録していない）。生産終了：富士電機機器制御 Rep No.C22021（2022年11月14日）で、生産終了時期 2023年10月末日、ラストオーダ 2023年7月末日、補用品なし。同資料の添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の代替品は、オムロンの G7Z-2A2B DC12V。代替品の値をオムロンの公式資料で確かめていないので、後継としては登録していない。",
+    "dims": {
+      "w": 45,
+      "h": 62,
+      "d": 60
+    },
+    "specs": {
+      "contacts": {
+        "a": 2,
+        "b": 2,
+        "c": 0
+      },
+      "coilVoltage": "DC12V",
+      "mountHolePatterns": [
+        "横39（2穴）"
+      ],
+      "contactRating": [
+        "a接点 AC440V 40A（抵抗負荷）・AC440V 22A（誘導負荷 cosφ=0.3）・DC110V 5A（抵抗負荷）",
+        "b接点 AC440V 25A（抵抗負荷）・AC440V 10A（誘導負荷 cosφ=0.3）・DC110V 5A（抵抗負荷）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_NOV_C22021.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C22021（2022年11月14日）「パワーリレー RNシリーズ 生産終了のお知らせ」p.2 添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の行 RN4022-DB → G7Z-2A2B DC12V（オムロン製）。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-18 に読んだ）の行 number 3653「パワーリレー RNシリーズ 生産終了｜Rep No. C22021」。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "富士電機機器制御 Report No. A19007（2019年7月31日）の説明資料（資料No.19067a）p.4・5（PDF の6・7枚目）「外形(W*H*D)」：補助接点なし品 45*62*60。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "Report No. A19007 に付くカタログ「パワーリレー RN シリーズ RN25, RN40 形」62C9-J-0242（PDF の32〜35枚目）：形式・価格一覧の RN4022-DB（本体接点構成 2A2B、コイル定格電圧 DC12V〔DB〕）、性能・仕様の接点定格、外形寸法図の取りつけ穴加工寸法（2-M4、39±0.2。画像にして目で確かめた）。",
+        "checkedAt": "2026-12-18"
+      }
+    }
+  },
+  {
+    "id": "FUJI-RN4022DE",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "RN4022-DE",
+    "series": "RNシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "パワーリレー（電源断路用、定格 40A）。取付はねじ（2-M4）か 35mm レール。取付穴はコイル端子を上にした向きで幅方向に 39mm ピッチの2穴。外形 45×62×60mm はレールを使わない値（レール高さ7.5mm では奥行き 64.3mm）。補助接点なしの形式（補助接点付の RN40□-○20・11・02 は登録していない）。生産終了：富士電機機器制御 Rep No.C22021（2022年11月14日）で、生産終了時期 2023年10月末日、ラストオーダ 2023年7月末日、補用品なし。同資料の添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の代替品は、オムロンの G7Z-2A2B DC24V。代替品の値をオムロンの公式資料で確かめていないので、後継としては登録していない。",
+    "dims": {
+      "w": 45,
+      "h": 62,
+      "d": 60
+    },
+    "specs": {
+      "contacts": {
+        "a": 2,
+        "b": 2,
+        "c": 0
+      },
+      "coilVoltage": "DC24V",
+      "mountHolePatterns": [
+        "横39（2穴）"
+      ],
+      "contactRating": [
+        "a接点 AC440V 40A（抵抗負荷）・AC440V 22A（誘導負荷 cosφ=0.3）・DC110V 5A（抵抗負荷）",
+        "b接点 AC440V 25A（抵抗負荷）・AC440V 10A（誘導負荷 cosφ=0.3）・DC110V 5A（抵抗負荷）"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2022_NOV_C22021.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C22021（2022年11月14日）「パワーリレー RNシリーズ 生産終了のお知らせ」p.2 添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の行 RN4022-DE → G7Z-2A2B DC24V（オムロン製）。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-18 に読んだ）の行 number 3653「パワーリレー RNシリーズ 生産終了｜Rep No. C22021」。",
+        "checkedAt": "2026-12-18"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "富士電機機器制御 Report No. A19007（2019年7月31日）の説明資料（資料No.19067a）p.4・5（PDF の6・7枚目）「外形(W*H*D)」：補助接点なし品 45*62*60。",
+        "checkedAt": "2026-12-18"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2019/A19007.pdf",
+        "srcNote": "Report No. A19007 に付くカタログ「パワーリレー RN シリーズ RN25, RN40 形」62C9-J-0242（PDF の32〜35枚目）：形式・価格一覧の RN4022-DE（本体接点構成 2A2B、コイル定格電圧 DC24V〔DE〕）、性能・仕様の接点定格、外形寸法図の取りつけ穴加工寸法（2-M4、39±0.2。画像にして目で確かめた）。",
+        "checkedAt": "2026-12-18"
+      }
+    }
   }
 ]

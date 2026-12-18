@@ -1,0 +1,202 @@
+/**
+ * パナソニックの受注終了品（光電センサ・近接センサ）の旧形と代替の検査（D120 順番表15）。
+ *
+ * 公式の「受注終了品」の PDF（completion_<年>.pdf）の表の対応（対象型式名→代替型式名）を、ここに書き写して data と
+ * 両向きで突き合わせる。data から作らずここに書くのは、data の `successorId` を書き換えたとき・表に無い対応を足したときに、
+ * 表との食い違いとして落とすため（`tools/test-relay.mjs` の `MIT_SR_SUCCESSORS` と同じ考え）。
+ *
+ * もう1つ守るのは候補の出方。表には、ケーブル長・コネクタ・反射ミラーの有無だけが違う形が1件ずつ載っている。
+ * 全部に互換系列（`compatKey`・`compatGroup`）を持たせると、他社の型式の候補が、受注終了の形とケーブル違いの形で埋まる。
+ * そのため旧形は系列を持たず（候補は後継の1件だけ、他の型式の候補には出ない）、代替は標準の形だけが系列を持つ。
+ *
+ *   node tools/test-panasonic-sensors.mjs
+ */
+import { readFileSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+import { loadDevices, devicesOf } from '../src/core/store.mjs';
+import { getCategory } from '../src/core/registry.mjs';
+import { computeCompatibles } from '../src/core/compat.mjs';
+import '../src/categories/sensors.mjs';
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+const CATEGORIES = ['photo', 'proximity'];
+const records = CATEGORIES.flatMap((c) => JSON.parse(readFileSync(join(ROOT, 'data', `${c}.json`), 'utf8')));
+loadDevices(records);
+
+const failures = [];
+let n = 0;
+function check(name, cond, detail) {
+  n++;
+  if (cond) console.log(`  ${String(n).padStart(2)}. OK  ${name}`);
+  else { failures.push(name); console.log(`  ${String(n).padStart(2)}. NG  ${name}${detail ? ` — ${detail}` : ''}`); }
+}
+
+/**
+ * 受注終了品の表の対応（2026-12-18 に読んだ）。キーは PDF の年、値は `対象型式名→代替型式名`（表の順）。
+ * 2018 の MQ-W は代替が2形名ある行で、既設品に近い方だけを後継にする（D120 追記1）。もう一方は `OTHER_ALT` で note を見る。
+ */
+const TABLE = {
+  2018: [
+    'MQ-W20A-DC12-24V→CX-442', 'MQ-W20AR-DC12-24V→CX-442', 'MQ-W20AR-C5→CX-442', 'MQ-WN20A-DC12-24V→CX-442',
+    'MQ-W70A-DC12-24V→EQ-512', 'MQ-WN70A-DC12-24V→EQ-512',
+  ],
+  2020: [
+    'CX-443→CX-444', 'CX-443-P→CX-444-P', 'CX-443-Z→CX-444-Z', 'CX-443-P-Z→CX-444-P-Z', 'GS-3S→GH-3SE',
+    'GS-3S-C5→GH-3SE', 'GS-5S→GH-5SE', 'GS-5S-C5→GH-5SE', 'GS-8S→GH-8SE', 'GS-8S-C8→GH-8SE', 'GA-2D→GA-311',
+  ],
+  2021: [
+    'CX-411A-C05→CX-411', 'CX-411A-P-C05→CX-411-P', 'CX-411B-C05→CX-411', 'CX-411B-P-C05→CX-411-P',
+    'CX-411-C05→CX-411', 'CX-411-P-C05→CX-411-P', 'CX-412A-C05→CX-412', 'CX-412A-P-C05→CX-412-P',
+    'CX-412B-C05→CX-412', 'CX-412B-P-C05→CX-412-P', 'CX-412-C05→CX-412', 'CX-412-P-C05→CX-412-P', 'CX-413-C05→CX-413',
+    'CX-413-P-C05→CX-413-P', 'CX-491A-C05-Y→CX-491-Y', 'CX-491A-P-C05-Y→CX-491-P', 'CX-491B-C05-Y→CX-491-Y',
+    'CX-491B-P-C05-Y→CX-491-P', 'CX-491-C05→CX-491', 'CX-491-P-C05→CX-491-P', 'CX-491-C05-Y→CX-491-Y',
+    'CX-491-P-C05-Y→CX-491-P', 'CX-491-C5-Y→CX-491-C5', 'CX-491-P-C5-Y→CX-491-P-C5', 'CX-491-P-Y→CX-491-P',
+    'CX-491-P-J-Y→CX-491-P-J', 'CX-491-Z-Y→CX-491-Z', 'CX-491-P-Z-Y→CX-491-P-Z', 'CX-493-C05→CX-493',
+    'CX-493-P-C05→CX-493-P', 'CX-493-C05-Y→CX-493-Y', 'CX-493-P-C05-Y→CX-493-P-Y', 'CX-493-C5-Y→CX-493-C5',
+    'CX-493-P-C5-Y→CX-493-P-C5', 'CX-493-J-Y→CX-493-J', 'CX-493-P-J-Y→CX-493-P-J', 'CX-493-Z-Y→CX-493-Z',
+    'CX-493-P-Z-Y→CX-493-P-Z', 'CX-481-C05→CX-481', 'CX-481-P-C05→CX-481-P', 'CX-482-C05→CX-482',
+    'CX-482-P-C05→CX-482-P', 'CX-483-C05→CX-483', 'CX-483-P-C05→CX-483-P', 'CX-421-C05→CX-421',
+    'CX-421-P-C05→CX-421-P', 'CX-422-C05→CX-422', 'CX-422-P-C05→CX-422-P', 'CX-423-C05→CX-423',
+    'CX-423-P-C05→CX-423-P', 'CX-424-C05→CX-424', 'CX-424-P-C05→CX-424-P', 'EX-43T→EX-43', 'EX-43T-C5→EX-43-C5',
+  ],
+  2022: [
+    'GX-N12M→GX-312MK-A-N', 'GX-N12MB→GX-312MK-B-N', 'GX-N12MB-C5→GX-312MK-B-N-C5', 'GX-N12M-C5→GX-312MK-A-N-C5',
+    'GX-N18M→GX-318MK-A-N', 'GX-N18MB→GX-318MK-B-N', 'GX-N18MB-C5→GX-318MK-B-N-C5', 'GX-N18M-C5→GX-318MK-A-N-C5',
+    'GX-N30M→GX-330M-A-N', 'GX-N30MB→GX-330M-B-N', 'GX-N30MB-C5→GX-330M-B-N-C5', 'GX-N30M-C5→GX-330M-A-N-C5',
+    'GX-N12ML→GX-312MLK-A-N', 'GX-N12MLB→GX-312MLK-B-N', 'GX-N12MLB-C5→GX-312MLK-B-N-C5',
+    'GX-N12ML-C5→GX-312MLK-A-N-C5', 'GX-N18ML→GX-318MLK-A-N', 'GX-N18MLB→GX-318MLK-B-N',
+    'GX-N18MLB-C5→GX-318MLK-B-N-C5', 'GX-N18ML-C5→GX-318MLK-A-N-C5', 'GX-N30ML→GX-330MLK-A-N',
+    'GX-N30MLB→GX-330MLK-B-N', 'GX-N30MLB-C5→GX-330MLK-B-N-C5', 'GX-N30ML-C5→GX-330MLK-A-N-C5', 'GX-3S→GX-304S-A-N',
+    'GX-3SB→GX-304S-B-N', 'GX-3SB-C5→GX-304S-B-N-C5', 'GX-3SB-R→GX-304S-B-N-R', 'GX-3SB-R-C5→GX-304S-B-N-R5',
+    'GX-3S-C5→GX-304S-A-N-C5', 'GX-3S-R→GX-304S-A-N-R', 'GX-3S-R-C5→GX-304S-A-N-R5', 'GX-4S→GX-304S-A-N',
+    'GX-4SB→GX-304S-B-N', 'GX-4SB-R→GX-304S-B-N-R', 'GX-4S-C5→GX-304S-A-N-C5', 'GX-4S-R→GX-304S-A-N-R',
+    'GX-4S-R-C5→GX-304S-A-N-R5', 'GX-5M→GX-305M-A-N', 'GX-5MB→GX-305M-B-N', 'GX-5MB-C5→GX-305M-B-N-C5',
+    'GX-5MB-R→GX-305M-B-N-R', 'GX-5M-C5→GX-305M-A-N-C5', 'GX-5M-R→GX-305M-A-N-R', 'GX-5M-R-C5→GX-305M-A-N-R5',
+    'GX-5S→GX-305S-A-N', 'GX-5SB→GX-305S-B-N', 'GX-5SB-C5→GX-305S-B-N-C5', 'GX-5SB-R→GX-305S-B-N-R',
+    'GX-5S-C5→GX-305S-A-N-C5', 'GX-5S-R→GX-305S-A-N-R', 'GX-5S-R-C5→GX-305S-A-N-R5', 'GX-8M→GX-308M-A-N',
+    'GX-8MB→GX-308M-B-N', 'GX-8MB-C5→GX-308M-B-N-C5', 'GX-8MB-R→GX-308M-B-N-R', 'GX-8MB-R-C5→GX-308M-B-N-R5',
+    'GX-8M-C5→GX-308M-A-N-C5', 'GX-8M-R→GX-308M-A-N-R', 'GX-8M-R-C5→GX-308M-A-N-R5', 'GX-8ML→GX-308ML-A-N',
+    'GX-8MLB→GX-308ML-B-N', 'GX-8MLB-C5→GX-308ML-B-N-C5', 'GX-8ML-C5→GX-308ML-A-N-C5',
+  ],
+  2023: [
+    'CX-L411→EX-L212', 'CX-L411-P→EX-L212-P', 'CX-L421→EX-L221', 'CX-L421-P→EX-L221-P',
+  ],
+  2024: [
+    'EQ-34→EQ-511', 'EQ-34-C5→EQ-511', 'EQ-34-J→EQ-511', 'EQ-34-PN→EQ-511', 'EQ-34-PN-J→EQ-511',
+  ],
+};
+
+/** 代替が2形名ある行の、後継にしなかった方。旧形の note に書いてあること */
+const OTHER_ALT = {
+  'MQ-W20A-DC12-24V': 'CX-444', 'MQ-W20AR-DC12-24V': 'CX-444', 'MQ-W20AR-C5': 'CX-444', 'MQ-WN20A-DC12-24V': 'CX-444',
+  'MQ-W70A-DC12-24V': 'EQ-502', 'MQ-WN70A-DC12-24V': 'EQ-502',
+};
+
+/** 表に載っているが登録しない形（理由は PR の本文）。近い方を公式の値で決められない・仕様ページに欄が無い */
+const HELD = ['MQ-W3A-DC12-24V', 'MQ-W3AR-DC12-24V', 'MQ-WN3A-DC12-24V', 'MQ-W70C-DC12-24V'];
+
+/** 互換系列を持つ代替（標準の 2m ケーブル〔EQ-500 は端子台〕で、近接センサは接近時ON のねじ型）。移行由来の CX-411・413・421 を含む */
+const STANDARD_ALTS = [
+  'CX-411', 'CX-413', 'CX-421', 'CX-411-P', 'CX-412', 'CX-412-P', 'CX-413-P', 'CX-491-P', 'CX-491', 'CX-493',
+  'CX-493-P', 'CX-481', 'CX-481-P', 'CX-482', 'CX-482-P', 'CX-483', 'CX-483-P', 'CX-421-P', 'CX-422', 'CX-422-P',
+  'CX-423', 'CX-423-P', 'CX-424', 'CX-424-P', 'EX-43', 'CX-444', 'CX-444-P', 'CX-442', 'EQ-512', 'EX-L212',
+  'EX-L212-P', 'EX-L221', 'EX-L221-P', 'EQ-511', 'GX-312MK-A-N', 'GX-318MK-A-N', 'GX-330M-A-N', 'GX-312MLK-A-N',
+  'GX-318MLK-A-N', 'GX-330MLK-A-N', 'GX-308M-A-N', 'GX-308ML-A-N',
+];
+
+/**
+ * 移行由来の旧形。移行元の互換系列（`PX-M8`・`PX円柱`）を持ったままなので、後継のほかにも候補が出る。
+ * 根拠の状態も移行元のフラグ（estimated）に固定されている（`verify-data.mjs` の検査9）。
+ */
+const MIGRATED_OLD = ['GX-8M'];
+
+const pairs = Object.entries(TABLE).flatMap(([year, rows]) => rows.map((p) => [year, ...p.split('→')]));
+const pana = records.filter((d) => d.maker === 'パナソニック');
+const byModel = new Map(pana.map((d) => [d.model, d]));
+const byId = new Map(records.map((d) => [d.id, d]));
+const alts = [...new Set(pairs.map(([, , to]) => to))];
+const candidates = (m) => computeCompatibles(m, getCategory(m.category));
+
+console.log('パナソニックの受注終了品（光電センサ・近接センサ）の検査\n');
+
+{
+  const wrong = pairs.filter(([, from, to]) => {
+    const r = byModel.get(from);
+    return !r || r.discontinued !== true || byId.get(r.successorId)?.model !== to;
+  });
+  check(`受注終了品の表の対応 ${pairs.length} 本（旧形 ${new Set(pairs.map(([, f]) => f)).size} 件・代替 ${alts.length} 件）が、data の受注終了の印と後継に一致する`,
+    pairs.length > 0 && new Set(pairs.map(([, f]) => f)).size === pairs.length && wrong.length === 0,
+    wrong.map(([, f, t]) => `${f}→${t}`).join('・'));
+  const declared = new Set(pairs.map(([, f, t]) => `${f}→${t}`));
+  const extra = pana.filter((d) => d.successorId && !declared.has(`${d.model}→${byId.get(d.successorId)?.model}`));
+  check('パナソニックの光電・近接で後継を持つ型式は、すべて表の対応にある（表に無い対応 0 本）',
+    pana.some((d) => d.successorId) && extra.length === 0, extra.map((d) => d.model).join('・'));
+}
+
+check(`後継にしなかった代替型式名（${Object.keys(OTHER_ALT).length} 件）が旧形の note にある（D120 追記1）`,
+  Object.entries(OTHER_ALT).every(([from, other]) => byModel.get(from)?.note.includes(other)),
+  Object.keys(OTHER_ALT).filter((f) => !byModel.get(f)?.note.includes(OTHER_ALT[f])).join('・'));
+
+check(`近い方の代替を決められない・仕様が確かめられない ${HELD.length} 件（${HELD.join('・')}）は登録していない`,
+  HELD.every((m) => !byModel.has(m)), HELD.filter((m) => byModel.has(m)).join('・'));
+
+{
+  const bad = alts.map((m) => byModel.get(m)).filter((d) => !d || 'discontinued' in d || 'successorId' in d);
+  check(`代替 ${alts.length} 件は受注終了・後継の印を持たない`, alts.length > 0 && bad.length === 0, bad.map((d) => d?.model).join('・'));
+}
+
+{
+  const bad = pairs.filter(([year, from]) => {
+    const d = byModel.get(from);
+    const src = d?.evidence.model;
+    if (!src?.srcUrl?.startsWith('https://industry.panasonic.com/') || !src.srcUrl.endsWith(`/completion_${year}.pdf`)
+      || !src.srcNote.includes(from) || src.checkedAt === undefined) return true;
+    return !MIGRATED_OLD.includes(from) && (src.state !== 'verified' || !d.note.includes(`受注終了時期 ${year}年`));
+  });
+  check(`旧形 ${pairs.length} 件の型式の根拠は、その行が載っている年の公式 PDF を指し、note に受注終了時期がある（移行由来の ${MIGRATED_OLD.join('・')} は note と状態を除く）`,
+    bad.length === 0, bad.map(([, f]) => f).join('・'));
+  const added = [...pairs.map(([, f]) => f).filter((m) => !MIGRATED_OLD.includes(m)), ...alts].map((m) => byModel.get(m));
+  // 仕様の値を持つなら、公式の仕様の表を根拠に持つ。値が無い形（GS の -C5・-C8）は根拠も unverified のまま
+  const specBad = added.filter((d) => d.evidence.model.srcUrl && (Object.keys(d.specs).length > 0
+    ? d.evidence.specs.state !== 'verified' || !d.evidence.specs.srcUrl?.startsWith('https://industry.panasonic.com/')
+    : d.evidence.specs.state !== 'unverified'));
+  const empty = added.filter((d) => Object.keys(d.specs).length === 0).map((d) => d.model);
+  check('仕様の値を持つ形は公式の仕様の表を根拠に持ち、値を持たないのは仕様ページの無い GS-3S-C5・GS-5S-C5・GS-8S-C8 だけ',
+    specBad.length === 0 && JSON.stringify(empty) === JSON.stringify(['GS-3S-C5', 'GS-5S-C5', 'GS-8S-C8']),
+    `${specBad.map((d) => d.model).join('・')} ／ 値なし: ${empty.join('・')}`);
+}
+
+/* ---------- 候補の出方 ---------- */
+
+{
+  const olds = pairs.filter(([, f]) => !MIGRATED_OLD.includes(f));
+  const bad = olds.filter(([, from, to]) => {
+    const got = candidates(byModel.get(from)).map((c) => c.model);
+    return got.length !== 1 || got[0] !== to;
+  });
+  check(`旧形 ${olds.length} 件の候補は、表の代替の1件だけ（出力極性・配線本数で後継が落ちていない）`, bad.length === 0,
+    bad.map(([, f]) => f).join('・'));
+  const first = MIGRATED_OLD.map((m) => [m, candidates(byModel.get(m))[0]]);
+  check(`移行由来の ${MIGRATED_OLD.join('・')} は、候補の先頭が後継`, first.every(([, c]) => c?.isSuccessor), first.map(([m, c]) => `${m}: ${c?.model}`).join('・'));
+
+  const oldIds = new Set(olds.map(([, f]) => byModel.get(f).id));
+  const leaks = CATEGORIES.flatMap((c) => devicesOf(c)).flatMap((m) => candidates(m).filter((x) => oldIds.has(x.id)).map((x) => `${m.model} ← ${x.model}`));
+  check(`旧形 ${olds.length} 件は、どの型式の候補にも出ない`, oldIds.size > 0 && leaks.length === 0, leaks.slice(0, 5).join('・'));
+}
+
+{
+  const holders = alts.filter((m) => byModel.get(m).compatKey || byModel.get(m).specs.compatGroup).sort();
+  check(`代替のうち互換系列を持つのは標準の形 ${STANDARD_ALTS.length} 件だけ（ケーブル・コネクタ・反射ミラー違い、離れてON、小径、アンプ分離形は持たない）`,
+    JSON.stringify(holders) === JSON.stringify([...STANDARD_ALTS].sort())
+      && STANDARD_ALTS.every((m) => byModel.get(m).compatKey && byModel.get(m).specs.compatGroup),
+    `違い: ${[...holders.filter((m) => !STANDARD_ALTS.includes(m)), ...STANDARD_ALTS.filter((m) => !holders.includes(m))].join('・')}`);
+  const none = STANDARD_ALTS.filter((m) => candidates(byModel.get(m)).length === 0);
+  check('互換系列を持つ代替は、すべて候補が1件以上ある', none.length === 0, none.join('・'));
+}
+
+console.log(failures.length
+  ? `\nパナソニックの受注終了品の検査に失敗: ${failures.length} / ${n} 項目\n  ${failures.join('\n  ')}`
+  : `\nパナソニックの受注終了品の検査成功: ${n} / ${n} 項目すべて PASS`);
+if (failures.length) process.exit(1);
