@@ -7143,5 +7143,1545 @@
         "checkedAt": "2026-12-18"
       }
     }
+  },
+  {
+    "id": "FUJI-HH22PN-023-AC100",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH22PN/023 AC100V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、単接点、接点の種類は銀接点、付属品は無し。コイル電圧 AC100V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレー。同資料の形式置換え表では「置換え形式」は無しで、「代替候補形式」が RL3602B-1（今の形式と仕様が異なる：接点の構造が 単接点 → 双接点、接点の種類が 銀接点 → 金メッキ）。RL3602B-1 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 2
+      },
+      "coilVoltage": "AC100V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.1（現行品の形式仕様「HH22PN/023 AC100V」）。p.1 の形式例に「HH22PN/023 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.1 の行：極数 2・接点の構造 単接点・種類 銀接点・付属品 無し・コイル定格 AC100V。極数 2 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：22 は「2c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH22PN-023-DC24",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH22PN/023 DC24V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、単接点、接点の種類は銀接点、付属品は無し。コイル電圧 DC24V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレー。同資料の形式置換え表では「置換え形式」は無しで、「代替候補形式」が RL3601A-3（今の形式と仕様が異なる：接点の種類が 銀接点 → 金メッキ）。RL3601A-3 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。表の形式仕様の書き方は「HH22PN/023,DC24V」。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 2
+      },
+      "coilVoltage": "DC24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.2（現行品の形式仕様「HH22PN/023,DC24V」）。p.1 の形式例に「HH22PN/023 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.2 の行：極数 2・接点の構造 単接点・種類 銀接点・付属品 無し・コイル定格 DC24V。極数 2 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：22 は「2c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH22PWF-023-AC100",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH22PW-F/023 AC100V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、双接点、接点の種類は銀接点、付属品はサージ吸収回路付き。コイル電圧 AC100V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレー。同資料の形式置換え表では「置換え形式」は無しで、「代替候補形式」が RL3602B-1（今の形式と仕様が異なる：接点の種類が 銀接点 → 金メッキ、付属品が サージ吸収回路付き → 無し）。RL3602B-1 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 2
+      },
+      "coilVoltage": "AC100V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.3（現行品の形式仕様「HH22PW-F/023 AC100V」）。p.1 の形式例に「HH22PW-F/023 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.3 の行：極数 2・接点の構造 双接点・種類 銀接点・付属品 サージ吸収回路付き・コイル定格 AC100V。極数 2 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：22 は「2c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH22PWF-023-DC24",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH22PW-F/023 DC24V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、双接点、接点の種類は銀接点、付属品はサージ吸収回路付き。コイル電圧 DC24V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレー。同資料の形式置換え表では「置換え形式」は無しで、「代替候補形式」が RL3601B-3（今の形式と仕様が異なる：接点の種類が 銀接点 → 金メッキ、付属品が サージ吸収回路付き → 無し）。RL3601B-3 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 2
+      },
+      "coilVoltage": "DC24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.4（現行品の形式仕様「HH22PW-F/023 DC24V」）。p.1 の形式例に「HH22PW-F/023 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.4 の行：極数 2・接点の構造 双接点・種類 銀接点・付属品 サージ吸収回路付き・コイル定格 DC24V。極数 2 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：22 は「2c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PN-023-DC24",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PN/023 DC24V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、単接点、接点の種類は銀接点、付属品は無し。コイル電圧 DC24V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレー。同資料の形式置換え表では「置換え形式」は無しで、「代替候補形式」が RL3603A-3（今の形式と仕様が異なる：接点の種類が 銀接点 → 金メッキ）。RL3603A-3 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.5（現行品の形式仕様「HH23PN/023 DC24V」）。p.1 の形式例に「HH23PN/023 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.5 の行：極数 3・接点の構造 単接点・種類 銀接点・付属品 無し・コイル定格 DC24V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PNF-023-AC100",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PN-F/023 AC100V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、単接点、接点の種類は銀接点、付属品はサージ吸収回路付き。コイル電圧 AC100V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレー。同資料の形式置換え表では「置換え形式」は無しで、「代替候補形式」が RL3607A-1（今の形式と仕様が異なる：接点の種類が 銀接点 → 金メッキ、付属品が サージ吸収回路付き → サージ吸収回路、動作表示ランプ付き）。RL3607A-1 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "AC100V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.6（現行品の形式仕様「HH23PN-F/023 AC100V」）。p.1 の形式例に「HH23PN-F/023 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.6 の行：極数 3・接点の構造 単接点・種類 銀接点・付属品 サージ吸収回路付き・コイル定格 AC100V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PNF-023-DC100",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PN-F/023 DC100V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、単接点、接点の種類は銀接点、付属品はサージ吸収回路付き。コイル電圧 DC100V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレー。同資料の形式置換え表では「置換え形式」は無しで、「代替候補形式」が RL3606A-1（今の形式と仕様が異なる：接点の種類が 銀接点 → 金メッキ、付属品が サージ吸収回路付き → サージ吸収回路、動作表示ランプ付き）。RL3606A-1 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC100V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.7（現行品の形式仕様「HH23PN-F/023 DC100V」）。p.1 の形式例に「HH23PN-F/023 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.7 の行：極数 3・接点の構造 単接点・種類 銀接点・付属品 サージ吸収回路付き・コイル定格 DC100V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PNF-023-DC24",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PN-F/023 DC24V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、単接点、接点の種類は銀接点、付属品はサージ吸収回路付き。コイル電圧 DC24V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレー。同資料の形式置換え表では「置換え形式」は無しで、「代替候補形式」が RL3606A-3（今の形式と仕様が異なる：接点の種類が 銀接点 → 金メッキ、付属品が サージ吸収回路付き → サージ吸収回路、動作表示ランプ付き）。RL3606A-3 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。表には同じ形式・コイル定格が「HH23PN-F/023 コイルDC24V」「HH23PN-F/023(DC24V)」の書き方でも載っている。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.8・9・10（現行品の形式仕様「HH23PN-F/023 DC24V」「HH23PN-F/023 コイルDC24V」「HH23PN-F/023(DC24V)」）。p.1 の形式例に「HH23PN-F/023 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.8・9・10 の行：極数 3・接点の構造 単接点・種類 銀接点・付属品 サージ吸収回路付き・コイル定格 DC24V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PNL-023-DC24",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PN-L/023 DC24V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、単接点、接点の種類は銀接点、付属品は動作表示ランプ付き。コイル電圧 DC24V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレー。同資料の形式置換え表では「置換え形式」は無しで、「代替候補形式」が RL3606A-3（今の形式と仕様が異なる：接点の種類が 銀接点 → 金メッキ、付属品が 動作表示ランプ付き → サージ吸収回路、動作表示ランプ付き）。RL3606A-3 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.11（現行品の形式仕様「HH23PN-L/023 DC24V」）。p.1 の形式例に「HH23PN-L/023 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.11 の行：極数 3・接点の構造 単接点・種類 銀接点・付属品 動作表示ランプ付き・コイル定格 DC24V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PNFL-023-DC24",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PN-FL/023 DC24V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、単接点、接点の種類は銀接点、付属品はサージ吸収回路、動作表示ランプ付き。コイル電圧 DC24V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレー。同資料の形式置換え表では「置換え形式」は無しで、「代替候補形式」が RL3606A-3（今の形式と仕様が異なる：接点の種類が 銀接点 → 金メッキ）。RL3606A-3 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。表には同じ形式・コイル定格が「HH23PN-FL/023DC24V」の書き方でも載っている。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.12・13（現行品の形式仕様「HH23PN-FL/023 DC24V」「HH23PN-FL/023DC24V」）。p.1 の形式例に「HH23PN-FL/023 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.12・13 の行：極数 3・接点の構造 単接点・種類 銀接点・付属品 サージ吸収回路、動作表示ランプ付き・コイル定格 DC24V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PNFJ-023-DC24",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PN-FJ/023 DC24V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、単接点、接点の種類は金メッキ、付属品はサージ吸収回路付き。コイル電圧 DC24V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレー。同資料の形式置換え表では「置換え形式」は無しで、「代替候補形式」が RL3606A-3（今の形式と仕様が異なる：付属品が サージ吸収回路付き → サージ吸収回路、動作表示ランプ付き）。RL3606A-3 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。表には同じ形式・コイル定格が「HH23PN-FJ/023 DC024V」の書き方でも載っている。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.14・15（現行品の形式仕様「HH23PN-FJ/023 DC024V」「HH23PN-FJ/023 DC24V」）。p.1 の形式例に「HH23PN-FJ/023 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.14・15 の行：極数 3・接点の構造 単接点・種類 金メッキ・付属品 サージ吸収回路付き・コイル定格 DC24V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PWF-023-DC100",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PW-F/023 DC100V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、双接点、接点の種類は銀接点、付属品はサージ吸収回路付き。コイル電圧 DC100V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレー。同資料の形式置換え表では「置換え形式」は無しで、「代替候補形式」が RL3606A-1（今の形式と仕様が異なる：接点の構造が 双接点 → 単接点、接点の種類が 銀接点 → 金メッキ、付属品が サージ吸収回路付き → サージ吸収回路、動作表示ランプ付き）。接点の構造の違いには、表では赤字の印が付いていない。RL3606A-1 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC100V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.16（現行品の形式仕様「HH23PW-F/023 DC100V」）。p.1 の形式例に「HH23PW-F/023 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.16 の行：極数 3・接点の構造 双接点・種類 銀接点・付属品 サージ吸収回路付き・コイル定格 DC100V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PWF-023-DC12",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PW-F/023 DC12V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、双接点、接点の種類は銀接点、付属品はサージ吸収回路付き。コイル電圧 DC12V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレー。同資料の形式置換え表では「置換え形式」は無しで、「代替候補形式」が RL3603B-4（今の形式と仕様が異なる：接点の種類が 銀接点 → 金メッキ、付属品が サージ吸収回路付き → 無し）。RL3603B-4 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC12V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.17（現行品の形式仕様「HH23PW-F/023 DC12V」）。p.1 の形式例に「HH23PW-F/023 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.17 の行：極数 3・接点の構造 双接点・種類 銀接点・付属品 サージ吸収回路付き・コイル定格 DC12V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PWF-023-DC24",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PW-F/023 DC24V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、双接点、接点の種類は銀接点、付属品はサージ吸収回路付き。コイル電圧 DC24V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレー。同資料の形式置換え表では「置換え形式」は無しで、「代替候補形式」が RL3606B-3（今の形式と仕様が異なる：接点の種類が 銀接点 → 金メッキ、付属品が サージ吸収回路付き → サージ吸収回路、動作表示ランプ付き）。RL3606B-3 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。表には同じ形式・コイル定格が「HH23PW-F/023 コイルDC24V」の書き方でも載っている。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.18・19（現行品の形式仕様「HH23PW-F/023 DC24V」「HH23PW-F/023 コイルDC24V」）。p.1 の形式例に「HH23PW-F/023 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.18・19 の行：極数 3・接点の構造 双接点・種類 銀接点・付属品 サージ吸収回路付き・コイル定格 DC24V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PWFL-023-DC24",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PW-FL/023 DC24V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、双接点、接点の種類は銀接点、付属品はサージ吸収回路、動作表示ランプ付き。コイル電圧 DC24V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレー。同資料の形式置換え表では「置換え形式」は無しで、「代替候補形式」が RL3606B-3（今の形式と仕様が異なる：接点の種類が 銀接点 → 金メッキ）。RL3606B-3 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.20（現行品の形式仕様「HH23PW-FL/023 DC24V」）。p.1 の形式例に「HH23PW-FL/023 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.20 の行：極数 3・接点の構造 双接点・種類 銀接点・付属品 サージ吸収回路、動作表示ランプ付き・コイル定格 DC24V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PWFJ-023-DC24",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PW-FJ/023 DC24V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、双接点、接点の種類は金メッキ、付属品はサージ吸収回路付き。コイル電圧 DC24V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレー。同資料の形式置換え表では「置換え形式」は無しで、「代替候補形式」が RL3606B-3（今の形式と仕様が異なる：付属品が サージ吸収回路付き → サージ吸収回路、動作表示ランプ付き）。RL3606B-3 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。表には同じ形式・コイル定格が「HH23PW-FJ/023,DC24V」の書き方でも載っている。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.21・22（現行品の形式仕様「HH23PW-FJ/023 DC24V」「HH23PW-FJ/023,DC24V」）。p.1 の形式例に「HH23PW-FJ/023 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.21・22 の行：極数 3・接点の構造 双接点・種類 金メッキ・付属品 サージ吸収回路付き・コイル定格 DC24V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PWJF-023-DC24",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PW-JF/023 DC24V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、双接点、接点の種類は金メッキ、付属品はサージ吸収回路付き。コイル電圧 DC24V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレー。同資料の形式置換え表では「置換え形式」は無しで、「代替候補形式」が RL3606B-3（今の形式と仕様が異なる：付属品が サージ吸収回路付き → サージ吸収回路、動作表示ランプ付き）。RL3606B-3 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.23（現行品の形式仕様「HH23PW-JF/023 DC24V」）。p.1 の形式例に「HH23PW-JF/023 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.23 の行：極数 3・接点の構造 双接点・種類 金メッキ・付属品 サージ吸収回路付き・コイル定格 DC24V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PWJL-023-DC24",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PW-JL/023 DC24V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、双接点、接点の種類は金メッキ、付属品は動作表示ランプ付き。コイル電圧 DC24V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレー。同資料の形式置換え表では「置換え形式」は無しで、「代替候補形式」が RL3606B-3（今の形式と仕様が異なる：付属品が 動作表示ランプ付き → サージ吸収回路、動作表示ランプ付き）。RL3606B-3 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.24（現行品の形式仕様「HH23PW-JL/023 DC24V」）。p.1 の形式例に「HH23PW-JL/023 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.24 の行：極数 3・接点の構造 双接点・種類 金メッキ・付属品 動作表示ランプ付き・コイル定格 DC24V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PWFJL-023-DC24",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PW-FJL/023 DC24V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、双接点、接点の種類は金メッキ、付属品はサージ吸収回路、動作表示ランプ付き。コイル電圧 DC24V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレーで、同資料の形式置換え表の「置換え形式」は RL3606B-3（接点・付属品・コイル定格の欄は今の形式と同じ）。RL3606B-3 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。表の形式仕様は「HH23PW-FJL/023 DC24V(キハ120ヨウ)」で、用途の注記が付いている。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.25（現行品の形式仕様「HH23PW-FJL/023 DC24V(キハ120ヨウ)」）。p.1 の形式例に「HH23PW-FJL/023 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.25 の行：極数 3・接点の構造 双接点・種類 金メッキ・付属品 サージ吸収回路、動作表示ランプ付き・コイル定格 DC24V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PWJFL-023-DC24",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PW-JFL/023 DC24V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、双接点、接点の種類は金メッキ、付属品はサージ吸収回路、動作表示ランプ付き。コイル電圧 DC24V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレーで、同資料の形式置換え表の「置換え形式」は RL3606B-3（接点・付属品・コイル定格の欄は今の形式と同じ）。RL3606B-3 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.26（現行品の形式仕様「HH23PW-JFL/023 DC24V」）。p.1 の形式例に「HH23PW-JFL/023 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.26 の行：極数 3・接点の構造 双接点・種類 金メッキ・付属品 サージ吸収回路、動作表示ランプ付き・コイル定格 DC24V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PWJFL-023-AC100",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PW-JFL/023 AC100V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、双接点、接点の種類は金メッキ、付属品はサージ吸収回路、動作表示ランプ付き。コイル電圧 AC100V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレー。同資料の形式置換え表では「置換え形式」は無しで、「代替候補形式」が RL3604B-1（今の形式と仕様が異なる：付属品が サージ吸収回路、動作表示ランプ付き → 無し）。RL3604B-1 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "AC100V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.27（現行品の形式仕様「HH23PW-JFL/023 AC100V」）。p.1 の形式例に「HH23PW-JFL/023 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.27 の行：極数 3・接点の構造 双接点・種類 金メッキ・付属品 サージ吸収回路、動作表示ランプ付き・コイル定格 AC100V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PWJ-031-DC100",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PW-J/031 DC100V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、双接点、接点の種類は金メッキ、付属品は無し。コイル電圧 DC100V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレーで、同資料の形式置換え表の「置換え形式」は RL3603B-1（接点・付属品・コイル定格の欄は今の形式と同じ）。RL3603B-1 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC100V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.28（現行品の形式仕様「HH23PW-J/031 DC100V」）。p.1 の形式例に「HH23PW-J/031 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.28 の行：極数 3・接点の構造 双接点・種類 金メッキ・付属品 無し・コイル定格 DC100V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PWJL-031-DC100",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PW-JL/031 DC100V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、双接点、接点の種類は金メッキ、付属品は動作表示ランプ付き。コイル電圧 DC100V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレー。同資料の形式置換え表では「置換え形式」は無しで、「代替候補形式」が RL3606B-1（今の形式と仕様が異なる：付属品が 動作表示ランプ付き → サージ吸収回路、動作表示ランプ付き）。RL3606B-1 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC100V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.29（現行品の形式仕様「HH23PW-JL/031 DC100V」）。p.1 の形式例に「HH23PW-JL/031 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.29 の行：極数 3・接点の構造 双接点・種類 金メッキ・付属品 動作表示ランプ付き・コイル定格 DC100V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PWJFL-031-DC100",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PW-JFL/031 DC100V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、双接点、接点の種類は金メッキ、付属品はサージ吸収回路、動作表示ランプ付き。コイル電圧 DC100V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレーで、同資料の形式置換え表の「置換え形式」は RL3606B-1（接点・付属品・コイル定格の欄は今の形式と同じ）。RL3606B-1 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。表には同じ形式・コイル定格が「HH23PW-JFL /031 DC100V」「HH23PW-JFL/031 コイルDC100V」「HH23PW-JFL/031,コイル:DC100V」の書き方でも載っている。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC100V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.30・31・34・35（現行品の形式仕様「HH23PW-JFL /031 DC100V」「HH23PW-JFL/031 DC100V」「HH23PW-JFL/031 コイルDC100V」「HH23PW-JFL/031,コイル:DC100V」）。p.1 の形式例に「HH23PW-JFL/031 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.30・31・34・35 の行：極数 3・接点の構造 双接点・種類 金メッキ・付属品 サージ吸収回路、動作表示ランプ付き・コイル定格 DC100V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PWJFL-031-DC24",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PW-JFL/031 DC24V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、双接点、接点の種類は金メッキ、付属品はサージ吸収回路、動作表示ランプ付き。コイル電圧 DC24V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレーで、同資料の形式置換え表の「置換え形式」は RL3606B-3（接点・付属品・コイル定格の欄は今の形式と同じ）。RL3606B-3 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.32（現行品の形式仕様「HH23PW-JFL/031 DC24V」）。p.1 の形式例に「HH23PW-JFL/031 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.32 の行：極数 3・接点の構造 双接点・種類 金メッキ・付属品 サージ吸収回路、動作表示ランプ付き・コイル定格 DC24V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PWJFL-031-DC50",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PW-JFL/031 DC50V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、双接点、接点の種類は金メッキ、付属品はサージ吸収回路、動作表示ランプ付き。コイル電圧 DC50V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレー。同資料の形式置換え表では「置換え形式」は無しで、「代替候補形式」が RL3603B-2（今の形式と仕様が異なる：付属品が サージ吸収回路、動作表示ランプ付き → 無し）。RL3603B-2 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC50V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.33（現行品の形式仕様「HH23PW-JFL/031 DC50V」）。p.1 の形式例に「HH23PW-JFL/031 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.33 の行：極数 3・接点の構造 双接点・種類 金メッキ・付属品 サージ吸収回路、動作表示ランプ付き・コイル定格 DC50V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PNJ-040-DC12",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PN-J/040 DC12V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、単接点、接点の種類は金メッキ、付属品は無し。コイル電圧 DC12V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレーで、同資料の形式置換え表の「置換え形式」は RL3603A-4（接点・付属品・コイル定格の欄は今の形式と同じ）。RL3603A-4 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC12V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.36（現行品の形式仕様「HH23PN-J/040 DC12V」）。p.1 の形式例に「HH23PN-J/040 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.36 の行：極数 3・接点の構造 単接点・種類 金メッキ・付属品 無し・コイル定格 DC12V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PNJ-040-DC24",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PN-J/040 DC24V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、単接点、接点の種類は金メッキ、付属品は無し。コイル電圧 DC24V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレーで、同資料の形式置換え表の「置換え形式」は RL3603A-3（接点・付属品・コイル定格の欄は今の形式と同じ）。RL3603A-3 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.37（現行品の形式仕様「HH23PN-J/040 DC24V」）。p.1 の形式例に「HH23PN-J/040 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.37 の行：極数 3・接点の構造 単接点・種類 金メッキ・付属品 無し・コイル定格 DC24V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PNJ-040-DC50",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PN-J/040 DC50V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、単接点、接点の種類は金メッキ、付属品は無し。コイル電圧 DC50V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレーで、同資料の形式置換え表の「置換え形式」は RL3603A-2（接点・付属品・コイル定格の欄は今の形式と同じ）。RL3603A-2 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC50V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.38（現行品の形式仕様「HH23PN-J/040 DC50V」）。p.1 の形式例に「HH23PN-J/040 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.38 の行：極数 3・接点の構造 単接点・種類 金メッキ・付属品 無し・コイル定格 DC50V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PNJ-040-DC100",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PN-J/040 DC100V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、単接点、接点の種類は金メッキ、付属品は無し。コイル電圧 DC100V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレーで、同資料の形式置換え表の「置換え形式」は RL3603A-1（接点・付属品・コイル定格の欄は今の形式と同じ）。RL3603A-1 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC100V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.39（現行品の形式仕様「HH23PN-J/040 DC100V」）。p.1 の形式例に「HH23PN-J/040 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.39 の行：極数 3・接点の構造 単接点・種類 金メッキ・付属品 無し・コイル定格 DC100V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PWJ-040-DC12",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PW-J/040 DC12V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、双接点、接点の種類は金メッキ、付属品は無し。コイル電圧 DC12V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレーで、同資料の形式置換え表の「置換え形式」は RL3603B-4（接点・付属品・コイル定格の欄は今の形式と同じ）。RL3603B-4 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC12V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.40（現行品の形式仕様「HH23PW-J/040 DC12V」）。p.1 の形式例に「HH23PW-J/040 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.40 の行：極数 3・接点の構造 双接点・種類 金メッキ・付属品 無し・コイル定格 DC12V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PWJ-040-DC24",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PW-J/040 DC24V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、双接点、接点の種類は金メッキ、付属品は無し。コイル電圧 DC24V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレーで、同資料の形式置換え表の「置換え形式」は RL3603B-3（接点・付属品・コイル定格の欄は今の形式と同じ）。RL3603B-3 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.41（現行品の形式仕様「HH23PW-J/040 DC24V」）。p.1 の形式例に「HH23PW-J/040 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.41 の行：極数 3・接点の構造 双接点・種類 金メッキ・付属品 無し・コイル定格 DC24V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PWJ-040-DC50",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PW-J/040 DC50V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、双接点、接点の種類は金メッキ、付属品は無し。コイル電圧 DC50V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレーで、同資料の形式置換え表の「置換え形式」は RL3603B-2（接点・付属品・コイル定格の欄は今の形式と同じ）。RL3603B-2 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC50V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.42（現行品の形式仕様「HH23PW-J/040 DC50V」）。p.1 の形式例に「HH23PW-J/040 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.42 の行：極数 3・接点の構造 双接点・種類 金メッキ・付属品 無し・コイル定格 DC50V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PWJ-040-DC100",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PW-J/040 DC100V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、双接点、接点の種類は金メッキ、付属品は無し。コイル電圧 DC100V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレーで、同資料の形式置換え表の「置換え形式」は RL3603B-1（接点・付属品・コイル定格の欄は今の形式と同じ）。RL3603B-1 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。表には同じ形式・コイル定格が「HH23PW-J/040 コイルDC100V」の書き方でも載っている。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC100V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.43・44（現行品の形式仕様「HH23PW-J/040 コイルDC100V」「HH23PW-J/040 DC100V」）。p.1 の形式例に「HH23PW-J/040 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.43・44 の行：極数 3・接点の構造 双接点・種類 金メッキ・付属品 無し・コイル定格 DC100V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH22PWJ-043-AC100",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH22PW-J/043 AC100V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、双接点、接点の種類は金メッキ、付属品は無し。コイル電圧 AC100V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレーで、同資料の形式置換え表の「置換え形式」は RL3602B-1（接点・付属品・コイル定格の欄は今の形式と同じ）。RL3602B-1 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 2
+      },
+      "coilVoltage": "AC100V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.45（現行品の形式仕様「HH22PW-J/043 AC100V」）。p.1 の形式例に「HH22PW-J/043 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.45 の行：極数 2・接点の構造 双接点・種類 金メッキ・付属品 無し・コイル定格 AC100V。極数 2 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：22 は「2c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH22PWJ-043-DC12",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH22PW-J/043 DC12V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、双接点、接点の種類は金メッキ、付属品は無し。コイル電圧 DC12V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレーで、同資料の形式置換え表の「置換え形式」は RL3601B-4（接点・付属品・コイル定格の欄は今の形式と同じ）。RL3601B-4 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 2
+      },
+      "coilVoltage": "DC12V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.46（現行品の形式仕様「HH22PW-J/043 DC12V」）。p.1 の形式例に「HH22PW-J/043 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.46 の行：極数 2・接点の構造 双接点・種類 金メッキ・付属品 無し・コイル定格 DC12V。極数 2 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：22 は「2c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH22PWJ-043-DC24",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH22PW-J/043 DC24V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、双接点、接点の種類は金メッキ、付属品は無し。コイル電圧 DC24V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレーで、同資料の形式置換え表の「置換え形式」は RL3601B-3（接点・付属品・コイル定格の欄は今の形式と同じ）。RL3601B-3 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 2
+      },
+      "coilVoltage": "DC24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.47（現行品の形式仕様「HH22PW-J/043 DC24V」）。p.1 の形式例に「HH22PW-J/043 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.47 の行：極数 2・接点の構造 双接点・種類 金メッキ・付属品 無し・コイル定格 DC24V。極数 2 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：22 は「2c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH22PWJ-043-DC50",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH22PW-J/043 DC50V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、双接点、接点の種類は金メッキ、付属品は無し。コイル電圧 DC50V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレーで、同資料の形式置換え表の「置換え形式」は RL3601B-2（接点・付属品・コイル定格の欄は今の形式と同じ）。RL3601B-2 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 2
+      },
+      "coilVoltage": "DC50V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.48（現行品の形式仕様「HH22PW-J/043 DC50V」）。p.1 の形式例に「HH22PW-J/043 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.48 の行：極数 2・接点の構造 双接点・種類 金メッキ・付属品 無し・コイル定格 DC50V。極数 2 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：22 は「2c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH22PWJ-043-DC100",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH22PW-J/043 DC100V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、双接点、接点の種類は金メッキ、付属品は無し。コイル電圧 DC100V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレーで、同資料の形式置換え表の「置換え形式」は RL3601B-1（接点・付属品・コイル定格の欄は今の形式と同じ）。RL3601B-1 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 2
+      },
+      "coilVoltage": "DC100V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.49（現行品の形式仕様「HH22PW-J/043 DC100V」）。p.1 の形式例に「HH22PW-J/043 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.49 の行：極数 2・接点の構造 双接点・種類 金メッキ・付属品 無し・コイル定格 DC100V。極数 2 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：22 は「2c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH22PWFLJ-043-DC24",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH22PW-FLJ/043 DC24V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、双接点、接点の種類は金メッキ、付属品はサージ吸収回路、動作表示ランプ付き。コイル電圧 DC24V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレーで、同資料の形式置換え表の「置換え形式」は RL3605B-3（接点・付属品・コイル定格の欄は今の形式と同じ）。RL3605B-3 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 2
+      },
+      "coilVoltage": "DC24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.50（現行品の形式仕様「HH22PW-FLJ/043 DC24V」）。p.1 の形式例に「HH22PW-FLJ/043 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.50 の行：極数 2・接点の構造 双接点・種類 金メッキ・付属品 サージ吸収回路、動作表示ランプ付き・コイル定格 DC24V。極数 2 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：22 は「2c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PWJ-043-AC100",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PW-J/043 AC100V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、双接点、接点の種類は金メッキ、付属品は無し。コイル電圧 AC100V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレーで、同資料の形式置換え表の「置換え形式」は RL3604B-1（接点・付属品・コイル定格の欄は今の形式と同じ）。RL3604B-1 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "AC100V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.51（現行品の形式仕様「HH23PW-J/043 AC100V」）。p.1 の形式例に「HH23PW-J/043 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.51 の行：極数 3・接点の構造 双接点・種類 金メッキ・付属品 無し・コイル定格 AC100V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PWLJ-043-DC24",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PW-LJ/043 DC24V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、双接点、接点の種類は金メッキ、付属品は動作表示ランプ付き。コイル電圧 DC24V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレー。同資料の形式置換え表では「置換え形式」は無しで、「代替候補形式」が RL3606B-3（今の形式と仕様が異なる：付属品が 動作表示ランプ付き → サージ吸収回路、動作表示ランプ付き）。RL3606B-3 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.52（現行品の形式仕様「HH23PW-LJ/043 DC24V」）。p.1 の形式例に「HH23PW-LJ/043 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.52 の行：極数 3・接点の構造 双接点・種類 金メッキ・付属品 動作表示ランプ付き・コイル定格 DC24V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PWFLJ-043-DC24",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PW-FLJ/043 DC24V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、双接点、接点の種類は金メッキ、付属品はサージ吸収回路、動作表示ランプ付き。コイル電圧 DC24V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレーで、同資料の形式置換え表の「置換え形式」は RL3606B-3（接点・付属品・コイル定格の欄は今の形式と同じ）。RL3606B-3 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.53（現行品の形式仕様「HH23PW-FLJ/043 DC24V」）。p.1 の形式例に「HH23PW-FLJ/043 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.53 の行：極数 3・接点の構造 双接点・種類 金メッキ・付属品 サージ吸収回路、動作表示ランプ付き・コイル定格 DC24V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-HH23PWFLJ-043-DC100",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "HH23PW-FLJ/043 DC100V",
+    "series": "HH2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "コントロールリレーの鉄道車両向け特殊品。プラグイン形、双接点、接点の種類は金メッキ、付属品はサージ吸収回路、動作表示ランプ付き。コイル電圧 DC100V。生産中止：富士電機機器制御 Rep No.C17001A（2017年8月10日）で、生産中止時期 2018年3月末日、ラストオーダ 2017年12月末日、補用品なし。代替機種は RL3600号リレーで、同資料の形式置換え表の「置換え形式」は RL3606B-1（接点・付属品・コイル定格の欄は今の形式と同じ）。RL3606B-1 は、外形・ソケット・接点の定格を公式のカタログで確かめられていないので、後継として登録していない。同資料に、RL3600号リレーは富士電機(株)経由の商流になるとある。適用ソケット・接点の定格・外形は、この特殊品の値を資料で確かめられていないので登録していない（標準の HH22P・HH23P の値を特殊品の値にしていない）。このため、今の登録では候補が出ない。",
+    "specs": {
+      "contacts": {
+        "a": 0,
+        "b": 0,
+        "c": 3
+      },
+      "coilVoltage": "DC100V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C17001A（2017年8月10日）「コントロールリレー HH2□シリーズ 鉄道車両向け特殊品 生産中止のお知らせ」p.2 添付資料1「形式置換え表」の No.54（現行品の形式仕様「HH23PW-FLJ/043 DC100V」）。p.1 の形式例に「HH23PW-FLJ/043 □」（□はコイル定格電圧の指定）がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf",
+        "srcNote": "Rep No.C17001A p.2「形式置換え表」の No.54 の行：極数 3・接点の構造 双接点・種類 金メッキ・付属品 サージ吸収回路、動作表示ランプ付き・コイル定格 DC100V。極数 3 が c 接点であることは、富士電機機器制御の製品ページ「コントロールリレー HH2シリーズ」（https://www.fujielectric.co.jp/products/industrial_control_relay/hh2/）の形式説明：23 は「3c接点」、P は「プラグイン形」。",
+        "checkedAt": "2026-12-19"
+      }
+    }
   }
 ]

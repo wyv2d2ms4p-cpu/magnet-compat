@@ -1318,6 +1318,40 @@ check(`三菱の旧形の追加レコード ${legacyRecords.length} 件の note 
   }
 });
 
+// ---- 追加: 富士 FW 電磁開閉器 --------------------------------------------
+
+/**
+ * 富士電機機器制御 Rep No.C25031 の新旧比較表（添付資料3〜7。D120 順番表17。2026-12-19 に読んだ）。
+ * 表の形式と定格使用電流（200-240V, AC-3）を書き写す。data から作らないのは、後継や電流を書き換えたときに
+ * 表との食い違いとして落とすため（`MITSUBISHI_LEGACY_SUCCESSORS` と同じ考え）。
+ *
+ * 電磁開閉器の富士電機はこの表の型式だけであることも見る。ケースカバー付（FW-0C・3C など）と押しボタン付（FW-0P など）は、
+ * ケースや押しボタンの有無を表すキーが無く、登録するとケースの無い開閉器が電流だけで候補に並ぶので、決まりが要る。
+ * FW-3C・4C は資料に「代替機種はございません」とある。
+ */
+const FUJI_FW_SUCCESSORS = [
+  { from: 'FW-1', to: 'SW18XA', a: 18 }, { from: 'FW-1S', to: 'SW26XA', a: 26 }, { from: 'FW-2S', to: 'SW38XA', a: 35 },
+  { from: 'FW-3', to: 'SW50XA', a: 50 }, { from: 'FW-4', to: 'SW65XA', a: 65 },
+];
+const fujiStarters = dataRecords.filter((r) => r.category === 'starter' && r.maker === '富士電機');
+check(`富士 FW 電磁開閉器 ${FUJI_FW_SUCCESSORS.length} 件の後継と電流は Rep No.C25031 の新旧比較表と一致し、後継はシリーズ単位で、旧形・後継とも note に「取付寸法は互換性なし」がある（表に無い富士の電磁開閉器 0 件）`, (fail) => {
+  const declared = new Set(FUJI_FW_SUCCESSORS.flatMap((s) => [s.from, s.to]));
+  for (const r of fujiStarters) if (!declared.has(r.model)) fail(`${r.id} (${r.model}): 表の写しに無い富士の電磁開閉器`);
+  for (const { from, to, a } of FUJI_FW_SUCCESSORS) {
+    const old = fujiStarters.filter((r) => r.model === from);
+    const succ = fujiStarters.filter((r) => r.model === to);
+    if (old.length !== 1 || succ.length !== 1) { fail(`${from} が ${old.length} 件・${to} が ${succ.length} 件（どちらも1件であること）`); continue; }
+    if (old[0].discontinued !== true || old[0].successorId !== succ[0].id) fail(`${from}: 生産終了で後継が ${to} であること（今は ${old[0].successorId}）`);
+    // 発注する形式はコイル電圧・補助接点・サーマルで決まるので、型式単位にすると SW18XA だけで発注できるように見える
+    if (succ[0].modelScope !== 'series' || 'discontinued' in succ[0]) fail(`${to}: シリーズ単位の現行品であること`);
+    for (const r of [old[0], succ[0]]) {
+      if (r.specs?.ratedCurrentA !== a) fail(`${r.model}: 定格使用電流 ${r.specs?.ratedCurrentA} … 表は ${a}A`);
+      // 表はどの組も「互換性なし」。書かないと、同じ穴にそのまま付くと読まれる
+      if (!/取付寸法は互換性なし/.test(r.note ?? '')) fail(`${r.model}: note に「取付寸法は互換性なし」が無い`);
+    }
+  }
+});
+
 // ---- 追加: 社内情報の混入 ------------------------------------------------
 
 /**
