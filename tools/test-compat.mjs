@@ -1084,6 +1084,48 @@ const MIT_VARIANT_PAIRS = {
   'SD-2xA400→SD-2xN400', 'SD-2xK400→SD-2xN400', 'SD-2xA401→SD-2xN400', 'SD-2xA600→SD-2xN600AB', 'SD-2xK600→SD-2xN600AB',
   'SD-2xK800→SD-2xN800AB',
   ],
+  // 生産終了品（代替機種）の表のうち、派生形名（CX・SA・KP・FN。2026-12-19 に読んだ。D120 追記19）
+  derived: [
+  'SD-N11CX→SD-T12BC', 'SD-N12CX→SD-T12BC', 'SD-N21CX→SD-T21BC', 'SD-N35CX→SD-T35BC', 'S-2xN10CX→S-2xT10BC',
+  'S-2xN11CX→S-2xT12BC', 'S-2xN18CX→S-2xT20BC', 'S-2xN20CX→S-2xT21BC', 'S-2xN21CX→S-2xT21BC', 'S-2xN25CX→S-2xT25BC',
+  'S-2xN28CX→S-2xT32BC', 'S-2xN35CX→S-2xT35BC', 'S-2xN50CX→S-2xT50', 'S-2xN65CX→S-2xT65CW', 'S-2xN10SA→S-2xT10SA',
+  'S-2xN11SA→S-2xT12SA', 'S-2xN18SA→S-2xT20SA', 'S-2xN20SA→S-2xT21SA', 'S-2xN21SA→S-2xT21SA', 'S-2xN25SA→S-2xT25SA',
+  'S-2xN28SA→S-2xT32SA', 'S-2xN35SA→S-2xT35SA', 'S-2xN10CXSA→S-2xT10BCSA', 'S-2xN11CXSA→S-2xT12BCSA',
+  'S-2xN18CXSA→S-2xT20BCSA', 'S-2xN20CXSA→S-2xT21BCSA', 'S-2xN21CXSA→S-2xT21BCSA', 'S-2xN25CXSA→S-2xT25BCSA',
+  'S-2xN28CXSA→S-2xT32BCSA', 'S-2xN35CXSA→S-2xT35BCSA', 'SD-2xN11CX→SD-2xT12BC', 'SD-2xN21CX→SD-2xT21BC',
+  'SD-2xN35CX→SD-2xT35BC', 'SL-N21CX→SL-T21BC', 'SL-N35CX→SL-T35BC', 'SLD-N21CX→SLD-T21BC', 'SLD-N35CX→SLD-T35BC',
+  'SL-N21FN→SL-T21FN', 'SL-N50FN→SL-T50FN', 'SL-N80FN→SL-T80FN', 'SL-N95FN→SL-T100FN', 'SLD-N21FN→SLD-T21FN',
+  'SLD-N50FN→SLD-T50FN', 'SLD-N80FN→SLD-T80FN', 'SLD-N95FN→SLD-T100FN', 'MSOD-N11KP→MSOD-T12KP',
+  'MSOD-N12KP→MSOD-T12KP', 'MSOD-N21KP→MSOD-T21KP', 'MSOD-N35KP→MSOD-T35KP', 'MSOD-N50KP→MSOD-T50KP',
+  'MSOD-N65KP→MSOD-T65KP', 'MSOD-N80KP→MSOD-T80KP', 'MSOD-N95KP→MSOD-T100KP', 'MSOD-N11CX→MSOD-T12BC',
+  'MSOD-N12CX→MSOD-T12BC', 'MSOD-N21CX→MSOD-T21BC', 'MSOD-N35CX→MSOD-T35BC', 'MSOD-N11CXKP→MSOD-T12BCKP',
+  'MSOD-N12CXKP→MSOD-T12BCKP', 'MSOD-N21CXKP→MSOD-T21BCKP', 'MSOD-N35CXKP→MSOD-T35BCKP', 'MSO-2xN10KP→MSO-2xT10KP',
+  'MSO-2xN11KP→MSO-2xT12KP', 'MSO-2xN18KP→MSO-2xT20KP', 'MSO-2xN20KP→MSO-2xT20KP', 'MSO-2xN21KP→MSO-2xT21KP',
+  'MSO-2xN25KP→MSO-2xT25KP', 'MSO-2xN35KP→MSO-2xT35KP', 'MSO-2xN50KP→MSO-2xT50KP', 'MSO-2xN65KP→MSO-2xT65KP',
+  'MSO-2xN80KP→MSO-2xT80KP', 'MSO-2xN95KP→MSO-2xT100KP', 'MSO-2xN10SA→MSO-2xT10SA', 'MSO-2xN11SA→MSO-2xT12SA',
+  'MSO-2xN18SA→MSO-2xT20SA', 'MSO-2xN20SA→MSO-2xT20SA', 'MSO-2xN21SA→MSO-2xT21SA', 'MSO-2xN25SA→MSO-2xT25SA',
+  'MSO-2xN35SA→MSO-2xT35SA', 'MSO-2xN10KPSA→MSO-2xT10KPSA', 'MSO-2xN11KPSA→MSO-2xT12KPSA',
+  'MSO-2xN18KPSA→MSO-2xT20KPSA', 'MSO-2xN20KPSA→MSO-2xT20KPSA', 'MSO-2xN21KPSA→MSO-2xT21KPSA',
+  'MSO-2xN25KPSA→MSO-2xT25KPSA', 'MSO-2xN35KPSA→MSO-2xT35KPSA', 'MSO-2xN10CX→MSO-2xT10BC', 'MSO-2xN11CX→MSO-2xT12BC',
+  'MSO-2xN18CX→MSO-2xT20BC', 'MSO-2xN20CX→MSO-2xT20BC', 'MSO-2xN21CX→MSO-2xT21BC', 'MSO-2xN25CX→MSO-2xT25BC',
+  'MSO-2xN35CX→MSO-2xT35BC', 'MSO-2xN50CX→MSO-2xT50', 'MSO-2xN65CX→MSO-2xT65CW', 'MSO-2xN10CXSA→MSO-2xT10BCSA',
+  'MSO-2xN11CXSA→MSO-2xT12BCSA', 'MSO-2xN18CXSA→MSO-2xT20BCSA', 'MSO-2xN20CXSA→MSO-2xT20BCSA',
+  'MSO-2xN21CXSA→MSO-2xT21BCSA', 'MSO-2xN25CXSA→MSO-2xT25BCSA', 'MSO-2xN35CXSA→MSO-2xT35BCSA',
+  'MSO-2xN10CXKP→MSO-2xT10BCKP', 'MSO-2xN11CXKP→MSO-2xT12BCKP', 'MSO-2xN18CXKP→MSO-2xT20BCKP',
+  'MSO-2xN20CXKP→MSO-2xT20BCKP', 'MSO-2xN21CXKP→MSO-2xT21BCKP', 'MSO-2xN25CXKP→MSO-2xT25BCKP',
+  'MSO-2xN35CXKP→MSO-2xT35BCKP', 'MSO-2xN50CXKP→MSO-2xT50BCKP', 'MSO-2xN65CXKP→MSO-2xT65CWKP',
+  'MSO-2xN10CXKPSA→MSO-2xT10BCKPSA', 'MSO-2xN11CXKPSA→MSO-2xT12BCKPSA', 'MSO-2xN18CXKPSA→MSO-2xT20BCKPSA',
+  'MSO-2xN20CXKPSA→MSO-2xT20BCKPSA', 'MSO-2xN21CXKPSA→MSO-2xT21BCKPSA', 'MSO-2xN25CXKPSA→MSO-2xT25BCKPSA',
+  'MSO-2xN35CXKPSA→MSO-2xT35BCKPSA', 'MSOD-2xN11KP→MSOD-2xT12KP', 'MSOD-2xN21KP→MSOD-2xT21KP',
+  'MSOD-2xN35KP→MSOD-2xT35KP', 'MSOD-2xN50KP→MSOD-2xT50KP', 'MSOD-2xN65KP→MSOD-2xT65KP', 'MSOD-2xN80KP→MSOD-2xT80KP',
+  'MSOD-2xN95KP→MSOD-2xT100KP', 'MSOD-2xN11CX→MSOD-2xT12BC', 'MSOD-2xN21CX→MSOD-2xT21BC', 'MSOD-2xN35CX→MSOD-2xT35BC',
+  'MSOD-2xN11CXKP→MSOD-2xT12BCKP', 'MSOD-2xN21CXKP→MSOD-2xT21BCKP', 'MSOD-2xN35CXKP→MSOD-2xT35BCKP',
+  'MSOL-N21KP→MSOL-T21KP', 'MSOL-N35KP→MSOL-T35KP', 'MSOL-N50KP→MSOL-T50KP', 'MSOL-N65KP→MSOL-T65KP',
+  'MSOL-N80KP→MSOL-T80KP', 'MSOL-N95KP→MSOL-T100KP', 'MSOL-N21CX→MSOL-T21BC', 'MSOL-N35CX→MSOL-T35BC',
+  'MSOL-N21CXKP→MSOL-T21BCKP', 'MSOL-N35CXKP→MSOL-T35BCKP', 'MSOLD-N21KP→MSOLD-T21KP', 'MSOLD-N35KP→MSOLD-T35KP',
+  'MSOLD-N50KP→MSOLD-T50KP', 'MSOLD-N65KP→MSOLD-T65KP', 'MSOLD-N80KP→MSOLD-T80KP', 'MSOLD-N95KP→MSOLD-T100KP',
+  'MSOLD-N21CX→MSOLD-T21BC', 'MSOLD-N35CX→MSOLD-T35BC', 'MSOLD-N21CXKP→MSOLD-T21BCKP', 'MSOLD-N35CXKP→MSOLD-T35BCKP',
+  ],
   // 旧機種情報の表（製品カテゴリ「機械ラッチ式電磁接触器」。2026-12-19 に読んだ）。表は「SL(D)-A21｜SL(D)-K21｜SL-T21 SLD-T21」の
   // まとめ書きで、SL-A21 → SL-T21、SLD-A21 → SLD-T21 の2型式と読む（D120 追記20）
   oldLatch: [
@@ -1222,6 +1264,144 @@ check('電磁開閉器の後継は、ケース・押しボタンの有無が違�
     && starterCat.gate({ ...enclosureSucc, specs: { ratedCurrentA: 13 } }, enclosureBase) === true
     && starterCat.gate({ ...enclosureSucc, id: 'X', specs: { ratedCurrentA: 13 } }, enclosureBase) === false
     && starterCat.gate(enclosureBase, { ...enclosureSucc, specs: { ratedCurrentA: 13 } }) === false);
+
+/* ---- 17. 三菱の派生形名（CX・SA・KP・FN・DL・KG・SR・FS・KF・主b接点。D120 追記19） ---- */
+
+/**
+ * 生産終了品（代替機種）の表（2026-12-19 に読んだ）の行を書き写す。可逆式・直流操作形・機械ラッチ式の派生形名は 14 の
+ * `derived` にある。data から作らないのは 14 と同じ理由。代替品の欄に2形名並ぶ行（S-N80DL・S-N25SA・S-N25CXSA・S-N80FN）は、
+ * 定格使用電流が既設品に近い1つ目だけを書く（追記1）。
+ */
+const MIT_DERIVED_PAIRS = [
+  'S-N12DL→S-T12DL', 'S-N21DL→S-T21DL', 'S-N35DL→S-T35DL', 'S-N50DL→S-T50DL', 'S-N65DL→S-T65DL', 'S-N80DL→S-T80DL',
+  'S-N95DL→S-T100DL', 'S-N10SA→S-T10SA', 'S-N11SA→S-T12SA', 'S-N12SA→S-T12SA', 'S-N18SA→S-T20SA', 'S-N20SA→S-T21SA',
+  'S-N21SA→S-T21SA', 'S-N25SA→S-T25SA', 'S-N28SA→S-T32SA', 'S-N35SA→S-T35SA', 'S-N38SA→S-N38', 'S-N48SA→S-N48',
+  'S-N10CXSA→S-T10BCSA', 'S-N11CXSA→S-T12BCSA', 'S-N12CXSA→S-T12BCSA', 'S-N18CXSA→S-T20BCSA', 'S-N20CXSA→S-T21BCSA',
+  'S-N21CXSA→S-T21BCSA', 'S-N25CXSA→S-T25BCSA', 'S-N28CXSA→S-T32BCSA', 'S-N35CXSA→S-T35BCSA', 'S-N38CXSA→S-N38CX',
+  'S-N48CXSA→S-N48CX', 'B-N20→B-T21', 'BD-N20→BD-T21', 'S-N11KG→S-T20', 'S-N20KG→S-T25', 'S-N21KG→S-T25',
+  'S-N25KG→S-T35', 'S-N35KG→S-T50', 'S-N50KG→S-T65', 'S-N65KG→S-T80', 'S-N80KG→S-T100', 'S-N11CXKG→S-T20BC',
+  'S-N20CXKG→S-T25BC', 'S-N21CXKG→S-T25BC', 'S-N25CXKG→S-T35BC', 'S-N35CXKG→S-T50BC', 'S-N11FN→S-T12FN',
+  'S-N21FN→S-T21FN', 'S-N35FN→S-T35FN', 'S-N50FN→S-T50FN', 'S-N80FN→S-T80FN', 'S-N95FN→S-T100FN',
+  'MSO-N11KP→MSO-T12KP', 'MSO-N12KP→MSO-T12KP', 'MSO-N18KP→MSO-T20KP', 'MSO-N20KP→MSO-T20KP', 'MSO-N21KP→MSO-T21KP',
+  'MSO-N25KP→MSO-T25KP', 'MSO-N35KP→MSO-T35KP', 'MSO-N50KP→MSO-T50KP', 'MSO-N65KP→MSO-T65KP', 'MSO-N80KP→MSO-T80KP',
+  'MSO-N95KP→MSO-T100KP', 'MSO-N10SA→MSO-T10SA', 'MSO-N11SA→MSO-T12SA', 'MSO-N12SA→MSO-T12SA', 'MSO-N18SA→MSO-T20SA',
+  'MSO-N20SA→MSO-T20SA', 'MSO-N21SA→MSO-T21SA', 'MSO-N25SA→MSO-T25SA', 'MSO-N35SA→MSO-T35SA',
+  'MSO-N10KPSA→MSO-T10KPSA', 'MSO-N11KPSA→MSO-T12KPSA', 'MSO-N12KPSA→MSO-T12KPSA', 'MSO-N18KPSA→MSO-T20KPSA',
+  'MSO-N20KPSA→MSO-T20KPSA', 'MSO-N21KPSA→MSO-T21KPSA', 'MSO-N25KPSA→MSO-T25KPSA', 'MSO-N35KPSA→MSO-T35KPSA',
+  'MSO-N10CX→MSO-T10BC', 'MSO-N11CX→MSO-T12BC', 'MSO-N12CX→MSO-T12BC', 'MSO-N18CX→MSO-T20BC', 'MSO-N20CX→MSO-T20BC',
+  'MSO-N21CX→MSO-T21BC', 'MSO-N25CX→MSO-T25BC', 'MSO-N35CX→MSO-T35BC', 'MSO-N50CX→MSO-T50', 'MSO-N65CX→MSO-T65CW',
+  'MSO-N10CXKP→MSO-T10BCKP', 'MSO-N11CXKP→MSO-T12BCKP', 'MSO-N12CXKP→MSO-T12BCKP', 'MSO-N18CXKP→MSO-T20BCKP',
+  'MSO-N20CXKP→MSO-T20BCKP', 'MSO-N21CXKP→MSO-T21BCKP', 'MSO-N25CXKP→MSO-T25BCKP', 'MSO-N35CXKP→MSO-T35BCKP',
+  'MSO-N50CXKP→MSO-T50KP', 'MSO-N65CXKP→MSO-T65CWKP', 'MSO-N10CXSA→MSO-T10BCSA', 'MSO-N11CXSA→MSO-T12BCSA',
+  'MSO-N12CXSA→MSO-T12BCSA', 'MSO-N18CXSA→MSO-T20BCSA', 'MSO-N20CXSA→MSO-T20BCSA', 'MSO-N21CXSA→MSO-T21BCSA',
+  'MSO-N25CXSA→MSO-T25BCSA', 'MSO-N35CXSA→MSO-T35BCSA', 'MSO-N10CXKPSA→MSO-T10BCKPSA', 'MSO-N11CXKPSA→MSO-T12BCKPSA',
+  'MSO-N12CXKPSA→MSO-T12BCKPSA', 'MSO-N18CXKPSA→MSO-T20BCKPSA', 'MSO-N20CXKPSA→MSO-T20BCKPSA',
+  'MSO-N21CXKPSA→MSO-T21BCKPSA', 'MSO-N25CXKPSA→MSO-T25BCKPSA', 'MSO-N35CXKPSA→MSO-T35BCKPSA', 'MSO-N12DL→MSO-T12DL',
+  'MSO-N21DL→MSO-T21DL', 'MSO-N35DL→MSO-T35DL', 'MSO-N50DL→MSO-T50DL', 'MSO-N65DL→MSO-T65DL', 'MSO-N80DL→MSO-T80DL',
+  'MSO-N95DL→MSO-T100DL', 'MSO-N12DLKP→MSO-T12DLKP', 'MSO-N21DLKP→MSO-T21DLKP', 'MSO-N35DLKP→MSO-T35DLKP',
+  'MSO-N50DLKP→MSO-T50DLKP', 'MSO-N65DLKP→MSO-T65DLKP', 'MSO-N80DLKP→MSO-T80DLKP', 'MSO-N95DLKP→MSO-T100DLKP',
+  'MSO-N10KF→MSO-T10FSKP', 'MSO-N11KF→MSO-T12FSKP', 'MSO-N12KF→MSO-T12FSKP', 'MSO-N20KF→MSO-T20FSKP',
+  'MSO-N21KF→MSO-T21FSKP', 'MSO-N25KF→MSO-T25FSKP', 'MSO-N35KF→MSO-T35FSKP', 'MSO-N50KF→MSO-T50FSKP',
+  'MSO-N65KF→MSO-T65FSKP', 'MSO-N80KF→MSO-T80FSKP', 'MSO-N95KF→MSO-T100FSKP', 'MSO-N20FS→MSO-T21FS',
+  'MSO-N21FS→MSO-T21FS', 'MSO-N25FS→MSO-T25FS', 'MSO-N35FS→MSO-T35FS', 'MSO-N50FS→MSO-T50FS', 'MSO-N65FS→MSO-T65FS',
+  'MSO-N80FS→MSO-T80FS', 'MSO-N95FS→MSO-T100FS', 'MSO-N10SR→MSO-T10SR', 'MSO-N11SR→MSO-T12SR', 'MSO-N12SR→MSO-T12SR',
+  'MSO-N20SR→MSO-T20SR', 'MSO-N21SR→MSO-T21SR', 'MSO-N25SR→MSO-T25SR', 'MSO-N35SR→MSO-T35SR', 'MSO-N50SR→MSO-T50SR',
+  'MSO-N65SR→MSO-T65SR', 'MSO-N80SR→MSO-T80SR', 'MSO-N95SR→MSO-T100SR', 'MSO-N20KPSR→MSO-T21KPSR',
+  'MSO-N21KPSR→MSO-T21KPSR', 'MSO-N25KPSR→MSO-T25KPSR', 'MSO-N35KPSR→MSO-T35KPSR', 'MSO-N50KPSR→MSO-T50KPSR',
+  'MSO-N65KPSR→MSO-T65KPSR', 'MSO-N80KPSR→MSO-T80KPSR', 'MSO-N95KPSR→MSO-T100KPSR', 'MSO-N10CXKF→MSO-T10BCFSKP',
+  'MSO-N11CXKF→MSO-T12BCFSKP', 'MSO-N12CXKF→MSO-T12BCFSKP', 'MSO-N20CXKF→MSO-T20BCFSKP', 'MSO-N21CXKF→MSO-T21BCFSKP',
+  'MSO-N25CXKF→MSO-T25BCFSKP', 'MSO-N35CXKF→MSO-T35BCFSKP', 'MSO-N20CXFS→MSO-T21BCFS', 'MSO-N21CXFS→MSO-T21BCFS',
+  'MSO-N25CXFS→MSO-T25BCFS', 'MSO-N35CXFS→MSO-T35BCFS', 'MSO-N10CXSR→MSO-T10BCSR', 'MSO-N11CXSR→MSO-T12BCSR',
+  'MSO-N12CXSR→MSO-T12BCSR', 'MSO-N20CXSR→MSO-T20BCSR', 'MSO-N21CXSR→MSO-T21BCSR', 'MSO-N25CXSR→MSO-T25BCSR',
+  'MSO-N35CXSR→MSO-T35BCSR', 'MSO-N20CXKPSR→MSO-T21BCKPSR', 'MSO-N21CXKPSR→MSO-T21BCKPSR',
+  'MSO-N25CXKPSR→MSO-T25BCKPSR', 'MSO-N35CXKPSR→MSO-T35BCKPSR',
+].map((p) => p.split('→'));
+const derivedOld = new Map(MIT_DERIVED_PAIRS);
+const derivedNew = new Set(MIT_DERIVED_PAIRS.map(([, to]) => to));
+/** 形名の末尾の記号。FSKP・CXKPSR のように重なるので、知っている記号だけでできているかを見る。 */
+const DERIVED_TAIL = /^(?:(B|BD|S|MSO)-[NT]\d+)((?:CX|BC|CW|SA|KP|FN|DL|KG|SR|FS|KF)*)$/;
+const derivedTail = (model) => DERIVED_TAIL.exec(model)?.[2] ?? null;
+const isMainB = (model) => /^BD?-/.test(model);
+/**
+ * 定格で比べてよい派生形名。CX・BC・CW（端子）と KP（欠相保護。別の条件で分ける）だけで、サージ吸収器・遅延釈放・
+ * 高頻度開閉・二種耐熱・速動特性・飽和リアクトル・主b接点は、違いを見る条件が gate に無い。
+ */
+const comparable = (model) => !isMainB(model) && /^(?:CX|BC|CW|KP)*$/.test(derivedTail(model) ?? '');
+const mitNonVariant = variantPool.filter((d) => d.maker === '三菱電機' && !isVariantModel(d));
+
+const derivedBad = MIT_DERIVED_PAIRS.flatMap(([from, to]) => {
+  const d = magnetByModel.get(from);
+  if (!d) return [`${from} が登録されていない`];
+  const cands = computeCompatibles(d, getCategory(d.category));
+  const ok = d.discontinued === true && store.byId.get(d.successorId)?.model === to && cands[0]?.model === to
+    && cands.filter((c) => c.isSuccessor).length === 1 && (comparable(from) || cands.length === 1);
+  return ok ? [] : [`${from}: 後継=${store.byId.get(d.successorId)?.model} 候補=${cands.map((c) => c.model).join(' ') || '(0件)'}`];
+});
+/** 宣言に無い派生形名の生産終了品が data に増えたら落とす。CX だけの電磁接触器は、この表の写しより前に登録した（順番表7）ので除く。 */
+const derivedUndeclared = mitNonVariant.filter((d) => d.discontinued && derivedTail(d.model) && !derivedOld.has(d.model)
+  && !/^S-N\d+CX$/.test(d.model) && d.model !== 'MSO-N10KP').map((d) => d.model);
+check(`三菱の派生形名の旧形 ${MIT_DERIVED_PAIRS.length} 件は生産終了で、先頭の候補がメーカーの表の代替。端子（CX）・欠相保護（KP）以外の派生は候補がその1件だけ（D120 追記19）`,
+  derivedOld.size === MIT_DERIVED_PAIRS.length && derivedOld.size > 0 && derivedBad.length === 0 && derivedUndeclared.length === 0,
+  [...derivedBad, ...derivedUndeclared.map((m) => `${m} は宣言に無い`)].slice(0, 8).join(' / '));
+
+const derivedNewBad = [...derivedNew].filter((m) => {
+  const d = magnetByModel.get(m);
+  return !d || 'discontinued' in d || 'successorId' in d;
+});
+check(`三菱の派生形名の代替 ${derivedNew.size} 件は生産終了の印・後継を持たない（生産終了品の表に行が無い）`, derivedNewBad.length === 0, derivedNewBad.join(' / '));
+
+/** 定格を持たせると、遅延釈放形や二種耐熱形が標準の型式の候補に電流だけで並ぶ。区別する条件を作るまで note にだけ書く（14 と同じ）。 */
+const special = mitNonVariant.filter((d) => isMainB(d.model) || (derivedTail(d.model) && !comparable(d.model)));
+const specialSpecs = special.filter((d) => 'ratedCurrentA' in d.specs || 'ratedPowerKW' in d.specs).map((d) => d.model);
+const specialNames = new Set(special.map((d) => d.model));
+const specialLeaks = variantPool.flatMap((m) => computeCompatibles(m, getCategory(m.category))
+  .filter((c) => c.maker === '三菱電機' && specialNames.has(c.model) && !c.isSuccessor).map((c) => `${m.model} に ${c.model}`));
+check(`三菱のサージ吸収器付・遅延釈放形・高頻度開閉用・二種耐熱形・速動特性・飽和リアクトル付・主b接点 ${special.length} 件は定格を仕様欄に持たず、後継として以外は候補に出ない（D120 追記19）`,
+  special.length > 0 && specialSpecs.length === 0 && specialLeaks.length === 0, [...specialSpecs, ...specialLeaks].slice(0, 8).join(' / '));
+
+/**
+ * 欠相保護付き（KP。KF は代替が FSKP で、仕様は3素子・欠相保護）の電磁開閉器は compatKey の末尾が -KP。付け忘れると
+ * 欠相保護の無い型式と候補に並び、保護を落とす置換えを勧める。逆向き（KP でない形名に -KP）も見る。
+ */
+const kpModel = (model) => /K[PF]/.test(model.replace(/^MSO[LD]*-(?:2x)?[A-Z]\d+/, ''));
+const mitStarters = variantPool.filter((d) => d.maker === '三菱電機' && d.category === 'starter');
+const kpStarters = mitStarters.filter((d) => kpModel(d.model));
+const kpBad = mitStarters.filter((d) => kpModel(d.model) !== /-KP$/.test(d.compatKey ?? '')).map((d) => d.model);
+const kpMixed = mitStarters.flatMap((m) => computeCompatibles(m, getCategory('starter'))
+  .filter((c) => kpModel(m.model) !== /-KP$/.test(c.compatKey ?? '')).map((c) => `${m.model} に ${c.model}`));
+check(`三菱の欠相保護付き（KP・KF）の電磁開閉器 ${kpStarters.length} 件だけが compatKey の -KP を持ち、欠相保護の無い型式とは後継も含めて混ざらない`,
+  kpStarters.length > 0 && kpBad.length === 0 && kpMixed.length === 0, [...kpBad, ...kpMixed].slice(0, 8).join(' / '));
+
+const MIT_THERMAL_DERIVED = [
+  'TH-N12CX→TH-T18BC', 'TH-N12KP→TH-T18KP', 'TH-N12CXKP→TH-T18BCKP', 'TH-N18CX→TH-T18BC', 'TH-N18KP→TH-T18KP',
+  'TH-N18CXKP→TH-T18BCKP', 'TH-N20CX→TH-T25BC', 'TH-N20CXHZ→TH-T25BC', 'TH-N20CXKP→TH-T25BCKP',
+  'TH-N20CXHZKP→TH-T25BCKP', 'TH-N20TACX→TH-T50BC', 'TH-N20TACXKP→TH-T50BCKP', 'TH-N60CX→TH-T65CW',
+  'TH-N60CXKP→TH-T65CWKP', 'TH-N60TAKP→TH-T100KP', 'TH-N12KF→TH-T18FSKP', 'TH-N12CXKF→TH-T18BCFSKP',
+  'TH-N12SR→TH-T18SR', 'TH-N12CXSR→TH-T18BCSR', 'TH-N20FS→TH-T25FS', 'TH-N20CXFS→TH-T25BCFS',
+  'TH-N20CXHZFS→TH-T25BCFS', 'TH-N20KF→TH-T25FSKP', 'TH-N20CXKF→TH-T25BCFSKP', 'TH-N20CXHZKF→TH-T25BCFSKP',
+  'TH-N20SR→TH-T25SR', 'TH-N20CXSR→TH-T25BCSR', 'TH-N20CXHZSR→TH-T25BCSR', 'TH-N20KPSR→TH-T25KPSR',
+  'TH-N20CXKPSR→TH-T25BCKPSR', 'TH-N20CXKPHZSR→TH-T25BCKPSR', 'TH-N20TAFS→TH-T50FS', 'TH-N20TACXFS→TH-T50BCFS',
+  'TH-N20TAKF→TH-T50FSKP', 'TH-N20TACXKF→TH-T50BCFSKP', 'TH-N20TASR→TH-T50SR', 'TH-N20TACXSR→TH-T50BCSR',
+  'TH-N20TAKPSR→TH-T50KPSR', 'TH-N20TACXKPSR→TH-T50BCKPSR', 'TH-N60FS→TH-T65FS', 'TH-N60KF→TH-T65FSKP',
+  'TH-N60SR→TH-T65SR', 'TH-N60KPSR→TH-T65KPSR', 'TH-N60TAFS→TH-T100FS', 'TH-N60TAKF→TH-T100FSKP',
+  'TH-N60TASR→TH-T100SR', 'TH-N60TAKPSR→TH-T100KPSR',
+].map((p) => p.split('→'));
+/**
+ * サーマルは保護方式（KP・KF は 2E、ほかは 1E）が後継で変わらないことと、動作特性の違う型式（FS・KF・SR）と
+ * 接触器に付けずに使う HZ が整定範囲を持たない（持たせると標準特性の型式の候補に並ぶ）ことを見る。
+ */
+const thermalByModel = new Map(thermals.map((r) => [r.model, r]));
+const thermalDerivedBad = MIT_THERMAL_DERIVED.filter(([from, to]) => {
+  const d = thermalByModel.get(from);
+  const s = thermalByModel.get(to);
+  const want = /K[PF]/.test(from) ? '2E' : '1E';
+  const hasRange = (r) => !!r.specs.setRangeA;
+  const standard = (m) => !/FS|KF|SR|HZ/.test(m);
+  return !(d?.discontinued === true && s && d.successorId === s.id && !('discontinued' in s)
+    && d.specs.protect === want && s.specs.protect === want && hasRange(d) === standard(from) && hasRange(s) === standard(to));
+}).map((p) => p.join('→'));
+check(`三菱の派生形名のサーマル ${MIT_THERMAL_DERIVED.length} 件は生産終了で後継は表の代替。保護方式（KP・KF は 2E、ほかは 1E）は後継でも同じで、速動特性・飽和リアクトル付・HZ は整定範囲を仕様欄に持たない（D120 追記19）`,
+  MIT_THERMAL_DERIVED.length > 0 && thermalDerivedBad.length === 0, thermalDerivedBad.join(' / '));
 
 console.log('');
 if (failures.length) {
