@@ -1483,6 +1483,18 @@ check('WGP-FV-14A-1 の②に note（測定周波数は注文時に指定）が�
   `取得: "${fv14A.deviceNote}"`);
 
 /**
+ * 生産終了の印は2件とも付ける（D120 追記10）。代替はお知らせの表で系列名（WSP-FV）だけなので後継は持たず、
+ * 代わりに note が生産終了の時期と代替系列を言う。印だけ付いて note が消えると、次に何を探すかが画面から読めなくなる。
+ * 印が付いても候補の出方は変わらない（2件とも③に1枚も出ない）ことも、ここで一緒に見る。
+ */
+const fv14P = await insulationResult('WGP-FV-14P-1');
+check('WGP-FV 2件の②に生産終了の注意書きと、note の「2026年12月末に生産終了、推奨代替品型式は WSP-FV」が出て、③の候補は0件',
+  [fv14A, fv14P].every((r) => r.reached && r.spec.includes('この型式は生産終了です')
+    && r.deviceNote.includes('2026年12月末に生産終了、推奨代替品型式は WSP-FV')
+    && r.cards.length === 0 && r.lowerCards.length === 0),
+  [fv14A, fv14P].map((r) => `注意書き ${r.spec.includes('この型式は生産終了です') ? 'あり' : '無い'} / note "${r.deviceNote}" / 候補 ${r.cards.length + r.lowerCards.length}`).join(' ｜ '));
+
+/**
  * **WGP-FZ と WGP-FV は入力信号が同じ綴りで、分けているのは出力信号のキーだけ。**
  * 仕様書が入力コード `14` を同じ文言で書いているので同じ値にした（`insulation.mjs`
  * の「WGP-FV」3.）。FZ は `output1Signal`、FV は `outputSignal` を持つので `gate` の
