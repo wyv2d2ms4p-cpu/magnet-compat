@@ -2469,5 +2469,1039 @@
         "checkedAt": "2026-12-18"
       }
     }
+  },
+  {
+    "id": "SV_MR_J2S_10A",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J2S-10A",
+    "series": "MELSERVO-J2-Superシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_10A",
+    "note": "三菱電機の生産中止のお知らせ（セールスとサービス No.13-20A）のサーボアンプの代替機種の表で、MR-J2S-10A の代替機種は MR-J4-10A。同じ資料で、2015年8月末日をもって受注締切り、修理・部品供給は 2022年8月末日受付分まで。「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」では MR-J2S-A の行が、生産終了時期 2015年8月、修理・部品供給時期 2022年8月、備考「修理、部品供給すべてのサービスを終了しました。」（代替機種の欄はシリーズ名の MR-J4・MR-J3 だけ）。代替機種は「アンプとモータのセットで置換えを前提とした基本代替機種案」で、サーボモータは HC・HA シリーズ（17ビット）から HG シリーズ（22ビット）に変わる。アンプの取付け互換「○」（互換あり）。MR-J2S に内蔵の DC24V 電源は、MR-J4 では外部供給が要る。エンコーダ・入出力信号のケーブルとコネクタ、パラメータの番号も変わる。既設の配線を使うときは、三菱電機システムサービスのリニューアルツールが案内されている。容量はカタログの表で「50W、100W用」（大きいほうの 0.1kW を定格出力とした）。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "ratedPowerW": 100,
+      "voltage": "3相200〜230Vまたは単相230V",
+      "voltClass": 200,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf",
+        "srcNote": "三菱電機「セールスとサービス」No.13-20A「汎用ACサーボMR-J2S/MR-J2Mシリーズ生産中止のお知らせ」（2014年9月。https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf）p.8「2.1.1 サーボアンプ代替機種と互換性」の表（見出し「シリーズ・形名・代替機種形名例・取付け互換・注意事項」、シリーズ AC200V汎用インタフェース）の行「MR-J2S-10A｜MR-J4-10A｜○」。p.4「生産中止対象機種リスト」にも MR-J2S-10A がある。生産中止と修理の時期は p.1、制御回路電源・DC24V電源・サーボモータの違いは p.74「3.1 J2S-J4比較(A/B)」、ケーブルは p.72、外形は p.11。同じ組は「MR-J2Sシリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/other/servo/discon8mrj2smrj4/a0130cb_b.pdf）p.1 の表にもあり、入出力信号のコネクタは同 p.55、パラメータの番号の対応は同 p.57-60。生産終了品（代替機種）の製品一覧は https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_01.html。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/servo/l03001/l03001r.pdf",
+        "srcNote": "三菱電機 MELSERVO-J2-Super カタログ L(名)03001-R（裏表紙の表記「L 03001-R 1202」）p.108 の形名の表の行「MR-J2S-10A」の備考「50W、100W用」「三相AC200～230Vまたは単相AC230V」。主回路電源は p.8 のサーボアンプ仕様の表でも同じ値、指令インタフェースは同じページの見出し「MR-J2S-A（汎用インタフェース）タイプ」。定格出力はこの表の「50W、100W用」の大きいほうを W で 100W と書いた（D120 追記7）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J2S_20A",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J2S-20A",
+    "series": "MELSERVO-J2-Superシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_20A",
+    "note": "三菱電機の生産中止のお知らせ（セールスとサービス No.13-20A）のサーボアンプの代替機種の表で、MR-J2S-20A の代替機種は MR-J4-20A。同じ資料で、2015年8月末日をもって受注締切り、修理・部品供給は 2022年8月末日受付分まで。「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」では MR-J2S-A の行が、生産終了時期 2015年8月、修理・部品供給時期 2022年8月、備考「修理、部品供給すべてのサービスを終了しました。」（代替機種の欄はシリーズ名の MR-J4・MR-J3 だけ）。代替機種は「アンプとモータのセットで置換えを前提とした基本代替機種案」で、サーボモータは HC・HA シリーズ（17ビット）から HG シリーズ（22ビット）に変わる。アンプの取付け互換「○」（互換あり）。MR-J2S に内蔵の DC24V 電源は、MR-J4 では外部供給が要る。エンコーダ・入出力信号のケーブルとコネクタ、パラメータの番号も変わる。既設の配線を使うときは、三菱電機システムサービスのリニューアルツールが案内されている。容量はカタログの表で「200W用」。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "ratedPowerW": 200,
+      "voltage": "3相200〜230Vまたは単相230V",
+      "voltClass": 200,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf",
+        "srcNote": "三菱電機「セールスとサービス」No.13-20A「汎用ACサーボMR-J2S/MR-J2Mシリーズ生産中止のお知らせ」（2014年9月。https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf）p.8「2.1.1 サーボアンプ代替機種と互換性」の表（見出し「シリーズ・形名・代替機種形名例・取付け互換・注意事項」、シリーズ AC200V汎用インタフェース）の行「MR-J2S-20A｜MR-J4-20A｜○」。p.4「生産中止対象機種リスト」にも MR-J2S-20A がある。生産中止と修理の時期は p.1、制御回路電源・DC24V電源・サーボモータの違いは p.74「3.1 J2S-J4比較(A/B)」、ケーブルは p.72、外形は p.11。同じ組は「MR-J2Sシリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/other/servo/discon8mrj2smrj4/a0130cb_b.pdf）p.1 の表にもあり、入出力信号のコネクタは同 p.55、パラメータの番号の対応は同 p.57-60。生産終了品（代替機種）の製品一覧は https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_01.html。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/servo/l03001/l03001r.pdf",
+        "srcNote": "三菱電機 MELSERVO-J2-Super カタログ L(名)03001-R（裏表紙の表記「L 03001-R 1202」）p.108 の形名の表の行「MR-J2S-20A」の備考「200W用」「三相AC200～230Vまたは単相AC230V」。主回路電源は p.8 のサーボアンプ仕様の表でも同じ値、指令インタフェースは同じページの見出し「MR-J2S-A（汎用インタフェース）タイプ」。定格出力はこの表の「200W用」を W で 200W と書いた（D120 追記7）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J2S_40A",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J2S-40A",
+    "series": "MELSERVO-J2-Superシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_40A",
+    "note": "三菱電機の生産中止のお知らせ（セールスとサービス No.13-20A）のサーボアンプの代替機種の表で、MR-J2S-40A の代替機種は MR-J4-40A。同じ資料で、2015年8月末日をもって受注締切り、修理・部品供給は 2022年8月末日受付分まで。「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」では MR-J2S-A の行が、生産終了時期 2015年8月、修理・部品供給時期 2022年8月、備考「修理、部品供給すべてのサービスを終了しました。」（代替機種の欄はシリーズ名の MR-J4・MR-J3 だけ）。代替機種は「アンプとモータのセットで置換えを前提とした基本代替機種案」で、サーボモータは HC・HA シリーズ（17ビット）から HG シリーズ（22ビット）に変わる。アンプの取付け互換「○」（互換あり）。奥行きは MR-J4 のほうが大きい（135→170mm）。MR-J2S に内蔵の DC24V 電源は、MR-J4 では外部供給が要る。エンコーダ・入出力信号のケーブルとコネクタ、パラメータの番号も変わる。既設の配線を使うときは、三菱電機システムサービスのリニューアルツールが案内されている。容量はカタログの表で「400W用」。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "ratedPowerW": 400,
+      "voltage": "3相200〜230Vまたは単相230V",
+      "voltClass": 200,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf",
+        "srcNote": "三菱電機「セールスとサービス」No.13-20A「汎用ACサーボMR-J2S/MR-J2Mシリーズ生産中止のお知らせ」（2014年9月。https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf）p.8「2.1.1 サーボアンプ代替機種と互換性」の表（見出し「シリーズ・形名・代替機種形名例・取付け互換・注意事項」、シリーズ AC200V汎用インタフェース）の行「MR-J2S-40A｜MR-J4-40A｜○」。p.4「生産中止対象機種リスト」にも MR-J2S-40A がある。生産中止と修理の時期は p.1、制御回路電源・DC24V電源・サーボモータの違いは p.74「3.1 J2S-J4比較(A/B)」、ケーブルは p.72、外形は p.11。同じ組は「MR-J2Sシリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/other/servo/discon8mrj2smrj4/a0130cb_b.pdf）p.1 の表にもあり、入出力信号のコネクタは同 p.55、パラメータの番号の対応は同 p.57-60。生産終了品（代替機種）の製品一覧は https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_01.html。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/servo/l03001/l03001r.pdf",
+        "srcNote": "三菱電機 MELSERVO-J2-Super カタログ L(名)03001-R（裏表紙の表記「L 03001-R 1202」）p.108 の形名の表の行「MR-J2S-40A」の備考「400W用」「三相AC200～230Vまたは単相AC230V」。主回路電源は p.8 のサーボアンプ仕様の表でも同じ値、指令インタフェースは同じページの見出し「MR-J2S-A（汎用インタフェース）タイプ」。定格出力はこの表の「400W用」を W で 400W と書いた（D120 追記7）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J2S_60A",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J2S-60A",
+    "series": "MELSERVO-J2-Superシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_60A",
+    "note": "三菱電機の生産中止のお知らせ（セールスとサービス No.13-20A）のサーボアンプの代替機種の表で、MR-J2S-60A の代替機種は MR-J4-60A。同じ資料で、2015年8月末日をもって受注締切り、修理・部品供給は 2022年8月末日受付分まで。「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」では MR-J2S-A の行が、生産終了時期 2015年8月、修理・部品供給時期 2022年8月、備考「修理、部品供給すべてのサービスを終了しました。」（代替機種の欄はシリーズ名の MR-J4・MR-J3 だけ）。代替機種は「アンプとモータのセットで置換えを前提とした基本代替機種案」で、サーボモータは HC・HA シリーズ（17ビット）から HG シリーズ（22ビット）に変わる。アンプの取付け互換「○」（互換あり）。奥行きは MR-J4 のほうが大きい（135→170mm）。MR-J2S に内蔵の DC24V 電源は、MR-J4 では外部供給が要る。エンコーダ・入出力信号のケーブルとコネクタ、パラメータの番号も変わる。既設の配線を使うときは、三菱電機システムサービスのリニューアルツールが案内されている。容量はカタログの表で「600W用」。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "ratedPowerW": 600,
+      "voltage": "3相200〜230Vまたは単相230V",
+      "voltClass": 200,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf",
+        "srcNote": "三菱電機「セールスとサービス」No.13-20A「汎用ACサーボMR-J2S/MR-J2Mシリーズ生産中止のお知らせ」（2014年9月。https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf）p.8「2.1.1 サーボアンプ代替機種と互換性」の表（見出し「シリーズ・形名・代替機種形名例・取付け互換・注意事項」、シリーズ AC200V汎用インタフェース）の行「MR-J2S-60A｜MR-J4-60A｜○」。p.4「生産中止対象機種リスト」にも MR-J2S-60A がある。生産中止と修理の時期は p.1、制御回路電源・DC24V電源・サーボモータの違いは p.74「3.1 J2S-J4比較(A/B)」、ケーブルは p.72、外形は p.11。同じ組は「MR-J2Sシリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/other/servo/discon8mrj2smrj4/a0130cb_b.pdf）p.1 の表にもあり、入出力信号のコネクタは同 p.55、パラメータの番号の対応は同 p.57-60。生産終了品（代替機種）の製品一覧は https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_01.html。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/servo/l03001/l03001r.pdf",
+        "srcNote": "三菱電機 MELSERVO-J2-Super カタログ L(名)03001-R（裏表紙の表記「L 03001-R 1202」）p.108 の形名の表の行「MR-J2S-60A」の備考「600W用」「三相AC200～230Vまたは単相AC230V」。主回路電源は p.8 のサーボアンプ仕様の表でも同じ値、指令インタフェースは同じページの見出し「MR-J2S-A（汎用インタフェース）タイプ」。定格出力はこの表の「600W用」を W で 600W と書いた（D120 追記7）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J2S_70A",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J2S-70A",
+    "series": "MELSERVO-J2-Superシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_70A",
+    "note": "三菱電機の生産中止のお知らせ（セールスとサービス No.13-20A）のサーボアンプの代替機種の表で、MR-J2S-70A の代替機種は MR-J4-70A。同じ資料で、2015年8月末日をもって受注締切り、修理・部品供給は 2022年8月末日受付分まで。「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」では MR-J2S-A の行が、生産終了時期 2015年8月、修理・部品供給時期 2022年8月、備考「修理、部品供給すべてのサービスを終了しました。」（代替機種の欄はシリーズ名の MR-J4・MR-J3 だけ）。代替機種は「アンプとモータのセットで置換えを前提とした基本代替機種案」で、サーボモータは HC・HA シリーズ（17ビット）から HG シリーズ（22ビット）に変わる。アンプの取付け互換「○」（互換あり）。MR-J2S に内蔵の DC24V 電源は、MR-J4 では外部供給が要る。エンコーダ・入出力信号のケーブルとコネクタ、パラメータの番号も変わる。既設の配線を使うときは、三菱電機システムサービスのリニューアルツールが案内されている。容量はカタログの表で「750W用」。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "ratedPowerW": 750,
+      "voltage": "3相200〜230Vまたは単相230V",
+      "voltClass": 200,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf",
+        "srcNote": "三菱電機「セールスとサービス」No.13-20A「汎用ACサーボMR-J2S/MR-J2Mシリーズ生産中止のお知らせ」（2014年9月。https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf）p.8「2.1.1 サーボアンプ代替機種と互換性」の表（見出し「シリーズ・形名・代替機種形名例・取付け互換・注意事項」、シリーズ AC200V汎用インタフェース）の行「MR-J2S-70A｜MR-J4-70A｜○」。p.4「生産中止対象機種リスト」にも MR-J2S-70A がある。生産中止と修理の時期は p.1、制御回路電源・DC24V電源・サーボモータの違いは p.74「3.1 J2S-J4比較(A/B)」、ケーブルは p.72、外形は p.11。同じ組は「MR-J2Sシリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/other/servo/discon8mrj2smrj4/a0130cb_b.pdf）p.1 の表にもあり、入出力信号のコネクタは同 p.55、パラメータの番号の対応は同 p.57-60。生産終了品（代替機種）の製品一覧は https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_01.html。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/servo/l03001/l03001r.pdf",
+        "srcNote": "三菱電機 MELSERVO-J2-Super カタログ L(名)03001-R（裏表紙の表記「L 03001-R 1202」）p.108 の形名の表の行「MR-J2S-70A」の備考「750W用」「三相AC200～230Vまたは単相AC230V」。主回路電源は p.8 のサーボアンプ仕様の表でも同じ値、指令インタフェースは同じページの見出し「MR-J2S-A（汎用インタフェース）タイプ」。定格出力はこの表の「750W用」を W で 750W と書いた（D120 追記7）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J2S_100A",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J2S-100A",
+    "series": "MELSERVO-J2-Superシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_100A",
+    "note": "三菱電機の生産中止のお知らせ（セールスとサービス No.13-20A）のサーボアンプの代替機種の表で、MR-J2S-100A の代替機種は MR-J4-100A。同じ資料で、2015年8月末日をもって受注締切り、修理・部品供給は 2022年8月末日受付分まで。「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」では MR-J2S-A の行が、生産終了時期 2015年8月、修理・部品供給時期 2022年8月、備考「修理、部品供給すべてのサービスを終了しました。」（代替機種の欄はシリーズ名の MR-J4・MR-J3 だけ）。代替機種は「アンプとモータのセットで置換えを前提とした基本代替機種案」で、サーボモータは HC・HA シリーズ（17ビット）から HG シリーズ（22ビット）に変わる。アンプの取付け互換「○」（互換あり）。MR-J2S に内蔵の DC24V 電源は、MR-J4 では外部供給が要る。エンコーダ・入出力信号のケーブルとコネクタ、パラメータの番号も変わる。既設の配線を使うときは、三菱電機システムサービスのリニューアルツールが案内されている。容量はカタログの表で「1kW用」。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "ratedPowerW": 1000,
+      "voltage": "3相200〜230V",
+      "voltClass": 200,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf",
+        "srcNote": "三菱電機「セールスとサービス」No.13-20A「汎用ACサーボMR-J2S/MR-J2Mシリーズ生産中止のお知らせ」（2014年9月。https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf）p.8「2.1.1 サーボアンプ代替機種と互換性」の表（見出し「シリーズ・形名・代替機種形名例・取付け互換・注意事項」、シリーズ AC200V汎用インタフェース）の行「MR-J2S-100A｜MR-J4-100A｜○」。p.4「生産中止対象機種リスト」にも MR-J2S-100A がある。生産中止と修理の時期は p.1、制御回路電源・DC24V電源・サーボモータの違いは p.74「3.1 J2S-J4比較(A/B)」、ケーブルは p.72、外形は p.11。同じ組は「MR-J2Sシリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/other/servo/discon8mrj2smrj4/a0130cb_b.pdf）p.1 の表にもあり、入出力信号のコネクタは同 p.55、パラメータの番号の対応は同 p.57-60。生産終了品（代替機種）の製品一覧は https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_01.html。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/servo/l03001/l03001r.pdf",
+        "srcNote": "三菱電機 MELSERVO-J2-Super カタログ L(名)03001-R（裏表紙の表記「L 03001-R 1202」）p.108 の形名の表の行「MR-J2S-100A」の備考「1kW用」「三相AC200～230V」。主回路電源は p.8 のサーボアンプ仕様の表でも同じ値、指令インタフェースは同じページの見出し「MR-J2S-A（汎用インタフェース）タイプ」。定格出力はこの表の「1kW用」を W で 1000W と書いた（D120 追記7）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J2S_200A",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J2S-200A",
+    "series": "MELSERVO-J2-Superシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_200A",
+    "note": "三菱電機の生産中止のお知らせ（セールスとサービス No.13-20A）のサーボアンプの代替機種の表で、MR-J2S-200A の代替機種は MR-J4-200A。同じ資料で、2015年8月末日をもって受注締切り、修理・部品供給は 2022年8月末日受付分まで。「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」では MR-J2S-A の行が、生産終了時期 2015年8月、修理・部品供給時期 2022年8月、備考「修理、部品供給すべてのサービスを終了しました。」（代替機種の欄はシリーズ名の MR-J4・MR-J3 だけ）。代替機種は「アンプとモータのセットで置換えを前提とした基本代替機種案」で、サーボモータは HC・HA シリーズ（17ビット）から HG シリーズ（22ビット）に変わる。アンプの取付け互換「（注1）」＝「取付け互換はありません。リニューアルツールの取付け板金にて取付け穴をそのまま利用できます。」。MR-J2S に内蔵の DC24V 電源は、MR-J4 では外部供給が要る。エンコーダ・入出力信号のケーブルとコネクタ、パラメータの番号も変わる。既設の配線を使うときは、三菱電機システムサービスのリニューアルツールが案内されている。容量はカタログの表で「2kW用」。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "ratedPowerW": 2000,
+      "voltage": "3相200〜230V",
+      "voltClass": 200,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf",
+        "srcNote": "三菱電機「セールスとサービス」No.13-20A「汎用ACサーボMR-J2S/MR-J2Mシリーズ生産中止のお知らせ」（2014年9月。https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf）p.8「2.1.1 サーボアンプ代替機種と互換性」の表（見出し「シリーズ・形名・代替機種形名例・取付け互換・注意事項」、シリーズ AC200V汎用インタフェース）の行「MR-J2S-200A｜MR-J4-200A｜(注1)」。p.4「生産中止対象機種リスト」にも MR-J2S-200A がある。生産中止と修理の時期は p.1、制御回路電源・DC24V電源・サーボモータの違いは p.74「3.1 J2S-J4比較(A/B)」、ケーブルは p.72、外形は p.11。同じ組は「MR-J2Sシリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/other/servo/discon8mrj2smrj4/a0130cb_b.pdf）p.1 の表にもあり、入出力信号のコネクタは同 p.55、パラメータの番号の対応は同 p.57-60。生産終了品（代替機種）の製品一覧は https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_01.html。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/servo/l03001/l03001r.pdf",
+        "srcNote": "三菱電機 MELSERVO-J2-Super カタログ L(名)03001-R（裏表紙の表記「L 03001-R 1202」）p.108 の形名の表の行「MR-J2S-200A」の備考「2kW用」「三相AC200～230V」。主回路電源は p.8 のサーボアンプ仕様の表でも同じ値、指令インタフェースは同じページの見出し「MR-J2S-A（汎用インタフェース）タイプ」。定格出力はこの表の「2kW用」を W で 2000W と書いた（D120 追記7）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J2S_350A",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J2S-350A",
+    "series": "MELSERVO-J2-Superシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_350A",
+    "note": "三菱電機の生産中止のお知らせ（セールスとサービス No.13-20A）のサーボアンプの代替機種の表で、MR-J2S-350A の代替機種は MR-J4-350A。同じ資料で、2015年8月末日をもって受注締切り、修理・部品供給は 2022年8月末日受付分まで。「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」では MR-J2S-A の行が、生産終了時期 2015年8月、修理・部品供給時期 2022年8月、備考「修理、部品供給すべてのサービスを終了しました。」（代替機種の欄はシリーズ名の MR-J4・MR-J3 だけ）。代替機種は「アンプとモータのセットで置換えを前提とした基本代替機種案」で、サーボモータは HC・HA シリーズ（17ビット）から HG シリーズ（22ビット）に変わる。アンプの取付け互換「（注1）」＝「取付け互換はありません。リニューアルツールの取付け板金にて取付け穴をそのまま利用できます。」。MR-J2S に内蔵の DC24V 電源は、MR-J4 では外部供給が要る。エンコーダ・入出力信号のケーブルとコネクタ、パラメータの番号も変わる。既設の配線を使うときは、三菱電機システムサービスのリニューアルツールが案内されている。容量はカタログの表で「3.5kW用」。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "ratedPowerW": 3500,
+      "voltage": "3相200〜230V",
+      "voltClass": 200,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf",
+        "srcNote": "三菱電機「セールスとサービス」No.13-20A「汎用ACサーボMR-J2S/MR-J2Mシリーズ生産中止のお知らせ」（2014年9月。https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf）p.8「2.1.1 サーボアンプ代替機種と互換性」の表（見出し「シリーズ・形名・代替機種形名例・取付け互換・注意事項」、シリーズ AC200V汎用インタフェース）の行「MR-J2S-350A｜MR-J4-350A｜(注1)」。p.4「生産中止対象機種リスト」にも MR-J2S-350A がある。生産中止と修理の時期は p.1、制御回路電源・DC24V電源・サーボモータの違いは p.74「3.1 J2S-J4比較(A/B)」、ケーブルは p.72、外形は p.11。同じ組は「MR-J2Sシリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/other/servo/discon8mrj2smrj4/a0130cb_b.pdf）p.1 の表にもあり、入出力信号のコネクタは同 p.55、パラメータの番号の対応は同 p.57-60。生産終了品（代替機種）の製品一覧は https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_01.html。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/servo/l03001/l03001r.pdf",
+        "srcNote": "三菱電機 MELSERVO-J2-Super カタログ L(名)03001-R（裏表紙の表記「L 03001-R 1202」）p.108 の形名の表の行「MR-J2S-350A」の備考「3.5kW用」「三相AC200～230V」。主回路電源は p.8 のサーボアンプ仕様の表でも同じ値、指令インタフェースは同じページの見出し「MR-J2S-A（汎用インタフェース）タイプ」。定格出力はこの表の「3.5kW用」を W で 3500W と書いた（D120 追記7）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J2S_500A",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J2S-500A",
+    "series": "MELSERVO-J2-Superシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_500A",
+    "note": "三菱電機の生産中止のお知らせ（セールスとサービス No.13-20A）のサーボアンプの代替機種の表で、MR-J2S-500A の代替機種は MR-J4-500A。同じ資料で、2015年8月末日をもって受注締切り、修理・部品供給は 2022年8月末日受付分まで。「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」では MR-J2S-A の行が、生産終了時期 2015年8月、修理・部品供給時期 2022年8月、備考「修理、部品供給すべてのサービスを終了しました。」（代替機種の欄はシリーズ名の MR-J4・MR-J3 だけ）。代替機種は「アンプとモータのセットで置換えを前提とした基本代替機種案」で、サーボモータは HC・HA シリーズ（17ビット）から HG シリーズ（22ビット）に変わる。アンプの取付け互換「（注1）」＝「取付け互換はありません。リニューアルツールの取付け板金にて取付け穴をそのまま利用できます。」。MR-J2S に内蔵の DC24V 電源は、MR-J4 では外部供給が要る。エンコーダ・入出力信号のケーブルとコネクタ、パラメータの番号も変わる。既設の配線を使うときは、三菱電機システムサービスのリニューアルツールが案内されている。容量はカタログの表で「5kW用」。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "ratedPowerW": 5000,
+      "voltage": "3相200〜230V",
+      "voltClass": 200,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf",
+        "srcNote": "三菱電機「セールスとサービス」No.13-20A「汎用ACサーボMR-J2S/MR-J2Mシリーズ生産中止のお知らせ」（2014年9月。https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf）p.8「2.1.1 サーボアンプ代替機種と互換性」の表（見出し「シリーズ・形名・代替機種形名例・取付け互換・注意事項」、シリーズ AC200V汎用インタフェース）の行「MR-J2S-500A｜MR-J4-500A｜(注1)」。p.4「生産中止対象機種リスト」にも MR-J2S-500A がある。生産中止と修理の時期は p.1、制御回路電源・DC24V電源・サーボモータの違いは p.74「3.1 J2S-J4比較(A/B)」、ケーブルは p.72、外形は p.11。同じ組は「MR-J2Sシリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/other/servo/discon8mrj2smrj4/a0130cb_b.pdf）p.1 の表にもあり、入出力信号のコネクタは同 p.55、パラメータの番号の対応は同 p.57-60。生産終了品（代替機種）の製品一覧は https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_01.html。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/servo/l03001/l03001r.pdf",
+        "srcNote": "三菱電機 MELSERVO-J2-Super カタログ L(名)03001-R（裏表紙の表記「L 03001-R 1202」）p.108 の形名の表の行「MR-J2S-500A」の備考「5kW用」「三相AC200～230V」。主回路電源は p.8 のサーボアンプ仕様の表でも同じ値、指令インタフェースは同じページの見出し「MR-J2S-A（汎用インタフェース）タイプ」。定格出力はこの表の「5kW用」を W で 5000W と書いた（D120 追記7）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J2S_700A",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J2S-700A",
+    "series": "MELSERVO-J2-Superシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_700A",
+    "note": "三菱電機の生産中止のお知らせ（セールスとサービス No.13-20A）のサーボアンプの代替機種の表で、MR-J2S-700A の代替機種は MR-J4-700A。同じ資料で、2015年8月末日をもって受注締切り、修理・部品供給は 2022年8月末日受付分まで。「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」では MR-J2S-A の行が、生産終了時期 2015年8月、修理・部品供給時期 2022年8月、備考「修理、部品供給すべてのサービスを終了しました。」（代替機種の欄はシリーズ名の MR-J4・MR-J3 だけ）。代替機種は「アンプとモータのセットで置換えを前提とした基本代替機種案」で、サーボモータは HC・HA シリーズ（17ビット）から HG シリーズ（22ビット）に変わる。アンプの取付け互換「（注1）」＝「取付け互換はありません。リニューアルツールの取付け板金にて取付け穴をそのまま利用できます。」。MR-J2S に内蔵の DC24V 電源は、MR-J4 では外部供給が要る。エンコーダ・入出力信号のケーブルとコネクタ、パラメータの番号も変わる。既設の配線を使うときは、三菱電機システムサービスのリニューアルツールが案内されている。容量はカタログの表で「7kW用」。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "ratedPowerW": 7000,
+      "voltage": "3相200〜230V",
+      "voltClass": 200,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf",
+        "srcNote": "三菱電機「セールスとサービス」No.13-20A「汎用ACサーボMR-J2S/MR-J2Mシリーズ生産中止のお知らせ」（2014年9月。https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf）p.8「2.1.1 サーボアンプ代替機種と互換性」の表（見出し「シリーズ・形名・代替機種形名例・取付け互換・注意事項」、シリーズ AC200V汎用インタフェース）の行「MR-J2S-700A｜MR-J4-700A｜(注1)」。p.4「生産中止対象機種リスト」にも MR-J2S-700A がある。生産中止と修理の時期は p.1、制御回路電源・DC24V電源・サーボモータの違いは p.74「3.1 J2S-J4比較(A/B)」、ケーブルは p.72、外形は p.11。同じ組は「MR-J2Sシリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/other/servo/discon8mrj2smrj4/a0130cb_b.pdf）p.1 の表にもあり、入出力信号のコネクタは同 p.55、パラメータの番号の対応は同 p.57-60。生産終了品（代替機種）の製品一覧は https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_01.html。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/servo/l03001/l03001r.pdf",
+        "srcNote": "三菱電機 MELSERVO-J2-Super カタログ L(名)03001-R（裏表紙の表記「L 03001-R 1202」）p.108 の形名の表の行「MR-J2S-700A」の備考「7kW用」「三相AC200～230V」。主回路電源は p.8 のサーボアンプ仕様の表でも同じ値、指令インタフェースは同じページの見出し「MR-J2S-A（汎用インタフェース）タイプ」。定格出力はこの表の「7kW用」を W で 7000W と書いた（D120 追記7）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J2S_11KA",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J2S-11KA",
+    "series": "MELSERVO-J2-Superシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_11KA",
+    "note": "三菱電機の生産中止のお知らせ（セールスとサービス No.13-20A）のサーボアンプの代替機種の表で、MR-J2S-11KA の代替機種は MR-J4-11KA。同じ資料で、2015年8月末日をもって受注締切り、修理・部品供給は 2022年8月末日受付分まで。「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」では MR-J2S-A の行が、生産終了時期 2015年8月、修理・部品供給時期 2022年8月、備考「修理、部品供給すべてのサービスを終了しました。」（代替機種の欄はシリーズ名の MR-J4・MR-J3 だけ）。代替機種は「アンプとモータのセットで置換えを前提とした基本代替機種案」で、サーボモータは HC・HA シリーズ（17ビット）から HG シリーズ（22ビット）に変わる。アンプの取付け互換「（注1）」＝「取付け互換はありません。リニューアルツールの取付け板金にて取付け穴をそのまま利用できます。」。MR-J2S に内蔵の DC24V 電源は、MR-J4 では外部供給が要る。エンコーダ・入出力信号のケーブルとコネクタ、パラメータの番号も変わる。既設の配線を使うときは、三菱電機システムサービスのリニューアルツールが案内されている。容量はカタログの表で「11kW用」。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "ratedPowerW": 11000,
+      "voltage": "3相200〜230V",
+      "voltClass": 200,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf",
+        "srcNote": "三菱電機「セールスとサービス」No.13-20A「汎用ACサーボMR-J2S/MR-J2Mシリーズ生産中止のお知らせ」（2014年9月。https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf）p.8「2.1.1 サーボアンプ代替機種と互換性」の表（見出し「シリーズ・形名・代替機種形名例・取付け互換・注意事項」、シリーズ AC200V汎用インタフェース）の行「MR-J2S-11KA｜MR-J4-11KA｜(注1)」。p.4「生産中止対象機種リスト」にも MR-J2S-11KA がある。生産中止と修理の時期は p.1、制御回路電源・DC24V電源・サーボモータの違いは p.74「3.1 J2S-J4比較(A/B)」、ケーブルは p.72、外形は p.11。同じ組は「MR-J2Sシリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/other/servo/discon8mrj2smrj4/a0130cb_b.pdf）p.1 の表にもあり、入出力信号のコネクタは同 p.55、パラメータの番号の対応は同 p.57-60。生産終了品（代替機種）の製品一覧は https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_01.html。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/servo/l03001/l03001r.pdf",
+        "srcNote": "三菱電機 MELSERVO-J2-Super カタログ L(名)03001-R（裏表紙の表記「L 03001-R 1202」）p.108 の形名の表の行「MR-J2S-11KA」の備考「11kW用」「三相AC200～230V」。主回路電源は p.8 のサーボアンプ仕様の表でも同じ値、指令インタフェースは同じページの見出し「MR-J2S-A（汎用インタフェース）タイプ」。定格出力はこの表の「11kW用」を W で 11000W と書いた（D120 追記7）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J2S_15KA",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J2S-15KA",
+    "series": "MELSERVO-J2-Superシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_15KA",
+    "note": "三菱電機の生産中止のお知らせ（セールスとサービス No.13-20A）のサーボアンプの代替機種の表で、MR-J2S-15KA の代替機種は MR-J4-15KA。同じ資料で、2015年8月末日をもって受注締切り、修理・部品供給は 2022年8月末日受付分まで。「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」では MR-J2S-A の行が、生産終了時期 2015年8月、修理・部品供給時期 2022年8月、備考「修理、部品供給すべてのサービスを終了しました。」（代替機種の欄はシリーズ名の MR-J4・MR-J3 だけ）。代替機種は「アンプとモータのセットで置換えを前提とした基本代替機種案」で、サーボモータは HC・HA シリーズ（17ビット）から HG シリーズ（22ビット）に変わる。アンプの取付け互換「（注1）」＝「取付け互換はありません。リニューアルツールの取付け板金にて取付け穴をそのまま利用できます。」。MR-J2S に内蔵の DC24V 電源は、MR-J4 では外部供給が要る。エンコーダ・入出力信号のケーブルとコネクタ、パラメータの番号も変わる。既設の配線を使うときは、三菱電機システムサービスのリニューアルツールが案内されている。容量はカタログの表で「15kW用」。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "ratedPowerW": 15000,
+      "voltage": "3相200〜230V",
+      "voltClass": 200,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf",
+        "srcNote": "三菱電機「セールスとサービス」No.13-20A「汎用ACサーボMR-J2S/MR-J2Mシリーズ生産中止のお知らせ」（2014年9月。https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf）p.8「2.1.1 サーボアンプ代替機種と互換性」の表（見出し「シリーズ・形名・代替機種形名例・取付け互換・注意事項」、シリーズ AC200V汎用インタフェース）の行「MR-J2S-15KA｜MR-J4-15KA｜(注1)」。p.4「生産中止対象機種リスト」にも MR-J2S-15KA がある。生産中止と修理の時期は p.1、制御回路電源・DC24V電源・サーボモータの違いは p.74「3.1 J2S-J4比較(A/B)」、ケーブルは p.72、外形は p.11。同じ組は「MR-J2Sシリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/other/servo/discon8mrj2smrj4/a0130cb_b.pdf）p.1 の表にもあり、入出力信号のコネクタは同 p.55、パラメータの番号の対応は同 p.57-60。生産終了品（代替機種）の製品一覧は https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_01.html。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/servo/l03001/l03001r.pdf",
+        "srcNote": "三菱電機 MELSERVO-J2-Super カタログ L(名)03001-R（裏表紙の表記「L 03001-R 1202」）p.108 の形名の表の行「MR-J2S-15KA」の備考「15kW用」「三相AC200～230V」。主回路電源は p.8 のサーボアンプ仕様の表でも同じ値、指令インタフェースは同じページの見出し「MR-J2S-A（汎用インタフェース）タイプ」。定格出力はこの表の「15kW用」を W で 15000W と書いた（D120 追記7）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J2S_22KA",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J2S-22KA",
+    "series": "MELSERVO-J2-Superシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_22KA",
+    "note": "三菱電機の生産中止のお知らせ（セールスとサービス No.13-20A）のサーボアンプの代替機種の表で、MR-J2S-22KA の代替機種は MR-J4-22KA。同じ資料で、2015年8月末日をもって受注締切り、修理・部品供給は 2022年8月末日受付分まで。「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」では MR-J2S-A の行が、生産終了時期 2015年8月、修理・部品供給時期 2022年8月、備考「修理、部品供給すべてのサービスを終了しました。」（代替機種の欄はシリーズ名の MR-J4・MR-J3 だけ）。代替機種は「アンプとモータのセットで置換えを前提とした基本代替機種案」で、サーボモータは HC・HA シリーズ（17ビット）から HG シリーズ（22ビット）に変わる。アンプの取付け互換「（注1）」＝「取付け互換はありません。リニューアルツールの取付け板金にて取付け穴をそのまま利用できます。」。MR-J2S に内蔵の DC24V 電源は、MR-J4 では外部供給が要る。エンコーダ・入出力信号のケーブルとコネクタ、パラメータの番号も変わる。既設の配線を使うときは、三菱電機システムサービスのリニューアルツールが案内されている。容量はカタログの表で「22kW用」。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "ratedPowerW": 22000,
+      "voltage": "3相200〜230V",
+      "voltClass": 200,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf",
+        "srcNote": "三菱電機「セールスとサービス」No.13-20A「汎用ACサーボMR-J2S/MR-J2Mシリーズ生産中止のお知らせ」（2014年9月。https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf）p.8「2.1.1 サーボアンプ代替機種と互換性」の表（見出し「シリーズ・形名・代替機種形名例・取付け互換・注意事項」、シリーズ AC200V汎用インタフェース）の行「MR-J2S-22KA｜MR-J4-22KA｜(注1)」。p.4「生産中止対象機種リスト」にも MR-J2S-22KA がある。生産中止と修理の時期は p.1、制御回路電源・DC24V電源・サーボモータの違いは p.74「3.1 J2S-J4比較(A/B)」、ケーブルは p.72、外形は p.11。同じ組は「MR-J2Sシリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/other/servo/discon8mrj2smrj4/a0130cb_b.pdf）p.1 の表にもあり、入出力信号のコネクタは同 p.55、パラメータの番号の対応は同 p.57-60。生産終了品（代替機種）の製品一覧は https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_01.html。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/servo/l03001/l03001r.pdf",
+        "srcNote": "三菱電機 MELSERVO-J2-Super カタログ L(名)03001-R（裏表紙の表記「L 03001-R 1202」）p.108 の形名の表の行「MR-J2S-22KA」の備考「22kW用」「三相AC200～230V」。主回路電源は p.8 のサーボアンプ仕様の表でも同じ値、指令インタフェースは同じページの見出し「MR-J2S-A（汎用インタフェース）タイプ」。定格出力はこの表の「22kW用」を W で 22000W と書いた（D120 追記7）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J2S_60A4",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J2S-60A4",
+    "series": "MELSERVO-J2-Superシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_60A4",
+    "note": "三菱電機の生産中止のお知らせ（セールスとサービス No.13-20A）のサーボアンプの代替機種の表で、MR-J2S-60A4 の代替機種は MR-J4-60A4。同じ資料で、2015年8月末日をもって受注締切り、修理・部品供給は 2022年8月末日受付分まで。「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」では MR-J2S-A の行が、生産終了時期 2015年8月、修理・部品供給時期 2022年8月、備考「修理、部品供給すべてのサービスを終了しました。」（代替機種の欄はシリーズ名の MR-J4・MR-J3 だけ）。代替機種は「アンプとモータのセットで置換えを前提とした基本代替機種案」で、サーボモータは HC・HA シリーズ（17ビット）から HG シリーズ（22ビット）に変わる。アンプの取付け互換「（注1）」＝「取付け互換はありません。リニューアルツールにて取付け板金を対応予定です。」（2014年9月の資料の記載。今の対応は読み取れない）。制御回路電源が、MR-J2S は DC24V、MR-J4 は単相AC380～480V に変わる。MR-J2S に内蔵の DC24V 電源は、MR-J4 では外部供給が要る。エンコーダ・入出力信号のケーブルとコネクタ、パラメータの番号も変わる。既設の配線を使うときは、三菱電機システムサービスのリニューアルツールが案内されている。容量はカタログの表で「600W用」。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "ratedPowerW": 600,
+      "voltage": "3相380〜480V",
+      "voltClass": 400,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf",
+        "srcNote": "三菱電機「セールスとサービス」No.13-20A「汎用ACサーボMR-J2S/MR-J2Mシリーズ生産中止のお知らせ」（2014年9月。https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf）p.8「2.1.1 サーボアンプ代替機種と互換性」の表（見出し「シリーズ・形名・代替機種形名例・取付け互換・注意事項」、シリーズ AC400V汎用インタフェース）の行「MR-J2S-60A4｜MR-J4-60A4｜(注1)」。p.4「生産中止対象機種リスト」にも MR-J2S-60A4 がある。生産中止と修理の時期は p.1、制御回路電源・DC24V電源・サーボモータの違いは p.74「3.1 J2S-J4比較(A/B)」、ケーブルは p.72、外形は p.12。同じ組は「MR-J2Sシリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/other/servo/discon8mrj2smrj4/a0130cb_b.pdf）p.2 の表にもあり、入出力信号のコネクタは同 p.55、パラメータの番号の対応は同 p.57-60。生産終了品（代替機種）の製品一覧は https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_01.html。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/servo/l03001/l03001r.pdf",
+        "srcNote": "三菱電機 MELSERVO-J2-Super カタログ L(名)03001-R（裏表紙の表記「L 03001-R 1202」）p.108 の形名の表の行「MR-J2S-60A4」の備考「600W用」「三相AC380～480V」。主回路電源は p.9 のサーボアンプ仕様の表でも同じ値、指令インタフェースは同じページの見出し「MR-J2S-A（汎用インタフェース）タイプ」。定格出力はこの表の「600W用」を W で 600W と書いた（D120 追記7）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J2S_100A4",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J2S-100A4",
+    "series": "MELSERVO-J2-Superシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_100A4",
+    "note": "三菱電機の生産中止のお知らせ（セールスとサービス No.13-20A）のサーボアンプの代替機種の表で、MR-J2S-100A4 の代替機種は MR-J4-100A4。同じ資料で、2015年8月末日をもって受注締切り、修理・部品供給は 2022年8月末日受付分まで。「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」では MR-J2S-A の行が、生産終了時期 2015年8月、修理・部品供給時期 2022年8月、備考「修理、部品供給すべてのサービスを終了しました。」（代替機種の欄はシリーズ名の MR-J4・MR-J3 だけ）。代替機種は「アンプとモータのセットで置換えを前提とした基本代替機種案」で、サーボモータは HC・HA シリーズ（17ビット）から HG シリーズ（22ビット）に変わる。アンプの取付け互換「（注1）」＝「取付け互換はありません。リニューアルツールにて取付け板金を対応予定です。」（2014年9月の資料の記載。今の対応は読み取れない）。制御回路電源が、MR-J2S は DC24V、MR-J4 は単相AC380～480V に変わる。MR-J2S に内蔵の DC24V 電源は、MR-J4 では外部供給が要る。エンコーダ・入出力信号のケーブルとコネクタ、パラメータの番号も変わる。既設の配線を使うときは、三菱電機システムサービスのリニューアルツールが案内されている。容量はカタログの表で「1kW用」。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "ratedPowerW": 1000,
+      "voltage": "3相380〜480V",
+      "voltClass": 400,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf",
+        "srcNote": "三菱電機「セールスとサービス」No.13-20A「汎用ACサーボMR-J2S/MR-J2Mシリーズ生産中止のお知らせ」（2014年9月。https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf）p.8「2.1.1 サーボアンプ代替機種と互換性」の表（見出し「シリーズ・形名・代替機種形名例・取付け互換・注意事項」、シリーズ AC400V汎用インタフェース）の行「MR-J2S-100A4｜MR-J4-100A4｜(注1)」。p.4「生産中止対象機種リスト」にも MR-J2S-100A4 がある。生産中止と修理の時期は p.1、制御回路電源・DC24V電源・サーボモータの違いは p.74「3.1 J2S-J4比較(A/B)」、ケーブルは p.72、外形は p.12。同じ組は「MR-J2Sシリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/other/servo/discon8mrj2smrj4/a0130cb_b.pdf）p.2 の表にもあり、入出力信号のコネクタは同 p.55、パラメータの番号の対応は同 p.57-60。生産終了品（代替機種）の製品一覧は https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_01.html。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/servo/l03001/l03001r.pdf",
+        "srcNote": "三菱電機 MELSERVO-J2-Super カタログ L(名)03001-R（裏表紙の表記「L 03001-R 1202」）p.108 の形名の表の行「MR-J2S-100A4」の備考「1kW用」「三相AC380～480V」。主回路電源は p.9 のサーボアンプ仕様の表でも同じ値、指令インタフェースは同じページの見出し「MR-J2S-A（汎用インタフェース）タイプ」。定格出力はこの表の「1kW用」を W で 1000W と書いた（D120 追記7）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J2S_200A4",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J2S-200A4",
+    "series": "MELSERVO-J2-Superシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_200A4",
+    "note": "三菱電機の生産中止のお知らせ（セールスとサービス No.13-20A）のサーボアンプの代替機種の表で、MR-J2S-200A4 の代替機種は MR-J4-200A4。同じ資料で、2015年8月末日をもって受注締切り、修理・部品供給は 2022年8月末日受付分まで。「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」では MR-J2S-A の行が、生産終了時期 2015年8月、修理・部品供給時期 2022年8月、備考「修理、部品供給すべてのサービスを終了しました。」（代替機種の欄はシリーズ名の MR-J4・MR-J3 だけ）。代替機種は「アンプとモータのセットで置換えを前提とした基本代替機種案」で、サーボモータは HC・HA シリーズ（17ビット）から HG シリーズ（22ビット）に変わる。アンプの取付け互換「（注1）」＝「取付け互換はありません。リニューアルツールにて取付け板金を対応予定です。」（2014年9月の資料の記載。今の対応は読み取れない）。制御回路電源が、MR-J2S は DC24V、MR-J4 は単相AC380～480V に変わる。MR-J2S に内蔵の DC24V 電源は、MR-J4 では外部供給が要る。エンコーダ・入出力信号のケーブルとコネクタ、パラメータの番号も変わる。既設の配線を使うときは、三菱電機システムサービスのリニューアルツールが案内されている。容量はカタログの表で「2kW用」。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "ratedPowerW": 2000,
+      "voltage": "3相380〜480V",
+      "voltClass": 400,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf",
+        "srcNote": "三菱電機「セールスとサービス」No.13-20A「汎用ACサーボMR-J2S/MR-J2Mシリーズ生産中止のお知らせ」（2014年9月。https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf）p.8「2.1.1 サーボアンプ代替機種と互換性」の表（見出し「シリーズ・形名・代替機種形名例・取付け互換・注意事項」、シリーズ AC400V汎用インタフェース）の行「MR-J2S-200A4｜MR-J4-200A4｜(注1)」。p.4「生産中止対象機種リスト」にも MR-J2S-200A4 がある。生産中止と修理の時期は p.1、制御回路電源・DC24V電源・サーボモータの違いは p.74「3.1 J2S-J4比較(A/B)」、ケーブルは p.72、外形は p.12。同じ組は「MR-J2Sシリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/other/servo/discon8mrj2smrj4/a0130cb_b.pdf）p.2 の表にもあり、入出力信号のコネクタは同 p.55、パラメータの番号の対応は同 p.57-60。生産終了品（代替機種）の製品一覧は https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_01.html。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/servo/l03001/l03001r.pdf",
+        "srcNote": "三菱電機 MELSERVO-J2-Super カタログ L(名)03001-R（裏表紙の表記「L 03001-R 1202」）p.108 の形名の表の行「MR-J2S-200A4」の備考「2kW用」「三相AC380～480V」。主回路電源は p.9 のサーボアンプ仕様の表でも同じ値、指令インタフェースは同じページの見出し「MR-J2S-A（汎用インタフェース）タイプ」。定格出力はこの表の「2kW用」を W で 2000W と書いた（D120 追記7）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J2S_350A4",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J2S-350A4",
+    "series": "MELSERVO-J2-Superシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_350A4",
+    "note": "三菱電機の生産中止のお知らせ（セールスとサービス No.13-20A）のサーボアンプの代替機種の表で、MR-J2S-350A4 の代替機種は MR-J4-350A4。同じ資料で、2015年8月末日をもって受注締切り、修理・部品供給は 2022年8月末日受付分まで。「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」では MR-J2S-A の行が、生産終了時期 2015年8月、修理・部品供給時期 2022年8月、備考「修理、部品供給すべてのサービスを終了しました。」（代替機種の欄はシリーズ名の MR-J4・MR-J3 だけ）。代替機種は「アンプとモータのセットで置換えを前提とした基本代替機種案」で、サーボモータは HC・HA シリーズ（17ビット）から HG シリーズ（22ビット）に変わる。アンプの取付け互換「（注1）」＝「取付け互換はありません。リニューアルツールにて取付け板金を対応予定です。」（2014年9月の資料の記載。今の対応は読み取れない）。制御回路電源が、MR-J2S は DC24V、MR-J4 は単相AC380～480V に変わる。MR-J2S に内蔵の DC24V 電源は、MR-J4 では外部供給が要る。エンコーダ・入出力信号のケーブルとコネクタ、パラメータの番号も変わる。既設の配線を使うときは、三菱電機システムサービスのリニューアルツールが案内されている。容量はカタログの表で「3.5kW用」。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "ratedPowerW": 3500,
+      "voltage": "3相380〜480V",
+      "voltClass": 400,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf",
+        "srcNote": "三菱電機「セールスとサービス」No.13-20A「汎用ACサーボMR-J2S/MR-J2Mシリーズ生産中止のお知らせ」（2014年9月。https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf）p.8「2.1.1 サーボアンプ代替機種と互換性」の表（見出し「シリーズ・形名・代替機種形名例・取付け互換・注意事項」、シリーズ AC400V汎用インタフェース）の行「MR-J2S-350A4｜MR-J4-350A4｜(注1)」。p.4「生産中止対象機種リスト」にも MR-J2S-350A4 がある。生産中止と修理の時期は p.1、制御回路電源・DC24V電源・サーボモータの違いは p.74「3.1 J2S-J4比較(A/B)」、ケーブルは p.72、外形は p.12。同じ組は「MR-J2Sシリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/other/servo/discon8mrj2smrj4/a0130cb_b.pdf）p.2 の表にもあり、入出力信号のコネクタは同 p.55、パラメータの番号の対応は同 p.57-60。生産終了品（代替機種）の製品一覧は https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_01.html。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/servo/l03001/l03001r.pdf",
+        "srcNote": "三菱電機 MELSERVO-J2-Super カタログ L(名)03001-R（裏表紙の表記「L 03001-R 1202」）p.108 の形名の表の行「MR-J2S-350A4」の備考「3.5kW用」「三相AC380～480V」。主回路電源は p.9 のサーボアンプ仕様の表でも同じ値、指令インタフェースは同じページの見出し「MR-J2S-A（汎用インタフェース）タイプ」。定格出力はこの表の「3.5kW用」を W で 3500W と書いた（D120 追記7）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J2S_500A4",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J2S-500A4",
+    "series": "MELSERVO-J2-Superシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_500A4",
+    "note": "三菱電機の生産中止のお知らせ（セールスとサービス No.13-20A）のサーボアンプの代替機種の表で、MR-J2S-500A4 の代替機種は MR-J4-500A4。同じ資料で、2015年8月末日をもって受注締切り、修理・部品供給は 2022年8月末日受付分まで。「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」では MR-J2S-A の行が、生産終了時期 2015年8月、修理・部品供給時期 2022年8月、備考「修理、部品供給すべてのサービスを終了しました。」（代替機種の欄はシリーズ名の MR-J4・MR-J3 だけ）。代替機種は「アンプとモータのセットで置換えを前提とした基本代替機種案」で、サーボモータは HC・HA シリーズ（17ビット）から HG シリーズ（22ビット）に変わる。アンプの取付け互換「○」（互換あり）。制御回路電源が、MR-J2S は DC24V、MR-J4 は単相AC380～480V に変わる。MR-J2S に内蔵の DC24V 電源は、MR-J4 では外部供給が要る。エンコーダ・入出力信号のケーブルとコネクタ、パラメータの番号も変わる。既設の配線を使うときは、三菱電機システムサービスのリニューアルツールが案内されている。容量はカタログの表で「5kW用」。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "ratedPowerW": 5000,
+      "voltage": "3相380〜480V",
+      "voltClass": 400,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf",
+        "srcNote": "三菱電機「セールスとサービス」No.13-20A「汎用ACサーボMR-J2S/MR-J2Mシリーズ生産中止のお知らせ」（2014年9月。https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf）p.8「2.1.1 サーボアンプ代替機種と互換性」の表（見出し「シリーズ・形名・代替機種形名例・取付け互換・注意事項」、シリーズ AC400V汎用インタフェース）の行「MR-J2S-500A4｜MR-J4-500A4｜○」。p.4「生産中止対象機種リスト」にも MR-J2S-500A4 がある。生産中止と修理の時期は p.1、制御回路電源・DC24V電源・サーボモータの違いは p.74「3.1 J2S-J4比較(A/B)」、ケーブルは p.72、外形は p.12。同じ組は「MR-J2Sシリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/other/servo/discon8mrj2smrj4/a0130cb_b.pdf）p.2 の表にもあり、入出力信号のコネクタは同 p.55、パラメータの番号の対応は同 p.57-60。生産終了品（代替機種）の製品一覧は https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_01.html。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/servo/l03001/l03001r.pdf",
+        "srcNote": "三菱電機 MELSERVO-J2-Super カタログ L(名)03001-R（裏表紙の表記「L 03001-R 1202」）p.108 の形名の表の行「MR-J2S-500A4」の備考「5kW用」「三相AC380～480V」。主回路電源は p.9 のサーボアンプ仕様の表でも同じ値、指令インタフェースは同じページの見出し「MR-J2S-A（汎用インタフェース）タイプ」。定格出力はこの表の「5kW用」を W で 5000W と書いた（D120 追記7）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J2S_700A4",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J2S-700A4",
+    "series": "MELSERVO-J2-Superシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_700A4",
+    "note": "三菱電機の生産中止のお知らせ（セールスとサービス No.13-20A）のサーボアンプの代替機種の表で、MR-J2S-700A4 の代替機種は MR-J4-700A4。同じ資料で、2015年8月末日をもって受注締切り、修理・部品供給は 2022年8月末日受付分まで。「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」では MR-J2S-A の行が、生産終了時期 2015年8月、修理・部品供給時期 2022年8月、備考「修理、部品供給すべてのサービスを終了しました。」（代替機種の欄はシリーズ名の MR-J4・MR-J3 だけ）。代替機種は「アンプとモータのセットで置換えを前提とした基本代替機種案」で、サーボモータは HC・HA シリーズ（17ビット）から HG シリーズ（22ビット）に変わる。アンプの取付け互換「（注1）」＝「取付け互換はありません。リニューアルツールにて取付け板金を対応予定です。」（2014年9月の資料の記載。今の対応は読み取れない）。制御回路電源が、MR-J2S は DC24V、MR-J4 は単相AC380～480V に変わる。MR-J2S に内蔵の DC24V 電源は、MR-J4 では外部供給が要る。エンコーダ・入出力信号のケーブルとコネクタ、パラメータの番号も変わる。既設の配線を使うときは、三菱電機システムサービスのリニューアルツールが案内されている。容量はカタログの表で「7kW用」。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "ratedPowerW": 7000,
+      "voltage": "3相380〜480V",
+      "voltClass": 400,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf",
+        "srcNote": "三菱電機「セールスとサービス」No.13-20A「汎用ACサーボMR-J2S/MR-J2Mシリーズ生産中止のお知らせ」（2014年9月。https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf）p.8「2.1.1 サーボアンプ代替機種と互換性」の表（見出し「シリーズ・形名・代替機種形名例・取付け互換・注意事項」、シリーズ AC400V汎用インタフェース）の行「MR-J2S-700A4｜MR-J4-700A4｜(注1)」。p.4「生産中止対象機種リスト」にも MR-J2S-700A4 がある。生産中止と修理の時期は p.1、制御回路電源・DC24V電源・サーボモータの違いは p.74「3.1 J2S-J4比較(A/B)」、ケーブルは p.72、外形は p.12。同じ組は「MR-J2Sシリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/other/servo/discon8mrj2smrj4/a0130cb_b.pdf）p.2 の表にもあり、入出力信号のコネクタは同 p.55、パラメータの番号の対応は同 p.57-60。生産終了品（代替機種）の製品一覧は https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_01.html。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/servo/l03001/l03001r.pdf",
+        "srcNote": "三菱電機 MELSERVO-J2-Super カタログ L(名)03001-R（裏表紙の表記「L 03001-R 1202」）p.108 の形名の表の行「MR-J2S-700A4」の備考「7kW用」「三相AC380～480V」。主回路電源は p.9 のサーボアンプ仕様の表でも同じ値、指令インタフェースは同じページの見出し「MR-J2S-A（汎用インタフェース）タイプ」。定格出力はこの表の「7kW用」を W で 7000W と書いた（D120 追記7）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J2S_11KA4",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J2S-11KA4",
+    "series": "MELSERVO-J2-Superシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_11KA4",
+    "note": "三菱電機の生産中止のお知らせ（セールスとサービス No.13-20A）のサーボアンプの代替機種の表で、MR-J2S-11KA4 の代替機種は MR-J4-11KA4。同じ資料で、2015年8月末日をもって受注締切り、修理・部品供給は 2022年8月末日受付分まで。「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」では MR-J2S-A の行が、生産終了時期 2015年8月、修理・部品供給時期 2022年8月、備考「修理、部品供給すべてのサービスを終了しました。」（代替機種の欄はシリーズ名の MR-J4・MR-J3 だけ）。代替機種は「アンプとモータのセットで置換えを前提とした基本代替機種案」で、サーボモータは HC・HA シリーズ（17ビット）から HG シリーズ（22ビット）に変わる。アンプの取付け互換「（注1）」＝「取付け互換はありません。リニューアルツールにて取付け板金を対応予定です。」（2014年9月の資料の記載。今の対応は読み取れない）。MR-J2S に内蔵の DC24V 電源は、MR-J4 では外部供給が要る。エンコーダ・入出力信号のケーブルとコネクタ、パラメータの番号も変わる。既設の配線を使うときは、三菱電機システムサービスのリニューアルツールが案内されている。容量はカタログの表で「11kW用」。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "ratedPowerW": 11000,
+      "voltage": "3相380〜480V",
+      "voltClass": 400,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf",
+        "srcNote": "三菱電機「セールスとサービス」No.13-20A「汎用ACサーボMR-J2S/MR-J2Mシリーズ生産中止のお知らせ」（2014年9月。https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf）p.8「2.1.1 サーボアンプ代替機種と互換性」の表（見出し「シリーズ・形名・代替機種形名例・取付け互換・注意事項」、シリーズ AC400V汎用インタフェース）の行「MR-J2S-11KA4｜MR-J4-11KA4｜(注1)」。p.4「生産中止対象機種リスト」にも MR-J2S-11KA4 がある。生産中止と修理の時期は p.1、制御回路電源・DC24V電源・サーボモータの違いは p.74「3.1 J2S-J4比較(A/B)」、ケーブルは p.72、外形は p.12。同じ組は「MR-J2Sシリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/other/servo/discon8mrj2smrj4/a0130cb_b.pdf）p.2 の表にもあり、入出力信号のコネクタは同 p.55、パラメータの番号の対応は同 p.57-60。生産終了品（代替機種）の製品一覧は https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_01.html。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/servo/l03001/l03001r.pdf",
+        "srcNote": "三菱電機 MELSERVO-J2-Super カタログ L(名)03001-R（裏表紙の表記「L 03001-R 1202」）p.108 の形名の表の行「MR-J2S-11KA4」の備考「11kW用」「三相AC380～480V」。主回路電源は p.9 のサーボアンプ仕様の表でも同じ値、指令インタフェースは同じページの見出し「MR-J2S-A（汎用インタフェース）タイプ」。定格出力はこの表の「11kW用」を W で 11000W と書いた（D120 追記7）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J2S_15KA4",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J2S-15KA4",
+    "series": "MELSERVO-J2-Superシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_15KA4",
+    "note": "三菱電機の生産中止のお知らせ（セールスとサービス No.13-20A）のサーボアンプの代替機種の表で、MR-J2S-15KA4 の代替機種は MR-J4-15KA4。同じ資料で、2015年8月末日をもって受注締切り、修理・部品供給は 2022年8月末日受付分まで。「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」では MR-J2S-A の行が、生産終了時期 2015年8月、修理・部品供給時期 2022年8月、備考「修理、部品供給すべてのサービスを終了しました。」（代替機種の欄はシリーズ名の MR-J4・MR-J3 だけ）。代替機種は「アンプとモータのセットで置換えを前提とした基本代替機種案」で、サーボモータは HC・HA シリーズ（17ビット）から HG シリーズ（22ビット）に変わる。アンプの取付け互換「（注1）」＝「取付け互換はありません。リニューアルツールにて取付け板金を対応予定です。」（2014年9月の資料の記載。今の対応は読み取れない）。MR-J2S に内蔵の DC24V 電源は、MR-J4 では外部供給が要る。エンコーダ・入出力信号のケーブルとコネクタ、パラメータの番号も変わる。既設の配線を使うときは、三菱電機システムサービスのリニューアルツールが案内されている。容量はカタログの表で「15kW用」。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "ratedPowerW": 15000,
+      "voltage": "3相380〜480V",
+      "voltClass": 400,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf",
+        "srcNote": "三菱電機「セールスとサービス」No.13-20A「汎用ACサーボMR-J2S/MR-J2Mシリーズ生産中止のお知らせ」（2014年9月。https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf）p.8「2.1.1 サーボアンプ代替機種と互換性」の表（見出し「シリーズ・形名・代替機種形名例・取付け互換・注意事項」、シリーズ AC400V汎用インタフェース）の行「MR-J2S-15KA4｜MR-J4-15KA4｜(注1)」。p.4「生産中止対象機種リスト」にも MR-J2S-15KA4 がある。生産中止と修理の時期は p.1、制御回路電源・DC24V電源・サーボモータの違いは p.74「3.1 J2S-J4比較(A/B)」、ケーブルは p.72、外形は p.12。同じ組は「MR-J2Sシリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/other/servo/discon8mrj2smrj4/a0130cb_b.pdf）p.2 の表にもあり、入出力信号のコネクタは同 p.55、パラメータの番号の対応は同 p.57-60。生産終了品（代替機種）の製品一覧は https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_01.html。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/servo/l03001/l03001r.pdf",
+        "srcNote": "三菱電機 MELSERVO-J2-Super カタログ L(名)03001-R（裏表紙の表記「L 03001-R 1202」）p.108 の形名の表の行「MR-J2S-15KA4」の備考「15kW用」「三相AC380～480V」。主回路電源は p.9 のサーボアンプ仕様の表でも同じ値、指令インタフェースは同じページの見出し「MR-J2S-A（汎用インタフェース）タイプ」。定格出力はこの表の「15kW用」を W で 15000W と書いた（D120 追記7）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J2S_22KA4",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J2S-22KA4",
+    "series": "MELSERVO-J2-Superシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_22KA4",
+    "note": "三菱電機の生産中止のお知らせ（セールスとサービス No.13-20A）のサーボアンプの代替機種の表で、MR-J2S-22KA4 の代替機種は MR-J4-22KA4。同じ資料で、2015年8月末日をもって受注締切り、修理・部品供給は 2022年8月末日受付分まで。「ACサーボ MELSERVO 生産終了品（代替機種）を探す 製品一覧」では MR-J2S-A の行が、生産終了時期 2015年8月、修理・部品供給時期 2022年8月、備考「修理、部品供給すべてのサービスを終了しました。」（代替機種の欄はシリーズ名の MR-J4・MR-J3 だけ）。代替機種は「アンプとモータのセットで置換えを前提とした基本代替機種案」で、サーボモータは HC・HA シリーズ（17ビット）から HG シリーズ（22ビット）に変わる。アンプの取付け互換「（注1）」＝「取付け互換はありません。リニューアルツールにて取付け板金を対応予定です。」（2014年9月の資料の記載。今の対応は読み取れない）。MR-J2S に内蔵の DC24V 電源は、MR-J4 では外部供給が要る。エンコーダ・入出力信号のケーブルとコネクタ、パラメータの番号も変わる。既設の配線を使うときは、三菱電機システムサービスのリニューアルツールが案内されている。容量はカタログの表で「22kW用」。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "ratedPowerW": 22000,
+      "voltage": "3相380〜480V",
+      "voltClass": 400,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf",
+        "srcNote": "三菱電機「セールスとサービス」No.13-20A「汎用ACサーボMR-J2S/MR-J2Mシリーズ生産中止のお知らせ」（2014年9月。https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf）p.8「2.1.1 サーボアンプ代替機種と互換性」の表（見出し「シリーズ・形名・代替機種形名例・取付け互換・注意事項」、シリーズ AC400V汎用インタフェース）の行「MR-J2S-22KA4｜MR-J4-22KA4｜(注1)」。p.4「生産中止対象機種リスト」にも MR-J2S-22KA4 がある。生産中止と修理の時期は p.1、制御回路電源・DC24V電源・サーボモータの違いは p.74「3.1 J2S-J4比較(A/B)」、ケーブルは p.72、外形は p.12。同じ組は「MR-J2Sシリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/other/servo/discon8mrj2smrj4/a0130cb_b.pdf）p.2 の表にもあり、入出力信号のコネクタは同 p.55、パラメータの番号の対応は同 p.57-60。生産終了品（代替機種）の製品一覧は https://www.mitsubishielectric.co.jp/fa/products/drv/servo/ex/renew/close/index_01.html。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/servo/l03001/l03001r.pdf",
+        "srcNote": "三菱電機 MELSERVO-J2-Super カタログ L(名)03001-R（裏表紙の表記「L 03001-R 1202」）p.108 の形名の表の行「MR-J2S-22KA4」の備考「22kW用」「三相AC380～480V」。主回路電源は p.9 のサーボアンプ仕様の表でも同じ値、指令インタフェースは同じページの見出し「MR-J2S-A（汎用インタフェース）タイプ」。定格出力はこの表の「22kW用」を W で 22000W と書いた（D120 追記7）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J2_10A",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J2-10A",
+    "series": "MELSERVO-J2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_10A",
+    "note": "三菱電機「MR-J2シリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」のサーボアンプの表で、MR-J2-10A の代替機種は MR-J4-10A。生産中止時期は 2005年12月。生産中止のときの資料では代替機種は MR-J2S-10A だったが、MR-J2S も 2015年8月に生産中止になっているので、新しい資料の MR-J4 を後継にした。代替機種は「アンプとモータのセットで置き換えを前提とした基本代替機種案」で、サーボモータは HC・HA シリーズ（13・14ビット）から HG シリーズ（22ビット）に変わる。アンプの取付互換「○」（互換あり）。MR-J2 に内蔵の DC24V 電源は、MR-J4 では外部供給が要る。エンコーダ・入出力信号のケーブルとコネクタ、パラメータの番号も変わる。定格出力と電源電圧は、この型式の値が1件ずつ載った資料を見ていないので登録していない。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "voltClass": 200,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/others/servo/a0140cb/a0140cb_d.pdf",
+        "srcNote": "三菱電機「MR-J2シリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/others/servo/a0140cb/a0140cb_d.pdf）p.1「2．代替品形名」のサーボアンプの表（見出し「シリーズ・形名・代替機種形名例・取付互換・注意事項」、シリーズ 3相200V 汎用インタフェース）の行「MR-J2-10A｜MR-J4-10A｜〇」。外形は同 p.1、ケーブルは p.27、DC24V電源・サーボモータの違いは p.28、入出力信号のコネクタは p.31、パラメータの番号の対応は p.33-35。生産中止時期は「MR-J2シリーズを代替機種MR-J2Sシリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/other/servo/discon3mrj2mrj2s/discon3.pdf）p.4 の表の行「'05/12｜MR-J2-10A｜MR-J2S-10A」。MR-J2S の生産中止は「セールスとサービス」No.13-20A（https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/others/servo/a0140cb/a0140cb_d.pdf",
+        "srcNote": "三菱電機「MR-J2シリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」p.1 の表で、MR-J2-10A のシリーズの欄が「3相200V 汎用ｲﾝﾀﾌｪｰｽ」。電圧クラスと指令インタフェースはこの欄から書いた。容量と主回路電源の電圧は、同じ資料の p.28 に系列全体の範囲でしか無いので書いていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J2_20A",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J2-20A",
+    "series": "MELSERVO-J2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_20A",
+    "note": "三菱電機「MR-J2シリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」のサーボアンプの表で、MR-J2-20A の代替機種は MR-J4-20A。生産中止時期は 2005年12月。生産中止のときの資料では代替機種は MR-J2S-20A だったが、MR-J2S も 2015年8月に生産中止になっているので、新しい資料の MR-J4 を後継にした。代替機種は「アンプとモータのセットで置き換えを前提とした基本代替機種案」で、サーボモータは HC・HA シリーズ（13・14ビット）から HG シリーズ（22ビット）に変わる。アンプの取付互換「○」（互換あり）。MR-J2 に内蔵の DC24V 電源は、MR-J4 では外部供給が要る。エンコーダ・入出力信号のケーブルとコネクタ、パラメータの番号も変わる。定格出力と電源電圧は、この型式の値が1件ずつ載った資料を見ていないので登録していない。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "voltClass": 200,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/others/servo/a0140cb/a0140cb_d.pdf",
+        "srcNote": "三菱電機「MR-J2シリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/others/servo/a0140cb/a0140cb_d.pdf）p.1「2．代替品形名」のサーボアンプの表（見出し「シリーズ・形名・代替機種形名例・取付互換・注意事項」、シリーズ 3相200V 汎用インタフェース）の行「MR-J2-20A｜MR-J4-20A｜〇」。外形は同 p.1、ケーブルは p.27、DC24V電源・サーボモータの違いは p.28、入出力信号のコネクタは p.31、パラメータの番号の対応は p.33-35。生産中止時期は「MR-J2シリーズを代替機種MR-J2Sシリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/other/servo/discon3mrj2mrj2s/discon3.pdf）p.4 の表の行「'05/12｜MR-J2-20A｜MR-J2S-20A」。MR-J2S の生産中止は「セールスとサービス」No.13-20A（https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/others/servo/a0140cb/a0140cb_d.pdf",
+        "srcNote": "三菱電機「MR-J2シリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」p.1 の表で、MR-J2-20A のシリーズの欄が「3相200V 汎用ｲﾝﾀﾌｪｰｽ」。電圧クラスと指令インタフェースはこの欄から書いた。容量と主回路電源の電圧は、同じ資料の p.28 に系列全体の範囲でしか無いので書いていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J2_40A",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J2-40A",
+    "series": "MELSERVO-J2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_40A",
+    "note": "三菱電機「MR-J2シリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」のサーボアンプの表で、MR-J2-40A の代替機種は MR-J4-40A。生産中止時期は 2005年12月。生産中止のときの資料では代替機種は MR-J2S-40A だったが、MR-J2S も 2015年8月に生産中止になっているので、新しい資料の MR-J4 を後継にした。代替機種は「アンプとモータのセットで置き換えを前提とした基本代替機種案」で、サーボモータは HC・HA シリーズ（13・14ビット）から HG シリーズ（22ビット）に変わる。アンプの取付互換「○」（互換あり）。奥行きは MR-J4 のほうが大きい（135→170mm）。MR-J2 に内蔵の DC24V 電源は、MR-J4 では外部供給が要る。エンコーダ・入出力信号のケーブルとコネクタ、パラメータの番号も変わる。定格出力と電源電圧は、この型式の値が1件ずつ載った資料を見ていないので登録していない。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "voltClass": 200,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/others/servo/a0140cb/a0140cb_d.pdf",
+        "srcNote": "三菱電機「MR-J2シリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/others/servo/a0140cb/a0140cb_d.pdf）p.1「2．代替品形名」のサーボアンプの表（見出し「シリーズ・形名・代替機種形名例・取付互換・注意事項」、シリーズ 3相200V 汎用インタフェース）の行「MR-J2-40A｜MR-J4-40A｜〇」。外形は同 p.1、ケーブルは p.27、DC24V電源・サーボモータの違いは p.28、入出力信号のコネクタは p.31、パラメータの番号の対応は p.33-35。生産中止時期は「MR-J2シリーズを代替機種MR-J2Sシリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/other/servo/discon3mrj2mrj2s/discon3.pdf）p.4 の表の行「'05/12｜MR-J2-40A｜MR-J2S-40A」。MR-J2S の生産中止は「セールスとサービス」No.13-20A（https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/others/servo/a0140cb/a0140cb_d.pdf",
+        "srcNote": "三菱電機「MR-J2シリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」p.1 の表で、MR-J2-40A のシリーズの欄が「3相200V 汎用ｲﾝﾀﾌｪｰｽ」。電圧クラスと指令インタフェースはこの欄から書いた。容量と主回路電源の電圧は、同じ資料の p.28 に系列全体の範囲でしか無いので書いていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J2_60A",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J2-60A",
+    "series": "MELSERVO-J2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_60A",
+    "note": "三菱電機「MR-J2シリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」のサーボアンプの表で、MR-J2-60A の代替機種は MR-J4-60A。生産中止時期は 2005年12月。生産中止のときの資料では代替機種は MR-J2S-60A だったが、MR-J2S も 2015年8月に生産中止になっているので、新しい資料の MR-J4 を後継にした。代替機種は「アンプとモータのセットで置き換えを前提とした基本代替機種案」で、サーボモータは HC・HA シリーズ（13・14ビット）から HG シリーズ（22ビット）に変わる。アンプの取付互換「○」（互換あり）。奥行きは MR-J4 のほうが大きい（135→170mm）。MR-J2 に内蔵の DC24V 電源は、MR-J4 では外部供給が要る。エンコーダ・入出力信号のケーブルとコネクタ、パラメータの番号も変わる。定格出力と電源電圧は、この型式の値が1件ずつ載った資料を見ていないので登録していない。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "voltClass": 200,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/others/servo/a0140cb/a0140cb_d.pdf",
+        "srcNote": "三菱電機「MR-J2シリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/others/servo/a0140cb/a0140cb_d.pdf）p.1「2．代替品形名」のサーボアンプの表（見出し「シリーズ・形名・代替機種形名例・取付互換・注意事項」、シリーズ 3相200V 汎用インタフェース）の行「MR-J2-60A｜MR-J4-60A｜〇」。外形は同 p.1、ケーブルは p.27、DC24V電源・サーボモータの違いは p.28、入出力信号のコネクタは p.31、パラメータの番号の対応は p.33-35。生産中止時期は「MR-J2シリーズを代替機種MR-J2Sシリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/other/servo/discon3mrj2mrj2s/discon3.pdf）p.4 の表の行「'05/12｜MR-J2-60A｜MR-J2S-60A」。MR-J2S の生産中止は「セールスとサービス」No.13-20A（https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/others/servo/a0140cb/a0140cb_d.pdf",
+        "srcNote": "三菱電機「MR-J2シリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」p.1 の表で、MR-J2-60A のシリーズの欄が「3相200V 汎用ｲﾝﾀﾌｪｰｽ」。電圧クラスと指令インタフェースはこの欄から書いた。容量と主回路電源の電圧は、同じ資料の p.28 に系列全体の範囲でしか無いので書いていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J2_70A",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J2-70A",
+    "series": "MELSERVO-J2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_70A",
+    "note": "三菱電機「MR-J2シリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」のサーボアンプの表で、MR-J2-70A の代替機種は MR-J4-70A。生産中止時期は 2005年12月。生産中止のときの資料では代替機種は MR-J2S-70A だったが、MR-J2S も 2015年8月に生産中止になっているので、新しい資料の MR-J4 を後継にした。代替機種は「アンプとモータのセットで置き換えを前提とした基本代替機種案」で、サーボモータは HC・HA シリーズ（13・14ビット）から HG シリーズ（22ビット）に変わる。アンプの取付互換「○」（互換あり）。MR-J2 に内蔵の DC24V 電源は、MR-J4 では外部供給が要る。エンコーダ・入出力信号のケーブルとコネクタ、パラメータの番号も変わる。定格出力と電源電圧は、この型式の値が1件ずつ載った資料を見ていないので登録していない。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "voltClass": 200,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/others/servo/a0140cb/a0140cb_d.pdf",
+        "srcNote": "三菱電機「MR-J2シリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/others/servo/a0140cb/a0140cb_d.pdf）p.1「2．代替品形名」のサーボアンプの表（見出し「シリーズ・形名・代替機種形名例・取付互換・注意事項」、シリーズ 3相200V 汎用インタフェース）の行「MR-J2-70A｜MR-J4-70A｜〇」。外形は同 p.1、ケーブルは p.27、DC24V電源・サーボモータの違いは p.28、入出力信号のコネクタは p.31、パラメータの番号の対応は p.33-35。生産中止時期は「MR-J2シリーズを代替機種MR-J2Sシリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/other/servo/discon3mrj2mrj2s/discon3.pdf）p.4 の表の行「'05/12｜MR-J2-70A｜MR-J2S-70A」。MR-J2S の生産中止は「セールスとサービス」No.13-20A（https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/others/servo/a0140cb/a0140cb_d.pdf",
+        "srcNote": "三菱電機「MR-J2シリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」p.1 の表で、MR-J2-70A のシリーズの欄が「3相200V 汎用ｲﾝﾀﾌｪｰｽ」。電圧クラスと指令インタフェースはこの欄から書いた。容量と主回路電源の電圧は、同じ資料の p.28 に系列全体の範囲でしか無いので書いていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J2_100A",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J2-100A",
+    "series": "MELSERVO-J2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_100A",
+    "note": "三菱電機「MR-J2シリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」のサーボアンプの表で、MR-J2-100A の代替機種は MR-J4-100A。生産中止時期は 2005年12月。生産中止のときの資料では代替機種は MR-J2S-100A だったが、MR-J2S も 2015年8月に生産中止になっているので、新しい資料の MR-J4 を後継にした。代替機種は「アンプとモータのセットで置き換えを前提とした基本代替機種案」で、サーボモータは HC・HA シリーズ（13・14ビット）から HG シリーズ（22ビット）に変わる。アンプの取付互換「○」（互換あり）。MR-J2 に内蔵の DC24V 電源は、MR-J4 では外部供給が要る。エンコーダ・入出力信号のケーブルとコネクタ、パラメータの番号も変わる。定格出力と電源電圧は、この型式の値が1件ずつ載った資料を見ていないので登録していない。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "voltClass": 200,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/others/servo/a0140cb/a0140cb_d.pdf",
+        "srcNote": "三菱電機「MR-J2シリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/others/servo/a0140cb/a0140cb_d.pdf）p.1「2．代替品形名」のサーボアンプの表（見出し「シリーズ・形名・代替機種形名例・取付互換・注意事項」、シリーズ 3相200V 汎用インタフェース）の行「MR-J2-100A｜MR-J4-100A｜〇」。外形は同 p.1、ケーブルは p.27、DC24V電源・サーボモータの違いは p.28、入出力信号のコネクタは p.31、パラメータの番号の対応は p.33-35。生産中止時期は「MR-J2シリーズを代替機種MR-J2Sシリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/other/servo/discon3mrj2mrj2s/discon3.pdf）p.4 の表の行「'05/12｜MR-J2-100A｜MR-J2S-100A」。MR-J2S の生産中止は「セールスとサービス」No.13-20A（https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/others/servo/a0140cb/a0140cb_d.pdf",
+        "srcNote": "三菱電機「MR-J2シリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」p.1 の表で、MR-J2-100A のシリーズの欄が「3相200V 汎用ｲﾝﾀﾌｪｰｽ」。電圧クラスと指令インタフェースはこの欄から書いた。容量と主回路電源の電圧は、同じ資料の p.28 に系列全体の範囲でしか無いので書いていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J2_200A",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J2-200A",
+    "series": "MELSERVO-J2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_200A",
+    "note": "三菱電機「MR-J2シリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」のサーボアンプの表で、MR-J2-200A の代替機種は MR-J4-200A。生産中止時期は 2005年12月。生産中止のときの資料では代替機種は MR-J2S-200A だったが、MR-J2S も 2015年8月に生産中止になっているので、新しい資料の MR-J4 を後継にした。代替機種は「アンプとモータのセットで置き換えを前提とした基本代替機種案」で、サーボモータは HC・HA シリーズ（13・14ビット）から HG シリーズ（22ビット）に変わる。アンプの取付互換「注1」（○が付かない。取付けネジの個数が 4箇所から 3箇所に変わる）。MR-J2 に内蔵の DC24V 電源は、MR-J4 では外部供給が要る。エンコーダ・入出力信号のケーブルとコネクタ、パラメータの番号も変わる。定格出力と電源電圧は、この型式の値が1件ずつ載った資料を見ていないので登録していない。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "voltClass": 200,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/others/servo/a0140cb/a0140cb_d.pdf",
+        "srcNote": "三菱電機「MR-J2シリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/others/servo/a0140cb/a0140cb_d.pdf）p.1「2．代替品形名」のサーボアンプの表（見出し「シリーズ・形名・代替機種形名例・取付互換・注意事項」、シリーズ 3相200V 汎用インタフェース）の行「MR-J2-200A｜MR-J4-200A｜注1」。外形は同 p.1、ケーブルは p.27、DC24V電源・サーボモータの違いは p.28、入出力信号のコネクタは p.31、パラメータの番号の対応は p.33-35。生産中止時期は「MR-J2シリーズを代替機種MR-J2Sシリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/other/servo/discon3mrj2mrj2s/discon3.pdf）p.4 の表の行「'05/12｜MR-J2-200A｜MR-J2S-200A」。MR-J2S の生産中止は「セールスとサービス」No.13-20A（https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/others/servo/a0140cb/a0140cb_d.pdf",
+        "srcNote": "三菱電機「MR-J2シリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」p.1 の表で、MR-J2-200A のシリーズの欄が「3相200V 汎用ｲﾝﾀﾌｪｰｽ」。電圧クラスと指令インタフェースはこの欄から書いた。容量と主回路電源の電圧は、同じ資料の p.28 に系列全体の範囲でしか無いので書いていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "SV_MR_J2_350A",
+    "category": "servo",
+    "maker": "三菱電機",
+    "model": "MR-J2-350A",
+    "series": "MELSERVO-J2シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SV_MR_J4_350A",
+    "note": "三菱電機「MR-J2シリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」のサーボアンプの表で、MR-J2-350A の代替機種は MR-J4-350A。生産中止時期は 2005年12月。生産中止のときの資料では代替機種は MR-J2S-350A だったが、MR-J2S も 2015年8月に生産中止になっているので、新しい資料の MR-J4 を後継にした。代替機種は「アンプとモータのセットで置き換えを前提とした基本代替機種案」で、サーボモータは HC・HA シリーズ（13・14ビット）から HG シリーズ（22ビット）に変わる。アンプの取付互換「注1」（○が付かない。取付けネジの個数が 4箇所から 3箇所に変わる）。MR-J2 に内蔵の DC24V 電源は、MR-J4 では外部供給が要る。エンコーダ・入出力信号のケーブルとコネクタ、パラメータの番号も変わる。定格出力と電源電圧は、この型式の値が1件ずつ載った資料を見ていないので登録していない。サーボモータの組み合わせ・エンコーダ・ケーブル・パラメータの置換え・取付寸法は、このアプリでは確かめていない。",
+    "specs": {
+      "voltClass": 200,
+      "iface": "汎用インタフェース"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/others/servo/a0140cb/a0140cb_d.pdf",
+        "srcNote": "三菱電機「MR-J2シリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/others/servo/a0140cb/a0140cb_d.pdf）p.1「2．代替品形名」のサーボアンプの表（見出し「シリーズ・形名・代替機種形名例・取付互換・注意事項」、シリーズ 3相200V 汎用インタフェース）の行「MR-J2-350A｜MR-J4-350A｜注1」。外形は同 p.1、ケーブルは p.27、DC24V電源・サーボモータの違いは p.28、入出力信号のコネクタは p.31、パラメータの番号の対応は p.33-35。生産中止時期は「MR-J2シリーズを代替機種MR-J2Sシリーズに置き換える場合の注意事項」（https://www.mitsubishielectric.co.jp/fa/document/other/servo/discon3mrj2mrj2s/discon3.pdf）p.4 の表の行「'05/12｜MR-J2-350A｜MR-J2S-350A」。MR-J2S の生産中止は「セールスとサービス」No.13-20A（https://www.mitsubishielectric.co.jp/fa/document/sales/servo/13-20/13-20a.pdf）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "外形寸法（dims）は持たない。公式の外形図を確かめていない。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/others/servo/a0140cb/a0140cb_d.pdf",
+        "srcNote": "三菱電機「MR-J2シリーズを代替機種MR-J4シリーズに置き換える場合の注意事項」p.1 の表で、MR-J2-350A のシリーズの欄が「3相200V 汎用ｲﾝﾀﾌｪｰｽ」。電圧クラスと指令インタフェースはこの欄から書いた。容量と主回路電源の電圧は、同じ資料の p.28 に系列全体の範囲でしか無いので書いていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
   }
 ]

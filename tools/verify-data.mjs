@@ -478,6 +478,9 @@ check('安川の生産中止シリーズ27件がサーボのレコードにな�
  * -LR の代替は表で -LR の無い MR-J4（-11KA・-15KA は #123 で登録済み、-11KA4・-15KA4 は今回の9件の中）
  * なので、-LR の側には MR-J4 の ID が増えない。ID を旧形と代替の組で作らず別に並べるのはそのため
  * （組で作ると MR-J4-11KA などを2回数え、期待の件数が実際より多くなる）。
+ *
+ * さらに、三菱電機の置換え資料に1件ずつ載る MR-J2S-□A 13件・□A4 9件と MR-J2-□A 8件を足した。
+ * 代替はすべて登録済みの MR-J4 なので、MR-J4 の ID は増えない。
  */
 const SERVO_D117_IDS = ['SV_SGDB_10ADG', 'SV_CACR_HR20BB'];
 const SERVO_MRJ3_SUFFIXES = ['10A', '20A', '40A', '60A', '70A', '100A', '200AN', '350A', '500A', '700A', '11KA', '15KA', '22KA'];
@@ -485,8 +488,12 @@ const SERVO_MRJ3_A4_SUFFIXES = ['60A4', '100A4', '200A4', '350A4', '500A4', '700
 const SERVO_MRJ3_LR_SUFFIXES = ['11KA_LR', '15KA_LR', '11KA4_LR', '15KA4_LR'];
 const SERVO_D120_J3_IDS = [...SERVO_MRJ3_SUFFIXES, ...SERVO_MRJ3_A4_SUFFIXES, ...SERVO_MRJ3_LR_SUFFIXES].map((s) => `SV_MR_J3_${s}`);
 const SERVO_D120_J4_IDS = [...SERVO_MRJ3_SUFFIXES, ...SERVO_MRJ3_A4_SUFFIXES].map((s) => `SV_MR_J4_${s.replace(/N$/, '')}`);
-const SERVO_ADDED_IDS = [...SERVO_D117_IDS, ...SERVO_D120_J3_IDS, ...SERVO_D120_J4_IDS];
-check(`サーボの追加レコードは型式ごとの ${SERVO_ADDED_IDS.length} 件（D117 の ${SERVO_D117_IDS.join('・')} と、D120 順番表4 の三菱 MR-J3 ${SERVO_D120_J3_IDS.length} 件〔□A ${SERVO_MRJ3_SUFFIXES.length}・□A4 ${SERVO_MRJ3_A4_SUFFIXES.length}・-LR ${SERVO_MRJ3_LR_SUFFIXES.length}〕・代替の MR-J4 ${SERVO_D120_J4_IDS.length} 件）で、modelScope を持たない`, (fail) => {
+const SERVO_MRJ2S_SUFFIXES = ['10A', '20A', '40A', '60A', '70A', '100A', '200A', '350A', '500A', '700A', '11KA', '15KA', '22KA'];
+const SERVO_MRJ2_SUFFIXES = ['10A', '20A', '40A', '60A', '70A', '100A', '200A', '350A'];
+const SERVO_D120_J2S_IDS = [...SERVO_MRJ2S_SUFFIXES, ...SERVO_MRJ3_A4_SUFFIXES].map((s) => `SV_MR_J2S_${s}`);
+const SERVO_D120_J2_IDS = SERVO_MRJ2_SUFFIXES.map((s) => `SV_MR_J2_${s}`);
+const SERVO_ADDED_IDS = [...SERVO_D117_IDS, ...SERVO_D120_J3_IDS, ...SERVO_D120_J4_IDS, ...SERVO_D120_J2S_IDS, ...SERVO_D120_J2_IDS];
+check(`サーボの追加レコードは型式ごとの ${SERVO_ADDED_IDS.length} 件（D117 の ${SERVO_D117_IDS.join('・')} と、D120 順番表4 の三菱 MR-J3 ${SERVO_D120_J3_IDS.length} 件〔□A ${SERVO_MRJ3_SUFFIXES.length}・□A4 ${SERVO_MRJ3_A4_SUFFIXES.length}・-LR ${SERVO_MRJ3_LR_SUFFIXES.length}〕・代替の MR-J4 ${SERVO_D120_J4_IDS.length} 件、MR-J2S ${SERVO_D120_J2S_IDS.length} 件〔□A ${SERVO_MRJ2S_SUFFIXES.length}・□A4 ${SERVO_MRJ3_A4_SUFFIXES.length}〕・MR-J2 ${SERVO_D120_J2_IDS.length} 件）で、modelScope を持たない`, (fail) => {
   const got = addedByCategory.servo.map((r) => r.id);
   if (got.length !== SERVO_ADDED_IDS.length || SERVO_ADDED_IDS.some((id) => !got.includes(id))) {
     fail(`期待 ${SERVO_ADDED_IDS.join(' ')} / 実際 ${got.join(' ') || '(0件)'}`);
@@ -518,6 +525,37 @@ check(`三菱 MR-J3・MR-J4 の ${SERVO_D120_J3_IDS.length + SERVO_D120_J4_IDS.l
       fail(`${id}: ratedPowerW=${w} / 引用 ${quoted}kW・換算 ${written[1]}kW ${written[2]}W・note ${noted}kW`);
     }
     if (/持たせていない/.test(d.note)) fail(`${id}: note に「持たせていない」が残っている`);
+  }
+});
+
+/**
+ * 三菱 MR-J2S・MR-J2 の定格出力（D120 追記7）。
+ *
+ * MR-J2S の容量は仕様ページではなくカタログの形名の表の「750W用」「3.5kW用」から取ったので、上の検査とは
+ * 文の形が違う。単位が W と kW で混ざるため、取り違え（750W を 750kW と読む等）をここで落とす。
+ * MR-J2S-10A の欄だけ「50W、100W用」と2つ並ぶので、大きいほうを取る。
+ * MR-J2 は型式ごとの容量が載った資料を見ていない。値を持つなら根拠も一緒に足すことになるので、
+ * 値が無いことと、note がそれを言っていることを固定する（形名の数字から後で埋めると、70A が 700W になる）。
+ */
+check(`三菱 MR-J2S の ${SERVO_D120_J2S_IDS.length} 件は定格出力が note と出典の文の容量と一致し、MR-J2 の ${SERVO_D120_J2_IDS.length} 件は定格出力・電源電圧を持たず note がそう言う（D120 追記7）`, (fail) => {
+  const watts = (text) => Math.max(...[...(text ?? '').matchAll(/([\d.]+)(k?)W/g)].map((x) => Math.round(Number(x[1]) * (x[2] ? 1000 : 1))));
+  for (const id of SERVO_D120_J2S_IDS) {
+    const d = byId.get(id);
+    if (!d) { fail(`${id} が無い`); continue; }
+    const src = d.evidence?.specs?.srcNote ?? '';
+    const quoted = src.match(/の備考「([^」]+用)」/)?.[1];
+    const written = src.match(/を W で (\d+)W と書いた/)?.[1];
+    const noted = (d.note ?? '').match(/容量はカタログの表で「([^」]+用)」/)?.[1];
+    if (!quoted || !written || !noted) { fail(`${id}: 容量が文から読めない（引用 ${quoted}・換算 ${written}・note ${noted}）`); continue; }
+    if (![watts(quoted), watts(noted), Number(written)].every((w) => w === d.specs?.ratedPowerW)) {
+      fail(`${id}: ratedPowerW=${d.specs?.ratedPowerW} / 引用 ${quoted}・換算 ${written}W・note ${noted}`);
+    }
+  }
+  for (const id of SERVO_D120_J2_IDS) {
+    const d = byId.get(id);
+    if (!d) { fail(`${id} が無い`); continue; }
+    if ('ratedPowerW' in d.specs || 'voltage' in d.specs) fail(`${id}: ${JSON.stringify(d.specs)}`);
+    if (!/定格出力と電源電圧は、.*登録していない/.test(d.note)) fail(`${id}: note が、定格出力・電源電圧を登録していないことを言っていない`);
   }
 });
 
@@ -1277,6 +1315,40 @@ check(`三菱の旧形の追加レコード ${legacyRecords.length} 件の note 
     if (typeof r.note !== 'string' || !r.note.trim()) { fail(`${r.id} (${r.model}): note が無い … 旧形は note を持つ（設計 3-3）`); continue; }
     const hit = LEGACY_ASSERTIVE.filter((w) => r.note.includes(w));
     if (hit.length) fail(`${r.id} (${r.model}): note に「${hit.join('」「')}」がある`);
+  }
+});
+
+// ---- 追加: 富士 FW 電磁開閉器 --------------------------------------------
+
+/**
+ * 富士電機機器制御 Rep No.C25031 の新旧比較表（添付資料3〜7。D120 順番表17。2026-12-19 に読んだ）。
+ * 表の形式と定格使用電流（200-240V, AC-3）を書き写す。data から作らないのは、後継や電流を書き換えたときに
+ * 表との食い違いとして落とすため（`MITSUBISHI_LEGACY_SUCCESSORS` と同じ考え）。
+ *
+ * 電磁開閉器の富士電機はこの表の型式だけであることも見る。ケースカバー付（FW-0C・3C など）と押しボタン付（FW-0P など）は、
+ * ケースや押しボタンの有無を表すキーが無く、登録するとケースの無い開閉器が電流だけで候補に並ぶので、決まりが要る。
+ * FW-3C・4C は資料に「代替機種はございません」とある。
+ */
+const FUJI_FW_SUCCESSORS = [
+  { from: 'FW-1', to: 'SW18XA', a: 18 }, { from: 'FW-1S', to: 'SW26XA', a: 26 }, { from: 'FW-2S', to: 'SW38XA', a: 35 },
+  { from: 'FW-3', to: 'SW50XA', a: 50 }, { from: 'FW-4', to: 'SW65XA', a: 65 },
+];
+const fujiStarters = dataRecords.filter((r) => r.category === 'starter' && r.maker === '富士電機');
+check(`富士 FW 電磁開閉器 ${FUJI_FW_SUCCESSORS.length} 件の後継と電流は Rep No.C25031 の新旧比較表と一致し、後継はシリーズ単位で、旧形・後継とも note に「取付寸法は互換性なし」がある（表に無い富士の電磁開閉器 0 件）`, (fail) => {
+  const declared = new Set(FUJI_FW_SUCCESSORS.flatMap((s) => [s.from, s.to]));
+  for (const r of fujiStarters) if (!declared.has(r.model)) fail(`${r.id} (${r.model}): 表の写しに無い富士の電磁開閉器`);
+  for (const { from, to, a } of FUJI_FW_SUCCESSORS) {
+    const old = fujiStarters.filter((r) => r.model === from);
+    const succ = fujiStarters.filter((r) => r.model === to);
+    if (old.length !== 1 || succ.length !== 1) { fail(`${from} が ${old.length} 件・${to} が ${succ.length} 件（どちらも1件であること）`); continue; }
+    if (old[0].discontinued !== true || old[0].successorId !== succ[0].id) fail(`${from}: 生産終了で後継が ${to} であること（今は ${old[0].successorId}）`);
+    // 発注する形式はコイル電圧・補助接点・サーマルで決まるので、型式単位にすると SW18XA だけで発注できるように見える
+    if (succ[0].modelScope !== 'series' || 'discontinued' in succ[0]) fail(`${to}: シリーズ単位の現行品であること`);
+    for (const r of [old[0], succ[0]]) {
+      if (r.specs?.ratedCurrentA !== a) fail(`${r.model}: 定格使用電流 ${r.specs?.ratedCurrentA} … 表は ${a}A`);
+      // 表はどの組も「互換性なし」。書かないと、同じ穴にそのまま付くと読まれる
+      if (!/取付寸法は互換性なし/.test(r.note ?? '')) fail(`${r.model}: note に「取付寸法は互換性なし」が無い`);
+    }
   }
 });
 
