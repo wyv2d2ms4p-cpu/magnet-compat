@@ -3026,32 +3026,79 @@ check('サーボの0件パネルが従来どおり（シリーズ単位の説明
  * 型式ごとのレコード（D117）の0件パネル。シリーズの行の文は上で見ているので、ここは
  * 型式ごとのレコードに条件と組み合わせの注意が出ることを見る。
  *
- * 2件とも開く。SGDB-10ADG は定格出力を持ち窓で外れる0件、CACR-HR20BB は定格出力を
- * 持たない0件で、0件になる理由が違う。どちらにも同じ文が出ることを確かめる。
+ * 開くのは CACR-HR20BB だけ。SGDB-10ADG もここで見ていたが、三菱 MR-J3・MR-J4 に定格出力を持たせて
+ * 候補が出るようになった（D120 追記7）。今の型式ごとのレコードで0件になるのは、定格出力を持たない
+ * CACR-HR20BB だけ。SGDB-10ADG の画面は下の「窓の候補の注意書き」で見る。
  * 確認画面の型式名（`.model.big`）が開いた型式と一致することも条件にする。検索が
  * 曖昧一致や別の行に落ちると、別の画面の文を見て PASS するため。
  * シリーズの行の文（「シリーズ単位のため」）が出ないことも見る。`modelScope` の分岐が
  * 逆になる壊れ方は、文が出ること自体では落ちない。
  */
-const servoModelNotes = [];
-for (const model of ['SGDB-10ADG', 'CACR-HR20BB']) {
+async function openServoResult(model) {
   await gotoCategory('servo');
   await search(model);
   await page.waitForSelector('.model.big');
   const shown = (await page.textContent('.model.big')).trim();
   await page.click('[data-act="step"][data-v="3"]');
-  await page.waitForTimeout(200);
-  servoModelNotes.push({ model, shown, cards: (await page.$$('.card')).length, note: await emptyNoteText() });
+  await page.waitForSelector('#app .card, #app .empty-note');
+  return shown;
 }
-const servoModelBad = servoModelNotes.filter((x) => !(
-  x.shown.includes(x.model) && x.cards === 0
-  && x.note.includes('電圧クラスが同じ') && x.note.includes('定格出力が ±30%')
-  && x.note.includes('アンプ・モータ・エンコーダ・指令インタフェースの組み合わせ')
-  && !x.note.includes('シリーズ単位のため')
-  && !['出力極性', '配線本数', '電源相数', '判定条件を満たす型式'].some((p) => x.note.includes(p))));
-check('サーボの型式ごとのレコード（SGDB-10ADG・CACR-HR20BB）の0件パネルに、候補にする条件（電圧クラスが同じ・定格出力が ±30%）と組み合わせの注意が出る（D117）',
-  servoModelNotes.length === 2 && servoModelBad.length === 0,
-  servoModelBad.map((x) => `${x.model}（表示 ${x.shown}・カード ${x.cards}件）: ${x.note || '(文なし)'}`).join(' / '));
+const cacrShown = await openServoResult('CACR-HR20BB');
+const cacrCards = (await page.$$('.card')).length;
+const cacrNote = await emptyNoteText();
+check('サーボの型式ごとのレコード（CACR-HR20BB）の0件パネルに、候補にする条件（電圧クラスが同じ・定格出力が ±30%）と組み合わせの注意が出る（D117）',
+  cacrShown.includes('CACR-HR20BB') && cacrCards === 0
+  && cacrNote.includes('電圧クラスが同じ') && cacrNote.includes('定格出力が ±30%')
+  && cacrNote.includes('アンプ・モータ・エンコーダ・指令インタフェースの組み合わせ')
+  && !cacrNote.includes('シリーズ単位のため')
+  && !['出力極性', '配線本数', '電源相数', '判定条件を満たす型式'].some((p) => cacrNote.includes(p)),
+  `表示 ${cacrShown}・カード ${cacrCards}件: ${cacrNote || '(文なし)'}`);
+
+/**
+ * サーボの窓の候補の注意書き（D120 追記7）を、画面のカードで見る。判定の側は test-compat の 13 が全組を見る。
+ *
+ * 3つの基準機で、段の見出しの出方が違う。
+ *   MR-J3-70A … 後継と窓の候補の両方があり、見出しで分かれる。後継のカードにだけ注意書きが無い
+ *   MR-J4-10A … 後継を持たず、見出しが出ない。注意書きがカードに無いと、指定の代替かどうかが画面から読めない。
+ *                候補は表の代替を逆に引いた MR-J3-10A の1件で、向きの文も出る
+ *   SGDB-10ADG … 別メーカーの候補だけが並ぶ。指令インタフェースが無いので「指令I/F」は ? で出る
+ * 期待するカードは型式を書き下す（0枚のまま「全カードに出た」で通さないため）。
+ */
+const SERVO_NOTICE = 'メーカー指定の代替ではない候補';
+const SERVO_SCREENS = [
+  { model: 'MR-J3-70A', succ: 'MR-J4-70A', zones: 2, judged: ['MR-J3-60A', 'MR-J4-60A', 'MR-J3-100A', 'MR-J4-100A', 'SGDB-10ADG'] },
+  { model: 'MR-J4-10A', succ: null, zones: 1, judged: ['MR-J3-10A'] },
+  { model: 'SGDB-10ADG', succ: null, zones: 1, judged: ['MR-J3-70A', 'MR-J4-70A', 'MR-J3-100A', 'MR-J4-100A', 'MR-J3-60A', 'MR-J4-60A'] },
+];
+for (const { model, succ, zones, judged } of SERVO_SCREENS) {
+  const shown = await openServoResult(model);
+  const cards = await page.$$eval('.card', (els) => els.map((e) => ({
+    model: e.querySelector('.model').textContent.trim(),
+    succ: !!e.querySelector('.b-succ'),
+    spec: e.querySelector('.primary-spec').textContent.trim(),
+    badges: [...e.querySelectorAll('.badges .badge')].map((x) => x.textContent.replace(/\s+/g, ' ').trim()),
+    panels: [...e.querySelectorAll('.cmp')].map((p) => ({
+      title: p.querySelector('b').textContent.trim(), body: p.querySelector('span').textContent.replace(/\s+/g, ' ').trim() })),
+  })));
+  const want = [...(succ ? [succ] : []), ...judged];
+  const bad = cards.flatMap((c) => {
+    const p = c.panels.find((x) => x.title === SERVO_NOTICE);
+    const errs = [];
+    if (c.succ !== (c.model === succ)) errs.push('後継の印が違う');
+    if (c.model === succ ? !!p : !p) errs.push(p ? '後継に注意書きが出た' : '注意書きが無い');
+    if (p && !['モータの組み合わせ', 'エンコーダ', 'ケーブル', 'パラメータ'].every((t) => p.body.includes(t))) errs.push(`文「${p.body}」`);
+    if (c.spec === '―') errs.push('定格出力が ―');
+    if (!c.badges.includes('? 取付方式')) errs.push(`取付方式の印「${c.badges.join('・')}」`);
+    const unknown = [model, c.model].includes('SGDB-10ADG');
+    if (!c.badges.includes(unknown ? '? 指令I/F' : '✓ 指令I/F')) errs.push(`指令I/F の印「${c.badges.join('・')}」`);
+    return errs.map((e) => `${c.model}: ${e}`);
+  });
+  if (model === 'MR-J4-10A' && !cards[0]?.panels.some((p) => p.body.includes('MR-J3-10A の代替を MR-J4-10A とする向きだけ'))) bad.push('向きの文が無い');
+  const gotZones = (await resultZones()).length;
+  check(`サーボ ${model} の③で、${succ ? `後継 ${succ} が先頭に注意書きなしで、` : '後継が無く、'}窓の候補 ${judged.length} 枚の全部に「メーカー指定の代替ではない」が出る（D120 追記7）`,
+    shown.includes(model) && cards.map((c) => c.model).join() === want.join() && gotZones === zones && bad.length === 0,
+    `表示 ${shown} / 段 ${gotZones} / カード ${cards.map((c) => c.model).join(' ') || '(0枚)'} / ${bad.join(' / ')}`);
+}
 
 /* ---- 容量の取り違え防止（normLoose で同じ綴りになる型式） ---- */
 
@@ -3785,9 +3832,9 @@ check('寸法未確認なら外形図を描かず理由を明示する', noSvg &
   check(`代表の ${DOC_REPS.map((x) => `${x.model}（${x.docNo}）`).join('・')} は配線・パラメータの資料を1件ずつ持ち、`
     + '②のボタンの href・target="_blank"・文のページと資料番号がデータどおり', repBad.length === 0, repBad.join(' / '));
   /*
-   * 資料を持たない型式。②はサーボ・インバータから1台ずつ。③はインバータの1台だけで見る：
-   * 今の実データではサーボのどの型式も③に候補カードが出ない（シリーズ単位は候補にならず、型式ごとの2件は互いの窓の外）ので、
-   * サーボの③では見るカードが無い。③の型式は候補が1枚以上出るものにする（0枚なら落とす。空振りさせない）。
+   * 資料を持たない型式。②と③をサーボ・インバータから1台ずつ見る。
+   * サーボの③は、三菱 MR-J3・MR-J4 に定格出力を持たせて SGDB-10ADG に候補が出るようになったので、ここで見る（D120 追記7）。
+   * ③の型式は候補が1枚以上出るものにする（0枚なら落とす。空振りさせない）。
    * インバータは安川電機の型式にする。三菱電機（E700・E800・A044）と富士電機 G2 には資料を付けたので（2026-12-15）、
    * 資料を持たないのは安川電機・東洋電機製造の型式だけになった。安川電機の資料はログインが要りページを確かめられず、付けていない。
    * CIMR-G7A45P5 は③の候補がどれも資料を持つ型式になり、資料を持たない候補カードが0枚になるので使えない。
@@ -3795,7 +3842,7 @@ check('寸法未確認なら外形図を描かず理由を明示する', noSvg &
    */
   const PROBES = [
     { cat: 'inverter', model: 'CIMR-G5A4015', result: true },
-    { cat: 'servo', model: 'SGDB-10ADG', result: false },
+    { cat: 'servo', model: 'SGDB-10ADG', result: true },
   ];
   const holderModels = holders.map((h) => h.model);
   const noneBad = [];
