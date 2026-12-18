@@ -110,6 +110,14 @@ const S8E1_PAIRS = `
 });
 /** 旧形 → 資料の推奨代替（後継）。登録の件数の期待値もここから数える */
 const OMRON_PAIRS = [...S82J_PAIRS, ...S8E1_PAIRS];
+{
+  // 形式の「-100」「-010」などの後ろの2桁が出力電圧の記号。表の写しか data が1桁ずれると、12V の負荷に 24V の後継を案内する。
+  // 電圧を data に持たない S8E1 では、値の比べではこの取り違えを止められないので、形式の記号で見る
+  const volt = (model) => /-G?\d{3}(05|12|15|24)[A-Z]*\d?$/.exec(model)?.[1];
+  const bad = OMRON_PAIRS.filter(([from, to]) => !volt(from) || volt(from) !== volt(to));
+  check(`オムロンの旧形 ${OMRON_PAIRS.length} 型式と後継は、形式の電圧の記号（05・12・15・24）が同じ（12V 品に 24V 品を案内しない）`,
+    OMRON_PAIRS.length > 0 && bad.length === 0, bad.slice(0, 5).map((p) => p.join('→')).join('・'));
+}
 const OMRON_OLD = OMRON_PAIRS.map(([m]) => m);
 const OMRON_NEW = [...new Set(OMRON_PAIRS.map(([, c]) => c))];
 const TOTAL = EXPECTED.length + OMRON_OLD.length + OMRON_NEW.length;
