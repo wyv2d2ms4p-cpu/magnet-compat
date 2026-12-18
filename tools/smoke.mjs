@@ -1483,6 +1483,18 @@ check('WGP-FV-14A-1 の②に note（測定周波数は注文時に指定）が�
   `取得: "${fv14A.deviceNote}"`);
 
 /**
+ * 生産終了の印は2件とも付ける（D120 追記10）。代替はお知らせの表で系列名（WSP-FV）だけなので後継は持たず、
+ * 代わりに note が生産終了の時期と代替系列を言う。印だけ付いて note が消えると、次に何を探すかが画面から読めなくなる。
+ * 印が付いても候補の出方は変わらない（2件とも③に1枚も出ない）ことも、ここで一緒に見る。
+ */
+const fv14P = await insulationResult('WGP-FV-14P-1');
+check('WGP-FV 2件の②に生産終了の注意書きと、note の「2026年12月末に生産終了、推奨代替品型式は WSP-FV」が出て、③の候補は0件',
+  [fv14A, fv14P].every((r) => r.reached && r.spec.includes('この型式は生産終了です')
+    && r.deviceNote.includes('2026年12月末に生産終了、推奨代替品型式は WSP-FV')
+    && r.cards.length === 0 && r.lowerCards.length === 0),
+  [fv14A, fv14P].map((r) => `注意書き ${r.spec.includes('この型式は生産終了です') ? 'あり' : '無い'} / note "${r.deviceNote}" / 候補 ${r.cards.length + r.lowerCards.length}`).join(' ｜ '));
+
+/**
  * **WGP-FZ と WGP-FV は入力信号が同じ綴りで、分けているのは出力信号のキーだけ。**
  * 仕様書が入力コード `14` を同じ文言で書いているので同じ値にした（`insulation.mjs`
  * の「WGP-FV」3.）。FZ は `output1Signal`、FV は `outputSignal` を持つので `gate` の
@@ -2089,8 +2101,9 @@ const invCount = await page.$eval('[data-act="cat"][data-v="inverter"] .cnt', (e
 // 現行品 FR-E800 が40件、生産終了の旧機種 FR-E700 が30件、写真から登録した7件
 // （2026-12-13 の4件〔富士 FRENIC-MEGA G2 の2件・安川 Varispeed G7 の1件・旧機種 FR-A044 の1件。設計 D105〜D108〕と、
 // 2026-12-14 の4件〔安川 CIMR-G5A4015・CIMR-G7A4015・東洋電機製造 VF5140H-7.5／-7.5A。設計 D114〕）、
-// 現行品 FR-D800 が30件（置換え資料 BCN-C21002-229B の置換え先。D120 順番表6）
-check('インバータが実在確認済み108件で表示される', invCount === 108, `実際 ${invCount}件`);
+// 現行品 FR-D800 が30件（置換え資料 BCN-C21002-229B の置換え先。D120 順番表6）、
+// その旧機種 FR-D700 が30件、旧機種 FR-A700 と現行品 FR-A800 が41件ずつ（置換え資料 BCN-C21002-162H。D120 順番表5）
+check('インバータが実在確認済み220件で表示される', invCount === 220, `実際 ${invCount}件`);
 check('インバータで「データが未登録」と出ない', !(await page.textContent('#app')).includes('実在確認済みのデータが未登録'));
 
 await page.click('[data-act="browse"]');
@@ -2118,9 +2131,17 @@ const PHOTO_INVERTERS = [
  * 3桁コードの欠けた `FR-D820-0.1K` は、容量だけでは定格電流が決まらない綴りなので通さない。
  */
 const d800Models = invModels.filter((m) => /^FR-D8/.test(m));
-const otherInv = invModels.filter((m) => !/^FR-E[78]/.test(m) && !/^FR-D8/.test(m));
-check('公式形名で登録されている（FR-E800 は末尾 -1 まで／FR-D800 は末尾の3桁の定格電流コードまで／FR-E700 は容量記号まで／写真の8件は銘板どおり）',
-  invModels.length === 108
+/**
+ * FR-A800 は置換え資料 BCN-C21002-162H p.2 の表の綴り（容量記号まで。末尾の `-1` なし。D120 追記6）。
+ * `-1` の付く形名が混ざると、同じ機種が2つの綴りで並ぶ。
+ */
+const a800Models = invModels.filter((m) => /^FR-A8/.test(m));
+const a700d700Models = invModels.filter((m) => /^FR-[AD]7/.test(m));
+const otherInv = invModels.filter((m) => !/^FR-E[78]/.test(m) && !/^FR-[AD][78]/.test(m));
+check('公式形名で登録されている（FR-E800 は末尾 -1 まで／FR-D800 は末尾の3桁の定格電流コードまで／FR-E700・D700・A700・A800 は容量記号まで／写真の8件は銘板どおり）',
+  invModels.length === 220
+  && a800Models.length === 41 && a800Models.every((m) => /^FR-A8[24]0-[\d.]+K$/.test(m))
+  && a700d700Models.length === 71 && a700d700Models.every((m) => /^FR-(D7(20|40|20S|10W)|A7[24]0)-[\d.]+K$/.test(m))
   && e800Models.length === 40 && e800Models.every((m) => /^FR-E8(20|40|60|20S|10W)-[\d.]+K-1$/.test(m))
   && d800Models.length === 30 && d800Models.every((m) => /^FR-D8(20|40|20S|10W)-[\d.]+K-\d{3}$/.test(m))
   && e700Models.length === 30 && e700Models.every((m) => /^FR-E7(20|40|20S|10W)-[\d.]+K$/.test(m))
@@ -2142,6 +2163,13 @@ check('FR-D800 の電圧クラス別の機種数が置換え資料と一致す�
   invByClass(/^FR-D820-/) === 11 && invByClass(/^FR-D840-/) === 9
   && invByClass(/^FR-D820S-/) === 6 && invByClass(/^FR-D810W-/) === 4,
   `D820 ${invByClass(/^FR-D820-/)} / D840 ${invByClass(/^FR-D840-/)} / D820S ${invByClass(/^FR-D820S-/)} / D810W ${invByClass(/^FR-D810W-/)}`);
+check('FR-D700・FR-A700・FR-A800 の電圧クラス別の機種数が置換え資料と一致する',
+  invByClass(/^FR-D720-/) === 11 && invByClass(/^FR-D740-/) === 9
+  && invByClass(/^FR-D720S-/) === 6 && invByClass(/^FR-D710W-/) === 4
+  && invByClass(/^FR-A720-/) === 17 && invByClass(/^FR-A740-/) === 24
+  && invByClass(/^FR-A820-/) === 17 && invByClass(/^FR-A840-/) === 24,
+  `D720 ${invByClass(/^FR-D720-/)} / D740 ${invByClass(/^FR-D740-/)} / D720S ${invByClass(/^FR-D720S-/)} / D710W ${invByClass(/^FR-D710W-/)}`
+  + ` / A720 ${invByClass(/^FR-A720-/)} / A740 ${invByClass(/^FR-A740-/)} / A820 ${invByClass(/^FR-A820-/)} / A840 ${invByClass(/^FR-A840-/)}`);
 // FR-E846 は SCE 仕様のみで末尾 -1 の標準仕様品が無い
 check('ラインアップに無い FR-E846 を出さない', !invModels.some((m) => /^FR-E846-/.test(m)));
 // _seed の生成データは末尾 -1 が欠けている。昇格時にそれをコピーしていないことを見る。
@@ -2167,9 +2195,9 @@ await page.click('[data-act="step"][data-v="3"]');
 await page.waitForTimeout(200);
 const invCards = await page.$$eval('.card', (els) => els.map((e) => e.textContent.replace(/\s+/g, ' ')));
 check('インバータで互換候補が表示される', invCards.length > 0, `${invCards.length}件`);
-// FR-D800（D120 順番表6）の 3相200V 機 FR-D820 も同じ電圧クラス・同じ電源相数なので候補に出てよい
+// FR-D800（D120 順番表6）の FR-D820 と FR-A800（同5）の FR-A820 も、3相200V で同じ電圧クラス・同じ電源相数なので候補に出てよい
 check('候補は同じ電圧クラス(3相200V)の型式だけ',
-  invCards.every((t) => /FR-[ED]820-/.test(t) && !/FR-[ED]8(40|60|20S|10W)-/.test(t)), invCards.join(' | '));
+  invCards.every((t) => /FR-[EDA]820-/.test(t) && !/FR-[EDA]8(40|60|20S|10W)-/.test(t)), invCards.join(' | '));
 check('寸法未確認の候補には「寸法未確認」と出る', invCards.every((t) => t.includes('寸法未確認')));
 
 // 単相入力機は電源相数が違う。出力が3相200Vであることを注記から読めること
@@ -2192,7 +2220,7 @@ await page.waitForTimeout(200);
 const singleCards = await page.$$eval('.card', (els) => els.map((e) => e.textContent.replace(/\s+/g, ' ')));
 check('単相200V入力機でも候補が出る', singleCards.length > 0, `${singleCards.length}件`);
 check('単相入力機の候補に3相入力の FR-E820 が混ざらない（電源相数の一致条件）',
-  singleCards.every((t) => !/FR-[ED]820-\d/.test(t)), singleCards.join(' | '));
+  singleCards.every((t) => !/FR-[EDA]820-\d/.test(t)), singleCards.join(' | '));
 // FR-D820S（単相200V入力。D120 順番表6）も単相入力機なので候補に出てよい
 check('単相入力機の候補は単相入力機だけ',
   singleCards.every((t) => /FR-[ED]820S-/.test(t)), singleCards.join(' | '));
@@ -3026,32 +3054,79 @@ check('サーボの0件パネルが従来どおり（シリーズ単位の説明
  * 型式ごとのレコード（D117）の0件パネル。シリーズの行の文は上で見ているので、ここは
  * 型式ごとのレコードに条件と組み合わせの注意が出ることを見る。
  *
- * 2件とも開く。SGDB-10ADG は定格出力を持ち窓で外れる0件、CACR-HR20BB は定格出力を
- * 持たない0件で、0件になる理由が違う。どちらにも同じ文が出ることを確かめる。
+ * 開くのは CACR-HR20BB だけ。SGDB-10ADG もここで見ていたが、三菱 MR-J3・MR-J4 に定格出力を持たせて
+ * 候補が出るようになった（D120 追記7）。今の型式ごとのレコードで0件になるのは、定格出力を持たない
+ * CACR-HR20BB だけ。SGDB-10ADG の画面は下の「窓の候補の注意書き」で見る。
  * 確認画面の型式名（`.model.big`）が開いた型式と一致することも条件にする。検索が
  * 曖昧一致や別の行に落ちると、別の画面の文を見て PASS するため。
  * シリーズの行の文（「シリーズ単位のため」）が出ないことも見る。`modelScope` の分岐が
  * 逆になる壊れ方は、文が出ること自体では落ちない。
  */
-const servoModelNotes = [];
-for (const model of ['SGDB-10ADG', 'CACR-HR20BB']) {
+async function openServoResult(model) {
   await gotoCategory('servo');
   await search(model);
   await page.waitForSelector('.model.big');
   const shown = (await page.textContent('.model.big')).trim();
   await page.click('[data-act="step"][data-v="3"]');
-  await page.waitForTimeout(200);
-  servoModelNotes.push({ model, shown, cards: (await page.$$('.card')).length, note: await emptyNoteText() });
+  await page.waitForSelector('#app .card, #app .empty-note');
+  return shown;
 }
-const servoModelBad = servoModelNotes.filter((x) => !(
-  x.shown.includes(x.model) && x.cards === 0
-  && x.note.includes('電圧クラスが同じ') && x.note.includes('定格出力が ±30%')
-  && x.note.includes('アンプ・モータ・エンコーダ・指令インタフェースの組み合わせ')
-  && !x.note.includes('シリーズ単位のため')
-  && !['出力極性', '配線本数', '電源相数', '判定条件を満たす型式'].some((p) => x.note.includes(p))));
-check('サーボの型式ごとのレコード（SGDB-10ADG・CACR-HR20BB）の0件パネルに、候補にする条件（電圧クラスが同じ・定格出力が ±30%）と組み合わせの注意が出る（D117）',
-  servoModelNotes.length === 2 && servoModelBad.length === 0,
-  servoModelBad.map((x) => `${x.model}（表示 ${x.shown}・カード ${x.cards}件）: ${x.note || '(文なし)'}`).join(' / '));
+const cacrShown = await openServoResult('CACR-HR20BB');
+const cacrCards = (await page.$$('.card')).length;
+const cacrNote = await emptyNoteText();
+check('サーボの型式ごとのレコード（CACR-HR20BB）の0件パネルに、候補にする条件（電圧クラスが同じ・定格出力が ±30%）と組み合わせの注意が出る（D117）',
+  cacrShown.includes('CACR-HR20BB') && cacrCards === 0
+  && cacrNote.includes('電圧クラスが同じ') && cacrNote.includes('定格出力が ±30%')
+  && cacrNote.includes('アンプ・モータ・エンコーダ・指令インタフェースの組み合わせ')
+  && !cacrNote.includes('シリーズ単位のため')
+  && !['出力極性', '配線本数', '電源相数', '判定条件を満たす型式'].some((p) => cacrNote.includes(p)),
+  `表示 ${cacrShown}・カード ${cacrCards}件: ${cacrNote || '(文なし)'}`);
+
+/**
+ * サーボの窓の候補の注意書き（D120 追記7）を、画面のカードで見る。判定の側は test-compat の 13 が全組を見る。
+ *
+ * 3つの基準機で、段の見出しの出方が違う。
+ *   MR-J3-70A … 後継と窓の候補の両方があり、見出しで分かれる。後継のカードにだけ注意書きが無い
+ *   MR-J4-10A … 後継を持たず、見出しが出ない。注意書きがカードに無いと、指定の代替かどうかが画面から読めない。
+ *                候補は表の代替を逆に引いた MR-J3-10A の1件で、向きの文も出る
+ *   SGDB-10ADG … 別メーカーの候補だけが並ぶ。指令インタフェースが無いので「指令I/F」は ? で出る
+ * 期待するカードは型式を書き下す（0枚のまま「全カードに出た」で通さないため）。
+ */
+const SERVO_NOTICE = 'メーカー指定の代替ではない候補';
+const SERVO_SCREENS = [
+  { model: 'MR-J3-70A', succ: 'MR-J4-70A', zones: 2, judged: ['MR-J3-60A', 'MR-J4-60A', 'MR-J3-100A', 'MR-J4-100A', 'SGDB-10ADG'] },
+  { model: 'MR-J4-10A', succ: null, zones: 1, judged: ['MR-J3-10A'] },
+  { model: 'SGDB-10ADG', succ: null, zones: 1, judged: ['MR-J3-70A', 'MR-J4-70A', 'MR-J3-100A', 'MR-J4-100A', 'MR-J3-60A', 'MR-J4-60A'] },
+];
+for (const { model, succ, zones, judged } of SERVO_SCREENS) {
+  const shown = await openServoResult(model);
+  const cards = await page.$$eval('.card', (els) => els.map((e) => ({
+    model: e.querySelector('.model').textContent.trim(),
+    succ: !!e.querySelector('.b-succ'),
+    spec: e.querySelector('.primary-spec').textContent.trim(),
+    badges: [...e.querySelectorAll('.badges .badge')].map((x) => x.textContent.replace(/\s+/g, ' ').trim()),
+    panels: [...e.querySelectorAll('.cmp')].map((p) => ({
+      title: p.querySelector('b').textContent.trim(), body: p.querySelector('span').textContent.replace(/\s+/g, ' ').trim() })),
+  })));
+  const want = [...(succ ? [succ] : []), ...judged];
+  const bad = cards.flatMap((c) => {
+    const p = c.panels.find((x) => x.title === SERVO_NOTICE);
+    const errs = [];
+    if (c.succ !== (c.model === succ)) errs.push('後継の印が違う');
+    if (c.model === succ ? !!p : !p) errs.push(p ? '後継に注意書きが出た' : '注意書きが無い');
+    if (p && !['モータの組み合わせ', 'エンコーダ', 'ケーブル', 'パラメータ'].every((t) => p.body.includes(t))) errs.push(`文「${p.body}」`);
+    if (c.spec === '―') errs.push('定格出力が ―');
+    if (!c.badges.includes('? 取付方式')) errs.push(`取付方式の印「${c.badges.join('・')}」`);
+    const unknown = [model, c.model].includes('SGDB-10ADG');
+    if (!c.badges.includes(unknown ? '? 指令I/F' : '✓ 指令I/F')) errs.push(`指令I/F の印「${c.badges.join('・')}」`);
+    return errs.map((e) => `${c.model}: ${e}`);
+  });
+  if (model === 'MR-J4-10A' && !cards[0]?.panels.some((p) => p.body.includes('MR-J3-10A の代替を MR-J4-10A とする向きだけ'))) bad.push('向きの文が無い');
+  const gotZones = (await resultZones()).length;
+  check(`サーボ ${model} の③で、${succ ? `後継 ${succ} が先頭に注意書きなしで、` : '後継が無く、'}窓の候補 ${judged.length} 枚の全部に「メーカー指定の代替ではない」が出る（D120 追記7）`,
+    shown.includes(model) && cards.map((c) => c.model).join() === want.join() && gotZones === zones && bad.length === 0,
+    `表示 ${shown} / 段 ${gotZones} / カード ${cards.map((c) => c.model).join(' ') || '(0枚)'} / ${bad.join(' / ')}`);
+}
 
 /* ---- 容量の取り違え防止（normLoose で同じ綴りになる型式） ---- */
 
@@ -3758,6 +3833,9 @@ check('寸法未確認なら外形図を描かず理由を明示する', noSvg &
   const DOC_REPS = [
     { model: 'FR-E720-1.5K', docNo: 'BCN-C21002-214C' },
     { model: 'FR-A044-0.4K', docNo: 'BCN-C21002-225' },
+    { model: 'FR-D720-1.5K', docNo: 'BCN-C21002-229B' },
+    { model: 'FR-A720-1.5K', docNo: 'BCN-C21002-162H' },
+    { model: 'FR-A820-1.5K', docNo: 'L(名)06074-R' },
     { model: 'FR-E840-7.5K-1', docNo: 'L(名)06130-J' },
     { model: 'FRN7.5G2S-4J', docNo: '24A1-J-0166h' },
   ];
@@ -3785,9 +3863,9 @@ check('寸法未確認なら外形図を描かず理由を明示する', noSvg &
   check(`代表の ${DOC_REPS.map((x) => `${x.model}（${x.docNo}）`).join('・')} は配線・パラメータの資料を1件ずつ持ち、`
     + '②のボタンの href・target="_blank"・文のページと資料番号がデータどおり', repBad.length === 0, repBad.join(' / '));
   /*
-   * 資料を持たない型式。②はサーボ・インバータから1台ずつ。③はインバータの1台だけで見る：
-   * 今の実データではサーボのどの型式も③に候補カードが出ない（シリーズ単位は候補にならず、型式ごとの2件は互いの窓の外）ので、
-   * サーボの③では見るカードが無い。③の型式は候補が1枚以上出るものにする（0枚なら落とす。空振りさせない）。
+   * 資料を持たない型式。②と③をサーボ・インバータから1台ずつ見る。
+   * サーボの③は、三菱 MR-J3・MR-J4 に定格出力を持たせて SGDB-10ADG に候補が出るようになったので、ここで見る（D120 追記7）。
+   * ③の型式は候補が1枚以上出るものにする（0枚なら落とす。空振りさせない）。
    * インバータは安川電機の型式にする。三菱電機（E700・E800・A044）と富士電機 G2 には資料を付けたので（2026-12-15）、
    * 資料を持たないのは安川電機・東洋電機製造の型式だけになった。安川電機の資料はログインが要りページを確かめられず、付けていない。
    * CIMR-G7A45P5 は③の候補がどれも資料を持つ型式になり、資料を持たない候補カードが0枚になるので使えない。
@@ -3795,7 +3873,7 @@ check('寸法未確認なら外形図を描かず理由を明示する', noSvg &
    */
   const PROBES = [
     { cat: 'inverter', model: 'CIMR-G5A4015', result: true },
-    { cat: 'servo', model: 'SGDB-10ADG', result: false },
+    { cat: 'servo', model: 'SGDB-10ADG', result: true },
   ];
   const holderModels = holders.map((h) => h.model);
   const noneBad = [];
