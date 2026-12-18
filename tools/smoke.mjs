@@ -3192,7 +3192,7 @@ check('メーカー絞り込み中でも上部の欄の Enter が絞り込みを
 const LEGACY_CAT = {
   'S-K65': 'contactor', 'S-N11': 'contactor', 'TH-K60': 'thermal', 'TH-K60KP': 'thermal',
   'TH-N60KP': 'thermal', 'TH-N20KP': 'thermal', 'TH-N20TAKP': 'thermal', 'TH-N20TA': 'thermal',
-  'TH-N20': 'thermal', 'TH-N60': 'thermal',
+  'TH-N20': 'thermal', 'TH-N60': 'thermal', 'TH-N60TA': 'thermal',
 };
 async function legacyJump(q) {
   // 上部の欄は全カテゴリから探すので、型式のカテゴリ（LEGACY_CAT）とは別のカテゴリを選んだまま入れる（D118）。
