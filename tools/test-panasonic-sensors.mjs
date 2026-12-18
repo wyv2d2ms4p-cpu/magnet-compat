@@ -34,10 +34,23 @@ function check(name, cond, detail) {
 }
 
 /**
- * 受注終了品の表の対応（2026-12-18 に読んだ）。キーは PDF の年、値は `対象型式名→代替型式名`（表の順）。
+ * 受注終了品の表の対応（2018・2020〜2024 は 2026-12-18、2017 は 2026-12-19 に読んだ）。キーは PDF の年、値は `対象型式名→代替型式名`（表の順）。
  * 2018 の MQ-W は代替が2形名ある行で、既設品に近い方だけを後継にする（D120 追記1）。もう一方は `OTHER_ALT` で note を見る。
  */
 const TABLE = {
+  2017: [
+    'PM-F24→PM-F25', 'PM-F24P→PM-F25-P', 'PM-F24-R→PM-F25-R', 'PM-K24→PM-K25', 'PM-K24P→PM-K25-P',
+    'PM-K24-R→PM-K25-R', 'PM-L24→PM-L25', 'PM-L24P→PM-L25-P', 'PM-L24-R→PM-L25-R', 'PM-R24→PM-R25',
+    'PM-R24P→PM-R25-P', 'PM-R24-R→PM-R25-R', 'PM-U24→PM-U25', 'PM-U24P→PM-U25-P', 'PM-U24-R→PM-U25-R',
+    'PM-F44→PM-F45', 'PM-F44P→PM-F45-P', 'PM-K44→PM-K45', 'PM-K44P→PM-K45-P', 'PM-L44→PM-L45',
+    'PM-L44P→PM-L45-P', 'PM-R44→PM-R45', 'PM-R44P→PM-R45-P', 'PM-T44→PM-T45', 'PM-T44P→PM-T45-P',
+    'PM-Y44→PM-Y45', 'PM-Y44P→PM-Y45-P', 'PM-F54→PM-F65W', 'PM-F54P→PM-F65W-P', 'PM-K54→PM-K65',
+    'PM-K54P→PM-K65-P', 'PM-L54→PM-L65', 'PM-L54P→PM-L65-P', 'PM-R54→PM-R65W', 'PM-R54P→PM-R65W-P',
+    'PM-T54→PM-T65', 'PM-T54P→PM-T65-P', 'PM-Y54→PM-Y65', 'PM-Y54P→PM-Y65-P', 'PM-F64→PM-F65',
+    'PM-F64P→PM-F65-P', 'PM-K64→PM-K65', 'PM-K64P→PM-K65-P', 'PM-L64→PM-L65', 'PM-L64P→PM-L65-P',
+    'PM-R64→PM-R65', 'PM-R64P→PM-R65-P', 'PM-T64→PM-T65', 'PM-T64P→PM-T65-P', 'PM-T64W→PM-T65W',
+    'PM-Y64→PM-Y65', 'PM-Y64P→PM-Y65-P',
+  ],
   2018: [
     'MQ-W20A-DC12-24V→CX-442', 'MQ-W20AR-DC12-24V→CX-442', 'MQ-W20AR-C5→CX-442', 'MQ-WN20A-DC12-24V→CX-442',
     'MQ-W70A-DC12-24V→EQ-512', 'MQ-WN70A-DC12-24V→EQ-512',
@@ -94,10 +107,22 @@ const OTHER_ALT = {
   'MQ-W70A-DC12-24V': 'EQ-502', 'MQ-WN70A-DC12-24V': 'EQ-502',
 };
 
-/** 表に載っているが登録しない形（理由は PR の本文）。近い方を公式の値で決められない・仕様ページに欄が無い */
-const HELD = ['MQ-W3A-DC12-24V', 'MQ-W3AR-DC12-24V', 'MQ-WN3A-DC12-24V', 'MQ-W70C-DC12-24V'];
+/**
+ * 表に載っているが登録しない形（理由は PR の本文）。近い方を公式の値で決められない・仕様ページに欄が無い。
+ * PM-24・PM-44 の -C3（ケーブル 3m）は、旧形の仕様の表の型式名に -C3 が無く、比べる値を確かめられない。
+ */
+const HELD = [
+  'MQ-W3A-DC12-24V', 'MQ-W3AR-DC12-24V', 'MQ-WN3A-DC12-24V', 'MQ-W70C-DC12-24V',
+  'PM-F24-C3', 'PM-K24-C3', 'PM-L24-C3', 'PM-R24-C3', 'PM-U24-C3', 'PM-F44-C3',
+  'PM-F44P-C3', 'PM-K44-C3', 'PM-K44P-C3', 'PM-L44-C3', 'PM-L44P-C3', 'PM-R44-C3',
+  'PM-R44P-C3', 'PM-T44-C3', 'PM-T44P-C3', 'PM-Y44-C3', 'PM-Y44P-C3',
+];
 
-/** 互換系列を持つ代替（標準の 2m ケーブル〔EQ-500 は端子台〕で、近接センサは接近時ON のねじ型）。移行由来の CX-411・413・421 を含む */
+/**
+ * 互換系列を持つ代替（標準の 2m ケーブル〔EQ-500 は端子台〕で、近接センサは接近時ON のねじ型）。移行由来の CX-411・413・421 を含む。
+ * PM-25・PM-45・PM-65 は持たせない。登録済みのコの字形は溝幅が 2〜50mm で、取付の形も違うので、6mm 固定の形を
+ * 系列に入れると、それらの候補が使えない形で埋まるため。
+ */
 const STANDARD_ALTS = [
   'CX-411', 'CX-413', 'CX-421', 'CX-411-P', 'CX-412', 'CX-412-P', 'CX-413-P', 'CX-491-P', 'CX-491', 'CX-493',
   'CX-493-P', 'CX-481', 'CX-481-P', 'CX-482', 'CX-482-P', 'CX-483', 'CX-483-P', 'CX-421-P', 'CX-422', 'CX-422-P',
@@ -188,7 +213,7 @@ check(`近い方の代替を決められない・仕様が確かめられない 
 
 {
   const holders = alts.filter((m) => byModel.get(m).compatKey || byModel.get(m).specs.compatGroup).sort();
-  check(`代替のうち互換系列を持つのは標準の形 ${STANDARD_ALTS.length} 件だけ（ケーブル・コネクタ・反射ミラー違い、離れてON、小径、アンプ分離形は持たない）`,
+  check(`代替のうち互換系列を持つのは標準の形 ${STANDARD_ALTS.length} 件だけ（ケーブル・コネクタ・反射ミラー違い、離れてON、小径、アンプ分離形、コの字形は持たない）`,
     JSON.stringify(holders) === JSON.stringify([...STANDARD_ALTS].sort())
       && STANDARD_ALTS.every((m) => byModel.get(m).compatKey && byModel.get(m).specs.compatGroup),
     `違い: ${[...holders.filter((m) => !STANDARD_ALTS.includes(m)), ...STANDARD_ALTS.filter((m) => !holders.includes(m))].join('・')}`);
