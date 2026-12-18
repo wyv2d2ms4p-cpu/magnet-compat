@@ -3094,9 +3094,9 @@ async function openServoResult(model) {
 const cacrShown = await openServoResult('CACR-HR20BB');
 const cacrCards = (await page.$$('.card')).length;
 const cacrNote = await emptyNoteText();
-check('サーボの型式ごとのレコード（CACR-HR20BB）の0件パネルに、候補にする条件（電圧クラスが同じ・定格出力が ±30%）と組み合わせの注意が出る（D117）',
+check('サーボの型式ごとのレコード（CACR-HR20BB）の0件パネルに、候補にする条件（電圧クラスが同じ・電源の相数・定格出力が ±30%）と組み合わせの注意が出る（D117・D120 追記23）',
   cacrShown.includes('CACR-HR20BB') && cacrCards === 0
-  && cacrNote.includes('電圧クラスが同じ') && cacrNote.includes('定格出力が ±30%')
+  && cacrNote.includes('電圧クラスが同じ') && cacrNote.includes('電源の相数（3相・単相）が食い違わず') && cacrNote.includes('定格出力が ±30%')
   && cacrNote.includes('アンプ・モータ・エンコーダ・指令インタフェースの組み合わせ')
   && !cacrNote.includes('シリーズ単位のため')
   && !['出力極性', '配線本数', '電源相数', '判定条件を満たす型式'].some((p) => cacrNote.includes(p)),
@@ -3108,17 +3108,21 @@ check('サーボの型式ごとのレコード（CACR-HR20BB）の0件パネル�
  * 3つの基準機で、段の見出しの出方が違う。
  *   MR-J3-70A … 後継と窓の候補の両方があり、見出しで分かれる。後継のカードにだけ注意書きが無い
  *   MR-J4-10A … 後継を持たず、見出しが出ない。注意書きがカードに無いと、指定の代替かどうかが画面から読めない。
- *                候補は表の代替を逆に引いた MR-J3-10A・MR-J2S-10A の2件で、向きの文も出る
+ *                候補は表の代替を逆に引いた MR-J3-10A・MR-J2S-10A・MR-J2-10A の3件で、向きの文も出る
  *   SGDB-10ADG … 別メーカーの候補だけが並ぶ。指令インタフェースが無いので「指令I/F」は ? で出る
  * 期待するカードは型式を書き下す（0枚のまま「全カードに出た」で通さないため）。
+ * 並びは 後継 → 発売中 → 生産終了（D120 追記25）。`small` は定格出力が今の機種より小さい型式で、
+ * 「容量不足に注意」がそのカードにだけ出る（D120 追記24）。
  */
 const SERVO_NOTICE = 'メーカー指定の代替ではない候補';
 const SERVO_SCREENS = [
-  { model: 'MR-J3-70A', succ: 'MR-J4-70A', zones: 2, judged: ['MR-J2S-70A', 'MR-J3-60A', 'MR-J4-60A', 'MR-J2S-60A', 'MR-J3-100A', 'MR-J4-100A', 'MR-J2S-100A', 'SGDB-10ADG'] },
-  { model: 'MR-J4-10A', succ: null, zones: 1, judged: ['MR-J3-10A', 'MR-J2S-10A'] },
-  { model: 'SGDB-10ADG', succ: null, zones: 1, judged: ['MR-J3-70A', 'MR-J4-70A', 'MR-J2S-70A', 'MR-J3-100A', 'MR-J4-100A', 'MR-J2S-100A', 'MR-J3-60A', 'MR-J4-60A', 'MR-J2S-60A'] },
+  { model: 'MR-J3-70A', succ: 'MR-J4-70A', zones: 2, judged: ['MR-J4-60A', 'MR-J4-100A', 'SGDB-10ADG', 'MR-J2S-70A', 'MR-J2-70A', 'MR-J3-60A', 'MR-J2S-60A', 'MR-J2-60A', 'MR-J3-100A', 'MR-J2S-100A', 'MR-J2-100A'],
+    small: ['MR-J4-60A', 'MR-J3-60A', 'MR-J2S-60A', 'MR-J2-60A'] },
+  { model: 'MR-J4-10A', succ: null, zones: 1, judged: ['MR-J3-10A', 'MR-J2S-10A', 'MR-J2-10A'], small: [] },
+  { model: 'SGDB-10ADG', succ: null, zones: 1, judged: ['MR-J4-70A', 'MR-J4-100A', 'MR-J4-60A', 'MR-J3-70A', 'MR-J2S-70A', 'MR-J2-70A', 'MR-J3-100A', 'MR-J2S-100A', 'MR-J2-100A', 'MR-J3-60A', 'MR-J2S-60A', 'MR-J2-60A'],
+    small: ['MR-J4-70A', 'MR-J4-60A', 'MR-J3-70A', 'MR-J2S-70A', 'MR-J2-70A', 'MR-J3-60A', 'MR-J2S-60A', 'MR-J2-60A'] },
 ];
-for (const { model, succ, zones, judged } of SERVO_SCREENS) {
+for (const { model, succ, zones, judged, small } of SERVO_SCREENS) {
   const shown = await openServoResult(model);
   const cards = await page.$$eval('.card', (els) => els.map((e) => ({
     model: e.querySelector('.model').textContent.trim(),
@@ -3135,6 +3139,8 @@ for (const { model, succ, zones, judged } of SERVO_SCREENS) {
     if (c.succ !== (c.model === succ)) errs.push('後継の印が違う');
     if (c.model === succ ? !!p : !p) errs.push(p ? '後継に注意書きが出た' : '注意書きが無い');
     if (p && !['モータの組み合わせ', 'エンコーダ', 'ケーブル', 'パラメータ'].every((t) => p.body.includes(t))) errs.push(`文「${p.body}」`);
+    if (c.panels.some((x) => x.title === '容量不足に注意') !== small.includes(c.model)) errs.push('「容量不足に注意」の有無が違う');
+    if (c.panels.some((x) => ['交換可', '互換品です', '使用可', '使用できません', '使用不可'].some((w) => x.body.includes(w) || x.title.includes(w)))) errs.push('断定語が出た');
     if (c.spec === '―') errs.push('定格出力が ―');
     if (!c.badges.includes('? 取付方式')) errs.push(`取付方式の印「${c.badges.join('・')}」`);
     const unknown = [model, c.model].includes('SGDB-10ADG');
@@ -3143,7 +3149,7 @@ for (const { model, succ, zones, judged } of SERVO_SCREENS) {
   });
   if (model === 'MR-J4-10A' && !cards[0]?.panels.some((p) => p.body.includes('MR-J3-10A の代替を MR-J4-10A とする向きだけ'))) bad.push('向きの文が無い');
   const gotZones = (await resultZones()).length;
-  check(`サーボ ${model} の③で、${succ ? `後継 ${succ} が先頭に注意書きなしで、` : '後継が無く、'}窓の候補 ${judged.length} 枚の全部に「メーカー指定の代替ではない」が出る（D120 追記7）`,
+  check(`サーボ ${model} の③で、${succ ? `後継 ${succ} が先頭に注意書きなしで、` : '後継が無く、'}窓の候補 ${judged.length} 枚の全部に「メーカー指定の代替ではない」が、定格出力の小さい ${small.length} 枚にだけ「容量不足に注意」が出る（D120 追記7・24・25）`,
     shown.includes(model) && cards.map((c) => c.model).join() === want.join() && gotZones === zones && bad.length === 0,
     `表示 ${shown} / 段 ${gotZones} / カード ${cards.map((c) => c.model).join(' ') || '(0枚)'} / ${bad.join(' / ')}`);
 }
