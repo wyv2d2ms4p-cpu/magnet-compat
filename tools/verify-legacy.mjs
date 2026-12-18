@@ -361,7 +361,7 @@ check('TSV の note 列と replacementNote が一致する', (fail) => {
  * 形名から取ってよいのはこの資料の行だけ（D107 の BCN-C21002-225 などに広げない）。
  * 形名の書式が違って容量記号を読めない行は、読み飛ばさず NG にする。
  */
-const SOURCES_KW_FROM_NAME = ['BCN-C21002-229B', 'BCN-C21002-162H'];
+const SOURCES_KW_FROM_NAME = ['BCN-C21002-229B', 'BCN-C21002-162H', 'BCN-C21002-230B', 'セールスとサービス No.832'];
 const KW_FROM_NAME = '形名の容量記号';
 
 check(`容量を形名から取った行（資料 ${SOURCES_KW_FROM_NAME.join('・')}）は motorKW が形名の容量記号と同じで、TSV と JSON の両方にその由来が書いてある`, (fail) => {
@@ -373,7 +373,8 @@ check(`容量を形名から取った行（資料 ${SOURCES_KW_FROM_NAME.join('�
     }
     if (!fromName) continue;
     seen++;
-    const m = /-(\d+(?:\.\d+)?)K$/.exec(rec.model);
+    // 末尾の F は FR-F700PJ のフィルタパック付の記号で、容量記号はその手前まで（No.832「４．後継機種」の FR-F720PJ-□KF）
+    const m = /-(\d+(?:\.\d+)?)KF?$/.exec(rec.model);
     if (!m) { fail(`${rec.model}: 形名から容量記号を読めない`); continue; }
     if (row.get('motorKW') !== m[1]) fail(`${rec.model}: motorKW=${row.get('motorKW')} ≠ 形名の容量記号 ${m[1]}`);
     if (!rec.evidence?.specs?.srcNote?.includes('容量は形名の容量記号から')) fail(`${rec.model}: evidence.specs.srcNote に「容量は形名の容量記号から」が無い`);

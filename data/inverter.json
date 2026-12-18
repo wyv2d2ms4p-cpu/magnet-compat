@@ -11605,5 +11605,1931 @@
         "checkedAt": "2026-12-18"
       }
     ]
+  },
+  {
+    "id": "INV_FRF720PJ_0p4K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F720PJ-0.4K",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRD820_0p4K_025",
+    "note": "受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：外形寸法が変わる（D 寸法 112.5mm → 102.5mm）。主回路端子・制御回路端子の位置が変わり、配線長の変更が必要になる場合がある。制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+    "specs": {
+      "ratedPowerKW": 0.4,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf",
+        "srcNote": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-230B（2026年1月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相200V）と「置換えインバータ」欄。生産終了は三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf）の「３．対象機種」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は置換え資料 BCN-C21002-230B p.2 の「電源電圧」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF720PJ_0p75K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F720PJ-0.75K",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRD820_0p75K_042",
+    "note": "受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+    "specs": {
+      "ratedPowerKW": 0.75,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf",
+        "srcNote": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-230B（2026年1月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相200V）と「置換えインバータ」欄。生産終了は三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf）の「３．対象機種」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は置換え資料 BCN-C21002-230B p.2 の「電源電圧」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF720PJ_1p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F720PJ-1.5K",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRD820_1p5K_070",
+    "note": "受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：外形寸法が変わる（D 寸法 135.5mm → 132.5mm）。主回路端子・制御回路端子の位置が変わり、配線長の変更が必要になる場合がある。制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+    "specs": {
+      "ratedPowerKW": 1.5,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf",
+        "srcNote": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-230B（2026年1月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相200V）と「置換えインバータ」欄。生産終了は三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf）の「３．対象機種」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は置換え資料 BCN-C21002-230B p.2 の「電源電圧」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF720PJ_2p2K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F720PJ-2.2K",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRD820_2p2K_100",
+    "note": "受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：外形寸法が変わる（D 寸法 135.5mm → 132.5mm）。主回路端子・制御回路端子の位置が変わり、配線長の変更が必要になる場合がある。制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+    "specs": {
+      "ratedPowerKW": 2.2,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf",
+        "srcNote": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-230B（2026年1月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相200V）と「置換えインバータ」欄。生産終了は三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf）の「３．対象機種」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は置換え資料 BCN-C21002-230B p.2 の「電源電圧」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF720PJ_3p7K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F720PJ-3.7K",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-3.7kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRD820_3p7K_165",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-E8AT03"
+    },
+    "specs": {
+      "ratedPowerKW": 3.7,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf",
+        "srcNote": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-230B（2026年1月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相200V）と「置換えインバータ」欄。アタッチメントは同ページ *4 の表。生産終了は三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf）の「３．対象機種」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は置換え資料 BCN-C21002-230B p.2 の「電源電圧」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え資料の取付け寸法の欄は「取付互換アタッチメント対応」。置換え後の注意：外形寸法が変わる（W 寸法 170mm → 108mm）。主回路端子・制御回路端子の位置が変わり、配線長の変更が必要になる場合がある。制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF720PJ_5p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F720PJ-5.5K",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-5.5kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRD820_5p5K_238",
+    "note": "受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：冷却ファンカバー固定用ねじの取付により H 寸法にねじ頭分(2mm)の突起が生じる。制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+    "specs": {
+      "ratedPowerKW": 5.5,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf",
+        "srcNote": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-230B（2026年1月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相200V）と「置換えインバータ」欄。生産終了は三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf）の「３．対象機種」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は置換え資料 BCN-C21002-230B p.2 の「電源電圧」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF720PJ_7p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F720PJ-7.5K",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-7.5kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRD820_7p5K_318",
+    "note": "受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：冷却ファンカバー固定用ねじの取付により H 寸法にねじ頭分(2mm)の突起が生じる。制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+    "specs": {
+      "ratedPowerKW": 7.5,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf",
+        "srcNote": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-230B（2026年1月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相200V）と「置換えインバータ」欄。生産終了は三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf）の「３．対象機種」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は置換え資料 BCN-C21002-230B p.2 の「電源電圧」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF720PJ_11K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F720PJ-11K",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-11kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRD820_11K_450",
+    "note": "受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：冷却ファンカバー固定用ねじの取付により H 寸法にねじ頭分(3mm)の突起が生じる。制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+    "specs": {
+      "ratedPowerKW": 11,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf",
+        "srcNote": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-230B（2026年1月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相200V）と「置換えインバータ」欄。生産終了は三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf）の「３．対象機種」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は置換え資料 BCN-C21002-230B p.2 の「電源電圧」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF720PJ_15K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F720PJ-15K",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-15kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRD820_15K_580",
+    "note": "受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：冷却ファンカバー固定用ねじの取付により H 寸法にねじ頭分(3mm)の突起が生じる。制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+    "specs": {
+      "ratedPowerKW": 15,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf",
+        "srcNote": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-230B（2026年1月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相200V）と「置換えインバータ」欄。生産終了は三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf）の「３．対象機種」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は置換え資料 BCN-C21002-230B p.2 の「電源電圧」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF720PJ_0p4KF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F720PJ-0.4KF",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRD820_0p4K_025",
+    "note": "後継の FR-D800 にはフィルタパックが付属しない。別途フィルタパック FR-BFP2 の購入が必要。取付け寸法は、フィルタパックの付かない FR-F720PJ-0.4K の行で「同一寸法」（置換え資料 BCN-C21002-230B p.2）。FR-BFP2 には取付けの制限がある：2024年10月以前生産の FR-BFP2-H0.4～H1.5K は使用できず、FR-BFP2-3.7K・FR-BFP2-H11K/H15K は背面取付けできない。FR-BFP2-11K/15K/H11K/H15K は生産年月によらず下部取付けできない（置換え資料 BCN-C21002-230B p.19）。受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え後の注意：外形寸法が変わる（D 寸法 112.5mm → 102.5mm）。主回路端子・制御回路端子の位置が変わり、配線長の変更が必要になる場合がある。制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+    "specs": {
+      "ratedPowerKW": 0.4,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行）p.2「３．対象機種」(2) にこの形名がある。後継は同「４．後継機種」の「フィルタパック付」の行（FR-F720PJ-□KF → FR-D820-□K-[]。□は適用モータ容量、[] は定格電流(ND)）で、□が 0.4 の FR-D820 は置換え資料 BCN-C21002-230B（2026年1月 版B）p.2 の FR-F720PJ-0.4K の行の FR-D820-0.4K-025。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は同じ章の「電圧クラス」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF720PJ_0p75KF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F720PJ-0.75KF",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRD820_0p75K_042",
+    "note": "後継の FR-D800 にはフィルタパックが付属しない。別途フィルタパック FR-BFP2 の購入が必要。取付け寸法は、フィルタパックの付かない FR-F720PJ-0.75K の行で「同一寸法」（置換え資料 BCN-C21002-230B p.2）。FR-BFP2 には取付けの制限がある：2024年10月以前生産の FR-BFP2-H0.4～H1.5K は使用できず、FR-BFP2-3.7K・FR-BFP2-H11K/H15K は背面取付けできない。FR-BFP2-11K/15K/H11K/H15K は生産年月によらず下部取付けできない（置換え資料 BCN-C21002-230B p.19）。受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え後の注意：制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+    "specs": {
+      "ratedPowerKW": 0.75,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行）p.2「３．対象機種」(2) にこの形名がある。後継は同「４．後継機種」の「フィルタパック付」の行（FR-F720PJ-□KF → FR-D820-□K-[]。□は適用モータ容量、[] は定格電流(ND)）で、□が 0.75 の FR-D820 は置換え資料 BCN-C21002-230B（2026年1月 版B）p.2 の FR-F720PJ-0.75K の行の FR-D820-0.75K-042。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は同じ章の「電圧クラス」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF720PJ_1p5KF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F720PJ-1.5KF",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRD820_1p5K_070",
+    "note": "後継の FR-D800 にはフィルタパックが付属しない。別途フィルタパック FR-BFP2 の購入が必要。取付け寸法は、フィルタパックの付かない FR-F720PJ-1.5K の行で「同一寸法」（置換え資料 BCN-C21002-230B p.2）。FR-BFP2 には取付けの制限がある：2024年10月以前生産の FR-BFP2-H0.4～H1.5K は使用できず、FR-BFP2-3.7K・FR-BFP2-H11K/H15K は背面取付けできない。FR-BFP2-11K/15K/H11K/H15K は生産年月によらず下部取付けできない（置換え資料 BCN-C21002-230B p.19）。受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え後の注意：外形寸法が変わる（D 寸法 135.5mm → 132.5mm）。主回路端子・制御回路端子の位置が変わり、配線長の変更が必要になる場合がある。制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+    "specs": {
+      "ratedPowerKW": 1.5,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行）p.2「３．対象機種」(2) にこの形名がある。後継は同「４．後継機種」の「フィルタパック付」の行（FR-F720PJ-□KF → FR-D820-□K-[]。□は適用モータ容量、[] は定格電流(ND)）で、□が 1.5 の FR-D820 は置換え資料 BCN-C21002-230B（2026年1月 版B）p.2 の FR-F720PJ-1.5K の行の FR-D820-1.5K-070。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は同じ章の「電圧クラス」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF720PJ_2p2KF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F720PJ-2.2KF",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRD820_2p2K_100",
+    "note": "後継の FR-D800 にはフィルタパックが付属しない。別途フィルタパック FR-BFP2 の購入が必要。取付け寸法は、フィルタパックの付かない FR-F720PJ-2.2K の行で「同一寸法」（置換え資料 BCN-C21002-230B p.2）。FR-BFP2 には取付けの制限がある：2024年10月以前生産の FR-BFP2-H0.4～H1.5K は使用できず、FR-BFP2-3.7K・FR-BFP2-H11K/H15K は背面取付けできない。FR-BFP2-11K/15K/H11K/H15K は生産年月によらず下部取付けできない（置換え資料 BCN-C21002-230B p.19）。受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え後の注意：外形寸法が変わる（D 寸法 135.5mm → 132.5mm）。主回路端子・制御回路端子の位置が変わり、配線長の変更が必要になる場合がある。制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+    "specs": {
+      "ratedPowerKW": 2.2,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行）p.2「３．対象機種」(2) にこの形名がある。後継は同「４．後継機種」の「フィルタパック付」の行（FR-F720PJ-□KF → FR-D820-□K-[]。□は適用モータ容量、[] は定格電流(ND)）で、□が 2.2 の FR-D820 は置換え資料 BCN-C21002-230B（2026年1月 版B）p.2 の FR-F720PJ-2.2K の行の FR-D820-2.2K-100。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は同じ章の「電圧クラス」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF720PJ_3p7KF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F720PJ-3.7KF",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-3.7kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRD820_3p7K_165",
+    "note": "後継の FR-D800 にはフィルタパックが付属しない。別途フィルタパック FR-BFP2 の購入が必要。取付穴をそのまま使うには取付互換アタッチメント FR-E8AT03 も別途必要。FR-BFP2 には取付けの制限がある：2024年10月以前生産の FR-BFP2-H0.4～H1.5K は使用できず、FR-BFP2-3.7K・FR-BFP2-H11K/H15K は背面取付けできない。FR-BFP2-11K/15K/H11K/H15K は生産年月によらず下部取付けできない（置換え資料 BCN-C21002-230B p.19）。受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え後の注意：外形寸法が変わる（W 寸法 170mm → 108mm）。主回路端子・制御回路端子の位置が変わり、配線長の変更が必要になる場合がある。制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+    "specs": {
+      "ratedPowerKW": 3.7,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行）p.2「３．対象機種」(2) にこの形名がある。後継は同「４．後継機種」の「フィルタパック付」の行（FR-F720PJ-□KF → FR-D820-□K-[]。□は適用モータ容量、[] は定格電流(ND)）で、□が 3.7 の FR-D820 は置換え資料 BCN-C21002-230B（2026年1月 版B）p.2 の FR-F720PJ-3.7K の行の FR-D820-3.7K-165。アタッチメントは No.832「５．(3) FR-F700PJ シリーズ」の「取付け寸法」の表（3相200V の 3.7K を含む行）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は同じ章の「電圧クラス」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF720PJ_5p5KF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F720PJ-5.5KF",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-5.5kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRD820_5p5K_238",
+    "note": "後継の FR-D800 にはフィルタパックが付属しない。別途フィルタパック FR-BFP2 の購入が必要。取付け寸法は、フィルタパックの付かない FR-F720PJ-5.5K の行で「同一寸法」（置換え資料 BCN-C21002-230B p.2）。FR-BFP2 には取付けの制限がある：2024年10月以前生産の FR-BFP2-H0.4～H1.5K は使用できず、FR-BFP2-3.7K・FR-BFP2-H11K/H15K は背面取付けできない。FR-BFP2-11K/15K/H11K/H15K は生産年月によらず下部取付けできない（置換え資料 BCN-C21002-230B p.19）。受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え後の注意：冷却ファンカバー固定用ねじの取付により H 寸法にねじ頭分(2mm)の突起が生じる。制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+    "specs": {
+      "ratedPowerKW": 5.5,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行）p.2「３．対象機種」(2) にこの形名がある。後継は同「４．後継機種」の「フィルタパック付」の行（FR-F720PJ-□KF → FR-D820-□K-[]。□は適用モータ容量、[] は定格電流(ND)）で、□が 5.5 の FR-D820 は置換え資料 BCN-C21002-230B（2026年1月 版B）p.2 の FR-F720PJ-5.5K の行の FR-D820-5.5K-238。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は同じ章の「電圧クラス」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF720PJ_7p5KF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F720PJ-7.5KF",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-7.5kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRD820_7p5K_318",
+    "note": "後継の FR-D800 にはフィルタパックが付属しない。別途フィルタパック FR-BFP2 の購入が必要。取付け寸法は、フィルタパックの付かない FR-F720PJ-7.5K の行で「同一寸法」（置換え資料 BCN-C21002-230B p.2）。FR-BFP2 には取付けの制限がある：2024年10月以前生産の FR-BFP2-H0.4～H1.5K は使用できず、FR-BFP2-3.7K・FR-BFP2-H11K/H15K は背面取付けできない。FR-BFP2-11K/15K/H11K/H15K は生産年月によらず下部取付けできない（置換え資料 BCN-C21002-230B p.19）。受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え後の注意：冷却ファンカバー固定用ねじの取付により H 寸法にねじ頭分(2mm)の突起が生じる。制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+    "specs": {
+      "ratedPowerKW": 7.5,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行）p.2「３．対象機種」(2) にこの形名がある。後継は同「４．後継機種」の「フィルタパック付」の行（FR-F720PJ-□KF → FR-D820-□K-[]。□は適用モータ容量、[] は定格電流(ND)）で、□が 7.5 の FR-D820 は置換え資料 BCN-C21002-230B（2026年1月 版B）p.2 の FR-F720PJ-7.5K の行の FR-D820-7.5K-318。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は同じ章の「電圧クラス」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF720PJ_11KF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F720PJ-11KF",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-11kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRD820_11K_450",
+    "note": "後継の FR-D800 にはフィルタパックが付属しない。別途フィルタパック FR-BFP2 の購入が必要。取付け寸法は、フィルタパックの付かない FR-F720PJ-11K の行で「同一寸法」（置換え資料 BCN-C21002-230B p.2）。FR-BFP2 には取付けの制限がある：2024年10月以前生産の FR-BFP2-H0.4～H1.5K は使用できず、FR-BFP2-3.7K・FR-BFP2-H11K/H15K は背面取付けできない。FR-BFP2-11K/15K/H11K/H15K は生産年月によらず下部取付けできない（置換え資料 BCN-C21002-230B p.19）。受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え後の注意：冷却ファンカバー固定用ねじの取付により H 寸法にねじ頭分(3mm)の突起が生じる。制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+    "specs": {
+      "ratedPowerKW": 11,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行）p.2「３．対象機種」(2) にこの形名がある。後継は同「４．後継機種」の「フィルタパック付」の行（FR-F720PJ-□KF → FR-D820-□K-[]。□は適用モータ容量、[] は定格電流(ND)）で、□が 11 の FR-D820 は置換え資料 BCN-C21002-230B（2026年1月 版B）p.2 の FR-F720PJ-11K の行の FR-D820-11K-450。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は同じ章の「電圧クラス」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF720PJ_15KF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F720PJ-15KF",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-15kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRD820_15K_580",
+    "note": "後継の FR-D800 にはフィルタパックが付属しない。別途フィルタパック FR-BFP2 の購入が必要。取付け寸法は、フィルタパックの付かない FR-F720PJ-15K の行で「同一寸法」（置換え資料 BCN-C21002-230B p.2）。FR-BFP2 には取付けの制限がある：2024年10月以前生産の FR-BFP2-H0.4～H1.5K は使用できず、FR-BFP2-3.7K・FR-BFP2-H11K/H15K は背面取付けできない。FR-BFP2-11K/15K/H11K/H15K は生産年月によらず下部取付けできない（置換え資料 BCN-C21002-230B p.19）。受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え後の注意：冷却ファンカバー固定用ねじの取付により H 寸法にねじ頭分(3mm)の突起が生じる。制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+    "specs": {
+      "ratedPowerKW": 15,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行）p.2「３．対象機種」(2) にこの形名がある。後継は同「４．後継機種」の「フィルタパック付」の行（FR-F720PJ-□KF → FR-D820-□K-[]。□は適用モータ容量、[] は定格電流(ND)）で、□が 15 の FR-D820 は置換え資料 BCN-C21002-230B（2026年1月 版B）p.2 の FR-F720PJ-15K の行の FR-D820-15K-580。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は同じ章の「電圧クラス」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF740PJ_0p4K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F740PJ-0.4K",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRD840_0p4K_012",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-D8AT01"
+    },
+    "specs": {
+      "ratedPowerKW": 0.4,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf",
+        "srcNote": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-230B（2026年1月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相400V）と「置換えインバータ」欄。アタッチメントは同ページ *4 の表。生産終了は三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf）の「３．対象機種」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は置換え資料 BCN-C21002-230B p.2 の「電源電圧」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え資料の取付け寸法の欄は「取付互換アタッチメント対応」。置換え後の注意：外形寸法が変わる（W 寸法 108mm → 68mm）。主回路端子・制御回路端子の位置が変わり、配線長の変更が必要になる場合がある。制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF740PJ_0p75K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F740PJ-0.75K",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRD840_0p75K_022",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-D8AT01"
+    },
+    "specs": {
+      "ratedPowerKW": 0.75,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf",
+        "srcNote": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-230B（2026年1月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相400V）と「置換えインバータ」欄。アタッチメントは同ページ *4 の表。生産終了は三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf）の「３．対象機種」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は置換え資料 BCN-C21002-230B p.2 の「電源電圧」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え資料の取付け寸法の欄は「取付互換アタッチメント対応」。置換え後の注意：外形寸法が変わる（W 寸法 108mm → 68mm）。主回路端子・制御回路端子の位置が変わり、配線長の変更が必要になる場合がある。制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF740PJ_1p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F740PJ-1.5K",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRD840_1p5K_037",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-D8AT01"
+    },
+    "specs": {
+      "ratedPowerKW": 1.5,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf",
+        "srcNote": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-230B（2026年1月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相400V）と「置換えインバータ」欄。アタッチメントは同ページ *4 の表。生産終了は三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf）の「３．対象機種」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は置換え資料 BCN-C21002-230B p.2 の「電源電圧」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え資料の取付け寸法の欄は「取付互換アタッチメント対応」。置換え後の注意：外形寸法が変わる（W 寸法 108mm → 68mm・D 寸法 135.5mm → 167.5mm）。主回路端子・制御回路端子の位置が変わり、配線長の変更が必要になる場合がある。制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF740PJ_2p2K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F740PJ-2.2K",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRD840_2p2K_050",
+    "note": "受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+    "specs": {
+      "ratedPowerKW": 2.2,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf",
+        "srcNote": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-230B（2026年1月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相400V）と「置換えインバータ」欄。生産終了は三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf）の「３．対象機種」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は置換え資料 BCN-C21002-230B p.2 の「電源電圧」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF740PJ_3p7K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F740PJ-3.7K",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-3.7kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRD840_3p7K_081",
+    "note": "受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：外形寸法が変わる（D 寸法 165.5mm → 155.5mm）。主回路端子・制御回路端子の位置が変わり、配線長の変更が必要になる場合がある。制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+    "specs": {
+      "ratedPowerKW": 3.7,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf",
+        "srcNote": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-230B（2026年1月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相400V）と「置換えインバータ」欄。生産終了は三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf）の「３．対象機種」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は置換え資料 BCN-C21002-230B p.2 の「電源電圧」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF740PJ_5p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F740PJ-5.5K",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-5.5kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRD840_5p5K_120",
+    "note": "受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：冷却ファンカバー固定用ねじの取付により H 寸法にねじ頭分(2mm)の突起が生じる。制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+    "specs": {
+      "ratedPowerKW": 5.5,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf",
+        "srcNote": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-230B（2026年1月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相400V）と「置換えインバータ」欄。生産終了は三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf）の「３．対象機種」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は置換え資料 BCN-C21002-230B p.2 の「電源電圧」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF740PJ_7p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F740PJ-7.5K",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-7.5kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRD840_7p5K_163",
+    "note": "受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：冷却ファンカバー固定用ねじの取付により H 寸法にねじ頭分(2mm)の突起が生じる。制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+    "specs": {
+      "ratedPowerKW": 7.5,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf",
+        "srcNote": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-230B（2026年1月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相400V）と「置換えインバータ」欄。生産終了は三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf）の「３．対象機種」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は置換え資料 BCN-C21002-230B p.2 の「電源電圧」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF740PJ_11K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F740PJ-11K",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-11kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRD840_11K_230",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-D8AT02"
+    },
+    "specs": {
+      "ratedPowerKW": 11,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf",
+        "srcNote": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-230B（2026年1月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相400V）と「置換えインバータ」欄。アタッチメントは同ページ *4 の表。生産終了は三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf）の「３．対象機種」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は置換え資料 BCN-C21002-230B p.2 の「電源電圧」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え資料の取付け寸法の欄は「取付互換アタッチメント対応」。置換え後の注意：外形寸法が変わる（W 寸法 220mm → 180mm）。冷却ファンカバー固定用ねじの取付により H 寸法にねじ頭分(3mm)の突起が生じる。主回路端子・制御回路端子の位置が変わり、配線長の変更が必要になる場合がある。制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF740PJ_15K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F740PJ-15K",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-15kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRD840_15K_295",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-D8AT02"
+    },
+    "specs": {
+      "ratedPowerKW": 15,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf",
+        "srcNote": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-230B（2026年1月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相400V）と「置換えインバータ」欄。アタッチメントは同ページ *4 の表。生産終了は三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf）の「３．対象機種」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は置換え資料 BCN-C21002-230B p.2 の「電源電圧」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え資料の取付け寸法の欄は「取付互換アタッチメント対応」。置換え後の注意：外形寸法が変わる（W 寸法 220mm → 180mm）。冷却ファンカバー固定用ねじの取付により H 寸法にねじ頭分(3mm)の突起が生じる。主回路端子・制御回路端子の位置が変わり、配線長の変更が必要になる場合がある。制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF740PJ_0p4KF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F740PJ-0.4KF",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRD840_0p4K_012",
+    "note": "後継の FR-D800 にはフィルタパックが付属しない。別途フィルタパック FR-BFP2 の購入が必要。取付穴をそのまま使うには取付互換アタッチメント FR-D8AT01 も別途必要。FR-BFP2 には取付けの制限がある：2024年10月以前生産の FR-BFP2-H0.4～H1.5K は使用できず、FR-BFP2-3.7K・FR-BFP2-H11K/H15K は背面取付けできない。FR-BFP2-11K/15K/H11K/H15K は生産年月によらず下部取付けできない（置換え資料 BCN-C21002-230B p.19）。受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え後の注意：外形寸法が変わる（W 寸法 108mm → 68mm）。主回路端子・制御回路端子の位置が変わり、配線長の変更が必要になる場合がある。制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+    "specs": {
+      "ratedPowerKW": 0.4,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行）p.2「３．対象機種」(2) にこの形名がある。後継は同「４．後継機種」の「フィルタパック付」の行（FR-F740PJ-□KF → FR-D840-□K-[]。□は適用モータ容量、[] は定格電流(ND)）で、□が 0.4 の FR-D840 は置換え資料 BCN-C21002-230B（2026年1月 版B）p.2 の FR-F740PJ-0.4K の行の FR-D840-0.4K-012。アタッチメントは No.832「５．(3) FR-F700PJ シリーズ」の「取付け寸法」の表（3相400V の 0.4K を含む行）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は同じ章の「電圧クラス」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF740PJ_0p75KF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F740PJ-0.75KF",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRD840_0p75K_022",
+    "note": "後継の FR-D800 にはフィルタパックが付属しない。別途フィルタパック FR-BFP2 の購入が必要。取付穴をそのまま使うには取付互換アタッチメント FR-D8AT01 も別途必要。FR-BFP2 には取付けの制限がある：2024年10月以前生産の FR-BFP2-H0.4～H1.5K は使用できず、FR-BFP2-3.7K・FR-BFP2-H11K/H15K は背面取付けできない。FR-BFP2-11K/15K/H11K/H15K は生産年月によらず下部取付けできない（置換え資料 BCN-C21002-230B p.19）。受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え後の注意：外形寸法が変わる（W 寸法 108mm → 68mm）。主回路端子・制御回路端子の位置が変わり、配線長の変更が必要になる場合がある。制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+    "specs": {
+      "ratedPowerKW": 0.75,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行）p.2「３．対象機種」(2) にこの形名がある。後継は同「４．後継機種」の「フィルタパック付」の行（FR-F740PJ-□KF → FR-D840-□K-[]。□は適用モータ容量、[] は定格電流(ND)）で、□が 0.75 の FR-D840 は置換え資料 BCN-C21002-230B（2026年1月 版B）p.2 の FR-F740PJ-0.75K の行の FR-D840-0.75K-022。アタッチメントは No.832「５．(3) FR-F700PJ シリーズ」の「取付け寸法」の表（3相400V の 0.75K を含む行）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は同じ章の「電圧クラス」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF740PJ_1p5KF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F740PJ-1.5KF",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRD840_1p5K_037",
+    "note": "後継の FR-D800 にはフィルタパックが付属しない。別途フィルタパック FR-BFP2 の購入が必要。取付穴をそのまま使うには取付互換アタッチメント FR-D8AT01 も別途必要。FR-BFP2 には取付けの制限がある：2024年10月以前生産の FR-BFP2-H0.4～H1.5K は使用できず、FR-BFP2-3.7K・FR-BFP2-H11K/H15K は背面取付けできない。FR-BFP2-11K/15K/H11K/H15K は生産年月によらず下部取付けできない（置換え資料 BCN-C21002-230B p.19）。受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え後の注意：外形寸法が変わる（W 寸法 108mm → 68mm・D 寸法 135.5mm → 167.5mm）。主回路端子・制御回路端子の位置が変わり、配線長の変更が必要になる場合がある。制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+    "specs": {
+      "ratedPowerKW": 1.5,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行）p.2「３．対象機種」(2) にこの形名がある。後継は同「４．後継機種」の「フィルタパック付」の行（FR-F740PJ-□KF → FR-D840-□K-[]。□は適用モータ容量、[] は定格電流(ND)）で、□が 1.5 の FR-D840 は置換え資料 BCN-C21002-230B（2026年1月 版B）p.2 の FR-F740PJ-1.5K の行の FR-D840-1.5K-037。アタッチメントは No.832「５．(3) FR-F700PJ シリーズ」の「取付け寸法」の表（3相400V の 1.5K を含む行）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は同じ章の「電圧クラス」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF740PJ_2p2KF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F740PJ-2.2KF",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRD840_2p2K_050",
+    "note": "後継の FR-D800 にはフィルタパックが付属しない。別途フィルタパック FR-BFP2 の購入が必要。取付け寸法は、フィルタパックの付かない FR-F740PJ-2.2K の行で「同一寸法」（置換え資料 BCN-C21002-230B p.2）。FR-BFP2 には取付けの制限がある：2024年10月以前生産の FR-BFP2-H0.4～H1.5K は使用できず、FR-BFP2-3.7K・FR-BFP2-H11K/H15K は背面取付けできない。FR-BFP2-11K/15K/H11K/H15K は生産年月によらず下部取付けできない（置換え資料 BCN-C21002-230B p.19）。受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え後の注意：制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+    "specs": {
+      "ratedPowerKW": 2.2,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行）p.2「３．対象機種」(2) にこの形名がある。後継は同「４．後継機種」の「フィルタパック付」の行（FR-F740PJ-□KF → FR-D840-□K-[]。□は適用モータ容量、[] は定格電流(ND)）で、□が 2.2 の FR-D840 は置換え資料 BCN-C21002-230B（2026年1月 版B）p.2 の FR-F740PJ-2.2K の行の FR-D840-2.2K-050。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は同じ章の「電圧クラス」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF740PJ_3p7KF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F740PJ-3.7KF",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-3.7kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRD840_3p7K_081",
+    "note": "後継の FR-D800 にはフィルタパックが付属しない。別途フィルタパック FR-BFP2 の購入が必要。取付け寸法は、フィルタパックの付かない FR-F740PJ-3.7K の行で「同一寸法」（置換え資料 BCN-C21002-230B p.2）。FR-BFP2 には取付けの制限がある：2024年10月以前生産の FR-BFP2-H0.4～H1.5K は使用できず、FR-BFP2-3.7K・FR-BFP2-H11K/H15K は背面取付けできない。FR-BFP2-11K/15K/H11K/H15K は生産年月によらず下部取付けできない（置換え資料 BCN-C21002-230B p.19）。受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え後の注意：外形寸法が変わる（D 寸法 165.5mm → 155.5mm）。主回路端子・制御回路端子の位置が変わり、配線長の変更が必要になる場合がある。制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+    "specs": {
+      "ratedPowerKW": 3.7,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行）p.2「３．対象機種」(2) にこの形名がある。後継は同「４．後継機種」の「フィルタパック付」の行（FR-F740PJ-□KF → FR-D840-□K-[]。□は適用モータ容量、[] は定格電流(ND)）で、□が 3.7 の FR-D840 は置換え資料 BCN-C21002-230B（2026年1月 版B）p.2 の FR-F740PJ-3.7K の行の FR-D840-3.7K-081。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は同じ章の「電圧クラス」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF740PJ_5p5KF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F740PJ-5.5KF",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-5.5kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRD840_5p5K_120",
+    "note": "後継の FR-D800 にはフィルタパックが付属しない。別途フィルタパック FR-BFP2 の購入が必要。取付け寸法は、フィルタパックの付かない FR-F740PJ-5.5K の行で「同一寸法」（置換え資料 BCN-C21002-230B p.2）。FR-BFP2 には取付けの制限がある：2024年10月以前生産の FR-BFP2-H0.4～H1.5K は使用できず、FR-BFP2-3.7K・FR-BFP2-H11K/H15K は背面取付けできない。FR-BFP2-11K/15K/H11K/H15K は生産年月によらず下部取付けできない（置換え資料 BCN-C21002-230B p.19）。受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え後の注意：冷却ファンカバー固定用ねじの取付により H 寸法にねじ頭分(2mm)の突起が生じる。制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+    "specs": {
+      "ratedPowerKW": 5.5,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行）p.2「３．対象機種」(2) にこの形名がある。後継は同「４．後継機種」の「フィルタパック付」の行（FR-F740PJ-□KF → FR-D840-□K-[]。□は適用モータ容量、[] は定格電流(ND)）で、□が 5.5 の FR-D840 は置換え資料 BCN-C21002-230B（2026年1月 版B）p.2 の FR-F740PJ-5.5K の行の FR-D840-5.5K-120。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は同じ章の「電圧クラス」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF740PJ_7p5KF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F740PJ-7.5KF",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-7.5kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRD840_7p5K_163",
+    "note": "後継の FR-D800 にはフィルタパックが付属しない。別途フィルタパック FR-BFP2 の購入が必要。取付け寸法は、フィルタパックの付かない FR-F740PJ-7.5K の行で「同一寸法」（置換え資料 BCN-C21002-230B p.2）。FR-BFP2 には取付けの制限がある：2024年10月以前生産の FR-BFP2-H0.4～H1.5K は使用できず、FR-BFP2-3.7K・FR-BFP2-H11K/H15K は背面取付けできない。FR-BFP2-11K/15K/H11K/H15K は生産年月によらず下部取付けできない（置換え資料 BCN-C21002-230B p.19）。受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え後の注意：冷却ファンカバー固定用ねじの取付により H 寸法にねじ頭分(2mm)の突起が生じる。制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+    "specs": {
+      "ratedPowerKW": 7.5,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行）p.2「３．対象機種」(2) にこの形名がある。後継は同「４．後継機種」の「フィルタパック付」の行（FR-F740PJ-□KF → FR-D840-□K-[]。□は適用モータ容量、[] は定格電流(ND)）で、□が 7.5 の FR-D840 は置換え資料 BCN-C21002-230B（2026年1月 版B）p.2 の FR-F740PJ-7.5K の行の FR-D840-7.5K-163。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は同じ章の「電圧クラス」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF740PJ_11KF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F740PJ-11KF",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-11kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRD840_11K_230",
+    "note": "後継の FR-D800 にはフィルタパックが付属しない。別途フィルタパック FR-BFP2 の購入が必要。取付穴をそのまま使うには取付互換アタッチメント FR-D8AT02 も別途必要。FR-BFP2 には取付けの制限がある：2024年10月以前生産の FR-BFP2-H0.4～H1.5K は使用できず、FR-BFP2-3.7K・FR-BFP2-H11K/H15K は背面取付けできない。FR-BFP2-11K/15K/H11K/H15K は生産年月によらず下部取付けできない（置換え資料 BCN-C21002-230B p.19）。受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え後の注意：外形寸法が変わる（W 寸法 220mm → 180mm）。冷却ファンカバー固定用ねじの取付により H 寸法にねじ頭分(3mm)の突起が生じる。主回路端子・制御回路端子の位置が変わり、配線長の変更が必要になる場合がある。制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+    "specs": {
+      "ratedPowerKW": 11,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行）p.2「３．対象機種」(2) にこの形名がある。後継は同「４．後継機種」の「フィルタパック付」の行（FR-F740PJ-□KF → FR-D840-□K-[]。□は適用モータ容量、[] は定格電流(ND)）で、□が 11 の FR-D840 は置換え資料 BCN-C21002-230B（2026年1月 版B）p.2 の FR-F740PJ-11K の行の FR-D840-11K-230。アタッチメントは No.832「５．(3) FR-F700PJ シリーズ」の「取付け寸法」の表（3相400V の 11K を含む行）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は同じ章の「電圧クラス」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF740PJ_15KF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F740PJ-15KF",
+    "series": "FREQROL-F700PJ",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-15kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRD840_15K_295",
+    "note": "後継の FR-D800 にはフィルタパックが付属しない。別途フィルタパック FR-BFP2 の購入が必要。取付穴をそのまま使うには取付互換アタッチメント FR-D8AT02 も別途必要。FR-BFP2 には取付けの制限がある：2024年10月以前生産の FR-BFP2-H0.4～H1.5K は使用できず、FR-BFP2-3.7K・FR-BFP2-H11K/H15K は背面取付けできない。FR-BFP2-11K/15K/H11K/H15K は生産年月によらず下部取付けできない（置換え資料 BCN-C21002-230B p.19）。受注は 2027年1月末日受注受付分まで（2026年7月1日から受注生産）、修理・サービス対応は 2034年1月末日受付分まで（三菱電機「セールスとサービス No.832」2025年10月発行）。置換え後の注意：外形寸法が変わる（W 寸法 220mm → 180mm）。冷却ファンカバー固定用ねじの取付により H 寸法にねじ頭分(3mm)の突起が生じる。主回路端子・制御回路端子の位置が変わり、配線長の変更が必要になる場合がある。制御回路端子が変わる：AU 端子は無く、RL 端子へ割付を変更する。FM 端子は無く、AM 端子（DC0～10V）になる。セーフティストップ信号のコモンは SC 端子から PC・SoC 端子になる。IPM モータ MM-EF・MM-EFS で使っているときは Pr.71・Pr.998 の設定値が変わり、PM モータ用オフラインオートチューニングが要る。Pr.502 を 3 にしていたときは 6 にする。EMC 指令対応ノイズフィルタ（SF□・FR-E5NF）を使っているときは FN3288 シリーズに変わる。",
+    "specs": {
+      "ratedPowerKW": 15,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/832/sales832.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.832 汎用インバータ FR-D700/FR-F700PJシリーズ 生産終了のお知らせ」（2025年10月発行）p.2「３．対象機種」(2) にこの形名がある。後継は同「４．後継機種」の「フィルタパック付」の行（FR-F740PJ-□KF → FR-D840-□K-[]。□は適用モータ容量、[] は定格電流(ND)）で、□が 15 の FR-D840 は置換え資料 BCN-C21002-230B（2026年1月 版B）p.2 の FR-F740PJ-15K の行の FR-D840-15K-295。アタッチメントは No.832「５．(3) FR-F700PJ シリーズ」の「取付け寸法」の表（3相400V の 15K を含む行）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（D120 追記5 の FR-D700 と同じ扱い）。形名の□に適用モータ容量が入ることは「セールスとサービス No.832」の「４．後継機種」の注記にある。電源電圧は同じ章の「電圧クラス」欄。定格出力電流・定格容量は置換え資料の表に無いため未登録。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "3．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-F700PJ シリーズから FR-D800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-230B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-230j/bcn-c21002-230B.pdf#page=11",
+        "page": "p.11〜18（PDF 11〜18）",
+        "section": "４．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
   }
 ]
