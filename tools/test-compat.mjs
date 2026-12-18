@@ -1084,7 +1084,39 @@ const MIT_VARIANT_PAIRS = {
   'SD-2xA400→SD-2xN400', 'SD-2xK400→SD-2xN400', 'SD-2xA401→SD-2xN400', 'SD-2xA600→SD-2xN600AB', 'SD-2xK600→SD-2xN600AB',
   'SD-2xK800→SD-2xN800AB',
   ],
+  // 旧機種情報の表（製品カテゴリ「機械ラッチ式電磁接触器」。2026-12-19 に読んだ）。表は「SL(D)-A21｜SL(D)-K21｜SL-T21 SLD-T21」の
+  // まとめ書きで、SL-A21 → SL-T21、SLD-A21 → SLD-T21 の2型式と読む（D120 追記20）
+  oldLatch: [
+  'SL-A21→SL-T21', 'SLD-A21→SLD-T21', 'SL-K21→SL-T21', 'SLD-K21→SLD-T21', 'SL-K35→SL-T35', 'SLD-K35→SLD-T35',
+  'SL-A50→SL-T50', 'SLD-A50→SLD-T50', 'SL-K50→SL-T50', 'SLD-K50→SLD-T50', 'SL-A60→SL-T65', 'SLD-A60→SLD-T65',
+  'SL-K65→SL-T65', 'SLD-K65→SLD-T65', 'SL-A80→SL-T80', 'SLD-A80→SLD-T80', 'SL-K80→SL-T80', 'SLD-K80→SLD-T80',
+  'SL-K95→SL-T100', 'SLD-K95→SLD-T100', 'SL-A100→SL-N125', 'SLD-A100→SLD-N125', 'SL-K100→SL-N125', 'SLD-K100→SLD-N125',
+  'SL-A120→SL-N125', 'SLD-A120→SLD-N125', 'SL-K125→SL-N125', 'SLD-K125→SLD-N125', 'SL-A150→SL-N150',
+  'SLD-A150→SLD-N150', 'SL-K150→SL-N150', 'SLD-K150→SLD-N150', 'SL-A220→SL-N220', 'SLD-A220→SLD-N220',
+  'SL-K220→SL-N220', 'SLD-K220→SLD-N220', 'SL-A300→SL-N300', 'SLD-A300→SLD-N300', 'SL-K300→SL-N300',
+  'SLD-K300→SLD-N300', 'SL-A400→SL-N400', 'SLD-A400→SLD-N400', 'SL-K400→SL-N400', 'SLD-K400→SLD-N400',
+  'SL-A401→SL-N400', 'SLD-A401→SLD-N400', 'SL-A600→SL-N600AB', 'SLD-A600→SLD-N600AB', 'SL-K600→SL-N600AB',
+  'SLD-K600→SLD-N600AB', 'SL-K800→SL-N800AB', 'SLD-K800→SLD-N800AB', 'SL-2xA21→SL-2xT21', 'SLD-2xA21→SLD-2xT21',
+  'SL-2xK21→SL-2xT21', 'SLD-2xK21→SLD-2xT21', 'SL-2xK35→SL-2xT35', 'SLD-2xK35→SLD-2xT35', 'SL-2xA50→SL-2xT50',
+  'SLD-2xA50→SLD-2xT50', 'SL-2xK50→SL-2xT50', 'SLD-2xK50→SLD-2xT50', 'SL-2xA60→SL-2xT65', 'SLD-2xA60→SLD-2xT65',
+  'SL-2xK65→SL-2xT65', 'SLD-2xK65→SLD-2xT65', 'SL-2xA80→SL-2xT80', 'SLD-2xA80→SLD-2xT80', 'SL-2xK80→SL-2xT80',
+  'SLD-2xK80→SLD-2xT80', 'SL-2xK95→SL-2xT100', 'SLD-2xK95→SLD-2xT100',
+  ],
 };
+/**
+ * 同じ表の、代替の仕様が公式の「仕様から探す」に無い行。代替を登録しないので後継も候補も無く、note に代替の形名だけを書く（D120 本文）。
+ * 矢印の先は note に書いてあるべき形名。代替が後から登録されたら、ここに残っていると落ちるので、上の一覧へ移す。
+ */
+const MIT_LATCH_NO_SUCCESSOR = [
+  'SL-2xA100→SL-2xN125', 'SLD-2xA100→SLD-2xN125', 'SL-2xK100→SL-2xN125', 'SLD-2xK100→SLD-2xN125',
+  'SL-2xA120→SL-2xN125', 'SLD-2xA120→SLD-2xN125', 'SL-2xK125→SL-2xN125', 'SLD-2xK125→SLD-2xN125',
+  'SL-2xA150→SL-2xN150', 'SLD-2xA150→SLD-2xN150', 'SL-2xK150→SL-2xN150', 'SLD-2xK150→SLD-2xN150',
+  'SL-2xA220→SL-2xN220', 'SLD-2xA220→SLD-2xN220', 'SL-2xK220→SL-2xN220', 'SLD-2xK220→SLD-2xN220',
+  'SL-2xA300→SL-2xN300', 'SLD-2xA300→SLD-2xN300', 'SL-2xK300→SL-2xN300', 'SLD-2xK300→SLD-2xN300',
+  'SL-2xA400→SL-2xN400', 'SLD-2xA400→SLD-2xN400', 'SL-2xK400→SL-2xN400', 'SLD-2xK400→SLD-2xN400',
+  'SL-2xA401→SL-2xN400', 'SLD-2xA401→SLD-2xN400', 'SL-2xA600→SL-2xN600AB', 'SLD-2xA600→SLD-2xN600AB',
+  'SL-2xK600→SL-2xN600AB', 'SLD-2xK600→SLD-2xN600AB', 'SL-2xK800→SL-2xN800AB', 'SLD-2xK800→SLD-2xN800AB',
+].map((p) => p.split('→'));
 const variantPairs = Object.values(MIT_VARIANT_PAIRS).flat().map((p) => p.split('→'));
 const variantOld = new Map(variantPairs);
 const variantNew = new Set(variantPairs.map(([, to]) => to));
@@ -1103,16 +1135,25 @@ const variantBad = variantPairs.flatMap(([from, to]) => {
     && cands.length === 1 && cands[0].model === to && cands[0].isSuccessor === true;
   return ok ? [] : [`${from}: 後継=${store.byId.get(d.successorId)?.model} 候補=${cands.map((c) => c.model).join(' ') || '(0件)'}`];
 });
-const variantUndeclared = variants.filter((d) => !variantOld.has(d.model) && !variantNew.has(d.model)).map((d) => d.model);
+const variantNoSucc = new Map(MIT_LATCH_NO_SUCCESSOR);
+const variantUndeclared = variants.filter((d) => !variantOld.has(d.model) && !variantNew.has(d.model) && !variantNoSucc.has(d.model)).map((d) => d.model);
 check(`三菱の可逆式・直流操作形・機械ラッチ式の旧形 ${variantPairs.length} 件は生産終了で、後継はメーカーの表の代替。候補は後継ちょうど1件。表に無い型式は登録されていない（D120 順番表7・9）`,
   variantPairs.length > 0 && variantOld.size === variantPairs.length && variantBad.length === 0 && variantUndeclared.length === 0,
   [...variantBad, ...variantUndeclared.map((m) => `${m} は宣言に無い`)].join(' / '));
+
+const noSuccBad = MIT_LATCH_NO_SUCCESSOR.filter(([from, to]) => {
+  const d = magnetByModel.get(from);
+  return !d || d.discontinued !== true || 'successorId' in d || magnetByModel.has(to)
+    || !d.note.includes(`代替の ${to} は`) || computeCompatibles(d, getCategory(d.category)).length !== 0;
+}).map((p) => p.join('→'));
+check(`三菱の可逆式・機械ラッチ式の旧形 ${MIT_LATCH_NO_SUCCESSOR.length} 件は、代替の仕様が公式に見つからないので後継を持たず、note に代替の形名を書く。候補は0件（D120 追記20）`,
+  noSuccBad.length === 0 && variantNoSucc.size === MIT_LATCH_NO_SUCCESSOR.length, noSuccBad.join(' / '));
 
 const variantNewBad = [...variantNew].filter((m) => {
   const d = magnetByModel.get(m);
   return !d || 'discontinued' in d || 'successorId' in d || computeCompatibles(d, getCategory(d.category)).length !== 0;
 });
-check(`三菱の可逆式・直流操作形・機械ラッチ式の代替 ${variantNew.size} 件は生産終了の印・後継を持たず、候補0件（特長ページで発売中）`,
+check(`三菱の可逆式・直流操作形・機械ラッチ式の代替 ${variantNew.size} 件は生産終了の印・後継を持たず、候補0件（特長ページで発売中か、生産終了品の表に行が無い）`,
   variantNew.size > 0 && variantNewBad.length === 0, variantNewBad.join(' / '));
 
 /**
@@ -1125,7 +1166,7 @@ const variantSpecBad = variants.filter((d) => 'ratedCurrentA' in (d.specs ?? {})
 const variantLeaks = variantPool.flatMap((m) => computeCompatibles(m, getCategory(m.category))
   .filter((c) => isVariantModel(c) && variantOld.get(m.model) !== c.model).map((c) => `${m.model} に ${c.model}`));
 check(`三菱の可逆式・直流操作形・機械ラッチ式 ${variants.length} 件は定格を仕様欄に持たず、後継として以外はどの型式の候補にも出ない（非可逆・交流操作と混ぜない）`,
-  variants.length === variantOld.size + variantNew.size && variantSpecBad.length === 0 && variantLeaks.length === 0,
+  variants.length === variantOld.size + variantNew.size + variantNoSucc.size && variantSpecBad.length === 0 && variantLeaks.length === 0,
   `${variants.length} 件 / 定格を持つ: ${variantSpecBad.join(' ')} / 候補に出た: ${variantLeaks.slice(0, 10).join(' / ')}`);
 
 /** 違いは使用時の注意として note に書く（追記4）。1件でも抜けると、後継のカードだけを見て手配できてしまう。 */

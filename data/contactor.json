@@ -11803,5 +11803,3071 @@
         "checkedAt": "2026-12-18"
       }
     }
+  },
+  {
+    "id": "MIT-SLA21",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-A21",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLT21",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-A21」の行。形名と推奨代替品「SL-T21 SLD-T21」がまとめ書きなので、SL-A21 → SL-T21、SLD-A21 → SLD-T21 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-T21 の操作電圧種類による。SL-A21 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A21｜SL(D)-K21｜SL-T21 SLD-T21」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLDA21",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-A21",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLDT21",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-A21」の行。形名と推奨代替品「SL-T21 SLD-T21」がまとめ書きなので、SL-A21 → SL-T21、SLD-A21 → SLD-T21 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-T21 の操作電圧種類による。SLD-A21 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A21｜SL(D)-K21｜SL-T21 SLD-T21」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLK21",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-K21",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLT21",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-K21」の行。形名と推奨代替品「SL-T21 SLD-T21」がまとめ書きなので、SL-K21 → SL-T21、SLD-K21 → SLD-T21 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-T21 の操作電圧種類による。SL-K21 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A21｜SL(D)-K21｜SL-T21 SLD-T21」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLDK21",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-K21",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLDT21",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-K21」の行。形名と推奨代替品「SL-T21 SLD-T21」がまとめ書きなので、SL-K21 → SL-T21、SLD-K21 → SLD-T21 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-T21 の操作電圧種類による。SLD-K21 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A21｜SL(D)-K21｜SL-T21 SLD-T21」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLK35",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-K35",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLT35",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-K35」の行。形名と推奨代替品「SL-T35 SLD-T35」がまとめ書きなので、SL-K35 → SL-T35、SLD-K35 → SLD-T35 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-T35 の操作電圧種類による。SL-K35 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「-｜SL(D)-K35｜SL-T35 SLD-T35」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLDK35",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-K35",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLDT35",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-K35」の行。形名と推奨代替品「SL-T35 SLD-T35」がまとめ書きなので、SL-K35 → SL-T35、SLD-K35 → SLD-T35 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-T35 の操作電圧種類による。SLD-K35 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「-｜SL(D)-K35｜SL-T35 SLD-T35」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLA50",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-A50",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLT50",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-A50」の行。形名と推奨代替品「SL-T50 SLD-T50」がまとめ書きなので、SL-A50 → SL-T50、SLD-A50 → SLD-T50 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-T50 の操作電圧種類による。SL-A50 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A50｜SL(D)-K50｜SL-T50 SLD-T50」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLDA50",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-A50",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLDT50",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-A50」の行。形名と推奨代替品「SL-T50 SLD-T50」がまとめ書きなので、SL-A50 → SL-T50、SLD-A50 → SLD-T50 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-T50 の操作電圧種類による。SLD-A50 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A50｜SL(D)-K50｜SL-T50 SLD-T50」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLK50",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-K50",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLT50",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-K50」の行。形名と推奨代替品「SL-T50 SLD-T50」がまとめ書きなので、SL-K50 → SL-T50、SLD-K50 → SLD-T50 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-T50 の操作電圧種類による。SL-K50 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A50｜SL(D)-K50｜SL-T50 SLD-T50」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLDK50",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-K50",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLDT50",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-K50」の行。形名と推奨代替品「SL-T50 SLD-T50」がまとめ書きなので、SL-K50 → SL-T50、SLD-K50 → SLD-T50 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-T50 の操作電圧種類による。SLD-K50 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A50｜SL(D)-K50｜SL-T50 SLD-T50」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLA60",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-A60",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLT65",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-A60」の行。形名と推奨代替品「SL-T65 SLD-T65」がまとめ書きなので、SL-A60 → SL-T65、SLD-A60 → SLD-T65 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-T65 の操作電圧種類による。SL-A60 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A60｜SL(D)-K65｜SL-T65 SLD-T65」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLDA60",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-A60",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLDT65",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-A60」の行。形名と推奨代替品「SL-T65 SLD-T65」がまとめ書きなので、SL-A60 → SL-T65、SLD-A60 → SLD-T65 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-T65 の操作電圧種類による。SLD-A60 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A60｜SL(D)-K65｜SL-T65 SLD-T65」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLK65",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-K65",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLT65",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-K65」の行。形名と推奨代替品「SL-T65 SLD-T65」がまとめ書きなので、SL-K65 → SL-T65、SLD-K65 → SLD-T65 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-T65 の操作電圧種類による。SL-K65 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A60｜SL(D)-K65｜SL-T65 SLD-T65」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLDK65",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-K65",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLDT65",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-K65」の行。形名と推奨代替品「SL-T65 SLD-T65」がまとめ書きなので、SL-K65 → SL-T65、SLD-K65 → SLD-T65 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-T65 の操作電圧種類による。SLD-K65 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A60｜SL(D)-K65｜SL-T65 SLD-T65」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLA80",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-A80",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLT80",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-A80」の行。形名と推奨代替品「SL-T80 SLD-T80」がまとめ書きなので、SL-A80 → SL-T80、SLD-A80 → SLD-T80 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-T80 の操作電圧種類による。SL-A80 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A80｜SL(D)-K80｜SL-T80 SLD-T80」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLDA80",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-A80",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLDT80",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-A80」の行。形名と推奨代替品「SL-T80 SLD-T80」がまとめ書きなので、SL-A80 → SL-T80、SLD-A80 → SLD-T80 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-T80 の操作電圧種類による。SLD-A80 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A80｜SL(D)-K80｜SL-T80 SLD-T80」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLK80",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-K80",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLT80",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-K80」の行。形名と推奨代替品「SL-T80 SLD-T80」がまとめ書きなので、SL-K80 → SL-T80、SLD-K80 → SLD-T80 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-T80 の操作電圧種類による。SL-K80 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A80｜SL(D)-K80｜SL-T80 SLD-T80」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLDK80",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-K80",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLDT80",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-K80」の行。形名と推奨代替品「SL-T80 SLD-T80」がまとめ書きなので、SL-K80 → SL-T80、SLD-K80 → SLD-T80 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-T80 の操作電圧種類による。SLD-K80 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A80｜SL(D)-K80｜SL-T80 SLD-T80」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLK95",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-K95",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLT100",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-K95」の行。形名と推奨代替品「SL-T100 SLD-T100」がまとめ書きなので、SL-K95 → SL-T100、SLD-K95 → SLD-T100 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-T100 の操作電圧種類による。SL-K95 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「-｜SL(D)-K95｜SL-T100 SLD-T100」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLDK95",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-K95",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLDT100",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-K95」の行。形名と推奨代替品「SL-T100 SLD-T100」がまとめ書きなので、SL-K95 → SL-T100、SLD-K95 → SLD-T100 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-T100 の操作電圧種類による。SLD-K95 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「-｜SL(D)-K95｜SL-T100 SLD-T100」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLA100",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-A100",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLN125",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-A100」の行。形名と推奨代替品「SL-N125 SLD-N125」がまとめ書きなので、SL-A100 → SL-N125、SLD-A100 → SLD-N125 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-N125 の操作電圧種類による。SL-A100 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A100｜SL(D)-K100｜SL-N125 SLD-N125」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLDA100",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-A100",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLDN125",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-A100」の行。形名と推奨代替品「SL-N125 SLD-N125」がまとめ書きなので、SL-A100 → SL-N125、SLD-A100 → SLD-N125 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-N125 の操作電圧種類による。SLD-A100 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A100｜SL(D)-K100｜SL-N125 SLD-N125」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLK100",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-K100",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLN125",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-K100」の行。形名と推奨代替品「SL-N125 SLD-N125」がまとめ書きなので、SL-K100 → SL-N125、SLD-K100 → SLD-N125 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-N125 の操作電圧種類による。SL-K100 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A100｜SL(D)-K100｜SL-N125 SLD-N125」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLDK100",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-K100",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLDN125",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-K100」の行。形名と推奨代替品「SL-N125 SLD-N125」がまとめ書きなので、SL-K100 → SL-N125、SLD-K100 → SLD-N125 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-N125 の操作電圧種類による。SLD-K100 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A100｜SL(D)-K100｜SL-N125 SLD-N125」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLA120",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-A120",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLN125",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-A120」の行。形名と推奨代替品「SL-N125 SLD-N125」がまとめ書きなので、SL-A120 → SL-N125、SLD-A120 → SLD-N125 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-N125 の操作電圧種類による。SL-A120 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A120｜SL(D)-K125｜SL-N125 SLD-N125」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLDA120",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-A120",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLDN125",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-A120」の行。形名と推奨代替品「SL-N125 SLD-N125」がまとめ書きなので、SL-A120 → SL-N125、SLD-A120 → SLD-N125 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-N125 の操作電圧種類による。SLD-A120 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A120｜SL(D)-K125｜SL-N125 SLD-N125」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLK125",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-K125",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLN125",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-K125」の行。形名と推奨代替品「SL-N125 SLD-N125」がまとめ書きなので、SL-K125 → SL-N125、SLD-K125 → SLD-N125 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-N125 の操作電圧種類による。SL-K125 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A120｜SL(D)-K125｜SL-N125 SLD-N125」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLDK125",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-K125",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLDN125",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-K125」の行。形名と推奨代替品「SL-N125 SLD-N125」がまとめ書きなので、SL-K125 → SL-N125、SLD-K125 → SLD-N125 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-N125 の操作電圧種類による。SLD-K125 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A120｜SL(D)-K125｜SL-N125 SLD-N125」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLA150",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-A150",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLN150",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-A150」の行。形名と推奨代替品「SL-N150 SLD-N150」がまとめ書きなので、SL-A150 → SL-N150、SLD-A150 → SLD-N150 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-N150 の操作電圧種類による。SL-A150 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A150｜SL(D)-K150｜SL-N150 SLD-N150」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLDA150",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-A150",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLDN150",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-A150」の行。形名と推奨代替品「SL-N150 SLD-N150」がまとめ書きなので、SL-A150 → SL-N150、SLD-A150 → SLD-N150 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-N150 の操作電圧種類による。SLD-A150 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A150｜SL(D)-K150｜SL-N150 SLD-N150」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLK150",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-K150",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLN150",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-K150」の行。形名と推奨代替品「SL-N150 SLD-N150」がまとめ書きなので、SL-K150 → SL-N150、SLD-K150 → SLD-N150 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-N150 の操作電圧種類による。SL-K150 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A150｜SL(D)-K150｜SL-N150 SLD-N150」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLDK150",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-K150",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLDN150",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-K150」の行。形名と推奨代替品「SL-N150 SLD-N150」がまとめ書きなので、SL-K150 → SL-N150、SLD-K150 → SLD-N150 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-N150 の操作電圧種類による。SLD-K150 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A150｜SL(D)-K150｜SL-N150 SLD-N150」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLA220",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-A220",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLN220",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-A220」の行。形名と推奨代替品「SL-N220 SLD-N220」がまとめ書きなので、SL-A220 → SL-N220、SLD-A220 → SLD-N220 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-N220 の操作電圧種類による。SL-A220 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A220｜SL(D)-K220｜SL-N220 SLD-N220」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLDA220",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-A220",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLDN220",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-A220」の行。形名と推奨代替品「SL-N220 SLD-N220」がまとめ書きなので、SL-A220 → SL-N220、SLD-A220 → SLD-N220 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-N220 の操作電圧種類による。SLD-A220 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A220｜SL(D)-K220｜SL-N220 SLD-N220」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLK220",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-K220",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLN220",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-K220」の行。形名と推奨代替品「SL-N220 SLD-N220」がまとめ書きなので、SL-K220 → SL-N220、SLD-K220 → SLD-N220 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-N220 の操作電圧種類による。SL-K220 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A220｜SL(D)-K220｜SL-N220 SLD-N220」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLDK220",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-K220",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLDN220",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-K220」の行。形名と推奨代替品「SL-N220 SLD-N220」がまとめ書きなので、SL-K220 → SL-N220、SLD-K220 → SLD-N220 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-N220 の操作電圧種類による。SLD-K220 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A220｜SL(D)-K220｜SL-N220 SLD-N220」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLA300",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-A300",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLN300",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-A300」の行。形名と推奨代替品「SL-N300 SLD-N300」がまとめ書きなので、SL-A300 → SL-N300、SLD-A300 → SLD-N300 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-N300 の操作電圧種類による。SL-A300 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A300｜SL(D)-K300｜SL-N300 SLD-N300」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLDA300",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-A300",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLDN300",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-A300」の行。形名と推奨代替品「SL-N300 SLD-N300」がまとめ書きなので、SL-A300 → SL-N300、SLD-A300 → SLD-N300 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-N300 の操作電圧種類による。SLD-A300 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A300｜SL(D)-K300｜SL-N300 SLD-N300」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLK300",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-K300",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLN300",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-K300」の行。形名と推奨代替品「SL-N300 SLD-N300」がまとめ書きなので、SL-K300 → SL-N300、SLD-K300 → SLD-N300 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-N300 の操作電圧種類による。SL-K300 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A300｜SL(D)-K300｜SL-N300 SLD-N300」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLDK300",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-K300",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLDN300",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-K300」の行。形名と推奨代替品「SL-N300 SLD-N300」がまとめ書きなので、SL-K300 → SL-N300、SLD-K300 → SLD-N300 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-N300 の操作電圧種類による。SLD-K300 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A300｜SL(D)-K300｜SL-N300 SLD-N300」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLA400",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-A400",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLN400",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-A400」の行。形名と推奨代替品「SL-N400 SLD-N400」がまとめ書きなので、SL-A400 → SL-N400、SLD-A400 → SLD-N400 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-N400 の操作電圧種類による。SL-A400 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A400｜SL(D)-K400｜SL-N400 SLD-N400」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLDA400",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-A400",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLDN400",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-A400」の行。形名と推奨代替品「SL-N400 SLD-N400」がまとめ書きなので、SL-A400 → SL-N400、SLD-A400 → SLD-N400 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-N400 の操作電圧種類による。SLD-A400 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A400｜SL(D)-K400｜SL-N400 SLD-N400」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLK400",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-K400",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLN400",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-K400」の行。形名と推奨代替品「SL-N400 SLD-N400」がまとめ書きなので、SL-K400 → SL-N400、SLD-K400 → SLD-N400 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-N400 の操作電圧種類による。SL-K400 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A400｜SL(D)-K400｜SL-N400 SLD-N400」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLDK400",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-K400",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLDN400",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-K400」の行。形名と推奨代替品「SL-N400 SLD-N400」がまとめ書きなので、SL-K400 → SL-N400、SLD-K400 → SLD-N400 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-N400 の操作電圧種類による。SLD-K400 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A400｜SL(D)-K400｜SL-N400 SLD-N400」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLA401",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-A401",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLN400",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-A401」の行。形名と推奨代替品「SL-N400 SLD-N400」がまとめ書きなので、SL-A401 → SL-N400、SLD-A401 → SLD-N400 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-N400 の操作電圧種類による。SL-A401 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A401｜-｜SL-N400 SLD-N400」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLDA401",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-A401",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLDN400",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-A401」の行。形名と推奨代替品「SL-N400 SLD-N400」がまとめ書きなので、SL-A401 → SL-N400、SLD-A401 → SLD-N400 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-N400 の操作電圧種類による。SLD-A401 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A401｜-｜SL-N400 SLD-N400」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLA600",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-A600",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLN600AB",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-A600」の行。形名と推奨代替品「SL-N600AB SLD-N600AB」がまとめ書きなので、SL-A600 → SL-N600AB、SLD-A600 → SLD-N600AB の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-N600AB の操作電圧種類による。SL-A600 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A600｜SL(D)-K600｜SL-N600AB SLD-N600AB」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLDA600",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-A600",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLDN600AB",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-A600」の行。形名と推奨代替品「SL-N600AB SLD-N600AB」がまとめ書きなので、SL-A600 → SL-N600AB、SLD-A600 → SLD-N600AB の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-N600AB の操作電圧種類による。SLD-A600 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A600｜SL(D)-K600｜SL-N600AB SLD-N600AB」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLK600",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-K600",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLN600AB",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-K600」の行。形名と推奨代替品「SL-N600AB SLD-N600AB」がまとめ書きなので、SL-K600 → SL-N600AB、SLD-K600 → SLD-N600AB の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-N600AB の操作電圧種類による。SL-K600 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A600｜SL(D)-K600｜SL-N600AB SLD-N600AB」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLDK600",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-K600",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLDN600AB",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-K600」の行。形名と推奨代替品「SL-N600AB SLD-N600AB」がまとめ書きなので、SL-K600 → SL-N600AB、SLD-K600 → SLD-N600AB の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-N600AB の操作電圧種類による。SLD-K600 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-A600｜SL(D)-K600｜SL-N600AB SLD-N600AB」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLK800",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-K800",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLN800AB",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-K800」の行。形名と推奨代替品「SL-N800AB SLD-N800AB」がまとめ書きなので、SL-K800 → SL-N800AB、SLD-K800 → SLD-N800AB の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-N800AB の操作電圧種類による。SL-K800 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「-｜SL(D)-K800｜SL-N800AB SLD-N800AB」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLDK800",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-K800",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLDN800AB",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-K800」の行。形名と推奨代替品「SL-N800AB SLD-N800AB」がまとめ書きなので、SL-K800 → SL-N800AB、SLD-K800 → SLD-N800AB の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-N800AB の操作電圧種類による。SLD-K800 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「-｜SL(D)-K800｜SL-N800AB SLD-N800AB」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SL2XA21",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-2xA21",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SL2XT21",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-2xA21」の行。形名と推奨代替品「SL-2xT21 SLD-2xT21」がまとめ書きなので、SL-2xA21 → SL-2xT21、SLD-2xA21 → SLD-2xT21 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-2xT21 の操作電圧種類による。SL-2xA21 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA21｜SL(D)-2xK21｜SL-2xT21 SLD-2xT21」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLD2XA21",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-2xA21",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLD2XT21",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-2xA21」の行。形名と推奨代替品「SL-2xT21 SLD-2xT21」がまとめ書きなので、SL-2xA21 → SL-2xT21、SLD-2xA21 → SLD-2xT21 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-2xT21 の操作電圧種類による。SLD-2xA21 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA21｜SL(D)-2xK21｜SL-2xT21 SLD-2xT21」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SL2XK21",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-2xK21",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SL2XT21",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-2xK21」の行。形名と推奨代替品「SL-2xT21 SLD-2xT21」がまとめ書きなので、SL-2xK21 → SL-2xT21、SLD-2xK21 → SLD-2xT21 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-2xT21 の操作電圧種類による。SL-2xK21 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA21｜SL(D)-2xK21｜SL-2xT21 SLD-2xT21」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLD2XK21",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-2xK21",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLD2XT21",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-2xK21」の行。形名と推奨代替品「SL-2xT21 SLD-2xT21」がまとめ書きなので、SL-2xK21 → SL-2xT21、SLD-2xK21 → SLD-2xT21 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-2xT21 の操作電圧種類による。SLD-2xK21 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA21｜SL(D)-2xK21｜SL-2xT21 SLD-2xT21」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SL2XK35",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-2xK35",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SL2XT35",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-2xK35」の行。形名と推奨代替品「SL-2xT35 SLD-2xT35」がまとめ書きなので、SL-2xK35 → SL-2xT35、SLD-2xK35 → SLD-2xT35 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-2xT35 の操作電圧種類による。SL-2xK35 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「-｜SL(D)-2xK35｜SL-2xT35 SLD-2xT35」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLD2XK35",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-2xK35",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLD2XT35",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-2xK35」の行。形名と推奨代替品「SL-2xT35 SLD-2xT35」がまとめ書きなので、SL-2xK35 → SL-2xT35、SLD-2xK35 → SLD-2xT35 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-2xT35 の操作電圧種類による。SLD-2xK35 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「-｜SL(D)-2xK35｜SL-2xT35 SLD-2xT35」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SL2XA50",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-2xA50",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SL2XT50",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-2xA50」の行。形名と推奨代替品「SL-2xT50 SLD-2xT50」がまとめ書きなので、SL-2xA50 → SL-2xT50、SLD-2xA50 → SLD-2xT50 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-2xT50 の操作電圧種類による。SL-2xA50 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA50｜SL(D)-2xK50｜SL-2xT50 SLD-2xT50」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLD2XA50",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-2xA50",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLD2XT50",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-2xA50」の行。形名と推奨代替品「SL-2xT50 SLD-2xT50」がまとめ書きなので、SL-2xA50 → SL-2xT50、SLD-2xA50 → SLD-2xT50 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-2xT50 の操作電圧種類による。SLD-2xA50 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA50｜SL(D)-2xK50｜SL-2xT50 SLD-2xT50」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SL2XK50",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-2xK50",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SL2XT50",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-2xK50」の行。形名と推奨代替品「SL-2xT50 SLD-2xT50」がまとめ書きなので、SL-2xK50 → SL-2xT50、SLD-2xK50 → SLD-2xT50 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-2xT50 の操作電圧種類による。SL-2xK50 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA50｜SL(D)-2xK50｜SL-2xT50 SLD-2xT50」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLD2XK50",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-2xK50",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLD2XT50",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-2xK50」の行。形名と推奨代替品「SL-2xT50 SLD-2xT50」がまとめ書きなので、SL-2xK50 → SL-2xT50、SLD-2xK50 → SLD-2xT50 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-2xT50 の操作電圧種類による。SLD-2xK50 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA50｜SL(D)-2xK50｜SL-2xT50 SLD-2xT50」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SL2XA60",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-2xA60",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SL2XT65",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-2xA60」の行。形名と推奨代替品「SL-2xT65 SLD-2xT65」がまとめ書きなので、SL-2xA60 → SL-2xT65、SLD-2xA60 → SLD-2xT65 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-2xT65 の操作電圧種類による。SL-2xA60 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA60｜SL(D)-2xK65｜SL-2xT65 SLD-2xT65」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLD2XA60",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-2xA60",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLD2XT65",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-2xA60」の行。形名と推奨代替品「SL-2xT65 SLD-2xT65」がまとめ書きなので、SL-2xA60 → SL-2xT65、SLD-2xA60 → SLD-2xT65 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-2xT65 の操作電圧種類による。SLD-2xA60 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA60｜SL(D)-2xK65｜SL-2xT65 SLD-2xT65」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SL2XK65",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-2xK65",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SL2XT65",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-2xK65」の行。形名と推奨代替品「SL-2xT65 SLD-2xT65」がまとめ書きなので、SL-2xK65 → SL-2xT65、SLD-2xK65 → SLD-2xT65 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-2xT65 の操作電圧種類による。SL-2xK65 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA60｜SL(D)-2xK65｜SL-2xT65 SLD-2xT65」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLD2XK65",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-2xK65",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLD2XT65",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-2xK65」の行。形名と推奨代替品「SL-2xT65 SLD-2xT65」がまとめ書きなので、SL-2xK65 → SL-2xT65、SLD-2xK65 → SLD-2xT65 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-2xT65 の操作電圧種類による。SLD-2xK65 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA60｜SL(D)-2xK65｜SL-2xT65 SLD-2xT65」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SL2XA80",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-2xA80",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SL2XT80",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-2xA80」の行。形名と推奨代替品「SL-2xT80 SLD-2xT80」がまとめ書きなので、SL-2xA80 → SL-2xT80、SLD-2xA80 → SLD-2xT80 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-2xT80 の操作電圧種類による。SL-2xA80 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA80｜SL(D)-2xK80｜SL-2xT80 SLD-2xT80」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLD2XA80",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-2xA80",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLD2XT80",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-2xA80」の行。形名と推奨代替品「SL-2xT80 SLD-2xT80」がまとめ書きなので、SL-2xA80 → SL-2xT80、SLD-2xA80 → SLD-2xT80 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-2xT80 の操作電圧種類による。SLD-2xA80 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA80｜SL(D)-2xK80｜SL-2xT80 SLD-2xT80」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SL2XK80",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-2xK80",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SL2XT80",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-2xK80」の行。形名と推奨代替品「SL-2xT80 SLD-2xT80」がまとめ書きなので、SL-2xK80 → SL-2xT80、SLD-2xK80 → SLD-2xT80 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-2xT80 の操作電圧種類による。SL-2xK80 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA80｜SL(D)-2xK80｜SL-2xT80 SLD-2xT80」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLD2XK80",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-2xK80",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLD2XT80",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-2xK80」の行。形名と推奨代替品「SL-2xT80 SLD-2xT80」がまとめ書きなので、SL-2xK80 → SL-2xT80、SLD-2xK80 → SLD-2xT80 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-2xT80 の操作電圧種類による。SLD-2xK80 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA80｜SL(D)-2xK80｜SL-2xT80 SLD-2xT80」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SL2XK95",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-2xK95",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SL2XT100",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-2xK95」の行。形名と推奨代替品「SL-2xT100 SLD-2xT100」がまとめ書きなので、SL-2xK95 → SL-2xT100、SLD-2xK95 → SLD-2xT100 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SL-2xT100 の操作電圧種類による。SL-2xK95 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「-｜SL(D)-2xK95｜SL-2xT100 SLD-2xT100」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLD2XK95",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-2xK95",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLD2XT100",
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-2xK95」の行。形名と推奨代替品「SL-2xT100 SLD-2xT100」がまとめ書きなので、SL-2xK95 → SL-2xT100、SLD-2xK95 → SLD-2xT100 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、代替 SLD-2xT100 の操作電圧種類による。SLD-2xK95 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「-｜SL(D)-2xK95｜SL-2xT100 SLD-2xT100」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SL2XA100",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-2xA100",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-2xA100」の行。形名と推奨代替品「SL-2xN125 SLD-2xN125」がまとめ書きなので、SL-2xA100 → SL-2xN125、SLD-2xA100 → SLD-2xN125 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。代替の SL-2xN125 は、仕様から探すの可逆式・機械ラッチ式の一覧（2026-12-19 に読んだ18型式）に無く、値を確かめられないので登録していない。この型式は候補が0件になる。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、形名の D の有無から読んだ。SL-2xA100 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA100｜SL(D)-2xK100｜SL-2xN125 SLD-2xN125」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLD2XA100",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-2xA100",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-2xA100」の行。形名と推奨代替品「SL-2xN125 SLD-2xN125」がまとめ書きなので、SL-2xA100 → SL-2xN125、SLD-2xA100 → SLD-2xN125 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。代替の SLD-2xN125 は、仕様から探すの可逆式・機械ラッチ式の一覧（2026-12-19 に読んだ18型式）に無く、値を確かめられないので登録していない。この型式は候補が0件になる。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、形名の D の有無から読んだ。SLD-2xA100 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA100｜SL(D)-2xK100｜SL-2xN125 SLD-2xN125」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SL2XK100",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-2xK100",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-2xK100」の行。形名と推奨代替品「SL-2xN125 SLD-2xN125」がまとめ書きなので、SL-2xK100 → SL-2xN125、SLD-2xK100 → SLD-2xN125 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。代替の SL-2xN125 は、仕様から探すの可逆式・機械ラッチ式の一覧（2026-12-19 に読んだ18型式）に無く、値を確かめられないので登録していない。この型式は候補が0件になる。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、形名の D の有無から読んだ。SL-2xK100 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA100｜SL(D)-2xK100｜SL-2xN125 SLD-2xN125」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLD2XK100",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-2xK100",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-2xK100」の行。形名と推奨代替品「SL-2xN125 SLD-2xN125」がまとめ書きなので、SL-2xK100 → SL-2xN125、SLD-2xK100 → SLD-2xN125 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。代替の SLD-2xN125 は、仕様から探すの可逆式・機械ラッチ式の一覧（2026-12-19 に読んだ18型式）に無く、値を確かめられないので登録していない。この型式は候補が0件になる。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、形名の D の有無から読んだ。SLD-2xK100 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA100｜SL(D)-2xK100｜SL-2xN125 SLD-2xN125」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SL2XA120",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-2xA120",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-2xA120」の行。形名と推奨代替品「SL-2xN125 SLD-2xN125」がまとめ書きなので、SL-2xA120 → SL-2xN125、SLD-2xA120 → SLD-2xN125 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。代替の SL-2xN125 は、仕様から探すの可逆式・機械ラッチ式の一覧（2026-12-19 に読んだ18型式）に無く、値を確かめられないので登録していない。この型式は候補が0件になる。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、形名の D の有無から読んだ。SL-2xA120 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA120｜SL(D)-2xK125｜SL-2xN125 SLD-2xN125」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLD2XA120",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-2xA120",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-2xA120」の行。形名と推奨代替品「SL-2xN125 SLD-2xN125」がまとめ書きなので、SL-2xA120 → SL-2xN125、SLD-2xA120 → SLD-2xN125 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。代替の SLD-2xN125 は、仕様から探すの可逆式・機械ラッチ式の一覧（2026-12-19 に読んだ18型式）に無く、値を確かめられないので登録していない。この型式は候補が0件になる。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、形名の D の有無から読んだ。SLD-2xA120 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA120｜SL(D)-2xK125｜SL-2xN125 SLD-2xN125」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SL2XK125",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-2xK125",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-2xK125」の行。形名と推奨代替品「SL-2xN125 SLD-2xN125」がまとめ書きなので、SL-2xK125 → SL-2xN125、SLD-2xK125 → SLD-2xN125 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。代替の SL-2xN125 は、仕様から探すの可逆式・機械ラッチ式の一覧（2026-12-19 に読んだ18型式）に無く、値を確かめられないので登録していない。この型式は候補が0件になる。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、形名の D の有無から読んだ。SL-2xK125 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA120｜SL(D)-2xK125｜SL-2xN125 SLD-2xN125」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLD2XK125",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-2xK125",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-2xK125」の行。形名と推奨代替品「SL-2xN125 SLD-2xN125」がまとめ書きなので、SL-2xK125 → SL-2xN125、SLD-2xK125 → SLD-2xN125 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。代替の SLD-2xN125 は、仕様から探すの可逆式・機械ラッチ式の一覧（2026-12-19 に読んだ18型式）に無く、値を確かめられないので登録していない。この型式は候補が0件になる。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、形名の D の有無から読んだ。SLD-2xK125 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA120｜SL(D)-2xK125｜SL-2xN125 SLD-2xN125」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SL2XA150",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-2xA150",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-2xA150」の行。形名と推奨代替品「SL-2xN150 SLD-2xN150」がまとめ書きなので、SL-2xA150 → SL-2xN150、SLD-2xA150 → SLD-2xN150 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。代替の SL-2xN150 は、仕様から探すの可逆式・機械ラッチ式の一覧（2026-12-19 に読んだ18型式）に無く、値を確かめられないので登録していない。この型式は候補が0件になる。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、形名の D の有無から読んだ。SL-2xA150 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA150｜SL(D)-2xK150｜SL-2xN150 SLD-2xN150」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLD2XA150",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-2xA150",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-2xA150」の行。形名と推奨代替品「SL-2xN150 SLD-2xN150」がまとめ書きなので、SL-2xA150 → SL-2xN150、SLD-2xA150 → SLD-2xN150 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。代替の SLD-2xN150 は、仕様から探すの可逆式・機械ラッチ式の一覧（2026-12-19 に読んだ18型式）に無く、値を確かめられないので登録していない。この型式は候補が0件になる。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、形名の D の有無から読んだ。SLD-2xA150 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA150｜SL(D)-2xK150｜SL-2xN150 SLD-2xN150」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SL2XK150",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-2xK150",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-2xK150」の行。形名と推奨代替品「SL-2xN150 SLD-2xN150」がまとめ書きなので、SL-2xK150 → SL-2xN150、SLD-2xK150 → SLD-2xN150 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。代替の SL-2xN150 は、仕様から探すの可逆式・機械ラッチ式の一覧（2026-12-19 に読んだ18型式）に無く、値を確かめられないので登録していない。この型式は候補が0件になる。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、形名の D の有無から読んだ。SL-2xK150 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA150｜SL(D)-2xK150｜SL-2xN150 SLD-2xN150」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLD2XK150",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-2xK150",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-2xK150」の行。形名と推奨代替品「SL-2xN150 SLD-2xN150」がまとめ書きなので、SL-2xK150 → SL-2xN150、SLD-2xK150 → SLD-2xN150 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。代替の SLD-2xN150 は、仕様から探すの可逆式・機械ラッチ式の一覧（2026-12-19 に読んだ18型式）に無く、値を確かめられないので登録していない。この型式は候補が0件になる。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、形名の D の有無から読んだ。SLD-2xK150 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA150｜SL(D)-2xK150｜SL-2xN150 SLD-2xN150」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SL2XA220",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-2xA220",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-2xA220」の行。形名と推奨代替品「SL-2xN220 SLD-2xN220」がまとめ書きなので、SL-2xA220 → SL-2xN220、SLD-2xA220 → SLD-2xN220 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。代替の SL-2xN220 は、仕様から探すの可逆式・機械ラッチ式の一覧（2026-12-19 に読んだ18型式）に無く、値を確かめられないので登録していない。この型式は候補が0件になる。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、形名の D の有無から読んだ。SL-2xA220 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA220｜SL(D)-2xK220｜SL-2xN220 SLD-2xN220」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLD2XA220",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-2xA220",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-2xA220」の行。形名と推奨代替品「SL-2xN220 SLD-2xN220」がまとめ書きなので、SL-2xA220 → SL-2xN220、SLD-2xA220 → SLD-2xN220 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。代替の SLD-2xN220 は、仕様から探すの可逆式・機械ラッチ式の一覧（2026-12-19 に読んだ18型式）に無く、値を確かめられないので登録していない。この型式は候補が0件になる。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、形名の D の有無から読んだ。SLD-2xA220 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA220｜SL(D)-2xK220｜SL-2xN220 SLD-2xN220」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SL2XK220",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-2xK220",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-2xK220」の行。形名と推奨代替品「SL-2xN220 SLD-2xN220」がまとめ書きなので、SL-2xK220 → SL-2xN220、SLD-2xK220 → SLD-2xN220 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。代替の SL-2xN220 は、仕様から探すの可逆式・機械ラッチ式の一覧（2026-12-19 に読んだ18型式）に無く、値を確かめられないので登録していない。この型式は候補が0件になる。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、形名の D の有無から読んだ。SL-2xK220 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA220｜SL(D)-2xK220｜SL-2xN220 SLD-2xN220」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLD2XK220",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-2xK220",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-2xK220」の行。形名と推奨代替品「SL-2xN220 SLD-2xN220」がまとめ書きなので、SL-2xK220 → SL-2xN220、SLD-2xK220 → SLD-2xN220 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。代替の SLD-2xN220 は、仕様から探すの可逆式・機械ラッチ式の一覧（2026-12-19 に読んだ18型式）に無く、値を確かめられないので登録していない。この型式は候補が0件になる。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、形名の D の有無から読んだ。SLD-2xK220 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA220｜SL(D)-2xK220｜SL-2xN220 SLD-2xN220」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SL2XA300",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-2xA300",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-2xA300」の行。形名と推奨代替品「SL-2xN300 SLD-2xN300」がまとめ書きなので、SL-2xA300 → SL-2xN300、SLD-2xA300 → SLD-2xN300 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。代替の SL-2xN300 は、仕様から探すの可逆式・機械ラッチ式の一覧（2026-12-19 に読んだ18型式）に無く、値を確かめられないので登録していない。この型式は候補が0件になる。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、形名の D の有無から読んだ。SL-2xA300 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA300｜SL(D)-2xK300｜SL-2xN300 SLD-2xN300」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLD2XA300",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-2xA300",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-2xA300」の行。形名と推奨代替品「SL-2xN300 SLD-2xN300」がまとめ書きなので、SL-2xA300 → SL-2xN300、SLD-2xA300 → SLD-2xN300 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。代替の SLD-2xN300 は、仕様から探すの可逆式・機械ラッチ式の一覧（2026-12-19 に読んだ18型式）に無く、値を確かめられないので登録していない。この型式は候補が0件になる。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、形名の D の有無から読んだ。SLD-2xA300 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA300｜SL(D)-2xK300｜SL-2xN300 SLD-2xN300」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SL2XK300",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-2xK300",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-2xK300」の行。形名と推奨代替品「SL-2xN300 SLD-2xN300」がまとめ書きなので、SL-2xK300 → SL-2xN300、SLD-2xK300 → SLD-2xN300 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。代替の SL-2xN300 は、仕様から探すの可逆式・機械ラッチ式の一覧（2026-12-19 に読んだ18型式）に無く、値を確かめられないので登録していない。この型式は候補が0件になる。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、形名の D の有無から読んだ。SL-2xK300 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA300｜SL(D)-2xK300｜SL-2xN300 SLD-2xN300」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLD2XK300",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-2xK300",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-2xK300」の行。形名と推奨代替品「SL-2xN300 SLD-2xN300」がまとめ書きなので、SL-2xK300 → SL-2xN300、SLD-2xK300 → SLD-2xN300 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。代替の SLD-2xN300 は、仕様から探すの可逆式・機械ラッチ式の一覧（2026-12-19 に読んだ18型式）に無く、値を確かめられないので登録していない。この型式は候補が0件になる。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、形名の D の有無から読んだ。SLD-2xK300 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA300｜SL(D)-2xK300｜SL-2xN300 SLD-2xN300」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SL2XA400",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-2xA400",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-2xA400」の行。形名と推奨代替品「SL-2xN400 SLD-2xN400」がまとめ書きなので、SL-2xA400 → SL-2xN400、SLD-2xA400 → SLD-2xN400 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。代替の SL-2xN400 は、仕様から探すの可逆式・機械ラッチ式の一覧（2026-12-19 に読んだ18型式）に無く、値を確かめられないので登録していない。この型式は候補が0件になる。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、形名の D の有無から読んだ。SL-2xA400 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA400｜SL(D)-2xK400｜SL-2xN400 SLD-2xN400」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLD2XA400",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-2xA400",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-2xA400」の行。形名と推奨代替品「SL-2xN400 SLD-2xN400」がまとめ書きなので、SL-2xA400 → SL-2xN400、SLD-2xA400 → SLD-2xN400 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。代替の SLD-2xN400 は、仕様から探すの可逆式・機械ラッチ式の一覧（2026-12-19 に読んだ18型式）に無く、値を確かめられないので登録していない。この型式は候補が0件になる。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、形名の D の有無から読んだ。SLD-2xA400 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA400｜SL(D)-2xK400｜SL-2xN400 SLD-2xN400」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SL2XK400",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-2xK400",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-2xK400」の行。形名と推奨代替品「SL-2xN400 SLD-2xN400」がまとめ書きなので、SL-2xK400 → SL-2xN400、SLD-2xK400 → SLD-2xN400 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。代替の SL-2xN400 は、仕様から探すの可逆式・機械ラッチ式の一覧（2026-12-19 に読んだ18型式）に無く、値を確かめられないので登録していない。この型式は候補が0件になる。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、形名の D の有無から読んだ。SL-2xK400 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA400｜SL(D)-2xK400｜SL-2xN400 SLD-2xN400」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLD2XK400",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-2xK400",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-2xK400」の行。形名と推奨代替品「SL-2xN400 SLD-2xN400」がまとめ書きなので、SL-2xK400 → SL-2xN400、SLD-2xK400 → SLD-2xN400 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。代替の SLD-2xN400 は、仕様から探すの可逆式・機械ラッチ式の一覧（2026-12-19 に読んだ18型式）に無く、値を確かめられないので登録していない。この型式は候補が0件になる。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、形名の D の有無から読んだ。SLD-2xK400 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA400｜SL(D)-2xK400｜SL-2xN400 SLD-2xN400」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SL2XA401",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-2xA401",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-2xA401」の行。形名と推奨代替品「SL-2xN400 SLD-2xN400」がまとめ書きなので、SL-2xA401 → SL-2xN400、SLD-2xA401 → SLD-2xN400 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。代替の SL-2xN400 は、仕様から探すの可逆式・機械ラッチ式の一覧（2026-12-19 に読んだ18型式）に無く、値を確かめられないので登録していない。この型式は候補が0件になる。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、形名の D の有無から読んだ。SL-2xA401 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA401｜-｜SL-2xN400 SLD-2xN400」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLD2XA401",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-2xA401",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-2xA401」の行。形名と推奨代替品「SL-2xN400 SLD-2xN400」がまとめ書きなので、SL-2xA401 → SL-2xN400、SLD-2xA401 → SLD-2xN400 の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。代替の SLD-2xN400 は、仕様から探すの可逆式・機械ラッチ式の一覧（2026-12-19 に読んだ18型式）に無く、値を確かめられないので登録していない。この型式は候補が0件になる。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、形名の D の有無から読んだ。SLD-2xA401 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA401｜-｜SL-2xN400 SLD-2xN400」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SL2XA600",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-2xA600",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-2xA600」の行。形名と推奨代替品「SL-2xN600AB SLD-2xN600AB」がまとめ書きなので、SL-2xA600 → SL-2xN600AB、SLD-2xA600 → SLD-2xN600AB の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。代替の SL-2xN600AB は、仕様から探すの可逆式・機械ラッチ式の一覧（2026-12-19 に読んだ18型式）に無く、値を確かめられないので登録していない。この型式は候補が0件になる。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、形名の D の有無から読んだ。SL-2xA600 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA600｜SL(D)-2xK600｜SL-2xN600AB SLD-2xN600AB」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLD2XA600",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-2xA600",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-A シリーズの形名「SL(D)-2xA600」の行。形名と推奨代替品「SL-2xN600AB SLD-2xN600AB」がまとめ書きなので、SL-2xA600 → SL-2xN600AB、SLD-2xA600 → SLD-2xN600AB の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。代替の SLD-2xN600AB は、仕様から探すの可逆式・機械ラッチ式の一覧（2026-12-19 に読んだ18型式）に無く、値を確かめられないので登録していない。この型式は候補が0件になる。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、形名の D の有無から読んだ。SLD-2xA600 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA600｜SL(D)-2xK600｜SL-2xN600AB SLD-2xN600AB」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SL2XK600",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-2xK600",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-2xK600」の行。形名と推奨代替品「SL-2xN600AB SLD-2xN600AB」がまとめ書きなので、SL-2xK600 → SL-2xN600AB、SLD-2xK600 → SLD-2xN600AB の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。代替の SL-2xN600AB は、仕様から探すの可逆式・機械ラッチ式の一覧（2026-12-19 に読んだ18型式）に無く、値を確かめられないので登録していない。この型式は候補が0件になる。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、形名の D の有無から読んだ。SL-2xK600 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA600｜SL(D)-2xK600｜SL-2xN600AB SLD-2xN600AB」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLD2XK600",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-2xK600",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-2xK600」の行。形名と推奨代替品「SL-2xN600AB SLD-2xN600AB」がまとめ書きなので、SL-2xK600 → SL-2xN600AB、SLD-2xK600 → SLD-2xN600AB の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。代替の SLD-2xN600AB は、仕様から探すの可逆式・機械ラッチ式の一覧（2026-12-19 に読んだ18型式）に無く、値を確かめられないので登録していない。この型式は候補が0件になる。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、形名の D の有無から読んだ。SLD-2xK600 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「SL(D)-2xA600｜SL(D)-2xK600｜SL-2xN600AB SLD-2xN600AB」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SL2XK800",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-2xK800",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-2xK800」の行。形名と推奨代替品「SL-2xN800AB SLD-2xN800AB」がまとめ書きなので、SL-2xK800 → SL-2xN800AB、SLD-2xK800 → SLD-2xN800AB の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。代替の SL-2xN800AB は、仕様から探すの可逆式・機械ラッチ式の一覧（2026-12-19 に読んだ18型式）に無く、値を確かめられないので登録していない。この型式は候補が0件になる。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、形名の D の有無から読んだ。SL-2xK800 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「-｜SL(D)-2xK800｜SL-2xN800AB SLD-2xN800AB」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLD2XK800",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-2xK800",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（製品カテゴリ「機械ラッチ式電磁接触器」）の、MS-K シリーズの形名「SL(D)-2xK800」の行。形名と推奨代替品「SL-2xN800AB SLD-2xN800AB」がまとめ書きなので、SL-2xK800 → SL-2xN800AB、SLD-2xK800 → SLD-2xN800AB の2型式と読んだ（D120 追記20）。表に受注終了日・生産終了日・修理期限は載っていない。代替の SLD-2xN800AB は、仕様から探すの可逆式・機械ラッチ式の一覧（2026-12-19 に読んだ18型式）に無く、値を確かめられないので登録していない。この型式は候補が0件になる。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。交流・直流の別は、形名の D の有無から読んだ。SLD-2xK800 の定格・補助接点・外形はメーカー資料で確かめていない（表の形名のリンク先は会員向けの外形図 PDF で、読んでいない）ので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表（見出し「製品カテゴリ｜形名（MS-Aシリーズ｜MS-Kシリーズ）｜推奨代替品」）、製品カテゴリ「機械ラッチ式電磁接触器」の行「-｜SL(D)-2xK800｜SL-2xN800AB SLD-2xN800AB」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLN125",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-N125",
+    "modelStatus": "catalog-confirmed",
+    "note": "SL-A100・SL-K100・SL-A120・SL-K125 の代替品として登録した（三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20）。2026-12-19 に読んだ生産終了品（代替機種）の表に、SL-N125 の行は無い。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。仕様から探すの値は、機械ラッチ式、AC-3級（国内定格）AC200～220V で 125A・30kW、補助接点（標準） 1a2b。機械ラッチ式を標準の型式と区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。コイル電圧は選んで発注するものなので登録していない。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "aux": {
+        "a": 1,
+        "b": 2
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_SL-N125_4484",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）で、SL-A100・SL-K100・SL-A120・SL-K125 の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、SL-N125 の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_SL-N125_4484&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」機械ラッチ式、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」125、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」30、「操作コイル特性 / 操作電圧種類」交流、「接点構成（有効） / 補助接点（標準）」1a2b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した SL-N125 の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは補助接点だけ（定格は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLDN125",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-N125",
+    "modelStatus": "catalog-confirmed",
+    "note": "SLD-A100・SLD-K100・SLD-A120・SLD-K125 の代替品として登録した（三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20）。2026-12-19 に読んだ生産終了品（代替機種）の表に、SLD-N125 の行は無い。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。仕様から探すの値は、機械ラッチ式、AC-3級（国内定格）AC200～220V で 125A・30kW、補助接点（標準） 1a2b。機械ラッチ式を標準の型式と区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。コイル電圧は選んで発注するものなので登録していない。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "aux": {
+        "a": 1,
+        "b": 2
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_SLD-N125_4497",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）で、SLD-A100・SLD-K100・SLD-A120・SLD-K125 の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、SLD-N125 の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_SLD-N125_4497&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」機械ラッチ式、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」125、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」30、「操作コイル特性 / 操作電圧種類」直流、「接点構成（有効） / 補助接点（標準）」1a2b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した SLD-N125 の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは補助接点だけ（定格は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLN150",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-N150",
+    "modelStatus": "catalog-confirmed",
+    "note": "SL-A150・SL-K150 の代替品として登録した（三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20）。2026-12-19 に読んだ生産終了品（代替機種）の表に、SL-N150 の行は無い。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。仕様から探すの値は、機械ラッチ式、AC-3級（国内定格）AC200～220V で 150A・37kW、補助接点（標準） 1a2b。機械ラッチ式を標準の型式と区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。コイル電圧は選んで発注するものなので登録していない。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "aux": {
+        "a": 1,
+        "b": 2
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_SL-N150_4485",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）で、SL-A150・SL-K150 の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、SL-N150 の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_SL-N150_4485&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」機械ラッチ式、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」150、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」37、「操作コイル特性 / 操作電圧種類」交流、「接点構成（有効） / 補助接点（標準）」1a2b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した SL-N150 の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは補助接点だけ（定格は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLDN150",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-N150",
+    "modelStatus": "catalog-confirmed",
+    "note": "SLD-A150・SLD-K150 の代替品として登録した（三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20）。2026-12-19 に読んだ生産終了品（代替機種）の表に、SLD-N150 の行は無い。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。仕様から探すの値は、機械ラッチ式、AC-3級（国内定格）AC200～220V で 150A・37kW、補助接点（標準） 1a2b。機械ラッチ式を標準の型式と区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。コイル電圧は選んで発注するものなので登録していない。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "aux": {
+        "a": 1,
+        "b": 2
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_SLD-N150_4498",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）で、SLD-A150・SLD-K150 の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、SLD-N150 の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_SLD-N150_4498&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」機械ラッチ式、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」150、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」37、「操作コイル特性 / 操作電圧種類」直流、「接点構成（有効） / 補助接点（標準）」1a2b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した SLD-N150 の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは補助接点だけ（定格は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLN300",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-N300",
+    "modelStatus": "catalog-confirmed",
+    "note": "SL-A300・SL-K300 の代替品として登録した（三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20）。2026-12-19 に読んだ生産終了品（代替機種）の表に、SL-N300 の行は無い。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。仕様から探すの値は、機械ラッチ式、AC-3級（国内定格）AC200～220V で 300A・75kW、補助接点（標準） 1a2b。機械ラッチ式を標準の型式と区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。コイル電圧は選んで発注するものなので登録していない。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "aux": {
+        "a": 1,
+        "b": 2
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_SL-N300_4487",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）で、SL-A300・SL-K300 の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、SL-N300 の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_SL-N300_4487&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」機械ラッチ式、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」300、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」75、「操作コイル特性 / 操作電圧種類」交流、「接点構成（有効） / 補助接点（標準）」1a2b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した SL-N300 の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは補助接点だけ（定格は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLDN300",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-N300",
+    "modelStatus": "catalog-confirmed",
+    "note": "SLD-A300・SLD-K300 の代替品として登録した（三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20）。2026-12-19 に読んだ生産終了品（代替機種）の表に、SLD-N300 の行は無い。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。仕様から探すの値は、機械ラッチ式、AC-3級（国内定格）AC200～220V で 300A・75kW、補助接点（標準） 1a2b。機械ラッチ式を標準の型式と区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。コイル電圧は選んで発注するものなので登録していない。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "aux": {
+        "a": 1,
+        "b": 2
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_SLD-N300_4500",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）で、SLD-A300・SLD-K300 の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、SLD-N300 の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_SLD-N300_4500&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」機械ラッチ式、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」300、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」75、「操作コイル特性 / 操作電圧種類」直流、「接点構成（有効） / 補助接点（標準）」1a2b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した SLD-N300 の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは補助接点だけ（定格は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-SL2XT21",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-2xT21",
+    "modelStatus": "catalog-confirmed",
+    "note": "SL-2xA21・SL-2xK21 の代替品として登録した（三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20）。2026-12-19 に読んだ生産終了品（代替機種）の表に、SL-2xT21 の行は無い。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。仕様から探すの値は、可逆式 機械ラッチ式、AC-3級（国内定格）AC200～220V で 20A・4kW、補助接点（標準） 2a2b×2。可逆式・機械ラッチ式を標準の型式と区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。コイル電圧は選んで発注するものなので登録していない。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_SL-2xT21_4300",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）で、SL-2xA21・SL-2xK21 の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、SL-2xT21 の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_SL-2xT21_4300&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」可逆式 機械ラッチ式、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」20、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」4、「操作コイル特性 / 操作電圧種類」交流、「接点構成（有効） / 補助接点（標準）」2a2b×2。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した SL-2xT21 の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは無い（値は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLD2XT21",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-2xT21",
+    "modelStatus": "catalog-confirmed",
+    "note": "SLD-2xA21・SLD-2xK21 の代替品として登録した（三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20）。2026-12-19 に読んだ生産終了品（代替機種）の表に、SLD-2xT21 の行は無い。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。仕様から探すの値は、可逆式 機械ラッチ式、AC-3級（国内定格）AC200～220V で 20A・4kW、補助接点（標準） 2a2b×2。可逆式・機械ラッチ式を標準の型式と区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。コイル電圧は選んで発注するものなので登録していない。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_SLD-2xT21_4301",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）で、SLD-2xA21・SLD-2xK21 の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、SLD-2xT21 の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_SLD-2xT21_4301&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」可逆式 機械ラッチ式、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」20、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」4、「操作コイル特性 / 操作電圧種類」直流、「接点構成（有効） / 補助接点（標準）」2a2b×2。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した SLD-2xT21 の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは無い（値は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-SL2XT35",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-2xT35",
+    "modelStatus": "catalog-confirmed",
+    "note": "SL-2xK35 の代替品として登録した（三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20）。2026-12-19 に読んだ生産終了品（代替機種）の表に、SL-2xT35 の行は無い。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。仕様から探すの値は、可逆式 機械ラッチ式、AC-3級（国内定格）AC200～220V で 35A・7.5kW、補助接点（標準） 2a2b×2。可逆式・機械ラッチ式を標準の型式と区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。コイル電圧は選んで発注するものなので登録していない。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_SL-2xT35_4302",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）で、SL-2xK35 の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、SL-2xT35 の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_SL-2xT35_4302&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」可逆式 機械ラッチ式、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」35、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」7.5、「操作コイル特性 / 操作電圧種類」交流、「接点構成（有効） / 補助接点（標準）」2a2b×2。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した SL-2xT35 の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは無い（値は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLD2XT35",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-2xT35",
+    "modelStatus": "catalog-confirmed",
+    "note": "SLD-2xK35 の代替品として登録した（三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20）。2026-12-19 に読んだ生産終了品（代替機種）の表に、SLD-2xT35 の行は無い。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。仕様から探すの値は、可逆式 機械ラッチ式、AC-3級（国内定格）AC200～220V で 35A・7.5kW、補助接点（標準） 2a2b×2。可逆式・機械ラッチ式を標準の型式と区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。コイル電圧は選んで発注するものなので登録していない。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_SLD-2xT35_4303",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）で、SLD-2xK35 の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、SLD-2xT35 の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_SLD-2xT35_4303&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」可逆式 機械ラッチ式、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」35、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」7.5、「操作コイル特性 / 操作電圧種類」直流、「接点構成（有効） / 補助接点（標準）」2a2b×2。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した SLD-2xT35 の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは無い（値は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-SL2XT50",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-2xT50",
+    "modelStatus": "catalog-confirmed",
+    "note": "SL-2xA50・SL-2xK50 の代替品として登録した（三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20）。2026-12-19 に読んだ生産終了品（代替機種）の表に、SL-2xT50 の行は無い。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。仕様から探すの値は、可逆式 機械ラッチ式、AC-3級（国内定格）AC200～220V で 50A・11kW、補助接点（標準） 2a2b×2。可逆式・機械ラッチ式を標準の型式と区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。コイル電圧は選んで発注するものなので登録していない。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_SL-2xT50_4304",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）で、SL-2xA50・SL-2xK50 の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、SL-2xT50 の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_SL-2xT50_4304&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」可逆式 機械ラッチ式、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」50、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」11、「操作コイル特性 / 操作電圧種類」交流、「接点構成（有効） / 補助接点（標準）」2a2b×2。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した SL-2xT50 の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは無い（値は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLD2XT50",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-2xT50",
+    "modelStatus": "catalog-confirmed",
+    "note": "SLD-2xA50・SLD-2xK50 の代替品として登録した（三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20）。2026-12-19 に読んだ生産終了品（代替機種）の表に、SLD-2xT50 の行は無い。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。仕様から探すの値は、可逆式 機械ラッチ式、AC-3級（国内定格）AC200～220V で 50A・11kW、補助接点（標準） 2a2b×2。可逆式・機械ラッチ式を標準の型式と区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。コイル電圧は選んで発注するものなので登録していない。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_SLD-2xT50_4305",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）で、SLD-2xA50・SLD-2xK50 の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、SLD-2xT50 の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_SLD-2xT50_4305&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」可逆式 機械ラッチ式、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」50、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」11、「操作コイル特性 / 操作電圧種類」直流、「接点構成（有効） / 補助接点（標準）」2a2b×2。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した SLD-2xT50 の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは無い（値は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-SL2XT65",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-2xT65",
+    "modelStatus": "catalog-confirmed",
+    "note": "SL-2xA60・SL-2xK65 の代替品として登録した（三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20）。2026-12-19 に読んだ生産終了品（代替機種）の表に、SL-2xT65 の行は無い。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。仕様から探すの値は、可逆式 機械ラッチ式、AC-3級（国内定格）AC200～220V で 65A・15kW、補助接点（標準） 2a2b×2。可逆式・機械ラッチ式を標準の型式と区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。コイル電圧は選んで発注するものなので登録していない。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_SL-2xT65_4306",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）で、SL-2xA60・SL-2xK65 の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、SL-2xT65 の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_SL-2xT65_4306&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」可逆式 機械ラッチ式、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」65、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」15、「操作コイル特性 / 操作電圧種類」交流、「接点構成（有効） / 補助接点（標準）」2a2b×2。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した SL-2xT65 の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは無い（値は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLD2XT65",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-2xT65",
+    "modelStatus": "catalog-confirmed",
+    "note": "SLD-2xA60・SLD-2xK65 の代替品として登録した（三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20）。2026-12-19 に読んだ生産終了品（代替機種）の表に、SLD-2xT65 の行は無い。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。仕様から探すの値は、可逆式 機械ラッチ式、AC-3級（国内定格）AC200～220V で 65A・15kW、補助接点（標準） 2a2b×2。可逆式・機械ラッチ式を標準の型式と区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。コイル電圧は選んで発注するものなので登録していない。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_SLD-2xT65_4307",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）で、SLD-2xA60・SLD-2xK65 の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、SLD-2xT65 の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_SLD-2xT65_4307&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」可逆式 機械ラッチ式、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」65、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」15、「操作コイル特性 / 操作電圧種類」直流、「接点構成（有効） / 補助接点（標準）」2a2b×2。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した SLD-2xT65 の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは無い（値は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-SL2XT80",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-2xT80",
+    "modelStatus": "catalog-confirmed",
+    "note": "SL-2xA80・SL-2xK80 の代替品として登録した（三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20）。2026-12-19 に読んだ生産終了品（代替機種）の表に、SL-2xT80 の行は無い。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。仕様から探すの値は、可逆式 機械ラッチ式、AC-3級（国内定格）AC200～220V で 80A・19kW、補助接点（標準） 2a2b×2。可逆式・機械ラッチ式を標準の型式と区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。コイル電圧は選んで発注するものなので登録していない。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_SL-2xT80_4308",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）で、SL-2xA80・SL-2xK80 の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、SL-2xT80 の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_SL-2xT80_4308&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」可逆式 機械ラッチ式、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」80、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」19、「操作コイル特性 / 操作電圧種類」交流、「接点構成（有効） / 補助接点（標準）」2a2b×2。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した SL-2xT80 の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは無い（値は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLD2XT80",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-2xT80",
+    "modelStatus": "catalog-confirmed",
+    "note": "SLD-2xA80・SLD-2xK80 の代替品として登録した（三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20）。2026-12-19 に読んだ生産終了品（代替機種）の表に、SLD-2xT80 の行は無い。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。仕様から探すの値は、可逆式 機械ラッチ式、AC-3級（国内定格）AC200～220V で 80A・19kW、補助接点（標準） 2a2b×2。可逆式・機械ラッチ式を標準の型式と区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。コイル電圧は選んで発注するものなので登録していない。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_SLD-2xT80_4309",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）で、SLD-2xA80・SLD-2xK80 の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、SLD-2xT80 の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_SLD-2xT80_4309&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」可逆式 機械ラッチ式、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」80、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」19、「操作コイル特性 / 操作電圧種類」直流、「接点構成（有効） / 補助接点（標準）」2a2b×2。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した SLD-2xT80 の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは無い（値は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-SL2XT100",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-2xT100",
+    "modelStatus": "catalog-confirmed",
+    "note": "SL-2xK95 の代替品として登録した（三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20）。2026-12-19 に読んだ生産終了品（代替機種）の表に、SL-2xT100 の行は無い。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（交流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。仕様から探すの値は、可逆式 機械ラッチ式、AC-3級（国内定格）AC200～220V で 100A・22kW、補助接点（標準） 1a2b×2。可逆式・機械ラッチ式を標準の型式と区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。コイル電圧は選んで発注するものなので登録していない。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_SL-2xT100_4310",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）で、SL-2xK95 の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、SL-2xT100 の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_SL-2xT100_4310&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」可逆式 機械ラッチ式、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」100、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」22、「操作コイル特性 / 操作電圧種類」交流、「接点構成（有効） / 補助接点（標準）」1a2b×2。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した SL-2xT100 の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは無い（値は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLD2XT100",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-2xT100",
+    "modelStatus": "catalog-confirmed",
+    "note": "SLD-2xK95 の代替品として登録した（三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20）。2026-12-19 に読んだ生産終了品（代替機種）の表に、SLD-2xT100 の行は無い。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。機械ラッチ式（直流操作）。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください。仕様から探すの値は、可逆式 機械ラッチ式、AC-3級（国内定格）AC200～220V で 100A・22kW、補助接点（標準） 1a2b×2。可逆式・機械ラッチ式を標準の型式と区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。コイル電圧は選んで発注するものなので登録していない。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_SLD-2xT100_4311",
+        "srcNote": "三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁接触器の表、D120 追記20（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）で、SLD-2xK95 の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、SLD-2xT100 の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_SLD-2xT100_4311&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」可逆式 機械ラッチ式、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」100、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」22、「操作コイル特性 / 操作電圧種類」直流、「接点構成（有効） / 補助接点（標準）」1a2b×2。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した SLD-2xT100 の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは無い（値は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
   }
 ]
