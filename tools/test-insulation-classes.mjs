@@ -938,7 +938,7 @@ check(`${AC_MODEL} は「${AC_CLASS}」を使う唯一の型式で、基準に�
  * 行そのものは信号を持たないので、コアの除外が無くても gate で落ちる。除外が効いていることは、候補を持つ型式を
  * 写してシリーズ単位にした仮のレコードで見る（写しのままなら候補に出て、シリーズ単位にすると消える）。
  */
-const SERIES_COUNTS = { 富士電機: 217 };
+const SERIES_COUNTS = { 富士電機: 217, 'エムジー（旧エム・システム技研）': 32 };
 const seriesRows = all.filter((d) => d.modelScope === 'series');
 const seriesByMaker = {};
 for (const d of seriesRows) seriesByMaker[d.maker] = (seriesByMaker[d.maker] ?? 0) + 1;

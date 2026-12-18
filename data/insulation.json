@@ -10432,5 +10432,997 @@
         "checkedAt": "2026-12-19"
       }
     }
+  },
+  {
+    "id": "ISO_MG_11JDL",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "11JDL",
+    "series": "11・RACKシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "種類：ディストリビュータ（エムジーの取扱説明書の表記）。代替は「代替機種・参考推奨機種」として案内されたもので、一覧には仕様の違いの記載が無い。",
+    "specs": {
+      "altSeries": "11JDL2"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=1",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「11JDL ｜ 11JDL2」。機種の記号だけで、入力・出力・電源のコードは付いていない。種類は エムジー JXCON 取扱説明書（NM-9257-B 改35） p.5 表1.1「スペックソフト形変換器シリーズ適用形式」（表の綴りは 11JDL□）（https://www.mgco.jp/mssjapanese/PDF/NM/J/jxcon/nmjxcon_b.pdf）による。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=1",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「11JDL ｜ 11JDL2」。代替の記号は表の表記のまま。生産終了の時期は一覧に書かれていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "ISO_MG_CTS",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "CTS",
+    "series": "M・UNITシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "種類：広帯域電流変換器（エムジーの取扱説明書の表記）。代替は「代替機種・参考推奨機種」として案内されたもので、一覧には仕様の違いの記載が無い。",
+    "specs": {
+      "altSeries": "CTS2"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=C",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「CTS ｜ CTS2」。機種の記号だけで、入力・出力・電源のコードは付いていない。種類は エムジー CTS 取扱説明書（NM-1908 改3）p.1（https://www.mgco.jp/mssjapanese/PDF/NM/C/nmcts.pdf）による。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=C",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「CTS ｜ CTS2」。代替の記号は表の表記のまま。生産終了の時期は一覧に書かれていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "ISO_MG_FDY",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "FDY",
+    "series": "F・UNITシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "種類：ディストリビュータ（アナログ形、絶縁付）（エムジーの取扱説明書の表記）。代替は「代替機種・参考推奨機種」として案内されたもので、一覧には仕様の違いの記載が無い。",
+    "specs": {
+      "altSeries": "FDY2"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=F",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「FDY ｜ FDY2」。機種の記号だけで、入力・出力・電源のコードは付いていない。種類は エムジー FDY 取扱説明書（NM-1426 改2）p.1（https://www.mgco.jp/mssjapanese/PDF/NM/F/nmfdy.pdf）による。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=F",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「FDY ｜ FDY2」。代替の記号は表の表記のまま。生産終了の時期は一覧に書かれていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "ISO_MG_GDY",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "GDY",
+    "series": "H・RACKシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "種類：ディストリビュータ（アナログ形、絶縁付）（エムジーの取扱説明書の表記）。代替は「代替機種・参考推奨機種」として案内されたもので、一覧には仕様の違いの記載が無い。",
+    "specs": {
+      "altSeries": "GDY2"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=G",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「GDY ｜ GDY2」。機種の記号だけで、入力・出力・電源のコードは付いていない。種類は エムジー GDY 取扱説明書（NM-3826 改2）p.1（https://www.mgco.jp/mssjapanese/PDF/NM/G/nmgdy.pdf）による。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=G",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「GDY ｜ GDY2」。代替の記号は表の表記のまま。生産終了の時期は一覧に書かれていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "ISO_MG_HDY",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "HDY",
+    "series": "H・UNITシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "種類：ディストリビュータ（アナログ形、絶縁付）（エムジーの取扱説明書の表記）。代替は「代替機種・参考推奨機種」として案内されたもので、一覧には仕様の違いの記載が無い。",
+    "specs": {
+      "altSeries": "HDY2"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=H",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「HDY ｜ HDY2」。機種の記号だけで、入力・出力・電源のコードは付いていない。種類は エムジー HDY 取扱説明書（NM-3426 改2）p.1（https://www.mgco.jp/mssjapanese/PDF/NM/H/nmhdy.pdf）による。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=H",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「HDY ｜ HDY2」。代替の記号は表の表記のまま。生産終了の時期は一覧に書かれていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "ISO_MG_JAPD",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "JAPD",
+    "series": "M・UNITシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "種類：アナログパルス変換器（エムジーの取扱説明書の表記）。代替は「代替機種・参考推奨機種」として案内されたもので、一覧には仕様の違いの記載が無い。",
+    "specs": {
+      "altSeries": "JAPD2"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=J",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「JAPD ｜ JAPD2」。機種の記号だけで、入力・出力・電源のコードは付いていない。種類は エムジー JXCON 取扱説明書（NM-9257-B 改35） p.5 表1.1「スペックソフト形変換器シリーズ適用形式」（https://www.mgco.jp/mssjapanese/PDF/NM/J/jxcon/nmjxcon_b.pdf）による。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=J",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「JAPD ｜ JAPD2」。代替の記号は表の表記のまま。生産終了の時期は一覧に書かれていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "ISO_MG_JARP",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "JARP",
+    "series": "M・UNITシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "種類：アナログ2相パルス変換器（エムジーの取扱説明書の表記）。代替は「代替機種・参考推奨機種」として案内されたもので、一覧には仕様の違いの記載が無い。",
+    "specs": {
+      "altSeries": "JARP2"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=J",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「JARP ｜ JARP2」。機種の記号だけで、入力・出力・電源のコードは付いていない。種類は エムジー JXCON 取扱説明書（NM-9257-B 改35） p.5 表1.1「スペックソフト形変換器シリーズ適用形式」（https://www.mgco.jp/mssjapanese/PDF/NM/J/jxcon/nmjxcon_b.pdf）による。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=J",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「JARP ｜ JARP2」。代替の記号は表の表記のまま。生産終了の時期は一覧に書かれていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "ISO_MG_JFRD",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "JFRD",
+    "series": "M・UNITシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "種類：周波数レート変換器（エムジーの取扱説明書の表記）。代替は「代替機種・参考推奨機種」として案内されたもので、一覧には仕様の違いの記載が無い。",
+    "specs": {
+      "altSeries": "JFR2"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=J",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「JFRD ｜ JFR2」。機種の記号だけで、入力・出力・電源のコードは付いていない。種類は エムジー JXCON 取扱説明書（NM-9257-B 改35） p.5 表1.1「スペックソフト形変換器シリーズ適用形式」（https://www.mgco.jp/mssjapanese/PDF/NM/J/jxcon/nmjxcon_b.pdf）による。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=J",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「JFRD ｜ JFR2」。代替の記号は表の表記のまま。生産終了の時期は一覧に書かれていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "ISO_MG_JPAD",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "JPAD",
+    "series": "M・UNITシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "種類：パルスアナログ変換器（エムジーの取扱説明書の表記）。代替は「代替機種・参考推奨機種」として案内されたもので、一覧には仕様の違いの記載が無い。",
+    "specs": {
+      "altSeries": "JPA2"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=J",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「JPAD ｜ JPA2」。機種の記号だけで、入力・出力・電源のコードは付いていない。種類は エムジー JXCON 取扱説明書（NM-9257-B 改35） p.5 表1.1「スペックソフト形変換器シリーズ適用形式」（https://www.mgco.jp/mssjapanese/PDF/NM/J/jxcon/nmjxcon_b.pdf）による。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=J",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「JPAD ｜ JPA2」。代替の記号は表の表記のまま。生産終了の時期は一覧に書かれていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "ISO_MG_JPQD",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "JPQD",
+    "series": "M・UNITシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "種類：パルス積算アナログ変換器（エムジーの取扱説明書の表記）。代替は「代替機種・参考推奨機種」として案内されたもので、一覧には仕様の違いの記載が無い。",
+    "specs": {
+      "altSeries": "JPQ2"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=J",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「JPQD ｜ JPQ2」。機種の記号だけで、入力・出力・電源のコードは付いていない。種類は エムジー JXCON 取扱説明書（NM-9257-B 改35） p.5 表1.1「スペックソフト形変換器シリーズ適用形式」（https://www.mgco.jp/mssjapanese/PDF/NM/J/jxcon/nmjxcon_b.pdf）による。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=J",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「JPQD ｜ JPQ2」。代替の記号は表の表記のまま。生産終了の時期は一覧に書かれていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "ISO_MG_JPRD",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "JPRD",
+    "series": "M・UNITシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "種類：パルスレート変換器（エムジーの取扱説明書の表記）。代替は「代替機種・参考推奨機種」として案内されたもので、一覧には仕様の違いの記載が無い。",
+    "specs": {
+      "altSeries": "JPR2"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=J",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「JPRD ｜ JPR2」。機種の記号だけで、入力・出力・電源のコードは付いていない。種類は エムジー JXCON 取扱説明書（NM-9257-B 改35） p.5 表1.1「スペックソフト形変換器シリーズ適用形式」（https://www.mgco.jp/mssjapanese/PDF/NM/J/jxcon/nmjxcon_b.pdf）による。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=J",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「JPRD ｜ JPR2」。代替の記号は表の表記のまま。生産終了の時期は一覧に書かれていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "ISO_MG_JPSM",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "JPSM",
+    "series": "M・UNITシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "種類：パルス加算器（エムジーの取扱説明書の表記）。代替は「代替機種・参考推奨機種」として案内されたもので、一覧には仕様の違いの記載が無い。",
+    "specs": {
+      "altSeries": "JPS3"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=J",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「JPSM ｜ JPS3」。機種の記号だけで、入力・出力・電源のコードは付いていない。種類は エムジー JXCON 取扱説明書（NM-9257-B 改35） p.5 表1.1「スペックソフト形変換器シリーズ適用形式」（https://www.mgco.jp/mssjapanese/PDF/NM/J/jxcon/nmjxcon_b.pdf）による。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=J",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「JPSM ｜ JPS3」。代替の記号は表の表記のまま。生産終了の時期は一覧に書かれていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "ISO_MG_JRPD",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "JRPD",
+    "series": "M・UNITシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "種類：ロータリエンコーダ速度変換器（エムジーの取扱説明書の表記）。代替は「代替機種・参考推奨機種」として案内されたもので、一覧には仕様の違いの記載が無い。",
+    "specs": {
+      "altSeries": "JRP2"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=J",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「JRPD ｜ JRP2」。機種の記号だけで、入力・出力・電源のコードは付いていない。種類は エムジー JXCON 取扱説明書（NM-9257-B 改35） p.5 表1.1「スペックソフト形変換器シリーズ適用形式」（https://www.mgco.jp/mssjapanese/PDF/NM/J/jxcon/nmjxcon_b.pdf）による。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=J",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「JRPD ｜ JRP2」。代替の記号は表の表記のまま。生産終了の時期は一覧に書かれていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "ISO_MG_JRQD",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "JRQD",
+    "series": "M・UNITシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "種類：ロータリエンコーダ位置変換器（エムジーの取扱説明書の表記）。代替は「代替機種・参考推奨機種」として案内されたもので、一覧には仕様の違いの記載が無い。",
+    "specs": {
+      "altSeries": "JRQ2"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=J",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「JRQD ｜ JRQ2」。機種の記号だけで、入力・出力・電源のコードは付いていない。種類は エムジー JXCON 取扱説明書（NM-9257-B 改35） p.5 表1.1「スペックソフト形変換器シリーズ適用形式」（https://www.mgco.jp/mssjapanese/PDF/NM/J/jxcon/nmjxcon_b.pdf）による。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=J",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「JRQD ｜ JRQ2」。代替の記号は表の表記のまま。生産終了の時期は一覧に書かれていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "ISO_MG_KAD2V",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "KAD2V",
+    "series": "K・UNITシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "種類：AD変換器（プログラミングユニット設定形、16ビット分解能）（エムジーの取扱説明書の表記）。代替は「代替機種・参考推奨機種」として案内されたもので、一覧には仕様の違いの記載が無い。",
+    "specs": {
+      "altSeries": "KAD3V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=K",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「KAD2V ｜ KAD3V」。機種の記号だけで、入力・出力・電源のコードは付いていない。種類は エムジー KAD2V 取扱説明書（NM-3618 改1）p.1（https://www.mgco.jp/mssjapanese/PDF/NM/K/nmkad2v.pdf）による。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=K",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「KAD2V ｜ KAD3V」。代替の記号は表の表記のまま。生産終了の時期は一覧に書かれていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "ISO_MG_KDA2",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "KDA2",
+    "series": "K・UNITシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "種類：DA変換器（プログラミングユニット設定形、16ビット分解能）（エムジーの取扱説明書の表記）。代替は「代替機種・参考推奨機種」として案内されたもので、一覧には仕様の違いの記載が無い。",
+    "specs": {
+      "altSeries": "KDA3"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=K",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「KDA2 ｜ KDA3」。機種の記号だけで、入力・出力・電源のコードは付いていない。種類は エムジー KDA2 取扱説明書（NM-3641 改4）p.1（https://www.mgco.jp/mssjapanese/PDF/NM/K/nmkda2.pdf）による。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=K",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「KDA2 ｜ KDA3」。代替の記号は表の表記のまま。生産終了の時期は一覧に書かれていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "ISO_MG_M2XF",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "M2XF",
+    "series": "みにまるシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "種類：リニアライザ（エムジーの取扱説明書の表記）。代替は「代替機種・参考推奨機種」として案内されたもので、一覧には仕様の違いの記載が無い。",
+    "specs": {
+      "altSeries": "M2XF2"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=M",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「M2XF ｜ M2XF2」。機種の記号だけで、入力・出力・電源のコードは付いていない。種類は エムジー JXCON 取扱説明書（NM-9257-B 改35） p.6 表1.2「ＰＣスペック形コンパクト変換器みにまるシリーズ適用形式」（https://www.mgco.jp/mssjapanese/PDF/NM/J/jxcon/nmjxcon_b.pdf）による。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=M",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「M2XF ｜ M2XF2」。代替の記号は表の表記のまま。生産終了の時期は一覧に書かれていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "ISO_MG_M2XM",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "M2XM",
+    "series": "みにまるシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "種類：ポテンショメータ変換器（エムジーの取扱説明書の表記）。代替は「代替機種・参考推奨機種」として案内されたもので、一覧には仕様の違いの記載が無い。",
+    "specs": {
+      "altSeries": "M2XM2"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=M",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「M2XM ｜ M2XM2」。機種の記号だけで、入力・出力・電源のコードは付いていない。種類は エムジー JXCON 取扱説明書（NM-9257-B 改35） p.6 表1.2「ＰＣスペック形コンパクト変換器みにまるシリーズ適用形式」（https://www.mgco.jp/mssjapanese/PDF/NM/J/jxcon/nmjxcon_b.pdf）による。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=M",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「M2XM ｜ M2XM2」。代替の記号は表の表記のまま。生産終了の時期は一覧に書かれていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "ISO_MG_M2XPA",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "M2XPA",
+    "series": "みにまるシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "種類：パルスアナログ変換器（エムジーの取扱説明書の表記）。代替は「代替機種・参考推奨機種」として案内されたもので、一覧には仕様の違いの記載が無い。",
+    "specs": {
+      "altSeries": "M2XPA3"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=M",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「M2XPA ｜ M2XPA3」。機種の記号だけで、入力・出力・電源のコードは付いていない。種類は エムジー JXCON 取扱説明書（NM-9257-B 改35） p.6 表1.2「ＰＣスペック形コンパクト変換器みにまるシリーズ適用形式」（https://www.mgco.jp/mssjapanese/PDF/NM/J/jxcon/nmjxcon_b.pdf）による。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=M",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「M2XPA ｜ M2XPA3」。代替の記号は表の表記のまま。生産終了の時期は一覧に書かれていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "ISO_MG_M2XPA2",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "M2XPA2",
+    "series": "みにまるシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "種類：パルスアナログ変換器（エムジーの取扱説明書の表記）。代替は「代替機種・参考推奨機種」として案内されたもので、一覧には仕様の違いの記載が無い。",
+    "specs": {
+      "altSeries": "M2XPA3"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=M",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「M2XPA2 ｜ M2XPA3」。機種の記号だけで、入力・出力・電源のコードは付いていない。種類は エムジー JXCON 取扱説明書（NM-9257-B 改35） p.6 表1.2「ＰＣスペック形コンパクト変換器みにまるシリーズ適用形式」（https://www.mgco.jp/mssjapanese/PDF/NM/J/jxcon/nmjxcon_b.pdf）による。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=M",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「M2XPA2 ｜ M2XPA3」。代替の記号は表の表記のまま。生産終了の時期は一覧に書かれていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "ISO_MG_M2XR",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "M2XR",
+    "series": "みにまるシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "種類：測温抵抗体変換器（エムジーの取扱説明書の表記）。代替は「代替機種・参考推奨機種」として案内されたもので、一覧には仕様の違いの記載が無い。",
+    "specs": {
+      "altSeries": "M2XR2"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=M",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「M2XR ｜ M2XR2」。機種の記号だけで、入力・出力・電源のコードは付いていない。種類は エムジー JXCON 取扱説明書（NM-9257-B 改35） p.6 表1.2「ＰＣスペック形コンパクト変換器みにまるシリーズ適用形式」（https://www.mgco.jp/mssjapanese/PDF/NM/J/jxcon/nmjxcon_b.pdf）による。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=M",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「M2XR ｜ M2XR2」。代替の記号は表の表記のまま。生産終了の時期は一覧に書かれていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "ISO_MG_M2XT",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "M2XT",
+    "series": "みにまるシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "種類：カップル変換器（エムジーの取扱説明書の表記）。代替は「代替機種・参考推奨機種」として案内されたもので、一覧には仕様の違いの記載が無い。",
+    "specs": {
+      "altSeries": "M2XT2"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=M",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「M2XT ｜ M2XT2」。機種の記号だけで、入力・出力・電源のコードは付いていない。種類は エムジー JXCON 取扱説明書（NM-9257-B 改35） p.6 表1.2「ＰＣスペック形コンパクト変換器みにまるシリーズ適用形式」（https://www.mgco.jp/mssjapanese/PDF/NM/J/jxcon/nmjxcon_b.pdf）による。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=M",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「M2XT ｜ M2XT2」。代替の記号は表の表記のまま。生産終了の時期は一覧に書かれていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "ISO_MG_M2XV",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "M2XV",
+    "series": "みにまるシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "種類：直流入力変換器（エムジーの取扱説明書の表記）。代替は「代替機種・参考推奨機種」として案内されたもので、一覧には仕様の違いの記載が無い。",
+    "specs": {
+      "altSeries": "M2XV2"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=M",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「M2XV ｜ M2XV2」。機種の記号だけで、入力・出力・電源のコードは付いていない。種類は エムジー JXCON 取扱説明書（NM-9257-B 改35） p.6 表1.2「ＰＣスペック形コンパクト変換器みにまるシリーズ適用形式」（https://www.mgco.jp/mssjapanese/PDF/NM/J/jxcon/nmjxcon_b.pdf）による。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=M",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「M2XV ｜ M2XV2」。代替の記号は表の表記のまま。生産終了の時期は一覧に書かれていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "ISO_MG_M8XM",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "M8XM",
+    "series": "ピコマルシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "種類：ポテンショメータ変換器（2出力）（エムジーの取扱説明書の表記）。代替は「代替機種・参考推奨機種」として案内されたもので、一覧には仕様の違いの記載が無い。",
+    "specs": {
+      "altSeries": "M8XM2"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=M",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「M8XM ｜ M8XM2」。機種の記号だけで、入力・出力・電源のコードは付いていない。種類は エムジー JXCON 取扱説明書（NM-9257-B 改35） p.6 表1.3「ＰＣスペック形絶縁２出力超小型信号変換器ピコマルシリーズ適用形式」（https://www.mgco.jp/mssjapanese/PDF/NM/J/jxcon/nmjxcon_b.pdf）による。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=M",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「M8XM ｜ M8XM2」。代替の記号は表の表記のまま。生産終了の時期は一覧に書かれていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "ISO_MG_M8XM1",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "M8XM1",
+    "series": "ピコマルシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "種類：ポテンショメータ変換器（2出力）（エムジーの取扱説明書の表記）。代替は「代替機種・参考推奨機種」として案内されたもので、一覧には仕様の違いの記載が無い。",
+    "specs": {
+      "altSeries": "M8XM3"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=M",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「M8XM1 ｜ M8XM3」。機種の記号だけで、入力・出力・電源のコードは付いていない。種類は エムジー JXCON 取扱説明書（NM-9257-B 改35） p.6 表1.3「ＰＣスペック形絶縁２出力超小型信号変換器ピコマルシリーズ適用形式」（https://www.mgco.jp/mssjapanese/PDF/NM/J/jxcon/nmjxcon_b.pdf）による。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=M",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「M8XM1 ｜ M8XM3」。代替の記号は表の表記のまま。生産終了の時期は一覧に書かれていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "ISO_MG_M8XR",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "M8XR",
+    "series": "ピコマルシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "種類：測温抵抗体変換器（2出力）（エムジーの取扱説明書の表記）。代替は「代替機種・参考推奨機種」として案内されたもので、一覧には仕様の違いの記載が無い。",
+    "specs": {
+      "altSeries": "M8XR2"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=M",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「M8XR ｜ M8XR2」。機種の記号だけで、入力・出力・電源のコードは付いていない。種類は エムジー JXCON 取扱説明書（NM-9257-B 改35） p.6 表1.3「ＰＣスペック形絶縁２出力超小型信号変換器ピコマルシリーズ適用形式」（https://www.mgco.jp/mssjapanese/PDF/NM/J/jxcon/nmjxcon_b.pdf）による。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=M",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「M8XR ｜ M8XR2」。代替の記号は表の表記のまま。生産終了の時期は一覧に書かれていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "ISO_MG_M8XR1",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "M8XR1",
+    "series": "ピコマルシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "種類：測温抵抗体変換器（2出力）（エムジーの取扱説明書の表記）。代替は「代替機種・参考推奨機種」として案内されたもので、一覧には仕様の違いの記載が無い。",
+    "specs": {
+      "altSeries": "M8XR3"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=M",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「M8XR1 ｜ M8XR3」。機種の記号だけで、入力・出力・電源のコードは付いていない。種類は エムジー JXCON 取扱説明書（NM-9257-B 改35） p.6 表1.3「ＰＣスペック形絶縁２出力超小型信号変換器ピコマルシリーズ適用形式」（https://www.mgco.jp/mssjapanese/PDF/NM/J/jxcon/nmjxcon_b.pdf）による。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=M",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「M8XR1 ｜ M8XR3」。代替の記号は表の表記のまま。生産終了の時期は一覧に書かれていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "ISO_MG_M8XT",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "M8XT",
+    "series": "ピコマルシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "種類：カップル変換器（2出力）（エムジーの取扱説明書の表記）。代替は「代替機種・参考推奨機種」として案内されたもので、一覧には仕様の違いの記載が無い。",
+    "specs": {
+      "altSeries": "M8XT2"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=M",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「M8XT ｜ M8XT2」。機種の記号だけで、入力・出力・電源のコードは付いていない。種類は エムジー JXCON 取扱説明書（NM-9257-B 改35） p.6 表1.3「ＰＣスペック形絶縁２出力超小型信号変換器ピコマルシリーズ適用形式」（https://www.mgco.jp/mssjapanese/PDF/NM/J/jxcon/nmjxcon_b.pdf）による。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=M",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「M8XT ｜ M8XT2」。代替の記号は表の表記のまま。生産終了の時期は一覧に書かれていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "ISO_MG_M8XT1",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "M8XT1",
+    "series": "ピコマルシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "種類：カップル変換器（2出力）（エムジーの取扱説明書の表記）。代替は「代替機種・参考推奨機種」として案内されたもので、一覧には仕様の違いの記載が無い。",
+    "specs": {
+      "altSeries": "M8XT3"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=M",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「M8XT1 ｜ M8XT3」。機種の記号だけで、入力・出力・電源のコードは付いていない。種類は エムジー JXCON 取扱説明書（NM-9257-B 改35） p.6 表1.3「ＰＣスペック形絶縁２出力超小型信号変換器ピコマルシリーズ適用形式」（https://www.mgco.jp/mssjapanese/PDF/NM/J/jxcon/nmjxcon_b.pdf）による。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=M",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「M8XT1 ｜ M8XT3」。代替の記号は表の表記のまま。生産終了の時期は一覧に書かれていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "ISO_MG_M8XV",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "M8XV",
+    "series": "ピコマルシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "種類：直流入力変換器（2出力）（エムジーの取扱説明書の表記）。代替は「代替機種・参考推奨機種」として案内されたもので、一覧には仕様の違いの記載が無い。",
+    "specs": {
+      "altSeries": "M8XV2"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=M",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「M8XV ｜ M8XV2」。機種の記号だけで、入力・出力・電源のコードは付いていない。種類は エムジー JXCON 取扱説明書（NM-9257-B 改35） p.6 表1.3「ＰＣスペック形絶縁２出力超小型信号変換器ピコマルシリーズ適用形式」（https://www.mgco.jp/mssjapanese/PDF/NM/J/jxcon/nmjxcon_b.pdf）による。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=M",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「M8XV ｜ M8XV2」。代替の記号は表の表記のまま。生産終了の時期は一覧に書かれていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "ISO_MG_M8XV1",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "M8XV1",
+    "series": "ピコマルシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "種類：直流入力変換器（2出力）（エムジーの取扱説明書の表記）。代替は「代替機種・参考推奨機種」として案内されたもので、一覧には仕様の違いの記載が無い。",
+    "specs": {
+      "altSeries": "M8XV3"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=M",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「M8XV1 ｜ M8XV3」。機種の記号だけで、入力・出力・電源のコードは付いていない。種類は エムジー JXCON 取扱説明書（NM-9257-B 改35） p.6 表1.3「ＰＣスペック形絶縁２出力超小型信号変換器ピコマルシリーズ適用形式」（https://www.mgco.jp/mssjapanese/PDF/NM/J/jxcon/nmjxcon_b.pdf）による。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=M",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「M8XV1 ｜ M8XV3」。代替の記号は表の表記のまま。生産終了の時期は一覧に書かれていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "ISO_MG_WJPAD",
+    "category": "insulation",
+    "maker": "エムジー（旧エム・システム技研）",
+    "model": "WJPAD",
+    "series": "W・UNITシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "種類：パルスアナログ変換器（エムジーの取扱説明書の表記）。代替は「代替機種・参考推奨機種」として案内されたもので、一覧には仕様の違いの記載が無い。",
+    "specs": {
+      "altSeries": "WJPAD2"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=W",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「WJPAD ｜ WJPAD2」。機種の記号だけで、入力・出力・電源のコードは付いていない。種類は エムジー JXCON 取扱説明書（NM-9257-B 改35） p.5 表1.1「スペックソフト形変換器シリーズ適用形式」（https://www.mgco.jp/mssjapanese/PDF/NM/J/jxcon/nmjxcon_b.pdf）による。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www8.mgco.jp/eigyo/Substitute/Search.aspx?prm=W",
+        "srcNote": "エムジー「代替機種・参考推奨機種」の行「WJPAD ｜ WJPAD2」。代替の記号は表の表記のまま。生産終了の時期は一覧に書かれていない。",
+        "checkedAt": "2026-12-19"
+      }
+    }
   }
 ]
