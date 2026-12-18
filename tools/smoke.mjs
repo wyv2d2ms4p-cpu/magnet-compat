@@ -2055,13 +2055,14 @@ check('②の出典行の検査が、本文を持つレコードと持たない�
   `${withBody?.model}: 本文${withBody?.body.notes}件・リンク${withBody?.body.links}件・${withBody?.body.len}字`
   + ` / ${withoutBody?.model}: 本文${withoutBody?.body.notes}件・リンク${withoutBody?.body.links}件・${withoutBody?.body.len}字`);
 
-/* ---- サーボ: 安川の生産中止シリーズ27件と、型式ごとのレコード50件（D117・D120 順番表4） ---- */
+/* ---- サーボ: 安川の生産中止シリーズ27件と、型式ごとのレコード80件（D117・D120 順番表4 と MR-J2S・MR-J2） ---- */
 await gotoCategory('servo');
 const servoCount = await page.$eval('[data-act="cat"][data-v="servo"] .cnt', (e) => Number(e.textContent));
 // 生産中止一覧のシリーズの行27件と、銘板の値で登録した SGDB-10ADG・CACR-HR20BB の2件（D117）と、
 // 三菱電機の生産終了品（代替機種）の表による MR-J3-□A 13件・代替の MR-J4-□A 13件、
-// MR-J3-□A4 9件・代替の MR-J4-□A4 9件、MR-J3-□A-LR・□A4-LR 4件（代替は登録済みの MR-J4。D120 順番表4）
-check('サーボが77件（生産中止シリーズ27件＋型式ごとの50件）で表示される', servoCount === 77, `実際 ${servoCount}件`);
+// MR-J3-□A4 9件・代替の MR-J4-□A4 9件、MR-J3-□A-LR・□A4-LR 4件（代替は登録済みの MR-J4。D120 順番表4）、
+// 置換え資料の表による MR-J2S-□A 13件・□A4 9件・MR-J2-□A 8件（代替は登録済みの MR-J4）
+check('サーボが107件（生産中止シリーズ27件＋型式ごとの80件）で表示される', servoCount === 107, `実際 ${servoCount}件`);
 check('サーボで「データが未登録」と出ない', !(await page.textContent('#app')).includes('実在確認済みのデータが未登録'));
 
 await search('SGDM');
@@ -3088,15 +3089,15 @@ check('サーボの型式ごとのレコード（CACR-HR20BB）の0件パネル�
  * 3つの基準機で、段の見出しの出方が違う。
  *   MR-J3-70A … 後継と窓の候補の両方があり、見出しで分かれる。後継のカードにだけ注意書きが無い
  *   MR-J4-10A … 後継を持たず、見出しが出ない。注意書きがカードに無いと、指定の代替かどうかが画面から読めない。
- *                候補は表の代替を逆に引いた MR-J3-10A の1件で、向きの文も出る
+ *                候補は表の代替を逆に引いた MR-J3-10A・MR-J2S-10A の2件で、向きの文も出る
  *   SGDB-10ADG … 別メーカーの候補だけが並ぶ。指令インタフェースが無いので「指令I/F」は ? で出る
  * 期待するカードは型式を書き下す（0枚のまま「全カードに出た」で通さないため）。
  */
 const SERVO_NOTICE = 'メーカー指定の代替ではない候補';
 const SERVO_SCREENS = [
-  { model: 'MR-J3-70A', succ: 'MR-J4-70A', zones: 2, judged: ['MR-J3-60A', 'MR-J4-60A', 'MR-J3-100A', 'MR-J4-100A', 'SGDB-10ADG'] },
-  { model: 'MR-J4-10A', succ: null, zones: 1, judged: ['MR-J3-10A'] },
-  { model: 'SGDB-10ADG', succ: null, zones: 1, judged: ['MR-J3-70A', 'MR-J4-70A', 'MR-J3-100A', 'MR-J4-100A', 'MR-J3-60A', 'MR-J4-60A'] },
+  { model: 'MR-J3-70A', succ: 'MR-J4-70A', zones: 2, judged: ['MR-J2S-70A', 'MR-J3-60A', 'MR-J4-60A', 'MR-J2S-60A', 'MR-J3-100A', 'MR-J4-100A', 'MR-J2S-100A', 'SGDB-10ADG'] },
+  { model: 'MR-J4-10A', succ: null, zones: 1, judged: ['MR-J3-10A', 'MR-J2S-10A'] },
+  { model: 'SGDB-10ADG', succ: null, zones: 1, judged: ['MR-J3-70A', 'MR-J4-70A', 'MR-J2S-70A', 'MR-J3-100A', 'MR-J4-100A', 'MR-J2S-100A', 'MR-J3-60A', 'MR-J4-60A', 'MR-J2S-60A'] },
 ];
 for (const { model, succ, zones, judged } of SERVO_SCREENS) {
   const shown = await openServoResult(model);

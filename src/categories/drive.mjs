@@ -35,6 +35,8 @@
  * （ratedPowerW）として持ち、電圧クラスと定格出力の窓で、別容量・別メーカーの型式も候補に出す
  * （依頼者の決定。D120 追記7）。窓で出た候補はメーカー指定の代替ではないので、後継以外の
  * 全カードに注意書きを付ける（detailPanels。tools/test-compat.mjs の 11〜13）。
+ * 置換え資料の表による MR-J2S-□A・□A4 も同じ扱い。MR-J2-□A は型式ごとの容量が載った資料を
+ * 見ていないので定格出力を持たず、窓では候補にならない（後継の MR-J4 だけが出る）。
  * 件数は tools/verify-data.mjs・tools/test-compat.mjs・tools/smoke.mjs が持つ。
  */
 import { registerCategory, numericStanding } from '../core/registry.mjs';
