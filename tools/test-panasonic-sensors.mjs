@@ -50,6 +50,11 @@ const TABLE = {
     'PM-F64P→PM-F65-P', 'PM-K64→PM-K65', 'PM-K64P→PM-K65-P', 'PM-L64→PM-L65', 'PM-L64P→PM-L65-P',
     'PM-R64→PM-R65', 'PM-R64P→PM-R65-P', 'PM-T64→PM-T65', 'PM-T64P→PM-T65-P', 'PM-T64W→PM-T65W',
     'PM-Y64→PM-Y65', 'PM-Y64P→PM-Y65-P',
+    'PM-F24-C3→PM-F25-C3', 'PM-K24-C3→PM-K25-C3', 'PM-L24-C3→PM-L25-C3', 'PM-R24-C3→PM-R25-C3',
+    'PM-U24-C3→PM-U25-C3', 'PM-F44-C3→PM-F45-C3', 'PM-F44P-C3→PM-F45-P-C3', 'PM-K44-C3→PM-K45-C3',
+    'PM-K44P-C3→PM-K45-P-C3', 'PM-L44-C3→PM-L45-C3', 'PM-L44P-C3→PM-L45-P-C3', 'PM-R44-C3→PM-R45-C3',
+    'PM-R44P-C3→PM-R45-P-C3', 'PM-T44-C3→PM-T45-C3', 'PM-T44P-C3→PM-T45-P-C3', 'PM-Y44-C3→PM-Y45-C3',
+    'PM-Y44P-C3→PM-Y45-P-C3',
   ],
   2018: [
     'MQ-W20A-DC12-24V→CX-442', 'MQ-W20AR-DC12-24V→CX-442', 'MQ-W20AR-C5→CX-442', 'MQ-WN20A-DC12-24V→CX-442',
@@ -109,13 +114,19 @@ const OTHER_ALT = {
 
 /**
  * 表に載っているが登録しない形（理由は PR の本文）。近い方を公式の値で決められない・仕様ページに欄が無い。
- * PM-24・PM-44 の -C3（ケーブル 3m）は、旧形の仕様の表の型式名に -C3 が無く、比べる値を確かめられない。
  */
 const HELD = [
   'MQ-W3A-DC12-24V', 'MQ-W3AR-DC12-24V', 'MQ-WN3A-DC12-24V', 'MQ-W70C-DC12-24V',
-  'PM-F24-C3', 'PM-K24-C3', 'PM-L24-C3', 'PM-R24-C3', 'PM-U24-C3', 'PM-F44-C3',
-  'PM-F44P-C3', 'PM-K44-C3', 'PM-K44P-C3', 'PM-L44-C3', 'PM-L44P-C3', 'PM-R44-C3',
-  'PM-R44P-C3', 'PM-T44-C3', 'PM-T44P-C3', 'PM-Y44-C3', 'PM-Y44P-C3',
+];
+
+/**
+ * 仕様の値を持たない旧形。公式の仕様ページに形名が無く、末尾の無い形の値がそのまま当てはまるかを確かめられないので、
+ * 値を写さず後継の表示だけにする。PM-24・PM-44 の -C3（ケーブル 3m）は D120 追記18 の依頼者の決定。
+ * 一覧で持つのは、仕様を入れ忘れた別の形がここに紛れて通るのを防ぐため。
+ */
+const NO_SPECS = [
+  ...TABLE[2017].map((p) => p.split('→')[0]).filter((m) => m.endsWith('-C3')),
+  'GS-3S-C5', 'GS-5S-C5', 'GS-8S-C8',
 ];
 
 /**
@@ -183,13 +194,13 @@ check(`近い方の代替を決められない・仕様が確かめられない 
   check(`旧形 ${pairs.length} 件の型式の根拠は、その行が載っている年の公式 PDF を指し、note に受注終了時期がある（移行由来の ${MIGRATED_OLD.join('・')} は note と状態を除く）`,
     bad.length === 0, bad.map(([, f]) => f).join('・'));
   const added = [...pairs.map(([, f]) => f).filter((m) => !MIGRATED_OLD.includes(m)), ...alts].map((m) => byModel.get(m));
-  // 仕様の値を持つなら、公式の仕様の表を根拠に持つ。値が無い形（GS の -C5・-C8）は根拠も unverified のまま
+  // 仕様の値を持つなら、公式の仕様の表を根拠に持つ。値が無い形（`NO_SPECS`）は根拠も unverified のまま
   const specBad = added.filter((d) => d.evidence.model.srcUrl && (Object.keys(d.specs).length > 0
     ? d.evidence.specs.state !== 'verified' || !d.evidence.specs.srcUrl?.startsWith('https://industry.panasonic.com/')
     : d.evidence.specs.state !== 'unverified'));
   const empty = added.filter((d) => Object.keys(d.specs).length === 0).map((d) => d.model);
-  check('仕様の値を持つ形は公式の仕様の表を根拠に持ち、値を持たないのは仕様ページの無い GS-3S-C5・GS-5S-C5・GS-8S-C8 だけ',
-    specBad.length === 0 && JSON.stringify(empty) === JSON.stringify(['GS-3S-C5', 'GS-5S-C5', 'GS-8S-C8']),
+  check(`仕様の値を持つ形は公式の仕様の表を根拠に持ち、値を持たないのは仕様ページに形名の無い ${NO_SPECS.length} 件（PM-24・PM-44 の -C3 と GS の -C5・-C8）だけ`,
+    specBad.length === 0 && JSON.stringify(empty) === JSON.stringify(NO_SPECS),
     `${specBad.map((d) => d.model).join('・')} ／ 値なし: ${empty.join('・')}`);
 }
 

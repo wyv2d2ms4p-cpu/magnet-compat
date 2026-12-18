@@ -12726,5 +12726,974 @@
         "checkedAt": "2026-12-19"
       }
     }
+  },
+  {
+    "id": "PANA-PMF24C3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-F24-C3",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PANA-PMF25C3",
+    "note": "受注終了品（受注終了時期 2017年3月末）。パナソニックの「2017年受注終了品」の表の代替型式名は PM-F25-C3。仕様・寸法は持たない。この形名（PM-F24-C3）が公式サイトの終了品のページの仕様の表に無く、PM-F24 の値がそのまま当てはまるかを確かめられない。代替はコの字の投・受光の間隔が 6mm（固定）で、ケーブルは 3m 付。旧形の間隔・外形・取付穴・配線は現物で確かめる。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/ac/cdn/j/service/production_completion/pdf/sunx/completion_2017.pdf",
+        "srcNote": "パナソニック デバイスSUNX株式会社「2017年受注終了品」（completion_2017.pdf）p.2「マイクロフォトセンサ」の表（見出し「対象品｜対象型式名｜対象品番｜代替商品｜代替型式名｜代替品番｜受注終了理由｜受注終了年月」）の行「対象型式名 PM-F24-C3 → 代替型式名 PM-F25-C3」、受注終了年月 2017年3月末（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "PANA-PMK24C3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-K24-C3",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PANA-PMK25C3",
+    "note": "受注終了品（受注終了時期 2017年3月末）。パナソニックの「2017年受注終了品」の表の代替型式名は PM-K25-C3。仕様・寸法は持たない。この形名（PM-K24-C3）が公式サイトの終了品のページの仕様の表に無く、PM-K24 の値がそのまま当てはまるかを確かめられない。代替はコの字の投・受光の間隔が 6mm（固定）で、ケーブルは 3m 付。旧形の間隔・外形・取付穴・配線は現物で確かめる。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/ac/cdn/j/service/production_completion/pdf/sunx/completion_2017.pdf",
+        "srcNote": "パナソニック デバイスSUNX株式会社「2017年受注終了品」（completion_2017.pdf）p.2「マイクロフォトセンサ」の表（見出し「対象品｜対象型式名｜対象品番｜代替商品｜代替型式名｜代替品番｜受注終了理由｜受注終了年月」）の行「対象型式名 PM-K24-C3 → 代替型式名 PM-K25-C3」、受注終了年月 2017年3月末（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "PANA-PML24C3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-L24-C3",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PANA-PML25C3",
+    "note": "受注終了品（受注終了時期 2017年3月末）。パナソニックの「2017年受注終了品」の表の代替型式名は PM-L25-C3。仕様・寸法は持たない。この形名（PM-L24-C3）が公式サイトの終了品のページの仕様の表に無く、PM-L24 の値がそのまま当てはまるかを確かめられない。代替はコの字の投・受光の間隔が 6mm（固定）で、ケーブルは 3m 付。旧形の間隔・外形・取付穴・配線は現物で確かめる。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/ac/cdn/j/service/production_completion/pdf/sunx/completion_2017.pdf",
+        "srcNote": "パナソニック デバイスSUNX株式会社「2017年受注終了品」（completion_2017.pdf）p.2「マイクロフォトセンサ」の表（見出し「対象品｜対象型式名｜対象品番｜代替商品｜代替型式名｜代替品番｜受注終了理由｜受注終了年月」）の行「対象型式名 PM-L24-C3 → 代替型式名 PM-L25-C3」、受注終了年月 2017年3月末（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "PANA-PMR24C3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-R24-C3",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PANA-PMR25C3",
+    "note": "受注終了品（受注終了時期 2017年3月末）。パナソニックの「2017年受注終了品」の表の代替型式名は PM-R25-C3。仕様・寸法は持たない。この形名（PM-R24-C3）が公式サイトの終了品のページの仕様の表に無く、PM-R24 の値がそのまま当てはまるかを確かめられない。代替はコの字の投・受光の間隔が 6mm（固定）で、ケーブルは 3m 付。旧形の間隔・外形・取付穴・配線は現物で確かめる。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/ac/cdn/j/service/production_completion/pdf/sunx/completion_2017.pdf",
+        "srcNote": "パナソニック デバイスSUNX株式会社「2017年受注終了品」（completion_2017.pdf）p.2「マイクロフォトセンサ」の表（見出し「対象品｜対象型式名｜対象品番｜代替商品｜代替型式名｜代替品番｜受注終了理由｜受注終了年月」）の行「対象型式名 PM-R24-C3 → 代替型式名 PM-R25-C3」、受注終了年月 2017年3月末（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "PANA-PMU24C3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-U24-C3",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PANA-PMU25C3",
+    "note": "受注終了品（受注終了時期 2017年3月末）。パナソニックの「2017年受注終了品」の表の代替型式名は PM-U25-C3。仕様・寸法は持たない。この形名（PM-U24-C3）が公式サイトの終了品のページの仕様の表に無く、PM-U24 の値がそのまま当てはまるかを確かめられない。代替はコの字の投・受光の間隔が 6mm（固定）で、ケーブルは 3m 付。旧形の間隔・外形・取付穴・配線は現物で確かめる。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/ac/cdn/j/service/production_completion/pdf/sunx/completion_2017.pdf",
+        "srcNote": "パナソニック デバイスSUNX株式会社「2017年受注終了品」（completion_2017.pdf）p.2「マイクロフォトセンサ」の表（見出し「対象品｜対象型式名｜対象品番｜代替商品｜代替型式名｜代替品番｜受注終了理由｜受注終了年月」）の行「対象型式名 PM-U24-C3 → 代替型式名 PM-U25-C3」、受注終了年月 2017年3月末（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "PANA-PMF44C3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-F44-C3",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PANA-PMF45C3",
+    "note": "受注終了品（受注終了時期 2017年3月末）。パナソニックの「2017年受注終了品」の表の代替型式名は PM-F45-C3。仕様・寸法は持たない。この形名（PM-F44-C3）が公式サイトの終了品のページの仕様の表に無く、PM-F44 の値がそのまま当てはまるかを確かめられない。代替はコの字の投・受光の間隔が 6mm（固定）で、ケーブルは 3m 付。旧形の間隔・外形・取付穴・配線は現物で確かめる。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/ac/cdn/j/service/production_completion/pdf/sunx/completion_2017.pdf",
+        "srcNote": "パナソニック デバイスSUNX株式会社「2017年受注終了品」（completion_2017.pdf）p.2「マイクロフォトセンサ」の表（見出し「対象品｜対象型式名｜対象品番｜代替商品｜代替型式名｜代替品番｜受注終了理由｜受注終了年月」）の行「対象型式名 PM-F44-C3 → 代替型式名 PM-F45-C3」、受注終了年月 2017年3月末（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "PANA-PMF44PC3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-F44P-C3",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PANA-PMF45PC3",
+    "note": "受注終了品（受注終了時期 2017年3月末）。パナソニックの「2017年受注終了品」の表の代替型式名は PM-F45-P-C3。仕様・寸法は持たない。この形名（PM-F44P-C3）が公式サイトの終了品のページの仕様の表に無く、PM-F44P の値がそのまま当てはまるかを確かめられない。代替はコの字の投・受光の間隔が 6mm（固定）で、ケーブルは 3m 付。旧形の間隔・外形・取付穴・配線は現物で確かめる。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/ac/cdn/j/service/production_completion/pdf/sunx/completion_2017.pdf",
+        "srcNote": "パナソニック デバイスSUNX株式会社「2017年受注終了品」（completion_2017.pdf）p.2「マイクロフォトセンサ」の表（見出し「対象品｜対象型式名｜対象品番｜代替商品｜代替型式名｜代替品番｜受注終了理由｜受注終了年月」）の行「対象型式名 PM-F44P-C3 → 代替型式名 PM-F45-P-C3」、受注終了年月 2017年3月末（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "PANA-PMK44C3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-K44-C3",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PANA-PMK45C3",
+    "note": "受注終了品（受注終了時期 2017年3月末）。パナソニックの「2017年受注終了品」の表の代替型式名は PM-K45-C3。仕様・寸法は持たない。この形名（PM-K44-C3）が公式サイトの終了品のページの仕様の表に無く、PM-K44 の値がそのまま当てはまるかを確かめられない。代替はコの字の投・受光の間隔が 6mm（固定）で、ケーブルは 3m 付。旧形の間隔・外形・取付穴・配線は現物で確かめる。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/ac/cdn/j/service/production_completion/pdf/sunx/completion_2017.pdf",
+        "srcNote": "パナソニック デバイスSUNX株式会社「2017年受注終了品」（completion_2017.pdf）p.2「マイクロフォトセンサ」の表（見出し「対象品｜対象型式名｜対象品番｜代替商品｜代替型式名｜代替品番｜受注終了理由｜受注終了年月」）の行「対象型式名 PM-K44-C3 → 代替型式名 PM-K45-C3」、受注終了年月 2017年3月末（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "PANA-PMK44PC3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-K44P-C3",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PANA-PMK45PC3",
+    "note": "受注終了品（受注終了時期 2017年3月末）。パナソニックの「2017年受注終了品」の表の代替型式名は PM-K45-P-C3。仕様・寸法は持たない。この形名（PM-K44P-C3）が公式サイトの終了品のページの仕様の表に無く、PM-K44P の値がそのまま当てはまるかを確かめられない。代替はコの字の投・受光の間隔が 6mm（固定）で、ケーブルは 3m 付。旧形の間隔・外形・取付穴・配線は現物で確かめる。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/ac/cdn/j/service/production_completion/pdf/sunx/completion_2017.pdf",
+        "srcNote": "パナソニック デバイスSUNX株式会社「2017年受注終了品」（completion_2017.pdf）p.2「マイクロフォトセンサ」の表（見出し「対象品｜対象型式名｜対象品番｜代替商品｜代替型式名｜代替品番｜受注終了理由｜受注終了年月」）の行「対象型式名 PM-K44P-C3 → 代替型式名 PM-K45-P-C3」、受注終了年月 2017年3月末（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "PANA-PML44C3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-L44-C3",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PANA-PML45C3",
+    "note": "受注終了品（受注終了時期 2017年3月末）。パナソニックの「2017年受注終了品」の表の代替型式名は PM-L45-C3。仕様・寸法は持たない。この形名（PM-L44-C3）が公式サイトの終了品のページの仕様の表に無く、PM-L44 の値がそのまま当てはまるかを確かめられない。代替はコの字の投・受光の間隔が 6mm（固定）で、ケーブルは 3m 付。旧形の間隔・外形・取付穴・配線は現物で確かめる。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/ac/cdn/j/service/production_completion/pdf/sunx/completion_2017.pdf",
+        "srcNote": "パナソニック デバイスSUNX株式会社「2017年受注終了品」（completion_2017.pdf）p.2「マイクロフォトセンサ」の表（見出し「対象品｜対象型式名｜対象品番｜代替商品｜代替型式名｜代替品番｜受注終了理由｜受注終了年月」）の行「対象型式名 PM-L44-C3 → 代替型式名 PM-L45-C3」、受注終了年月 2017年3月末（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "PANA-PML44PC3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-L44P-C3",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PANA-PML45PC3",
+    "note": "受注終了品（受注終了時期 2017年3月末）。パナソニックの「2017年受注終了品」の表の代替型式名は PM-L45-P-C3。仕様・寸法は持たない。この形名（PM-L44P-C3）が公式サイトの終了品のページの仕様の表に無く、PM-L44P の値がそのまま当てはまるかを確かめられない。代替はコの字の投・受光の間隔が 6mm（固定）で、ケーブルは 3m 付。旧形の間隔・外形・取付穴・配線は現物で確かめる。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/ac/cdn/j/service/production_completion/pdf/sunx/completion_2017.pdf",
+        "srcNote": "パナソニック デバイスSUNX株式会社「2017年受注終了品」（completion_2017.pdf）p.2「マイクロフォトセンサ」の表（見出し「対象品｜対象型式名｜対象品番｜代替商品｜代替型式名｜代替品番｜受注終了理由｜受注終了年月」）の行「対象型式名 PM-L44P-C3 → 代替型式名 PM-L45-P-C3」、受注終了年月 2017年3月末（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "PANA-PMR44C3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-R44-C3",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PANA-PMR45C3",
+    "note": "受注終了品（受注終了時期 2017年3月末）。パナソニックの「2017年受注終了品」の表の代替型式名は PM-R45-C3。仕様・寸法は持たない。この形名（PM-R44-C3）が公式サイトの終了品のページの仕様の表に無く、PM-R44 の値がそのまま当てはまるかを確かめられない。代替はコの字の投・受光の間隔が 6mm（固定）で、ケーブルは 3m 付。旧形の間隔・外形・取付穴・配線は現物で確かめる。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/ac/cdn/j/service/production_completion/pdf/sunx/completion_2017.pdf",
+        "srcNote": "パナソニック デバイスSUNX株式会社「2017年受注終了品」（completion_2017.pdf）p.2「マイクロフォトセンサ」の表（見出し「対象品｜対象型式名｜対象品番｜代替商品｜代替型式名｜代替品番｜受注終了理由｜受注終了年月」）の行「対象型式名 PM-R44-C3 → 代替型式名 PM-R45-C3」、受注終了年月 2017年3月末（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "PANA-PMR44PC3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-R44P-C3",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PANA-PMR45PC3",
+    "note": "受注終了品（受注終了時期 2017年3月末）。パナソニックの「2017年受注終了品」の表の代替型式名は PM-R45-P-C3。仕様・寸法は持たない。この形名（PM-R44P-C3）が公式サイトの終了品のページの仕様の表に無く、PM-R44P の値がそのまま当てはまるかを確かめられない。代替はコの字の投・受光の間隔が 6mm（固定）で、ケーブルは 3m 付。旧形の間隔・外形・取付穴・配線は現物で確かめる。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/ac/cdn/j/service/production_completion/pdf/sunx/completion_2017.pdf",
+        "srcNote": "パナソニック デバイスSUNX株式会社「2017年受注終了品」（completion_2017.pdf）p.2「マイクロフォトセンサ」の表（見出し「対象品｜対象型式名｜対象品番｜代替商品｜代替型式名｜代替品番｜受注終了理由｜受注終了年月」）の行「対象型式名 PM-R44P-C3 → 代替型式名 PM-R45-P-C3」、受注終了年月 2017年3月末（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "PANA-PMT44C3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-T44-C3",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PANA-PMT45C3",
+    "note": "受注終了品（受注終了時期 2017年3月末）。パナソニックの「2017年受注終了品」の表の代替型式名は PM-T45-C3。仕様・寸法は持たない。この形名（PM-T44-C3）が公式サイトの終了品のページの仕様の表に無く、PM-T44 の値がそのまま当てはまるかを確かめられない。代替はコの字の投・受光の間隔が 6mm（固定）で、ケーブルは 3m 付。旧形の間隔・外形・取付穴・配線は現物で確かめる。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/ac/cdn/j/service/production_completion/pdf/sunx/completion_2017.pdf",
+        "srcNote": "パナソニック デバイスSUNX株式会社「2017年受注終了品」（completion_2017.pdf）p.2「マイクロフォトセンサ」の表（見出し「対象品｜対象型式名｜対象品番｜代替商品｜代替型式名｜代替品番｜受注終了理由｜受注終了年月」）の行「対象型式名 PM-T44-C3 → 代替型式名 PM-T45-C3」、受注終了年月 2017年3月末（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "PANA-PMT44PC3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-T44P-C3",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PANA-PMT45PC3",
+    "note": "受注終了品（受注終了時期 2017年3月末）。パナソニックの「2017年受注終了品」の表の代替型式名は PM-T45-P-C3。仕様・寸法は持たない。この形名（PM-T44P-C3）が公式サイトの終了品のページの仕様の表に無く、PM-T44P の値がそのまま当てはまるかを確かめられない。代替はコの字の投・受光の間隔が 6mm（固定）で、ケーブルは 3m 付。旧形の間隔・外形・取付穴・配線は現物で確かめる。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/ac/cdn/j/service/production_completion/pdf/sunx/completion_2017.pdf",
+        "srcNote": "パナソニック デバイスSUNX株式会社「2017年受注終了品」（completion_2017.pdf）p.2「マイクロフォトセンサ」の表（見出し「対象品｜対象型式名｜対象品番｜代替商品｜代替型式名｜代替品番｜受注終了理由｜受注終了年月」）の行「対象型式名 PM-T44P-C3 → 代替型式名 PM-T45-P-C3」、受注終了年月 2017年3月末（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "PANA-PMY44C3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-Y44-C3",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PANA-PMY45C3",
+    "note": "受注終了品（受注終了時期 2017年3月末）。パナソニックの「2017年受注終了品」の表の代替型式名は PM-Y45-C3。仕様・寸法は持たない。この形名（PM-Y44-C3）が公式サイトの終了品のページの仕様の表に無く、PM-Y44 の値がそのまま当てはまるかを確かめられない。代替はコの字の投・受光の間隔が 6mm（固定）で、ケーブルは 3m 付。旧形の間隔・外形・取付穴・配線は現物で確かめる。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/ac/cdn/j/service/production_completion/pdf/sunx/completion_2017.pdf",
+        "srcNote": "パナソニック デバイスSUNX株式会社「2017年受注終了品」（completion_2017.pdf）p.2「マイクロフォトセンサ」の表（見出し「対象品｜対象型式名｜対象品番｜代替商品｜代替型式名｜代替品番｜受注終了理由｜受注終了年月」）の行「対象型式名 PM-Y44-C3 → 代替型式名 PM-Y45-C3」、受注終了年月 2017年3月末（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "PANA-PMY44PC3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-Y44P-C3",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PANA-PMY45PC3",
+    "note": "受注終了品（受注終了時期 2017年3月末）。パナソニックの「2017年受注終了品」の表の代替型式名は PM-Y45-P-C3。仕様・寸法は持たない。この形名（PM-Y44P-C3）が公式サイトの終了品のページの仕様の表に無く、PM-Y44P の値がそのまま当てはまるかを確かめられない。代替はコの字の投・受光の間隔が 6mm（固定）で、ケーブルは 3m 付。旧形の間隔・外形・取付穴・配線は現物で確かめる。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/ac/cdn/j/service/production_completion/pdf/sunx/completion_2017.pdf",
+        "srcNote": "パナソニック デバイスSUNX株式会社「2017年受注終了品」（completion_2017.pdf）p.2「マイクロフォトセンサ」の表（見出し「対象品｜対象型式名｜対象品番｜代替商品｜代替型式名｜代替品番｜受注終了理由｜受注終了年月」）の行「対象型式名 PM-Y44P-C3 → 代替型式名 PM-Y45-P-C3」、受注終了年月 2017年3月末（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "PANA-PMF25C3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-F25-C3",
+    "modelStatus": "catalog-confirmed",
+    "note": "「2017年受注終了品」で PM-F24-C3 の代替型式名になっている形。コの字の投・受光の間隔は 6mm（固定）。最小検出物体は 0.8×1.2mm の不透明体。ケーブルは 3m 付。M2・M3 ビスで取り付ける。出力1（黒）が入光時ON、出力2（白）が遮光時ON の2出力。出力の残留電圧は 50mA のとき 2V 以下、16mA のとき 1V 以下。外形と取付穴は登録していないので、寸法図で確かめる。",
+    "specs": {
+      "sensingDistanceMM": 6,
+      "voltage": "DC5-24V",
+      "outputSpec": "NPN NO/NC(4芯)",
+      "tempMaxC": 55,
+      "detectMethod": "コの字形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-25",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[超小型・ケーブル式] PM-25」のページの「種類・価格」の表に載っている形（2026-12-19 に読んだ）。代替型式名としての記載は completion_2017.pdf。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-25",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[超小型・ケーブル式] PM-25」のページの「仕様」の表（2026-12-19 に読んだ）。表の型式名の欄は K・L などの形の1文字を □ で書いてある。検出距離はコの字の投・受光の間隔（固定）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "PANA-PMK25C3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-K25-C3",
+    "modelStatus": "catalog-confirmed",
+    "note": "「2017年受注終了品」で PM-K24-C3 の代替型式名になっている形。コの字の投・受光の間隔は 6mm（固定）。最小検出物体は 0.8×1.2mm の不透明体。ケーブルは 3m 付。M2・M3 ビスで取り付ける。出力1（黒）が入光時ON、出力2（白）が遮光時ON の2出力。出力の残留電圧は 50mA のとき 2V 以下、16mA のとき 1V 以下。外形と取付穴は登録していないので、寸法図で確かめる。",
+    "specs": {
+      "sensingDistanceMM": 6,
+      "voltage": "DC5-24V",
+      "outputSpec": "NPN NO/NC(4芯)",
+      "tempMaxC": 55,
+      "detectMethod": "コの字形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-25",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[超小型・ケーブル式] PM-25」のページの「種類・価格」の表に載っている形（2026-12-19 に読んだ）。代替型式名としての記載は completion_2017.pdf。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-25",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[超小型・ケーブル式] PM-25」のページの「仕様」の表（2026-12-19 に読んだ）。表の型式名の欄は K・L などの形の1文字を □ で書いてある。検出距離はコの字の投・受光の間隔（固定）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "PANA-PML25C3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-L25-C3",
+    "modelStatus": "catalog-confirmed",
+    "note": "「2017年受注終了品」で PM-L24-C3 の代替型式名になっている形。コの字の投・受光の間隔は 6mm（固定）。最小検出物体は 0.8×1.2mm の不透明体。ケーブルは 3m 付。M2・M3 ビスで取り付ける。出力1（黒）が入光時ON、出力2（白）が遮光時ON の2出力。出力の残留電圧は 50mA のとき 2V 以下、16mA のとき 1V 以下。外形と取付穴は登録していないので、寸法図で確かめる。",
+    "specs": {
+      "sensingDistanceMM": 6,
+      "voltage": "DC5-24V",
+      "outputSpec": "NPN NO/NC(4芯)",
+      "tempMaxC": 55,
+      "detectMethod": "コの字形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-25",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[超小型・ケーブル式] PM-25」のページの「種類・価格」の表に載っている形（2026-12-19 に読んだ）。代替型式名としての記載は completion_2017.pdf。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-25",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[超小型・ケーブル式] PM-25」のページの「仕様」の表（2026-12-19 に読んだ）。表の型式名の欄は K・L などの形の1文字を □ で書いてある。検出距離はコの字の投・受光の間隔（固定）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "PANA-PMR25C3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-R25-C3",
+    "modelStatus": "catalog-confirmed",
+    "note": "「2017年受注終了品」で PM-R24-C3 の代替型式名になっている形。コの字の投・受光の間隔は 6mm（固定）。最小検出物体は 0.8×1.2mm の不透明体。ケーブルは 3m 付。M2・M3 ビスで取り付ける。出力1（黒）が入光時ON、出力2（白）が遮光時ON の2出力。出力の残留電圧は 50mA のとき 2V 以下、16mA のとき 1V 以下。外形と取付穴は登録していないので、寸法図で確かめる。",
+    "specs": {
+      "sensingDistanceMM": 6,
+      "voltage": "DC5-24V",
+      "outputSpec": "NPN NO/NC(4芯)",
+      "tempMaxC": 55,
+      "detectMethod": "コの字形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-25",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[超小型・ケーブル式] PM-25」のページの「種類・価格」の表に載っている形（2026-12-19 に読んだ）。代替型式名としての記載は completion_2017.pdf。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-25",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[超小型・ケーブル式] PM-25」のページの「仕様」の表（2026-12-19 に読んだ）。表の型式名の欄は K・L などの形の1文字を □ で書いてある。検出距離はコの字の投・受光の間隔（固定）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "PANA-PMU25C3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-U25-C3",
+    "modelStatus": "catalog-confirmed",
+    "note": "「2017年受注終了品」で PM-U24-C3 の代替型式名になっている形。コの字の投・受光の間隔は 6mm（固定）。最小検出物体は 0.8×1.2mm の不透明体。ケーブルは 3m 付。M2・M3 ビスで取り付ける。出力1（黒）が入光時ON、出力2（白）が遮光時ON の2出力。出力の残留電圧は 50mA のとき 2V 以下、16mA のとき 1V 以下。外形と取付穴は登録していないので、寸法図で確かめる。",
+    "specs": {
+      "sensingDistanceMM": 6,
+      "voltage": "DC5-24V",
+      "outputSpec": "NPN NO/NC(4芯)",
+      "tempMaxC": 55,
+      "detectMethod": "コの字形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-25",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[超小型・ケーブル式] PM-25」のページの「種類・価格」の表に載っている形（2026-12-19 に読んだ）。代替型式名としての記載は completion_2017.pdf。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-25",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[超小型・ケーブル式] PM-25」のページの「仕様」の表（2026-12-19 に読んだ）。表の型式名の欄は K・L などの形の1文字を □ で書いてある。検出距離はコの字の投・受光の間隔（固定）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "PANA-PMF45C3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-F45-C3",
+    "modelStatus": "catalog-confirmed",
+    "note": "「2017年受注終了品」で PM-F44-C3 の代替型式名になっている形。コの字の投・受光の間隔は 6mm（固定）。最小検出物体は 0.8×1.2mm の不透明体。ケーブルは 3m 付。M3 ビスで取り付ける。出力1（黒）が入光時ON、出力2（白）が遮光時ON の2出力。出力の残留電圧は 50mA のとき 2V 以下、16mA のとき 1V 以下。外形と取付穴は登録していないので、寸法図で確かめる。",
+    "specs": {
+      "sensingDistanceMM": 6,
+      "voltage": "DC5-24V",
+      "outputSpec": "NPN NO/NC(4芯)",
+      "tempMaxC": 55,
+      "detectMethod": "コの字形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-45",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[小型・ケーブル式]PM-45」のページの「種類・価格」の表に載っている形（2026-12-19 に読んだ）。代替型式名としての記載は completion_2017.pdf。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-45",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[小型・ケーブル式]PM-45」のページの「仕様」の表（2026-12-19 に読んだ）。表の型式名の欄は K・L などの形の1文字を □ で書いてある。検出距離はコの字の投・受光の間隔（固定）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "PANA-PMF45PC3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-F45-P-C3",
+    "modelStatus": "catalog-confirmed",
+    "note": "「2017年受注終了品」で PM-F44P-C3 の代替型式名になっている形。コの字の投・受光の間隔は 6mm（固定）。最小検出物体は 0.8×1.2mm の不透明体。ケーブルは 3m 付。M3 ビスで取り付ける。出力1（黒）が入光時ON、出力2（白）が遮光時ON の2出力。出力の残留電圧は 50mA のとき 2V 以下、16mA のとき 1V 以下。外形と取付穴は登録していないので、寸法図で確かめる。",
+    "specs": {
+      "sensingDistanceMM": 6,
+      "voltage": "DC5-24V",
+      "outputSpec": "PNP NO/NC(4芯)",
+      "tempMaxC": 55,
+      "detectMethod": "コの字形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-45",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[小型・ケーブル式]PM-45」のページの「種類・価格」の表に載っている形（2026-12-19 に読んだ）。代替型式名としての記載は completion_2017.pdf。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-45",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[小型・ケーブル式]PM-45」のページの「仕様」の表（2026-12-19 に読んだ）。表の型式名の欄は K・L などの形の1文字を □ で書いてある。検出距離はコの字の投・受光の間隔（固定）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "PANA-PMK45C3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-K45-C3",
+    "modelStatus": "catalog-confirmed",
+    "note": "「2017年受注終了品」で PM-K44-C3 の代替型式名になっている形。コの字の投・受光の間隔は 6mm（固定）。最小検出物体は 0.8×1.2mm の不透明体。ケーブルは 3m 付。M3 ビスで取り付ける。出力1（黒）が入光時ON、出力2（白）が遮光時ON の2出力。出力の残留電圧は 50mA のとき 2V 以下、16mA のとき 1V 以下。外形と取付穴は登録していないので、寸法図で確かめる。",
+    "specs": {
+      "sensingDistanceMM": 6,
+      "voltage": "DC5-24V",
+      "outputSpec": "NPN NO/NC(4芯)",
+      "tempMaxC": 55,
+      "detectMethod": "コの字形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-45",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[小型・ケーブル式]PM-45」のページの「種類・価格」の表に載っている形（2026-12-19 に読んだ）。代替型式名としての記載は completion_2017.pdf。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-45",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[小型・ケーブル式]PM-45」のページの「仕様」の表（2026-12-19 に読んだ）。表の型式名の欄は K・L などの形の1文字を □ で書いてある。検出距離はコの字の投・受光の間隔（固定）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "PANA-PMK45PC3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-K45-P-C3",
+    "modelStatus": "catalog-confirmed",
+    "note": "「2017年受注終了品」で PM-K44P-C3 の代替型式名になっている形。コの字の投・受光の間隔は 6mm（固定）。最小検出物体は 0.8×1.2mm の不透明体。ケーブルは 3m 付。M3 ビスで取り付ける。出力1（黒）が入光時ON、出力2（白）が遮光時ON の2出力。出力の残留電圧は 50mA のとき 2V 以下、16mA のとき 1V 以下。外形と取付穴は登録していないので、寸法図で確かめる。",
+    "specs": {
+      "sensingDistanceMM": 6,
+      "voltage": "DC5-24V",
+      "outputSpec": "PNP NO/NC(4芯)",
+      "tempMaxC": 55,
+      "detectMethod": "コの字形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-45",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[小型・ケーブル式]PM-45」のページの「種類・価格」の表に載っている形（2026-12-19 に読んだ）。代替型式名としての記載は completion_2017.pdf。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-45",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[小型・ケーブル式]PM-45」のページの「仕様」の表（2026-12-19 に読んだ）。表の型式名の欄は K・L などの形の1文字を □ で書いてある。検出距離はコの字の投・受光の間隔（固定）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "PANA-PML45C3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-L45-C3",
+    "modelStatus": "catalog-confirmed",
+    "note": "「2017年受注終了品」で PM-L44-C3 の代替型式名になっている形。コの字の投・受光の間隔は 6mm（固定）。最小検出物体は 0.8×1.2mm の不透明体。ケーブルは 3m 付。M3 ビスで取り付ける。出力1（黒）が入光時ON、出力2（白）が遮光時ON の2出力。出力の残留電圧は 50mA のとき 2V 以下、16mA のとき 1V 以下。外形と取付穴は登録していないので、寸法図で確かめる。",
+    "specs": {
+      "sensingDistanceMM": 6,
+      "voltage": "DC5-24V",
+      "outputSpec": "NPN NO/NC(4芯)",
+      "tempMaxC": 55,
+      "detectMethod": "コの字形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-45",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[小型・ケーブル式]PM-45」のページの「種類・価格」の表に載っている形（2026-12-19 に読んだ）。代替型式名としての記載は completion_2017.pdf。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-45",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[小型・ケーブル式]PM-45」のページの「仕様」の表（2026-12-19 に読んだ）。表の型式名の欄は K・L などの形の1文字を □ で書いてある。検出距離はコの字の投・受光の間隔（固定）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "PANA-PML45PC3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-L45-P-C3",
+    "modelStatus": "catalog-confirmed",
+    "note": "「2017年受注終了品」で PM-L44P-C3 の代替型式名になっている形。コの字の投・受光の間隔は 6mm（固定）。最小検出物体は 0.8×1.2mm の不透明体。ケーブルは 3m 付。M3 ビスで取り付ける。出力1（黒）が入光時ON、出力2（白）が遮光時ON の2出力。出力の残留電圧は 50mA のとき 2V 以下、16mA のとき 1V 以下。外形と取付穴は登録していないので、寸法図で確かめる。",
+    "specs": {
+      "sensingDistanceMM": 6,
+      "voltage": "DC5-24V",
+      "outputSpec": "PNP NO/NC(4芯)",
+      "tempMaxC": 55,
+      "detectMethod": "コの字形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-45",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[小型・ケーブル式]PM-45」のページの「種類・価格」の表に載っている形（2026-12-19 に読んだ）。代替型式名としての記載は completion_2017.pdf。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-45",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[小型・ケーブル式]PM-45」のページの「仕様」の表（2026-12-19 に読んだ）。表の型式名の欄は K・L などの形の1文字を □ で書いてある。検出距離はコの字の投・受光の間隔（固定）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "PANA-PMR45C3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-R45-C3",
+    "modelStatus": "catalog-confirmed",
+    "note": "「2017年受注終了品」で PM-R44-C3 の代替型式名になっている形。コの字の投・受光の間隔は 6mm（固定）。最小検出物体は 0.8×1.2mm の不透明体。ケーブルは 3m 付。M3 ビスで取り付ける。出力1（黒）が入光時ON、出力2（白）が遮光時ON の2出力。出力の残留電圧は 50mA のとき 2V 以下、16mA のとき 1V 以下。外形と取付穴は登録していないので、寸法図で確かめる。",
+    "specs": {
+      "sensingDistanceMM": 6,
+      "voltage": "DC5-24V",
+      "outputSpec": "NPN NO/NC(4芯)",
+      "tempMaxC": 55,
+      "detectMethod": "コの字形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-45",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[小型・ケーブル式]PM-45」のページの「種類・価格」の表に載っている形（2026-12-19 に読んだ）。代替型式名としての記載は completion_2017.pdf。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-45",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[小型・ケーブル式]PM-45」のページの「仕様」の表（2026-12-19 に読んだ）。表の型式名の欄は K・L などの形の1文字を □ で書いてある。検出距離はコの字の投・受光の間隔（固定）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "PANA-PMR45PC3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-R45-P-C3",
+    "modelStatus": "catalog-confirmed",
+    "note": "「2017年受注終了品」で PM-R44P-C3 の代替型式名になっている形。コの字の投・受光の間隔は 6mm（固定）。最小検出物体は 0.8×1.2mm の不透明体。ケーブルは 3m 付。M3 ビスで取り付ける。出力1（黒）が入光時ON、出力2（白）が遮光時ON の2出力。出力の残留電圧は 50mA のとき 2V 以下、16mA のとき 1V 以下。外形と取付穴は登録していないので、寸法図で確かめる。",
+    "specs": {
+      "sensingDistanceMM": 6,
+      "voltage": "DC5-24V",
+      "outputSpec": "PNP NO/NC(4芯)",
+      "tempMaxC": 55,
+      "detectMethod": "コの字形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-45",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[小型・ケーブル式]PM-45」のページの「種類・価格」の表に載っている形（2026-12-19 に読んだ）。代替型式名としての記載は completion_2017.pdf。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-45",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[小型・ケーブル式]PM-45」のページの「仕様」の表（2026-12-19 に読んだ）。表の型式名の欄は K・L などの形の1文字を □ で書いてある。検出距離はコの字の投・受光の間隔（固定）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "PANA-PMT45C3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-T45-C3",
+    "modelStatus": "catalog-confirmed",
+    "note": "「2017年受注終了品」で PM-T44-C3 の代替型式名になっている形。コの字の投・受光の間隔は 6mm（固定）。最小検出物体は 0.8×1.2mm の不透明体。ケーブルは 3m 付。M3 ビスで取り付ける。出力1（黒）が入光時ON、出力2（白）が遮光時ON の2出力。出力の残留電圧は 50mA のとき 2V 以下、16mA のとき 1V 以下。外形と取付穴は登録していないので、寸法図で確かめる。",
+    "specs": {
+      "sensingDistanceMM": 6,
+      "voltage": "DC5-24V",
+      "outputSpec": "NPN NO/NC(4芯)",
+      "tempMaxC": 55,
+      "detectMethod": "コの字形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-45",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[小型・ケーブル式]PM-45」のページの「種類・価格」の表に載っている形（2026-12-19 に読んだ）。代替型式名としての記載は completion_2017.pdf。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-45",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[小型・ケーブル式]PM-45」のページの「仕様」の表（2026-12-19 に読んだ）。表の型式名の欄は K・L などの形の1文字を □ で書いてある。検出距離はコの字の投・受光の間隔（固定）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "PANA-PMT45PC3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-T45-P-C3",
+    "modelStatus": "catalog-confirmed",
+    "note": "「2017年受注終了品」で PM-T44P-C3 の代替型式名になっている形。コの字の投・受光の間隔は 6mm（固定）。最小検出物体は 0.8×1.2mm の不透明体。ケーブルは 3m 付。M3 ビスで取り付ける。出力1（黒）が入光時ON、出力2（白）が遮光時ON の2出力。出力の残留電圧は 50mA のとき 2V 以下、16mA のとき 1V 以下。外形と取付穴は登録していないので、寸法図で確かめる。",
+    "specs": {
+      "sensingDistanceMM": 6,
+      "voltage": "DC5-24V",
+      "outputSpec": "PNP NO/NC(4芯)",
+      "tempMaxC": 55,
+      "detectMethod": "コの字形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-45",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[小型・ケーブル式]PM-45」のページの「種類・価格」の表に載っている形（2026-12-19 に読んだ）。代替型式名としての記載は completion_2017.pdf。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-45",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[小型・ケーブル式]PM-45」のページの「仕様」の表（2026-12-19 に読んだ）。表の型式名の欄は K・L などの形の1文字を □ で書いてある。検出距離はコの字の投・受光の間隔（固定）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "PANA-PMY45C3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-Y45-C3",
+    "modelStatus": "catalog-confirmed",
+    "note": "「2017年受注終了品」で PM-Y44-C3 の代替型式名になっている形。コの字の投・受光の間隔は 6mm（固定）。最小検出物体は 0.8×1.2mm の不透明体。ケーブルは 3m 付。M3 ビスで取り付ける。出力1（黒）が入光時ON、出力2（白）が遮光時ON の2出力。出力の残留電圧は 50mA のとき 2V 以下、16mA のとき 1V 以下。外形と取付穴は登録していないので、寸法図で確かめる。",
+    "specs": {
+      "sensingDistanceMM": 6,
+      "voltage": "DC5-24V",
+      "outputSpec": "NPN NO/NC(4芯)",
+      "tempMaxC": 55,
+      "detectMethod": "コの字形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-45",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[小型・ケーブル式]PM-45」のページの「種類・価格」の表に載っている形（2026-12-19 に読んだ）。代替型式名としての記載は completion_2017.pdf。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-45",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[小型・ケーブル式]PM-45」のページの「仕様」の表（2026-12-19 に読んだ）。表の型式名の欄は K・L などの形の1文字を □ で書いてある。検出距離はコの字の投・受光の間隔（固定）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "PANA-PMY45PC3",
+    "category": "photo",
+    "maker": "パナソニック",
+    "model": "PM-Y45-P-C3",
+    "modelStatus": "catalog-confirmed",
+    "note": "「2017年受注終了品」で PM-Y44P-C3 の代替型式名になっている形。コの字の投・受光の間隔は 6mm（固定）。最小検出物体は 0.8×1.2mm の不透明体。ケーブルは 3m 付。M3 ビスで取り付ける。出力1（黒）が入光時ON、出力2（白）が遮光時ON の2出力。出力の残留電圧は 50mA のとき 2V 以下、16mA のとき 1V 以下。外形と取付穴は登録していないので、寸法図で確かめる。",
+    "specs": {
+      "sensingDistanceMM": 6,
+      "voltage": "DC5-24V",
+      "outputSpec": "PNP NO/NC(4芯)",
+      "tempMaxC": 55,
+      "detectMethod": "コの字形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-45",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[小型・ケーブル式]PM-45」のページの「種類・価格」の表に載っている形（2026-12-19 に読んだ）。代替型式名としての記載は completion_2017.pdf。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/pm-45",
+        "srcNote": "パナソニック インダストリー「アンプ内蔵・コの字型マイクロフォトセンサ[小型・ケーブル式]PM-45」のページの「仕様」の表（2026-12-19 に読んだ）。表の型式名の欄は K・L などの形の1文字を □ で書いてある。検出距離はコの字の投・受光の間隔（固定）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
   }
 ]
