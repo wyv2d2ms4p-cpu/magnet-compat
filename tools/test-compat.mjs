@@ -828,6 +828,141 @@ const mountClaimed = servoEdges.filter((e) => !(e.m.mounting && e.c.mounting) &&
 check(`サーボの候補（${servoEdges.length} 組）で、取付方式が登録されていない組に「取付方式が同じ」と言わない（mountingMatch が null）`,
   servoEdges.length > 0 && mountClaimed.length === 0, mountClaimed.slice(0, 3).map(edgeName).join(' / '));
 
+/* ---- 14. 三菱の可逆式・直流操作形・機械ラッチ式（D120 順番表7・9、追記1・4） ---- */
+
+/**
+ * 旧形→代替を、出典の表ごとに書き写す。data から作らないのは、data の successorId を書き換えたとき・表に無い
+ * 対応を足したときに、表との食い違いとして落とすため（11 と同じ）。
+ *
+ * 代替品の欄に2形名並ぶ行（S-2xN25・S-2xN80・SD-N80・SD-2xN80・SL-N80・SLD-N80）は、定格使用電流が既設品に
+ * 近い1つ目だけを書く（追記1。もう一方は note）。S-AR11・S-KR11・MSO-AR11・MSO-KR11 も2形名だが、旧形の定格が
+ * 公式の資料で確かめられず近さを言えないので、登録していない。
+ */
+const MIT_VARIANT_PAIRS = {
+  // 生産終了品（代替機種）の表（2026-12-18 に読んだ。欄が空白の行は上の行と結合した表示）
+  discon: [
+  'SD-N11→SD-T12', 'SD-N12→SD-T12', 'SD-N21→SD-T21', 'SD-N35→SD-T35', 'SD-N50→SD-T50', 'SD-N65→SD-T65', 'SD-N80→SD-T80',
+  'SD-N95→SD-T100', 'S-2xN10→S-2xT10', 'S-2xN11→S-2xT12', 'S-2xN18→S-2xT20', 'S-2xN20→S-2xT21', 'S-2xN21→S-2xT21',
+  'S-2xN25→S-2xT25', 'S-2xN28→S-2xT32', 'S-2xN35→S-2xT35', 'S-2xN50→S-2xT50', 'S-2xN65→S-2xT65', 'S-2xN80→S-2xT80',
+  'S-2xN95→S-2xT100', 'SD-2xN11→SD-2xT12', 'SD-2xN21→SD-2xT21', 'SD-2xN35→SD-2xT35', 'SD-2xN50→SD-2xT50',
+  'SD-2xN65→SD-2xT65', 'SD-2xN80→SD-2xT80', 'SD-2xN95→SD-2xT100', 'SL-N21→SL-T21', 'SL-N35→SL-T35', 'SL-N50→SL-T50',
+  'SL-N65→SL-T65', 'SL-N80→SL-T80', 'SL-N95→SL-T100', 'SLD-N21→SLD-T21', 'SLD-N35→SLD-T35', 'SLD-N50→SLD-T50',
+  'SLD-N65→SLD-T65', 'SLD-N80→SLD-T80', 'SLD-N95→SLD-T100', 'SHD-V160→SD-N220', 'SHD-V320→SD-N400', 'SHD-V400→SD-N400',
+  'SHL-V160→SL-N220', 'SHL-V320→SL-N400', 'SHL-V400→SL-N400', 'SHLD-V160→SLD-N220', 'SHLD-V320→SLD-N400',
+  'SHLD-V400→SLD-N400', 'MSOD-N11→MSOD-T12', 'MSOD-N12→MSOD-T12', 'MSOD-N21→MSOD-T21', 'MSOD-N35→MSOD-T35',
+  'MSOD-N50→MSOD-T50', 'MSOD-N65→MSOD-T65', 'MSOD-N80→MSOD-T80', 'MSOD-N95→MSOD-T100', 'MSO-2xN10→MSO-2xT10',
+  'MSO-2xN11→MSO-2xT12', 'MSO-2xN18→MSO-2xT20', 'MSO-2xN20→MSO-2xT20', 'MSO-2xN21→MSO-2xT21', 'MSO-2xN25→MSO-2xT25',
+  'MSO-2xN35→MSO-2xT35', 'MSO-2xN50→MSO-2xT50', 'MSO-2xN65→MSO-2xT65', 'MSO-2xN80→MSO-2xT80', 'MSO-2xN95→MSO-2xT100',
+  'MSOD-2xN11→MSOD-2xT12', 'MSOD-2xN21→MSOD-2xT21', 'MSOD-2xN35→MSOD-2xT35', 'MSOD-2xN50→MSOD-2xT50',
+  'MSOD-2xN65→MSOD-2xT65', 'MSOD-2xN80→MSOD-2xT80', 'MSOD-2xN95→MSOD-2xT100', 'MSOL-N21→MSOL-T21', 'MSOL-N35→MSOL-T35',
+  'MSOL-N50→MSOL-T50', 'MSOL-N65→MSOL-T65', 'MSOL-N80→MSOL-T80', 'MSOL-N95→MSOL-T100', 'MSOLD-N21→MSOLD-T21',
+  'MSOLD-N35→MSOLD-T35', 'MSOLD-N50→MSOLD-T50', 'MSOLD-N65→MSOLD-T65', 'MSOLD-N80→MSOLD-T80', 'MSOLD-N95→MSOLD-T100',
+  ],
+  // セールスとサービス 165A「1．対象機種」の表（生産終了品の表では代替品の欄が空欄の行）
+  ss165a: [
+  'SD-N600→SD-N600AB', 'SD-N800→SD-N800AB', 'S-2xN600→S-2xN600AB', 'S-2xN800→S-2xN800AB', 'SD-2xN600→SD-2xN600AB',
+  'SD-2xN800→SD-2xN800AB', 'SL-N600→SL-N600AB', 'SL-N800→SL-N800AB', 'SLD-N600→SLD-N600AB', 'SLD-N800→SLD-N800AB',
+  ],
+  // 旧機種情報の表（製品カテゴリ「可逆式」「直流操作形」。2026-12-18 に読んだ）
+  oldModels: [
+  'MSO-2xK18→MSO-2xT20', 'MSO-2xK19→MSO-2xT20', 'MSO-2xA20→MSO-2xT20', 'MSO-2xK20→MSO-2xT20', 'MSO-2xA21→MSO-2xT21',
+  'MSO-2xK21→MSO-2xT21', 'MSO-2xA25→MSO-2xT25', 'MSO-2xK25→MSO-2xT25', 'MSO-2xA35→MSO-2xT35', 'MSO-2xK35→MSO-2xT35',
+  'MSO-2xA50→MSO-2xT50', 'MSO-2xK50→MSO-2xT50', 'MSO-2xA60→MSO-2xT65', 'MSO-2xA65→MSO-2xT65', 'MSO-2xK65→MSO-2xT65',
+  'MSO-2xA80→MSO-2xT80', 'MSO-2xK80→MSO-2xT80', 'MSO-2xK95→MSO-2xT100', 'MSO-2xA100→MSO-2xN125',
+  'MSO-2xK100→MSO-2xN125', 'MSO-2xA120→MSO-2xN125', 'MSO-2xA125→MSO-2xN125', 'MSO-2xK125→MSO-2xN125',
+  'MSO-2xA150→MSO-2xN150', 'MSO-2xK150→MSO-2xN150', 'MSO-2xK180→MSO-2xN180', 'MSO-2xA220→MSO-2xN220',
+  'MSO-2xK220→MSO-2xN220', 'MSO-2xA300→MSO-2xN300', 'MSO-2xK300→MSO-2xN300', 'MSO-2xA400→MSO-2xN400',
+  'MSO-2xK400→MSO-2xN400', 'MSO-2xA401→MSO-2xN400', 'S-2xK18→S-2xT20', 'S-2xK19→S-2xT20', 'S-2xA20→S-2xT20',
+  'S-2xK20→S-2xT20', 'S-2xA21→S-2xT21', 'S-2xK21→S-2xT21', 'S-2xA25→S-2xT25', 'S-2xK25→S-2xT25', 'S-2xK28→S-2xT32',
+  'S-2xA35→S-2xT35', 'S-2xK35→S-2xT35', 'S-2xK38→S-2xT35', 'S-2xK48→S-2xT50', 'S-2xA50→S-2xT50', 'S-2xK50→S-2xT50',
+  'S-2xA60→S-2xT65', 'S-2xA65→S-2xT65', 'S-2xK65→S-2xT65', 'S-2xA80→S-2xT80', 'S-2xK80→S-2xT80', 'S-2xK95→S-2xT100',
+  'S-2xA100→S-2xN125', 'S-2xK100→S-2xN125', 'S-2xA120→S-2xN125', 'S-2xA125→S-2xN125', 'S-2xK125→S-2xN125',
+  'S-2xA150→S-2xN150', 'S-2xK150→S-2xN150', 'S-2xK180→S-2xN180', 'S-2xA220→S-2xN220', 'S-2xK220→S-2xN220',
+  'S-2xA300→S-2xN300', 'S-2xK300→S-2xN300', 'S-2xA400→S-2xN400', 'S-2xK400→S-2xN400', 'S-2xA401→S-2xN400',
+  'S-2xA600→S-2xN600AB', 'S-2xK600→S-2xN600AB', 'S-2xA800→S-2xN800AB', 'S-2xK800→S-2xN800AB', 'SD-A11→SD-T12',
+  'SD-K11→SD-T12', 'SD-A12→SD-T12', 'SD-K12→SD-T12', 'SD-A21→SD-T21', 'SD-K21→SD-T21', 'SD-A35→SD-T35', 'SD-K35→SD-T35',
+  'SD-A50→SD-T50', 'SD-K50→SD-T50', 'SD-A60→SD-T65', 'SD-A65→SD-T65', 'SD-K65→SD-T65', 'SD-A80→SD-T80', 'SD-K80→SD-T80',
+  'SD-K95→SD-T100', 'SD-A100→SD-N125', 'SD-K100→SD-N125', 'SD-K125→SD-N125', 'SD-A150→SD-N150', 'SD-K150→SD-N150',
+  'SD-A220→SD-N220', 'SD-K220→SD-N220', 'SD-A300→SD-N300', 'SD-K300→SD-N300', 'SD-A400→SD-N400', 'SD-K400→SD-N400',
+  'SD-A401→SD-N400', 'SD-A600→SD-N600AB', 'SD-K600→SD-N600AB', 'SD-K800→SD-N800AB', 'SD-2xA21→SD-2xT21',
+  'SD-2xK21→SD-2xT21', 'SD-2xA35→SD-2xT35', 'SD-2xK35→SD-2xT35', 'SD-2xA50→SD-2xT50', 'SD-2xK50→SD-2xT50',
+  'SD-2xA60→SD-2xT65', 'SD-2xA65→SD-2xT65', 'SD-2xK65→SD-2xT65', 'SD-2xA80→SD-2xT80', 'SD-2xK80→SD-2xT80',
+  'SD-2xK95→SD-2xT100', 'SD-2xA100→SD-2xN125', 'SD-2xK100→SD-2xN125', 'SD-2xK125→SD-2xN125', 'SD-2xA150→SD-2xN150',
+  'SD-2xK150→SD-2xN150', 'SD-2xA220→SD-2xN220', 'SD-2xK220→SD-2xN220', 'SD-2xA300→SD-2xN300', 'SD-2xK300→SD-2xN300',
+  'SD-2xA400→SD-2xN400', 'SD-2xK400→SD-2xN400', 'SD-2xA401→SD-2xN400', 'SD-2xA600→SD-2xN600AB', 'SD-2xK600→SD-2xN600AB',
+  'SD-2xK800→SD-2xN800AB',
+  ],
+};
+const variantPairs = Object.values(MIT_VARIANT_PAIRS).flat().map((p) => p.split('→'));
+const variantOld = new Map(variantPairs);
+const variantNew = new Set(variantPairs.map(([, to]) => to));
+/** 形名で見る、可逆式（-2x）・直流操作形（SD-・MSOD-・SHD-）・機械ラッチ式（SL-・SLD- など）。 */
+const isVariantModel = (d) => d.maker === '三菱電機' && /^(?:(?:S|MSO)-2x|(?:SD|SL|SLD|MSOD|MSOL|MSOLD|SHD|SHL|SHLD)-)/.test(d.model);
+const variantPool = [...devicesOf('contactor'), ...devicesOf('starter')];
+const magnetByModel = new Map(variantPool.filter((d) => d.maker === '三菱電機').map((d) => [d.model, d]));
+const variants = variantPool.filter(isVariantModel);
+
+/** 向きは2つ見る：宣言 → data（後継が表の代替）と、data → 宣言（宣言に無い型式・後継を足すと落ちる）。 */
+const variantBad = variantPairs.flatMap(([from, to]) => {
+  const d = magnetByModel.get(from);
+  if (!d) return [`${from} が登録されていない`];
+  const cands = computeCompatibles(d, getCategory(d.category));
+  const ok = d.discontinued === true && store.byId.get(d.successorId)?.model === to
+    && cands.length === 1 && cands[0].model === to && cands[0].isSuccessor === true;
+  return ok ? [] : [`${from}: 後継=${store.byId.get(d.successorId)?.model} 候補=${cands.map((c) => c.model).join(' ') || '(0件)'}`];
+});
+const variantUndeclared = variants.filter((d) => !variantOld.has(d.model) && !variantNew.has(d.model)).map((d) => d.model);
+check(`三菱の可逆式・直流操作形・機械ラッチ式の旧形 ${variantPairs.length} 件は生産終了で、後継はメーカーの表の代替。候補は後継ちょうど1件。表に無い型式は登録されていない（D120 順番表7・9）`,
+  variantPairs.length > 0 && variantOld.size === variantPairs.length && variantBad.length === 0 && variantUndeclared.length === 0,
+  [...variantBad, ...variantUndeclared.map((m) => `${m} は宣言に無い`)].join(' / '));
+
+const variantNewBad = [...variantNew].filter((m) => {
+  const d = magnetByModel.get(m);
+  return !d || 'discontinued' in d || 'successorId' in d || computeCompatibles(d, getCategory(d.category)).length !== 0;
+});
+check(`三菱の可逆式・直流操作形・機械ラッチ式の代替 ${variantNew.size} 件は生産終了の印・後継を持たず、候補0件（特長ページで発売中）`,
+  variantNew.size > 0 && variantNewBad.length === 0, variantNewBad.join(' / '));
+
+/**
+ * 接触器・電磁開閉器の gate が比べるのは定格使用電流と適用モータ容量だけで、可逆式か・操作電源が直流か・
+ * 機械ラッチ式かを見ない。この型式に定格を持たせると、非可逆・交流操作の S-T21 の候補に S-2xT21・SD-T21 が
+ * 並び、操作電源や配線の違う機器を勧める。区別する条件を作るまで、定格は note にだけ書く。
+ * ほかの全型式の候補に出ないことまで見るのは、別の条件が足されて混ざったときにも落とすため。
+ */
+const variantSpecBad = variants.filter((d) => 'ratedCurrentA' in (d.specs ?? {}) || 'ratedPowerKW' in (d.specs ?? {})).map((d) => d.model);
+const variantLeaks = variantPool.flatMap((m) => computeCompatibles(m, getCategory(m.category))
+  .filter((c) => isVariantModel(c) && variantOld.get(m.model) !== c.model).map((c) => `${m.model} に ${c.model}`));
+check(`三菱の可逆式・直流操作形・機械ラッチ式 ${variants.length} 件は定格を仕様欄に持たず、後継として以外はどの型式の候補にも出ない（非可逆・交流操作と混ぜない）`,
+  variants.length === variantOld.size + variantNew.size && variantSpecBad.length === 0 && variantLeaks.length === 0,
+  `${variants.length} 件 / 定格を持つ: ${variantSpecBad.join(' ')} / 候補に出た: ${variantLeaks.slice(0, 10).join(' / ')}`);
+
+/** 違いは使用時の注意として note に書く（追記4）。1件でも抜けると、後継のカードだけを見て手配できてしまう。 */
+const variantNoteBad = variants.filter((d) => {
+  const head = d.model.split('-')[0];
+  const latch = /^(?:SL|MSOL|SHL)D?$/.test(head);
+  return (d.model.includes('-2x') && !/可逆式。.*インタロックと、主回路・操作回路の配線を確かめて/.test(d.note ?? ''))
+    || (latch && !/投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめて/.test(d.note ?? ''))
+    || (!latch && /D$/.test(head) && !/操作電源が直流であることと、その電圧を確かめて/.test(d.note ?? ''));
+}).map((d) => d.model);
+check('三菱の可逆式の note はインタロックと配線、直流操作形は操作電源が直流であること、機械ラッチ式は引外しコイルの確認を言う（D120 追記4）',
+  variants.length > 0 && variantNoteBad.length === 0, variantNoteBad.join(' '));
+
+/* ---- 15. 2素子・過負荷保護のサーマルを 1E とする（D120 追記9） ---- */
+
+/**
+ * 保護方式が空だと、②の「保護方式」が「―」になり、欠相保護を失うかどうかが読めない。
+ * この検査だけ data を直接読むのは、上の検査が保管庫にサーマルを載せずに件数を数えているため（載せると数が変わる）。
+ */
+const TWO_ELEMENT = [['TR-0N', 'TR18X2'], ['TR-0NH', 'TR18X2H'], ['TR-N2', 'TR38X2'], ['TH-N60TA', 'TH-T100']];
+const thermals = JSON.parse(readFileSync(join(ROOT, 'data', 'thermal.json'), 'utf8'));
+const twoElementBad = TWO_ELEMENT.filter(([from, to]) => {
+  const d = thermals.find((r) => r.model === from);
+  const succ = thermals.find((r) => r.id === d?.successorId);
+  return !(d?.discontinued === true && succ?.model === to && d.specs?.protect === '1E' && succ.specs?.protect === '1E');
+}).map((p) => p.join('→'));
+check(`2素子のサーマル（${TWO_ELEMENT.map((p) => p.join(' → ')).join('・')}）は、旧形も後継の代替も保護方式 1E を持つ（D120 追記9）`,
+  twoElementBad.length === 0, twoElementBad.join(' '));
+
 console.log('');
 if (failures.length) {
   console.error(`互換判定テスト失敗: ${failures.length} / ${n} 項目が NG`);
