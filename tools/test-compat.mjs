@@ -456,15 +456,16 @@ const F700PJ_TO_D800 = [
 
   /**
    * 後継の型式だけを見て発注されると、取り付けられない・ノイズ対策が抜ける部品を、②の枠に出る場所に必ず持つこと。
-   * KF は FR-BFP2 とアタッチメントの2つが要る機種がある。replacementNote は部品を1つしか持てず note と同時に持てない
-   * （verify-data）ので、KF は両方を note に書く。K の側に FR-BFP2 が混ざると、要らない部品を買わせる。
+   * KF は FR-BFP2 とアタッチメントの2つが要る機種がある。replacementNote は部品を1つしか持てない
+   * ので、KF は両方を note に書く。K の側に FR-BFP2 が混ざると、要らない部品を買わせる。
    */
   const partsBad = F700PJ_TO_D800.flatMap(([from, , at]) => {
     const k = byModel.get(from);
     const kf = byModel.get(`${from}F`);
     const errs = [];
     if (k?.replacementNote?.partModel !== at) errs.push(`${from}: アタッチメント ${k?.replacementNote?.partModel} 期待 ${at}`);
-    if (!at && !k?.note) errs.push(`${from}: note が無い`);
+    // アタッチメントの要る機種も、受注・修理の期限は note に持つ（D120 追記15）。出典の欄へ戻ると、画面の枠に出なくなる
+    if (!k?.note?.includes('修理・サービス対応は')) errs.push(`${from}: note に修理・サービス対応の期限が無い`);
     if (/BFP2/.test(JSON.stringify(k ?? {}))) errs.push(`${from}: フィルタパックの付かない機種に FR-BFP2 の記載がある`);
     if (!kf?.note?.includes('別途フィルタパック FR-BFP2 の購入が必要')) errs.push(`${from}F: note に FR-BFP2 が無い`);
     // 生産年月の区別が落ちると、使える FR-BFP2 まで背面取付けできないと読まれる

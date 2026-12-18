@@ -2331,6 +2331,40 @@ check('置換えに必要な品名と型式が橙で描画される（--amber �
   amberPaint.got.length === 2 && amberPaint.got.every((g) => g.color === amberPaint.want),
   `期待 ${amberPaint.want} / 実際 ${amberPaint.got.map((g) => `${g.text}=<${g.tag}>${g.color}`).join(' , ')}`);
 
+/**
+ * 部品の要る機種でも、受注終了日などの注意が画面の枠に出ること（D120 追記15）。
+ *
+ * 部品の行は後継品枠、注意はその上の note の枠に出る。片方だけになると、部品が無くて取り付けられないか、
+ * 修理の期限を知らないまま置換えを先送りする。形名は部品の行にだけ出す（2か所に書くと片方だけ更新される）。
+ * 系列ごとに1台見るのは、注意を出典の欄から移した系列が3つあるため。
+ */
+{
+  const bothBad = [];
+  for (const [model, part, until] of [
+    ['FR-D720-3.7K', 'FR-E8AT03', '2034年1月末日'],
+    ['FR-F740PJ-0.4K', 'FR-D8AT01', '2034年1月末日'],
+    ['FR-E520-3.7K', 'FR-E8AT03', '2018年4月末日'],
+  ]) {
+    await gotoCategory('inverter');
+    await search(model);
+    await page.waitForSelector('.model.big');
+    const text = (sel) => page.$$eval(sel, (els) => els.map((e) => e.textContent.replace(/\s+/g, ' ').trim()).join(' | '));
+    const succ = await text('#app .cmp-info');
+    const note = await text('#app .note');
+    const order = await page.$$eval('#app .note, #app .cmp-info', (els) => els.map((e) => (e.classList.contains('note') ? 'note' : '後継品枠')).join('→'));
+    if ((await page.textContent('.model.big')).trim() !== model) bothBad.push(`${model}: ②に到達しない`);
+    if (!succ.includes(part) || !succ.includes('別途必要')) bothBad.push(`${model}: 後継品枠「${succ}」`);
+    if (!note.includes(`修理・サービス対応は ${until}`) || note.includes(part)) bothBad.push(`${model}: note「${note}」`);
+    if (order !== 'note→後継品枠') bothBad.push(`${model}: 枠の並び ${order}`);
+  }
+  check('取付互換アタッチメントの要る FR-D720-3.7K・FR-F740PJ-0.4K・FR-E520-3.7K の②に、後継品枠の部品の行と、その上の枠の修理・サービス対応の期限の両方が出る（D120 追記15）',
+    bothBad.length === 0, bothBad.join(' / '));
+}
+
+// 上で別の型式を開いたので、③のバッジを見る FR-E720-3.7K に戻す
+await gotoCategory('inverter');
+await search('FR-E720-3.7K');
+await page.waitForSelector('.model.big');
 await page.click('[data-act="step"][data-v="3"]');
 await page.waitForTimeout(200);
 const resultHeadBadges = await page.$$eval('.result-head .badge', (els) => els.map((e) => e.textContent.trim()));

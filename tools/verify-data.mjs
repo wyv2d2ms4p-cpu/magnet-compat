@@ -659,6 +659,8 @@ const seedCollisions = collisionGroups([...publishable, ...seedInv, ...seedSv])
  *
  * note と分けた意味は「置換えの条件だけを後継型式の隣に出せること」なので、
  * 同じ情報が note にも残っていると片方だけ更新される。二重管理を機械的に止める。
+ * 止めるのは部品の形名の重なりだけで、note を持つこと自体は禁じない（D120 追記15）。禁じていた間は、
+ * 部品の要る機種だけ受注終了日・修理対応期限を画面の枠に出せず、出典の欄に埋もれていた。
  */
 const withReplacement = dataRecords.filter((r) => r.replacementNote !== undefined);
 
@@ -692,11 +694,18 @@ check('replacementNote の partType / partModel が両方とも非空文字列',
   }
 });
 
-check('replacementNote を持つレコードは note を持たない（二重管理の禁止）', (fail) => {
-  for (const r of withReplacement) {
-    if ('note' in r) {
-      fail(`${r.id} (${r.model}): note=${JSON.stringify(r.note)} が残っている`
-        + ' … 置換えの条件は replacementNote だけに置く');
+/**
+ * 形名は normLoose でそろえて探す。文字どおりに探すと、全角やハイフン抜きで書いた同じ形名を見逃す。
+ * 両方を持つレコードが0件なら、何も確かめていないのに PASS と出るので NG にする。
+ */
+check('replacementNote を持つレコードは note に同じ部品の形名を書かない（二重管理の禁止）', (fail) => {
+  const both = withReplacement.filter((r) => r.note !== undefined);
+  if (both.length === 0) fail('replacementNote と note の両方を持つレコードが0件で、確かめる対象が無い');
+  for (const r of both) {
+    const part = normLoose(String(r.replacementNote?.partModel ?? '').normalize('NFKC'));
+    if (part && normLoose(String(r.note).normalize('NFKC')).includes(part)) {
+      fail(`${r.id} (${r.model}): note に部品の形名 ${r.replacementNote.partModel} がある`
+        + ' … 別途要る部品の形名は replacementNote だけに置く');
     }
   }
 });

@@ -548,6 +548,7 @@ export function docLinkProblems(docLinks, kinds) {
  * note とは別枠にする。note には仕様説明・来歴・データ品質の注記が入っており、
  * 「置換えに FR-E8AT03 が必要」という発注に必須の条件が同じ枠に埋もれる。
  * 分けておけば、表示側は条件だけを後継型式の隣に出せる。
+ * note と同時に持ってよいが、partModel の形名を note に重ねて書かない（D120 追記15）。
  */
 export const REPLACEMENT_NOTE_KEYS = ['partType', 'partModel'];
 
