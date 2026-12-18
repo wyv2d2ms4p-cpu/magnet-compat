@@ -54,8 +54,12 @@ export const ADDED_SPEC_KEYS = {
    * インバータの多重定格(ND/LD)のうち **ND定格** の値だけを入れる。
    * 主スペックの ratedCurrentA も同じくND定格で、形名の容量表記・電流コードが
    * ND基準であることに合わせてある。LD定格は登録しない（README「データの約束」）。
+   *
+   * loadClass … 負荷区分。適用モータ容量（ratedPowerKW）が軽負荷の定格の値である機種だけが '軽負荷' を持つ（D120 追記12）。
+   * 三菱 FR-F800 は ND 定格が無く、容量は LD 定格の値。区分を持たずに容量だけで比べると、過負荷に弱い機種が
+   * 重負荷側（ND・HHD）の機種の候補に混ざる。キーの無い機種は「軽負荷と分かっていない」の意味で、重負荷側とは名乗らせない。
    */
-  inverter: ['ratedCapacityKVA'],
+  inverter: ['ratedCapacityKVA', 'loadClass'],
 
   /**
    * 絶縁変換器（MTT MS3749 系・渡辺電機工業 WVP / WGP 系・エムジー WRPP）。移行元の3アプリには存在しない

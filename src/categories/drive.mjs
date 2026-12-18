@@ -22,6 +22,10 @@
  * 名前はどちらの定格かを語らず、多重定格を持たない接触器カテゴリとも共有している
  * ため、同じキー空間にLD値を並べると取り違えの入口になる。
  *
+ * 例外は三菱 FR-F800（FR-F700・F700P の後継）で、カタログに ND 定格が無い（SLD・LD だけ）。
+ * 定格出力電流・定格容量は持たせず、適用モータ容量と、その値が軽負荷の定格であること（`specs.loadClass`）だけを
+ * 持つ（D120 追記12）。
+ *
  * 残る27件は安川サーボの生産中止一覧（メーカー公表の実データ）で、
  * data/servo.json に入っている。1行が `SGDM / SGDH / SGDP` や
  * `CACR-SR□□BB/BC` というワイルドカード付きのシリーズ単位マスクなので
@@ -54,8 +58,13 @@ import { num, esc } from '../core/util.mjs';
  * この条件が無いと容量の近い現行品が旧機種の候補に混ざる。条件は両側に同じく掛けるので、
  * A→B と B→A は同じ結果になる（対称）。
  * 銘板だけで登録した安川 CIMR-G7A45P5（D105）は銘板に定格出力電流が無く、後継の指定も無い。
+ *
+ * 負荷区分（`loadClass`）が違う組は比べない（D120 追記12）。FR-F800 の適用モータ容量は軽負荷（LD）定格の値で、
+ * 同じ 15kW でも重負荷側（ND・HHD）の機種より過負荷に弱い。容量だけで比べると、互いの候補に混ざる。
+ * 区分の無い型式どうしは今までどおり比べる。後継は区分に関わらず出す（gate の後継バイパスが先に通す）。
  */
 function invComparedQuantity(a, m) {
+  if ((a.specs?.loadClass ?? null) !== (m.specs?.loadClass ?? null)) return null;
   const has = (d, k) => typeof d.specs?.[k] === 'number';
   if (has(a, 'ratedCurrentA') && has(m, 'ratedCurrentA')) return 'ratedCurrentA';
   if (a.successorId || m.successorId) return null;
@@ -182,7 +191,15 @@ registerCategory({
    * `docs/design-c-legacy-inverters.md` 6-10 節・`src/core/ui.mjs` の
    * `loadCheckNote` の JSDoc）。範囲外であることは使えないことを意味しない、と明示する。
    */
-  emptyNote() {
+  emptyNote(m) {
+    // 軽負荷の定格の機種（FR-F800）は定格出力電流を持たず、別の条件で絞っている。下の文のままだと、
+    // 比べていない定格出力電流が合わなかったと読める
+    if (m.specs?.loadClass) {
+      return `<b class="amber">電圧クラス・電源相数・負荷区分・適用モータ容量の4条件を満たす型式が、登録データの中に見つかりませんでした。</b>
+      <div>この型式の適用モータ容量は${esc(m.specs.loadClass)}の定格の値なので、候補は同じ負荷区分で、電圧クラスと電源相数が一致し、
+      適用モータ容量が近い型式に絞っています。負荷区分の違う機種は過負荷の耐量が違うため、容量が同じでも出していません。
+      容量の近い機種については、負荷に合う定格かどうかをメーカーの選定資料で確認してください。</div>`;
+    }
     return `<b class="amber">電圧クラス・電源相数・定格出力電流の3条件を満たす型式が、登録データの中に見つかりませんでした。</b>
       <div>インバータの候補は、電圧クラスと電源相数が一致し、定格出力電流が基準に近い型式に絞っています。
       定格出力電流がこの範囲に入らないことは、その機種が使えないことを意味しません。
@@ -193,6 +210,8 @@ registerCategory({
       { label: '定格出力電流', value: d.specs?.ratedCurrentA != null ? `${num(d.specs.ratedCurrentA)}A` : '―' },
       { label: '適用モータ容量', value: d.specs?.ratedPowerKW != null ? `${num(d.specs.ratedPowerKW)}kW` : '―' },
       { label: '定格容量', value: d.specs?.ratedCapacityKVA != null ? `${num(d.specs.ratedCapacityKVA)}kVA` : '―' },
+      // 持っている型式だけに出す。無い型式に「―」を出すと、重負荷側と確かめてあるのか未確認なのかを読み違える
+      ...(d.specs?.loadClass ? [{ label: '負荷区分', value: d.specs.loadClass }] : []),
       { label: '電源電圧', value: d.specs?.voltage || '―' },
     ];
   },

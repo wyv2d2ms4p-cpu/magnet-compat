@@ -363,7 +363,7 @@ check('TSV の note 列と replacementNote が一致する', (fail) => {
  * 形名の書式が違って容量記号を読めない行は、読み飛ばさず NG にする。
  */
 const SOURCES_KW_FROM_NAME = ['BCN-C21002-229B', 'BCN-C21002-162H', 'BCN-C21002-230B', 'セールスとサービス No.832',
-  'BCN-C21002-163F', 'BCN-C21002-218B', 'BCN-C21002-232A'];
+  'BCN-C21002-163F', 'BCN-C21002-218B', 'BCN-C21002-232A', 'BCN-C21002-171M'];
 const KW_FROM_NAME = '形名の容量記号';
 
 check(`容量を形名から取った行（資料 ${SOURCES_KW_FROM_NAME.join('・')}）は motorKW が形名の容量記号と同じで、TSV と JSON の両方にその由来が書いてある`, (fail) => {

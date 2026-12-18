@@ -2105,8 +2105,9 @@ const invCount = await page.$eval('[data-act="cat"][data-v="inverter"] .cnt', (e
 // 現行品 FR-D800 が30件（置換え資料 BCN-C21002-229B の置換え先。D120 順番表6）、
 // その旧機種 FR-D700 が30件、旧機種 FR-A700 と現行品 FR-A800 が41件ずつ（置換え資料 BCN-C21002-162H。D120 順番表5）、
 // 旧機種 FR-F700PJ が36件（セールスとサービス No.832 の「３．対象機種」。後継は登録済みの FR-D800。D120 順番表20）、
-// 旧機種 FR-E500 が20件（置換え資料 BCN-C21002-218B）、FR-S500・FR-S500E が21件ずつ（同 232A）、FR-A500(L) が39件（同 163F）
-check('インバータが実在確認済み357件で表示される', invCount === 357, `実際 ${invCount}件`);
+// 旧機種 FR-E500 が20件（置換え資料 BCN-C21002-218B）、FR-S500・FR-S500E が21件ずつ（同 232A）、FR-A500(L) が39件（同 163F）、
+// 旧機種 FR-F700・FR-F700P と現行品 FR-F800 が41件ずつ（同 171M）
+check('インバータが実在確認済み480件で表示される', invCount === 480, `実際 ${invCount}件`);
 check('インバータで「データが未登録」と出ない', !(await page.textContent('#app')).includes('実在確認済みのデータが未登録'));
 
 await page.click('[data-act="browse"]');
@@ -2141,15 +2142,18 @@ const d800Models = invModels.filter((m) => /^FR-D8/.test(m));
 const a800Models = invModels.filter((m) => /^FR-A8/.test(m));
 const a700d700Models = invModels.filter((m) => /^FR-[AD]7/.test(m));
 /** FR-F700PJ は標準仕様品（K）とフィルタパック付（KF）が別の形名。F が落ちると、別途 FR-BFP2 が要る機種が要らない機種に化ける。 */
-const f700pjModels = invModels.filter((m) => /^FR-F7/.test(m));
+const f700pjModels = invModels.filter((m) => /^FR-F7\d\dPJ/.test(m));
+/** FR-F700 と FR-F700P は P の有無で別の機種。FR-F800 は FR-A800 と同じく置換え資料の表の綴り（末尾の -1 なし）。 */
+const f700Models = invModels.filter((m) => /^FR-F[78]/.test(m) && !f700pjModels.includes(m));
 /**
  * 500系。FR-A500 は 75K 以上だけ L が付き（FR-A520L-75K）、FR-S500 は E の有無で別の機種。L や E の位置がずれた綴り・置換え表に無い末尾 N／ND／NMR／R を通さないため、系列ごとに綴りを書く。
  */
 const inv500 = invModels.filter((m) => /^FR-[AES]5/.test(m));
 const INV500_RE = /^FR-(A5[24]0-(\d\.\d+|[1-5]\d(\.5)?)K|A5[24]0L-(7\d|9\d|\d{3})K|E5(20|40|20S)-[\d.]+K|S5(20|40|20S|10W)E?-[\d.]+K)$/;
-const otherInv = invModels.filter((m) => !/^FR-E[578]/.test(m) && !/^FR-[AD][78]/.test(m) && !/^FR-(F7|S5|A5)/.test(m));
-check('公式形名で登録されている（FR-E800 は末尾 -1 まで／FR-D800 は末尾の3桁の定格電流コードまで／FR-E700・D700・A700・A800 は容量記号まで／FR-F700PJ は容量記号とフィルタパック付の F まで／FR-A500(L)・E500・S500(E) は容量記号まで／写真の8件は銘板どおり）',
-  invModels.length === 357
+const otherInv = invModels.filter((m) => !/^FR-E[578]/.test(m) && !/^FR-[AD][78]/.test(m) && !/^FR-(F[78]|S5|A5)/.test(m));
+check('公式形名で登録されている（FR-E800 は末尾 -1 まで／FR-D800 は末尾の3桁の定格電流コードまで／FR-E700・D700・A700・A800 は容量記号まで／FR-F700PJ は容量記号とフィルタパック付の F まで／FR-A500(L)・E500・S500(E)・F700(P)・F800 は容量記号まで／写真の8件は銘板どおり）',
+  invModels.length === 480
+  && f700Models.length === 123 && f700Models.every((m) => /^FR-F(7[24]0P?|8[24]0)-(\d\.\d+|\d\d(\.5)?|\d{3})K$/.test(m))
   && inv500.length === 101 && inv500.every((m) => INV500_RE.test(m))
   && f700pjModels.length === 36 && f700pjModels.every((m) => /^FR-F7[24]0PJ-[\d.]+KF?$/.test(m))
   && a800Models.length === 41 && a800Models.every((m) => /^FR-A8[24]0-[\d.]+K$/.test(m))
@@ -2190,6 +2194,9 @@ check('FR-A500(L)・FR-E500・FR-S500(E) の電圧クラス別の機種数が置
     [/^FR-S520-/, 7], [/^FR-S520E-/, 7], [/^FR-S540-/, 5], [/^FR-S540E-/, 5],
     [/^FR-S520S-/, 5], [/^FR-S520SE-/, 5], [/^FR-S510W-/, 4], [/^FR-S510WE-/, 4]].every(([re, n]) => invByClass(re) === n),
   inv500.join(' '));
+check('FR-F700・FR-F700P・FR-F800 の電圧クラス別の機種数が置換え資料と一致する（200V 17・400V 24 ずつ）',
+  [/^FR-F720-/, /^FR-F720P-/, /^FR-F820-/].every((re) => invByClass(re) === 17)
+  && [/^FR-F740-/, /^FR-F740P-/, /^FR-F840-/].every((re) => invByClass(re) === 24), f700Models.join(' '));
 // FR-E846 は SCE 仕様のみで末尾 -1 の標準仕様品が無い
 check('ラインアップに無い FR-E846 を出さない', !invModels.some((m) => /^FR-E846-/.test(m)));
 // _seed の生成データは末尾 -1 が欠けている。昇格時にそれをコピーしていないことを見る。
@@ -2370,6 +2377,33 @@ await page.waitForTimeout(200);
 const resultHeadBadges = await page.$$eval('.result-head .badge', (els) => els.map((e) => e.textContent.trim()));
 check('③画面の結果ヘッダに「生産終了」バッジが出る',
   resultHeadBadges.some((t) => t.includes('生産終了')), `バッジ: ${resultHeadBadges.join(' / ') || 'なし'}`);
+
+/**
+ * 軽負荷の定格の機種（FR-F800。D120 追記12）。
+ * ②に負荷区分が出ないと、適用モータ容量だけを見て重負荷側の機種と同じに読まれる。
+ * 候補0件の説明は、比べていない定格出力電流を理由に挙げないこと。区分を持たない機種の②には欄を出さない。
+ */
+{
+  const spec = () => page.$$eval('#app .spec', (els) => els.map((e) => e.textContent.replace(/\s+/g, ' ').trim()));
+  await gotoCategory('inverter');
+  await search('FR-F820-0.75K');
+  await page.waitForSelector('.model.big');
+  const light = await spec();
+  const lightNote = await page.$eval('#app .note', (e) => e.textContent);
+  await page.click('[data-act="step"][data-v="3"]');
+  await page.waitForSelector('.result-head');
+  const cards = (await page.$$('.card')).length;
+  const text = await page.textContent('#app');
+  await gotoCategory('inverter');
+  await search('FR-E820-3.7K-1');
+  await page.waitForSelector('.model.big');
+  const heavy = await spec();
+  check('FR-F820-0.75K の②に負荷区分「軽負荷」と LD 定格の値であることが出て、③の0件の説明は負荷区分・適用モータ容量で絞ったと言う。FR-E820-3.7K-1 の②に負荷区分の欄は出ない（D120 追記12）',
+    light.some((t) => t === '負荷区分軽負荷') && lightNote.includes('軽負荷（LD）定格の値') && cards === 0
+    && text.includes('電圧クラス・電源相数・負荷区分・適用モータ容量の4条件') && !text.includes('定格出力電流の3条件')
+    && heavy.length > 0 && !heavy.some((t) => t.includes('負荷区分')),
+    `②: ${light.join(' | ')} / ③カード ${cards} 枚`);
+}
 
 /**
  * 生産終了の印の無い型式に後継だけがある組（D114 12-1。CIMR-G5A4015 → CIMR-G7A4015）。
@@ -3901,6 +3935,8 @@ check('寸法未確認なら外形図を描かず理由を明示する', noSvg &
     { model: 'FR-D720-1.5K', docNo: 'BCN-C21002-229B' },
     { model: 'FR-A720-1.5K', docNo: 'BCN-C21002-162H' },
     { model: 'FR-F720PJ-1.5K', docNo: 'BCN-C21002-230B' },
+    { model: 'FR-F740P-1.5K', docNo: 'BCN-C21002-171M' },
+    { model: 'FR-F840-1.5K', docNo: 'L(名)06084-J' },
     { model: 'FR-A520-1.5K', docNo: 'BCN-C21002-163F' },
     { model: 'FR-E520-1.5K', docNo: 'BCN-C21002-218B' },
     { model: 'FR-S520E-1.5K', docNo: 'BCN-C21002-232A' },
