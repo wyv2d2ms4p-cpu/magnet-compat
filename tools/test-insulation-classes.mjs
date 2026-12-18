@@ -930,6 +930,48 @@ check(`${AC_MODEL} は「${AC_CLASS}」を使う唯一の型式で、基準に�
   !ac ? `${AC_MODEL} が data に無い`
     : `分類の使い手: ${acClassUsers.join('・') || '無し'} / 辺: ${acGot.join(' / ') || '0本'} / 仮想の複製での辺: ${acVirtualGot.join(' / ') || '0本'}`);
 
+/**
+ * 機種の記号だけの生産終了の行（`modelScope: "series"`。D120 追記13）。候補には基準としても候補としても出ず、
+ * 代替の記号は②の仕様欄と0件の文に、データの綴りのまま出る。
+ *
+ * 件数をメーカー別に固定するのは、公式の一覧の行数と1対1で対応するため（行が落ちても増えても気づく）。
+ * 行そのものは信号を持たないので、コアの除外が無くても gate で落ちる。除外が効いていることは、候補を持つ型式を
+ * 写してシリーズ単位にした仮のレコードで見る（写しのままなら候補に出て、シリーズ単位にすると消える）。
+ */
+const SERIES_COUNTS = { 富士電機: 217 };
+const seriesRows = all.filter((d) => d.modelScope === 'series');
+const seriesByMaker = {};
+for (const d of seriesRows) seriesByMaker[d.maker] = (seriesByMaker[d.maker] ?? 0) + 1;
+check(`機種の記号だけの行は ${Object.entries(SERIES_COUNTS).map(([k, v]) => `${k} ${v}件`).join('・')}`,
+  JSON.stringify(seriesByMaker) === JSON.stringify(SERIES_COUNTS), JSON.stringify(seriesByMaker));
+const seriesIds = new Set(seriesRows.map((d) => d.id));
+const seriesEdges = acEdgesOf(all, (m) => computeTiers(m, cat, {}), seriesIds);
+const twinEdges = (patch) => {
+  const base = all.find((d) => d.model === 'WVP-DS-13A-1');
+  const twin = { ...base, id: 'VIRTUAL_SERIES_TWIN', model: 'WVP-DS（仮想）', ...patch };
+  const devices = [...all, twin];
+  loadDevices(devices);
+  try { return acEdgesOf(devices, (m) => computeTiers(m, cat, {}), new Set([twin.id])).length; } finally { loadDevices(all); }
+};
+const twinAsModel = twinEdges({});
+const twinAsSeries = twinEdges({ modelScope: 'series' });
+check(`機種の記号だけの行 ${seriesRows.length} 件は、4段のどこにも、基準としても候補としても出ない（型式の写しは辺 ${twinAsModel} 本、シリーズ単位にすると 0 本）`,
+  seriesRows.length > 0 && seriesEdges.length === 0 && twinAsModel > 0 && twinAsSeries === 0,
+  `辺: ${seriesEdges.join(' / ') || '0本'} / 写し ${twinAsModel}・シリーズ単位 ${twinAsSeries}`);
+const altShown = (d) => cat.summary(d).find((r) => r.label === 'メーカー案内の代替')?.value;
+const badAlt = seriesRows.filter((d) => {
+  const alt = d.specs.altSeries;
+  const note = cat.emptyNote(d);
+  return altShown(d) !== (alt ?? 'なし') || (alt ? !note.includes(`>${alt}</b>`) : !note.includes('代替の機種の案内がありません'))
+    || !note.includes('型式ごとの互換判定は行いません');
+});
+const withAlt = seriesRows.filter((d) => d.specs.altSeries).length;
+check(`機種の記号だけの行は、代替の記号（${withAlt} 件）を仕様欄と0件の文に綴りのまま出し、案内の無い ${seriesRows.length - withAlt} 件は「なし」と出す`,
+  withAlt > 0 && withAlt < seriesRows.length && badAlt.length === 0, badAlt.map((d) => d.model).join('・'));
+const typed = all.find((d) => d.modelScope !== 'series');
+check('型式ごとのレコードの仕様欄と0件の文には、代替の記号の案内もシリーズ単位の文も出ない',
+  altShown(typed) === undefined && !cat.emptyNote(typed).includes('型式ごとの互換判定は行いません') && cat.emptyNote(typed).includes('応答時間'));
+
 console.log('');
 if (failures.length) {
   console.error(`絶縁変換器 分類テスト失敗: ${failures.length} / ${n} 項目が NG`);

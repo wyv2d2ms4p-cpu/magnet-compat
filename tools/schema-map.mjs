@@ -143,12 +143,18 @@ export const ADDED_SPEC_KEYS = {
    * キーが無いことを「分配でない」とみなさない（CLAUDE.md「解析できないから一致とみなす」経路を作らない）。
    * 欠けと値の綴り違いは `tools/verify-data.mjs` が落とす。表示（②）には出さない（判定の材料で、
    * 同じことを `note` が文で言っている）。
+   *
+   * `altSeries`・`discontinuedAt` … 機種の記号だけの生産終了の行（`modelScope: "series"`。D120 追記13）だけが持つ。
+   * サーボの生産中止シリーズ（`DISCONTINUED_SERIES.SPEC_MAP`）と同じ意味なので、同じキー名にした。
+   * サーボの残り2つ（部品の受付終了・修理期限）は、富士電機・エムジーの一覧に欄が無いので宣言しない。
+   * 代替の記号は型式ではなく、指す先のレコードも無い。`successorId` に入れず、表の綴りのまま文字列で持つ。
    */
   insulation: [
     'inputSignal', 'output1Signal', 'output2Signal',
     'output1MaxFreqHz', 'output2MaxFreqHz', 'powerSupply', 'option',
     'inputResistance', 'outputSignal', 'outputLoad', 'responseUs',
     'inputPhases', 'outputLogic', 'responseBound', 'phaseOutputAssign',
+    'altSeries', 'discontinuedAt',
   ],
 
   /**
