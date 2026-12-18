@@ -2,9 +2,11 @@
  * リレー（`relay`）の候補の条件と段の振り分けの検査。
  *
  * 設計は `docs/design-photo-batch-2026-12-13.md` 7章（D110）。守っていること：
- * - 登録した型式は 7-1 の4件・MM2XP-JE・三菱 SR-N 系の旧形と代替（D120 順番表8）だけ（多くても少なくても落ちる。
+ * - 登録した型式は 7-1 の4件・MM2XP-JE・三菱 SR-N 系の旧形と代替（D120 順番表8）・富士 HH63/HH64 と代替の IDEC RH・富士 RN（同18）だけ（多くても少なくても落ちる。
  *   写真に無い構成の型式を作っていない。三菱は生産終了品〔代替機種〕の表に1行ずつ載る形名だけ）
  * - 三菱の旧形の後継は、表の代替品と1本ずつ一致する（`MIT_SR_SUCCESSORS`）
+ * - 富士 HH63・HH64 の後継は、富士の資料が挙げる IDEC の形式と1本ずつ一致する（`FUJI_HH_SUCCESSORS`。D120 順番表18）。
+ *   富士 RN は代替（オムロン）を後継にせず、資料の代替形名を note に持つ（`FUJI_RN_ALTERNATIVES`）
  * - MM2XP-JE は銘板の情報（コイル AC220V）だけで登録し、資料で確かめられない値（取付・接点・定格・極性・外形・シリーズ名）を持たない
  * - 候補にする条件（取付の形・コイル・接点がまかなえる）を満たさない組は、どの段にも出ない
  * - 接点のまかなえる式 `max(0, 基準a−候補a) + max(0, 基準b−候補b) + 基準c ≤ 候補c` の境界（基準の c は 7-3 で足した）
@@ -87,8 +89,41 @@ const mitPairs = MIT_SR_SUCCESSORS.map((p) => p.split('→'));
 const mitId = (model) => `MIT-${model.replace(/[^A-Z0-9]/g, '')}`;
 const MIT_OLD_IDS = mitPairs.map(([from]) => mitId(from));
 const MIT_NEW_IDS = [...new Set(mitPairs.map(([, to]) => mitId(to)))];
-const WANT_IDS = [...FIRST_IDS, ...MIT_OLD_IDS, ...MIT_NEW_IDS];
-check(`登録は ${WANT_IDS.length} 件（D110 の4件・MM2XP-JE・三菱の旧形 ${MIT_OLD_IDS.length} 件・代替 ${MIT_NEW_IDS.length} 件）で、id は宣言どおり（登録順）`,
+
+/**
+ * 富士電機機器制御 Rep No.C22020 p.2「HH63、HH64他社相当製品仕様一覧」（D120 順番表18。2026-12-18 に読んだ）。
+ * 一覧は形式の列とコイル電圧の行で、富士と IDEC の表が同じ位置で並ぶ。`形式 電圧→IDEC の形式` を1本ずつ書き写す。
+ * IDEC の形式は製品ページの綴り（コイル電圧の V が付かない）。AC240V は HH64P だけにある（HH64P-L の欄は空）。
+ */
+const FUJI_HH_SUCCESSORS = [
+  'HH63P DC24V→RH3B-UWDC24', 'HH63P AC100V→RH3B-UWAC100', 'HH63P AC200V→RH3B-UWAC200',
+  'HH63P-L DC24V→RH3B-ULWDC24', 'HH63P-L AC100V→RH3B-ULWAC100', 'HH63P-L AC200V→RH3B-ULWAC200',
+  'HH64P DC24V→RH4B-UWDC24', 'HH64P AC100V→RH4B-UWAC100', 'HH64P AC200V→RH4B-UWAC200', 'HH64P AC240V→RH4B-UWAC240',
+  'HH64P-L DC24V→RH4B-ULWDC24', 'HH64P-L AC100V→RH4B-ULWAC100', 'HH64P-L AC200V→RH4B-ULWAC200',
+];
+/**
+ * 同 Rep No.C22021 添付資料1「パワーリレーRNシリーズ 他社代替品比較表」の、補助接点の無い本体の行。代替はオムロンで、値を
+ * 公式の資料で確かめていないので後継にしない（D120 本文）。補助接点付の18行（RN4040-DB20 など）は、本体と補助で定格の違う接点を
+ * `contacts` に表す決まりが無く、本体だけを書くと補助の無い型式と「判定条件がすべて一致」になるので登録していない。
+ */
+const FUJI_RN_ALTERNATIVES = [
+  'RN2540-DB→G7J-4A-B DC12V', 'RN2540-DE→G7J-4A-B DC24V', 'RN2540-A1→G7J-4A-B AC100-120V', 'RN2540-A2→G7J-4A-B AC200-240V',
+  'RN2531-DB→G7J-3A1B-B DC12V', 'RN2531-DE→G7J-3A1B-B DC24V', 'RN2531-A1→G7J-3A1B-B AC100-120V', 'RN2531-A2→G7J-3A1B-B AC200-240V',
+  'RN2522-DB→G7J-2A2B-B DC12V', 'RN2522-DE→G7J-2A2B-B DC24V', 'RN2522-A1→G7J-2A2B-B AC100-120V', 'RN2522-A2→G7J-2A2B-B AC200-240V',
+  'RN4040-DB→G7Z-4A DC12V', 'RN4040-DE→G7Z-4A DC24V', 'RN4031-DB→G7Z-3A1B DC12V', 'RN4031-DE→G7Z-3A1B DC24V',
+  'RN4022-DB→G7Z-2A2B DC12V', 'RN4022-DE→G7Z-2A2B DC24V',
+];
+const hhPairs = FUJI_HH_SUCCESSORS.map((p) => p.split('→'));
+const rnPairs = FUJI_RN_ALTERNATIVES.map((p) => p.split('→'));
+// HH は「HH63P DC24V」の形。id は電圧の V を落とす（FUJI-HH63P-DC24）
+const hhId = (model) => `FUJI-${model.split(' ')[0].replace('-', '')}-${model.split(' ')[1].replace(/V$/, '')}`;
+const idecId = (model) => `IDEC-${model.replace('-', '')}`;
+const rnId = (model) => `FUJI-${model.replace('-', '')}`;
+const HH_IDS = hhPairs.map(([from]) => hhId(from));
+const IDEC_IDS = hhPairs.map(([, to]) => idecId(to));
+const RN_IDS = rnPairs.map(([from]) => rnId(from));
+const WANT_IDS = [...FIRST_IDS, ...MIT_OLD_IDS, ...MIT_NEW_IDS, ...HH_IDS, ...IDEC_IDS, ...RN_IDS];
+check(`登録は ${WANT_IDS.length} 件（D110 の4件・MM2XP-JE・三菱の旧形 ${MIT_OLD_IDS.length} 件・代替 ${MIT_NEW_IDS.length} 件・富士 HH63/HH64 ${HH_IDS.length} 件・代替の IDEC RH ${IDEC_IDS.length} 件・富士 RN ${RN_IDS.length} 件）で、id は宣言どおり（登録順）`,
   JSON.stringify(all.map((d) => d.id)) === JSON.stringify(WANT_IDS),
   `宣言に無い: ${all.map((d) => d.id).filter((id) => !WANT_IDS.includes(id)).join('・')} ／ data に無い: ${WANT_IDS.filter((id) => !byId.has(id)).join('・')}`);
 check('5件がそろっている（以下の検査の前提）', !!(SH_4A && SH_2A2B && SCH4XG && MY4ZN && MM2XP));
@@ -121,7 +156,7 @@ check('5件がそろっている（以下の検査の前提）', !!(SH_4A && SH_
     return !contactsOf(d) || typeof s.coilVoltage !== 'string' || !s.coilVoltage || mounts !== 1;
   });
   check(`型式単位の ${single.length} 件（MM2XP-JE を除く）はすべて、接点の数 a・b・c（整数）・コイルの表記・取付の形（適用ソケットか取付穴のどちらか一方）を持つ`,
-    single.length === 3 && bad.length === 0, bad.map((d) => d.model).join('・'));
+    single.length === 3 + HH_IDS.length + IDEC_IDS.length + RN_IDS.length && bad.length === 0, bad.map((d) => d.model).join('・'));
   const series = all.filter(isSeriesScope);
   // 三菱の SR 系は、形名だけではコイル電圧と接点の構成が決まらない（仕様ページの接点構成が複数・コイル電圧の記載なし）ので
   // シリーズ単位。SCH4XG と同じく、決まらない値（接点の構成・コイル電圧・取付）を持たせない
@@ -161,10 +196,60 @@ check('5件がそろっている（以下の検査の前提）', !!(SH_4A && SH_
     || d.evidence?.specs?.state !== 'verified' || !String(d.evidence.specs.srcUrl).startsWith(`${MIT_SITE}faspec/detail.page?kisyu=/lvsw&formNm=`)
     || !String(d.evidence.specs.srcUrl).endsWith('&id=spec') || !d.evidence.specs.srcNote.includes(`${d.model} の仕様ページ`));
   check(`三菱の ${mit.length} 件は、型式と仕様の根拠が verified で、出典は三菱電機 FA のページ（仕様は形名ごとの仕様ページ）`,
-    mit.length === WANT_IDS.length - FIRST_IDS.length && srcBad.length === 0, srcBad.map((d) => d.model).join('・'));
+    mit.length === MIT_OLD_IDS.length + MIT_NEW_IDS.length && srcBad.length === 0, srcBad.map((d) => d.model).join('・'));
   // 生産終了の日付は表の値を note に書く（D120。専用のキーはまだ無い）
   const noDate = MIT_OLD_IDS.map((id) => byId.get(id)).filter((d) => !/受注終了日 \d{4}\/\d{2}\/\d{2}・生産終了日 \d{4}\/\d{2}\/\d{2}/.test(d?.note ?? ''));
   check(`三菱の旧形 ${MIT_OLD_IDS.length} 件の note に、表の受注終了日・生産終了日がある`, noDate.length === 0, noDate.map((d) => d?.model).join('・'));
+}
+
+{
+  /*
+   * 富士 HH63・HH64 と IDEC RH、富士 RN（D120 順番表18・追記2）。向きは2つ見る：宣言 → data と、data → 宣言
+   * （富士の HH・RN で宣言に無い後継を足す・後継を付け替えると落ちる）。
+   */
+  const bad = hhPairs.filter(([from, to]) => {
+    const o = byId.get(hhId(from));
+    const s = byId.get(idecId(to));
+    return !o || !s || o.model !== from || s.model !== to || o.discontinued !== true || o.successorId !== s.id
+      || s.maker !== 'IDEC' || 'discontinued' in s || 'successorId' in s;
+  });
+  const idec = new Set(all.filter((d) => d.maker === 'IDEC').map((d) => d.id));
+  const undeclared = all.filter((d) => idec.has(d.successorId) && !FUJI_HH_SUCCESSORS.includes(`${d.model}→${byId.get(d.successorId).model}`));
+  check(`富士 HH63・HH64 の ${HH_IDS.length} 件は生産終了で、後継は Rep No.C22020 の一覧の IDEC の形式（宣言と両向きで一致。IDEC ${idec.size} 件は現行品）`,
+    bad.length === 0 && undeclared.length === 0 && idec.size === IDEC_IDS.length,
+    `食い違い: ${bad.map((p) => p.join('→')).join('・')} ／ 宣言に無い: ${undeclared.map((d) => d.model).join('・')}`);
+  // 後継は条件を問わず候補に出る（gate）ので、コイルと接点が旧形と違う形式を後継に書くと、そのまま誤発注になる
+  const differs = hhPairs.filter(([from, to]) => {
+    const o = byId.get(hhId(from));
+    const s = byId.get(idecId(to));
+    return !o || !s || !sameCoil(o, s) || !contactsOf(o) || JSON.stringify(contactsOf(o)) !== JSON.stringify(contactsOf(s))
+      || o.specs.coilVoltage !== from.split(' ')[1] || contactsOf(o).c !== Number(from[3]);
+  });
+  check('富士 HH63・HH64 と後継の IDEC RH は、コイルの表記と接点の構成（HH63 は 3c・HH64 は 4c）が同じ',
+    differs.length === 0, differs.map((p) => p.join('→')).join('・'));
+  const noNote = HH_IDS.map((id) => byId.get(id)).filter((d) => !d?.note.includes('後継は富士電機の生産終了品の資料が推奨する他社品')
+    || !d.note.includes('Rep No.C22020') || !d.note.includes('ソケットも変わる'));
+  check('富士 HH63・HH64 の note に、後継が富士の資料が推奨する他社品であること・資料番号・ソケットが変わることがある',
+    noNote.length === 0, noNote.map((d) => d?.model).join('・'));
+
+  const coils = { DB: 'DC12V', DE: 'DC24V', A1: 'AC100-120V', A2: 'AC200-240V' };
+  const rnBad = rnPairs.filter(([from, to]) => {
+    const d = byId.get(rnId(from));
+    const k = contactsOf(d);
+    return !d || d.model !== from || d.discontinued !== true || 'successorId' in d || !d.note.includes(`オムロンの ${to}。`)
+      || d.specs.coilVoltage !== coils[from.slice(-2)] || !k || `${k.a}${k.b}${k.c}` !== `${from.slice(4, 6)}0`;
+  });
+  const rnInData = all.filter((d) => d.maker === '富士電機' && d.model.startsWith('RN'));
+  check(`富士 RN の ${RN_IDS.length} 件は生産終了で、後継を持たず、Rep No.C22021 の代替形名を note に持つ（形式の記号とコイル・接点の構成も一致。宣言に無い RN 0 件）`,
+    rnBad.length === 0 && rnInData.length === RN_IDS.length, rnBad.map((p) => p.join('→')).join('・'));
+  // 出典はメーカー公式だけ（D120）。社名のドメインで固定する
+  const FUJI = 'https://www.fujielectric.co.jp/';
+  const IDEC = 'https://www.idec.com/';
+  const srcBad = [...HH_IDS, ...IDEC_IDS, ...RN_IDS].map((id) => byId.get(id)).filter((d) => !d
+    || ['model', 'dims', 'specs'].some((k) => d.evidence?.[k]?.state !== 'verified'
+      || !String(d.evidence[k].srcUrl).startsWith(d.maker === 'IDEC' ? IDEC : FUJI)));
+  check('富士 HH・RN と IDEC RH の型式・外形・仕様の根拠は verified で、出典はそれぞれのメーカーの公式サイト',
+    srcBad.length === 0, srcBad.map((d) => d?.model).join('・'));
 }
 
 /** 全型式で段を作る。例外（`todoOrder` の抜けなど）はここで1回だけ拾う */
@@ -180,7 +265,11 @@ const edges = { successor: [], exact: [], classMatch: [], rework: [] };
 for (const m of all) for (const t of Object.keys(edges)) for (const c of tiersById.get(m.id)[t]) edges[t].push(`${m.model}→${c.model}`);
 
 /**
- * 段の本数（実データ）。全部 0 本になる理由：
+ * 段の本数（実データ）。出るのは富士 HH と IDEC RH だけ：
+ * - 後継 … HH63・HH64 の各形式 → IDEC RH（型式単位なのでカードになる）
+ * - すべて一致 … 同じコイル・同じ極数の、標準形と表示灯付（HH63P と HH63P-L、RH3B-UW と RH3B-ULW など）。両向き
+ * HH と RH は適用ソケットに共通が無いので、後継のほかの組は出ない。RN は c 接点が無く、RN25 と RN40 は取付穴が違うので出ない。
+ * 残りが 0 本になる理由：
  * - SH-4/G の 4a と 2a2b は、どちらも c 接点を持たず、互いの b・a をまかなえない（下の検査）
  * - MY4ZN DC24 はソケット形で、SH-4/G は取付穴形（取付の形が違う）
  * - SCH4XG と三菱の SR 系はシリーズ単位で、コアが基準にも候補にもしない（`computeCompatibles`・`tiersOf`）
@@ -197,8 +286,15 @@ for (const m of all) for (const t of Object.keys(edges)) for (const c of tiersBy
       && others.every((o) => !eligible(MM2XP, o) && !eligible(o, MM2XP) && cat.gate(MM2XP, o, {}) === false && cat.gate(o, MM2XP, {}) === false));
 }
 
-check('実データの段は、後継 0本・すべて一致 0本・分類一致 0本・配線変更 0本',
-  Object.values(edges).every((e) => e.length === 0),
+// 標準形と表示灯付の組は、宣言の形式から作る（AC240V は表示灯付が無いので組にならない）
+const lampPairs = [...hhPairs.map(([from]) => from), ...hhPairs.map(([, to]) => to)]
+  .filter((m) => /^HH6\dP-L |^RH\dB-ULW/.test(m))
+  .map((m) => [m.replace('P-L ', 'P ').replace('-ULW', '-UW'), m]);
+const wantExact = lampPairs.flatMap(([x, y]) => [`${x}→${y}`, `${y}→${x}`]);
+const sameSet = (x, y) => JSON.stringify([...x].sort()) === JSON.stringify([...y].sort());
+check(`実データの段は、後継 ${FUJI_HH_SUCCESSORS.length}本（富士 HH → IDEC RH）・すべて一致 ${wantExact.length}本（標準形と表示灯付の組の両向き）・分類一致 0本・配線変更 0本`,
+  wantExact.length === 24 && sameSet(edges.successor, FUJI_HH_SUCCESSORS) && sameSet(edges.exact, wantExact)
+    && edges.classMatch.length === 0 && edges.rework.length === 0,
   Object.entries(edges).map(([k, v]) => `${k} ${v.length}（${v.join('・')}）`).join(' / '));
 
 {
