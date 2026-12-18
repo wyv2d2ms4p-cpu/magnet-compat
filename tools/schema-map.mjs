@@ -574,7 +574,7 @@ export const ADDED_RECORD_RULES = {
  * 一覧の型式が data に無ければ検査が落ちる（一覧が古いまま残らないように）。
  */
 export const MITSUBISHI_LEGACY_MODELS = [
-  'S-K65', 'S-N11', 'TH-K60', 'TH-K60KP', 'TH-N60KP', 'TH-N20KP', 'TH-N20TAKP', 'TH-N20TA',
+  'S-K65', 'S-N11', 'TH-K60', 'TH-K60KP', 'TH-N60KP', 'TH-N20KP', 'TH-N20TAKP', 'TH-N20TA', 'TH-N60TA',
 ];
 
 /**
@@ -582,7 +582,7 @@ export const MITSUBISHI_LEGACY_MODELS = [
  *
  * 出典は一次資料メモ `docs/mitsubishi-msn-msk-successors-verified.md` 0章の番号で、
  * メーカーの生産中止のお知らせの代替表（S3・S4・S5。メモ 3-1・3-2）と、
- * メーカーの生産終了品（代替機種）の表（S11。KP の3本。設計 18章・D121）。
+ * メーカーの生産終了品（代替機種）の表（S11。KP の3本。設計 18章・D121）・旧機種情報の表（S12。S-K65。D120 追記3）。
  * 新しく足した5本に加えて、**メモで出典を確かめられた既存の6本**もここに載せる。
  * 既存のレコードの `evidence.model.srcNote` に書くと、②の「型式 確認済」の出典として表示され、
  * 型式の実在の出典と後継の出典が混ざる（設計 6章）。コード側に置けば表示を変えずに出典が残り、
@@ -600,10 +600,13 @@ export const MITSUBISHI_LEGACY_SOURCES = {
   S4: 'セールスとサービス 076「MS-N シリーズ(28AF 以下)生産中止に関するお知らせ」（2014年10月）',
   S5: 'セールスとサービス 109「MS-N シリーズ(中容量機種)生産終了に関するお知らせ」（2016年2月）',
   S11: '三菱電機 FA「低圧開閉器 生産終了品（代替機種）」の分類「サーマルリレー」の表（2026-12-17 に確認）',
+  S12: '三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の「電磁接触器」の表（2026-12-18 に確認）',
 };
 export const MITSUBISHI_LEGACY_SUCCESSORS = [
   // 今回足した旧形の5本
-  { from: 'S-K65', to: 'S-N65', src: 'S3' }, // 「原則として、形名の『K』を『N』に置き換えたものが代替機種」
+  // 以前は S3 の「原則として、形名の『K』を『N』に置き換えたものが代替機種」で S-N65 としていた。S-N65 も生産終了で、
+  // 旧機種情報の表は S-T65 を1件で示すので、依頼者の決定（D120 追記3。2026-12-17）で S-T65 に変えた
+  { from: 'S-K65', to: 'S-T65', src: 'S12' }, // 行「S-A65｜S-K65｜S-T65」
   { from: 'S-N11', to: 'S-T12', src: 'S4' }, // 表「S-N11, S-N12 → S-T12」
   { from: 'TH-K60', to: 'TH-N60', src: 'S3' },
   { from: 'TH-K60KP', to: 'TH-N60KP', src: 'S3' }, // 原文「TH-K60KP → TH-N60KP」
@@ -611,6 +614,7 @@ export const MITSUBISHI_LEGACY_SUCCESSORS = [
   // KP の3本（D121。2026-12-17）。行は「形名｜受注終了日｜生産終了日｜代替品」
   { from: 'TH-N20KP', to: 'TH-T25KP', src: 'S11' }, // 「TH-N20KP｜2017/01/31｜2017/02/28｜TH-T25KP」
   { from: 'TH-N20TAKP', to: 'TH-T50KP', src: 'S11' }, // 「TH-N20TAKP｜2017/01/31｜2017/02/28｜TH-T50KP」
+  { from: 'TH-N60TA', to: 'TH-T100', src: 'S11' }, // 「TH-N60TA｜2017/01/31｜2017/02/28｜TH-T100」（D120 追記9）
   { from: 'TH-N60KP', to: 'TH-T65KP', src: 'S11' }, // 「TH-N60KP｜2017/01/31｜2017/02/28｜TH-T65KP」
   // 既存の6本（data は変えない。出典だけをここに残す）
   { from: 'S-N21', to: 'S-T21', src: 'S4' },

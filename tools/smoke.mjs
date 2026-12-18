@@ -3214,24 +3214,35 @@ check('TH-K60・TH-N20TA を別のカテゴリを選んだまま上部の欄で�
   baseJumps.map((r) => `${r.q}→${r.model}（曖昧一致 ${r.ambiguous}件）`).join(' / '));
 
 /**
- * **S-K65 の2段の後継（検査7）。** 後継品の欄は S-K65 → S-N65 → S-T65 まで届き、③は後継の S-N65 の1件だけ。
+ * **S-K65 の後継（検査7）と、2段の後継（TH-K60）。**
  *
+ * S-K65 の後継は旧機種情報の表の S-T65（D120 追記3）。以前の S-N65（生産終了）を③に出すと、買えない型式を
+ * 勧めることになるので、S-N65 に戻したらここで落とす。
  * S-K65 は定格を持たない（メーカー資料で確かめていない）ので、窓の候補は出ない。
  * 出典の無い定格を足すと、窓で拾った候補が③に並び、この検査が落ちる。
- * 2段目の S-T65 は③に出さない（`gate` の後継バイパスは1段目だけ。設計 4章で選ばなかった案）。
+ *
+ * 2段の後継の見え方は、S-K65 が1段になったので TH-K60（TH-K60 → TH-N60 → TH-T65。同じく定格なし）で見る。
+ * 2段目は③に出さない（`gate` の後継バイパスは1段目だけ。設計 4章で選ばなかった案）。
  */
-await legacyJump('S-K65');
-const sk65Chain = (await page.textContent('.cmp-info > span')).replace(/\s+/g, ' ').trim();
-await page.click('[data-act="step"][data-v="3"]');
-await page.waitForSelector('.result-head');
-const sk65Cards = await page.$$eval('.card', (els) => els.map((e) => ({
-  model: e.querySelector('.model').textContent.trim(),
-  succ: !!e.querySelector('.badge.b-succ'),
-})));
-check('S-K65 の②の後継品の欄が S-K65 → S-N65 → S-T65 で、③はメーカー指定の後継品 S-N65 の1件だけ',
-  sk65Chain === 'S-K65 → S-N65 → S-T65'
-  && sk65Cards.length === 1 && sk65Cards[0].model === 'S-N65' && sk65Cards[0].succ,
-  `欄: ${sk65Chain} / ③: ${sk65Cards.map((c) => `${c.model}${c.succ ? '（後継）' : ''}`).join(', ') || '0件'}`);
+async function legacyChain(q) {
+  await legacyJump(q);
+  const chain = (await page.textContent('.cmp-info > span')).replace(/\s+/g, ' ').trim();
+  await page.click('[data-act="step"][data-v="3"]');
+  await page.waitForSelector('.result-head');
+  const cards = await page.$$eval('.card', (els) => els.map((e) => ({
+    model: e.querySelector('.model').textContent.trim(),
+    succ: !!e.querySelector('.badge.b-succ'),
+  })));
+  return { chain, cards, text: `欄: ${chain} / ③: ${cards.map((c) => `${c.model}${c.succ ? '（後継）' : ''}`).join(', ') || '0件'}` };
+}
+const sk65 = await legacyChain('S-K65');
+check('S-K65 の②の後継品の欄が S-K65 → S-T65 で、③はメーカー指定の後継品 S-T65 の1件だけ（生産終了の S-N65 は出さない）',
+  sk65.chain === 'S-K65 → S-T65'
+  && sk65.cards.length === 1 && sk65.cards[0].model === 'S-T65' && sk65.cards[0].succ, sk65.text);
+const thk60 = await legacyChain('TH-K60');
+check('TH-K60 の②の後継品の欄が TH-K60 → TH-N60 → TH-T65 で、③はメーカー指定の後継品 TH-N60 の1件だけ（2段目は③に出さない）',
+  thk60.chain === 'TH-K60 → TH-N60 → TH-T65'
+  && thk60.cards.length === 1 && thk60.cards[0].model === 'TH-N60' && thk60.cards[0].succ, thk60.text);
 
 /**
  * **KP の3型式の後継は三菱の生産終了品（代替機種）の表どおりで、③はその1件だけ（検査8。D121）。**
@@ -3291,7 +3302,7 @@ check('TH-N20TAKP の②の注記が、S-N25 に組めるヒータ呼びが 22A 
 
 /**
  * **S-K65 の②の注記（検査10）。** K シリーズ専用の補助接点ユニット（UA-AX2140 など）は代替品が無い
- * （セールスとサービス 009 の原文）。S-N65 系に替えるとユニットを流用できないことは、同じ交換の手順の中の事実（設計 8章）。
+ * （セールスとサービス 009 の原文）。後継に替えるとユニットを流用できないことは、同じ交換の手順の中の事実（設計 8章）。
  */
 await legacyJump('S-K65');
 const sk65Note = await confirmNote();
