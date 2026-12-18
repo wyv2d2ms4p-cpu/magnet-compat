@@ -5540,5 +5540,360 @@
         "checkedAt": "2026-12-18"
       }
     }
+  },
+  {
+    "id": "FUJI-FW1",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "FW-1",
+    "series": "FCシリーズ 電磁開閉器",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SW18XA",
+    "note": "富士電機機器制御 Rep No.C25031（2026年3月10日）で生産終了：生産終了時期 2026年12月末日、ラストオーダは 2026年6月末日（当初の9月末から前倒し）、補用品なし。この形式で始まるすべての応用品を含む。代替品は SC-NEXTシリーズの SW18XA（同資料 添付資料3）。取付寸法は互換性なし（同表の「FWとの取付寸法の互換性」）なので、取付穴の加工か取付の変更が要るかを現物で確かめる。補助接点は 2a,1a1b,2b → 1a,1b（追加補助で2a1b,1a2bも可能）。サーマルリレー定格は 4-8A ~ 12-18A → 4-6A ~ 15-18A、素子数はどちらも 2,3。外形（幅×縦×奥行）は 75×108.5×85 → 43×125×78mm、主端子ねじは M4 → M3.5。操作コイルは AC。補助接点の構成・サーマルの素子数と定格・コイル電圧は、同じ形式の中で選んで発注するもので、この形式だけでは決まらないので登録していない。適用モータ容量は資料に記載が無い。",
+    "dims": {
+      "w": 75,
+      "h": 108.5,
+      "d": 85
+    },
+    "specs": {
+      "ratedCurrentA": 18
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25031（2026年3月10日）「電磁開閉器 FCシリーズ 一部機種の生産終了のお知らせ」p.1 の形式の欄「電磁開閉器：FW-1, 1S, 2S, 3, 4」と、添付資料3「FW-1 新旧比較表」（PDF p.4）の「形式」の行：現行品（FW）FW-1・代替品（SC-NEXT）SW18XA。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf",
+        "srcNote": "Rep No.C25031 添付資料3「FW-1 新旧比較表」（PDF p.4）の外形寸法(mm)：幅 75・縦 108.5・奥行 85。",
+        "checkedAt": "2026-12-19"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf",
+        "srcNote": "Rep No.C25031 添付資料3「FW-1 新旧比較表」（PDF p.4）の「定格使用電流(A) 200-240V,AC-3」：18A。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-FW1S",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "FW-1S",
+    "series": "FCシリーズ 電磁開閉器",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SW26XA",
+    "note": "富士電機機器制御 Rep No.C25031（2026年3月10日）で生産終了：生産終了時期 2026年12月末日、ラストオーダは 2026年6月末日（当初の9月末から前倒し）、補用品なし。この形式で始まるすべての応用品を含む。代替品は SC-NEXTシリーズの SW26XA（同資料 添付資料4）。取付寸法は互換性なし（同表の「FWとの取付寸法の互換性」）なので、取付穴の加工か取付の変更が要るかを現物で確かめる。補助接点は 2a,1a1b,2b → 1a,1b（追加補助で2a1b,1a2bも可能）。サーマルリレー定格は 13-20A ~ 20-26A → 12-18A ~ 20-26A、素子数はどちらも 2,3。外形（幅×縦×奥行）は 68×121×90.5 → 53×130×82mm、主端子ねじは M4 → M4。操作コイルは AC。補助接点の構成・サーマルの素子数と定格・コイル電圧は、同じ形式の中で選んで発注するもので、この形式だけでは決まらないので登録していない。適用モータ容量は資料に記載が無い。",
+    "dims": {
+      "w": 68,
+      "h": 121,
+      "d": 90.5
+    },
+    "specs": {
+      "ratedCurrentA": 26
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25031（2026年3月10日）「電磁開閉器 FCシリーズ 一部機種の生産終了のお知らせ」p.1 の形式の欄「電磁開閉器：FW-1, 1S, 2S, 3, 4」と、添付資料4「FW-1S 新旧比較表」（PDF p.5）の「形式」の行：現行品（FW）FW-1S・代替品（SC-NEXT）SW26XA。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf",
+        "srcNote": "Rep No.C25031 添付資料4「FW-1S 新旧比較表」（PDF p.5）の外形寸法(mm)：幅 68・縦 121・奥行 90.5。",
+        "checkedAt": "2026-12-19"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf",
+        "srcNote": "Rep No.C25031 添付資料4「FW-1S 新旧比較表」（PDF p.5）の「定格使用電流(A) 200-240V,AC-3」：26A。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-FW2S",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "FW-2S",
+    "series": "FCシリーズ 電磁開閉器",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SW38XA",
+    "note": "富士電機機器制御 Rep No.C25031（2026年3月10日）で生産終了：生産終了時期 2026年12月末日、ラストオーダは 2026年6月末日（当初の9月末から前倒し）、補用品なし。この形式で始まるすべての応用品を含む。代替品は SC-NEXTシリーズの SW38XA（同資料 添付資料5）。取付寸法は互換性なし（同表の「FWとの取付寸法の互換性」）なので、取付穴の加工か取付の変更が要るかを現物で確かめる。補助接点は 2a,1a1b,2b → 1a,1b（追加補助で2a1b,1a2bも可能）。サーマルリレー定格は 12-18A ~ 24-36A → 12-18A ~ 32-38A、素子数はどちらも 2,3。外形（幅×縦×奥行）は 78×138.5×91.5 → 53×130×82mm、主端子ねじは M5 → M4。操作コイルは AC。補助接点の構成・サーマルの素子数と定格・コイル電圧は、同じ形式の中で選んで発注するもので、この形式だけでは決まらないので登録していない。適用モータ容量は資料に記載が無い。",
+    "dims": {
+      "w": 78,
+      "h": 138.5,
+      "d": 91.5
+    },
+    "specs": {
+      "ratedCurrentA": 35
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25031（2026年3月10日）「電磁開閉器 FCシリーズ 一部機種の生産終了のお知らせ」p.1 の形式の欄「電磁開閉器：FW-1, 1S, 2S, 3, 4」と、添付資料5「FW-2S 新旧比較表」（PDF p.6）の「形式」の行：現行品（FW）FW-2S・代替品（SC-NEXT）SW38XA。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf",
+        "srcNote": "Rep No.C25031 添付資料5「FW-2S 新旧比較表」（PDF p.6）の外形寸法(mm)：幅 78・縦 138.5・奥行 91.5。",
+        "checkedAt": "2026-12-19"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf",
+        "srcNote": "Rep No.C25031 添付資料5「FW-2S 新旧比較表」（PDF p.6）の「定格使用電流(A) 200-240V,AC-3」：35A。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-FW3",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "FW-3",
+    "series": "FCシリーズ 電磁開閉器",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SW50XA",
+    "note": "富士電機機器制御 Rep No.C25031（2026年3月10日）で生産終了：生産終了時期 2026年12月末日、ラストオーダは 2026年6月末日（当初の9月末から前倒し）、補用品なし。この形式で始まるすべての応用品を含む。代替品は SC-NEXTシリーズの SW50XA（同資料 添付資料6）。取付寸法は互換性なし（同表の「FWとの取付寸法の互換性」）なので、取付穴の加工か取付の変更が要るかを現物で確かめる。補助接点は 2a,1a1b,2b → 1a1b（追加補助で2a2bも可能）。サーマルリレー定格は 24-36A ~ 34-50A → 24-36A ~ 44-54A、素子数はどちらも 2,3。外形（幅×縦×奥行）は 78×138.5×91.5 → 64×148×93mm、主端子ねじは M5 → M5。操作コイルは AC。補助接点の構成・サーマルの素子数と定格・コイル電圧は、同じ形式の中で選んで発注するもので、この形式だけでは決まらないので登録していない。適用モータ容量は資料に記載が無い。",
+    "dims": {
+      "w": 78,
+      "h": 138.5,
+      "d": 91.5
+    },
+    "specs": {
+      "ratedCurrentA": 50
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25031（2026年3月10日）「電磁開閉器 FCシリーズ 一部機種の生産終了のお知らせ」p.1 の形式の欄「電磁開閉器：FW-1, 1S, 2S, 3, 4」と、添付資料6「FW-3 新旧比較表」（PDF p.7）の「形式」の行：現行品（FW）FW-3・代替品（SC-NEXT）SW50XA。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf",
+        "srcNote": "Rep No.C25031 添付資料6「FW-3 新旧比較表」（PDF p.7）の外形寸法(mm)：幅 78・縦 138.5・奥行 91.5。",
+        "checkedAt": "2026-12-19"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf",
+        "srcNote": "Rep No.C25031 添付資料6「FW-3 新旧比較表」（PDF p.7）の「定格使用電流(A) 200-240V,AC-3」：50A。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-FW4",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "FW-4",
+    "series": "FCシリーズ 電磁開閉器",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SW65XA",
+    "note": "富士電機機器制御 Rep No.C25031（2026年3月10日）で生産終了：生産終了時期 2026年12月末日、ラストオーダは 2026年6月末日（当初の9月末から前倒し）、補用品なし。この形式で始まるすべての応用品を含む。代替品は SC-NEXTシリーズの SW65XA（同資料 添付資料7）。取付寸法は互換性なし（同表の「FWとの取付寸法の互換性」）なので、取付穴の加工か取付の変更が要るかを現物で確かめる。補助接点は 2a,1a1b,2b → 1a1b（追加補助で2a2bも可能）。サーマルリレー定格は 28-40A ~ 45-67A → 24-36A ~ 53-65A、素子数はどちらも 2,3。外形（幅×縦×奥行）は 90×175×109 → 64×148×93mm、主端子ねじは M6 → M5。操作コイルは AC。補助接点の構成・サーマルの素子数と定格・コイル電圧は、同じ形式の中で選んで発注するもので、この形式だけでは決まらないので登録していない。適用モータ容量は資料に記載が無い。",
+    "dims": {
+      "w": 90,
+      "h": 175,
+      "d": 109
+    },
+    "specs": {
+      "ratedCurrentA": 65
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25031（2026年3月10日）「電磁開閉器 FCシリーズ 一部機種の生産終了のお知らせ」p.1 の形式の欄「電磁開閉器：FW-1, 1S, 2S, 3, 4」と、添付資料7「FW-4 新旧比較表」（PDF p.8）の「形式」の行：現行品（FW）FW-4・代替品（SC-NEXT）SW65XA。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf",
+        "srcNote": "Rep No.C25031 添付資料7「FW-4 新旧比較表」（PDF p.8）の外形寸法(mm)：幅 90・縦 175・奥行 109。",
+        "checkedAt": "2026-12-19"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf",
+        "srcNote": "Rep No.C25031 添付資料7「FW-4 新旧比較表」（PDF p.8）の「定格使用電流(A) 200-240V,AC-3」：65A。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SW18XA",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW18XA",
+    "series": "SC-NEXTシリーズ 電磁開閉器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "交流操作形の電磁開閉器のシリーズ（フレーム 18X）。FW-1 の代替品（Rep No.C25031 添付資料3）で、FW との取付寸法は互換性なし。発注する形式は、コイル電圧・補助接点構成・サーマルリレーの素子数と定格で決まる。補助接点は 1a,1b（追加補助で2a1b,1a2bも可能）。サーマルリレーは素子数 2,3、定格 4-6A ~ 15-18A。基準機と同じ構成を選べるかを確かめる。外形（標準の構成）幅×縦×奥行 43×125×78mm（Rep No.C25031 の表。カタログ 62C1-J-0307c p.12 の電磁開閉器の欄では 45×125×78 で、幅が違う）。構成で外形が変わる形式があるので、外形はシリーズの値として持たない。",
+    "specs": {
+      "ratedCurrentA": 18,
+      "ratedPowerKW": 3.7
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ ラインアップ拡充のお知らせ」の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）p.12（PDF p.15）「標準機種一覧表」の形式・電磁開閉器・交流操作形の欄に SW18XA。旧形との対応は Rep No.C25031（2026年3月10日）（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf）添付資料3「FW-1 新旧比較表」（PDF p.4）の「形式」の行。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "シリーズ単位なので外形寸法（dims）は持たない。資料の値は note に書いた。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "カタログ 62C1-J-0307c p.12（PDF p.15）「標準機種一覧表」の 定格（JIS・JEM規格準拠）AC-3, AC-3e 200-240V の欄：3.7kW・18A。電流は Rep No.C25031 添付資料3「FW-1 新旧比較表」（PDF p.4）の「定格使用電流(A) 200-240V,AC-3」18A と同じ。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SW26XA",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW26XA",
+    "series": "SC-NEXTシリーズ 電磁開閉器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "交流操作形の電磁開閉器のシリーズ（フレーム 26X）。FW-1S の代替品（Rep No.C25031 添付資料4）で、FW との取付寸法は互換性なし。発注する形式は、コイル電圧・補助接点構成・サーマルリレーの素子数と定格で決まる。補助接点は 1a,1b（追加補助で2a1b,1a2bも可能）。サーマルリレーは素子数 2,3、定格 12-18A ~ 20-26A。基準機と同じ構成を選べるかを確かめる。外形（標準の構成）幅×縦×奥行 53×130×82mm（Rep No.C25031 の表。カタログ 62C1-J-0307c p.13 の電磁開閉器の欄も同じ）。構成で外形が変わる形式があるので、外形はシリーズの値として持たない。",
+    "specs": {
+      "ratedCurrentA": 26,
+      "ratedPowerKW": 5.5
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ ラインアップ拡充のお知らせ」の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）p.13（PDF p.16）「標準機種一覧表」の形式・電磁開閉器・交流操作形の欄に SW26XA。旧形との対応は Rep No.C25031（2026年3月10日）（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf）添付資料4「FW-1S 新旧比較表」（PDF p.5）の「形式」の行。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "シリーズ単位なので外形寸法（dims）は持たない。資料の値は note に書いた。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "カタログ 62C1-J-0307c p.13（PDF p.16）「標準機種一覧表」の 定格（JIS・JEM規格準拠）AC-3, AC-3e 200-240V の欄：5.5kW・26A。電流は Rep No.C25031 添付資料4「FW-1S 新旧比較表」（PDF p.5）の「定格使用電流(A) 200-240V,AC-3」26A と同じ。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SW38XA",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW38XA",
+    "series": "SC-NEXTシリーズ 電磁開閉器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "交流操作形の電磁開閉器のシリーズ（フレーム 38X）。FW-2S の代替品（Rep No.C25031 添付資料5）で、FW との取付寸法は互換性なし。発注する形式は、コイル電圧・補助接点構成・サーマルリレーの素子数と定格で決まる。補助接点は 1a,1b（追加補助で2a1b,1a2bも可能）。サーマルリレーは素子数 2,3、定格 12-18A ~ 32-38A。基準機と同じ構成を選べるかを確かめる。外形（標準の構成）幅×縦×奥行 53×130×82mm（Rep No.C25031 の表。カタログ 62C1-J-0307c p.13 の電磁開閉器の欄も同じ）。構成で外形が変わる形式があるので、外形はシリーズの値として持たない。",
+    "specs": {
+      "ratedCurrentA": 35,
+      "ratedPowerKW": 7.5
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ ラインアップ拡充のお知らせ」の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）p.13（PDF p.16）「標準機種一覧表」の形式・電磁開閉器・交流操作形の欄に SW38XA。旧形との対応は Rep No.C25031（2026年3月10日）（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf）添付資料5「FW-2S 新旧比較表」（PDF p.6）の「形式」の行。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "シリーズ単位なので外形寸法（dims）は持たない。資料の値は note に書いた。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "カタログ 62C1-J-0307c p.13（PDF p.16）「標準機種一覧表」の 定格（JIS・JEM規格準拠）AC-3, AC-3e 200-240V の欄：7.5kW・35A。電流は Rep No.C25031 添付資料5「FW-2S 新旧比較表」（PDF p.6）の「定格使用電流(A) 200-240V,AC-3」35A と同じ。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SW50XA",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW50XA",
+    "series": "SC-NEXTシリーズ 電磁開閉器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "交流操作形の電磁開閉器のシリーズ（フレーム 50X）。FW-3 の代替品（Rep No.C25031 添付資料6）で、FW との取付寸法は互換性なし。発注する形式は、コイル電圧・補助接点構成・サーマルリレーの素子数と定格で決まる。補助接点は 1a1b（追加補助で2a2bも可能）。サーマルリレーは素子数 2,3、定格 24-36A ~ 44-54A。基準機と同じ構成を選べるかを確かめる。外形（標準の構成）幅×縦×奥行 64×148×93mm（Rep No.C25031 の表。カタログ 62C1-J-0307c p.13 の電磁開閉器の欄も同じ）。構成で外形が変わる形式があるので、外形はシリーズの値として持たない。",
+    "specs": {
+      "ratedCurrentA": 50,
+      "ratedPowerKW": 11
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ ラインアップ拡充のお知らせ」の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）p.13（PDF p.16）「標準機種一覧表」の形式・電磁開閉器・交流操作形の欄に SW50XA。旧形との対応は Rep No.C25031（2026年3月10日）（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf）添付資料6「FW-3 新旧比較表」（PDF p.7）の「形式」の行。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "シリーズ単位なので外形寸法（dims）は持たない。資料の値は note に書いた。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "カタログ 62C1-J-0307c p.13（PDF p.16）「標準機種一覧表」の 定格（JIS・JEM規格準拠）AC-3, AC-3e 200-240V の欄：11kW・50A。電流は Rep No.C25031 添付資料6「FW-3 新旧比較表」（PDF p.7）の「定格使用電流(A) 200-240V,AC-3」50A と同じ。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SW65XA",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW65XA",
+    "series": "SC-NEXTシリーズ 電磁開閉器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "交流操作形の電磁開閉器のシリーズ（フレーム 65X）。FW-4 の代替品（Rep No.C25031 添付資料7）で、FW との取付寸法は互換性なし。発注する形式は、コイル電圧・補助接点構成・サーマルリレーの素子数と定格で決まる。補助接点は 1a1b（追加補助で2a2bも可能）。サーマルリレーは素子数 2,3、定格 24-36A ~ 53-65A。基準機と同じ構成を選べるかを確かめる。外形（標準の構成）幅×縦×奥行 64×148×93mm（Rep No.C25031 の表。カタログ 62C1-J-0307c p.13 の電磁開閉器の欄も同じ）。構成で外形が変わる形式があるので、外形はシリーズの値として持たない。",
+    "specs": {
+      "ratedCurrentA": 65,
+      "ratedPowerKW": 15
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ ラインアップ拡充のお知らせ」の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）p.13（PDF p.16）「標準機種一覧表」の形式・電磁開閉器・交流操作形の欄に SW65XA。旧形との対応は Rep No.C25031（2026年3月10日）（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf）添付資料7「FW-4 新旧比較表」（PDF p.8）の「形式」の行。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "シリーズ単位なので外形寸法（dims）は持たない。資料の値は note に書いた。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "カタログ 62C1-J-0307c p.13（PDF p.16）「標準機種一覧表」の 定格（JIS・JEM規格準拠）AC-3, AC-3e 200-240V の欄：15kW・65A。電流は Rep No.C25031 添付資料7「FW-4 新旧比較表」（PDF p.8）の「定格使用電流(A) 200-240V,AC-3」65A と同じ。",
+        "checkedAt": "2026-12-19"
+      }
+    }
   }
 ]

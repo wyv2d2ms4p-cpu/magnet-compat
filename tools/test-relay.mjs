@@ -2,11 +2,13 @@
  * リレー（`relay`）の候補の条件と段の振り分けの検査。
  *
  * 設計は `docs/design-photo-batch-2026-12-13.md` 7章（D110）。守っていること：
- * - 登録した型式は 7-1 の4件・MM2XP-JE・三菱 SR-N 系の旧形と代替（D120 順番表8）・富士 HH63/HH64 と代替の IDEC RH・富士 RN（同18）だけ（多くても少なくても落ちる。
+ * - 登録した型式は 7-1 の4件・MM2XP-JE・三菱 SR-N 系の旧形と代替（D120 順番表8）・富士 HH63/HH64 と代替の IDEC RH・富士 RN（同18）・富士 HH22P/HH23P の鉄道車両向け特殊品（同21）だけ（多くても少なくても落ちる。
  *   写真に無い構成の型式を作っていない。三菱は生産終了品〔代替機種〕の表に1行ずつ載る形名だけ）
  * - 三菱の旧形の後継は、表の代替品と1本ずつ一致する（`MIT_SR_SUCCESSORS`）
  * - 富士 HH63・HH64 の後継は、富士の資料が挙げる IDEC の形式と1本ずつ一致する（`FUJI_HH_SUCCESSORS`。D120 順番表18）。
  *   富士 RN は代替（オムロン）を後継にせず、資料の代替形名を note に持つ（`FUJI_RN_ALTERNATIVES`）
+ * - 富士 HH22P・HH23P の鉄道車両向け特殊品は、代替 RL3600号リレーを後継にせず、表の形式を note に持つ（`FUJI_HH2_ALTERNATIVES`）。
+ *   資料に適用ソケットが無いので取付の値を持たず、どの段にも出ない
  * - MM2XP-JE は銘板の情報（コイル AC220V）だけで登録し、資料で確かめられない値（取付・接点・定格・極性・外形・シリーズ名）を持たない
  * - 候補にする条件（取付の形・コイル・接点がまかなえる）を満たさない組は、どの段にも出ない
  * - 接点のまかなえる式 `max(0, 基準a−候補a) + max(0, 基準b−候補b) + 基準c ≤ 候補c` の境界（基準の c は 7-3 で足した）
@@ -113,17 +115,46 @@ const FUJI_RN_ALTERNATIVES = [
   'RN4040-DB→G7Z-4A DC12V', 'RN4040-DE→G7Z-4A DC24V', 'RN4031-DB→G7Z-3A1B DC12V', 'RN4031-DE→G7Z-3A1B DC24V',
   'RN4022-DB→G7Z-2A2B DC12V', 'RN4022-DE→G7Z-2A2B DC24V',
 ];
+/**
+ * 同 Rep No.C17001A 添付資料1「形式置換え表」（D120 順番表21。2026-12-19 に読んだ）。`形式 コイル→RL3600号リレーの形式`。
+ * 表は No.1〜54 の54行だが、空白・コンマ・「コイル」の有無など書き方だけが違う行（例：No.8・9・10）は、形式・コイル定格・仕様・
+ * 代替がすべて同じなので1件にまとめ、44件にした。別々に登録すると、同じ品が複数の型式として並ぶ。
+ * 矢印は表の欄の違い：`→` は「置換え形式」（仕様が同じ）、`⇢` は「代替候補形式」（「置換え形式」は無しで、仕様が違う）。
+ * 取り違えると、接点の種類や付属品の違う形式を同じ仕様として案内してしまうので、分けて照合する。
+ * RL3600 の外形・ソケット・接点の定格は公式のカタログで確かめられていないので、後継にしない（D120 本文）。
+ */
+const FUJI_HH2_ALTERNATIVES = [
+  'HH22PN/023 AC100V⇢RL3602B-1', 'HH22PN/023 DC24V⇢RL3601A-3', 'HH22PW-F/023 AC100V⇢RL3602B-1',
+  'HH22PW-F/023 DC24V⇢RL3601B-3', 'HH23PN/023 DC24V⇢RL3603A-3', 'HH23PN-F/023 AC100V⇢RL3607A-1',
+  'HH23PN-F/023 DC100V⇢RL3606A-1', 'HH23PN-F/023 DC24V⇢RL3606A-3', 'HH23PN-L/023 DC24V⇢RL3606A-3',
+  'HH23PN-FL/023 DC24V⇢RL3606A-3', 'HH23PN-FJ/023 DC24V⇢RL3606A-3', 'HH23PW-F/023 DC100V⇢RL3606A-1',
+  'HH23PW-F/023 DC12V⇢RL3603B-4', 'HH23PW-F/023 DC24V⇢RL3606B-3', 'HH23PW-FL/023 DC24V⇢RL3606B-3',
+  'HH23PW-FJ/023 DC24V⇢RL3606B-3', 'HH23PW-JF/023 DC24V⇢RL3606B-3', 'HH23PW-JL/023 DC24V⇢RL3606B-3',
+  'HH23PW-FJL/023 DC24V→RL3606B-3', 'HH23PW-JFL/023 DC24V→RL3606B-3', 'HH23PW-JFL/023 AC100V⇢RL3604B-1',
+  'HH23PW-J/031 DC100V→RL3603B-1', 'HH23PW-JL/031 DC100V⇢RL3606B-1', 'HH23PW-JFL/031 DC100V→RL3606B-1',
+  'HH23PW-JFL/031 DC24V→RL3606B-3', 'HH23PW-JFL/031 DC50V⇢RL3603B-2', 'HH23PN-J/040 DC12V→RL3603A-4',
+  'HH23PN-J/040 DC24V→RL3603A-3', 'HH23PN-J/040 DC50V→RL3603A-2', 'HH23PN-J/040 DC100V→RL3603A-1',
+  'HH23PW-J/040 DC12V→RL3603B-4', 'HH23PW-J/040 DC24V→RL3603B-3', 'HH23PW-J/040 DC50V→RL3603B-2',
+  'HH23PW-J/040 DC100V→RL3603B-1', 'HH22PW-J/043 AC100V→RL3602B-1', 'HH22PW-J/043 DC12V→RL3601B-4',
+  'HH22PW-J/043 DC24V→RL3601B-3', 'HH22PW-J/043 DC50V→RL3601B-2', 'HH22PW-J/043 DC100V→RL3601B-1',
+  'HH22PW-FLJ/043 DC24V→RL3605B-3', 'HH23PW-J/043 AC100V→RL3604B-1', 'HH23PW-LJ/043 DC24V⇢RL3606B-3',
+  'HH23PW-FLJ/043 DC24V→RL3606B-3', 'HH23PW-FLJ/043 DC100V→RL3606B-1',
+];
 const hhPairs = FUJI_HH_SUCCESSORS.map((p) => p.split('→'));
 const rnPairs = FUJI_RN_ALTERNATIVES.map((p) => p.split('→'));
 // HH は「HH63P DC24V」の形。id は電圧の V を落とす（FUJI-HH63P-DC24）
 const hhId = (model) => `FUJI-${model.split(' ')[0].replace('-', '')}-${model.split(' ')[1].replace(/V$/, '')}`;
 const idecId = (model) => `IDEC-${model.replace('-', '')}`;
 const rnId = (model) => `FUJI-${model.replace('-', '')}`;
+const hh2Pairs = FUJI_HH2_ALTERNATIVES.map((p) => { const [from, to] = p.split(/[→⇢]/); return { from, to, same: p.includes('→') }; });
+// HH2 は「HH23PW-F/023 DC24V」の形。id は FUJI-HH23PWF-023-DC24
+const hh2Id = (model) => `FUJI-${model.replace('-', '').replace('/', '-').replace(' ', '-').replace(/V$/, '')}`;
+const HH2_IDS = hh2Pairs.map(({ from }) => hh2Id(from));
 const HH_IDS = hhPairs.map(([from]) => hhId(from));
 const IDEC_IDS = hhPairs.map(([, to]) => idecId(to));
 const RN_IDS = rnPairs.map(([from]) => rnId(from));
-const WANT_IDS = [...FIRST_IDS, ...MIT_OLD_IDS, ...MIT_NEW_IDS, ...HH_IDS, ...IDEC_IDS, ...RN_IDS];
-check(`登録は ${WANT_IDS.length} 件（D110 の4件・MM2XP-JE・三菱の旧形 ${MIT_OLD_IDS.length} 件・代替 ${MIT_NEW_IDS.length} 件・富士 HH63/HH64 ${HH_IDS.length} 件・代替の IDEC RH ${IDEC_IDS.length} 件・富士 RN ${RN_IDS.length} 件）で、id は宣言どおり（登録順）`,
+const WANT_IDS = [...FIRST_IDS, ...MIT_OLD_IDS, ...MIT_NEW_IDS, ...HH_IDS, ...IDEC_IDS, ...RN_IDS, ...HH2_IDS];
+check(`登録は ${WANT_IDS.length} 件（D110 の4件・MM2XP-JE・三菱の旧形 ${MIT_OLD_IDS.length} 件・代替 ${MIT_NEW_IDS.length} 件・富士 HH63/HH64 ${HH_IDS.length} 件・代替の IDEC RH ${IDEC_IDS.length} 件・富士 RN ${RN_IDS.length} 件・富士 HH22P/HH23P 特殊品 ${HH2_IDS.length} 件）で、id は宣言どおり（登録順）`,
   JSON.stringify(all.map((d) => d.id)) === JSON.stringify(WANT_IDS),
   `宣言に無い: ${all.map((d) => d.id).filter((id) => !WANT_IDS.includes(id)).join('・')} ／ data に無い: ${WANT_IDS.filter((id) => !byId.has(id)).join('・')}`);
 check('5件がそろっている（以下の検査の前提）', !!(SH_4A && SH_2A2B && SCH4XG && MY4ZN && MM2XP));
@@ -147,15 +178,16 @@ check('5件がそろっている（以下の検査の前提）', !!(SH_4A && SH_
 
 {
   // 型式単位のレコードは、候補の条件に使う3つ（取付・コイル・接点）を必ず持つ。欠けると黙って0件になる。
-  // 例外は銘板の情報だけで登録した MM2XP-JE の1件だけで、名指しで外す（上の検査が、持たないことを確かめている）
-  const single = all.filter((d) => !isSeriesScope(d) && d !== MM2XP);
+  // 例外は、銘板の情報だけで登録した MM2XP-JE（上の検査が、持たないことを確かめている）と、資料に適用ソケットの無い
+  // 富士 HH22P・HH23P の特殊品（下の検査が、接点とコイルを持ち取付だけを持たないことを確かめている）。どちらも id で名指しで外す
+  const single = all.filter((d) => !isSeriesScope(d) && d !== MM2XP && !HH2_IDS.includes(d.id));
   const bad = single.filter((d) => {
     const s = d.specs || {};
     const mounts = [Array.isArray(s.sockets) && s.sockets.length > 0, Array.isArray(s.mountHolePatterns) && s.mountHolePatterns.length > 0]
       .filter(Boolean).length;
     return !contactsOf(d) || typeof s.coilVoltage !== 'string' || !s.coilVoltage || mounts !== 1;
   });
-  check(`型式単位の ${single.length} 件（MM2XP-JE を除く）はすべて、接点の数 a・b・c（整数）・コイルの表記・取付の形（適用ソケットか取付穴のどちらか一方）を持つ`,
+  check(`型式単位の ${single.length} 件（MM2XP-JE と富士 HH22P/HH23P 特殊品を除く）はすべて、接点の数 a・b・c（整数）・コイルの表記・取付の形（適用ソケットか取付穴のどちらか一方）を持つ`,
     single.length === 3 + HH_IDS.length + IDEC_IDS.length + RN_IDS.length && bad.length === 0, bad.map((d) => d.model).join('・'));
   const series = all.filter(isSeriesScope);
   // 三菱の SR 系は、形名だけではコイル電圧と接点の構成が決まらない（仕様ページの接点構成が複数・コイル電圧の記載なし）ので
@@ -252,6 +284,27 @@ check('5件がそろっている（以下の検査の前提）', !!(SH_4A && SH_
     srcBad.length === 0, srcBad.map((d) => d?.model).join('・'));
 }
 
+{
+  /*
+   * 富士 HH22P・HH23P の鉄道車両向け特殊品（D120 順番表21）。取付の値（適用ソケット）を足すと、接点の材質（銀・金メッキ）や
+   * 付属品の違う形式どうしが「判定条件がすべて一致」に出る。資料で確かめていない標準品のソケットを後から写したときに、ここで止める。
+   */
+  const bad = hh2Pairs.filter(({ from, to, same }) => {
+    const d = byId.get(hh2Id(from));
+    const k = contactsOf(d);
+    const said = same ? `「置換え形式」は ${to}（` : `「置換え形式」は無しで、「代替候補形式」が ${to}（今の形式と仕様が異なる：`;
+    return !d || d.model !== from || d.maker !== '富士電機' || d.discontinued !== true || 'successorId' in d || 'dims' in d
+      || JSON.stringify(Object.keys(d.specs).sort()) !== JSON.stringify(['coilVoltage', 'contacts'])
+      || !k || `${k.a}${k.b}${k.c}` !== `00${from[3]}` || d.specs.coilVoltage !== from.split(' ')[1]
+      || !d.note.includes(said) || !d.note.includes('Rep No.C17001A') || !d.note.includes('生産中止時期 2018年3月末日')
+      || ['model', 'specs'].some((e) => d.evidence?.[e]?.state !== 'verified'
+        || d.evidence[e].srcUrl !== 'https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_AUG_C17001A.pdf');
+  });
+  const inData = all.filter((d) => d.maker === '富士電機' && d.model.startsWith('HH2'));
+  check(`富士 HH22P・HH23P 特殊品の ${HH2_IDS.length} 件は生産終了で、後継・取付・外形を持たず、Rep No.C17001A の RL3600 の形式を「置換え形式」「代替候補形式」の別ごと note に持つ（形式の記号と接点・コイルも一致。宣言に無い HH2 0 件）`,
+    HH2_IDS.length === 44 && bad.length === 0 && inData.length === HH2_IDS.length, bad.map((p) => p.from).join('・'));
+}
+
 /** 全型式で段を作る。例外（`todoOrder` の抜けなど）はここで1回だけ拾う */
 let tiersError = '';
 const tiersById = new Map(all.map((m) => {
@@ -273,6 +326,7 @@ for (const m of all) for (const t of Object.keys(edges)) for (const c of tiersBy
  * - SH-4/G の 4a と 2a2b は、どちらも c 接点を持たず、互いの b・a をまかなえない（下の検査）
  * - MY4ZN DC24 はソケット形で、SH-4/G は取付穴形（取付の形が違う）
  * - SCH4XG と三菱の SR 系はシリーズ単位で、コアが基準にも候補にもしない（`computeCompatibles`・`tiersOf`）
+ * - 富士 HH22P・HH23P の特殊品は取付の値を持たないので、コイルと接点が同じ形式どうしも出ない
  * - MM2XP-JE は取付と接点の値を持たないので、どの組でも候補の条件を満たさない（値が片方に無い組は出さない）
  * 型式が増えて本数が変わったら、この期待値を理由ごと直す。
  */
