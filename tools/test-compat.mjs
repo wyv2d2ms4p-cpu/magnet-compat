@@ -1155,6 +1155,33 @@ const twoElementBad = TWO_ELEMENT.filter(([from, to]) => {
 check(`2素子のサーマル（${TWO_ELEMENT.map((p) => p.join(' → ')).join('・')}）は、旧形も後継の代替も保護方式 1E を持つ（D120 追記9）`,
   twoElementBad.length === 0, twoElementBad.join(' '));
 
+/* ---- 16. ケースカバー付・押しボタン付の電磁開閉器（D120 追記16） ---- */
+
+/**
+ * 同じ値どうしだけを比べる。片方だけが項目を持つ組を出すと、ケースの付いた開閉器の代わりに、
+ * 電流の近いケースの無い開閉器が並ぶ（12A の FW-0C なら 11A・13A の開閉器がすべて窓に入る）。
+ * 窓に入る相手が実在することまで見るのは、電流で外れているだけなのに「分けた」と PASS しないため。
+ */
+const starters = devicesOf('starter');
+const starterCat = getCategory('starter');
+const enclosureOf = (d) => d.specs?.enclosure ?? null;
+const enclosedStarters = starters.filter((d) => enclosureOf(d) !== null);
+const enclosurePairs = starters.flatMap((m) => computeCompatibles(m, starterCat).map((c) => [m, c]));
+const enclosureMixed = enclosurePairs.filter(([m, c]) => !c.isSuccessor && enclosureOf(m) !== enclosureOf(c)).map(([m, c]) => `${m.model} に ${c.model}`);
+const inWindowWithout = starters.filter((d) => enclosureOf(d) === null && Math.abs((d.specs?.ratedCurrentA ?? Infinity) - 12) <= 1);
+const enclosureKept = enclosurePairs.filter(([m, c]) => !c.isSuccessor && enclosureOf(m) !== null && enclosureOf(m) === enclosureOf(c));
+check(`ケース・押しボタンの有無を持つ電磁開閉器 ${enclosedStarters.length} 件は、後継以外では同じ値の型式とだけ候補になる（電流の近い、項目の無い電磁開閉器 ${inWindowWithout.length} 件は混ざらない。同じ値の組は ${enclosureKept.length} 組出る。D120 追記16）`,
+  enclosedStarters.length > 0 && inWindowWithout.length > 0 && enclosureKept.length > 0 && enclosureMixed.length === 0, enclosureMixed.slice(0, 5).join(' / '));
+
+/** 後継は有無が違っても通す。メーカー公表の後継まで落とすと、替える先が1件も出なくなる。登録に無い組なので写しを作って見る。 */
+const enclosureBase = enclosedStarters[0];
+const enclosureSucc = enclosureBase && store.byId.get(enclosureBase.successorId);
+check('電磁開閉器の後継は、ケース・押しボタンの有無が違っても gate を通り、後継でなければ通らない（D120 追記16）',
+  !!enclosureSucc
+    && starterCat.gate({ ...enclosureSucc, specs: { ratedCurrentA: 13 } }, enclosureBase) === true
+    && starterCat.gate({ ...enclosureSucc, id: 'X', specs: { ratedCurrentA: 13 } }, enclosureBase) === false
+    && starterCat.gate(enclosureBase, { ...enclosureSucc, specs: { ratedCurrentA: 13 } }) === false);
+
 console.log('');
 if (failures.length) {
   console.error(`互換判定テスト失敗: ${failures.length} / ${n} 項目が NG`);

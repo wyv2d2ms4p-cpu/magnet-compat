@@ -5895,5 +5895,229 @@
         "checkedAt": "2026-12-19"
       }
     }
+  },
+  {
+    "id": "FUJI-FW0C",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "FW-0C",
+    "series": "FCシリーズ 電磁開閉器（ケースカバー付）",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SW12XAC",
+    "note": "ケースカバー付の電磁開閉器。富士電機機器制御 Rep No.C25031（2026年3月10日）で生産終了：生産終了時期 2026年12月末日、ラストオーダは 2026年6月末日（当初の9月末から前倒し）、補用品なし。この形式で始まるすべての応用品を含む。代替品は SC-NEXTシリーズの SW12XAC（同資料 添付資料1。表は FW-0C,0SC を1つの欄にまとめていて、FW-0C と FW-0SC の違いは書かれていない）。取付寸法は互換性なし（同表の「FWとの取付寸法の互換性」）なので、取付穴の加工か取付の変更が要るかを現物で確かめる。定格使用電流は 12A → 13A。補助接点は 1a,1b → 1a,1b。サーマルリレー定格はどちらも 0.24-0.36A ~ 9-13A、素子数はどちらも 2,3。ケース材料はどちらも プラスチック。外形（幅×縦×奥行）は 71×120×79 → 76×165×94mm で、代替品のほうが大きい。主端子ねじはどちらも M3.5。操作コイルは AC。サーマルの素子数と定格・コイル電圧は、同じ形式の中で選んで発注するもので、この形式だけでは決まらないので登録していない。適用モータ容量は資料に記載が無い。候補は、同じケースカバー付の電磁開閉器だけを出す（D120 追記16）。",
+    "dims": {
+      "w": 71,
+      "h": 120,
+      "d": 79
+    },
+    "specs": {
+      "ratedCurrentA": 12,
+      "enclosure": "ケースカバー付"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25031（2026年3月10日）「電磁開閉器 FCシリーズ 一部機種の生産終了のお知らせ」p.1 の形式の欄「電磁開閉器（ケースカバー付）：FW-0C, 0SC, 1C, 1SC, 2SC, 3C, 4C」と、添付資料1「FW-0C,0SC 新旧比較表」（PDF p.2）の「形式」の行：現行品（FW）FW-0C,0SC・代替品（SC-NEXT）SW12XAC。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf",
+        "srcNote": "Rep No.C25031 添付資料1「FW-0C,0SC 新旧比較表」（PDF p.2）の外形寸法(mm)：幅 71・縦 120・奥行 79（FW-0C,0SC 共通の欄）。",
+        "checkedAt": "2026-12-19"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf",
+        "srcNote": "Rep No.C25031 添付資料1「FW-0C,0SC 新旧比較表」（PDF p.2）の「定格使用電流(A) 200-240V,AC-3」：12A（FW-0C,0SC 共通の欄）。ケースカバー付であることは p.1 の形式の欄の分け方による。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-FW0SC",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "FW-0SC",
+    "series": "FCシリーズ 電磁開閉器（ケースカバー付）",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SW12XAC",
+    "note": "ケースカバー付の電磁開閉器。富士電機機器制御 Rep No.C25031（2026年3月10日）で生産終了：生産終了時期 2026年12月末日、ラストオーダは 2026年6月末日（当初の9月末から前倒し）、補用品なし。この形式で始まるすべての応用品を含む。代替品は SC-NEXTシリーズの SW12XAC（同資料 添付資料1。表は FW-0C,0SC を1つの欄にまとめていて、FW-0C と FW-0SC の違いは書かれていない）。取付寸法は互換性なし（同表の「FWとの取付寸法の互換性」）なので、取付穴の加工か取付の変更が要るかを現物で確かめる。定格使用電流は 12A → 13A。補助接点は 1a,1b → 1a,1b。サーマルリレー定格はどちらも 0.24-0.36A ~ 9-13A、素子数はどちらも 2,3。ケース材料はどちらも プラスチック。外形（幅×縦×奥行）は 71×120×79 → 76×165×94mm で、代替品のほうが大きい。主端子ねじはどちらも M3.5。操作コイルは AC。サーマルの素子数と定格・コイル電圧は、同じ形式の中で選んで発注するもので、この形式だけでは決まらないので登録していない。適用モータ容量は資料に記載が無い。候補は、同じケースカバー付の電磁開閉器だけを出す（D120 追記16）。",
+    "dims": {
+      "w": 71,
+      "h": 120,
+      "d": 79
+    },
+    "specs": {
+      "ratedCurrentA": 12,
+      "enclosure": "ケースカバー付"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25031（2026年3月10日）「電磁開閉器 FCシリーズ 一部機種の生産終了のお知らせ」p.1 の形式の欄「電磁開閉器（ケースカバー付）：FW-0C, 0SC, 1C, 1SC, 2SC, 3C, 4C」と、添付資料1「FW-0C,0SC 新旧比較表」（PDF p.2）の「形式」の行：現行品（FW）FW-0C,0SC・代替品（SC-NEXT）SW12XAC。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf",
+        "srcNote": "Rep No.C25031 添付資料1「FW-0C,0SC 新旧比較表」（PDF p.2）の外形寸法(mm)：幅 71・縦 120・奥行 79（FW-0C,0SC 共通の欄）。",
+        "checkedAt": "2026-12-19"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf",
+        "srcNote": "Rep No.C25031 添付資料1「FW-0C,0SC 新旧比較表」（PDF p.2）の「定格使用電流(A) 200-240V,AC-3」：12A（FW-0C,0SC 共通の欄）。ケースカバー付であることは p.1 の形式の欄の分け方による。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-FW0P",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "FW-0P",
+    "series": "FCシリーズ 押しボタン付電磁開閉器",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SW12XAP",
+    "note": "押しボタン付の電磁開閉器。富士電機機器制御 Rep No.C25031（2026年3月10日）で生産終了：生産終了時期 2026年12月末日、ラストオーダは 2026年6月末日（当初の9月末から前倒し）、補用品なし。この形式で始まるすべての応用品を含む。代替品は SC-NEXTシリーズの SW12XAP（同資料 添付資料2。表は FW-0P,0SP を1つの欄にまとめていて、FW-0P と FW-0SP の違いは書かれていない）。取付寸法は互換性なし（同表の「FWとの取付寸法の互換性」）なので、取付穴の加工か取付の変更が要るかを現物で確かめる。定格使用電流は 12A → 13A。補助接点は、旧形の欄が「-」、代替品は 1a。サーマルリレー定格はどちらも 0.24-0.36A ~ 9-13A、素子数はどちらも 2,3。ケース材料はどちらも プラスチック。外形（幅×縦×奥行）は 81.5×147.5×93 → 90×200×125mm で、代替品のほうが大きい。主端子ねじはどちらも M3.5。操作コイルは AC。サーマルの素子数と定格・コイル電圧は、同じ形式の中で選んで発注するもので、この形式だけでは決まらないので登録していない。適用モータ容量は資料に記載が無い。候補は、同じ押しボタン付の電磁開閉器だけを出す（D120 追記16）。",
+    "dims": {
+      "w": 81.5,
+      "h": 147.5,
+      "d": 93
+    },
+    "specs": {
+      "ratedCurrentA": 12,
+      "enclosure": "押しボタン付"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25031（2026年3月10日）「電磁開閉器 FCシリーズ 一部機種の生産終了のお知らせ」p.1 の形式の欄「押しボタン付電磁開閉器：FW-0P, 0SP, 1P」と、添付資料2「FW-0P,0SP 新旧比較表」（PDF p.3）の「形式」の行：現行品（FW）FW-0P,0SP・代替品（SC-NEXT）SW12XAP。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf",
+        "srcNote": "Rep No.C25031 添付資料2「FW-0P,0SP 新旧比較表」（PDF p.3）の外形寸法(mm)：幅 81.5・縦 147.5・奥行 93（FW-0P,0SP 共通の欄）。",
+        "checkedAt": "2026-12-19"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf",
+        "srcNote": "Rep No.C25031 添付資料2「FW-0P,0SP 新旧比較表」（PDF p.3）の「定格使用電流(A) 200-240V,AC-3」：12A（FW-0P,0SP 共通の欄）。押しボタン付であることは p.1 の形式の欄の分け方による。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-FW0SP",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "FW-0SP",
+    "series": "FCシリーズ 押しボタン付電磁開閉器",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SW12XAP",
+    "note": "押しボタン付の電磁開閉器。富士電機機器制御 Rep No.C25031（2026年3月10日）で生産終了：生産終了時期 2026年12月末日、ラストオーダは 2026年6月末日（当初の9月末から前倒し）、補用品なし。この形式で始まるすべての応用品を含む。代替品は SC-NEXTシリーズの SW12XAP（同資料 添付資料2。表は FW-0P,0SP を1つの欄にまとめていて、FW-0P と FW-0SP の違いは書かれていない）。取付寸法は互換性なし（同表の「FWとの取付寸法の互換性」）なので、取付穴の加工か取付の変更が要るかを現物で確かめる。定格使用電流は 12A → 13A。補助接点は、旧形の欄が「-」、代替品は 1a。サーマルリレー定格はどちらも 0.24-0.36A ~ 9-13A、素子数はどちらも 2,3。ケース材料はどちらも プラスチック。外形（幅×縦×奥行）は 81.5×147.5×93 → 90×200×125mm で、代替品のほうが大きい。主端子ねじはどちらも M3.5。操作コイルは AC。サーマルの素子数と定格・コイル電圧は、同じ形式の中で選んで発注するもので、この形式だけでは決まらないので登録していない。適用モータ容量は資料に記載が無い。候補は、同じ押しボタン付の電磁開閉器だけを出す（D120 追記16）。",
+    "dims": {
+      "w": 81.5,
+      "h": 147.5,
+      "d": 93
+    },
+    "specs": {
+      "ratedCurrentA": 12,
+      "enclosure": "押しボタン付"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25031（2026年3月10日）「電磁開閉器 FCシリーズ 一部機種の生産終了のお知らせ」p.1 の形式の欄「押しボタン付電磁開閉器：FW-0P, 0SP, 1P」と、添付資料2「FW-0P,0SP 新旧比較表」（PDF p.3）の「形式」の行：現行品（FW）FW-0P,0SP・代替品（SC-NEXT）SW12XAP。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf",
+        "srcNote": "Rep No.C25031 添付資料2「FW-0P,0SP 新旧比較表」（PDF p.3）の外形寸法(mm)：幅 81.5・縦 147.5・奥行 93（FW-0P,0SP 共通の欄）。",
+        "checkedAt": "2026-12-19"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf",
+        "srcNote": "Rep No.C25031 添付資料2「FW-0P,0SP 新旧比較表」（PDF p.3）の「定格使用電流(A) 200-240V,AC-3」：12A（FW-0P,0SP 共通の欄）。押しボタン付であることは p.1 の形式の欄の分け方による。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SW12XAC",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW12XAC",
+    "series": "SC-NEXTシリーズ 電磁開閉器（ケースカバー付）",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "ケースカバー付の電磁開閉器のシリーズ（交流操作形）。FW-0C・FW-0SC の代替品（Rep No.C25031 添付資料1）で、FW との取付寸法は互換性なし。発注する形式は、コイル電圧・補助接点構成・サーマルリレーの素子数と定格で決まる。補助接点は 1a,1b。サーマルリレーは素子数 2,3、定格 0.24-0.36A ~ 9-13A。基準機と同じ構成を選べるかを確かめる。外形 幅×縦×奥行 76×165×94mm（Rep No.C25031 の表。構成で外形が変わる形式があるので、外形はシリーズの値として持たない）。適用モータ容量は、SC-NEXT の機種カタログ 62C1-J-0307c にこの形式の欄が無く確かめられないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 13,
+      "enclosure": "ケースカバー付"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25031（2026年3月10日）添付資料1「FW-0C,0SC 新旧比較表」（PDF p.2）の「形式」の行：現行品（FW）FW-0C,0SC・代替品（SC-NEXT）SW12XAC。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "シリーズ単位なので外形寸法（dims）は持たない。資料の値は note に書いた。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf",
+        "srcNote": "Rep No.C25031 添付資料1「FW-0C,0SC 新旧比較表」（PDF p.2）の「定格使用電流(A) 200-240V,AC-3」：13A、「ケース材料」：プラスチック。ケースカバー付であることは p.1 の形式の欄の分け方（旧形）と、その旧形の代替品の欄による。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SW12XAP",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW12XAP",
+    "series": "SC-NEXTシリーズ 押しボタン付電磁開閉器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "押しボタン付の電磁開閉器のシリーズ（交流操作形）。FW-0P・FW-0SP の代替品（Rep No.C25031 添付資料2）で、FW との取付寸法は互換性なし。発注する形式は、コイル電圧・補助接点構成・サーマルリレーの素子数と定格で決まる。補助接点は 1a。サーマルリレーは素子数 2,3、定格 0.24-0.36A ~ 9-13A。基準機と同じ構成を選べるかを確かめる。外形 幅×縦×奥行 90×200×125mm（Rep No.C25031 の表。構成で外形が変わる形式があるので、外形はシリーズの値として持たない）。適用モータ容量は、SC-NEXT の機種カタログ 62C1-J-0307c にこの形式の欄が無く確かめられないので登録していない。",
+    "specs": {
+      "ratedCurrentA": 13,
+      "enclosure": "押しボタン付"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25031（2026年3月10日）添付資料2「FW-0P,0SP 新旧比較表」（PDF p.3）の「形式」の行：現行品（FW）FW-0P,0SP・代替品（SC-NEXT）SW12XAP。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "シリーズ単位なので外形寸法（dims）は持たない。資料の値は note に書いた。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_MAR_C25031.pdf",
+        "srcNote": "Rep No.C25031 添付資料2「FW-0P,0SP 新旧比較表」（PDF p.3）の「定格使用電流(A) 200-240V,AC-3」：13A、「ケース材料」：プラスチック。押しボタン付であることは p.1 の形式の欄の分け方（旧形）と、その旧形の代替品の欄による。",
+        "checkedAt": "2026-12-19"
+      }
+    }
   }
 ]

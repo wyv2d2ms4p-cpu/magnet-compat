@@ -16,6 +16,7 @@ import { getCategory, allCategories, distinguishingSpec } from '../src/core/regi
 import { isSeriesScope } from '../src/core/compat.mjs';
 import { SIGNAL_CLASS_NAMES, SIGNAL_CLASS_ROWS, SIGNAL_FIELD_OF_KEY } from '../src/categories/insulation-signal-classes.mjs';
 import { PHASE_OUTPUT_ASSIGNS, CONTACT_5V_CLASS } from '../src/categories/insulation.mjs';
+import { ENCLOSURES } from '../src/categories/contactor.mjs';
 import {
   TOP_LEVEL, SPEC_MAP, THERMAL_RANGE, SPECIAL_LLK_METHOD, SPECIAL_DISTANCE_KEY,
   EVIDENCE_SOURCE_KEYS, DROPPED, EVIDENCE_STATES, EVIDENCE_ASPECTS,
@@ -1321,35 +1322,47 @@ check(`三菱の旧形の追加レコード ${legacyRecords.length} 件の note 
 // ---- 追加: 富士 FW 電磁開閉器 --------------------------------------------
 
 /**
- * 富士電機機器制御 Rep No.C25031 の新旧比較表（添付資料3〜7。D120 順番表17。2026-12-19 に読んだ）。
+ * 富士電機機器制御 Rep No.C25031 の新旧比較表（添付資料1〜7。D120 順番表17・追記16。2026-12-19 に読んだ）。
  * 表の形式と定格使用電流（200-240V, AC-3）を書き写す。data から作らないのは、後継や電流を書き換えたときに
  * 表との食い違いとして落とすため（`MITSUBISHI_LEGACY_SUCCESSORS` と同じ考え）。
  *
- * 電磁開閉器の富士電機はこの表の型式だけであることも見る。ケースカバー付（FW-0C・3C など）と押しボタン付（FW-0P など）は、
- * ケースや押しボタンの有無を表すキーが無く、登録するとケースの無い開閉器が電流だけで候補に並ぶので、決まりが要る。
- * FW-3C・4C は資料に「代替機種はございません」とある。
+ * `toA` は旧形と代替で電流が違う行だけに書く。`enclosure` はお知らせ p.1 の形式の欄の分け方（ケースカバー付・押しボタン付）。
+ * 付け忘れると、ケースの無い開閉器が電流だけで候補に並ぶので、持たない型式に無いことまで見る。
+ *
+ * 電磁開閉器の富士電機はこの表の型式だけであることも見る。FW-1C・1SC・2SC・1P は比較表が無く代替の形式が分からない。
+ * FW-3C・4C は資料に「代替機種はございません」とある。どちらも資料に定格が無く、登録しても比べる値が無い。
  */
 const FUJI_FW_SUCCESSORS = [
   { from: 'FW-1', to: 'SW18XA', a: 18 }, { from: 'FW-1S', to: 'SW26XA', a: 26 }, { from: 'FW-2S', to: 'SW38XA', a: 35 },
   { from: 'FW-3', to: 'SW50XA', a: 50 }, { from: 'FW-4', to: 'SW65XA', a: 65 },
+  { from: 'FW-0C', to: 'SW12XAC', a: 12, toA: 13, enclosure: 'ケースカバー付' }, { from: 'FW-0SC', to: 'SW12XAC', a: 12, toA: 13, enclosure: 'ケースカバー付' },
+  { from: 'FW-0P', to: 'SW12XAP', a: 12, toA: 13, enclosure: '押しボタン付' }, { from: 'FW-0SP', to: 'SW12XAP', a: 12, toA: 13, enclosure: '押しボタン付' },
 ];
 const fujiStarters = dataRecords.filter((r) => r.category === 'starter' && r.maker === '富士電機');
-check(`富士 FW 電磁開閉器 ${FUJI_FW_SUCCESSORS.length} 件の後継と電流は Rep No.C25031 の新旧比較表と一致し、後継はシリーズ単位で、旧形・後継とも note に「取付寸法は互換性なし」がある（表に無い富士の電磁開閉器 0 件）`, (fail) => {
+check(`富士 FW 電磁開閉器 ${FUJI_FW_SUCCESSORS.length} 件の後継・電流・ケースや押しボタンの有無は Rep No.C25031 の新旧比較表と一致し、後継はシリーズ単位で、旧形・後継とも note に「取付寸法は互換性なし」がある（表に無い富士の電磁開閉器 0 件）`, (fail) => {
   const declared = new Set(FUJI_FW_SUCCESSORS.flatMap((s) => [s.from, s.to]));
   for (const r of fujiStarters) if (!declared.has(r.model)) fail(`${r.id} (${r.model}): 表の写しに無い富士の電磁開閉器`);
-  for (const { from, to, a } of FUJI_FW_SUCCESSORS) {
+  for (const { from, to, a, toA = a, enclosure } of FUJI_FW_SUCCESSORS) {
     const old = fujiStarters.filter((r) => r.model === from);
     const succ = fujiStarters.filter((r) => r.model === to);
     if (old.length !== 1 || succ.length !== 1) { fail(`${from} が ${old.length} 件・${to} が ${succ.length} 件（どちらも1件であること）`); continue; }
     if (old[0].discontinued !== true || old[0].successorId !== succ[0].id) fail(`${from}: 生産終了で後継が ${to} であること（今は ${old[0].successorId}）`);
     // 発注する形式はコイル電圧・補助接点・サーマルで決まるので、型式単位にすると SW18XA だけで発注できるように見える
     if (succ[0].modelScope !== 'series' || 'discontinued' in succ[0]) fail(`${to}: シリーズ単位の現行品であること`);
-    for (const r of [old[0], succ[0]]) {
-      if (r.specs?.ratedCurrentA !== a) fail(`${r.model}: 定格使用電流 ${r.specs?.ratedCurrentA} … 表は ${a}A`);
+    for (const [r, amp] of [[old[0], a], [succ[0], toA]]) {
+      if (r.specs?.ratedCurrentA !== amp) fail(`${r.model}: 定格使用電流 ${r.specs?.ratedCurrentA} … 表は ${amp}A`);
+      if (r.specs?.enclosure !== enclosure) fail(`${r.model}: ケース・押しボタンの有無 ${r.specs?.enclosure} … 資料は ${enclosure ?? '（どちらの欄でもない）'}`);
       // 表はどの組も「互換性なし」。書かないと、同じ穴にそのまま付くと読まれる
       if (!/取付寸法は互換性なし/.test(r.note ?? '')) fail(`${r.model}: note に「取付寸法は互換性なし」が無い`);
     }
   }
+});
+
+/** 値の綴りが割れると、同じケース付どうしが候補から黙って消える（比べ方は文字列の一致）。0件で通らないよう件数も見る。 */
+const enclosed = dataRecords.filter((r) => r.specs && 'enclosure' in r.specs);
+check(`ケース・押しボタンの有無（specs.enclosure）を持つ ${enclosed.length} 件は電磁開閉器で、値は ${ENCLOSURES.join('・')} のどちらか（D120 追記16）`, (fail) => {
+  if (!enclosed.length) fail('持つ型式が0件');
+  for (const r of enclosed) if (r.category !== 'starter' || !ENCLOSURES.includes(r.specs.enclosure)) fail(`${r.id}: ${r.category} / ${r.specs.enclosure}`);
 });
 
 // ---- 追加: 社内情報の混入 ------------------------------------------------

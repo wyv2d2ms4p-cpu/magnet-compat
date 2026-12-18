@@ -58,6 +58,13 @@ export const ADDED_SPEC_KEYS = {
   inverter: ['ratedCapacityKVA'],
 
   /**
+   * 電磁開閉器（D120 追記16）。`enclosure` … ケースカバー・押しボタンの有無。資料が「ケースカバー付」「押しボタン付」と
+   * 分けている型式だけが持ち、ほかはキーごと不在（「ケース無し」と確かめたわけではないので、値で「無し」と書かない）。
+   * 使ってよい値は `src/categories/contactor.mjs` の `ENCLOSURES`。値が同じ型式どうしだけを比べる。
+   */
+  starter: ['enclosure'],
+
+  /**
    * 絶縁変換器（MTT MS3749 系・渡辺電機工業 WVP / WGP 系・エムジー WRPP）。移行元の3アプリには存在しない
    * カテゴリなので、全キーがここの宣言になる。
    *
