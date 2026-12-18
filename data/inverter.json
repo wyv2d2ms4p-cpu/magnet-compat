@@ -13531,5 +13531,3179 @@
         "checkedAt": "2026-12-19"
       }
     ]
+  },
+  {
+    "id": "INV_FRE520_0p1K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E520-0.1K",
+    "series": "FREQROL-E500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRE820_0p1K_1",
+    "note": "受注生産への移行は 2010年10月末日、生産中止は 2011年4月末日受注受付分まで、修理・サービス対応は 2018年4月末日受付分まで（三菱電機「セールスとサービス No.318」2010年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：制御回路端子がスプリングクランプ式になり、端子台の位置・配置も変わる（使える棒端子が違う）。パラメータユニット FR-PU04・FR-DU04、操作パネル FR-PA02 は使えない。V/F 制御で使うときは Pr.800=40 にする。（置換え資料 p.12・p.18〜20）No.318 の後継機種は FREQROL-E700 シリーズだが、FR-E700 も旧機種のため、新しい置換え資料の FR-E800 を後継にした。",
+    "specs": {
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf",
+        "srcNote": "FREQROL-E500 シリーズから FREQROL-E800 シリーズへの置換え資料 BCN-C21002-218B（2021年2月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相200V）と「置換えインバータ」欄。生産中止は三菱電機「セールスとサービス No.318 汎用インバータ FREQROL-E500シリーズ 標準仕込み・生産中止のお知らせ」（2010年4月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/318/sales318.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある（ボリューム操作タイプ）。CC-Link タイプ（末尾 N）・DeviceNet タイプ（末尾 ND）は別の形名で、置換え表に無いため登録していない。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-218B p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=9",
+        "page": "p.9（PDF 9）",
+        "section": "２．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=13",
+        "page": "p.13〜17（PDF 13〜17）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE520_0p2K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E520-0.2K",
+    "series": "FREQROL-E500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRE820_0p2K_1",
+    "note": "受注生産への移行は 2010年10月末日、生産中止は 2011年4月末日受注受付分まで、修理・サービス対応は 2018年4月末日受付分まで（三菱電機「セールスとサービス No.318」2010年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：制御回路端子がスプリングクランプ式になり、端子台の位置・配置も変わる（使える棒端子が違う）。パラメータユニット FR-PU04・FR-DU04、操作パネル FR-PA02 は使えない。V/F 制御で使うときは Pr.800=40 にする。（置換え資料 p.12・p.18〜20）No.318 の後継機種は FREQROL-E700 シリーズだが、FR-E700 も旧機種のため、新しい置換え資料の FR-E800 を後継にした。",
+    "specs": {
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf",
+        "srcNote": "FREQROL-E500 シリーズから FREQROL-E800 シリーズへの置換え資料 BCN-C21002-218B（2021年2月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相200V）と「置換えインバータ」欄。生産中止は三菱電機「セールスとサービス No.318 汎用インバータ FREQROL-E500シリーズ 標準仕込み・生産中止のお知らせ」（2010年4月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/318/sales318.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある（ボリューム操作タイプ）。CC-Link タイプ（末尾 N）・DeviceNet タイプ（末尾 ND）は別の形名で、置換え表に無いため登録していない。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-218B p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=9",
+        "page": "p.9（PDF 9）",
+        "section": "２．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=13",
+        "page": "p.13〜17（PDF 13〜17）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE520_0p4K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E520-0.4K",
+    "series": "FREQROL-E500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRE820_0p4K_1",
+    "note": "受注生産への移行は 2010年10月末日、生産中止は 2011年4月末日受注受付分まで、修理・サービス対応は 2018年4月末日受付分まで（三菱電機「セールスとサービス No.318」2010年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：制御回路端子がスプリングクランプ式になり、端子台の位置・配置も変わる（使える棒端子が違う）。パラメータユニット FR-PU04・FR-DU04、操作パネル FR-PA02 は使えない。V/F 制御で使うときは Pr.800=40 にする。（置換え資料 p.12・p.18〜20）No.318 の後継機種は FREQROL-E700 シリーズだが、FR-E700 も旧機種のため、新しい置換え資料の FR-E800 を後継にした。",
+    "specs": {
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf",
+        "srcNote": "FREQROL-E500 シリーズから FREQROL-E800 シリーズへの置換え資料 BCN-C21002-218B（2021年2月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相200V）と「置換えインバータ」欄。生産中止は三菱電機「セールスとサービス No.318 汎用インバータ FREQROL-E500シリーズ 標準仕込み・生産中止のお知らせ」（2010年4月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/318/sales318.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある（ボリューム操作タイプ）。CC-Link タイプ（末尾 N）・DeviceNet タイプ（末尾 ND）は別の形名で、置換え表に無いため登録していない。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-218B p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=9",
+        "page": "p.9（PDF 9）",
+        "section": "２．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=13",
+        "page": "p.13〜17（PDF 13〜17）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE520_0p75K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E520-0.75K",
+    "series": "FREQROL-E500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRE820_0p75K_1",
+    "note": "受注生産への移行は 2010年10月末日、生産中止は 2011年4月末日受注受付分まで、修理・サービス対応は 2018年4月末日受付分まで（三菱電機「セールスとサービス No.318」2010年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：制御回路端子がスプリングクランプ式になり、端子台の位置・配置も変わる（使える棒端子が違う）。パラメータユニット FR-PU04・FR-DU04、操作パネル FR-PA02 は使えない。V/F 制御で使うときは Pr.800=40 にする。（置換え資料 p.12・p.18〜20）No.318 の後継機種は FREQROL-E700 シリーズだが、FR-E700 も旧機種のため、新しい置換え資料の FR-E800 を後継にした。",
+    "specs": {
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf",
+        "srcNote": "FREQROL-E500 シリーズから FREQROL-E800 シリーズへの置換え資料 BCN-C21002-218B（2021年2月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相200V）と「置換えインバータ」欄。生産中止は三菱電機「セールスとサービス No.318 汎用インバータ FREQROL-E500シリーズ 標準仕込み・生産中止のお知らせ」（2010年4月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/318/sales318.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある（ボリューム操作タイプ）。CC-Link タイプ（末尾 N）・DeviceNet タイプ（末尾 ND）は別の形名で、置換え表に無いため登録していない。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-218B p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=9",
+        "page": "p.9（PDF 9）",
+        "section": "２．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=13",
+        "page": "p.13〜17（PDF 13〜17）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE520_1p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E520-1.5K",
+    "series": "FREQROL-E500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRE820_1p5K_1",
+    "note": "受注生産への移行は 2010年10月末日、生産中止は 2011年4月末日受注受付分まで、修理・サービス対応は 2018年4月末日受付分まで（三菱電機「セールスとサービス No.318」2010年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：制御回路端子がスプリングクランプ式になり、端子台の位置・配置も変わる（使える棒端子が違う）。パラメータユニット FR-PU04・FR-DU04、操作パネル FR-PA02 は使えない。V/F 制御で使うときは Pr.800=40 にする。（置換え資料 p.12・p.18〜20）No.318 の後継機種は FREQROL-E700 シリーズだが、FR-E700 も旧機種のため、新しい置換え資料の FR-E800 を後継にした。",
+    "specs": {
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf",
+        "srcNote": "FREQROL-E500 シリーズから FREQROL-E800 シリーズへの置換え資料 BCN-C21002-218B（2021年2月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相200V）と「置換えインバータ」欄。生産中止は三菱電機「セールスとサービス No.318 汎用インバータ FREQROL-E500シリーズ 標準仕込み・生産中止のお知らせ」（2010年4月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/318/sales318.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある（ボリューム操作タイプ）。CC-Link タイプ（末尾 N）・DeviceNet タイプ（末尾 ND）は別の形名で、置換え表に無いため登録していない。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-218B p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=9",
+        "page": "p.9（PDF 9）",
+        "section": "２．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=13",
+        "page": "p.13〜17（PDF 13〜17）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE520_2p2K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E520-2.2K",
+    "series": "FREQROL-E500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRE820_2p2K_1",
+    "note": "受注生産への移行は 2010年10月末日、生産中止は 2011年4月末日受注受付分まで、修理・サービス対応は 2018年4月末日受付分まで（三菱電機「セールスとサービス No.318」2010年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：制御回路端子がスプリングクランプ式になり、端子台の位置・配置も変わる（使える棒端子が違う）。パラメータユニット FR-PU04・FR-DU04、操作パネル FR-PA02 は使えない。V/F 制御で使うときは Pr.800=40 にする。（置換え資料 p.12・p.18〜20）No.318 の後継機種は FREQROL-E700 シリーズだが、FR-E700 も旧機種のため、新しい置換え資料の FR-E800 を後継にした。",
+    "specs": {
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf",
+        "srcNote": "FREQROL-E500 シリーズから FREQROL-E800 シリーズへの置換え資料 BCN-C21002-218B（2021年2月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相200V）と「置換えインバータ」欄。生産中止は三菱電機「セールスとサービス No.318 汎用インバータ FREQROL-E500シリーズ 標準仕込み・生産中止のお知らせ」（2010年4月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/318/sales318.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある（ボリューム操作タイプ）。CC-Link タイプ（末尾 N）・DeviceNet タイプ（末尾 ND）は別の形名で、置換え表に無いため登録していない。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-218B p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=9",
+        "page": "p.9（PDF 9）",
+        "section": "２．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=13",
+        "page": "p.13〜17（PDF 13〜17）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE520_3p7K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E520-3.7K",
+    "series": "FREQROL-E500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRE820_3p7K_1",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-E8AT03"
+    },
+    "specs": {
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf",
+        "srcNote": "FREQROL-E500 シリーズから FREQROL-E800 シリーズへの置換え資料 BCN-C21002-218B（2021年2月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相200V）と「置換えインバータ」欄。アタッチメントは同じ行の「取付け寸法・取付け互換アタッチメント」欄。生産中止は三菱電機「セールスとサービス No.318 汎用インバータ FREQROL-E500シリーズ 標準仕込み・生産中止のお知らせ」（2010年4月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/318/sales318.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある（ボリューム操作タイプ）。CC-Link タイプ（末尾 N）・DeviceNet タイプ（末尾 ND）は別の形名で、置換え表に無いため登録していない。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-218B p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。受注生産への移行は 2010年10月末日、生産中止は 2011年4月末日受注受付分まで、修理・サービス対応は 2018年4月末日受付分まで（三菱電機「セールスとサービス No.318」2010年4月発行）。置換え資料の取付け寸法の欄は「FR-E8AT03」（取付互換アタッチメント。W 寸法 170mm → 140mm）。置換え後の注意：制御回路端子がスプリングクランプ式になり、端子台の位置・配置も変わる（使える棒端子が違う）。パラメータユニット FR-PU04・FR-DU04、操作パネル FR-PA02 は使えない。V/F 制御で使うときは Pr.800=40 にする。（置換え資料 p.12・p.18〜20）No.318 の後継機種は FREQROL-E700 シリーズだが、FR-E700 も旧機種のため、新しい置換え資料の FR-E800 を後継にした。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=9",
+        "page": "p.9（PDF 9）",
+        "section": "２．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=13",
+        "page": "p.13〜17（PDF 13〜17）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE520_5p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E520-5.5K",
+    "series": "FREQROL-E500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRE820_5p5K_1",
+    "note": "受注生産への移行は 2010年10月末日、生産中止は 2011年4月末日受注受付分まで、修理・サービス対応は 2018年4月末日受付分まで（三菱電機「セールスとサービス No.318」2010年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：制御回路端子がスプリングクランプ式になり、端子台の位置・配置も変わる（使える棒端子が違う）。パラメータユニット FR-PU04・FR-DU04、操作パネル FR-PA02 は使えない。V/F 制御で使うときは Pr.800=40 にする。（置換え資料 p.12・p.18〜20）No.318 の後継機種は FREQROL-E700 シリーズだが、FR-E700 も旧機種のため、新しい置換え資料の FR-E800 を後継にした。",
+    "specs": {
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf",
+        "srcNote": "FREQROL-E500 シリーズから FREQROL-E800 シリーズへの置換え資料 BCN-C21002-218B（2021年2月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相200V）と「置換えインバータ」欄。生産中止は三菱電機「セールスとサービス No.318 汎用インバータ FREQROL-E500シリーズ 標準仕込み・生産中止のお知らせ」（2010年4月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/318/sales318.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある（ボリューム操作タイプ）。CC-Link タイプ（末尾 N）・DeviceNet タイプ（末尾 ND）は別の形名で、置換え表に無いため登録していない。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-218B p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=9",
+        "page": "p.9（PDF 9）",
+        "section": "２．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=13",
+        "page": "p.13〜17（PDF 13〜17）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE520_7p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E520-7.5K",
+    "series": "FREQROL-E500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRE820_7p5K_1",
+    "note": "受注生産への移行は 2010年10月末日、生産中止は 2011年4月末日受注受付分まで、修理・サービス対応は 2018年4月末日受付分まで（三菱電機「セールスとサービス No.318」2010年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：制御回路端子がスプリングクランプ式になり、端子台の位置・配置も変わる（使える棒端子が違う）。パラメータユニット FR-PU04・FR-DU04、操作パネル FR-PA02 は使えない。V/F 制御で使うときは Pr.800=40 にする。（置換え資料 p.12・p.18〜20）No.318 の後継機種は FREQROL-E700 シリーズだが、FR-E700 も旧機種のため、新しい置換え資料の FR-E800 を後継にした。",
+    "specs": {
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf",
+        "srcNote": "FREQROL-E500 シリーズから FREQROL-E800 シリーズへの置換え資料 BCN-C21002-218B（2021年2月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相200V）と「置換えインバータ」欄。生産中止は三菱電機「セールスとサービス No.318 汎用インバータ FREQROL-E500シリーズ 標準仕込み・生産中止のお知らせ」（2010年4月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/318/sales318.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある（ボリューム操作タイプ）。CC-Link タイプ（末尾 N）・DeviceNet タイプ（末尾 ND）は別の形名で、置換え表に無いため登録していない。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-218B p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=9",
+        "page": "p.9（PDF 9）",
+        "section": "２．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=13",
+        "page": "p.13〜17（PDF 13〜17）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE540_0p4K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E540-0.4K",
+    "series": "FREQROL-E500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRE840_0p4K_1",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-E7AT02"
+    },
+    "specs": {
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf",
+        "srcNote": "FREQROL-E500 シリーズから FREQROL-E800 シリーズへの置換え資料 BCN-C21002-218B（2021年2月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相400V）と「置換えインバータ」欄。アタッチメントは同じ行の「取付け寸法・取付け互換アタッチメント」欄。生産中止は三菱電機「セールスとサービス No.318 汎用インバータ FREQROL-E500シリーズ 標準仕込み・生産中止のお知らせ」（2010年4月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/318/sales318.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある（ボリューム操作タイプ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-218B p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。受注生産への移行は 2010年10月末日、生産中止は 2011年4月末日受注受付分まで、修理・サービス対応は 2018年4月末日受付分まで（三菱電機「セールスとサービス No.318」2010年4月発行）。置換え資料の取付け寸法の欄は「FR-E7AT02」（取付互換アタッチメント。W 寸法 140mm → 108mm）。置換え後の注意：制御回路端子がスプリングクランプ式になり、端子台の位置・配置も変わる（使える棒端子が違う）。パラメータユニット FR-PU04・FR-DU04、操作パネル FR-PA02 は使えない。V/F 制御で使うときは Pr.800=40 にする。内蔵オプションは FR-E5NC（CC-Link）・FR-E5ND（DeviceNet）を FR-A8NC・FR-A8ND の E キットに替える。FR-E5NL（LONWORKS）は未対応。（置換え資料 p.12・p.18〜20）No.318 の後継機種は FREQROL-E700 シリーズだが、FR-E700 も旧機種のため、新しい置換え資料の FR-E800 を後継にした。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=9",
+        "page": "p.9（PDF 9）",
+        "section": "２．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=13",
+        "page": "p.13〜17（PDF 13〜17）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE540_0p75K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E540-0.75K",
+    "series": "FREQROL-E500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRE840_0p75K_1",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-E7AT02"
+    },
+    "specs": {
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf",
+        "srcNote": "FREQROL-E500 シリーズから FREQROL-E800 シリーズへの置換え資料 BCN-C21002-218B（2021年2月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相400V）と「置換えインバータ」欄。アタッチメントは同じ行の「取付け寸法・取付け互換アタッチメント」欄。生産中止は三菱電機「セールスとサービス No.318 汎用インバータ FREQROL-E500シリーズ 標準仕込み・生産中止のお知らせ」（2010年4月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/318/sales318.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある（ボリューム操作タイプ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-218B p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。受注生産への移行は 2010年10月末日、生産中止は 2011年4月末日受注受付分まで、修理・サービス対応は 2018年4月末日受付分まで（三菱電機「セールスとサービス No.318」2010年4月発行）。置換え資料の取付け寸法の欄は「FR-E7AT02」（取付互換アタッチメント。W 寸法 140mm → 108mm）。置換え後の注意：制御回路端子がスプリングクランプ式になり、端子台の位置・配置も変わる（使える棒端子が違う）。パラメータユニット FR-PU04・FR-DU04、操作パネル FR-PA02 は使えない。V/F 制御で使うときは Pr.800=40 にする。内蔵オプションは FR-E5NC（CC-Link）・FR-E5ND（DeviceNet）を FR-A8NC・FR-A8ND の E キットに替える。FR-E5NL（LONWORKS）は未対応。（置換え資料 p.12・p.18〜20）No.318 の後継機種は FREQROL-E700 シリーズだが、FR-E700 も旧機種のため、新しい置換え資料の FR-E800 を後継にした。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=9",
+        "page": "p.9（PDF 9）",
+        "section": "２．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=13",
+        "page": "p.13〜17（PDF 13〜17）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE540_1p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E540-1.5K",
+    "series": "FREQROL-E500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRE840_1p5K_1",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-E7AT02"
+    },
+    "specs": {
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf",
+        "srcNote": "FREQROL-E500 シリーズから FREQROL-E800 シリーズへの置換え資料 BCN-C21002-218B（2021年2月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相400V）と「置換えインバータ」欄。アタッチメントは同じ行の「取付け寸法・取付け互換アタッチメント」欄。生産中止は三菱電機「セールスとサービス No.318 汎用インバータ FREQROL-E500シリーズ 標準仕込み・生産中止のお知らせ」（2010年4月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/318/sales318.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある（ボリューム操作タイプ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-218B p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。受注生産への移行は 2010年10月末日、生産中止は 2011年4月末日受注受付分まで、修理・サービス対応は 2018年4月末日受付分まで（三菱電機「セールスとサービス No.318」2010年4月発行）。置換え資料の取付け寸法の欄は「FR-E7AT02」（取付互換アタッチメント。W 寸法 140mm → 108mm）。置換え後の注意：制御回路端子がスプリングクランプ式になり、端子台の位置・配置も変わる（使える棒端子が違う）。パラメータユニット FR-PU04・FR-DU04、操作パネル FR-PA02 は使えない。V/F 制御で使うときは Pr.800=40 にする。内蔵オプションは FR-E5NC（CC-Link）・FR-E5ND（DeviceNet）を FR-A8NC・FR-A8ND の E キットに替える。FR-E5NL（LONWORKS）は未対応。（置換え資料 p.12・p.18〜20）No.318 の後継機種は FREQROL-E700 シリーズだが、FR-E700 も旧機種のため、新しい置換え資料の FR-E800 を後継にした。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=9",
+        "page": "p.9（PDF 9）",
+        "section": "２．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=13",
+        "page": "p.13〜17（PDF 13〜17）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE540_2p2K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E540-2.2K",
+    "series": "FREQROL-E500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRE840_2p2K_1",
+    "note": "受注生産への移行は 2010年10月末日、生産中止は 2011年4月末日受注受付分まで、修理・サービス対応は 2018年4月末日受付分まで（三菱電機「セールスとサービス No.318」2010年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：制御回路端子がスプリングクランプ式になり、端子台の位置・配置も変わる（使える棒端子が違う）。パラメータユニット FR-PU04・FR-DU04、操作パネル FR-PA02 は使えない。V/F 制御で使うときは Pr.800=40 にする。内蔵オプションは FR-E5NC（CC-Link）・FR-E5ND（DeviceNet）を FR-A8NC・FR-A8ND の E キットに替える。FR-E5NL（LONWORKS）は未対応。（置換え資料 p.12・p.18〜20）No.318 の後継機種は FREQROL-E700 シリーズだが、FR-E700 も旧機種のため、新しい置換え資料の FR-E800 を後継にした。",
+    "specs": {
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf",
+        "srcNote": "FREQROL-E500 シリーズから FREQROL-E800 シリーズへの置換え資料 BCN-C21002-218B（2021年2月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相400V）と「置換えインバータ」欄。生産中止は三菱電機「セールスとサービス No.318 汎用インバータ FREQROL-E500シリーズ 標準仕込み・生産中止のお知らせ」（2010年4月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/318/sales318.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある（ボリューム操作タイプ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-218B p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=9",
+        "page": "p.9（PDF 9）",
+        "section": "２．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=13",
+        "page": "p.13〜17（PDF 13〜17）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE540_3p7K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E540-3.7K",
+    "series": "FREQROL-E500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRE840_3p7K_1",
+    "note": "受注生産への移行は 2010年10月末日、生産中止は 2011年4月末日受注受付分まで、修理・サービス対応は 2018年4月末日受付分まで（三菱電機「セールスとサービス No.318」2010年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：制御回路端子がスプリングクランプ式になり、端子台の位置・配置も変わる（使える棒端子が違う）。パラメータユニット FR-PU04・FR-DU04、操作パネル FR-PA02 は使えない。V/F 制御で使うときは Pr.800=40 にする。内蔵オプションは FR-E5NC（CC-Link）・FR-E5ND（DeviceNet）を FR-A8NC・FR-A8ND の E キットに替える。FR-E5NL（LONWORKS）は未対応。（置換え資料 p.12・p.18〜20）No.318 の後継機種は FREQROL-E700 シリーズだが、FR-E700 も旧機種のため、新しい置換え資料の FR-E800 を後継にした。",
+    "specs": {
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf",
+        "srcNote": "FREQROL-E500 シリーズから FREQROL-E800 シリーズへの置換え資料 BCN-C21002-218B（2021年2月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相400V）と「置換えインバータ」欄。生産中止は三菱電機「セールスとサービス No.318 汎用インバータ FREQROL-E500シリーズ 標準仕込み・生産中止のお知らせ」（2010年4月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/318/sales318.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある（ボリューム操作タイプ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-218B p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=9",
+        "page": "p.9（PDF 9）",
+        "section": "２．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=13",
+        "page": "p.13〜17（PDF 13〜17）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE540_5p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E540-5.5K",
+    "series": "FREQROL-E500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRE840_5p5K_1",
+    "note": "受注生産への移行は 2010年10月末日、生産中止は 2011年4月末日受注受付分まで、修理・サービス対応は 2018年4月末日受付分まで（三菱電機「セールスとサービス No.318」2010年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：制御回路端子がスプリングクランプ式になり、端子台の位置・配置も変わる（使える棒端子が違う）。パラメータユニット FR-PU04・FR-DU04、操作パネル FR-PA02 は使えない。V/F 制御で使うときは Pr.800=40 にする。内蔵オプションは FR-E5NC（CC-Link）・FR-E5ND（DeviceNet）を FR-A8NC・FR-A8ND の E キットに替える。FR-E5NL（LONWORKS）は未対応。（置換え資料 p.12・p.18〜20）No.318 の後継機種は FREQROL-E700 シリーズだが、FR-E700 も旧機種のため、新しい置換え資料の FR-E800 を後継にした。",
+    "specs": {
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf",
+        "srcNote": "FREQROL-E500 シリーズから FREQROL-E800 シリーズへの置換え資料 BCN-C21002-218B（2021年2月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相400V）と「置換えインバータ」欄。生産中止は三菱電機「セールスとサービス No.318 汎用インバータ FREQROL-E500シリーズ 標準仕込み・生産中止のお知らせ」（2010年4月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/318/sales318.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある（ボリューム操作タイプ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-218B p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=9",
+        "page": "p.9（PDF 9）",
+        "section": "２．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=13",
+        "page": "p.13〜17（PDF 13〜17）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE540_7p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E540-7.5K",
+    "series": "FREQROL-E500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRE840_7p5K_1",
+    "note": "受注生産への移行は 2010年10月末日、生産中止は 2011年4月末日受注受付分まで、修理・サービス対応は 2018年4月末日受付分まで（三菱電機「セールスとサービス No.318」2010年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：制御回路端子がスプリングクランプ式になり、端子台の位置・配置も変わる（使える棒端子が違う）。パラメータユニット FR-PU04・FR-DU04、操作パネル FR-PA02 は使えない。V/F 制御で使うときは Pr.800=40 にする。内蔵オプションは FR-E5NC（CC-Link）・FR-E5ND（DeviceNet）を FR-A8NC・FR-A8ND の E キットに替える。FR-E5NL（LONWORKS）は未対応。（置換え資料 p.12・p.18〜20）No.318 の後継機種は FREQROL-E700 シリーズだが、FR-E700 も旧機種のため、新しい置換え資料の FR-E800 を後継にした。",
+    "specs": {
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf",
+        "srcNote": "FREQROL-E500 シリーズから FREQROL-E800 シリーズへの置換え資料 BCN-C21002-218B（2021年2月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相400V）と「置換えインバータ」欄。生産中止は三菱電機「セールスとサービス No.318 汎用インバータ FREQROL-E500シリーズ 標準仕込み・生産中止のお知らせ」（2010年4月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/318/sales318.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある（ボリューム操作タイプ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-218B p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=9",
+        "page": "p.9（PDF 9）",
+        "section": "２．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=13",
+        "page": "p.13〜17（PDF 13〜17）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE520S_0p1K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E520S-0.1K",
+    "series": "FREQROL-E500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRE820S_0p1K_1",
+    "note": "受注生産への移行は 2010年10月末日、生産中止は 2011年4月末日受注受付分まで、修理・サービス対応は 2018年4月末日受付分まで（三菱電機「セールスとサービス No.318」2010年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：制御回路端子がスプリングクランプ式になり、端子台の位置・配置も変わる（使える棒端子が違う）。パラメータユニット FR-PU04・FR-DU04、操作パネル FR-PA02 は使えない。V/F 制御で使うときは Pr.800=40 にする。（置換え資料 p.12・p.18〜20）No.318 の後継機種は FREQROL-E700 シリーズだが、FR-E700 も旧機種のため、新しい置換え資料の FR-E800 を後継にした。",
+    "specs": {
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf",
+        "srcNote": "FREQROL-E500 シリーズから FREQROL-E800 シリーズへの置換え資料 BCN-C21002-218B（2021年2月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（単相200V）と「置換えインバータ」欄。生産中止は三菱電機「セールスとサービス No.318 汎用インバータ FREQROL-E500シリーズ 標準仕込み・生産中止のお知らせ」（2010年4月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/318/sales318.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある（ボリューム操作タイプ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-218B p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=9",
+        "page": "p.9（PDF 9）",
+        "section": "２．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=13",
+        "page": "p.13〜17（PDF 13〜17）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE520S_0p2K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E520S-0.2K",
+    "series": "FREQROL-E500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRE820S_0p2K_1",
+    "note": "受注生産への移行は 2010年10月末日、生産中止は 2011年4月末日受注受付分まで、修理・サービス対応は 2018年4月末日受付分まで（三菱電機「セールスとサービス No.318」2010年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：制御回路端子がスプリングクランプ式になり、端子台の位置・配置も変わる（使える棒端子が違う）。パラメータユニット FR-PU04・FR-DU04、操作パネル FR-PA02 は使えない。V/F 制御で使うときは Pr.800=40 にする。（置換え資料 p.12・p.18〜20）No.318 の後継機種は FREQROL-E700 シリーズだが、FR-E700 も旧機種のため、新しい置換え資料の FR-E800 を後継にした。",
+    "specs": {
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf",
+        "srcNote": "FREQROL-E500 シリーズから FREQROL-E800 シリーズへの置換え資料 BCN-C21002-218B（2021年2月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（単相200V）と「置換えインバータ」欄。生産中止は三菱電機「セールスとサービス No.318 汎用インバータ FREQROL-E500シリーズ 標準仕込み・生産中止のお知らせ」（2010年4月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/318/sales318.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある（ボリューム操作タイプ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-218B p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=9",
+        "page": "p.9（PDF 9）",
+        "section": "２．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=13",
+        "page": "p.13〜17（PDF 13〜17）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE520S_0p4K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E520S-0.4K",
+    "series": "FREQROL-E500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRE820S_0p4K_1",
+    "note": "受注生産への移行は 2010年10月末日、生産中止は 2011年4月末日受注受付分まで、修理・サービス対応は 2018年4月末日受付分まで（三菱電機「セールスとサービス No.318」2010年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：制御回路端子がスプリングクランプ式になり、端子台の位置・配置も変わる（使える棒端子が違う）。パラメータユニット FR-PU04・FR-DU04、操作パネル FR-PA02 は使えない。V/F 制御で使うときは Pr.800=40 にする。（置換え資料 p.12・p.18〜20）No.318 の後継機種は FREQROL-E700 シリーズだが、FR-E700 も旧機種のため、新しい置換え資料の FR-E800 を後継にした。",
+    "specs": {
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf",
+        "srcNote": "FREQROL-E500 シリーズから FREQROL-E800 シリーズへの置換え資料 BCN-C21002-218B（2021年2月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（単相200V）と「置換えインバータ」欄。生産中止は三菱電機「セールスとサービス No.318 汎用インバータ FREQROL-E500シリーズ 標準仕込み・生産中止のお知らせ」（2010年4月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/318/sales318.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある（ボリューム操作タイプ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-218B p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=9",
+        "page": "p.9（PDF 9）",
+        "section": "２．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=13",
+        "page": "p.13〜17（PDF 13〜17）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE520S_0p75K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E520S-0.75K",
+    "series": "FREQROL-E500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRE820S_0p75K_1",
+    "note": "受注生産への移行は 2010年10月末日、生産中止は 2011年4月末日受注受付分まで、修理・サービス対応は 2018年4月末日受付分まで（三菱電機「セールスとサービス No.318」2010年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：制御回路端子がスプリングクランプ式になり、端子台の位置・配置も変わる（使える棒端子が違う）。パラメータユニット FR-PU04・FR-DU04、操作パネル FR-PA02 は使えない。V/F 制御で使うときは Pr.800=40 にする。（置換え資料 p.12・p.18〜20）No.318 の後継機種は FREQROL-E700 シリーズだが、FR-E700 も旧機種のため、新しい置換え資料の FR-E800 を後継にした。",
+    "specs": {
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf",
+        "srcNote": "FREQROL-E500 シリーズから FREQROL-E800 シリーズへの置換え資料 BCN-C21002-218B（2021年2月 版B）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（単相200V）と「置換えインバータ」欄。生産中止は三菱電機「セールスとサービス No.318 汎用インバータ FREQROL-E500シリーズ 標準仕込み・生産中止のお知らせ」（2010年4月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/318/sales318.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある（ボリューム操作タイプ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-218B p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=9",
+        "page": "p.9（PDF 9）",
+        "section": "２．結線（対応端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-E500シリーズからFREQROL-E800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-218B",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-218j/bcn-c21002-218b.pdf#page=13",
+        "page": "p.13〜17（PDF 13〜17）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS520_0p1K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S520-0.1K",
+    "series": "FREQROL-S500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD820_0p1K_008",
+    "note": "置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。",
+    "specs": {
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相200V）と「置換えインバータ」欄。表の綴りは「FR-S520(E)-0.1K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-S500 (3相200V)」の行（代替シリーズ FREQROL-D800、リニューアル資料 BCN-C21002-232）。生産中止のお知らせ「セールスとサービス No.182」（2003年6月発行）は本文を確認していないので、受注・修理の期限は書いていない。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS520_0p2K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S520-0.2K",
+    "series": "FREQROL-S500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD820_0p2K_014",
+    "note": "置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。",
+    "specs": {
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相200V）と「置換えインバータ」欄。表の綴りは「FR-S520(E)-0.2K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-S500 (3相200V)」の行（代替シリーズ FREQROL-D800、リニューアル資料 BCN-C21002-232）。生産中止のお知らせ「セールスとサービス No.182」（2003年6月発行）は本文を確認していないので、受注・修理の期限は書いていない。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS520_0p4K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S520-0.4K",
+    "series": "FREQROL-S500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD820_0p4K_025",
+    "note": "置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：外形寸法が変わる（D 寸法 112.5mm → 102.5mm）。FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。",
+    "specs": {
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相200V）と「置換えインバータ」欄。表の綴りは「FR-S520(E)-0.4K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-S500 (3相200V)」の行（代替シリーズ FREQROL-D800、リニューアル資料 BCN-C21002-232）。生産中止のお知らせ「セールスとサービス No.182」（2003年6月発行）は本文を確認していないので、受注・修理の期限は書いていない。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS520_0p75K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S520-0.75K",
+    "series": "FREQROL-S500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD820_0p75K_042",
+    "note": "置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。",
+    "specs": {
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相200V）と「置換えインバータ」欄。表の綴りは「FR-S520(E)-0.75K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-S500 (3相200V)」の行（代替シリーズ FREQROL-D800、リニューアル資料 BCN-C21002-232）。生産中止のお知らせ「セールスとサービス No.182」（2003年6月発行）は本文を確認していないので、受注・修理の期限は書いていない。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS520_1p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S520-1.5K",
+    "series": "FREQROL-S500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD820_1p5K_070",
+    "note": "置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：外形寸法が変わる（D 寸法 135.5mm → 132.5mm）。FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。",
+    "specs": {
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相200V）と「置換えインバータ」欄。表の綴りは「FR-S520(E)-1.5K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-S500 (3相200V)」の行（代替シリーズ FREQROL-D800、リニューアル資料 BCN-C21002-232）。生産中止のお知らせ「セールスとサービス No.182」（2003年6月発行）は本文を確認していないので、受注・修理の期限は書いていない。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS520_2p2K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S520-2.2K",
+    "series": "FREQROL-S500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD820_2p2K_100",
+    "note": "置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：外形寸法が変わる（D 寸法 135.5mm → 132.5mm）。FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。",
+    "specs": {
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相200V）と「置換えインバータ」欄。表の綴りは「FR-S520(E)-2.2K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-S500 (3相200V)」の行（代替シリーズ FREQROL-D800、リニューアル資料 BCN-C21002-232）。生産中止のお知らせ「セールスとサービス No.182」（2003年6月発行）は本文を確認していないので、受注・修理の期限は書いていない。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS520_3p7K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S520-3.7K",
+    "series": "FREQROL-S500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD820_3p7K_165",
+    "note": "置換え資料の取付け寸法の欄は「W1：158→96」（単位 mm）で、取付け穴の間隔が変わる。取付互換アタッチメントの記載は無い。置換え後の注意：外形寸法が変わる（W 寸法 170mm → 108mm）。FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。",
+    "specs": {
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相200V）と「置換えインバータ」欄。表の綴りは「FR-S520(E)-3.7K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-S500 (3相200V)」の行（代替シリーズ FREQROL-D800、リニューアル資料 BCN-C21002-232）。生産中止のお知らせ「セールスとサービス No.182」（2003年6月発行）は本文を確認していないので、受注・修理の期限は書いていない。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS540_0p4K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S540-0.4K",
+    "series": "FREQROL-S500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD840_0p4K_012",
+    "note": "標準仕込中止は 2005年11月末日受注受付分まで、生産中止は 2006年5月末日受注受付分まで、修理・サービス対応は 2013年5月末日受付分まで（三菱電機「セールスとサービス No.213」2005年6月発行）。置換え資料の取付け寸法の欄は「W1：96→56」（単位 mm）で、取付け穴の間隔が変わる。取付互換アタッチメントの記載は無い。置換え後の注意：外形寸法が変わる（W 寸法 108mm → 68mm）。FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。No.213 の後継機種は FR-S540E シリーズだが、FR-S540E も生産中止のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相400V）と「置換えインバータ」欄。表の綴りは「FR-S540(E)-0.4K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.213 汎用インバータ FREQROL-S500 3相400V/単相200V/単相100Vシリーズ 標準仕込中止および生産中止のお知らせ」（2005年6月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/213/sales213.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS540_0p75K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S540-0.75K",
+    "series": "FREQROL-S500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD840_0p75K_022",
+    "note": "標準仕込中止は 2005年11月末日受注受付分まで、生産中止は 2006年5月末日受注受付分まで、修理・サービス対応は 2013年5月末日受付分まで（三菱電機「セールスとサービス No.213」2005年6月発行）。置換え資料の取付け寸法の欄は「W1：96→56」（単位 mm）で、取付け穴の間隔が変わる。取付互換アタッチメントの記載は無い。置換え後の注意：外形寸法が変わる（W 寸法 108mm → 68mm）。FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。No.213 の後継機種は FR-S540E シリーズだが、FR-S540E も生産中止のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相400V）と「置換えインバータ」欄。表の綴りは「FR-S540(E)-0.75K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.213 汎用インバータ FREQROL-S500 3相400V/単相200V/単相100Vシリーズ 標準仕込中止および生産中止のお知らせ」（2005年6月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/213/sales213.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS540_1p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S540-1.5K",
+    "series": "FREQROL-S500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD840_1p5K_037",
+    "note": "標準仕込中止は 2005年11月末日受注受付分まで、生産中止は 2006年5月末日受注受付分まで、修理・サービス対応は 2013年5月末日受付分まで（三菱電機「セールスとサービス No.213」2005年6月発行）。置換え資料の取付け寸法の欄は「W1：96→56」（単位 mm）で、取付け穴の間隔が変わる。取付互換アタッチメントの記載は無い。置換え後の注意：外形寸法が変わる（W 寸法 108mm → 68mm・D 寸法 135.5mm → 167.5mm）。FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。No.213 の後継機種は FR-S540E シリーズだが、FR-S540E も生産中止のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相400V）と「置換えインバータ」欄。表の綴りは「FR-S540(E)-1.5K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.213 汎用インバータ FREQROL-S500 3相400V/単相200V/単相100Vシリーズ 標準仕込中止および生産中止のお知らせ」（2005年6月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/213/sales213.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS540_2p2K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S540-2.2K",
+    "series": "FREQROL-S500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD840_2p2K_050",
+    "note": "標準仕込中止は 2005年11月末日受注受付分まで、生産中止は 2006年5月末日受注受付分まで、修理・サービス対応は 2013年5月末日受付分まで（三菱電機「セールスとサービス No.213」2005年6月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。No.213 の後継機種は FR-S540E シリーズだが、FR-S540E も生産中止のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相400V）と「置換えインバータ」欄。表の綴りは「FR-S540(E)-2.2K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.213 汎用インバータ FREQROL-S500 3相400V/単相200V/単相100Vシリーズ 標準仕込中止および生産中止のお知らせ」（2005年6月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/213/sales213.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS540_3p7K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S540-3.7K",
+    "series": "FREQROL-S500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD840_3p7K_081",
+    "note": "標準仕込中止は 2005年11月末日受注受付分まで、生産中止は 2006年5月末日受注受付分まで、修理・サービス対応は 2013年5月末日受付分まで（三菱電機「セールスとサービス No.213」2005年6月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：外形寸法が変わる（D 寸法 165.5mm → 155.5mm）。FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。No.213 の後継機種は FR-S540E シリーズだが、FR-S540E も生産中止のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相400V）と「置換えインバータ」欄。表の綴りは「FR-S540(E)-3.7K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.213 汎用インバータ FREQROL-S500 3相400V/単相200V/単相100Vシリーズ 標準仕込中止および生産中止のお知らせ」（2005年6月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/213/sales213.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS520S_0p1K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S520S-0.1K",
+    "series": "FREQROL-S500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD820S_0p1K_008",
+    "note": "標準仕込中止は 2005年11月末日受注受付分まで、生産中止は 2006年5月末日受注受付分まで、修理・サービス対応は 2013年5月末日受付分まで（三菱電機「セールスとサービス No.213」2005年6月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。電源は単相入力で、出力は3相200V。No.213 の後継機種は FR-S520SE シリーズだが、FR-S520SE も生産中止のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（単相200V）と「置換えインバータ」欄。表の綴りは「FR-S520S(E)-0.1K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.213 汎用インバータ FREQROL-S500 3相400V/単相200V/単相100Vシリーズ 標準仕込中止および生産中止のお知らせ」（2005年6月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/213/sales213.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS520S_0p2K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S520S-0.2K",
+    "series": "FREQROL-S500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD820S_0p2K_014",
+    "note": "標準仕込中止は 2005年11月末日受注受付分まで、生産中止は 2006年5月末日受注受付分まで、修理・サービス対応は 2013年5月末日受付分まで（三菱電機「セールスとサービス No.213」2005年6月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。電源は単相入力で、出力は3相200V。No.213 の後継機種は FR-S520SE シリーズだが、FR-S520SE も生産中止のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（単相200V）と「置換えインバータ」欄。表の綴りは「FR-S520S(E)-0.2K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.213 汎用インバータ FREQROL-S500 3相400V/単相200V/単相100Vシリーズ 標準仕込中止および生産中止のお知らせ」（2005年6月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/213/sales213.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS520S_0p4K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S520S-0.4K",
+    "series": "FREQROL-S500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD820S_0p4K_025",
+    "note": "標準仕込中止は 2005年11月末日受注受付分まで、生産中止は 2006年5月末日受注受付分まで、修理・サービス対応は 2013年5月末日受付分まで（三菱電機「セールスとサービス No.213」2005年6月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：外形寸法が変わる（D 寸法 142.5mm → 132.5mm）。FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。電源は単相入力で、出力は3相200V。No.213 の後継機種は FR-S520SE シリーズだが、FR-S520SE も生産中止のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（単相200V）と「置換えインバータ」欄。表の綴りは「FR-S520S(E)-0.4K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.213 汎用インバータ FREQROL-S500 3相400V/単相200V/単相100Vシリーズ 標準仕込中止および生産中止のお知らせ」（2005年6月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/213/sales213.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS520S_0p75K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S520S-0.75K",
+    "series": "FREQROL-S500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD820S_0p75K_042",
+    "note": "標準仕込中止は 2005年11月末日受注受付分まで、生産中止は 2006年5月末日受注受付分まで、修理・サービス対応は 2013年5月末日受付分まで（三菱電機「セールスとサービス No.213」2005年6月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：外形寸法が変わる（D 寸法 162.5mm → 142.5mm）。FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。電源は単相入力で、出力は3相200V。No.213 の後継機種は FR-S520SE シリーズだが、FR-S520SE も生産中止のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（単相200V）と「置換えインバータ」欄。表の綴りは「FR-S520S(E)-0.75K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.213 汎用インバータ FREQROL-S500 3相400V/単相200V/単相100Vシリーズ 標準仕込中止および生産中止のお知らせ」（2005年6月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/213/sales213.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS520S_1p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S520S-1.5K",
+    "series": "FREQROL-S500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD820S_1p5K_070",
+    "note": "標準仕込中止は 2005年11月末日受注受付分まで、生産中止は 2006年5月末日受注受付分まで、修理・サービス対応は 2013年5月末日受付分まで（三菱電機「セールスとサービス No.213」2005年6月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：外形寸法が変わる（D 寸法 155.5mm → 145mm）。FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。電源は単相入力で、出力は3相200V。No.213 の後継機種は FR-S520SE シリーズだが、FR-S520SE も生産中止のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（単相200V）と「置換えインバータ」欄。表の綴りは「FR-S520S(E)-1.5K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.213 汎用インバータ FREQROL-S500 3相400V/単相200V/単相100Vシリーズ 標準仕込中止および生産中止のお知らせ」（2005年6月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/213/sales213.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS510W_0p1K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S510W-0.1K",
+    "series": "FREQROL-S500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD810W_0p1K_008",
+    "note": "標準仕込中止は 2005年11月末日受注受付分まで、生産中止は 2006年5月末日受注受付分まで、修理・サービス対応は 2013年5月末日受付分まで（三菱電機「セールスとサービス No.213」2005年6月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。電源は単相入力で、出力は3相200V。No.213 の後継機種は FR-S510WE シリーズだが、FR-S510WE も生産中止のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "単相100V",
+      "voltClass": 100
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（単相100V）と「置換えインバータ」欄。表の綴りは「FR-S510W(E)-0.1K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.213 汎用インバータ FREQROL-S500 3相400V/単相200V/単相100Vシリーズ 標準仕込中止および生産中止のお知らせ」（2005年6月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/213/sales213.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS510W_0p2K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S510W-0.2K",
+    "series": "FREQROL-S500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD810W_0p2K_014",
+    "note": "標準仕込中止は 2005年11月末日受注受付分まで、生産中止は 2006年5月末日受注受付分まで、修理・サービス対応は 2013年5月末日受付分まで（三菱電機「セールスとサービス No.213」2005年6月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。電源は単相入力で、出力は3相200V。No.213 の後継機種は FR-S510WE シリーズだが、FR-S510WE も生産中止のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "単相100V",
+      "voltClass": 100
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（単相100V）と「置換えインバータ」欄。表の綴りは「FR-S510W(E)-0.2K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.213 汎用インバータ FREQROL-S500 3相400V/単相200V/単相100Vシリーズ 標準仕込中止および生産中止のお知らせ」（2005年6月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/213/sales213.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS510W_0p4K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S510W-0.4K",
+    "series": "FREQROL-S500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD810W_0p4K_025",
+    "note": "標準仕込中止は 2005年11月末日受注受付分まで、生産中止は 2006年5月末日受注受付分まで、修理・サービス対応は 2013年5月末日受付分まで（三菱電機「セールスとサービス No.213」2005年6月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：外形寸法が変わる（D 寸法 142.5mm → 132.5mm）。FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。電源は単相入力で、出力は3相200V。No.213 の後継機種は FR-S510WE シリーズだが、FR-S510WE も生産中止のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "単相100V",
+      "voltClass": 100
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（単相100V）と「置換えインバータ」欄。表の綴りは「FR-S510W(E)-0.4K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.213 汎用インバータ FREQROL-S500 3相400V/単相200V/単相100Vシリーズ 標準仕込中止および生産中止のお知らせ」（2005年6月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/213/sales213.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS510W_0p75K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S510W-0.75K",
+    "series": "FREQROL-S500",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD810W_0p75K_042",
+    "note": "標準仕込中止は 2005年11月末日受注受付分まで、生産中止は 2006年5月末日受注受付分まで、修理・サービス対応は 2013年5月末日受付分まで（三菱電機「セールスとサービス No.213」2005年6月発行）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：外形寸法が変わる（D 寸法 149.5mm → 145mm）。FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。電源は単相入力で、出力は3相200V。No.213 の後継機種は FR-S510WE シリーズだが、FR-S510WE も生産中止のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "単相100V",
+      "voltClass": 100
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（単相100V）と「置換えインバータ」欄。表の綴りは「FR-S510W(E)-0.75K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.213 汎用インバータ FREQROL-S500 3相400V/単相200V/単相100Vシリーズ 標準仕込中止および生産中止のお知らせ」（2005年6月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/213/sales213.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS520E_0p1K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S520E-0.1K",
+    "series": "FREQROL-S500E",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD820_0p1K_008",
+    "note": "標準仕込み中止は 2010年2月末日受注受付分まで、生産中止は 2010年8月末日受注受付分まで、修理・サービス対応は 2017年8月末日受付分まで（三菱電機「セールスとサービス No.288A」2024年12月改訂）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。No.288A の後継機種は FREQROL-D700 シリーズだが、FR-D700 も生産終了品のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相200V）と「置換えインバータ」欄。表の綴りは「FR-S520(E)-0.1K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.288A 汎用インバータ S500シリーズ 標準仕込み・生産中止のお知らせ」（2024年12月改訂 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/288/sales288a.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS520E_0p2K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S520E-0.2K",
+    "series": "FREQROL-S500E",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD820_0p2K_014",
+    "note": "標準仕込み中止は 2010年2月末日受注受付分まで、生産中止は 2010年8月末日受注受付分まで、修理・サービス対応は 2017年8月末日受付分まで（三菱電機「セールスとサービス No.288A」2024年12月改訂）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。No.288A の後継機種は FREQROL-D700 シリーズだが、FR-D700 も生産終了品のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相200V）と「置換えインバータ」欄。表の綴りは「FR-S520(E)-0.2K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.288A 汎用インバータ S500シリーズ 標準仕込み・生産中止のお知らせ」（2024年12月改訂 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/288/sales288a.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS520E_0p4K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S520E-0.4K",
+    "series": "FREQROL-S500E",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD820_0p4K_025",
+    "note": "標準仕込み中止は 2010年2月末日受注受付分まで、生産中止は 2010年8月末日受注受付分まで、修理・サービス対応は 2017年8月末日受付分まで（三菱電機「セールスとサービス No.288A」2024年12月改訂）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：外形寸法が変わる（D 寸法 112.5mm → 102.5mm）。FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。No.288A の後継機種は FREQROL-D700 シリーズだが、FR-D700 も生産終了品のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相200V）と「置換えインバータ」欄。表の綴りは「FR-S520(E)-0.4K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.288A 汎用インバータ S500シリーズ 標準仕込み・生産中止のお知らせ」（2024年12月改訂 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/288/sales288a.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS520E_0p75K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S520E-0.75K",
+    "series": "FREQROL-S500E",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD820_0p75K_042",
+    "note": "標準仕込み中止は 2010年2月末日受注受付分まで、生産中止は 2010年8月末日受注受付分まで、修理・サービス対応は 2017年8月末日受付分まで（三菱電機「セールスとサービス No.288A」2024年12月改訂）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。No.288A の後継機種は FREQROL-D700 シリーズだが、FR-D700 も生産終了品のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相200V）と「置換えインバータ」欄。表の綴りは「FR-S520(E)-0.75K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.288A 汎用インバータ S500シリーズ 標準仕込み・生産中止のお知らせ」（2024年12月改訂 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/288/sales288a.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS520E_1p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S520E-1.5K",
+    "series": "FREQROL-S500E",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD820_1p5K_070",
+    "note": "標準仕込み中止は 2010年2月末日受注受付分まで、生産中止は 2010年8月末日受注受付分まで、修理・サービス対応は 2017年8月末日受付分まで（三菱電機「セールスとサービス No.288A」2024年12月改訂）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：外形寸法が変わる（D 寸法 135.5mm → 132.5mm）。FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。No.288A の後継機種は FREQROL-D700 シリーズだが、FR-D700 も生産終了品のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相200V）と「置換えインバータ」欄。表の綴りは「FR-S520(E)-1.5K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.288A 汎用インバータ S500シリーズ 標準仕込み・生産中止のお知らせ」（2024年12月改訂 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/288/sales288a.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS520E_2p2K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S520E-2.2K",
+    "series": "FREQROL-S500E",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD820_2p2K_100",
+    "note": "標準仕込み中止は 2010年2月末日受注受付分まで、生産中止は 2010年8月末日受注受付分まで、修理・サービス対応は 2017年8月末日受付分まで（三菱電機「セールスとサービス No.288A」2024年12月改訂）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：外形寸法が変わる（D 寸法 135.5mm → 132.5mm）。FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。No.288A の後継機種は FREQROL-D700 シリーズだが、FR-D700 も生産終了品のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相200V）と「置換えインバータ」欄。表の綴りは「FR-S520(E)-2.2K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.288A 汎用インバータ S500シリーズ 標準仕込み・生産中止のお知らせ」（2024年12月改訂 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/288/sales288a.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS520E_3p7K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S520E-3.7K",
+    "series": "FREQROL-S500E",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD820_3p7K_165",
+    "note": "標準仕込み中止は 2010年2月末日受注受付分まで、生産中止は 2010年8月末日受注受付分まで、修理・サービス対応は 2017年8月末日受付分まで（三菱電機「セールスとサービス No.288A」2024年12月改訂）。置換え資料の取付け寸法の欄は「W1：158→96」（単位 mm）で、取付け穴の間隔が変わる。取付互換アタッチメントの記載は無い。置換え後の注意：外形寸法が変わる（W 寸法 170mm → 108mm）。FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。No.288A の後継機種は FREQROL-D700 シリーズだが、FR-D700 も生産終了品のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相200V）と「置換えインバータ」欄。表の綴りは「FR-S520(E)-3.7K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.288A 汎用インバータ S500シリーズ 標準仕込み・生産中止のお知らせ」（2024年12月改訂 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/288/sales288a.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS540E_0p4K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S540E-0.4K",
+    "series": "FREQROL-S500E",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD840_0p4K_012",
+    "note": "標準仕込み中止は 2010年2月末日受注受付分まで、生産中止は 2010年8月末日受注受付分まで、修理・サービス対応は 2017年8月末日受付分まで（三菱電機「セールスとサービス No.288A」2024年12月改訂）。置換え資料の取付け寸法の欄は「W1：96→56」（単位 mm）で、取付け穴の間隔が変わる。取付互換アタッチメントの記載は無い。置換え後の注意：外形寸法が変わる（W 寸法 108mm → 68mm）。FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。No.288A の後継機種は FREQROL-D700 シリーズだが、FR-D700 も生産終了品のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相400V）と「置換えインバータ」欄。表の綴りは「FR-S540(E)-0.4K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.288A 汎用インバータ S500シリーズ 標準仕込み・生産中止のお知らせ」（2024年12月改訂 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/288/sales288a.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS540E_0p75K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S540E-0.75K",
+    "series": "FREQROL-S500E",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD840_0p75K_022",
+    "note": "標準仕込み中止は 2010年2月末日受注受付分まで、生産中止は 2010年8月末日受注受付分まで、修理・サービス対応は 2017年8月末日受付分まで（三菱電機「セールスとサービス No.288A」2024年12月改訂）。置換え資料の取付け寸法の欄は「W1：96→56」（単位 mm）で、取付け穴の間隔が変わる。取付互換アタッチメントの記載は無い。置換え後の注意：外形寸法が変わる（W 寸法 108mm → 68mm）。FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。No.288A の後継機種は FREQROL-D700 シリーズだが、FR-D700 も生産終了品のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相400V）と「置換えインバータ」欄。表の綴りは「FR-S540(E)-0.75K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.288A 汎用インバータ S500シリーズ 標準仕込み・生産中止のお知らせ」（2024年12月改訂 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/288/sales288a.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS540E_1p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S540E-1.5K",
+    "series": "FREQROL-S500E",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD840_1p5K_037",
+    "note": "標準仕込み中止は 2010年2月末日受注受付分まで、生産中止は 2010年8月末日受注受付分まで、修理・サービス対応は 2017年8月末日受付分まで（三菱電機「セールスとサービス No.288A」2024年12月改訂）。置換え資料の取付け寸法の欄は「W1：96→56」（単位 mm）で、取付け穴の間隔が変わる。取付互換アタッチメントの記載は無い。置換え後の注意：外形寸法が変わる（W 寸法 108mm → 68mm・D 寸法 135.5mm → 167.5mm）。FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。No.288A の後継機種は FREQROL-D700 シリーズだが、FR-D700 も生産終了品のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相400V）と「置換えインバータ」欄。表の綴りは「FR-S540(E)-1.5K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.288A 汎用インバータ S500シリーズ 標準仕込み・生産中止のお知らせ」（2024年12月改訂 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/288/sales288a.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS540E_2p2K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S540E-2.2K",
+    "series": "FREQROL-S500E",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD840_2p2K_050",
+    "note": "標準仕込み中止は 2010年2月末日受注受付分まで、生産中止は 2010年8月末日受注受付分まで、修理・サービス対応は 2017年8月末日受付分まで（三菱電機「セールスとサービス No.288A」2024年12月改訂）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。No.288A の後継機種は FREQROL-D700 シリーズだが、FR-D700 も生産終了品のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相400V）と「置換えインバータ」欄。表の綴りは「FR-S540(E)-2.2K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.288A 汎用インバータ S500シリーズ 標準仕込み・生産中止のお知らせ」（2024年12月改訂 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/288/sales288a.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS540E_3p7K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S540E-3.7K",
+    "series": "FREQROL-S500E",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD840_3p7K_081",
+    "note": "標準仕込み中止は 2010年2月末日受注受付分まで、生産中止は 2010年8月末日受注受付分まで、修理・サービス対応は 2017年8月末日受付分まで（三菱電機「セールスとサービス No.288A」2024年12月改訂）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：外形寸法が変わる（D 寸法 165.5mm → 155.5mm）。FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。No.288A の後継機種は FREQROL-D700 シリーズだが、FR-D700 も生産終了品のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（3相400V）と「置換えインバータ」欄。表の綴りは「FR-S540(E)-3.7K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.288A 汎用インバータ S500シリーズ 標準仕込み・生産中止のお知らせ」（2024年12月改訂 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/288/sales288a.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS520SE_0p1K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S520SE-0.1K",
+    "series": "FREQROL-S500E",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD820S_0p1K_008",
+    "note": "標準仕込み中止は 2010年2月末日受注受付分まで、生産中止は 2010年8月末日受注受付分まで、修理・サービス対応は 2017年8月末日受付分まで（三菱電機「セールスとサービス No.288A」2024年12月改訂）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。電源は単相入力で、出力は3相200V。No.288A の後継機種は FREQROL-D700 シリーズだが、FR-D700 も生産終了品のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（単相200V）と「置換えインバータ」欄。表の綴りは「FR-S520S(E)-0.1K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.288A 汎用インバータ S500シリーズ 標準仕込み・生産中止のお知らせ」（2024年12月改訂 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/288/sales288a.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS520SE_0p2K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S520SE-0.2K",
+    "series": "FREQROL-S500E",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD820S_0p2K_014",
+    "note": "標準仕込み中止は 2010年2月末日受注受付分まで、生産中止は 2010年8月末日受注受付分まで、修理・サービス対応は 2017年8月末日受付分まで（三菱電機「セールスとサービス No.288A」2024年12月改訂）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。電源は単相入力で、出力は3相200V。No.288A の後継機種は FREQROL-D700 シリーズだが、FR-D700 も生産終了品のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（単相200V）と「置換えインバータ」欄。表の綴りは「FR-S520S(E)-0.2K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.288A 汎用インバータ S500シリーズ 標準仕込み・生産中止のお知らせ」（2024年12月改訂 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/288/sales288a.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS520SE_0p4K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S520SE-0.4K",
+    "series": "FREQROL-S500E",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD820S_0p4K_025",
+    "note": "標準仕込み中止は 2010年2月末日受注受付分まで、生産中止は 2010年8月末日受注受付分まで、修理・サービス対応は 2017年8月末日受付分まで（三菱電機「セールスとサービス No.288A」2024年12月改訂）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：外形寸法が変わる（D 寸法 142.5mm → 132.5mm）。FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。電源は単相入力で、出力は3相200V。No.288A の後継機種は FREQROL-D700 シリーズだが、FR-D700 も生産終了品のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（単相200V）と「置換えインバータ」欄。表の綴りは「FR-S520S(E)-0.4K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.288A 汎用インバータ S500シリーズ 標準仕込み・生産中止のお知らせ」（2024年12月改訂 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/288/sales288a.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS520SE_0p75K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S520SE-0.75K",
+    "series": "FREQROL-S500E",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD820S_0p75K_042",
+    "note": "標準仕込み中止は 2010年2月末日受注受付分まで、生産中止は 2010年8月末日受注受付分まで、修理・サービス対応は 2017年8月末日受付分まで（三菱電機「セールスとサービス No.288A」2024年12月改訂）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：外形寸法が変わる（D 寸法 162.5mm → 142.5mm）。FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。電源は単相入力で、出力は3相200V。No.288A の後継機種は FREQROL-D700 シリーズだが、FR-D700 も生産終了品のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（単相200V）と「置換えインバータ」欄。表の綴りは「FR-S520S(E)-0.75K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.288A 汎用インバータ S500シリーズ 標準仕込み・生産中止のお知らせ」（2024年12月改訂 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/288/sales288a.pdf）の「４．標準仕込み・生産中止機種一覧」に「FR-S520SE-0.75」（末尾の K の無い綴り）で載る。形名は置換え資料の綴りに合わせた。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS520SE_1p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S520SE-1.5K",
+    "series": "FREQROL-S500E",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD820S_1p5K_070",
+    "note": "標準仕込み中止は 2010年2月末日受注受付分まで、生産中止は 2010年8月末日受注受付分まで、修理・サービス対応は 2017年8月末日受付分まで（三菱電機「セールスとサービス No.288A」2024年12月改訂）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：外形寸法が変わる（D 寸法 155.5mm → 145mm）。FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。電源は単相入力で、出力は3相200V。No.288A の後継機種は FREQROL-D700 シリーズだが、FR-D700 も生産終了品のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（単相200V）と「置換えインバータ」欄。表の綴りは「FR-S520S(E)-1.5K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.288A 汎用インバータ S500シリーズ 標準仕込み・生産中止のお知らせ」（2024年12月改訂 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/288/sales288a.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS510WE_0p1K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S510WE-0.1K",
+    "series": "FREQROL-S500E",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD810W_0p1K_008",
+    "note": "標準仕込み中止は 2010年2月末日受注受付分まで、生産中止は 2010年8月末日受注受付分まで、修理・サービス対応は 2017年8月末日受付分まで（三菱電機「セールスとサービス No.288A」2024年12月改訂）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。電源は単相入力で、出力は3相200V。No.288A の後継機種は FREQROL-D700 シリーズだが、FR-D700 も生産終了品のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "単相100V",
+      "voltClass": 100
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（単相100V）と「置換えインバータ」欄。表の綴りは「FR-S510W(E)-0.1K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.288A 汎用インバータ S500シリーズ 標準仕込み・生産中止のお知らせ」（2024年12月改訂 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/288/sales288a.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS510WE_0p2K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S510WE-0.2K",
+    "series": "FREQROL-S500E",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD810W_0p2K_014",
+    "note": "標準仕込み中止は 2010年2月末日受注受付分まで、生産中止は 2010年8月末日受注受付分まで、修理・サービス対応は 2017年8月末日受付分まで（三菱電機「セールスとサービス No.288A」2024年12月改訂）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。電源は単相入力で、出力は3相200V。No.288A の後継機種は FREQROL-D700 シリーズだが、FR-D700 も生産終了品のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "単相100V",
+      "voltClass": 100
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（単相100V）と「置換えインバータ」欄。表の綴りは「FR-S510W(E)-0.2K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.288A 汎用インバータ S500シリーズ 標準仕込み・生産中止のお知らせ」（2024年12月改訂 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/288/sales288a.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS510WE_0p4K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S510WE-0.4K",
+    "series": "FREQROL-S500E",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD810W_0p4K_025",
+    "note": "標準仕込み中止は 2010年2月末日受注受付分まで、生産中止は 2010年8月末日受注受付分まで、修理・サービス対応は 2017年8月末日受付分まで（三菱電機「セールスとサービス No.288A」2024年12月改訂）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：外形寸法が変わる（D 寸法 142.5mm → 132.5mm）。FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。電源は単相入力で、出力は3相200V。No.288A の後継機種は FREQROL-D700 シリーズだが、FR-D700 も生産終了品のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "単相100V",
+      "voltClass": 100
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（単相100V）と「置換えインバータ」欄。表の綴りは「FR-S510W(E)-0.4K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.288A 汎用インバータ S500シリーズ 標準仕込み・生産中止のお知らせ」（2024年12月改訂 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/288/sales288a.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRS510WE_0p75K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-S510WE-0.75K",
+    "series": "FREQROL-S500E",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "INV_FRD810W_0p75K_042",
+    "note": "標準仕込み中止は 2010年2月末日受注受付分まで、生産中止は 2010年8月末日受注受付分まで、修理・サービス対応は 2017年8月末日受付分まで（三菱電機「セールスとサービス No.288A」2024年12月改訂）。置換え資料の取付け寸法の欄は「同一寸法」。置換え後の注意：外形寸法が変わる（D 寸法 149.5mm → 145mm）。FM 端子は無く、アナログ周波数計には AM 端子（DC0～10V）を使う。制御回路端子はスプリングクランプ式になり、使える棒状端子の長さが違う。パラメータユニット FR-PU04、ブレーキユニット BU 形、リアクトル FR-BAL・FR-BEL は使えない（置換え資料 p.10〜13・p.22・p.26）。電源は単相入力で、出力は3相200V。No.288A の後継機種は FREQROL-D700 シリーズだが、FR-D700 も生産終了品のため、新しい置換え資料の FR-D800 を後継にした。",
+    "specs": {
+      "voltage": "単相100V",
+      "voltClass": 100
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf",
+        "srcNote": "FR-S500 (S500E)シリーズから FR-D800 シリーズへの置換え資料 BCN-C21002-232A（2026年11月 版A）p.2「１．寸法」の置換え対応表の「既設インバータ」欄（単相100V）と「置換えインバータ」欄。表の綴りは「FR-S510W(E)-0.75K」で、(E) の付く形名（FR-S500E）と付かない形名（FR-S500）の両方を指す（同ページ *1「FR-S500E シリーズはそれぞれ FR-S500 シリーズと同一寸法です」）。生産中止は三菱電機「セールスとサービス No.288A 汎用インバータ S500シリーズ 標準仕込み・生産中止のお知らせ」（2024年12月改訂 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/288/sales288a.pdf）の「４．標準仕込み・生産中止機種一覧」にこの形名がある。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "電源電圧は置換え資料 BCN-C21002-232A p.2 の「電源電圧」欄。置換え資料の表に適用モータ容量・定格出力電流・定格容量の欄が無いので登録していない（形名の容量記号から読まない。D107。形名から取る依頼者の決定は FR-A700・FR-D700 のもの）。",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=10",
+        "page": "p.10（PDF 10）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-19"
+      },
+      {
+        "kind": "parameter",
+        "title": "FR-S500 (S500E)シリーズからFR-D800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-232A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-232j/BCN-C21002-232a.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "５．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-19"
+      }
+    ]
   }
 ]

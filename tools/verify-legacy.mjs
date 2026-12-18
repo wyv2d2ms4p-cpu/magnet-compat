@@ -244,10 +244,11 @@ check('TSV の型式と JSON の旧機種が過不足なく1対1で対応する'
  * そのときは JSON も `ratedPowerKW` をキーごと持たないことを求める。
  * FREQROL-A024/A044 → E800 の置換え資料 BCN-C21002-225 の対応表は、電源電圧・既設・置換え・
  * アタッチメントの欄だけで、容量の欄が無い。形名の「0.4K」から容量を読むのは推測になる
- * （引き継ぎ書 §2 ルール4）。資料の名前で限るのは、容量の欄がある資料（BCN-C21002-214C）の行で
+ * （引き継ぎ書 §2 ルール4）。FR-E500（BCN-C21002-218B）・FR-S500（同 232A）の表も同じ形で、
+ * 形名から容量を取る依頼者の決定（D120 追記5）は 500系に及ばない。資料の名前で限るのは、容量の欄がある資料（BCN-C21002-214C）の行で
  * motorKW を書き忘れたときに、今までどおり落とすため。
  */
-const SOURCES_WITHOUT_KW = ['BCN-C21002-225'];
+const SOURCES_WITHOUT_KW = ['BCN-C21002-225', 'BCN-C21002-218B', 'BCN-C21002-232A'];
 
 check(`motorKW と specs.ratedPowerKW が一致する（容量の欄が無い資料 ${SOURCES_WITHOUT_KW.join('・')} の行は、両方とも無い）`, (fail) => {
   for (const { row, rec } of paired) {
