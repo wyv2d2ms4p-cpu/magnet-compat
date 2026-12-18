@@ -95,13 +95,15 @@ const hasSpec = (d, key) => typeof d.specs?.[key] === 'number';
  * 東洋電機製造 VF5100H 2件（銘板の出力の欄の 12A・7.5kVA。D114）、安川 VS-616G5 の CIMR-G5A4015 1件（銘板の 34A・26kVA。D114）、
  * 安川 CIMR-G7A45P5・CIMR-G7A4015 の2件（銘板だけで登録。定格出力電流を持たない。D105・D114）。
  * 2026-12-17 に三菱 FR-D800 30件（置換え資料 BCN-C21002-229B の置換え先。値は FR-D800カタログ L(名)06152-D の ND 定格。D120 順番表6）を足した。
- * 「現行品は全件が定格を持つ」の要求は、定格を資料か銘板から取った FR-E800・FR-D800・G2・VF5100H・VS-616G5 に掛ける。
+ * 2026-12-18 に三菱 FR-A800 41件（置換え資料 BCN-C21002-162H の置換え先。値は FR-A800カタログ L(名)06074-R の ND 定格。D120 順番表5）を足した。
+ * 「現行品は全件が定格を持つ」の要求は、定格を資料か銘板から取った FR-E800・FR-D800・FR-A800・G2・VF5100H・VS-616G5 に掛ける。
  * VF5100H は生産終了の印を付けていない（公式の一覧の「VF5100シリーズ」に H を含むと書かれていない。D114）ので現行品に数える。
  * 銘板だけの型式を外すのは名指しで行い、外した型式が定格を持たないことも見る
  * （「持たないこと」を要求しないと、銘板に無い値を後から書き足しても気づけない）。
  */
 const e800 = all.filter((d) => d.series === 'FREQROL-E800');
 const d800 = all.filter((d) => d.series === 'FREQROL-D800');
+const a800 = all.filter((d) => d.series === 'FREQROL-A800');
 const g2 = all.filter((d) => d.series === 'FRENIC-MEGA G2');
 const vf5100h = all.filter((d) => d.series === 'VF5100H');
 const vs616g5 = all.filter((d) => d.series === 'VS-616G5');
@@ -109,11 +111,11 @@ const NAMEPLATE_ONLY = ['CIMR-G7A45P5', 'CIMR-G7A4015'];
 const nameplateOnly = current.filter((d) => NAMEPLATE_ONLY.includes(d.model));
 const rated = current.filter((d) => !NAMEPLATE_ONLY.includes(d.model));
 
-check('現行品の内訳が FR-E800 40件・FR-D800 30件・FRENIC-MEGA G2 2件・VF5100H 2件・VS-616G5 1件・銘板の容量だけの2件で、銘板の容量だけの型式を除く全件が定格出力電流と定格容量を持つ',
-  all.length === 108 && current.length === 77 && e800.length === 40 && d800.length === 30 && g2.length === 2 && vf5100h.length === 2 && vs616g5.length === 1
+check('現行品の内訳が FR-E800 40件・FR-D800 30件・FR-A800 41件・FRENIC-MEGA G2 2件・VF5100H 2件・VS-616G5 1件・銘板の容量だけの2件で、銘板の容量だけの型式を除く全件が定格出力電流と定格容量を持つ',
+  all.length === 220 && current.length === 118 && e800.length === 40 && d800.length === 30 && a800.length === 41 && g2.length === 2 && vf5100h.length === 2 && vs616g5.length === 1
   && nameplateOnly.length === 2
-  && rated.length === 75 && rated.every((d) => hasSpec(d, 'ratedCurrentA') && hasSpec(d, 'ratedCapacityKVA')),
-  `全 ${all.length} / 現行 ${current.length} / E800 ${e800.length} / D800 ${d800.length} / G2 ${g2.length} / VF5100H ${vf5100h.length} / VS-616G5 ${vs616g5.length} / 銘板の容量だけ ${nameplateOnly.length} / 欠け `
+  && rated.length === 116 && rated.every((d) => hasSpec(d, 'ratedCurrentA') && hasSpec(d, 'ratedCapacityKVA')),
+  `全 ${all.length} / 現行 ${current.length} / E800 ${e800.length} / D800 ${d800.length} / A800 ${a800.length} / G2 ${g2.length} / VF5100H ${vf5100h.length} / VS-616G5 ${vs616g5.length} / 銘板の容量だけ ${nameplateOnly.length} / 欠け `
   + rated.filter((d) => !hasSpec(d, 'ratedCurrentA') || !hasSpec(d, 'ratedCapacityKVA')).map((d) => d.model).join(' '));
 
 check('銘板だけで登録した CIMR-G7A45P5・CIMR-G7A4015 は定格出力電流・定格容量をキーごと持たず、適用モータ容量だけを持つ（D105・D114）',
@@ -160,17 +162,19 @@ check('CIMR-G5A4015 の note にアタッチメントの手配コード EZZ08677
 
 /**
  * 旧機種は置換え資料からしか起こせない。FR-E700 の30件は資料（BCN-C21002-214C）に容量の欄があり、
- * FR-A044-0.4K（BCN-C21002-225）は欄が無い（D107）。どちらも定格出力電流・定格容量は資料に無い。
+ * FR-A044-0.4K（BCN-C21002-225）は欄が無い（D107）。FR-D700 の30件・FR-A700 の41件も置換え資料に容量の欄は無いが、
+ * 容量を形名の容量記号から取ると依頼者が決めた（D120 追記5）。どれも定格出力電流・定格容量は資料に無い。
  */
 const e700 = legacy.filter((d) => d.series === 'FREQROL-E700');
 const a044 = legacy.filter((d) => d.series === 'FREQROL-A024');
-check('旧機種31件は定格出力電流・定格容量をキーごと持たない。適用モータ容量は FR-E700 の30件だけが持ち、FR-A044 の1件は持たない（D107）',
-  legacy.length === 31 && e700.length === 30 && a044.length === 1
+const kwFromName = legacy.filter((d) => ['FREQROL-D700', 'FREQROL-A700'].includes(d.series));
+check('旧機種102件は定格出力電流・定格容量をキーごと持たない。適用モータ容量は FR-E700 30件・FR-D700 30件・FR-A700 41件が持ち、FR-A044 の1件は持たない（D107・D120 追記5）',
+  legacy.length === 102 && e700.length === 30 && a044.length === 1 && kwFromName.length === 71
   && legacy.every((d) => !('ratedCurrentA' in (d.specs ?? {})) && !('ratedCapacityKVA' in (d.specs ?? {})))
-  && e700.every((d) => hasSpec(d, 'ratedPowerKW')) && a044.every((d) => !('ratedPowerKW' in d.specs)),
-  `旧機種 ${legacy.length} / E700 ${e700.length} / A044 ${a044.length} / 違反 `
+  && [...e700, ...kwFromName].every((d) => hasSpec(d, 'ratedPowerKW')) && a044.every((d) => !('ratedPowerKW' in d.specs)),
+  `旧機種 ${legacy.length} / E700 ${e700.length} / A044 ${a044.length} / D700・A700 ${kwFromName.length} / 違反 `
   + legacy.filter((d) => 'ratedCurrentA' in (d.specs ?? {}) || 'ratedCapacityKVA' in (d.specs ?? {})
-    || (d.series === 'FREQROL-E700') !== hasSpec(d, 'ratedPowerKW'))
+    || (d.series !== 'FREQROL-A024') !== hasSpec(d, 'ratedPowerKW'))
     .map((d) => `${d.model}:${JSON.stringify(d.specs)}`).join(' '));
 
 /**
@@ -303,7 +307,7 @@ check('候補の関係が対称（A→B なら B→A。後継品リンクを除�
 
 check('自分自身は候補に入らない', all.every((m) => !candidates(m.model).includes(m.model)));
 
-/* ---- 3. 旧機種（FR-E700）は後継品へ一方向に辿るだけ ---- */
+/* ---- 3. 旧機種（FR-E700・FR-D700・FR-A700・FR-A044）は後継品へ一方向に辿るだけ ---- */
 
 /**
  * 旧機種は主スペック（定格出力電流）を持たないので、窓の判定には一切かからない。
@@ -315,7 +319,7 @@ const legacyWrong = legacy.filter((d) => {
   const cs = computeCompatibles(d, cat);
   return cs.length !== 1 || cs[0].id !== d.successorId;
 });
-check('旧機種31件の候補は登録した後継品ちょうど1件',
+check('旧機種102件の候補は登録した後継品ちょうど1件',
   legacyWrong.length === 0,
   legacyWrong.slice(0, 3).map((d) => `${d.model}: ${candidates(d.model).join(',') || '(0件)'}`).join(' / '));
 
@@ -326,6 +330,93 @@ const legacyLeak = current.filter((m) => computeCompatibles(m, cat).some((c) => 
 check('現行品を基準にしたとき候補に旧機種が1件も混ざらない',
   legacyLeak.length === 0,
   legacyLeak.slice(0, 3).map((m) => `${m.model}: ${candidates(m.model).join(',')}`).join(' / '));
+
+/* ---- 3b. 三菱 FR-D700 → FR-D800、FR-A700 → FR-A800（D120 順番表5・6） ---- */
+
+/**
+ * 置換え資料の表を1行ずつ書き写したもの。data や TSV から作らないのは、間違った後継でも
+ * 自分自身と一致して PASS するのを防ぐため。
+ * - FR-D700 … BCN-C21002-229B p.2「1．寸法」の「既設インバータ」「置換えインバータ」
+ * - FR-A700 … BCN-C21002-162H p.2「２．寸法」【インバータ単体の場合】の同じ2欄。代替形は表の綴りのまま（-1 なし。D120 追記6）。
+ *   後ろの2つの数は FR-A800カタログ L(名)06074-R p.37・38 の ND 定格の定格電流（A）・定格容量（kVA）。
+ */
+const D700_TO_D800 = [
+  ['FR-D720-0.1K', 'FR-D820-0.1K-008'], ['FR-D720-0.2K', 'FR-D820-0.2K-014'],
+  ['FR-D720-0.4K', 'FR-D820-0.4K-025'], ['FR-D720-0.75K', 'FR-D820-0.75K-042'],
+  ['FR-D720-1.5K', 'FR-D820-1.5K-070'], ['FR-D720-2.2K', 'FR-D820-2.2K-100'],
+  ['FR-D720-3.7K', 'FR-D820-3.7K-165'], ['FR-D720-5.5K', 'FR-D820-5.5K-238'],
+  ['FR-D720-7.5K', 'FR-D820-7.5K-318'], ['FR-D720-11K', 'FR-D820-11K-450'],
+  ['FR-D720-15K', 'FR-D820-15K-580'], ['FR-D740-0.4K', 'FR-D840-0.4K-012'],
+  ['FR-D740-0.75K', 'FR-D840-0.75K-022'], ['FR-D740-1.5K', 'FR-D840-1.5K-037'],
+  ['FR-D740-2.2K', 'FR-D840-2.2K-050'], ['FR-D740-3.7K', 'FR-D840-3.7K-081'],
+  ['FR-D740-5.5K', 'FR-D840-5.5K-120'], ['FR-D740-7.5K', 'FR-D840-7.5K-163'],
+  ['FR-D740-11K', 'FR-D840-11K-230'], ['FR-D740-15K', 'FR-D840-15K-295'],
+  ['FR-D720S-0.1K', 'FR-D820S-0.1K-008'], ['FR-D720S-0.2K', 'FR-D820S-0.2K-014'],
+  ['FR-D720S-0.4K', 'FR-D820S-0.4K-025'], ['FR-D720S-0.75K', 'FR-D820S-0.75K-042'],
+  ['FR-D720S-1.5K', 'FR-D820S-1.5K-070'], ['FR-D720S-2.2K', 'FR-D820S-2.2K-100'],
+  ['FR-D710W-0.1K', 'FR-D810W-0.1K-008'], ['FR-D710W-0.2K', 'FR-D810W-0.2K-014'],
+  ['FR-D710W-0.4K', 'FR-D810W-0.4K-025'], ['FR-D710W-0.75K', 'FR-D810W-0.75K-042'],
+];
+const A700_TO_A800 = [
+  ['FR-A720-0.4K', 'FR-A820-0.4K', 3, 1.1], ['FR-A720-0.75K', 'FR-A820-0.75K', 5, 1.9],
+  ['FR-A720-1.5K', 'FR-A820-1.5K', 8, 3], ['FR-A720-2.2K', 'FR-A820-2.2K', 11, 4.2],
+  ['FR-A720-3.7K', 'FR-A820-3.7K', 17.5, 6.7], ['FR-A720-5.5K', 'FR-A820-5.5K', 24, 9.1],
+  ['FR-A720-7.5K', 'FR-A820-7.5K', 33, 13], ['FR-A720-11K', 'FR-A820-11K', 46, 18],
+  ['FR-A720-15K', 'FR-A820-15K', 61, 23], ['FR-A720-18.5K', 'FR-A820-18.5K', 76, 29],
+  ['FR-A720-22K', 'FR-A820-22K', 90, 34], ['FR-A720-30K', 'FR-A820-30K', 115, 44],
+  ['FR-A720-37K', 'FR-A820-37K', 145, 55], ['FR-A720-45K', 'FR-A820-45K', 175, 67],
+  ['FR-A720-55K', 'FR-A820-55K', 215, 82], ['FR-A720-75K', 'FR-A820-75K', 288, 110],
+  ['FR-A720-90K', 'FR-A820-90K', 346, 132], ['FR-A740-0.4K', 'FR-A840-0.4K', 1.5, 1.1],
+  ['FR-A740-0.75K', 'FR-A840-0.75K', 2.5, 1.9], ['FR-A740-1.5K', 'FR-A840-1.5K', 4, 3],
+  ['FR-A740-2.2K', 'FR-A840-2.2K', 6, 4.6], ['FR-A740-3.7K', 'FR-A840-3.7K', 9, 6.9],
+  ['FR-A740-5.5K', 'FR-A840-5.5K', 12, 9.1], ['FR-A740-7.5K', 'FR-A840-7.5K', 17, 13],
+  ['FR-A740-11K', 'FR-A840-11K', 23, 18], ['FR-A740-15K', 'FR-A840-15K', 31, 24],
+  ['FR-A740-18.5K', 'FR-A840-18.5K', 38, 29], ['FR-A740-22K', 'FR-A840-22K', 44, 34],
+  ['FR-A740-30K', 'FR-A840-30K', 57, 43], ['FR-A740-37K', 'FR-A840-37K', 71, 54],
+  ['FR-A740-45K', 'FR-A840-45K', 86, 66], ['FR-A740-55K', 'FR-A840-55K', 110, 84],
+  ['FR-A740-75K', 'FR-A840-75K', 144, 110], ['FR-A740-90K', 'FR-A840-90K', 180, 137],
+  ['FR-A740-110K', 'FR-A840-110K', 216, 165], ['FR-A740-132K', 'FR-A840-132K', 260, 198],
+  ['FR-A740-160K', 'FR-A840-160K', 325, 248], ['FR-A740-185K', 'FR-A840-185K', 361, 275],
+  ['FR-A740-220K', 'FR-A840-220K', 432, 329], ['FR-A740-250K', 'FR-A840-250K', 481, 367],
+  ['FR-A740-280K', 'FR-A840-280K', 547, 417],
+];
+
+/** 表→データ。名指しで取り出し、無い型式は NG にする（0件で PASS しないように）。 */
+const replacedBad = (table) => table.flatMap(([from, to]) => {
+  const d = byModel.get(from);
+  if (!d || !byModel.get(to)) return [`${from} → ${to}: 登録されていない側がある`];
+  const ok = d.discontinued === true && d.successorId === byModel.get(to).id && candidates(from).join(' ') === to;
+  return ok ? [] : [`${from}: 後継=${store.byId.get(d.successorId)?.model} 候補=${candidates(from).join(' ') || '(0件)'}`];
+});
+/** データ→表。系列の型式が表と過不足なく一致すること（表に無い型式を足したときに落とす）。 */
+const seriesDiff = (series, models) => {
+  const have = all.filter((d) => d.series === series).map((d) => d.model);
+  return [...have.filter((m) => !models.includes(m)), ...models.filter((m) => !have.includes(m))];
+};
+
+for (const [name, table, count, oldSeries, newSeries] of [
+  ['FR-D700 → FR-D800（BCN-C21002-229B）', D700_TO_D800, 30, 'FREQROL-D700', 'FREQROL-D800'],
+  ['FR-A700 → FR-A800（BCN-C21002-162H）', A700_TO_A800, 41, 'FREQROL-A700', 'FREQROL-A800'],
+]) {
+  const bad = [...replacedBad(table), ...seriesDiff(oldSeries, table.map((r) => r[0])), ...seriesDiff(newSeries, table.map((r) => r[1]))];
+  check(`三菱 ${name} の置換え表 ${count} 行とデータが両向きで一致し、旧形の候補は表の代替ちょうど1件（D120 順番表5・6）`,
+    table.length === count && bad.length === 0, bad.slice(0, 5).join(' / '));
+}
+
+/**
+ * ND 定格だけを登録する約束（README）。FR-A800 は4つの定格（SLD・LD・ND・HD）が同じ表に並び、
+ * 1行ずれて読むと隣の容量の値になる。書き写した ND の値と突き合わせ、さらに
+ * 定格容量が √3×220V（400V 級は 440V。カタログの注記 *3）×定格電流と合うことで、電流と容量の行のずれも落とす。
+ */
+const a800Bad = A700_TO_A800.flatMap(([, to, amp, kva]) => {
+  const s = byModel.get(to)?.specs ?? {};
+  const calc = Math.sqrt(3) * (s.voltClass === 200 ? 220 : 440) * amp / 1000;
+  const ok = s.ratedCurrentA === amp && s.ratedCapacityKVA === kva && Math.abs(calc - kva) / calc < 0.06
+    && s.ratedPowerKW === Number(/-([\d.]+)K$/.exec(to)[1]);
+  return ok ? [] : [`${to}: ${JSON.stringify(s)} 期待 ${amp}A ${kva}kVA`];
+});
+check(`三菱 FR-A800 ${A700_TO_A800.length} 件の定格はカタログ L(名)06074-R の ND 定格で、SLD・LD・HD の値が混ざっていない`,
+  a800Bad.length === 0, a800Bad.slice(0, 5).join(' / '));
 
 /* ---- 4. 電源相数の一致条件（PR #6）---- */
 
