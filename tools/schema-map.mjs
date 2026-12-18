@@ -650,6 +650,9 @@ export const MITSUBISHI_LEGACY_SUCCESSORS = [
  * 側面全体を verified にすると確かめていない値まで確かめたように見えるため。
  * 確かめた範囲は `evidence.specs.srcNote` の文で書く。
  *
+ * パナソニックの GX-8M・EQ-502（D120 追記26）は `note` も宣言する。移行元の文が直す前の値
+ * （「検出距離は要確認」「最大2.5m」）を書いていて、残すとカードの中で値と注意が食い違うため。
+ *
  * `regress.mjs` はこの宣言を戻した状態でも候補を取り、宣言で生じた差分を分類 D として数える。
  * `extract.mjs` も移行元を読むときにこの宣言を当てる（作り直しで黙って元の値に戻らないように）。
  */
@@ -662,11 +665,29 @@ export const MIGRATED_VALUE_FIXES = (() => {
     { id, key: 'rangeMin', from: fromMin, to: toMin, srcUrl: faspec(formNm), decision: 'D104' },
     { id, key: 'rangeMax', from: fromMax, to: toMax, srcUrl: faspec(formNm), decision: 'D104' },
   ];
+  // パナソニックの公式の製品ページの「仕様」の表（2026-12-19 に読んだ）。EQ-502 の移行元の 2500mm は、
+  // 同じ表の隣の形 EQ-501 の値。出力は EQ-50□ がリレー接点1a で、トランジスタ出力は EQ-51□ だけ。
+  const panasonic = (id, page, fixes) => fixes.map(([key, from, to]) => ({
+    id, key, from, to, srcUrl: `https://industry.panasonic.com/jp/ja/products/fasys/sensor/${page}`, decision: 'D120 追記26',
+  }));
   return [
     ...range('MIT-THT18', 'THERMAL_TH-T18_1', [0.12, 15], [0.1, 18]),
     ...range('MIT-THT18KP', 'THERMAL_TH-T18KP_4158', [0.12, 15], [0.1, 18]),
     ...range('MIT-THT25', 'THERMAL_TH-T25_4160', [0.24, 22], [0.2, 26]),
     ...range('MIT-THT25KP', 'THERMAL_TH-T25KP_4162', [0.24, 22], [0.2, 26]),
+    ...panasonic('PANA-GX8M', 'proximity/gx', [
+      ['ratedA', 1.5, 1],
+      ['voltage', 'DC12-24V', 'DC10-30V'],
+      ['note', '【訂正】GX-8M=M8サイズ(旧登録M18/8mmは誤り。命名はGX-12M=M12/GX-18M=M18/GX-30M=M30)。生産終了・⚠検出距離は要確認',
+        '受注終了品（受注終了時期 2022年9月末日）。パナソニックの「2022年受注終了品」の表の代替型式名は GX-308M-A-N。表の下の注：検出距離などの詳しい仕様は商品仕様書をご確認ください。シールドタイプ。検出距離は最大検出距離（安定検出範囲 0〜0.8mm）。出力動作は接近時ON（NO）。【訂正】以前の登録の検出距離 1.5mm・電源 DC12-24V は誤り。'],
+    ]),
+    ...panasonic('PANA-EQ502', 'photoelectric/eq-500', [
+      ['ratedA', 2500, 1000],
+      ['voltage', 'AC/DC24-240V', 'AC24-240V/DC12-240V'],
+      ['outputSpec', 'NPN NO(3線式)', 'リレー接点1a NO/NC(端子台)'],
+      ['note', '距離設定・最大2.5m・フリー電源',
+        '距離設定反射型・フリー電源。検出距離は 0.1〜1.0m（距離設定範囲 0.2〜1.0m）。200×200mm 白色無光沢紙での値。出力はリレー接点1a（開閉容量は抵抗負荷で 250V AC 3A・30V DC 3A）。接続は端子台（φ9〜φ11mm の丸型ケーブル）。出力動作は検出時ON／非検出時ON を切換スイッチで選ぶ。【訂正】以前の登録の検出距離 2.5m（EQ-501 の値）・NPN トランジスタ出力は誤り。登録の外形（20×44×25mm）と電線の被覆色は以前のままで、公式の寸法図（幅 26・高さ 68・奥行 68mm）・端子台接続と合わない。'],
+    ]),
   ];
 })();
 

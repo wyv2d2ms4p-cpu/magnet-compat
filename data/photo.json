@@ -545,11 +545,11 @@
       "d": 25
     },
     "mounting": "ブラケット取付",
-    "note": "距離設定・最大2.5m・フリー電源",
+    "note": "距離設定反射型・フリー電源。検出距離は 0.1〜1.0m（距離設定範囲 0.2〜1.0m）。200×200mm 白色無光沢紙での値。出力はリレー接点1a（開閉容量は抵抗負荷で 250V AC 3A・30V DC 3A）。接続は端子台（φ9〜φ11mm の丸型ケーブル）。出力動作は検出時ON／非検出時ON を切換スイッチで選ぶ。【訂正】以前の登録の検出距離 2.5m（EQ-501 の値）・NPN トランジスタ出力は誤り。登録の外形（20×44×25mm）と電線の被覆色は以前のままで、公式の寸法図（幅 26・高さ 68・奥行 68mm）・端子台接続と合わない。",
     "specs": {
-      "sensingDistanceMM": 2500,
-      "voltage": "AC/DC24-240V",
-      "outputSpec": "NPN NO(3線式)",
+      "sensingDistanceMM": 1000,
+      "voltage": "AC24-240V/DC12-240V",
+      "outputSpec": "リレー接点1a NO/NC(端子台)",
       "cableColors": {
         "plus": "茶",
         "minus": "青",
@@ -566,7 +566,10 @@
         "state": "verified"
       },
       "specs": {
-        "state": "verified"
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/eq-500",
+        "srcNote": "パナソニック インダストリー「EQ-500」のページの「仕様」の表の EQ-502 の欄（2026-12-19 に読んだ）。確かめたのは検出距離・電源電圧・出力・検出方式。移行元の検出距離 2.5m・電源 AC/DC24-240V・NPN 出力をこの表の値に直した（D120 追記26）。電線の被覆色は移行元のままで、この表（端子台接続式）と合わない。",
+        "checkedAt": "2026-12-19"
       }
     }
   },

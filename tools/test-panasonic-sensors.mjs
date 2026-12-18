@@ -190,9 +190,9 @@ check(`仕様が確かめられない ${HELD.length} 件（${HELD.join('・')}�
     const src = d?.evidence.model;
     if (!src?.srcUrl?.startsWith('https://industry.panasonic.com/') || !src.srcUrl.endsWith(`/completion_${year}.pdf`)
       || !src.srcNote.includes(from) || src.checkedAt === undefined) return true;
-    return !MIGRATED_OLD.includes(from) && (src.state !== 'verified' || !d.note.includes(`受注終了時期 ${year}年`));
+    return !d.note.includes(`受注終了時期 ${year}年`) || (!MIGRATED_OLD.includes(from) && src.state !== 'verified');
   });
-  check(`旧形 ${pairs.length} 件の型式の根拠は、その行が載っている年の公式 PDF を指し、note に受注終了時期がある（移行由来の ${MIGRATED_OLD.join('・')} は note と状態を除く）`,
+  check(`旧形 ${pairs.length} 件の型式の根拠は、その行が載っている年の公式 PDF を指し、note に受注終了時期がある（移行由来の ${MIGRATED_OLD.join('・')} は状態を除く）`,
     bad.length === 0, bad.map(([, f]) => f).join('・'));
   const added = [...pairs.map(([, f]) => f).filter((m) => !MIGRATED_OLD.includes(m)), ...alts].map((m) => byModel.get(m));
   // 仕様の値を持つなら、公式の仕様の表を根拠に持つ。値が無い形（`NO_SPECS`）は根拠も unverified のまま
