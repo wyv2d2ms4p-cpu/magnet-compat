@@ -85,13 +85,70 @@ const TAKEX = [
   'CST-R80PN→CST-R85',
 ];
 
-/** 北陽の「生産・販売を終了しています」のページ（PEX・PX1/PX2・PE4）の形名。代替品は PEY シリーズ。PEX-14TC だけは代替が無い。 */
-const HOKUYO = [
-  'PEX-105C', 'PEX-105A', 'PEX-263C', 'PEX-263A', 'PEX-501C', 'PEX-501A', 'PEX-002C', 'PEX-14TC',
-  'PX1-C', 'PX2-C', 'PX11-C', 'PX21-C', 'PX1-10C', 'PX2-10C', 'PX1-CW', 'PX1-2CW', 'PX1-H3C', 'PX2-H3C', 'PX1-H3CM', 'PX2-H3CM',
-  'PX1-H1C', 'PX2-H1C', 'PX1-50H1C', 'PX2-50H1C', 'PX1-H2C', 'PX2-H2C',
-  'PE4-10C', 'PE4-H3NM', 'PE4-H1T',
+/**
+ * 北陽の「製品仕様」の表の写し（2026-12-20 に読んだ）。`[形名, 種類, 検出距離, 出力の極性, 電源電圧, 動作モード]`。
+ * 種類と検出距離は表の綴りのまま置き、data の書き方への読み替えは下の関数で行う。読み替えた後の値を写すと、
+ * 登録のときの読み違いを同じ形で写して一致してしまうため。
+ * HOKUYO は「生産・販売を終了しています」のページ（PEX・PX1/PX2・PE4）。代替品は PEY シリーズ（PEX-14TC だけは代替が無い）。
+ */
+const HOKUYO_ROWS = [
+  ['PEX-105C', '透過形', '10m', 'NPN', 'DC12~24V', '切換え'],
+  ['PEX-105A', '透過形', '10m', 'PNP', 'DC12~24V', '切換え'],
+  ['PEX-263C', '回帰反射形', '2.6m', 'NPN', 'DC12~24V', '切換え'],
+  ['PEX-263A', '回帰反射形', '2.6m', 'PNP', 'DC12~24V', '切換え'],
+  ['PEX-501C', '拡散反射形', '0.5m', 'NPN', 'DC12~24V', '切換え'],
+  ['PEX-501A', '拡散反射形', '0.5m', 'PNP', 'DC12~24V', '切換え'],
+  ['PEX-002C', '拡散反射形', '1～70mm', 'NPN', 'DC12~24V', '切換え'],
+  ['PEX-14TC', '回帰反射型', '0～1.4m', 'NPN', 'DC12~24V', '切換え'],
+  ['PX1-C', '透過形', '3m', 'NPN', 'DC12~24V', '切換え'],
+  ['PX2-C', '透過形', '3m', 'NPN', 'DC12~24V', '切換え'],
+  ['PX11-C', '透過形', '3m', 'NPN', 'DC12~24V', '切換え'],
+  ['PX21-C', '透過形', '3m', 'NPN', 'DC12~24V', '切換え'],
+  ['PX1-10C', '透過形', '10m', 'NPN', 'DC12~24V', '切換え'],
+  ['PX2-10C', '透過形', '10m', 'NPN', 'DC12~24V', '切換え'],
+  ['PX1-CW', '透過形', '50m', 'NPN', 'DC12~24V', '切換え'],
+  ['PX1-2CW', '透過形', '2m', 'NPN', 'DC24V', '切換え'],
+  ['PX1-H3C', 'リフレクタ反射形', '0.1～1.5m', 'NPN', 'DC12~24V', '切換え'],
+  ['PX2-H3C', 'リフレクタ反射形', '0.1～1.5m', 'NPN', 'DC12~24V', '切換え'],
+  ['PX1-H3CM', 'リフレクタ反射形', '0.3～3m', 'NPN', 'DC12~24V', '切換え'],
+  ['PX2-H3CM', 'リフレクタ反射形', '0.3～3m', 'NPN', 'DC12~24V', '切換え'],
+  ['PX1-H1C', '反射形', '20cm', 'NPN', 'DC12~24V', '切換え'],
+  ['PX2-H1C', '反射形', '20cm', 'NPN', 'DC12~24V', '切換え'],
+  ['PX1-50H1C', '反射形', '50cm', 'NPN', 'DC12~24V', '切換え'],
+  ['PX2-50H1C', '反射形', '50cm', 'NPN', 'DC12~24V', '切換え'],
+  ['PX1-H2C', '限定反射形', '40mm±5mm', 'NPN', 'DC12~24V', '切換え'],
+  ['PX2-H2C', '限定反射形', '40mm±5mm', 'NPN', 'DC12~24V', '切換え'],
+  ['PE4-10C', '透過形', '10m', 'NPN', 'DC12~24V', '切換え'],
+  ['PE4-H3NM', 'リフレクタ反射形', '0.1～2.5m', 'NPN', 'DC12~24V', '遮光時動作'],
+  ['PE4-H1T', '反射形', '30cm', 'NPN', 'DC12~24V', '入光時動作'],
 ];
+/** PEY のページのうち、生産終了品と一緒に登録した形。PEY-102A だけは表に「生産中止」とある。 */
+const PEY_ROWS = [
+  ['PEY-155A', '透過形', '15m以下', 'PNP', 'DC12~24V', '切換え'],
+  ['PEY-303A', '回帰反射形', '0.01m～3m', 'PNP', 'DC12~24V', '切換え'],
+  ['PEY-601A', '拡散反射', '600mm', 'PNP', 'DC12~24V', '切換え'],
+  ['PEY-102A', '限定反射', '10～90mm', 'PNP', 'DC12~24V', '切換え'],
+  ['PEY-002C', '限定反射', '1～70mm', 'NPN', 'DC12~24V', '切換え'],
+];
+const HOKUYO = HOKUYO_ROWS.map(([m]) => m);
+const PEY_ENDED = ['PEY-102A'];
+/** この検査より前から生産終了の印を持つ北陽の形（移行由来）。ここに無い印が増えたら落とす。 */
+const HOKUYO_EARLIER = ['PL1-30FA', 'PL1-30E', 'PL1-H3L', 'PL1-H1R', 'PL3-10FA', 'PL3-H3L', 'PL3-H1R', 'PL3-FC', 'PL3-H3C', 'PD5-2MA'];
+
+/**
+ * 表の語 → data の検出方式。「反射形」は拡散反射形と読み替えない（表に書かれていない）。
+ * 一覧に無い語は undefined になり、data と一致しないので NG になる。
+ */
+const METHOD = {
+  透過形: '透過形', 回帰反射形: '回帰反射形', 回帰反射型: '回帰反射形', リフレクタ反射形: '回帰反射形', 反射形: '反射形',
+  拡散反射形: '拡散反射形', 拡散反射: '拡散反射形', 限定反射形: '限定反射形', 限定反射: '限定反射形',
+};
+/** 検出距離の上限を mm にする。「40mm±5mm」は中心の 40mm。読めない綴りは NaN になり NG になる。 */
+const maxMM = (t) => {
+  const m = /^(?:[\d.]+m?～)?([\d.]+)(mm|cm|m)(?:以下|±5mm)?$/.exec(t);
+  return m ? Math.round(Number(m[1]) * { mm: 1, cm: 10, m: 1000 }[m[2]]) : NaN;
+};
+const ACTION = { 切換え: 'NO/NC', 遮光時動作: '遮光時ON', 入光時動作: '入光時ON' };
 
 /** 仕様の表の検出距離が、同じページの別の欄と食い違う形。どちらが正しいか確かめられないので値を持たせない。 */
 const NO_DISTANCE = ['PX1-CW', 'PX1-2CW', 'PEX-14TC'];
@@ -125,17 +182,59 @@ console.log('竹中電子工業・北陽電機の生産終了品（光電セン�
     return !r || r.discontinued !== true || 'successorId' in r || !r.note.includes(m === 'PEX-14TC' ? '代替品は無い' : '代替品は PEY シリーズ');
   });
   check(`北陽の生産終了品 ${HOKUYO.length} 件は、代替の PEY をシリーズ名で note に書き、型式の後継を持たない`, HOKUYO.length > 0 && bad.length === 0, bad.join('・'));
+  const rows = [...HOKUYO_ROWS, ...PEY_ROWS];
+  const differs = rows.flatMap(([m, method, distance, polarity, voltage, mode]) => {
+    const sp = hokuyo(m)?.specs;
+    if (!sp) return [`${m}: 登録が無い`];
+    const want = {
+      detectMethod: METHOD[method], voltage: voltage.replace('~', '-'),
+      sensingDistanceMM: NO_DISTANCE.includes(m) ? undefined : maxMM(distance),
+      outputSpec: `${polarity} ${ACTION[mode]}`,
+    };
+    const got = { ...sp, outputSpec: sp.outputSpec.replace(/\(3線式\)$/, '') };
+    return Object.keys(want).filter((k) => got[k] !== want[k]).map((k) => `${m}.${k}: ${got[k]}（表は ${want[k]}）`);
+  });
+  check(`北陽の ${rows.length} 件（生産終了品 ${HOKUYO.length}・PEY ${PEY_ROWS.length}）の検出方式・検出距離・出力の極性と動作・電源電圧が、公式の仕様の表と一致する`,
+    rows.length > 0 && differs.length === 0, differs.join('・'));
+
+  const ended = records.filter((d) => d.maker === '北陽電機' && d.discontinued).map((d) => d.model).sort();
+  const want = [...HOKUYO, ...PEY_ENDED, ...HOKUYO_EARLIER].sort();
+  check(`北陽の生産終了の印は、写した表の ${HOKUYO.length} 件・生産中止の ${PEY_ENDED.join('・')}・以前からの ${HOKUYO_EARLIER.length} 件だけが持つ`,
+    JSON.stringify(ended) === JSON.stringify(want),
+    `違い: ${[...ended.filter((m) => !want.includes(m)), ...want.filter((m) => !ended.includes(m))].join('・')}`);
+
   const none = HOKUYO.filter((m) => !('sensingDistanceMM' in (hokuyo(m)?.specs ?? {})));
   check(`北陽の生産終了品で検出距離を持たないのは、公式の表が食い違う ${NO_DISTANCE.length} 件だけ`,
     JSON.stringify([...none].sort()) === JSON.stringify([...NO_DISTANCE].sort()), none.join('・'));
 }
 
 {
+  // 出力極性が逆の形は、PLC の入力につないでも動かない。互いの候補に出たら落とす。候補0件で空のまま通るのも防ぐ
+  const live = PEY_ROWS.map(([m, , , pol]) => [m, pol]).filter(([m]) => !PEY_ENDED.includes(m));
+  const only = (d, pol) => new RegExp(pol).test(d.specs.outputSpec ?? '') && !new RegExp(pol === 'NPN' ? 'PNP' : 'NPN').test(d.specs.outputSpec);
+  const bad = live.flatMap(([m, pol]) => {
+    const r = hokuyo(m);
+    if (!r || !only(r, pol) || r.discontinued) return [`${m}: 登録が無いか極性が違う`];
+    const other = pol === 'NPN' ? 'PNP' : 'NPN';
+    const got = candidates(r);
+    return [
+      ...(got.length ? [] : [`${m}: 候補が0件`]),
+      ...got.filter((x) => only(x, other)).map((x) => `${m} → ${x.model}`),
+      ...devicesOf('photo').filter((d) => only(d, other) && candidates(d).some((x) => x.id === r.id)).map((d) => `${d.model} → ${m}`),
+    ];
+  });
+  check(`PEY の ${live.map(([m]) => m).join('・')} は発売中として登録され、出力極性（NPN／PNP）が逆の形とは互いの候補に出ない`,
+    live.length === 4 && bad.length === 0, bad.slice(0, 5).join('・'));
+}
+
+{
   // 生産終了品が、ほかの型式の候補を埋めないこと（パナソニックの旧形と同じ方針）
-  const olds = [...pairs.map(([f]) => takex(f)), ...HOKUYO.map(hokuyo), hokuyo('PEY-102A')].filter(Boolean);
-  const ids = new Set(olds.map((d) => d.id));
+  const olds = [...pairs.map(([f]) => [f, takex(f)]), ...[...HOKUYO, ...PEY_ENDED].map((m) => [m, hokuyo(m)])];
+  const missing = olds.filter(([, d]) => !d).map(([m]) => m);
+  const ids = new Set(olds.map(([, d]) => d?.id));
   const leaks = CATEGORIES.flatMap((c) => devicesOf(c)).flatMap((m) => candidates(m).filter((x) => ids.has(x.id)).map((x) => `${m.model} ← ${x.model}`));
-  check(`生産終了品 ${olds.length} 件は、どの型式の候補にも出ない`, olds.length > 0 && leaks.length === 0, leaks.slice(0, 5).join('・'));
+  check(`生産終了品 ${olds.length} 件は、どの型式の候補にも出ない`, olds.length > 0 && missing.length === 0 && leaks.length === 0,
+    [...missing.map((m) => `${m}: 登録が無い`), ...leaks.slice(0, 5)].join('・'));
   const wrong = pairs.filter(([f, to]) => {
     const got = takex(f) ? candidates(takex(f)).map((c) => c.model) : null;
     return !got || JSON.stringify(got) !== JSON.stringify(takex(to) ? [to] : []);
