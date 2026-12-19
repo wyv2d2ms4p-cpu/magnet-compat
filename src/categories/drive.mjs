@@ -39,8 +39,8 @@
  * （ratedPowerW）として持ち、電圧クラスと定格出力の窓で、別容量・別メーカーの型式も候補に出す
  * （依頼者の決定。D120 追記7）。窓で出た候補はメーカー指定の代替ではないので、後継以外の
  * 全カードに注意書きを付ける（detailPanels。tools/test-compat.mjs の 11〜13）。
- * 置換え資料の表による MR-J2S-□A・□A4 も同じ扱い。MR-J2-□A は型式ごとの容量が載った資料を
- * 見ていないので定格出力を持たず、窓では候補にならない（後継の MR-J4 だけが出る）。
+ * 置換え資料の表による MR-J2S-□A・□A4 も同じ扱い。MR-J2-□A は、置換え資料の「同一容量での比較」の表から
+ * 代替の MR-J4 と同じ容量とした（D120 追記22）。電源電圧は型式ごとの値が載った資料が無いので持たない。
  * 件数は tools/verify-data.mjs・tools/test-compat.mjs・tools/smoke.mjs が持つ。
  */
 import { registerCategory, numericStanding } from '../core/registry.mjs';
@@ -230,6 +230,52 @@ function servoIfaceMatch(a, m) {
   return x && y ? x === y : null;
 }
 
+/** 電圧の値の部分（`200〜230V`）。相数の書き方だけを下の2つの正規表現で分ける */
+const SERVO_VOLT = '(?:AC)?\\d+(?:〜\\d+)?V';
+const SERVO_PHASED = `(?:3相|単相)(?:または(?:3相|単相))?${SERVO_VOLT}`;
+const SERVO_PHASED_RE = new RegExp(`^${SERVO_PHASED}(?:または${SERVO_PHASED})*$`);
+const SERVO_UNPHASED_RE = new RegExp(`^${SERVO_VOLT}$`);
+
+/**
+ * 電源電圧の綴りから、使える電源の相数を読む（D120 追記23）。
+ *   [3]・[1]・[1, 3] … 読めた
+ *   []               … 読めない（電源電圧の登録が無い、または `200〜230V` のように相数が書かれていない）
+ *   null             … 知らない綴り
+ *
+ * インバータの `supplyPhase` のように「単相と書いてなければ3相」とは読まない。両対応の型式があるのと、
+ * 相数の書かれていない値を3相と決めると、合わない組を残すことも合う組を外すこともあるため。
+ * 知らない綴りを [] にまとめないのは、`三相` のような書き方の違いが「読めない」に紛れて、相数の判定が
+ * その型式にだけ効かなくなるため。null は `tools/verify-data.mjs` が NG にするので、配布物には届かない。
+ */
+export function servoSupplyPhases(voltage) {
+  if (voltage == null || SERVO_UNPHASED_RE.test(voltage)) return [];
+  if (!SERVO_PHASED_RE.test(voltage)) return null;
+  return [...(voltage.includes('単相') ? [1] : []), ...(voltage.includes('3相') ? [3] : [])];
+}
+
+/**
+ * 2台の電源の相数の関係。'clash'（両方読めて共通の相数が無い）・'unread'（どちらかが読めない）・
+ * 'dual'（共通の相数はあるが、どちらかが両対応）・'same'。左右を入れ替えても同じ値になる。
+ *
+ * 両対応を 'same' に含めないのは、今の配線が単相か3相かをアプリが知らないため。3相・単相両用の基準機が
+ * 単相の配線で動いていれば、3相だけの候補は使えない。
+ */
+function servoPhaseRelation(a, m) {
+  const x = servoSupplyPhases(a.specs?.voltage) ?? [];
+  const y = servoSupplyPhases(m.specs?.voltage) ?? [];
+  if (!x.length || !y.length) return 'unread';
+  if (!x.some((p) => y.includes(p))) return 'clash';
+  return x.length > 1 || y.length > 1 ? 'dual' : 'same';
+}
+
+/** 電源の相数の注意書きの文。'same' には出さない（出す文が無い） */
+const SERVO_PHASE_NOTES = {
+  // 窓の候補は gate が外すので、出るのはメーカー指定の後継だけ（後継は相数に関わらず通す）
+  clash: '電源の相数（3相・単相）が異なります。交換する前に、今の配線で使えるかをメーカーの資料で確かめてください。',
+  unread: '電源の相数（3相・単相）が登録の値から読めないので、比べていません。交換する前に、今の配線の相数で使えるかを、銘板とメーカーの資料で確かめてください。',
+  dual: '3相と単相の両方に対応する型式が含まれます。今の配線が3相か単相かを確かめて、候補がその相数で使えるかを、銘板とメーカーの資料で確認してください。',
+};
+
 /** 並び順：同じ → 比べていない → 違う。`preferTrue` は null と false の前後を決められない。 */
 const ifaceOrder = (c) => (c.ifaceMatch ? 0 : c.ifaceMatch === null ? 1 : 2);
 
@@ -250,15 +296,15 @@ registerCategory({
    * 安川の生産中止一覧の27件は**シリーズ単位マスク**で、`ratedPowerW` を持たない
    * （`modelScope:"series"` なのでコアが互換判定から外し、候補は常に0件になる）。
    * 型式ごとのレコードでは、三菱 MR-J3・MR-J4 に定格出力を持たせて（D120 追記7）、容量の違う候補が
-   * 実際に並ぶようになった。それでも「基準より小さい」は出さない：容量が足りるかは、アンプどうしの
-   * 大小ではなく組み合わせるモータで決まり、サーボでその表示を出すことは設計で決まっていない。
-   * 値はカードの右上に出るので、違うこと自体は読める。確かめることは後継以外の全カードの注意書き
-   * （detailPanels）が言う。
+   * 実際に並ぶようになった。小さい候補の注意は「容量不足に注意」の枠（detailPanels。D120 追記24）で出し、
+   * コアの「基準より小さい」は出さない。両方を出すと、同じ大小が1枚のカードで2回言われるため。
    */
   primaryStanding: () => null,
   gate(a, m) {
     if (a.id === m.successorId) return true;
     if (a.specs?.voltClass !== m.specs?.voltClass) return false;
+    // 相数が食い違うと配線が決まらない（D120 追記23）。読めない・両対応の組は外さず、カードの注意書きで言う。
+    if (servoPhaseRelation(a, m) === 'clash') return false;
     return withinWindow(a.specs?.ratedPowerW, m.specs?.ratedPowerW, 0.3);
   },
   enrich(a, m) {
@@ -273,6 +319,9 @@ registerCategory({
   rank(a, b) {
     return (
       preferTrue(a.isSuccessor, b.isSuccessor) ||
+      // 発売中を生産終了より先に（D120 追記25）。生産終了品は容量が同じでも新規には買えないので、
+      // 指令インタフェース・容量の近さより前に見る。印の無い型式は発売中の側に並ぶ
+      preferTrue(!a.discontinued, !b.discontinued) ||
       ascending(ifaceOrder(a), ifaceOrder(b)) ||
       ascending(a.powerGap, b.powerGap) ||
       preferTrue(a.sameMaker, b.sameMaker) ||
@@ -304,7 +353,7 @@ registerCategory({
    * 型式ごとのレコードは gate を通るので（今0件になるのは、定格出力を持たない CACR-HR20BB だけ。D117）、
    * 0件の理由は「条件に合う型式が登録データに無い」ことになる。既定文
    * （「このカテゴリの判定条件を満たす型式が…」）では条件が何かが読めないので、
-   * gate と同じ条件（電圧クラスが同じ・定格出力が ±30%）を文で言う。
+   * gate と同じ条件（電圧クラスが同じ・電源の相数が合う・定格出力が ±30%）を文で言う。
    * 条件の数値は gate の `withinWindow(…, 0.3)` と二重に持つことになるが、
    * smoke が文の中の「±30%」を見ているので、片方だけ変えると気づける。
    *
@@ -315,7 +364,7 @@ registerCategory({
   emptyNote(m) {
     if (m.modelScope !== 'series') {
       return `<b class="amber">互換品候補は見つかりませんでした。</b>
-      <div>候補にするのは、電圧クラスが同じで、定格出力が ±30% の範囲にある型式です。
+      <div>候補にするのは、電圧クラスが同じで、電源の相数（3相・単相）が食い違わず、定格出力が ±30% の範囲にある型式です。
       この条件に合う型式が、登録データの中にありませんでした。
       置換えできる型式が無いことを意味するものではありません。
       置換にはアンプ・モータ・エンコーダ・指令インタフェースの組み合わせが関わるため、
@@ -340,6 +389,13 @@ registerCategory({
    * 新しい型式から旧い型式を引いたとき（基準 MR-J4-10A・候補 MR-J3-10A）も注意書きを出す。メーカーの表が
    * 指定しているのは旧→新だけで、`successorId` も旧形の側にしか無い。対応表に載っている組なので
    * 「指定の代替の組」と読まれやすく、向きが逆であることを1文で言う。
+   *
+   * 「容量不足に注意」（D120 追記24）は、定格出力が今の機種より小さい候補にだけ出す。見出しは依頼者の言葉。
+   * 足りるかは組み合わせるモータと負荷で決まり、アプリはどちらも知らないので、本文では「使えない」と言わない。
+   * 大きい候補に何も出さないのは、大きいことを「足りる」と読ませる文を足さないため。
+   *
+   * 電源の相数（D120 追記23）は後継のカードにも出す。後継は相数を見ずに通すので、食い違いや読めないことを
+   * 言う場所がカードのほかに無い（指令インタフェースと同じ扱い）。
    */
   detailPanels(m, c) {
     const out = [];
@@ -353,6 +409,21 @@ registerCategory({
           + '電圧クラスと定格出力が近いことだけで選んでいます。'
           + '交換する前に、モータの組み合わせ・エンコーダ・ケーブル・パラメータの置換えを確かめてください。',
       });
+    }
+    if (numericStanding(c, m, 'ratedPowerW') === 'below') {
+      const w = (d) => num(d.specs.ratedPowerW);
+      out.push({
+        tone: 'warn',
+        title: '容量不足に注意',
+        body: `定格出力が今の機種より小さい候補です（${w(m)}W → ${w(c)}W）。`
+          + '足りるかどうかは、組み合わせるモータと実際の負荷で決まります。'
+          + '交換する前に、今のモータを動かせる容量かを、モータの銘板とメーカーの選定資料で確かめてください。',
+      });
+    }
+    const phaseNote = SERVO_PHASE_NOTES[servoPhaseRelation(c, m)];
+    if (phaseNote) {
+      const volt = (d) => esc(d.specs?.voltage || '登録なし');
+      out.push({ tone: 'warn', title: '電源の相数', body: `${volt(m)} → ${volt(c)}。${phaseNote}` });
     }
     if (c.ifaceMatch !== true) {
       const name = (d) => esc(d.specs?.iface || '登録なし');

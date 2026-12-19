@@ -38,7 +38,8 @@ import { fileURLToPath } from 'node:url';
 import { loadDevices, devicesOf, store } from '../src/core/store.mjs';
 import { getCategory, primarySpec, distinguishingSpec } from '../src/core/registry.mjs';
 import { computeCompatibles, withinWindow } from '../src/core/compat.mjs';
-import '../src/categories/drive.mjs';
+import { num } from '../src/core/util.mjs';
+import { servoSupplyPhases } from '../src/categories/drive.mjs';
 import { comparedQuantity } from '../src/categories/contactor.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -948,7 +949,7 @@ const MRJ_POWER_W = {
   '11KA4': 11000, '15KA4': 15000, '22KA4': 22000,
   '11KA-LR': 11000, '15KA-LR': 15000, '11KA4-LR': 11000, '15KA4-LR': 15000,
 };
-const mrjPower = (model) => MRJ_POWER_W[model.replace(/^MR-J(?:2S|3|4)-/, '')];
+const mrjPower = (model) => MRJ_POWER_W[model.replace(/^MR-J(?:2S?|3|4)-/, '')];
 
 /**
  * 旧形は生産終了で、後継は表の代替機種。後継は候補の先頭で、「後継」を名乗るのはその1件だけ。
@@ -1048,16 +1049,16 @@ check(`三菱 MR-J2S の ${MRJ2S_TO_MRJ4.length} 件は表どおりの電圧ク�
   mrj2sRecBad.length === 0, mrj2sRecBad.join(' / '));
 
 /**
- * MR-J2 は定格出力を持たない（型式ごとの容量が載った資料を見ていない）。窓では候補にならず、候補は後継の1件だけになる。
- * 無い値どうしが窓を通ると、8件が互いに候補として並ぶので、それも落ちるように件数まで見る。
+ * MR-J2 の定格出力は、置換え資料の「同一容量での比較」の表から代替の MR-J4 と同じ容量とした（D120 追記22）。
+ * 電源電圧は根拠が無いので持たない（相数が読めない型式として 13 の注意書きの対象になる）。
  */
 const mrj2RecBad = MRJ2_TO_MRJ4.flatMap(([m, to]) => {
   const d = sByModel.get(m);
-  const ok = d && !('ratedPowerW' in d.specs) && d.specs.voltClass === 200 && d.specs.iface === '汎用インタフェース'
-    && computeCompatibles(d, scat).map((c) => c.model).join() === to;
+  const ok = d && mrjPower(m) > 0 && d.specs.ratedPowerW === mrjPower(m) && sByModel.get(to)?.specs.ratedPowerW === mrjPower(m)
+    && d.specs.voltClass === 200 && d.specs.iface === '汎用インタフェース' && !('voltage' in d.specs);
   return ok ? [] : [`${m}: ${JSON.stringify(d?.specs)}`];
 });
-check(`三菱 MR-J2 の ${MRJ2_TO_MRJ4.length} 件は定格出力をキーごと持たず、候補は後継ちょうど1件（D120）`,
+check(`三菱 MR-J2 の ${MRJ2_TO_MRJ4.length} 件は定格出力が後継の MR-J4 の容量と同じで、電源電圧をキーごと持たない（D120 追記22）`,
   mrj2RecBad.length === 0, mrj2RecBad.join(' / '));
 
 /* ---- 13. サーボの窓の候補と注意書き（D120 追記7） ---- */
@@ -1088,38 +1089,39 @@ check(`サーボのメーカー指定の後継（${MAKER_PAIRS.size} 組が全�
   `候補に出た後継 ${designatedEdges.length} 組 / 注意書きが出た組 ${noticeOnSuccessor.map(edgeName).join(' ') || 'なし'}`);
 
 /**
- * 表の代替を逆に引いた組（基準 MR-J4・候補 MR-J3・MR-J2S）。対応表に載っている2型式なので指定の代替と読まれやすい。
+ * 表の代替を逆に引いた組（基準 MR-J4・候補 MR-J3・MR-J2S・MR-J2）。対応表に載っている2型式なので指定の代替と読まれやすい。
  * 逆向きの組の全部に向きの1文が出て、それ以外の窓の候補には出ない（別容量の候補に出ると、
  * 表に無い組を「指定の向きがある」と言うことになる）ことを見る。
- * MR-J2 の組を数に入れないのは、定格出力を持たず、逆向きでは窓を通らないため（12b）。
  */
-const REVERSE_PAIRS = MAKER_PAIRS.size - MRJ2_TO_MRJ4.length;
+const REVERSE_PAIRS = MAKER_PAIRS.size;
 const REVERSE = /メーカーが指定しているのは \S+ の代替を \S+ とする向きだけです/;
 const isReverse = (e) => MAKER_PAIRS.get(e.c.model) === e.m.model;
 const reverseBad = windowEdges.filter((e) => REVERSE.test(e.notice?.body ?? '') !== isReverse(e)
   || (isReverse(e) && !e.notice.body.includes(`${e.c.model} の代替を ${e.m.model} とする`)));
-check(`新しい MR-J4 から旧い MR-J3・MR-J2S を引いた組（${windowEdges.filter(isReverse).length} 組。定格出力を持つ ${REVERSE_PAIRS} 組の逆がすべて候補に出る）にだけ、メーカーの指定が旧→新の向きだけであることを言う（D120 追記7）`,
+check(`新しい MR-J4 から旧い MR-J3・MR-J2S・MR-J2 を引いた組（${windowEdges.filter(isReverse).length} 組。表の ${REVERSE_PAIRS} 組の逆がすべて候補に出る）にだけ、メーカーの指定が旧→新の向きだけであることを言う（D120 追記7）`,
   windowEdges.filter(isReverse).length === REVERSE_PAIRS && reverseBad.length === 0, reverseBad.slice(0, 3).map(edgeName).join(' / '));
 
 /**
  * 別容量・他社の型式が実際に候補に出ること。件数だけでは、同じ容量の旧形しか出ない壊れ方
  * （窓が狭くなる・メーカーで絞る）に気づけないので、代表の基準機の候補を全部書き下す。
- * 並びも見る：後継 → 指令インタフェースが同じもの（容量の近い順）→ 比べていない SGDB-10ADG。
+ * 並びも見る：後継 → 発売中 → 生産終了（D120 追記25）。その中は、指令インタフェースが同じもの（容量の近い順）→
+ * 比べていない SGDB-10ADG。SGDB-10ADG は生産中止か読み取れず印を持たない（D117）ので、発売中の側に並ぶ。
  */
 const SERVO_CANDIDATES = {
-  'MR-J3-70A': 'MR-J4-70A MR-J2S-70A MR-J3-60A MR-J4-60A MR-J2S-60A MR-J3-100A MR-J4-100A MR-J2S-100A SGDB-10ADG',
-  'MR-J4-10A': 'MR-J3-10A MR-J2S-10A',
-  'MR-J2S-10A': 'MR-J4-10A MR-J3-10A',
-  'MR-J3-500A4': 'MR-J4-500A4 MR-J2S-500A4 MR-J3-700A4 MR-J4-700A4 MR-J2S-700A4 MR-J3-350A4 MR-J4-350A4 MR-J2S-350A4',
-  'MR-J3-11KA-LR': 'MR-J4-11KA MR-J3-11KA MR-J2S-11KA MR-J3-15KA MR-J4-15KA MR-J3-15KA-LR MR-J2S-15KA',
-  'SGDB-10ADG': 'MR-J3-70A MR-J4-70A MR-J2S-70A MR-J3-100A MR-J4-100A MR-J2S-100A MR-J3-60A MR-J4-60A MR-J2S-60A',
+  'MR-J3-70A': 'MR-J4-70A MR-J4-60A MR-J4-100A SGDB-10ADG MR-J2S-70A MR-J2-70A MR-J3-60A MR-J2S-60A MR-J2-60A MR-J3-100A MR-J2S-100A MR-J2-100A',
+  'MR-J4-10A': 'MR-J3-10A MR-J2S-10A MR-J2-10A',
+  'MR-J2S-10A': 'MR-J4-10A MR-J3-10A MR-J2-10A',
+  'MR-J2-200A': 'MR-J4-200A MR-J3-200AN MR-J2S-200A',
+  'MR-J3-500A4': 'MR-J4-500A4 MR-J4-700A4 MR-J4-350A4 MR-J2S-500A4 MR-J3-700A4 MR-J2S-700A4 MR-J3-350A4 MR-J2S-350A4',
+  'MR-J3-11KA-LR': 'MR-J4-11KA MR-J4-15KA MR-J3-11KA MR-J2S-11KA MR-J3-15KA MR-J3-15KA-LR MR-J2S-15KA',
+  'SGDB-10ADG': 'MR-J4-70A MR-J4-100A MR-J4-60A MR-J3-70A MR-J2S-70A MR-J2-70A MR-J3-100A MR-J2S-100A MR-J2-100A MR-J3-60A MR-J2S-60A MR-J2-60A',
 };
 const servoCandBad = Object.entries(SERVO_CANDIDATES).flatMap(([model, want]) => {
   const d = sByModel.get(model);
   const got = d ? computeCompatibles(d, scat).map((c) => c.model).join(' ') : '(未登録)';
   return got === want ? [] : [`${model}: 期待 ${want} / 実際 ${got}`];
 });
-check(`サーボで別容量・他社の型式も候補に出て、後継 → 容量の近い順に並ぶ（${Object.keys(SERVO_CANDIDATES).join('・')} の候補を全部見る。D120 追記7）`,
+check(`サーボで別容量・他社の型式も候補に出て、後継 → 発売中 → 生産終了（その中は容量の近い順）に並ぶ（${Object.keys(SERVO_CANDIDATES).join('・')} の候補を全部見る。D120 追記7・25）`,
   servoCandBad.length === 0, servoCandBad.join(' / '));
 
 /**
@@ -1132,6 +1134,79 @@ const servoAsym = windowEdges.filter((e) => !servoIdsOf.get(e.c.id)?.has(e.m.id)
 check(`サーボの候補（${servoEdges.length} 組）は電圧クラスが同じで、窓の候補の関係が対称（A→B なら B→A。後継品リンクを除く）`,
   servoEdges.length > 0 && crossVolt.length === 0 && servoAsym.length === 0,
   [...crossVolt, ...servoAsym].slice(0, 3).map(edgeName).join(' / '));
+
+/**
+ * 並びの区切り（後継 → 発売中 → 生産終了）を、書き下した代表だけでなく全部の基準機で見る（D120 追記25）。
+ * 発売中と生産終了の両方が候補に並ぶ基準機が0台なら NG（区切りを1度も見ないまま通さない）。
+ */
+const servoLists = devicesOf('servo').map((m) => ({ m, list: computeCompatibles(m, scat) }));
+const orderGroup = (m, c) => (MAKER_PAIRS.get(m.model) === c.model ? 0 : c.discontinued ? 2 : 1);
+const mixedLists = servoLists.filter(({ m, list }) => [1, 2].every((g) => list.some((c) => orderGroup(m, c) === g)));
+const orderBad = servoLists.filter(({ m, list }) => list.some((c, i) => i > 0 && orderGroup(m, list[i - 1]) > orderGroup(m, c)));
+check(`サーボの候補は、どの基準機でも 後継 → 発売中 → 生産終了 の順（両方が並ぶ基準機 ${mixedLists.length} 台。0台なら NG。D120 追記25）`,
+  mixedLists.length > 0 && orderBad.length === 0, orderBad.slice(0, 3).map(({ m }) => m.model).join(' '));
+
+/**
+ * 「容量不足に注意」は、定格出力が今の機種より小さい候補の全部に出て、同じ・大きい候補には出ない（D120 追記24）。
+ * 両方の値を本文に書くので、向き（今の機種 → 候補）が逆になっていないことも見る。
+ */
+const capPanel = (e) => scat.detailPanels(e.m, e.c).find((p) => p.title === '容量不足に注意');
+const smaller = servoEdges.filter((e) => e.c.specs.ratedPowerW < e.m.specs.ratedPowerW);
+const larger = servoEdges.filter((e) => e.c.specs.ratedPowerW > e.m.specs.ratedPowerW);
+const capBad = servoEdges.filter((e) => (smaller.includes(e)
+  ? !capPanel(e)?.body.includes(`（${num(e.m.specs.ratedPowerW)}W → ${num(e.c.specs.ratedPowerW)}W）`) : !!capPanel(e)));
+check(`サーボの候補で、定格出力が今の機種より小さい ${smaller.length} 組の全部に「容量不足に注意」が出て、大きい ${larger.length} 組と同じ容量の組には出ない（D120 追記24）`,
+  smaller.length > 0 && larger.length > 0 && capBad.length === 0, capBad.slice(0, 3).map(edgeName).join(' / '));
+
+/**
+ * 電源の相数（D120 追記23）。期待する相数は綴りごとに書き下す：`servoSupplyPhases` の戻り値から期待を作ると、
+ * 読み違えても自分自身と一致して PASS する。表に無い綴りは undefined になり、下の検査で NG になる。
+ */
+const PHASES_OF = {
+  '3相200〜230V': [3], '3相200〜240V': [3], '3相380〜480V': [3],
+  '3相または単相200〜230V': [1, 3], '3相または単相200〜240V': [1, 3], '3相200〜230Vまたは単相230V': [1, 3],
+};
+const servoTyped = devicesOf('servo').filter((d) => d.modelScope !== 'series');
+const phaseReadBad = servoTyped.filter((d) => JSON.stringify(servoSupplyPhases(d.specs.voltage))
+  !== JSON.stringify(d.specs.voltage == null ? [] : PHASES_OF[d.specs.voltage]));
+const phasePanel = (m, c) => scat.detailPanels(m, c).find((p) => p.title === '電源の相数')?.body ?? '';
+const phaseWant = (m, c) => {
+  const [x, y] = [m, c].map((d) => PHASES_OF[d.specs.voltage] ?? []);
+  if (!x.length || !y.length) return '登録の値から読めないので、比べていません';
+  if (!x.some((p) => y.includes(p))) return '異なります';
+  return x.length > 1 || y.length > 1 ? '今の配線が3相か単相か' : '';
+};
+const phaseEdges = servoEdges.map((e) => ({ ...e, want: phaseWant(e.m, e.c), body: phasePanel(e.m, e.c) }));
+const phaseNoteBad = phaseEdges.filter((e) => (e.want ? !e.body.includes(e.want) : e.body !== ''));
+const countWant = (t) => phaseEdges.filter((e) => e.want.includes(t) && (t || !e.want)).length;
+check(`サーボの ${servoTyped.length} 件の電源の相数を綴りどおりに読み、候補のカードで、両対応を含む ${countWant('今の配線')} 組と読めない ${countWant('読めない')} 組に相数の確認を促し、相数が1つに決まって同じ ${countWant('')} 組には出さない（D120 追記23）`,
+  phaseReadBad.length === 0 && phaseNoteBad.length === 0 && countWant('今の配線') > 0 && countWant('読めない') > 0 && countWant('') > 0,
+  `読み違い ${phaseReadBad.map((d) => `${d.model}「${d.specs.voltage}」`).join(' ') || 'なし'} / 注意書き ${phaseNoteBad.slice(0, 3).map(edgeName).join(' / ') || 'なし'}`);
+
+/**
+ * 相数の合わない組が出ないこと（D120 追記23）。いまの登録には単相だけの型式が無く、実データだけでは外れる組が
+ * 0組のまま通るので、仮の値を当てて gate を両向きに確かめる。読めない・両対応を外さないことと、後継は
+ * 相数が合わなくても通して注意書きを出すことも、同じ仮の値で見る。
+ */
+const servoAs = (voltage, over = {}) => {
+  const base = sByModel.get('MR-J4-70A');
+  const specs = { ...base.specs, voltage };
+  if (voltage === undefined) delete specs.voltage;
+  return { ...base, id: `TMP_${voltage}`, specs, ...over };
+};
+const PHASE_GATE = [
+  ['3相200〜230V', '単相200〜230V', false], ['3相200〜230V', '3相200〜240V', true], ['単相200〜230V', '単相200〜240V', true],
+  ['3相または単相200〜230V', '単相200〜230V', true], ['3相200〜230Vまたは単相230V', '3相200〜230V', true],
+  [undefined, '単相200〜230V', true], ['200〜230V', '3相200〜230V', true],
+];
+const phaseGateBad = PHASE_GATE.filter(([x, y, want]) => scat.gate(servoAs(x), servoAs(y)) !== want || scat.gate(servoAs(y), servoAs(x)) !== want);
+const phaseClash = servoEdges.filter((e) => !e.designated && phaseWant(e.m, e.c) === '異なります');
+const clashSucc = servoAs('単相200〜230V');
+const clashBase = servoAs('3相200〜230V', { successorId: clashSucc.id });
+check(`サーボの窓の候補（${windowEdges.length} 組）に電源の相数が合わない組が無く、仮の値 ${PHASE_GATE.length} 通りで「共通の相数が無い組だけを両向きとも外す」「後継は相数が合わなくても通し、異なると言う」（D120 追記23）`,
+  windowEdges.length > 0 && phaseClash.length === 0 && phaseGateBad.length === 0
+  && scat.gate(clashSucc, clashBase) === true && phasePanel(clashBase, clashSucc).includes('異なります'),
+  `${phaseClash.slice(0, 3).map(edgeName).join(' / ')} 仮の値 ${phaseGateBad.map((x) => x.join('｜')).join(' / ') || 'なし'}`);
 
 /**
  * 登録の無い値どうしを「一致」と言わない。SGDB-10ADG は指令インタフェースを持たず、サーボのどのレコードも
