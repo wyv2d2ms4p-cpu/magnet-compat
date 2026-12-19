@@ -117,6 +117,28 @@ function baseSummary(d) {
   ];
 }
 
+/**
+ * ケースカバー・押しボタンの有無（D120 追記16）。`specs.enclosure` が同じどうしだけを比べる。
+ *
+ * ケースの付いた開閉器の候補に、ケースの無い開閉器が電流だけで並ぶと、充電部がむき出しの機器や
+ * 手元で入り切りできない機器を勧めることになる。逆向き（ケースの無い盤内用の候補に、箱入りが並ぶ）も出さない。
+ * 片方だけがこの項目を持つ組も出さない。項目の無い型式は「ケース無し」と登録されたのではなく、
+ * 有無を確かめていないだけなので、無いことを「同じ」とみなさない。両方とも持たない組は今までどおり比べる。
+ * 値は文字列の一致で比べるので、綴りが割れると候補が黙って消える。使ってよい値をここに宣言し、
+ * `tools/verify-data.mjs` が照合する。
+ */
+export const ENCLOSURES = ['ケースカバー付', '押しボタン付'];
+function enclosureMatches(a, m) {
+  return (a.specs?.enclosure ?? null) === (m.specs?.enclosure ?? null);
+}
+
+/** ケース・押しボタンの行は、持つ型式にだけ出す。全型式に「―」を出すと、有無を確かめたように読める。 */
+function starterSummary(d) {
+  const rows = baseSummary(d);
+  if (d.specs?.enclosure) rows.push({ label: 'ケース・押しボタン', value: d.specs.enclosure });
+  return rows;
+}
+
 registerCategory({
   id: 'contactor',
   label: '電磁接触器',
@@ -144,11 +166,13 @@ registerCategory({
     const akp = /-KP$/.test(a.compatKey || '');
     const mkp = /-KP$/.test(m.compatKey || '');
     if (akp !== mkp) return false;
+    // メーカー公表の後継品は、ケースの有無が違っても通す（どれに替えるかはメーカーが決めているため）
+    if (a.id !== m.successorId && !enclosureMatches(a, m)) return false;
     return baseGate(a, m);
   },
   enrich: baseEnrich,
   rank: baseRank,
-  summary: baseSummary,
+  summary: starterSummary,
   detailPanels: basePanels,
   primaryStanding: currentStanding,
   standingNote: CURRENT_STANDING_NOTE,

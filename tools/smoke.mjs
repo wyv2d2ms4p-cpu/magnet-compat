@@ -336,8 +336,20 @@ check(`21件以上一致する短い入力「${CUT_Q}」（data で数えて ${c
   cutTotal > 20 && cutRows === 20 && cutText.includes(`${cutTotal} 件中 20 件を表示。型式をもう少し入力してください`)
     && cutText.includes(`同じ綴りに読める型式が ${cutTotal} 件あります`),
   `一覧 ${cutRows}行 / 文: ${cutText.slice(0, 120)}`);
-check('上限以下の曖昧一致（「T100」）では切った旨の文を出さない',
-  t100Rows.length >= 2 && t100Rows.length <= 20 && !t100Warn.includes('件を表示'), t100Warn.slice(0, 120));
+/**
+ * 上限以下の側は「N220」で見る。「T100」を使っていたが、三菱の派生形名（D120 追記19）を登録して 37 件に増え、
+ * 上限を超えて切る側の入力になった。data で数えた件数が 2〜20 でなければ NG にする（切る側の入力で PASS しない）。
+ */
+const UNDER_Q = 'N220';
+const underTotal = expectedHits(UNDER_Q);
+await gotoCategory('inverter');
+await search(UNDER_Q);
+await page.waitForTimeout(120);
+const underRows = (await page.$$('.gsearch .rows [data-act="pick"]')).length;
+const underText = (await gsearchText()).replace(/\s+/g, ' ');
+check(`上限以下の曖昧一致（「${UNDER_Q}」。data で数えて ${underTotal} 件）では全件を並べ、切った旨の文を出さない`,
+  underTotal >= 2 && underTotal <= 20 && underRows === underTotal && !underText.includes('件を表示'),
+  `一覧 ${underRows}行 / ${underText.slice(0, 120)}`);
 
 /* ---- シリーズ名でも探す（D118 追記。docs/design-global-search.md「追記：シリーズ名でも探す」） ---- */
 
@@ -436,15 +448,16 @@ check(`入力中の「FRENIC」のサジェストに、シリーズ名で当た�
   frenicExpect.length >= 1 && sameModels(frenicSug, frenicExpect.slice(0, 12)),
   frenicSug.map((r) => `${r.model}［${r.series}］`).join(' | ') || 'サジェストが無い');
 
-// サジェストも全カテゴリから、カテゴリ名付きで出る
+// サジェストも全カテゴリから、カテゴリ名付きで出る。サジェストは12行で切るので、12件以下しか当たらない入力で見る
+// （「T100」は電磁接触器だけで12行を埋めるようになった。D120 追記19）
 await gotoCategory('inverter');
-await page.fill('#q', 'T100');
+await page.fill('#q', UNDER_Q);
 await page.dispatchEvent('#q', 'input');
 await page.waitForTimeout(60);
-const t100Sug = await labeledRows('#sug [data-act="pick"]');
-check(`入力中のサジェストが全カテゴリから出て、行頭にカテゴリ名が付く（「T100」で ${t100Sug.length} 行・${new Set(t100Sug.map((r) => r.cat)).size} カテゴリ）`,
-  t100Sug.length >= 2 && new Set(t100Sug.map((r) => r.cat)).size >= 2 && t100Sug.every((r) => r.cat >= 0),
-  t100Sug.map((r) => r.text).join(' | ') || 'サジェストが無い');
+const anySug = await labeledRows('#sug [data-act="pick"]');
+check(`入力中のサジェストが全カテゴリから出て、行頭にカテゴリ名が付く（「${UNDER_Q}」で ${anySug.length} 行・${new Set(anySug.map((r) => r.cat)).size} カテゴリ）`,
+  anySug.length >= 2 && underTotal <= 12 && new Set(anySug.map((r) => r.cat)).size >= 2 && anySug.every((r) => r.cat >= 0),
+  anySug.map((r) => r.text).join(' | ') || 'サジェストが無い');
 
 // iPhone の幅で、欄が最初の画面の上部に見え、横にはみ出さない（smoke が使う 375px・390px の両方）
 const gsViewport = page.viewportSize();

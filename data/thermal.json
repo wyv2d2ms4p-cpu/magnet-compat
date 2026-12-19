@@ -2219,5 +2219,2875 @@
         "checkedAt": "2026-12-18"
       }
     }
+  },
+  {
+    "id": "MIT-THN12CX",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N12CX",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT18BC",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N12CX は受注終了日 2015/09/30・生産終了日 2015/10/31、代替品は TH-T18BC（D120 順番表7・追記19）。表の TH-T18BC の補足内容「TH-T形とS-N形を組合せて電磁開閉器とすることはできません／TH-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で CX＝「配線合理化端子[BC(CX)]」。整定電流調整範囲は 0.1～13A → TH-T18BC 0.1～18A。仕様から探すの値は、標準特性、2素子・過負荷保護、整定電流調整範囲 0.1～13A、組み合わせる電磁接触器のフレームは区分① N10,N11,N12、区分② N11,N12、単体取付け 不可（UN-HZ12CXとの組合せで可）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      },
+      "setRangeA": {
+        "min": 0.1,
+        "max": 13
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N12CX｜2015/09/30｜2015/10/31｜TH-T18BC」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N12CX_4175&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」標準特性、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」0.1～13、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N12CX の列から読んだ（URL は同じ型式の仕様ページ）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN12KP",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N12KP",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT18KP",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N12KP は受注終了日 2015/09/30・生産終了日 2015/10/31、代替品は TH-T18KP（D120 順番表7・追記19）。表の TH-T18KP の補足内容「TH-T形とS-N形を組合せて電磁開閉器とすることはできません」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で KP＝「過負荷/欠相保護[KP]」。仕様から探すの値は、標準特性、3素子・過負荷・欠相保護、整定電流調整範囲 0.1～13A、組み合わせる電磁接触器のフレームは区分① N10,N11,N12、区分② N11,N12、単体取付け 不可（UN-HZ12との組合せで可）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      },
+      "setRangeA": {
+        "min": 0.1,
+        "max": 13
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N12KP｜2015/09/30｜2015/10/31｜TH-T18KP」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N12KP_4176&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」標準特性、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」0.1～13、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N12KP の列から読んだ（URL は同じ型式の仕様ページ）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN12CXKP",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N12CXKP",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT18BCKP",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N12CXKP は受注終了日 2015/09/30・生産終了日 2015/10/31、代替品は TH-T18BCKP（D120 順番表7・追記19）。表の TH-T18BCKP の補足内容「TH-T形とS-N形を組合せて電磁開閉器とすることはできません／TH-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で CX＝「配線合理化端子[BC(CX)]」、KP＝「過負荷/欠相保護[KP]」。整定電流調整範囲は 0.1～13A → TH-T18BCKP 0.1～18A。仕様から探すの値は、標準特性、3素子・過負荷・欠相保護、整定電流調整範囲 0.1～13A、組み合わせる電磁接触器のフレームは区分① N10,N11,N12、区分② N11,N12、単体取付け 不可（UN-HZ12CXとの組合せで可）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      },
+      "setRangeA": {
+        "min": 0.1,
+        "max": 13
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N12CXKP｜2015/09/30｜2015/10/31｜TH-T18BCKP」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N12CXKP_4184&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」標準特性、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」0.1～13、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N12CXKP の列から読んだ（URL は同じ型式の仕様ページ）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN18CX",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N18CX",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT18BC",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N18CX は受注終了日 2015/09/30・生産終了日 2015/10/31、代替品は TH-T18BC（D120 順番表7・追記19）。表の TH-T18BC の補足内容「TH-T形とS-N形を組合せて電磁開閉器とすることはできません／TH-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で CX＝「配線合理化端子[BC(CX)]」。整定電流調整範囲は 1～18A → TH-T18BC 0.1～18A。仕様から探すの値は、標準特性、2素子・過負荷保護、整定電流調整範囲 1～18A、組み合わせる電磁接触器のフレームは区分① N18、単体取付け 不可。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      },
+      "setRangeA": {
+        "min": 1,
+        "max": 18
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N18CX｜2015/09/30｜2015/10/31｜TH-T18BC｜095・076」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N18CX_4186&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」標準特性、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」1～18、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N18CX の列から読んだ（URL は同じ型式の仕様ページ）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN18KP",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N18KP",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT18KP",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N18KP は受注終了日 2015/09/30・生産終了日 2015/10/31、代替品は TH-T18KP（D120 順番表7・追記19）。表の TH-T18KP の補足内容「TH-T形とS-N形を組合せて電磁開閉器とすることはできません」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で KP＝「過負荷/欠相保護[KP]」。仕様から探すの値は、標準特性、3素子・過負荷・欠相保護、整定電流調整範囲 1～18A、組み合わせる電磁接触器のフレームは区分① N18、単体取付け 不可。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      },
+      "setRangeA": {
+        "min": 1,
+        "max": 18
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N18KP｜2015/09/30｜2015/10/31｜TH-T18KP」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N18KP_4187&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」標準特性、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」1～18、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N18KP の列から読んだ（URL は同じ型式の仕様ページ）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN18CXKP",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N18CXKP",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT18BCKP",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N18CXKP は受注終了日 2015/09/30・生産終了日 2015/10/31、代替品は TH-T18BCKP（D120 順番表7・追記19）。表の TH-T18BCKP の補足内容「TH-T形とS-N形を組合せて電磁開閉器とすることはできません／TH-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で CX＝「配線合理化端子[BC(CX)]」、KP＝「過負荷/欠相保護[KP]」。整定電流調整範囲は 1～18A → TH-T18BCKP 0.1～18A。仕様から探すの値は、標準特性、3素子・過負荷・欠相保護、整定電流調整範囲 1～18A、組み合わせる電磁接触器のフレームは区分① N18、単体取付け 不可。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      },
+      "setRangeA": {
+        "min": 1,
+        "max": 18
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N18CXKP｜2015/09/30｜2015/10/31｜TH-T18BCKP｜076・095」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N18CXKP_4188&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」標準特性、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」1～18、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N18CXKP の列から読んだ（URL は同じ型式の仕様ページ）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN20CX",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N20CX",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT25BC",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N20CX は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T25BC（D120 順番表7・追記19）。表の TH-T25BC の補足内容「TH-T形とS-N形を組合せて電磁開閉器とすることはできません／TH-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で CX＝「配線合理化端子[BC(CX)]」。整定電流調整範囲は 0.2～18A → TH-T25BC 0.2～26A。仕様から探すの値は、標準特性、2素子・過負荷保護、整定電流調整範囲 0.2～18A、組み合わせる電磁接触器のフレームは区分① N20,N21,N25,N35、単体取付け 不可。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      },
+      "setRangeA": {
+        "min": 0.2,
+        "max": 18
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N20CX｜2017/01/31｜2017/02/28｜TH-T25BC」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N20CX_4190&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」標準特性、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」0.2～18、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N20CX の列から読んだ（URL は同じ型式の仕様ページ）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN20CXHZ",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N20CXHZ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT25BC",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N20CXHZ は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T25BC（D120 順番表7・追記19）。表の TH-T25BC の補足内容「TH-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で CX＝「配線合理化端子[BC(CX)]」。形名の HZ の意味は資料で確認（仕様ページの単体取付けは「可」で、組み合わせる接触器の欄は空欄）。整定電流調整範囲は 0.2～18A → TH-T25BC 0.2～26A。仕様から探すの値は、標準特性、2素子・過負荷保護、整定電流調整範囲 0.2～18A、単体取付け 可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N20CXHZ｜2017/01/31｜2017/02/28｜TH-T25BC」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N20CXHZ_4191&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」標準特性、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」0.2～18、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N20CXHZ の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN20CXKP",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N20CXKP",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT25BCKP",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N20CXKP は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T25BCKP（D120 順番表7・追記19）。表の TH-T25BCKP の補足内容「TH-T形とS-N形を組合せて電磁開閉器とすることはできません／TH-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で CX＝「配線合理化端子[BC(CX)]」、KP＝「過負荷/欠相保護[KP]」。整定電流調整範囲は 0.2～18A → TH-T25BCKP 0.2～26A。仕様から探すの値は、標準特性、3素子・過負荷・欠相保護、整定電流調整範囲 0.2～18A、組み合わせる電磁接触器のフレームは区分① N20,N21,N25,N35、単体取付け 不可。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      },
+      "setRangeA": {
+        "min": 0.2,
+        "max": 18
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N20CXKP｜2017/01/31｜2017/02/28｜TH-T25BCKP」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N20CXKP_4202&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」標準特性、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」0.2～18、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N20CXKP の列から読んだ（URL は同じ型式の仕様ページ）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN20CXHZKP",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N20CXHZKP",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT25BCKP",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N20CXHZKP は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T25BCKP（D120 順番表7・追記19）。表の TH-T25BCKP の補足内容「TH-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で CX＝「配線合理化端子[BC(CX)]」、KP＝「過負荷/欠相保護[KP]」。形名の HZ の意味は資料で確認（仕様ページの単体取付けは「可」で、組み合わせる接触器の欄は空欄）。整定電流調整範囲は 0.2～18A → TH-T25BCKP 0.2～26A。仕様から探すの値は、標準特性、3素子・過負荷・欠相保護、整定電流調整範囲 0.2～18A、単体取付け 可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N20CXHZKP｜2017/01/31｜2017/02/28｜TH-T25BCKP」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N20CXHZKP_4203&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」標準特性、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」0.2～18、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N20CXHZKP の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN20TACX",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N20TACX",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT50BC",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N20TACX は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T50BC（D120 順番表7・追記19）。表の TH-T50BC の補足内容「TH-T形とS-N形を組合せて電磁開閉器とすることはできません／TH-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で CX＝「配線合理化端子[BC(CX)]」。整定電流調整範囲は 18～34A → TH-T50BC 24～50A。仕様から探すの値は、標準特性、2素子・過負荷保護、整定電流調整範囲 18～34A、組み合わせる電磁接触器のフレームは区分① N25,N35、区分② N35、単体取付け 不可。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      },
+      "setRangeA": {
+        "min": 18,
+        "max": 34
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N20TACX｜2017/01/31｜2017/02/28｜TH-T50BC」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N20TACX_4205&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」標準特性、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」18～34、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N20TACX の列から読んだ（URL は同じ型式の仕様ページ）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN20TACXKP",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N20TACXKP",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT50BCKP",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N20TACXKP は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T50BCKP（D120 順番表7・追記19）。表の TH-T50BCKP の補足内容「TH-T形とS-N形を組合せて電磁開閉器とすることはできません／TH-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で CX＝「配線合理化端子[BC(CX)]」、KP＝「過負荷/欠相保護[KP]」。整定電流調整範囲は 18～34A → TH-T50BCKP 24～50A。仕様から探すの値は、標準特性、3素子・過負荷・欠相保護、整定電流調整範囲 18～34A、組み合わせる電磁接触器のフレームは区分① N25,N35、区分② N35、単体取付け 不可。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      },
+      "setRangeA": {
+        "min": 18,
+        "max": 34
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N20TACXKP｜2017/01/31｜2017/02/28｜TH-T50BCKP」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N20TACXKP_4207&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」標準特性、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」18～34、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N20TACXKP の列から読んだ（URL は同じ型式の仕様ページ）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN60CX",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N60CX",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT65CW",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N60CX は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T65CW（D120 順番表7・追記19）。形名の CX は、仕様ページで配線合理化端子「なし」・充電部保護カバー「あり」。仕様から探すの値は、標準特性、2素子・過負荷保護、整定電流調整範囲 12～65A、組み合わせる電磁接触器のフレームは区分① N50,N65,N80,N95、区分② N65,N80,N95、単体取付け 可。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      },
+      "setRangeA": {
+        "min": 12,
+        "max": 65
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N60CX｜2017/01/31｜2017/02/28｜TH-T65CW」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N60CX_4209&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」標準特性、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」12～65、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N60CX の列から読んだ（URL は同じ型式の仕様ページ）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN60CXKP",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N60CXKP",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT65CWKP",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N60CXKP は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T65CWKP（D120 順番表7・追記19）。形名の末尾の記号は、仕様から探すの絞り込みの項目名で KP＝「過負荷/欠相保護[KP]」。形名の CX は、仕様ページで配線合理化端子「なし」・充電部保護カバー「あり」。仕様から探すの値は、標準特性、3素子・過負荷・欠相保護、整定電流調整範囲 12～65A、組み合わせる電磁接触器のフレームは区分① N50,N65,N80,N95、区分② N65,N80,N95、単体取付け 可。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      },
+      "setRangeA": {
+        "min": 12,
+        "max": 65
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N60CXKP｜2017/01/31｜2017/02/28｜TH-T65CWKP」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N60CXKP_4211&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」標準特性、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」12～65、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N60CXKP の列から読んだ（URL は同じ型式の仕様ページ）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN60TAKP",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N60TAKP",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT100KP",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N60TAKP は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T100KP（D120 順番表7・追記19）。形名の末尾の記号は、仕様から探すの絞り込みの項目名で KP＝「過負荷/欠相保護[KP]」。仕様から探すの値は、標準特性、3素子・過負荷・欠相保護、整定電流調整範囲 54～100A、組み合わせる電磁接触器のフレームは区分① N80,N95、区分② N95、単体取付け 不可。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      },
+      "setRangeA": {
+        "min": 54,
+        "max": 100
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N60TAKP｜2017/01/31｜2017/02/28｜TH-T100KP」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N60TAKP_4213&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」標準特性、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」54～100、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N60TAKP の列から読んだ（URL は同じ型式の仕様ページ）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN12KF",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N12KF",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT18FSKP",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N12KF は受注終了日 2015/09/30・生産終了日 2015/10/31、代替品は TH-T18FSKP（D120 順番表7・追記19）。表の TH-T18FSKP の補足内容「TH-T形とS-N形を組合せて電磁開閉器とすることはできません」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で KF＝「速動特性サーマルリレー[FS(KF)]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。整定電流調整範囲は 1.7～13A → TH-T18FSKP 1.7～18A。仕様から探すの値は、速動特性、3素子・過負荷・欠相保護、整定電流調整範囲 1.7～13A、組み合わせる電磁接触器のフレームは区分① N10,N11,N12、区分② N11,N12、単体取付け 不可（UN-HZ12との組合せで可）。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N12KF｜2015/09/30｜2015/10/31｜TH-T18FSKP｜081・095」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N12KF_4246&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」速動特性、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」1.7～13、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N12KF の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN12CXKF",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N12CXKF",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT18BCFSKP",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N12CXKF は受注終了日 2015/09/30・生産終了日 2015/10/31、代替品は TH-T18BCFSKP（D120 順番表7・追記19）。表の TH-T18BCFSKP の補足内容「TH-T形とS-N形を組合せて電磁開閉器とすることはできません／TH-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で CX＝「配線合理化端子[BC(CX)]」、KF＝「速動特性サーマルリレー[FS(KF)]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。整定電流調整範囲は 1.7～13A → TH-T18BCFSKP 1.7～18A。仕様から探すの値は、速動特性、3素子・過負荷・欠相保護、整定電流調整範囲 1.7～13A、組み合わせる電磁接触器のフレームは区分① N10,N11,N12、区分② N11,N12、単体取付け 不可（UN-HZ12CXとの組合せで可）。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N12CXKF｜2015/09/30｜2015/10/31｜TH-T18BCFSKP｜095・081」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N12CXKF_4247&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」速動特性、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」1.7～13、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N12CXKF の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN12SR",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N12SR",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT18SR",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N12SR は受注終了日 2015/09/30・生産終了日 2015/10/31、代替品は TH-T18SR（D120 順番表7・追記19）。表の TH-T18SR の補足内容「TH-T形とS-N形を組合せて電磁開閉器とすることはできません」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で SR＝「飽和リアクトル付サーマルリレー[SR]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。整定電流調整範囲は 0.2～13A → TH-T18SR 0.2～18A。仕様から探すの値は、飽和リアクトル付、2素子・過負荷保護、整定電流調整範囲 0.2～13A、組み合わせる電磁接触器のフレームは区分① N10,N11,N12、区分② N11,N12、単体取付け 不可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N12SR｜2015/09/30｜2015/10/31｜TH-T18SR」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N12SR_4292&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」飽和リアクトル付、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」0.2～13、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N12SR の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN12CXSR",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N12CXSR",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT18BCSR",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N12CXSR は受注終了日 2015/09/30・生産終了日 2015/10/31、代替品は TH-T18BCSR（D120 順番表7・追記19）。表の TH-T18BCSR の補足内容「TH-T形とS-N形を組合せて電磁開閉器とすることはできません／TH-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で CX＝「配線合理化端子[BC(CX)]」、SR＝「飽和リアクトル付サーマルリレー[SR]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。整定電流調整範囲は 0.2～13A → TH-T18BCSR 0.2～18A。仕様から探すの値は、飽和リアクトル付、2素子・過負荷保護、整定電流調整範囲 0.2～13A、組み合わせる電磁接触器のフレームは区分① N10,N11,N12、区分② N11,N12、単体取付け 不可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N12CXSR｜2015/09/30｜2015/10/31｜TH-T18BCSR」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N12CXSR_4293&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」飽和リアクトル付、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」0.2～13、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N12CXSR の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN20FS",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N20FS",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT25FS",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N20FS は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T25FS（D120 順番表7・追記19）。表の TH-T25FS の補足内容「TH-T形とS-N形を組合せて電磁開閉器とすることはできません」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で FS＝「速動特性サーマルリレー[FS(KF)]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。整定電流調整範囲は 1.7～18A → TH-T25FS 1.7～26A。仕様から探すの値は、速動特性、2素子・過負荷保護、整定電流調整範囲 1.7～18A、組み合わせる電磁接触器のフレームは区分① N20,N21,N25,N35、単体取付け 可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N20FS｜2017/01/31｜2017/02/28｜TH-T25FS｜109」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N20FS_4248&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」速動特性、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」1.7～18、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N20FS の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN20CXFS",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N20CXFS",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT25BCFS",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N20CXFS は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T25BCFS（D120 順番表7・追記19）。表の TH-T25BCFS の補足内容「TH-T形とS-N形を組合せて電磁開閉器とすることはできません／TH-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で CX＝「配線合理化端子[BC(CX)]」、FS＝「速動特性サーマルリレー[FS(KF)]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。整定電流調整範囲は 1.7～18A → TH-T25BCFS 1.7～26A。仕様から探すの値は、速動特性、2素子・過負荷保護、整定電流調整範囲 1.7～18A、組み合わせる電磁接触器のフレームは区分① N20,N21,N25,N35、単体取付け 不可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N20CXFS｜2017/01/31｜2017/02/28｜TH-T25BCFS」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N20CXFS_4249&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」速動特性、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」1.7～18、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N20CXFS の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN20CXHZFS",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N20CXHZFS",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT25BCFS",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N20CXHZFS は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T25BCFS（D120 順番表7・追記19）。表の TH-T25BCFS の補足内容「TH-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で CX＝「配線合理化端子[BC(CX)]」、FS＝「速動特性サーマルリレー[FS(KF)]」。形名の HZ の意味は資料で確認（仕様ページの単体取付けは「可」で、組み合わせる接触器の欄は空欄）。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。整定電流調整範囲は 1.7～18A → TH-T25BCFS 1.7～26A。仕様から探すの値は、速動特性、2素子・過負荷保護、整定電流調整範囲 1.7～18A、単体取付け 可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N20CXHZFS｜2017/01/31｜2017/02/28｜TH-T25BCFS」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N20CXHZFS_4250&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」速動特性、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」1.7～18、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N20CXHZFS の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN20KF",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N20KF",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT25FSKP",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N20KF は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T25FSKP（D120 順番表7・追記19）。表の TH-T25FSKP の補足内容「TH-T形とS-N形を組合せて電磁開閉器とすることはできません」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で KF＝「速動特性サーマルリレー[FS(KF)]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。整定電流調整範囲は 1.7～18A → TH-T25FSKP 1.7～26A。仕様から探すの値は、速動特性、3素子・過負荷・欠相保護、整定電流調整範囲 1.7～18A、組み合わせる電磁接触器のフレームは区分① N20,N21,N25,N35、単体取付け 可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N20KF｜2017/01/31｜2017/02/28｜TH-T25FSKP」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N20KF_4251&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」速動特性、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」1.7～18、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N20KF の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN20CXKF",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N20CXKF",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT25BCFSKP",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N20CXKF は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T25BCFSKP（D120 順番表7・追記19）。表の TH-T25BCFSKP の補足内容「TH-T形とS-N形を組合せて電磁開閉器とすることはできません／TH-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で CX＝「配線合理化端子[BC(CX)]」、KF＝「速動特性サーマルリレー[FS(KF)]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。整定電流調整範囲は 1.7～18A → TH-T25BCFSKP 1.7～26A。仕様から探すの値は、速動特性、3素子・過負荷・欠相保護、整定電流調整範囲 1.7～18A、組み合わせる電磁接触器のフレームは区分① N20,N21,N25,N35、単体取付け 不可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N20CXKF｜2017/01/31｜2017/02/28｜TH-T25BCFSKP」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N20CXKF_4252&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」速動特性、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」1.7～18、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N20CXKF の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN20CXHZKF",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N20CXHZKF",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT25BCFSKP",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N20CXHZKF は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T25BCFSKP（D120 順番表7・追記19）。表の TH-T25BCFSKP の補足内容「TH-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で CX＝「配線合理化端子[BC(CX)]」、KF＝「速動特性サーマルリレー[FS(KF)]」。形名の HZ の意味は資料で確認（仕様ページの単体取付けは「可」で、組み合わせる接触器の欄は空欄）。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。整定電流調整範囲は 1.7～18A → TH-T25BCFSKP 1.7～26A。仕様から探すの値は、速動特性、3素子・過負荷・欠相保護、整定電流調整範囲 1.7～18A、単体取付け 可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N20CXHZKF｜2017/01/31｜2017/02/28｜TH-T25BCFSKP」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N20CXHZKF_4253&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」速動特性、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」1.7～18、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N20CXHZKF の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN20SR",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N20SR",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT25SR",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N20SR は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T25SR（D120 順番表7・追記19）。表の TH-T25SR の補足内容「TH-T形とS-N形を組合せて電磁開閉器とすることはできません」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で SR＝「飽和リアクトル付サーマルリレー[SR]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。整定電流調整範囲は 0.2～18A → TH-T25SR 0.2～26A。仕様から探すの値は、飽和リアクトル付、2素子・過負荷保護、整定電流調整範囲 0.2～18A、組み合わせる電磁接触器のフレームは区分① N20,N21,N25,N35、単体取付け 可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N20SR｜2017/01/31｜2017/02/28｜TH-T25SR」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N20SR_4296&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」飽和リアクトル付、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」0.2～18、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N20SR の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN20CXSR",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N20CXSR",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT25BCSR",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N20CXSR は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T25BCSR（D120 順番表7・追記19）。表の TH-T25BCSR の補足内容「TH-T形とS-N形を組合せて電磁開閉器とすることはできません／TH-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で CX＝「配線合理化端子[BC(CX)]」、SR＝「飽和リアクトル付サーマルリレー[SR]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。整定電流調整範囲は 0.2～18A → TH-T25BCSR 0.2～26A。仕様から探すの値は、飽和リアクトル付、2素子・過負荷保護、整定電流調整範囲 0.2～18A、組み合わせる電磁接触器のフレームは区分① N20,N21,N25,N35、単体取付け 不可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N20CXSR｜2017/01/31｜2017/02/28｜TH-T25BCSR」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N20CXSR_4297&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」飽和リアクトル付、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」0.2～18、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N20CXSR の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN20CXHZSR",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N20CXHZSR",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT25BCSR",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N20CXHZSR は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T25BCSR（D120 順番表7・追記19）。表の TH-T25BCSR の補足内容「TH-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で CX＝「配線合理化端子[BC(CX)]」、SR＝「飽和リアクトル付サーマルリレー[SR]」。形名の HZ の意味は資料で確認（仕様ページの単体取付けは「可」で、組み合わせる接触器の欄は空欄）。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。整定電流調整範囲は 0.2～18A → TH-T25BCSR 0.2～26A。仕様から探すの値は、飽和リアクトル付、2素子・過負荷保護、整定電流調整範囲 0.2～18A、単体取付け 可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N20CXHZSR｜2017/01/31｜2017/02/28｜TH-T25BCSR」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N20CXHZSR_4298&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」飽和リアクトル付、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」0.2～18、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N20CXHZSR の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN20KPSR",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N20KPSR",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT25KPSR",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N20KPSR は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T25KPSR（D120 順番表7・追記19）。表の TH-T25KPSR の補足内容「TH-T形とS-N形を組合せて電磁開閉器とすることはできません」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で KP＝「過負荷/欠相保護[KP]」、SR＝「飽和リアクトル付サーマルリレー[SR]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。整定電流調整範囲は 0.2～18A → TH-T25KPSR 0.2～26A。仕様から探すの値は、飽和リアクトル付、3素子・過負荷・欠相保護、整定電流調整範囲 0.2～18A、組み合わせる電磁接触器のフレームは区分① N20,N21,N25,N35、単体取付け 可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N20KPSR｜2017/01/31｜2017/02/28｜TH-T25KPSR」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N20KPSR_4299&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」飽和リアクトル付、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」0.2～18、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N20KPSR の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN20CXKPSR",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N20CXKPSR",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT25BCKPSR",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N20CXKPSR は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T25BCKPSR（D120 順番表7・追記19）。表の TH-T25BCKPSR の補足内容「TH-T形とS-N形を組合せて電磁開閉器とすることはできません／TH-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で CX＝「配線合理化端子[BC(CX)]」、KP＝「過負荷/欠相保護[KP]」、SR＝「飽和リアクトル付サーマルリレー[SR]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。整定電流調整範囲は 0.2～18A → TH-T25BCKPSR 0.2～26A。仕様から探すの値は、飽和リアクトル付、3素子・過負荷・欠相保護、整定電流調整範囲 0.2～18A、組み合わせる電磁接触器のフレームは区分① N20,N21,N25,N35、単体取付け 不可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N20CXKPSR｜2017/01/31｜2017/02/28｜TH-T25BCKPSR」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N20CXKPSR_4300&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」飽和リアクトル付、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」0.2～18、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N20CXKPSR の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN20CXKPHZSR",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N20CXKPHZSR",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT25BCKPSR",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N20CXKPHZSR は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T25BCKPSR（D120 順番表7・追記19）。表の TH-T25BCKPSR の補足内容「TH-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で CX＝「配線合理化端子[BC(CX)]」、KP＝「過負荷/欠相保護[KP]」、SR＝「飽和リアクトル付サーマルリレー[SR]」。形名の HZ の意味は資料で確認（仕様ページの単体取付けは「可」で、組み合わせる接触器の欄は空欄）。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。整定電流調整範囲は 0.2～18A → TH-T25BCKPSR 0.2～26A。仕様から探すの値は、飽和リアクトル付、3素子・過負荷・欠相保護、整定電流調整範囲 0.2～18A、単体取付け 可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N20CXKPHZSR｜2017/01/31｜2017/02/28｜TH-T25BCKPSR」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N20CXKPHZSR_4301&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」飽和リアクトル付、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」0.2～18、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N20CXKPHZSR の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN20TAFS",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N20TAFS",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT50FS",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N20TAFS は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T50FS（D120 順番表7・追記19）。表の TH-T50FS の補足内容「TH-T形とS-N形を組合せて電磁開閉器とすることはできません」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で FS＝「速動特性サーマルリレー[FS(KF)]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。整定電流調整範囲は 18～34A → TH-T50FS 24～50A。仕様から探すの値は、速動特性、2素子・過負荷保護、整定電流調整範囲 18～34A、組み合わせる電磁接触器のフレームは区分① N25,N35、区分② N35、単体取付け 不可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N20TAFS｜2017/01/31｜2017/02/28｜TH-T50FS」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N20TAFS_4254&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」速動特性、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」18～34、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N20TAFS の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN20TACXFS",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N20TACXFS",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT50BCFS",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N20TACXFS は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T50BCFS（D120 順番表7・追記19）。表の TH-T50BCFS の補足内容「TH-T形とS-N形を組合せて電磁開閉器とすることはできません／TH-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で CX＝「配線合理化端子[BC(CX)]」、FS＝「速動特性サーマルリレー[FS(KF)]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。整定電流調整範囲は 18～34A → TH-T50BCFS 24～50A。仕様から探すの値は、速動特性、2素子・過負荷保護、整定電流調整範囲 18～34A、組み合わせる電磁接触器のフレームは区分① N25,N35、区分② N35、単体取付け 不可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N20TACXFS｜2017/01/31｜2017/02/28｜TH-T50BCFS」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N20TACXFS_4255&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」速動特性、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」18～34、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N20TACXFS の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN20TAKF",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N20TAKF",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT50FSKP",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N20TAKF は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T50FSKP（D120 順番表7・追記19）。表の TH-T50FSKP の補足内容「TH-T形とS-N形を組合せて電磁開閉器とすることはできません」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で KF＝「速動特性サーマルリレー[FS(KF)]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。整定電流調整範囲は 18～34A → TH-T50FSKP 24～50A。仕様から探すの値は、速動特性、3素子・過負荷・欠相保護、整定電流調整範囲 18～34A、組み合わせる電磁接触器のフレームは区分① N25,N35、区分② N35、単体取付け 不可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N20TAKF｜2017/01/31｜2017/02/28｜TH-T50FSKP」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N20TAKF_4256&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」速動特性、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」18～34、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N20TAKF の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN20TACXKF",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N20TACXKF",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT50BCFSKP",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N20TACXKF は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T50BCFSKP（D120 順番表7・追記19）。表の TH-T50BCFSKP の補足内容「TH-T形とS-N形を組合せて電磁開閉器とすることはできません／TH-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で CX＝「配線合理化端子[BC(CX)]」、KF＝「速動特性サーマルリレー[FS(KF)]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。整定電流調整範囲は 18～34A → TH-T50BCFSKP 24～50A。仕様から探すの値は、速動特性、3素子・過負荷・欠相保護、整定電流調整範囲 18～34A、組み合わせる電磁接触器のフレームは区分① N25,N35、区分② N35、単体取付け 不可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N20TACXKF｜2017/01/31｜2017/02/28｜TH-T50BCFSKP」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N20TACXKF_4257&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」速動特性、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」18～34、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N20TACXKF の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN20TASR",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N20TASR",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT50SR",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N20TASR は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T50SR（D120 順番表7・追記19）。表の TH-T50SR の補足内容「TH-T形とS-N形を組合せて電磁開閉器とすることはできません」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で SR＝「飽和リアクトル付サーマルリレー[SR]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。整定電流調整範囲は 18～34A → TH-T50SR 24～50A。仕様から探すの値は、飽和リアクトル付、2素子・過負荷保護、整定電流調整範囲 18～34A、組み合わせる電磁接触器のフレームは区分① N25,N35、区分② N35、単体取付け 不可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N20TASR｜2017/01/31｜2017/02/28｜TH-T50SR」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N20TASR_4302&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」飽和リアクトル付、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」18～34、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N20TASR の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN20TACXSR",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N20TACXSR",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT50BCSR",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N20TACXSR は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T50BCSR（D120 順番表7・追記19）。表の TH-T50BCSR の補足内容「TH-T形とS-N形を組合せて電磁開閉器とすることはできません／TH-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で CX＝「配線合理化端子[BC(CX)]」、SR＝「飽和リアクトル付サーマルリレー[SR]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。整定電流調整範囲は 18～34A → TH-T50BCSR 24～50A。仕様から探すの値は、飽和リアクトル付、2素子・過負荷保護、整定電流調整範囲 18～34A、組み合わせる電磁接触器のフレームは区分① N25,N35、区分② N35、単体取付け 不可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N20TACXSR｜2017/01/31｜2017/02/28｜TH-T50BCSR」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N20TACXSR_4303&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」飽和リアクトル付、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」18～34、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N20TACXSR の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN20TAKPSR",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N20TAKPSR",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT50KPSR",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N20TAKPSR は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T50KPSR（D120 順番表7・追記19）。表の TH-T50KPSR の補足内容「TH-T形とS-N形を組合せて電磁開閉器とすることはできません」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で KP＝「過負荷/欠相保護[KP]」、SR＝「飽和リアクトル付サーマルリレー[SR]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。整定電流調整範囲は 18～34A → TH-T50KPSR 24～50A。仕様から探すの値は、飽和リアクトル付、3素子・過負荷・欠相保護、整定電流調整範囲 18～34A、組み合わせる電磁接触器のフレームは区分① N25,N35、区分② N35、単体取付け 不可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N20TAKPSR｜2017/01/31｜2017/02/28｜TH-T50KPSR」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N20TAKPSR_4304&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」飽和リアクトル付、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」18～34、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N20TAKPSR の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN20TACXKPSR",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N20TACXKPSR",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT50BCKPSR",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N20TACXKPSR は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T50BCKPSR（D120 順番表7・追記19）。表の TH-T50BCKPSR の補足内容「TH-T形とS-N形を組合せて電磁開閉器とすることはできません／TH-Tシリーズは端子カバーを標準装備しています。CXの採用目的が充電部保護であれば”BCなし品”で置換え可能」。形名の末尾の記号は、仕様から探すの絞り込みの項目名で CX＝「配線合理化端子[BC(CX)]」、KP＝「過負荷/欠相保護[KP]」、SR＝「飽和リアクトル付サーマルリレー[SR]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。整定電流調整範囲は 18～34A → TH-T50BCKPSR 24～50A。仕様から探すの値は、飽和リアクトル付、3素子・過負荷・欠相保護、整定電流調整範囲 18～34A、組み合わせる電磁接触器のフレームは区分① N25,N35、区分② N35、単体取付け 不可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N20TACXKPSR｜2017/01/31｜2017/02/28｜TH-T50BCKPSR」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N20TACXKPSR_4305&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」飽和リアクトル付、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」18～34、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N20TACXKPSR の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN60FS",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N60FS",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT65FS",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N60FS は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T65FS（D120 順番表7・追記19）。形名の末尾の記号は、仕様から探すの絞り込みの項目名で FS＝「速動特性サーマルリレー[FS(KF)]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、速動特性、2素子・過負荷保護、整定電流調整範囲 34～65A、組み合わせる電磁接触器のフレームは区分① N50,N65,N80,N95、区分② N65,N80,N95、単体取付け 可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N60FS｜2017/01/31｜2017/02/28｜TH-T65FS」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N60FS_4258&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」速動特性、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」34～65、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N60FS の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN60KF",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N60KF",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT65FSKP",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N60KF は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T65FSKP（D120 順番表7・追記19）。形名の末尾の記号は、仕様から探すの絞り込みの項目名で KF＝「速動特性サーマルリレー[FS(KF)]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、速動特性、3素子・過負荷・欠相保護、整定電流調整範囲 34～65A、組み合わせる電磁接触器のフレームは区分① N50,N65,N80,N95、区分② N65,N80,N95、単体取付け 可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N60KF｜2017/01/31｜2017/02/28｜TH-T65FSKP」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N60KF_4259&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」速動特性、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」34～65、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N60KF の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN60SR",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N60SR",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT65SR",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N60SR は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T65SR（D120 順番表7・追記19）。形名の末尾の記号は、仕様から探すの絞り込みの項目名で SR＝「飽和リアクトル付サーマルリレー[SR]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、飽和リアクトル付、2素子・過負荷保護、整定電流調整範囲 12～65A、組み合わせる電磁接触器のフレームは区分① N50,N65,N80,N95、区分② N65,N80,N95、単体取付け 可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N60SR｜2017/01/31｜2017/02/28｜TH-T65SR」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N60SR_4306&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」飽和リアクトル付、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」12～65、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N60SR の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN60KPSR",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N60KPSR",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT65KPSR",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N60KPSR は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T65KPSR（D120 順番表7・追記19）。形名の末尾の記号は、仕様から探すの絞り込みの項目名で KP＝「過負荷/欠相保護[KP]」、SR＝「飽和リアクトル付サーマルリレー[SR]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、飽和リアクトル付、3素子・過負荷・欠相保護、整定電流調整範囲 12～65A、組み合わせる電磁接触器のフレームは区分① N50,N65,N80,N95、区分② N65,N80,N95、単体取付け 可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N60KPSR｜2017/01/31｜2017/02/28｜TH-T65KPSR」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N60KPSR_4307&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」飽和リアクトル付、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」12～65、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N60KPSR の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN60TAFS",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N60TAFS",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT100FS",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N60TAFS は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T100FS（D120 順番表7・追記19）。形名の末尾の記号は、仕様から探すの絞り込みの項目名で FS＝「速動特性サーマルリレー[FS(KF)]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、速動特性、2素子・過負荷保護、整定電流調整範囲 54～93A、組み合わせる電磁接触器のフレームは区分① N80,N95、区分② N95、単体取付け 不可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N60TAFS｜2017/01/31｜2017/02/28｜TH-T100FS」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N60TAFS_4260&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」速動特性、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」54～93、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N60TAFS の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN60TAKF",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N60TAKF",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT100FSKP",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N60TAKF は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T100FSKP（D120 順番表7・追記19）。形名の末尾の記号は、仕様から探すの絞り込みの項目名で KF＝「速動特性サーマルリレー[FS(KF)]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、速動特性、3素子・過負荷・欠相保護、整定電流調整範囲 54～93A、組み合わせる電磁接触器のフレームは区分① N80,N95、区分② N95、単体取付け 不可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N60TAKF｜2017/01/31｜2017/02/28｜TH-T100FSKP」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N60TAKF_4261&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」速動特性、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」54～93、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N60TAKF の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN60TASR",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N60TASR",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT100SR",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N60TASR は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T100SR（D120 順番表7・追記19）。形名の末尾の記号は、仕様から探すの絞り込みの項目名で SR＝「飽和リアクトル付サーマルリレー[SR]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、飽和リアクトル付、2素子・過負荷保護、整定電流調整範囲 54～100A、組み合わせる電磁接触器のフレームは区分① N80,N95、区分② N95、単体取付け 不可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N60TASR｜2017/01/31｜2017/02/28｜TH-T100SR」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N60TASR_4308&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」飽和リアクトル付、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」54～100、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N60TASR の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THN60TAKPSR",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-N60TAKPSR",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-THT100KPSR",
+    "note": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表で、TH-N60TAKPSR は受注終了日 2017/01/31・生産終了日 2017/02/28、代替品は TH-T100KPSR（D120 順番表7・追記19）。形名の末尾の記号は、仕様から探すの絞り込みの項目名で KP＝「過負荷/欠相保護[KP]」、SR＝「飽和リアクトル付サーマルリレー[SR]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、飽和リアクトル付、3素子・過負荷・欠相保護、整定電流調整範囲 54～100A、組み合わせる電磁接触器のフレームは区分① N80,N95、区分② N95、単体取付け 不可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表（見出し「形名｜受注終了日｜生産終了日｜代替品｜関連資料」）の行「TH-N60TAKPSR｜2017/01/31｜2017/02/28｜TH-T100KPSR」（2026-12-19 に読んだ）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-N60TAKPSR_4309&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」飽和リアクトル付、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」54～100、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-N60TAKPSR の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT18BC",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T18BC",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N12CX・TH-N18CX の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T18BC の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で BC＝「配線合理化端子[BC(CX)]」。仕様から探すの値は、標準特性、2素子・過負荷保護、整定電流調整範囲 0.1～18A、組み合わせる電磁接触器のフレームは区分① T10,T12,T20、区分② T12,T20、単体取付け 不可（UT-HZ18BCとの組合せで可）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      },
+      "setRangeA": {
+        "min": 0.1,
+        "max": 18
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T18BC_4157",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N12CX・TH-N18CX の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T18BC の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T18BC_4157&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」標準特性、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」0.1～18、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T18BC の列から読んだ（URL は同じ型式の仕様ページ）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT18BCKP",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T18BCKP",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N12CXKP・TH-N18CXKP の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T18BCKP の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で BC＝「配線合理化端子[BC(CX)]」、KP＝「過負荷/欠相保護[KP]」。仕様から探すの値は、標準特性、3素子・過負荷・欠相保護、整定電流調整範囲 0.1～18A、組み合わせる電磁接触器のフレームは区分① T10,T12,T20、区分② T12,T20、単体取付け 不可（UT-HZ18BCとの組合せで可）。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      },
+      "setRangeA": {
+        "min": 0.1,
+        "max": 18
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T18BCKP_4159",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N12CXKP・TH-N18CXKP の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T18BCKP の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T18BCKP_4159&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」標準特性、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」0.1～18、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T18BCKP の列から読んだ（URL は同じ型式の仕様ページ）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT25BC",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T25BC",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N20CX・TH-N20CXHZ の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T25BC の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で BC＝「配線合理化端子[BC(CX)]」。仕様から探すの値は、標準特性、2素子・過負荷保護、整定電流調整範囲 0.2～26A、組み合わせる電磁接触器のフレームは区分① T21,T25,T35,T50、区分② T25,T35,T50、単体取付け 可。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      },
+      "setRangeA": {
+        "min": 0.2,
+        "max": 26
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T25BC_4161",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N20CX・TH-N20CXHZ の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T25BC の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T25BC_4161&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」標準特性、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」0.2～26、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T25BC の列から読んだ（URL は同じ型式の仕様ページ）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT25BCKP",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T25BCKP",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N20CXKP・TH-N20CXHZKP の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T25BCKP の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で BC＝「配線合理化端子[BC(CX)]」、KP＝「過負荷/欠相保護[KP]」。仕様から探すの値は、標準特性、3素子・過負荷・欠相保護、整定電流調整範囲 0.2～26A、組み合わせる電磁接触器のフレームは区分① T21,T25,T35,T50、区分② T25,T35,T50、単体取付け 可。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      },
+      "setRangeA": {
+        "min": 0.2,
+        "max": 26
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T25BCKP_4163",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N20CXKP・TH-N20CXHZKP の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T25BCKP の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T25BCKP_4163&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」標準特性、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」0.2～26、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T25BCKP の列から読んだ（URL は同じ型式の仕様ページ）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT50BC",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T50BC",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N20TACX の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T50BC の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で BC＝「配線合理化端子[BC(CX)]」。仕様から探すの値は、標準特性、2素子・過負荷保護、整定電流調整範囲 24～50A、組み合わせる電磁接触器のフレームは区分① T35,T50、区分② T50、単体取付け 不可。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      },
+      "setRangeA": {
+        "min": 24,
+        "max": 50
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T50BC_4165",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N20TACX の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T50BC の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T50BC_4165&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」標準特性、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」24～50、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T50BC の列から読んだ（URL は同じ型式の仕様ページ）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT50BCKP",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T50BCKP",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N20TACXKP の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T50BCKP の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で BC＝「配線合理化端子[BC(CX)]」、KP＝「過負荷/欠相保護[KP]」。仕様から探すの値は、標準特性、3素子・過負荷・欠相保護、整定電流調整範囲 24～50A、組み合わせる電磁接触器のフレームは区分① T35,T50、区分② T50、単体取付け 不可。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      },
+      "setRangeA": {
+        "min": 24,
+        "max": 50
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T50BCKP_4167",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N20TACXKP の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T50BCKP の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T50BCKP_4167&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」標準特性、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」24～50、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T50BCKP の列から読んだ（URL は同じ型式の仕様ページ）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT65CW",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T65CW",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N60CX の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T65CW の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で CW＝「端子カバー付[CW]」。仕様から探すの値は、標準特性、2素子・過負荷保護、整定電流調整範囲 12～65A、組み合わせる電磁接触器のフレームは区分① T65,T80、単体取付け 可。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      },
+      "setRangeA": {
+        "min": 12,
+        "max": 65
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T65CW_4169",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N60CX の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T65CW の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T65CW_4169&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」標準特性、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」12～65、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T65CW の列から読んだ（URL は同じ型式の仕様ページ）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT65CWKP",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T65CWKP",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N60CXKP の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T65CWKP の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で CW＝「端子カバー付[CW]」、KP＝「過負荷/欠相保護[KP]」。仕様から探すの値は、標準特性、3素子・過負荷・欠相保護、整定電流調整範囲 12～65A、組み合わせる電磁接触器のフレームは区分① T65,T80、単体取付け 可。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      },
+      "setRangeA": {
+        "min": 12,
+        "max": 65
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T65CWKP_4171",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N60CXKP の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T65CWKP の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T65CWKP_4171&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」標準特性、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」12～65、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T65CWKP の列から読んだ（URL は同じ型式の仕様ページ）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT100KP",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T100KP",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N60TAKP の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T100KP の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で KP＝「過負荷/欠相保護[KP]」。仕様から探すの値は、標準特性、3素子・過負荷・欠相保護、整定電流調整範囲 54～100A、組み合わせる電磁接触器のフレームは区分① T80,T100、区分② T100、単体取付け 不可。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      },
+      "setRangeA": {
+        "min": 54,
+        "max": 100
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T100KP_4173",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N60TAKP の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T100KP の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T100KP_4173&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」標準特性、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」54～100、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T100KP の列から読んだ（URL は同じ型式の仕様ページ）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT18FSKP",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T18FSKP",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N12KF の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T18FSKP の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で FS＝「速動特性サーマルリレー[FS(KF)]」、KP＝「過負荷/欠相保護[KP]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、速動特性、3素子・過負荷・欠相保護、整定電流調整範囲 1.7～18A、組み合わせる電磁接触器のフレームは区分① T10,T12,T20、区分② T12,T20、単体取付け 不可（UT-HZ18との組合せで可）。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T18FSKP_4230",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N12KF の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T18FSKP の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T18FSKP_4230&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」速動特性、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」1.7～18、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T18FSKP の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT18BCFSKP",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T18BCFSKP",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N12CXKF の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T18BCFSKP の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で BC＝「配線合理化端子[BC(CX)]」、FS＝「速動特性サーマルリレー[FS(KF)]」、KP＝「過負荷/欠相保護[KP]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、速動特性、3素子・過負荷・欠相保護、整定電流調整範囲 1.7～18A、組み合わせる電磁接触器のフレームは区分① T10,T12,T20、区分② T12,T20、単体取付け 不可（UT-HZ18BCとの組合せで可）。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T18BCFSKP_4231",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N12CXKF の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T18BCFSKP の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T18BCFSKP_4231&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」速動特性、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」1.7～18、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T18BCFSKP の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT18SR",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T18SR",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N12SR の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T18SR の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で SR＝「飽和リアクトル付サーマルリレー[SR]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、飽和リアクトル付、2素子・過負荷保護、整定電流調整範囲 0.2～18A、組み合わせる電磁接触器のフレームは区分① T10,T12,T20、区分② T12,T20、単体取付け 不可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T18SR_4262",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N12SR の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T18SR の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T18SR_4262&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」飽和リアクトル付、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」0.2～18、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T18SR の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT18BCSR",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T18BCSR",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N12CXSR の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T18BCSR の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で BC＝「配線合理化端子[BC(CX)]」、SR＝「飽和リアクトル付サーマルリレー[SR]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、飽和リアクトル付、2素子・過負荷保護、整定電流調整範囲 0.2～18A、組み合わせる電磁接触器のフレームは区分① T10,T12,T20、区分② T12,T20、単体取付け 不可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T18BCSR_4279",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N12CXSR の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T18BCSR の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T18BCSR_4279&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」飽和リアクトル付、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」0.2～18、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T18BCSR の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT25FS",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T25FS",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N20FS の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T25FS の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で FS＝「速動特性サーマルリレー[FS(KF)]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、速動特性、2素子・過負荷保護、整定電流調整範囲 1.7～26A、組み合わせる電磁接触器のフレームは区分① T21,T25,T35,T50、区分② T25,T35,T50、単体取付け 可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T25FS_4232",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N20FS の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T25FS の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T25FS_4232&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」速動特性、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」1.7～26、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T25FS の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT25BCFS",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T25BCFS",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N20CXFS・TH-N20CXHZFS の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T25BCFS の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で BC＝「配線合理化端子[BC(CX)]」、FS＝「速動特性サーマルリレー[FS(KF)]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、速動特性、2素子・過負荷保護、整定電流調整範囲 1.7～26A、組み合わせる電磁接触器のフレームは区分① T21,T25,T35,T50、区分② T25,T35,T50、単体取付け 可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T25BCFS_4233",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N20CXFS・TH-N20CXHZFS の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T25BCFS の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T25BCFS_4233&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」速動特性、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」1.7～26、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T25BCFS の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT25FSKP",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T25FSKP",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N20KF の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T25FSKP の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で FS＝「速動特性サーマルリレー[FS(KF)]」、KP＝「過負荷/欠相保護[KP]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、速動特性、3素子・過負荷・欠相保護、整定電流調整範囲 1.7～26A、組み合わせる電磁接触器のフレームは区分① T21,T25,T35,T50、区分② T25,T35,T50、単体取付け 可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T25FSKP_4234",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N20KF の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T25FSKP の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T25FSKP_4234&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」速動特性、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」1.7～26、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T25FSKP の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT25BCFSKP",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T25BCFSKP",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N20CXKF・TH-N20CXHZKF の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T25BCFSKP の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で BC＝「配線合理化端子[BC(CX)]」、FS＝「速動特性サーマルリレー[FS(KF)]」、KP＝「過負荷/欠相保護[KP]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、速動特性、3素子・過負荷・欠相保護、整定電流調整範囲 1.7～26A、組み合わせる電磁接触器のフレームは区分① T21,T25,T35,T50、区分② T25,T35,T50、単体取付け 可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T25BCFSKP_4235",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N20CXKF・TH-N20CXHZKF の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T25BCFSKP の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T25BCFSKP_4235&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」速動特性、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」1.7～26、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T25BCFSKP の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT25SR",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T25SR",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N20SR の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T25SR の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で SR＝「飽和リアクトル付サーマルリレー[SR]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、飽和リアクトル付、2素子・過負荷保護、整定電流調整範囲 0.2～26A、組み合わせる電磁接触器のフレームは区分① T21,T25,T35,T50、区分② T25,T35,T50、単体取付け 可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T25SR_4264",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N20SR の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T25SR の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T25SR_4264&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」飽和リアクトル付、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」0.2～26、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T25SR の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT25BCSR",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T25BCSR",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N20CXSR・TH-N20CXHZSR の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T25BCSR の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で BC＝「配線合理化端子[BC(CX)]」、SR＝「飽和リアクトル付サーマルリレー[SR]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、飽和リアクトル付、2素子・過負荷保護、整定電流調整範囲 0.2～26A、組み合わせる電磁接触器のフレームは区分① T21,T25,T35,T50、区分② T25,T35,T50、単体取付け 可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T25BCSR_4281",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N20CXSR・TH-N20CXHZSR の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T25BCSR の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T25BCSR_4281&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」飽和リアクトル付、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」0.2～26、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T25BCSR の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT25KPSR",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T25KPSR",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N20KPSR の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T25KPSR の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で KP＝「過負荷/欠相保護[KP]」、SR＝「飽和リアクトル付サーマルリレー[SR]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、飽和リアクトル付、3素子・過負荷・欠相保護、整定電流調整範囲 0.2～26A、組み合わせる電磁接触器のフレームは区分① T21,T25,T35,T50、区分② T25,T35,T50、単体取付け 可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T25KPSR_4282",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N20KPSR の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T25KPSR の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T25KPSR_4282&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」飽和リアクトル付、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」0.2～26、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T25KPSR の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT25BCKPSR",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T25BCKPSR",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N20CXKPSR・TH-N20CXKPHZSR の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T25BCKPSR の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で BC＝「配線合理化端子[BC(CX)]」、KP＝「過負荷/欠相保護[KP]」、SR＝「飽和リアクトル付サーマルリレー[SR]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、飽和リアクトル付、3素子・過負荷・欠相保護、整定電流調整範囲 0.2～26A、組み合わせる電磁接触器のフレームは区分① T21,T25,T35,T50、区分② T25,T35,T50、単体取付け 可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T25BCKPSR_4283",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N20CXKPSR・TH-N20CXKPHZSR の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T25BCKPSR の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T25BCKPSR_4283&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」飽和リアクトル付、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」0.2～26、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T25BCKPSR の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT50FS",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T50FS",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N20TAFS の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T50FS の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で FS＝「速動特性サーマルリレー[FS(KF)]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、速動特性、2素子・過負荷保護、整定電流調整範囲 24～50A、組み合わせる電磁接触器のフレームは区分① T35,T50、区分② T50、単体取付け 不可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T50FS_4236",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N20TAFS の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T50FS の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T50FS_4236&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」速動特性、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」24～50、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T50FS の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT50BCFS",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T50BCFS",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N20TACXFS の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T50BCFS の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で BC＝「配線合理化端子[BC(CX)]」、FS＝「速動特性サーマルリレー[FS(KF)]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、速動特性、2素子・過負荷保護、整定電流調整範囲 24～50A、組み合わせる電磁接触器のフレームは区分① T35,T50、区分② T50、単体取付け 不可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T50BCFS_4237",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N20TACXFS の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T50BCFS の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T50BCFS_4237&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」速動特性、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」24～50、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T50BCFS の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT50FSKP",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T50FSKP",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N20TAKF の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T50FSKP の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で FS＝「速動特性サーマルリレー[FS(KF)]」、KP＝「過負荷/欠相保護[KP]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、速動特性、3素子・過負荷・欠相保護、整定電流調整範囲 24～50A、組み合わせる電磁接触器のフレームは区分① T35,T50、区分② T50、単体取付け 不可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T50FSKP_4238",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N20TAKF の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T50FSKP の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T50FSKP_4238&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」速動特性、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」24～50、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T50FSKP の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT50BCFSKP",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T50BCFSKP",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N20TACXKF の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T50BCFSKP の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で BC＝「配線合理化端子[BC(CX)]」、FS＝「速動特性サーマルリレー[FS(KF)]」、KP＝「過負荷/欠相保護[KP]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、速動特性、3素子・過負荷・欠相保護、整定電流調整範囲 24～50A、組み合わせる電磁接触器のフレームは区分① T35,T50、区分② T50、単体取付け 不可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T50BCFSKP_4239",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N20TACXKF の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T50BCFSKP の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T50BCFSKP_4239&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」速動特性、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」24～50、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T50BCFSKP の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT50SR",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T50SR",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N20TASR の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T50SR の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で SR＝「飽和リアクトル付サーマルリレー[SR]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、飽和リアクトル付、2素子・過負荷保護、整定電流調整範囲 24～50A、組み合わせる電磁接触器のフレームは区分① T35,T50、区分② T50、単体取付け 不可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T50SR_4268",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N20TASR の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T50SR の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T50SR_4268&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」飽和リアクトル付、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」24～50、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T50SR の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT50BCSR",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T50BCSR",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N20TACXSR の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T50BCSR の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で BC＝「配線合理化端子[BC(CX)]」、SR＝「飽和リアクトル付サーマルリレー[SR]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、飽和リアクトル付、2素子・過負荷保護、整定電流調整範囲 24～50A、組み合わせる電磁接触器のフレームは区分① T35,T50、区分② T50、単体取付け 不可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T50BCSR_4269",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N20TACXSR の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T50BCSR の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T50BCSR_4269&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」飽和リアクトル付、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」24～50、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T50BCSR の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT50KPSR",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T50KPSR",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N20TAKPSR の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T50KPSR の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で KP＝「過負荷/欠相保護[KP]」、SR＝「飽和リアクトル付サーマルリレー[SR]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、飽和リアクトル付、3素子・過負荷・欠相保護、整定電流調整範囲 24～50A、組み合わせる電磁接触器のフレームは区分① T35,T50、区分② T50、単体取付け 不可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T50KPSR_4286",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N20TAKPSR の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T50KPSR の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T50KPSR_4286&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」飽和リアクトル付、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」24～50、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T50KPSR の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT50BCKPSR",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T50BCKPSR",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N20TACXKPSR の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T50BCKPSR の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で BC＝「配線合理化端子[BC(CX)]」、KP＝「過負荷/欠相保護[KP]」、SR＝「飽和リアクトル付サーマルリレー[SR]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、飽和リアクトル付、3素子・過負荷・欠相保護、整定電流調整範囲 24～50A、組み合わせる電磁接触器のフレームは区分① T35,T50、区分② T50、単体取付け 不可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T50BCKPSR_4287",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N20TACXKPSR の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T50BCKPSR の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T50BCKPSR_4287&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」飽和リアクトル付、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」24～50、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T50BCKPSR の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT65FS",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T65FS",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N60FS の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T65FS の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で FS＝「速動特性サーマルリレー[FS(KF)]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、速動特性、2素子・過負荷保護、整定電流調整範囲 34～65A、組み合わせる電磁接触器のフレームは区分① T65,T80,T100、単体取付け 可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T65FS_4240",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N60FS の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T65FS の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T65FS_4240&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」速動特性、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」34～65、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T65FS の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT65FSKP",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T65FSKP",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N60KF の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T65FSKP の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で FS＝「速動特性サーマルリレー[FS(KF)]」、KP＝「過負荷/欠相保護[KP]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、速動特性、3素子・過負荷・欠相保護、整定電流調整範囲 34～65A、組み合わせる電磁接触器のフレームは区分① T65,T80,T100、単体取付け 可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T65FSKP_4242",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N60KF の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T65FSKP の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T65FSKP_4242&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」速動特性、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」34～65、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T65FSKP の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT65SR",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T65SR",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N60SR の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T65SR の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で SR＝「飽和リアクトル付サーマルリレー[SR]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、飽和リアクトル付、2素子・過負荷保護、整定電流調整範囲 12～65A、組み合わせる電磁接触器のフレームは区分① T65,T80,T100、単体取付け 可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T65SR_4288",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N60SR の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T65SR の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T65SR_4288&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」飽和リアクトル付、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」12～65、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T65SR の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT65KPSR",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T65KPSR",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N60KPSR の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T65KPSR の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で KP＝「過負荷/欠相保護[KP]」、SR＝「飽和リアクトル付サーマルリレー[SR]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、飽和リアクトル付、3素子・過負荷・欠相保護、整定電流調整範囲 12～65A、組み合わせる電磁接触器のフレームは区分① T65,T80,T100、単体取付け 可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T65KPSR_4289",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N60KPSR の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T65KPSR の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T65KPSR_4289&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」飽和リアクトル付、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」12～65、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T65KPSR の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT100FS",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T100FS",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N60TAFS の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T100FS の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で FS＝「速動特性サーマルリレー[FS(KF)]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、速動特性、2素子・過負荷保護、整定電流調整範囲 54～93A、組み合わせる電磁接触器のフレームは区分① T80,T100、区分② T100、単体取付け 不可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T100FS_4244",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N60TAFS の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T100FS の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T100FS_4244&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」速動特性、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」54～93、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T100FS の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT100FSKP",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T100FSKP",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N60TAKF の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T100FSKP の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で FS＝「速動特性サーマルリレー[FS(KF)]」、KP＝「過負荷/欠相保護[KP]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、速動特性、3素子・過負荷・欠相保護、整定電流調整範囲 54～93A、組み合わせる電磁接触器のフレームは区分① T80,T100、区分② T100、単体取付け 不可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T100FSKP_4245",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N60TAKF の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T100FSKP の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T100FSKP_4245&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」速動特性、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」54～93、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T100FSKP の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT100SR",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T100SR",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N60TASR の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T100SR の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で SR＝「飽和リアクトル付サーマルリレー[SR]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、飽和リアクトル付、2素子・過負荷保護、整定電流調整範囲 54～100A、組み合わせる電磁接触器のフレームは区分① T80,T100、区分② T100、単体取付け 不可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "1E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T100SR_4290",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N60TASR の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T100SR の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T100SR_4290&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」飽和リアクトル付、「素子数」2、「保護モード」過負荷保護、「整定電流調整範囲 [A]」54～100、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T100SR の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
+  },
+  {
+    "id": "MIT-THT100KPSR",
+    "category": "thermal",
+    "maker": "三菱電機",
+    "model": "TH-T100KPSR",
+    "modelStatus": "catalog-confirmed",
+    "note": "TH-N60TAKPSR の代替品として登録した（三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19）。2026-12-19 に読んだ生産終了品（代替機種）の表に、TH-T100KPSR の行は無い。形名の末尾の記号は、仕様から探すの絞り込みの項目名で KP＝「過負荷/欠相保護[KP]」、SR＝「飽和リアクトル付サーマルリレー[SR]」。動作特性が標準特性と違うので、標準特性のサーマルリレーに替えない。仕様から探すの値は、飽和リアクトル付、3素子・過負荷・欠相保護、整定電流調整範囲 54～100A、組み合わせる電磁接触器のフレームは区分① T80,T100、区分② T100、単体取付け 不可。標準特性・接触器に付けて使う型式と混ぜて比べないよう、整定範囲は仕様欄に登録せず、ここにだけ書く。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {
+      "protect": "2E",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=THERMAL_TH-T100KPSR_4291",
+        "srcNote": "三菱電機 FA「低圧開閉器 生産終了品（代替機種）」のサーマルリレーの表、D120 順番表7・追記19（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E3%82%B5%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%AA%E3%83%AC%E3%83%BC）で、TH-N60TAKPSR の行の代替品の欄に形名がある（2026-12-19 に読んだ）。型式の実在は、TH-T100KPSR の仕様が「低圧開閉器 仕様から探す」にあることで確かめた（「製品仕様の比較」の列。2026-12-19）。",
+        "checkedAt": "2026-12-19"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=THERMAL_TH-T100KPSR_4291&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の仕様（2026-12-19 取得）：「製品仕様」飽和リアクトル付、「素子数」3、「保護モード」過負荷・欠相保護、「整定電流調整範囲 [A]」54～100、「接点構成（有効）」1a1b。値は、同じサイトの「製品仕様の比較」（compare.page）でほかの型式と並べて表示した TH-T100KPSR の列から読んだ（URL は同じ型式の仕様ページ）。仕様欄に登録したのは保護方式と補助接点だけ（整定範囲は note）。",
+        "checkedAt": "2026-12-19"
+      }
+    }
   }
 ]
