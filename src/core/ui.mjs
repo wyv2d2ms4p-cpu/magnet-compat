@@ -145,6 +145,8 @@ export function discontinuedNote(d, byId) {
  * 後継型式だけを読んで発注され、アタッチメントが無くて取り付けられない。
  *
  * 品名も型式も replacementNote から解決する（表示側には直書きしない）。
+ * 受注終了日・置換え後の注意は note が持ち、後継品枠より上の枠（noteBox）に出る（D120 追記15）。
+ * ここへ混ぜないのは、長い注意文に埋もれて部品の形名が読み飛ばされるのを防ぐため。
  * `.cmp b` が色を上書きするため、橙にする語は b ではなく span で出す。
  */
 export function replacementLine(d) {

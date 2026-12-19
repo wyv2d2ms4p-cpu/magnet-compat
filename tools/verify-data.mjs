@@ -16,6 +16,7 @@ import { getCategory, allCategories, distinguishingSpec } from '../src/core/regi
 import { isSeriesScope } from '../src/core/compat.mjs';
 import { SIGNAL_CLASS_NAMES, SIGNAL_CLASS_ROWS, SIGNAL_FIELD_OF_KEY } from '../src/categories/insulation-signal-classes.mjs';
 import { PHASE_OUTPUT_ASSIGNS, CONTACT_5V_CLASS } from '../src/categories/insulation.mjs';
+import { servoSupplyPhases } from '../src/categories/drive.mjs';
 import {
   TOP_LEVEL, SPEC_MAP, THERMAL_RANGE, SPECIAL_LLK_METHOD, SPECIAL_DISTANCE_KEY,
   EVIDENCE_SOURCE_KEYS, DROPPED, EVIDENCE_STATES, EVIDENCE_ASPECTS,
@@ -534,10 +535,13 @@ check(`三菱 MR-J3・MR-J4 の ${SERVO_D120_J3_IDS.length + SERVO_D120_J4_IDS.l
  * MR-J2S の容量は仕様ページではなくカタログの形名の表の「750W用」「3.5kW用」から取ったので、上の検査とは
  * 文の形が違う。単位が W と kW で混ざるため、取り違え（750W を 750kW と読む等）をここで落とす。
  * MR-J2S-10A の欄だけ「50W、100W用」と2つ並ぶので、大きいほうを取る。
- * MR-J2 は型式ごとの容量が載った資料を見ていない。値を持つなら根拠も一緒に足すことになるので、
- * 値が無いことと、note がそれを言っていることを固定する（形名の数字から後で埋めると、70A が 700W になる）。
+ *
+ * MR-J2 は型式ごとの容量が載った資料が無く、置換え資料の「同一容量での比較」の表から代替の MR-J4 と同じ容量とした
+ * （D120 追記22）。後継のレコードの値と一致することと、根拠の文が表の見出し・後継の形名・値を言っていることを見る
+ * （形名の数字から埋めると 70A が 700W になる）。電源電圧は根拠が無いままなので、値が無いことと note が
+ * それを言っていることを固定する。
  */
-check(`三菱 MR-J2S の ${SERVO_D120_J2S_IDS.length} 件は定格出力が note と出典の文の容量と一致し、MR-J2 の ${SERVO_D120_J2_IDS.length} 件は定格出力・電源電圧を持たず note がそう言う（D120 追記7）`, (fail) => {
+check(`三菱 MR-J2S の ${SERVO_D120_J2S_IDS.length} 件は定格出力が note と出典の文の容量と一致し、MR-J2 の ${SERVO_D120_J2_IDS.length} 件は定格出力が後継の MR-J4 と同じで根拠の表を言い、電源電圧を持たず note がそう言う（D120 追記7・22）`, (fail) => {
   const watts = (text) => Math.max(...[...(text ?? '').matchAll(/([\d.]+)(k?)W/g)].map((x) => Math.round(Number(x[1]) * (x[2] ? 1000 : 1))));
   for (const id of SERVO_D120_J2S_IDS) {
     const d = byId.get(id);
@@ -554,8 +558,48 @@ check(`三菱 MR-J2S の ${SERVO_D120_J2S_IDS.length} 件は定格出力が note
   for (const id of SERVO_D120_J2_IDS) {
     const d = byId.get(id);
     if (!d) { fail(`${id} が無い`); continue; }
-    if ('ratedPowerW' in d.specs || 'voltage' in d.specs) fail(`${id}: ${JSON.stringify(d.specs)}`);
-    if (!/定格出力と電源電圧は、.*登録していない/.test(d.note)) fail(`${id}: note が、定格出力・電源電圧を登録していないことを言っていない`);
+    const succ = byId.get(d.successorId);
+    const w = d.specs.ratedPowerW;
+    if (!(w > 0) || w !== succ?.specs?.ratedPowerW) fail(`${id}: ratedPowerW=${w} / 後継 ${succ?.model} は ${succ?.specs?.ratedPowerW}`);
+    const src = d.evidence?.specs?.srcNote ?? '';
+    const m = src.match(/「外形寸法比較（同一容量での比較）」の行「([^｜」]+)｜([^」]+)」から、代替の (\S+) の容量 ([\d.]+)kW と同じとして (\d+)W と書いた/);
+    const noted = d.note.match(/「同一容量での比較」として (\S+) と並べているので、(\S+) と同じ ([\d.]+)kW とした/);
+    if (!m || !noted) fail(`${id}: 定格出力の根拠の文が読めない（出典 ${m?.[0]}・note ${noted?.[0]}）`);
+    else {
+      const row = (model) => model.replace(/A$/, '(A/B)');
+      if (m[1].replace(/ \(1\)$/, '') !== row(d.model) || m[2].replace(/ \(1\)$/, '') !== row(succ.model)
+        || [m[3], noted[1], noted[2]].some((x) => x !== succ.model)
+        || [m[4], noted[3]].some((kw) => Math.round(Number(kw) * 1000) !== w) || Number(m[5]) !== w) {
+        fail(`${id}: 根拠の文と値が合わない（${w}W / ${m[0]} / ${noted[0]}）`);
+      }
+    }
+    if ('voltage' in d.specs) fail(`${id}: 根拠の無い電源電圧 ${d.specs.voltage}`);
+    if (!/。電源電圧は、[^。]*登録していない。/.test(d.note)) fail(`${id}: note が、電源電圧を登録していないことを言っていない`);
+  }
+});
+
+/**
+ * サーボの電源電圧の綴りから相数が読めること（D120 追記23）。
+ *
+ * 相数の合わない組を外す判定は `specs.voltage` の綴りを読むので、`三相200V` や `3φ200V` のような書き方が
+ * 混ざると、その型式だけ判定が黙って効かなくなる。読み取り関数が知らない綴りは、ここで必ず NG にする。
+ * 「読めない」を許すのは、電源電圧を持たない型式と、`200〜230V` のように相数の書かれていない綴りだけ。
+ * 電源電圧を持つ型式が0件なら NG（キー名が変わって全件が「持たない」になったまま通さない）。
+ */
+const servoPerModel = migrated.servo.filter((d) => !isSeriesScope(d));
+const servoWithVolt = servoPerModel.filter((d) => 'voltage' in (d.specs ?? {}));
+const servoUnread = servoPerModel.filter((d) => servoSupplyPhases(d.specs?.voltage)?.length === 0);
+check(`サーボの電源電圧（${servoWithVolt.length} 件・${new Set(servoWithVolt.map((d) => d.specs.voltage)).size} 通りの綴り）に、相数を読み取れない知らない綴りが無い（相数が「読めない」と明示するのは ${servoUnread.length} 件。D120 追記23）`, (fail) => {
+  if (servoWithVolt.length === 0) fail('電源電圧を持つサーボが0件');
+  for (const d of migrated.servo) {
+    if (servoSupplyPhases(d.specs?.voltage) === null) fail(`${d.id}: 電源電圧「${d.specs.voltage}」の綴りを知らない（drive.mjs の servoSupplyPhases）`);
+  }
+  // 読み取り関数の側が緩んで、知らない綴りを「読めない」に落とすようになっても気づけるように、仮の綴りで確かめる
+  for (const v of ['三相200V', '3φ200〜230V', '2相200V', '3相200V／単相100V', '3相200', '']) {
+    if (servoSupplyPhases(v) !== null) fail(`知らない綴り「${v}」を ${JSON.stringify(servoSupplyPhases(v))} と読んだ`);
+  }
+  for (const v of ['200〜230V', undefined]) {
+    if (!eq(servoSupplyPhases(v), [])) fail(`相数の無い「${v}」を ${JSON.stringify(servoSupplyPhases(v))} と読んだ`);
   }
 });
 
@@ -659,6 +703,8 @@ const seedCollisions = collisionGroups([...publishable, ...seedInv, ...seedSv])
  *
  * note と分けた意味は「置換えの条件だけを後継型式の隣に出せること」なので、
  * 同じ情報が note にも残っていると片方だけ更新される。二重管理を機械的に止める。
+ * 止めるのは部品の形名の重なりだけで、note を持つこと自体は禁じない（D120 追記15）。禁じていた間は、
+ * 部品の要る機種だけ受注終了日・修理対応期限を画面の枠に出せず、出典の欄に埋もれていた。
  */
 const withReplacement = dataRecords.filter((r) => r.replacementNote !== undefined);
 
@@ -692,11 +738,18 @@ check('replacementNote の partType / partModel が両方とも非空文字列',
   }
 });
 
-check('replacementNote を持つレコードは note を持たない（二重管理の禁止）', (fail) => {
-  for (const r of withReplacement) {
-    if ('note' in r) {
-      fail(`${r.id} (${r.model}): note=${JSON.stringify(r.note)} が残っている`
-        + ' … 置換えの条件は replacementNote だけに置く');
+/**
+ * 形名は normLoose でそろえて探す。文字どおりに探すと、全角やハイフン抜きで書いた同じ形名を見逃す。
+ * 両方を持つレコードが0件なら、何も確かめていないのに PASS と出るので NG にする。
+ */
+check('replacementNote を持つレコードは note に同じ部品の形名を書かない（二重管理の禁止）', (fail) => {
+  const both = withReplacement.filter((r) => r.note !== undefined);
+  if (both.length === 0) fail('replacementNote と note の両方を持つレコードが0件で、確かめる対象が無い');
+  for (const r of both) {
+    const part = normLoose(String(r.replacementNote?.partModel ?? '').normalize('NFKC'));
+    if (part && normLoose(String(r.note).normalize('NFKC')).includes(part)) {
+      fail(`${r.id} (${r.model}): note に部品の形名 ${r.replacementNote.partModel} がある`
+        + ' … 別途要る部品の形名は replacementNote だけに置く');
     }
   }
 });
@@ -1567,7 +1620,9 @@ check('移行元HTMLが3つとも存在し読み取れる（1a では変更し�
  * - id が移行由来のレコードでない、key が移行元のそのレコードに無いなら落とす
  *   （追加レコードは出典つきで書いたものなので、宣言で直す対象ではない）。
  * - from が移行元の値と違う、to が from と同じなら落とす。
- * - srcUrl が https でない、レコードの evidence.specs.srcUrl と違うなら落とす
+ * - to と remove は、ちょうど片方だけ。remove（キーを消す宣言）は、data にそのキーが無いことまで見る。
+ *   検査4 は宣言を当てた移行元のキーを回すので、消したキーが data に残っていても気づけないため。
+ * - srcUrl が https でない、レコードの evidence の srcUrl（外形・取付穴は dims、ほかは specs）と違うなら落とす
  *   （data から出典をたどれることと、宣言と data で出典が食い違わないことを守る）。
  * - サーマルリレーの整定範囲は、直したあとも min < max の区間であること（片側だけ直して逆転するのを防ぐ）。
  */
@@ -1582,15 +1637,24 @@ check(`移行元から直した値の宣言 ${MIGRATED_VALUE_FIXES.length} 件�
     const src = sourceById.get(f.id);
     if (!src) { fail(`${where}: 移行由来のレコードではない（追加レコードは宣言で直さない）`); continue; }
     if (!(f.key in src)) { fail(`${where}: 移行元のレコードにこのキーが無い`); continue; }
-    if (src[f.key] !== f.from) fail(`${where}: from=${JSON.stringify(f.from)} が移行元の値 ${JSON.stringify(src[f.key])} と違う`);
-    if (f.to === f.from) fail(`${where}: to が from と同じ（直していない宣言）`);
+    if (!eq(src[f.key], f.from)) fail(`${where}: from=${JSON.stringify(f.from)} が移行元の値 ${JSON.stringify(src[f.key])} と違う`);
+    if ((f.to != null) === (f.remove === true)) fail(`${where}: to（直した値）と remove: true（キーを消す）は、ちょうど片方だけ書く`);
+    if (eq(f.to, f.from)) fail(`${where}: to が from と同じ（直していない宣言）`);
     if (!/^https:\/\//.test(f.srcUrl ?? '')) fail(`${where}: srcUrl が https の URL でない`);
     if (!f.decision) fail(`${where}: decision（D番号）が無い`);
     const dst = byId.get(f.id);
-    if (dst?.evidence?.specs?.srcUrl !== f.srcUrl) {
-      fail(`${where}: レコードの evidence.specs.srcUrl（${dst?.evidence?.specs?.srcUrl}）が宣言の srcUrl と違う`);
+    const aspect = ['dims', 'holes'].includes(f.key) ? 'dims' : 'specs';
+    const ev = dst?.evidence?.[aspect];
+    if (ev?.srcUrl !== f.srcUrl) fail(`${where}: レコードの evidence.${aspect}.srcUrl（${ev?.srcUrl}）が宣言の srcUrl と違う`);
+    if (!ev?.srcNote) fail(`${where}: レコードの evidence.${aspect}.srcNote が無い（確かめた範囲を文で残す）`);
+    if (f.remove) {
+      const specKey = SPEC_MAP[src.category]?.[f.key];
+      const topKey = TOP_LEVEL[f.key];
+      if (!specKey && !topKey) fail(`${where}: 消すキーの移行先が仕様に無い（data に残っていないことを確かめられない）`);
+      if ((specKey && specKey in (dst?.specs ?? {})) || (topKey && topKey in (dst ?? {}))) {
+        fail(`${where}: 消す宣言なのに data にキーが残っている`);
+      }
     }
-    if (!dst?.evidence?.specs?.srcNote) fail(`${where}: レコードの evidence.specs.srcNote が無い（確かめた範囲を文で残す）`);
     if (src.category === 'thermal') {
       const r = dst?.specs?.[THERMAL_RANGE.to];
       if (!(r && r.min < r.max)) fail(`${where}: 直したあとの ${THERMAL_RANGE.to} が min < max の区間でない（${JSON.stringify(r)}）`);

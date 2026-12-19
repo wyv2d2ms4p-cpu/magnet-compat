@@ -123,7 +123,9 @@ function transformMagnet(raw) {
   };
 }
 
-function transformSensor(src) {
+/** 電磁開閉器・サーマルと同じく宣言（D104）を当てる。GX-8M・EQ-502 の直した値が、作り直しで移行元の値に戻らないように */
+function transformSensor(raw) {
+  const src = withMigratedFixes(raw);
   return {
     ...buildBase(src, { modelStatus: MODEL_STATUS.CONFIRMED }),
     specs: buildSpecs(src, src.category),

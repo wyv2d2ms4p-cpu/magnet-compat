@@ -570,11 +570,11 @@
     "mounting": "ねじ込み型",
     "discontinued": true,
     "successorId": "PANA-GX308MAN",
-    "note": "【訂正】GX-8M=M8サイズ(旧登録M18/8mmは誤り。命名はGX-12M=M12/GX-18M=M18/GX-30M=M30)。生産終了・⚠検出距離は要確認",
+    "note": "受注終了品（受注終了時期 2022年9月末日）。パナソニックの「2022年受注終了品」の表の代替型式名は GX-308M-A-N。表の下の注：検出距離などの詳しい仕様は商品仕様書をご確認ください。シールドタイプ。検出距離は最大検出距離（安定検出範囲 0〜0.8mm）。出力動作は接近時ON（NO）。【訂正】以前の登録の検出距離 1.5mm・電源 DC12-24V は誤り。",
     "specs": {
-      "sensingDistanceMM": 1.5,
+      "sensingDistanceMM": 1,
       "threadSize": "M8",
-      "voltage": "DC12-24V",
+      "voltage": "DC10-30V",
       "outputSpec": "NPN NO(3線式)",
       "cableColors": {
         "plus": "茶",
@@ -596,8 +596,8 @@
       "specs": {
         "state": "estimated",
         "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/gx",
-        "srcNote": "公式の「GX（終了品）」のページの「仕様」の表では、GX-8M の最大検出距離は 1mm±15%（安定検出範囲 0〜0.8mm）、電源電圧は 10〜30V DC、出力は NPN・接近時ON（2026-12-18 に読んだ）。登録の検出距離 1.5mm・電源 DC12-24V は移行元の値のままで、この表とは食い違う。",
-        "checkedAt": "2026-12-18"
+        "srcNote": "パナソニック インダストリー「GX（終了品）」のページの「仕様」の表の GX-8M の欄（2026-12-19 に読んだ）。確かめたのは検出距離・電源電圧・出力（NPN・接近時ON）。移行元の検出距離 1.5mm・電源 DC12-24V をこの表の値に直した（D120 追記26）。",
+        "checkedAt": "2026-12-19"
       }
     }
   },

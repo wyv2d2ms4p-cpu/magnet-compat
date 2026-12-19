@@ -36,6 +36,7 @@ function check(name, cond, detail) {
 /**
  * 受注終了品の表の対応（2018・2020〜2024 は 2026-12-18、2017 は 2026-12-19 に読んだ）。キーは PDF の年、値は `対象型式名→代替型式名`（表の順）。
  * 2018 の MQ-W は代替が2形名ある行で、既設品に近い方だけを後継にする（D120 追記1）。もう一方は `OTHER_ALT` で note を見る。
+ * MQ-W3A・W3AR・WN3A は、もう一方の CX-443 も受注終了品なので CX-441 にした（D120 追記27）。
  */
 const TABLE = {
   2017: [
@@ -50,8 +51,14 @@ const TABLE = {
     'PM-F64P→PM-F65-P', 'PM-K64→PM-K65', 'PM-K64P→PM-K65-P', 'PM-L64→PM-L65', 'PM-L64P→PM-L65-P',
     'PM-R64→PM-R65', 'PM-R64P→PM-R65-P', 'PM-T64→PM-T65', 'PM-T64P→PM-T65-P', 'PM-T64W→PM-T65W',
     'PM-Y64→PM-Y65', 'PM-Y64P→PM-Y65-P',
+    'PM-F24-C3→PM-F25-C3', 'PM-K24-C3→PM-K25-C3', 'PM-L24-C3→PM-L25-C3', 'PM-R24-C3→PM-R25-C3',
+    'PM-U24-C3→PM-U25-C3', 'PM-F44-C3→PM-F45-C3', 'PM-F44P-C3→PM-F45-P-C3', 'PM-K44-C3→PM-K45-C3',
+    'PM-K44P-C3→PM-K45-P-C3', 'PM-L44-C3→PM-L45-C3', 'PM-L44P-C3→PM-L45-P-C3', 'PM-R44-C3→PM-R45-C3',
+    'PM-R44P-C3→PM-R45-P-C3', 'PM-T44-C3→PM-T45-C3', 'PM-T44P-C3→PM-T45-P-C3', 'PM-Y44-C3→PM-Y45-C3',
+    'PM-Y44P-C3→PM-Y45-P-C3',
   ],
   2018: [
+    'MQ-W3A-DC12-24V→CX-441', 'MQ-W3AR-DC12-24V→CX-441', 'MQ-WN3A-DC12-24V→CX-441',
     'MQ-W20A-DC12-24V→CX-442', 'MQ-W20AR-DC12-24V→CX-442', 'MQ-W20AR-C5→CX-442', 'MQ-WN20A-DC12-24V→CX-442',
     'MQ-W70A-DC12-24V→EQ-512', 'MQ-WN70A-DC12-24V→EQ-512',
   ],
@@ -103,28 +110,35 @@ const TABLE = {
 
 /** 代替が2形名ある行の、後継にしなかった方。旧形の note に書いてあること */
 const OTHER_ALT = {
+  'MQ-W3A-DC12-24V': 'CX-443', 'MQ-W3AR-DC12-24V': 'CX-443', 'MQ-WN3A-DC12-24V': 'CX-443',
   'MQ-W20A-DC12-24V': 'CX-444', 'MQ-W20AR-DC12-24V': 'CX-444', 'MQ-W20AR-C5': 'CX-444', 'MQ-WN20A-DC12-24V': 'CX-444',
   'MQ-W70A-DC12-24V': 'EQ-502', 'MQ-WN70A-DC12-24V': 'EQ-502',
 };
 
 /**
- * 表に載っているが登録しない形（理由は PR の本文）。近い方を公式の値で決められない・仕様ページに欄が無い。
- * PM-24・PM-44 の -C3（ケーブル 3m）は、旧形の仕様の表の型式名に -C3 が無く、比べる値を確かめられない。
+ * 表に載っているが登録しない形。公式の MQ-W のページの仕様の表に MQ-W70C の欄が無く、比べる値が無い。
  */
-const HELD = [
-  'MQ-W3A-DC12-24V', 'MQ-W3AR-DC12-24V', 'MQ-WN3A-DC12-24V', 'MQ-W70C-DC12-24V',
-  'PM-F24-C3', 'PM-K24-C3', 'PM-L24-C3', 'PM-R24-C3', 'PM-U24-C3', 'PM-F44-C3',
-  'PM-F44P-C3', 'PM-K44-C3', 'PM-K44P-C3', 'PM-L44-C3', 'PM-L44P-C3', 'PM-R44-C3',
-  'PM-R44P-C3', 'PM-T44-C3', 'PM-T44P-C3', 'PM-Y44-C3', 'PM-Y44P-C3',
-];
+const HELD = ['MQ-W70C-DC12-24V'];
 
 /**
- * 互換系列を持つ代替（標準の 2m ケーブル〔EQ-500 は端子台〕で、近接センサは接近時ON のねじ型）。移行由来の CX-411・413・421 を含む。
+ * 仕様の値を持たない旧形。公式の仕様ページに形名が無く、末尾の無い形の値がそのまま当てはまるかを確かめられないので、
+ * 値を写さず後継の表示だけにする。PM-24・PM-44 の -C3（ケーブル 3m）は D120 追記18 の依頼者の決定。
+ * 一覧で持つのは、仕様を入れ忘れた別の形がここに紛れて通るのを防ぐため。
+ */
+const NO_SPECS = [
+  ...TABLE[2017].map((p) => p.split('→')[0]).filter((m) => m.endsWith('-C3')),
+  'GS-3S-C5', 'GS-5S-C5', 'GS-8S-C8',
+];
+/** -C3 の 17件と GS の 3件。`TABLE` から拾っているので、件数を固定しないと、表の写しが欠けたとき一緒に減って気づけない */
+const NO_SPECS_COUNT = 17 + 3;
+
+/**
+ * 互換系列を持つ代替（標準の 2m ケーブル〔EQ-500 は端子台〕で、近接センサは接近時ON のねじ型）。移行由来の CX-411・413・421・441 を含む。
  * PM-25・PM-45・PM-65 は持たせない。登録済みのコの字形は溝幅が 2〜50mm で、取付の形も違うので、6mm 固定の形を
  * 系列に入れると、それらの候補が使えない形で埋まるため。
  */
 const STANDARD_ALTS = [
-  'CX-411', 'CX-413', 'CX-421', 'CX-411-P', 'CX-412', 'CX-412-P', 'CX-413-P', 'CX-491-P', 'CX-491', 'CX-493',
+  'CX-411', 'CX-413', 'CX-421', 'CX-441', 'CX-411-P', 'CX-412', 'CX-412-P', 'CX-413-P', 'CX-491-P', 'CX-491', 'CX-493',
   'CX-493-P', 'CX-481', 'CX-481-P', 'CX-482', 'CX-482-P', 'CX-483', 'CX-483-P', 'CX-421-P', 'CX-422', 'CX-422-P',
   'CX-423', 'CX-423-P', 'CX-424', 'CX-424-P', 'EX-43', 'CX-444', 'CX-444-P', 'CX-442', 'EQ-512', 'EX-L212',
   'EX-L212-P', 'EX-L221', 'EX-L221-P', 'EQ-511', 'GX-312MK-A-N', 'GX-318MK-A-N', 'GX-330M-A-N', 'GX-312MLK-A-N',
@@ -164,7 +178,7 @@ check(`後継にしなかった代替型式名（${Object.keys(OTHER_ALT).length
   Object.entries(OTHER_ALT).every(([from, other]) => byModel.get(from)?.note.includes(other)),
   Object.keys(OTHER_ALT).filter((f) => !byModel.get(f)?.note.includes(OTHER_ALT[f])).join('・'));
 
-check(`近い方の代替を決められない・仕様が確かめられない ${HELD.length} 件（${HELD.join('・')}）は登録していない`,
+check(`仕様が確かめられない ${HELD.length} 件（${HELD.join('・')}）は登録していない`,
   HELD.every((m) => !byModel.has(m)), HELD.filter((m) => byModel.has(m)).join('・'));
 
 {
@@ -178,18 +192,18 @@ check(`近い方の代替を決められない・仕様が確かめられない 
     const src = d?.evidence.model;
     if (!src?.srcUrl?.startsWith('https://industry.panasonic.com/') || !src.srcUrl.endsWith(`/completion_${year}.pdf`)
       || !src.srcNote.includes(from) || src.checkedAt === undefined) return true;
-    return !MIGRATED_OLD.includes(from) && (src.state !== 'verified' || !d.note.includes(`受注終了時期 ${year}年`));
+    return !d.note.includes(`受注終了時期 ${year}年`) || (!MIGRATED_OLD.includes(from) && src.state !== 'verified');
   });
-  check(`旧形 ${pairs.length} 件の型式の根拠は、その行が載っている年の公式 PDF を指し、note に受注終了時期がある（移行由来の ${MIGRATED_OLD.join('・')} は note と状態を除く）`,
+  check(`旧形 ${pairs.length} 件の型式の根拠は、その行が載っている年の公式 PDF を指し、note に受注終了時期がある（移行由来の ${MIGRATED_OLD.join('・')} は状態を除く）`,
     bad.length === 0, bad.map(([, f]) => f).join('・'));
   const added = [...pairs.map(([, f]) => f).filter((m) => !MIGRATED_OLD.includes(m)), ...alts].map((m) => byModel.get(m));
-  // 仕様の値を持つなら、公式の仕様の表を根拠に持つ。値が無い形（GS の -C5・-C8）は根拠も unverified のまま
+  // 仕様の値を持つなら、公式の仕様の表を根拠に持つ。値が無い形（`NO_SPECS`）は根拠も unverified のまま
   const specBad = added.filter((d) => d.evidence.model.srcUrl && (Object.keys(d.specs).length > 0
     ? d.evidence.specs.state !== 'verified' || !d.evidence.specs.srcUrl?.startsWith('https://industry.panasonic.com/')
     : d.evidence.specs.state !== 'unverified'));
   const empty = added.filter((d) => Object.keys(d.specs).length === 0).map((d) => d.model);
-  check('仕様の値を持つ形は公式の仕様の表を根拠に持ち、値を持たないのは仕様ページの無い GS-3S-C5・GS-5S-C5・GS-8S-C8 だけ',
-    specBad.length === 0 && JSON.stringify(empty) === JSON.stringify(['GS-3S-C5', 'GS-5S-C5', 'GS-8S-C8']),
+  check(`仕様の値を持つ形は公式の仕様の表を根拠に持ち、値を持たないのは仕様ページに形名の無い ${NO_SPECS_COUNT} 件（PM-24・PM-44 の -C3 と GS の -C5・-C8）だけ`,
+    NO_SPECS.length === NO_SPECS_COUNT && specBad.length === 0 && JSON.stringify(empty) === JSON.stringify(NO_SPECS),
     `${specBad.map((d) => d.model).join('・')} ／ 値なし: ${empty.join('・')}`);
 }
 
@@ -219,6 +233,22 @@ check(`近い方の代替を決められない・仕様が確かめられない 
     `違い: ${[...holders.filter((m) => !STANDARD_ALTS.includes(m)), ...STANDARD_ALTS.filter((m) => !holders.includes(m))].join('・')}`);
   const none = STANDARD_ALTS.filter((m) => candidates(byModel.get(m)).length === 0);
   check('互換系列を持つ代替は、すべて候補が1件以上ある', none.length === 0, none.join('・'));
+}
+
+/* ---------- 端子台の形の配線の表示 ---------- */
+
+{
+  // 端子台の形にはリード線が無い。移行元の EQ-502 は茶・青・黒を持っていて、詳細の「電線の被覆色」が
+  // 3線式の相手に「既設品と同一です。」と出していた（リレー出力・AC 電源の形を色のとおりに結ぶおそれ）
+  const terminal = pana.filter((d) => /端子台/.test(d.specs.outputSpec ?? ''));
+  const panels = (m, c) => getCategory(m.category).detailPanels(m, c).filter((p) => p.title === '電線の被覆色');
+  const photos = devicesOf('photo');
+  const shown = terminal.flatMap((t) => photos.filter((x) => x.id !== t.id && (panels(t, x).length || panels(x, t).length)).map((x) => `${t.model} と ${x.model}`));
+  // 被覆色どうしの組では今までどおり出ること（パネルごと消えて通るのを防ぐ）
+  const wired = panels(byModel.get('CX-441'), byModel.get('CX-411'));
+  check(`端子台接続の ${terminal.length} 件（${terminal.map((d) => d.model).join('・')}）は、基準機でも候補でも「電線の被覆色」（既設品と同一です）を出さない`,
+    terminal.some((d) => d.model === 'EQ-502') && shown.length === 0 && wired.length === 1 && wired[0].body.includes('既設品と同一'),
+    `${shown.slice(0, 5).join('・')} ／ 被覆色のある組のパネル: ${wired.length}`);
 }
 
 console.log(failures.length
