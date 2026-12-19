@@ -23,11 +23,16 @@
  *   確認項目はコアが下の段のカードにしか出さない（`tiersOf`）ので、候補は全部下の段に出す。
  *   上の段に出すと、8-3 が決めた確認項目が画面に1つも出なくなる。
  *
- * **後継（`successorId`）は持たない**（D111。TRIO3 を 2866310 の後継と書いた公式の資料が無い）。
- * `gate` に「後継だから通す」経路も置かない。後継を登録するときは、その資料に合わせて決め直す。
+ * **後継（`successorId`）は、条件を問わず後継として先頭に出す**（D120 追記14。ほかのカテゴリと同じ）。
+ * D111 では後継を持たせず、「登録するときは、その資料に合わせて決め直す」としていた。オムロンの推奨代替品の資料
+ * （S82J → S8FS-G など）は、直流で受けられる範囲が狭くなる組・出力電流が小さくなる組（5V の 20A → 16A）も推奨代替にしている。
+ * 候補の条件で落とすと、メーカーが指定した代替が画面から消える。その代わり、条件が見ていた違い（入力電圧・出力電流）と
+ * 外形・端子を、後継のカードの確認項目に出す（`checkDefs` の `onSuccessor`）。
+ * Phoenix Contact の3型式は後継を持たないまま（TRIO3 を 2866310 の後継と書いた公式の資料が無い。D111）。
  */
 import { registerCategory } from '../core/registry.mjs';
 import { devicesOf } from '../core/store.mjs';
+import { preferTrue } from '../core/compat.mjs';
 import { MAKER_TODO, compareValues, checkStateOf } from '../core/tiers.mjs';
 
 /** 種類の綴り。データの `specs.powerType` はこの2つだけ（ほかの綴りは `powerKindOf` が止める） */
@@ -153,6 +158,18 @@ function powerOutline(d) {
 const powerOutlineText = (v) => `幅${v.w}×高さ${v.h}×奥行き${v.d}mm`
   + `${v.railDepth !== undefined ? `（DIN レールに付けたときの奥行き ${v.railDepth}mm）` : ''}、上下の空き ${v.top}mm／${v.bottom}mm`;
 
+/**
+ * 後継のカードで比べる外形。幅・高さ・奥行きだけで、上下の空きは見ない。
+ * `powerOutline` は上下の空きが無い型式を「未登録」にする。推奨代替品の資料（オムロン）には外形図があって上下の空きが無いので、
+ * そのまま使うと、資料で分かっている外形の違いが後継のカードに出ない。`powerOutline` を緩めないのは、
+ * 上下の空きが両方とも分からない組を、下の段で「外形（上下の空きを含む）が同じ」と出さないため。
+ */
+function powerBody(d) {
+  const { dims } = d;
+  if (!dims || !powerIsNum(dims.w) || !powerIsNum(dims.h) || !powerIsNum(dims.d)) return undefined;
+  return { w: dims.w, h: dims.h, d: dims.d };
+}
+
 /** 並列・直列運転の可否。両方が真偽値のときだけ返す */
 function powerConnection(d) {
   const p = d.specs?.parallelConnection;
@@ -164,6 +181,12 @@ function powerConnection(d) {
 /** 確認項目の行を、基準機の種類で出し分ける（候補は同じ種類だけなので、基準機を見れば足りる） */
 const powerOnlyDC = (m) => powerKindOf(m) === POWER_DC;
 const powerOnlyRedundancy = (m) => powerKindOf(m) === POWER_REDUNDANCY;
+/**
+ * 後継のカードだけに出す行。下の段の候補は `powerCandidate` が入力の範囲と出力電流を見て通しているので、
+ * 下の段にも出すと、いつも問題の無い行が増えるだけになる。後継はその条件を通らないので、ここで見せる。
+ */
+const powerOnSuccessorCard = (m, c, place) => place?.tier === 'successor';
+const powerInputText = (list) => list.map((r) => `${r.kind} ${r.text}`).join('／');
 
 registerCategory({
   id: 'power',
@@ -179,15 +202,16 @@ registerCategory({
     { key: 'powerType', label: '種類' },
     { key: 'terminal', label: '端子の方式', format: powerTerminalText },
   ],
-  gate: (a, m) => powerCandidate(a, m) && powerUpperTier(a, m),
-  rank: () => 0,
+  // メーカー指定の後継品は条件を問わず候補にする（ファイル冒頭の JSDoc。D120 追記14）
+  gate: (a, m) => a.id === m.successorId || (powerCandidate(a, m) && powerUpperTier(a, m)),
+  rank: (a, b) => preferTrue(a.isSuccessor, b.isSuccessor),
   /**
    * 下の段。候補にする条件を満たし、上の段の条件を満たさない型式。並びは登録順。
-   * `tiersOf` が上の段に出た型式を除くが、口が返す集合の意味をはっきりさせるため、ここでも除く（limitswitch と同じ）。
+   * `tiersOf` が上の段・後継の段に出た型式を除くが、口が返す集合の意味をはっきりさせるため、ここでも除く（limitswitch と同じ）。
    */
   alternates(m) {
     return devicesOf('power')
-      .filter((a) => a.id !== m.id && powerCandidate(a, m) && !powerUpperTier(a, m))
+      .filter((a) => a.id !== m.id && a.id !== m.successorId && powerCandidate(a, m) && !powerUpperTier(a, m))
       .map((a) => ({ tier: 'classMatch', parts: [{ id: a.id, qty: 1 }] }));
   },
   /**
@@ -195,6 +219,31 @@ registerCategory({
    * （`docs/design-common-alternates.md` 2-2）。
    */
   checkDefs: [
+    /*
+     * 後継のカードの行（D120 追記14）。入力は、範囲が1文字でも違えば「違う」にする。後継の範囲が広い組でも、
+     * 製造時期で直流の範囲が変わる型式（S8FS-G）があり、範囲の書き方ごと読ませるほうが安全なため。
+     */
+    { key: 'inputRanges', label: '入力電圧', short: '入力電圧', onSuccessor: true, applies: powerOnSuccessorCard,
+      read: (d) => powerInputsOf(d) || undefined, compare: 'equal', format: powerInputText,
+      whenDiffers: '受けられる入力電圧の範囲が違います。今の給電（交流か直流か、電圧）が候補の範囲に入るか確かめてください。',
+      todo: (r) => `今の給電（交流か直流か、電圧）が、候補の入力（${r.cand}）に入るか確かめる`,
+      whenMissing: '入力電圧が登録されていません。カタログ・現物で確認してください。' },
+    /*
+     * 出力電流は「0 から定格まで」の区間にして `fits` で比べる。後継の定格が同じか大きければ「同じ」、小さければ
+     * 「現場で確認」になる（今の負荷の電流が収まるかは現場でしか分からない）。
+     */
+    { key: 'ratedOutputCurrentA', label: '定格出力電流', short: '出力電流', onSuccessor: true,
+      applies: (m, c, place) => powerOnSuccessorCard(m, c, place) && powerOnlyDC(m),
+      read: (d) => d.specs?.ratedOutputCurrentA, compare: 'fits', compareBy: (v) => ({ min: 0, max: v }), format: (v) => `${v}A`,
+      whenField: '定格出力電流が基準機より小さくなります。今の負荷の電流が候補の定格に収まるか確かめてください。',
+      whenDiffers: '定格出力電流が違います。今の負荷の電流が候補の定格に収まるか確かめてください。',
+      todo: (r) => `定格出力電流が小さくなる（候補：${r.cand}）。今の負荷の電流が収まるか確かめる`,
+      whenMissing: '定格出力電流が登録されていません。カタログで、今の負荷の電流が足りるか確認してください。' },
+    { key: 'body', label: '外形（幅・高さ・奥行き）', short: '外形', onSuccessor: true, applies: powerOnSuccessorCard,
+      read: powerBody, compare: 'equal', format: (v) => `幅${v.w}×高さ${v.h}×奥行き${v.d}mm`,
+      whenDiffers: '外形が違います。盤の取付場所に収まるか、取付穴・取付金具が合うかを確かめてください。',
+      todo: (r) => `外形が違う（候補：${r.cand}）。盤の取付場所に収まるか、取付穴・取付金具が合うか確かめる`,
+      whenMissing: '外形が登録されていません。カタログ・現物で確認してください。' },
     /*
      * 調整範囲は `fits`（基準の範囲が候補に収まれば「同じ」）。候補の範囲が狭いときは「現場で確認」になり、
      * 今の設定値が候補の範囲に入るかを確かめさせる（8-2）。設定値は盤ごとに違い、データからは分からない。
@@ -225,7 +274,8 @@ registerCategory({
       whenDiffers: '外形が違います。盤の取付場所に収まるか、上下の空きを取れるかを確かめてください。',
       todo: (r) => `外形が違う（候補：${r.cand}）。盤の取付場所に収まるか、上下の空きを取れるか確かめる`,
       whenMissing: '外形か上下の空きが登録されていません。カタログ・現物で確認してください。' },
-    { key: 'terminal', label: '端子の方式', short: '端子',
+    // 端子は後継のカードにも出す（コネクタ → ねじ、上向き → 正面で、線の処理が変わる。D120 追記14）
+    { key: 'terminal', label: '端子の方式', short: '端子', onSuccessor: true,
       read: (d) => d.specs?.terminal, compare: 'equal', format: powerTerminalText,
       whenDiffers: '端子の方式が違います。工具と電線の処理（棒端子など）を確かめてください。',
       todo: (r) => `端子の方式が違う（候補：${r.cand}）。工具と電線の処理（棒端子など）を確かめる`,
@@ -244,11 +294,12 @@ registerCategory({
   ],
   /**
    * やることの並び。取り違えたときの影響が大きい順。
-   * 出力電圧（調整範囲・電圧の下がり）は負荷に掛かる電圧そのものなので先頭。次に、盤の電源の組み方
+   * 後継のカードだけに出る入力電圧は、受けられない電圧をつなぐと壊れる・動かないので一番先、次に出力電流。
+   * 出力電圧（調整範囲・電圧の下がり）は負荷に掛かる電圧そのものなので、下の段では先頭。次に、盤の電源の組み方
    * （並列・直列）と、暑いときに出力が足りなくなるか（低減の温度）。収まるか（外形）と付け方（端子）は後ろ。
    * 別メーカーの行は端子の前に置く（端子の並びの話なので、端子の方式と続けて読めるように）。
    */
-  todoOrder: ['outputVoltageAdjustV', 'voltageDropV', 'connection', 'deratingFromC', 'outline', 'dinRail', MAKER_TODO, 'terminal'],
+  todoOrder: ['inputRanges', 'ratedOutputCurrentA', 'outputVoltageAdjustV', 'voltageDropV', 'connection', 'deratingFromC', 'body', 'outline', 'dinRail', MAKER_TODO, 'terminal'],
   summary(d) {
     const s = d.specs || {};
     const dash = '―';
