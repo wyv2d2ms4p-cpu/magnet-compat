@@ -19,6 +19,11 @@
  * 共通の条件（`eligible`）として実装した。コアの `gate` に3つの条件だけを置くと、構成の違う型式も
  * 上の段に入り、下の段（配線を変える）が空になる。
  *
+ * **補助接点（`aux`）は接点の構成（`contacts`）と別の項目で比べる**（D120 追記21。富士 RN40 の補助接点付）。
+ * 補助接点は定格が主接点よりずっと小さい（RN40 は主 40A・補助 1A）ので、数を足すと、主接点の代わりに補助接点を
+ * 数えた組が候補になる。補助接点を持つ基準機には同じ構成の補助接点を持つ型式だけを出し、登録の無い基準機には
+ * 補助接点付も出して、カードで違いを見せる（`auxCovers`・`detailPanels`）。
+ *
  * **下の段は `rework`（配線変更または台数増）に置く**（D110 7-3。ルール名「接点の配線を変える」）。
  * `docs/design-common-alternates.md` 1-1 の見出し「配線変更または台数増が必要」に当たる。リミットスイッチの下の段
  * （`classMatch`）は配線を変えずに付け替える候補なので、同じにしない。4-3 の決まりで `rework` には現場への問いを
@@ -110,9 +115,41 @@ export function sameContacts(a, m) {
   return !!x && !!y && x.a === y.a && x.b === y.b && x.c === y.c;
 }
 
-/** 候補にする条件（D110 7-2 の1〜3）。`a` が候補、`m` が基準機 */
+/** 補助接点のキーを持つか。値の形が正しいかは `auxOf` が見る（キーがあるのに読めない値を「登録なし」に倒さない） */
+function hasAux(d) {
+  return d?.specs?.aux !== undefined && d.specs.aux !== null;
+}
+
+/**
+ * 補助接点の数 `{ a, b }`。2つとも 0 以上の整数で、合わせて1つ以上あるときだけ返し、それ以外は null。
+ * `{ a: 0, b: 0 }` を認めないのは、「補助接点なし」を 0 で表す経路を作らないため（README「該当なし」はキーの不在）。
+ */
+export function auxOf(d) {
+  const x = d?.specs?.aux;
+  if (!x || typeof x !== 'object') return null;
+  for (const k of ['a', 'b']) if (!Number.isInteger(x[k]) || x[k] < 0) return null;
+  return x.a + x.b > 0 ? { a: x.a, b: x.b } : null;
+}
+
+/** 補助接点の構成が両方に登録されていて、同じか */
+export function sameAux(a, m) {
+  const x = auxOf(a);
+  const y = auxOf(m);
+  return !!x && !!y && x.a === y.a && x.b === y.b;
+}
+
+/**
+ * 補助接点の条件（D120 追記21）。基準機に補助接点の登録が無ければ問わない（補助接点付も候補になる。違いはカードで見せる）。
+ * 登録があれば、同じ構成の補助接点を持つ候補だけを通す。登録の無い候補は、補助接点が無いのか、まだ登録していないのかを
+ * 決められないので通さない。基準機の値が読めない形のときも通さない（「登録なし」とみなすと、条件が黙って外れる）。
+ */
+export function auxCovers(base, cand) {
+  return !hasAux(base) || sameAux(base, cand);
+}
+
+/** 候補にする条件（D110 7-2 の1〜3 と、D120 追記21 の補助接点）。`a` が候補、`m` が基準機 */
 export function eligible(a, m) {
-  return sameMounting(a, m) && sameCoil(a, m) && contactsCover(m, a);
+  return sameMounting(a, m) && sameCoil(a, m) && contactsCover(m, a) && auxCovers(m, a);
 }
 
 /**
@@ -124,6 +161,16 @@ export function formatContacts(k) {
   const v = contactsOf({ specs: { contacts: k } });
   if (!v) return '―';
   return ['a', 'b', 'c'].filter((x) => v[x] > 0).map((x) => `${v[x]}${x}`).join('') || 'なし（a・b・c とも 0）';
+}
+
+/**
+ * 補助接点の表記（`2a`・`1a1b`・`2b`）。項目の無い型式は「登録なし」で、「なし」とは書かない
+ * （資料で補助接点が無いと確かめたのか、まだ登録していないのかを、項目の不在からは言えないため）。
+ */
+export function formatAux(v) {
+  if (v === undefined || v === null) return '登録なし';
+  const x = auxOf({ specs: { aux: v } });
+  return x ? ['a', 'b'].filter((k) => x[k] > 0).map((k) => `${x[k]}${k}`).join('') : '―';
 }
 
 const relayLines = (v) => (Array.isArray(v) ? v.join('； ') : String(v));
@@ -154,13 +201,32 @@ registerCategory({
    * `mounting` の `undefined === undefined` で「✓ 取付方式」と出る（値の不在を一致とみなす経路。`CLAUDE.md`）。
    * - 取付方式 … 両方に取付の値があれば `sameMounting` の結果、無ければ null（「?」）
    * - 取付穴 … 取付穴形どうしなら `sameMounting` の結果、それ以外（ソケット形）は null。ソケット形に「取付穴一致」と言わない
+   * - 補助接点 … どちらも登録が無ければバッジを出さない（undefined。ほとんどのリレーには関わらない項目のため）。
+   *   片方だけなら null（「?」）。比べていないものを「✓」にも「△」にもしない
    */
   enrich(a, m) {
     const has = (d) => filled(d.specs?.sockets) || filled(d.specs?.mountHolePatterns);
     return {
       mountingMatch: has(a) && has(m) ? sameMounting(a, m) : null,
       holeMatch: bothHoleMounted(a, m) ? sameMounting(a, m) : null,
+      auxMatch: !hasAux(a) && !hasAux(m) ? undefined : hasAux(a) && hasAux(m) ? sameAux(a, m) : null,
     };
+  },
+  /**
+   * 上の段・後継のカードの補助接点の枠（D120 追記21）。上の段のカードには確認項目が出ないので、ここに出さないと
+   * 補助接点付の候補が、付かない今の機器と「判定条件がすべて一致」の見出しの下に違いの表示なしで並ぶ。
+   * どちらにも登録が無い組には出さない（補助接点に関わらないリレーの全カードに同じ枠が付き、読み流される）。
+   * 下の段のカードは確認項目の `aux` の行が言う（コアは下の段では `detailPanels` を呼ばない）。
+   */
+  detailPanels(m, c) {
+    if (!hasAux(m) && !hasAux(c)) return [];
+    const same = sameAux(m, c);
+    return [{
+      tone: same ? 'ok' : 'warn',
+      title: '補助接点',
+      body: `今の機器：${formatAux(m.specs?.aux)} ／ 候補：${formatAux(c.specs?.aux)}。`
+        + (same ? '構成は同じです。' : '今の機器の補助接点の有無と、使っている数を現物で確かめてください。「登録なし」は、補助接点が無いという意味ではありません。'),
+    }];
   },
   /**
    * 下の段。候補にする条件を満たし、接点の構成が違う型式（D110 7-2 の段）。並びは同じメーカーを先、それ以外は登録順。
@@ -186,6 +252,16 @@ registerCategory({
       whenDiffers: '接点の構成が違います。配線を変えます。基準の c 接点（切換接点）は候補の c 接点につなぎます。候補の a・b で足りない基準の a 接点は候補の残りの c 接点の NO 側に、b 接点は NC 側につなぎます。どの端子がどちらかを端子番号で確かめてください。',
       todo: (r) => `配線を変える（候補は ${r.cand}）。基準の c 接点は候補の c 接点へ、足りない a 接点・b 接点は候補の残りの c 接点の NO 側・NC 側へつなぎ、端子番号で確かめる`,
       whenMissing: '接点の構成が登録されていません。現物の表示で確認してください。' },
+    /*
+     * 補助接点（D120 追記21）。どちらにも登録が無い組には出さない（`detailPanels` と同じ）。
+     * 登録どうしが違う組は `auxCovers` が候補にしないので、出るのは「同じ」か、片方だけに登録のある「未登録」になる。
+     * `whenDiffers`・`todo` は、条件を問わない組でこの行が使われたときに、文の無いまま止まらないように置く。
+     */
+    { key: 'aux', label: '補助接点', applies: (m, c) => hasAux(m) || hasAux(c),
+      read: (d) => d.specs?.aux, compare: 'equal', format: formatAux,
+      whenDiffers: '補助接点の構成が違います。今使っている補助接点の数と端子番号を確かめてください。',
+      todo: (r) => `今使っている補助接点の数と端子番号を確かめる（候補の補助接点は ${r.cand}）`,
+      whenMissing: '補助接点が片方にしか登録されていません（登録が無いことは、補助接点が無いという意味ではありません）。今の機器の補助接点の有無と、使っている数を現物で確かめてください。' },
     /*
      * 接点の定格は表記どうしで比べる。数値の大小では比べない。富士電機は IEC の AC-15・DC-13（L/R=70ms）、
      * オムロンは誘導負荷 L/R=7ms・cosφ=0.4 と試験の条件がメーカーで違い、数値を並べても大小が言えない（D110 7-2）。
@@ -225,14 +301,15 @@ registerCategory({
   ],
   /**
    * やることの並び。故障対応で取り違えたときの影響が大きい順にした。
-   * 配線（接点の構成）は間違えると回路が逆に動くので先頭。次に定格（接点が溶ける）、コイルの極性
+   * 配線（接点の構成、次に補助接点）は間違えると回路が逆に動くので先頭。次に定格（接点が溶ける）、コイルの極性
    * （ダイオード入りでは逆につなぐと電源を短絡する）。取付と別メーカーの端子の並び、外形はその後。
    */
-  todoOrder: ['contacts', 'contactRating', 'coilPolarity', 'mountHolePatterns', MAKER_TODO, 'dims'],
+  todoOrder: ['contacts', 'aux', 'contactRating', 'coilPolarity', 'mountHolePatterns', MAKER_TODO, 'dims'],
   summary(d) {
     const s = d.specs || {};
     return [
       { label: '接点の構成', value: formatContacts(s.contacts) },
+      { label: '補助接点', value: formatAux(s.aux) },
       { label: 'コイル', value: s.coilVoltage || '―' },
       { label: 'コイルの極性', value: s.coilPolarity || '―' },
       { label: '適用ソケット', value: filled(s.sockets) ? s.sockets.join('・') : '―' },
@@ -277,5 +354,8 @@ registerCategory({
    */
   emptyNote: (m) => (isSeriesScope(m)
     ? 'この行はシリーズ単位の記載で、コイル電圧と接点構成が1つに決まらないので、候補を探す基準にしていません。実機の銘板でコイル電圧と接点構成を確かめてください。'
-    : '取付の形（ソケット形は共通の適用ソケット、取付穴形は共通の取付穴のパターン）と、コイルの交流・直流の別と定格電圧が同じで、候補の接点で基準機の接点（c 接点は候補の c 接点で）をまかなえる型式だけを候補にしています。登録の中に、この条件に当たる型式がありません（取付・コイル・接点が登録されていない型式も候補にしません）。'),
+    : '取付の形（ソケット形は共通の適用ソケット、取付穴形は共通の取付穴のパターン）と、コイルの交流・直流の別と定格電圧が同じで、候補の接点で基準機の接点（c 接点は候補の c 接点で）をまかなえる型式だけを候補にしています。'
+      // 補助接点の条件は、基準機に補助接点の登録があるときだけ掛かる。掛かっていない条件を0件の理由として名乗らない
+      + (hasAux(m) ? `この機器は補助接点（${formatAux(m.specs.aux)}）付きなので、同じ構成の補助接点が登録された型式だけに絞っています。` : '')
+      + '登録の中に、この条件に当たる型式がありません（取付・コイル・接点が登録されていない型式も候補にしません）。'),
 });

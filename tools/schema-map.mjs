@@ -54,8 +54,12 @@ export const ADDED_SPEC_KEYS = {
    * インバータの多重定格(ND/LD)のうち **ND定格** の値だけを入れる。
    * 主スペックの ratedCurrentA も同じくND定格で、形名の容量表記・電流コードが
    * ND基準であることに合わせてある。LD定格は登録しない（README「データの約束」）。
+   *
+   * loadClass … 負荷区分。適用モータ容量（ratedPowerKW）が軽負荷の定格の値である機種だけが '軽負荷' を持つ（D120 追記12）。
+   * 三菱 FR-F800 は ND 定格が無く、容量は LD 定格の値。区分を持たずに容量だけで比べると、過負荷に弱い機種が
+   * 重負荷側（ND・HHD）の機種の候補に混ざる。キーの無い機種は「軽負荷と分かっていない」の意味で、重負荷側とは名乗らせない。
    */
-  inverter: ['ratedCapacityKVA'],
+  inverter: ['ratedCapacityKVA', 'loadClass'],
 
   /**
    * 絶縁変換器（MTT MS3749 系・渡辺電機工業 WVP / WGP 系・エムジー WRPP）。移行元の3アプリには存在しない
@@ -188,6 +192,9 @@ export const ADDED_SPEC_KEYS = {
    *   （注文の記号で選ぶ・仕様ページに複数の構成が並ぶ）ので、キーごと持たない。
    *   銘板の情報だけで登録した MM2XP-JE も、資料で接点構成を確かめられないのでキーごと持たない（D105 と同じ扱い。
    *   取付の形も持たないので候補は0件）。例外はシリーズ単位・MM2XP-JE・取付の値が資料に無い富士 HH22P/HH23P の鉄道車両向け特殊品だけで、`tools/test-relay.mjs` が名指しで確かめる。
+   * - `aux` … 補助接点の数 `{ a, b }`（整数。電磁接触器の `aux` と同じ形）。主接点（`contacts`）と定格が違うので足さずに別に持つ
+   *   （D120 追記21。富士 RN40 の補助接点付）。登録の無い型式はキーごと不在で、画面では「登録なし」と出す（「補助接点なし」と言い切らない）。
+   *   補助接点の定格は比べる項目にしていないので note に書く。
    * - `coilVoltage` … コイルの交流・直流の別と定格電圧の表記（`DC24V`）。表記どうしで比べる（D110 7-2 の2）。
    * - `sockets` / `mountHolePatterns` … 取付の形。ソケット形は適用ソケットの形式の配列、取付穴形は
    *   取付穴のパターン（縦×横の表記。穴が2つで1方向のピッチしか無い富士 RN は「縦35（2穴）」のように向きと穴数を書く）の配列。1つの型式はどちらか一方だけを持つ（`tools/test-relay.mjs`）。
@@ -198,7 +205,7 @@ export const ADDED_SPEC_KEYS = {
    * - `coilPolarity` … コイルの極性の表記。資料で極性が読めた型式だけが持つ（読めない型式はキーごと不在）。
    */
   relay: [
-    'contacts', 'coilVoltage', 'sockets', 'mountHolePatterns', 'contactRating', 'coilPolarity',
+    'contacts', 'aux', 'coilVoltage', 'sockets', 'mountHolePatterns', 'contactRating', 'coilPolarity',
   ],
 
   /**
@@ -554,6 +561,7 @@ export function docLinkProblems(docLinks, kinds) {
  * note とは別枠にする。note には仕様説明・来歴・データ品質の注記が入っており、
  * 「置換えに FR-E8AT03 が必要」という発注に必須の条件が同じ枠に埋もれる。
  * 分けておけば、表示側は条件だけを後継型式の隣に出せる。
+ * note と同時に持ってよいが、partModel の形名を note に重ねて書かない（D120 追記15）。
  */
 export const REPLACEMENT_NOTE_KEYS = ['partType', 'partModel'];
 
@@ -656,10 +664,18 @@ export const MITSUBISHI_LEGACY_SUCCESSORS = [
  * 側面全体を verified にすると確かめていない値まで確かめたように見えるため。
  * 確かめた範囲は `evidence.specs.srcNote` の文で書く。
  *
+ * パナソニックの GX-8M・EQ-502（D120 追記26）は `note` も宣言する。移行元の文が直す前の値
+ * （「検出距離は要確認」「最大2.5m」）を書いていて、残すとカードの中で値と注意が食い違うため。
+ *
+ * 移行元にあるキーが、公式ではその型式に無いものだと分かったときは、`to` の代わりに `remove: true` を書く
+ * （EQ-502 の電線の被覆色。端子台接続でリード線が無い）。「該当なし」はキーの不在で表す（README「データの約束」）ので、
+ * 直した先が「キーが無い」になる。`to: null` や `to` の書き忘れを「消す」と読まないよう、別の印にする。
+ *
  * `regress.mjs` はこの宣言を戻した状態でも候補を取り、宣言で生じた差分を分類 D として数える。
  * `extract.mjs` も移行元を読むときにこの宣言を当てる（作り直しで黙って元の値に戻らないように）。
  */
 export const MIGRATED_VALUE_FIXES = (() => {
+  const REMOVE = Symbol('remove');
   // 三菱電機 FA「低圧開閉器 仕様から探す」の各形名の仕様ページ（2026-12-12 取得）の「整定電流調整範囲 [A]」。
   // 移行元の 0.12〜15・0.24〜22 は同じページの「ヒータ呼び [A]」の範囲（D104）。
   const faspec = (formNm) =>
@@ -668,11 +684,31 @@ export const MIGRATED_VALUE_FIXES = (() => {
     { id, key: 'rangeMin', from: fromMin, to: toMin, srcUrl: faspec(formNm), decision: 'D104' },
     { id, key: 'rangeMax', from: fromMax, to: toMax, srcUrl: faspec(formNm), decision: 'D104' },
   ];
+  // パナソニックの公式の製品ページの「仕様」の表（2026-12-19 に読んだ）。EQ-502 の移行元の 2500mm は、
+  // 同じ表の隣の形 EQ-501 の値。出力は EQ-50□ がリレー接点1a で、トランジスタ出力は EQ-51□ だけ。
+  const panasonic = (id, page, fixes) => fixes.map(([key, from, to]) => ({
+    id, key, from, ...(to === REMOVE ? { remove: true } : { to }), srcUrl: `https://industry.panasonic.com/jp/ja/products/fasys/sensor/${page}`, decision: 'D120 追記26',
+  }));
   return [
     ...range('MIT-THT18', 'THERMAL_TH-T18_1', [0.12, 15], [0.1, 18]),
     ...range('MIT-THT18KP', 'THERMAL_TH-T18KP_4158', [0.12, 15], [0.1, 18]),
     ...range('MIT-THT25', 'THERMAL_TH-T25_4160', [0.24, 22], [0.2, 26]),
     ...range('MIT-THT25KP', 'THERMAL_TH-T25KP_4162', [0.24, 22], [0.2, 26]),
+    ...panasonic('PANA-GX8M', 'proximity/gx', [
+      ['ratedA', 1.5, 1],
+      ['voltage', 'DC12-24V', 'DC10-30V'],
+      ['note', '【訂正】GX-8M=M8サイズ(旧登録M18/8mmは誤り。命名はGX-12M=M12/GX-18M=M18/GX-30M=M30)。生産終了・⚠検出距離は要確認',
+        '受注終了品（受注終了時期 2022年9月末日）。パナソニックの「2022年受注終了品」の表の代替型式名は GX-308M-A-N。表の下の注：検出距離などの詳しい仕様は商品仕様書をご確認ください。シールドタイプ。検出距離は最大検出距離（安定検出範囲 0〜0.8mm）。出力動作は接近時ON（NO）。【訂正】以前の登録の検出距離 1.5mm・電源 DC12-24V は誤り。'],
+    ]),
+    ...panasonic('PANA-EQ502', 'photoelectric/eq-500', [
+      ['ratedA', 2500, 1000],
+      ['voltage', 'AC/DC24-240V', 'AC24-240V/DC12-240V'],
+      ['outputSpec', 'NPN NO(3線式)', 'リレー接点1a NO/NC(端子台)'],
+      ['dims', { w: 20, h: 44, d: 25 }, { w: 26, h: 68, d: 68 }], // 同じページの寸法図
+      ['cableColors', { plus: '茶', minus: '青', out: '黒' }, REMOVE], // 端子台接続式でリード線が無い
+      ['note', '距離設定・最大2.5m・フリー電源',
+        '距離設定反射型・フリー電源。検出距離は 0.1〜1.0m（距離設定範囲 0.2〜1.0m）。200×200mm 白色無光沢紙での値。出力はリレー接点1a（開閉容量は抵抗負荷で 250V AC 3A・30V DC 3A）。接続は端子台（φ9〜φ11mm の丸型ケーブル）。出力動作は検出時ON／非検出時ON を切換スイッチで選ぶ。【訂正】以前の登録の検出距離 2.5m（EQ-501 の値）・NPN トランジスタ出力・外形 20×44×25mm・電線の被覆色は誤り（端子台接続で、リード線は付いていない）。'],
+    ]),
   ];
 })();
 
@@ -686,10 +722,12 @@ export function withMigratedFixes(src) {
   if (!fixes.length) return src;
   const out = { ...src };
   for (const f of fixes) {
-    if (out[f.key] !== f.from) {
-      throw new Error(`MIGRATED_VALUE_FIXES: ${f.id}.${f.key} の from=${f.from} が移行元の値 ${out[f.key]} と違う`);
+    // 外形・被覆色はオブジェクトなので、中身で比べる
+    if (JSON.stringify(out[f.key]) !== JSON.stringify(f.from)) {
+      throw new Error(`MIGRATED_VALUE_FIXES: ${f.id}.${f.key} の from=${JSON.stringify(f.from)} が移行元の値 ${JSON.stringify(out[f.key])} と違う`);
     }
-    out[f.key] = f.to;
+    if (f.remove) delete out[f.key];
+    else out[f.key] = f.to;
   }
   return out;
 }
