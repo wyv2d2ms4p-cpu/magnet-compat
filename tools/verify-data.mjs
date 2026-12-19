@@ -1486,7 +1486,7 @@ const FUJI_SC_ALTERNATIVES = {
     SW-11N@300/75→SW-N11 SW-12N@400/110→SW-N12 SW-14N@600/150→SW-N14`,
   'C25030a p.10 サーマルリレー': `
     TR-0N@0.1-13→TR18X2 TR-0NH@0.1-13→TR18X2H TR-0N/3!→TR18X3 TR-0NH/3!→TR18X3H TK-0N@0.1-13→TR18XK TK-0NH@0.1-13→TR18XKH
-    TR-5-1N@0.1-22→なし TR-5-1NH@0.1-22→なし TR-5-1N/3!→なし TR-5-1NH/3!→なし TK-5-1N@0.1-22→なし TK-5-1NH@0.1-22→なし TR-N2@4-54→TR38X2
+    TR-5-1N@0.1-22→なし TR-5-1NH@0.1-22→なし TR-5-1N/3!→なし TR-5-1NH/3!→なし TK-5-1N@0.1-22→なし TK-5-1NH@0.1-22→なし TR-N2@4-42→TR38X2
     TR-N2H@4-42→TR38X2H TR-N2/3!→TR38X3 TR-N2H/3!→TR38X3H TK-N2@4-42→TR38XK TK-N2H@4-42→TR38XKH`,
   '2002年10月 p.1 サーマルリレー': `
     TR-2N@4-36→TR-N2 TR-3N@7-67→TR-N3 TR-4N@18-80→TR-N5 TR-6N@45-160→なし TR-8N@65-185→TR-N8 TR-10N@85-240→TR-N10
@@ -1494,11 +1494,12 @@ const FUJI_SC_ALTERNATIVES = {
     TR-12NH@160-450→TR-N12H TR-14NH@240-600→TR-N14H`,
 };
 /**
- * 表の値と違う値を持っている登録済みの型式。この検査では値を見ない（後継は見る）。
+ * 表の値と違う値を持っている登録済みの型式と、その値（定格電流・適用モータ容量か、整定範囲の下・上）。
+ * 値を見ずに飛ばすと、黙って別の値に変わっても気づけないので、今の値と一致することまで見る。
  * SC-2SN・SC-6N は銘板の値（D105。2SN は IEC の 52A、6N は電流の表記なし）。
- * TR-N2 は移行元の値のまま（54A は C25030a の 4〜42A と違う。直すかは依頼者の判断待ち）。
+ * TR-N2 は移行元の値（54A は C25030a の 4〜42A と違う。直すかは依頼者の判断待ち）。
  */
-const FUJI_SC_OTHER_VALUES = ['SC-2SN', 'SC-6N', 'TR-N2'];
+const FUJI_SC_OTHER_VALUES = { 'SC-2SN': [52, 11], 'SC-6N': [undefined, 30], 'TR-N2': [4, 54] };
 const fujiScRows = Object.values(FUJI_SC_ALTERNATIVES).flatMap((s) => s.trim().split(/\s+/)).map((s) => {
   const m = s.match(/^([^@!→]+)(?:@([\d.]+)[/-]([\d.]+)|(!))?→(.+)$/);
   if (!m) throw new Error(`FUJI_SC_ALTERNATIVES: 読めない書き方「${s}」`);
@@ -1522,9 +1523,36 @@ check(`富士 新SC・NEO SC・New SC の生産終了品 ${fujiScRows.length} �
     const { ratedCurrentA: amp, ratedPowerKW: kw, setRangeA: range, enclosure } = old.specs ?? {};
     const want = /C$/.test(from) && old.category === 'starter' ? 'ケースカバー付' : /P$/.test(from) ? '押しボタン付' : undefined;
     if (enclosure !== want) fail(`${from}: ケース・押しボタンの有無 ${enclosure} … 資料は ${want ?? '（どちらの欄でもない）'}`);
-    if (FUJI_SC_OTHER_VALUES.includes(from)) continue;
     const got = old.category === 'thermal' ? [range?.min, range?.max] : [amp, kw];
-    if (values ? got[0] !== values[0] || got[1] !== values[1] : got.some((v) => v !== undefined)) fail(`${from}: 仕様欄の値 ${got.join('・')} … 表の写しは ${values?.join('・') ?? '（持たせない）'}`);
+    const other = FUJI_SC_OTHER_VALUES[from];
+    // 表と同じ値に直したときは、名指しも消す。残すと「表と違う」という説明が嘘になる
+    if (other && values && other.every((v, i) => v === values[i])) fail(`${from}: 表と同じ値なので FUJI_SC_OTHER_VALUES から外す`);
+    const expected = other ?? values ?? [undefined, undefined];
+    if (expected.some((v, i) => got[i] !== v)) fail(`${from}: 仕様欄の値 ${got.join('・')} … ${other ? '名指しした値' : '表の写し'}は ${values || other ? expected.join('・') : '（持たせない）'}`);
+  }
+});
+
+/**
+ * 代替の側（SC-NEXT）も、標準の型式でないものは定格を仕様欄に持たない。旧形だけを見ていると、代替に電流や範囲を
+ * 足したときに、シリーズ単位から型式単位へ直した瞬間に、直流操作形・可逆形・3素子品などが標準の型式の候補に並ぶ。
+ * 標準の型式は、接触器・開閉器が交流操作形（フレームの後が `A` だけ）、サーマルが2素子（2）と 2E（K）。
+ *
+ * 定格電流を持ってよいのは、`enclosure` が同じどうしだけを比べるケースカバー付・押しボタン付の電磁開閉器だけ（D120 追記16）。
+ * 値は Rep No.C25031 の新旧比較表（SW12XAC・SW12XAP）と REP No.A24011 の一覧表の範囲の上の端（ほかの3つ）。
+ */
+const FUJI_NEXT_ENCLOSED_AMPS = { SW12XAC: 13, SW20DAC: 20, SW38DAC: 35, SW12XAP: 13, SW18XAP: 18 };
+const fujiNextVariants = fujiMagnets.filter((r) => /^S[CW]\d\d[XD](?!A$)[A-Z]+$/.test(r.model) || /^TR\d\dX(?![2K]H?$)/.test(r.model));
+check(`富士 SC-NEXT の標準形でない代替 ${fujiNextVariants.length} 件（直流操作形・可逆形・機械ラッチ形・3素子など）は、定格・整定範囲・保護方式を仕様欄に持たない（持つのは名指しした電磁開閉器 ${Object.keys(FUJI_NEXT_ENCLOSED_AMPS).length} 件の電流だけ）`, (fail) => {
+  for (const m of Object.keys(FUJI_NEXT_ENCLOSED_AMPS)) if (!fujiNextVariants.some((r) => r.model === m)) fail(`${m}: 名指しした型式の登録が無い`);
+  // 綴りの判定が空振りすると何も見ずに PASS するので、表の写しに出る標準形でない代替が全部入っていることを見る
+  const seen = new Set(fujiNextVariants.map((r) => r.model));
+  for (const { from, to } of fujiScRows) if (to && /\/|RM|H$|C$|P$/.test(from) && /^S[CW]\d\d/.test(to) && !seen.has(to)) fail(`${to}: ${from} の代替なのに、標準形でない代替に数えていない`);
+  for (const r of fujiNextVariants) {
+    const { ratedCurrentA: amp, ratedPowerKW: kw, setRangeA: range, protect } = r.specs ?? {};
+    const want = FUJI_NEXT_ENCLOSED_AMPS[r.model];
+    if (amp !== want) fail(`${r.model}: 定格使用電流 ${amp} … ${want ?? '持たせない'}`);
+    if (want !== undefined && !r.specs.enclosure) fail(`${r.model}: 電流を持つのにケース・押しボタンの項目が無い`);
+    if (kw !== undefined || range !== undefined || protect !== undefined) fail(`${r.model}: 適用モータ容量・整定範囲・保護方式は持たせない`);
   }
 });
 
