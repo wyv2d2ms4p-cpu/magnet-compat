@@ -28348,7 +28348,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-226j/bcn-c21002-226.pdf",
-        "srcNote": "FREQROL-Z024 シリーズから FREQROL-E800 シリーズへの置換え資料 BCN-C21002-226（2022年8月 初版）p.2「１．寸法」【標準仕様】の置換え対応表の「既設インバータ」欄と「置換えインバータ」欄。表のこの行の綴りは末尾の K の無い「FR-Z024-0.75」で、形名は p.3 の外形寸法の表の「FR-Z024-0.75K」から取った。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-Z024」の行（生産終了 1995年10月、修理・部品供給の対応 2002年10月、代替シリーズ FREQROL-E800、リニューアル資料 BCN-C21002-226）。",
+        "srcNote": "FREQROL-Z024 シリーズから FREQROL-E800 シリーズへの置換え資料 BCN-C21002-226（2022年8月 初版）p.2「１．寸法」【標準仕様】の置換え対応表の「既設インバータ」欄と「置換えインバータ」欄。表のこの行の綴りは末尾の K の無い「FR-Z024-0.75」。登録した K 付きの綴りは、同じ資料 p.3 の外形寸法の表の「FR-Z024-0.75K」から取った。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-Z024」の行（生産終了 1995年10月、修理・部品供給の対応 2002年10月、代替シリーズ FREQROL-E800、リニューアル資料 BCN-C21002-226）。",
         "checkedAt": "2026-12-20"
       },
       "dims": {

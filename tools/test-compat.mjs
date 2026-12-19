@@ -172,17 +172,17 @@ check('CIMR-G5A4015 の note にアタッチメントの手配コード EZZ08677
  * 同じ表の定格電流は note にだけ書く（代替の FR-F800 が定格出力電流を持たず、片側だけ持つと比べる量が食い違う）。
  */
 const e700 = legacy.filter((d) => d.series === 'FREQROL-E700');
-const a044 = legacy.filter((d) => ['FREQROL-A024', 'FREQROL-Z024', 'FREQROL-U100'].includes(d.series));
+const noKwSource = legacy.filter((d) => ['FREQROL-A024', 'FREQROL-Z024', 'FREQROL-U100'].includes(d.series));
 const f500 = legacy.filter((d) => ['FREQROL-F500', 'FREQROL-F500L'].includes(d.series));
 const inv500 = legacy.filter((d) => ['FREQROL-A500', 'FREQROL-A500L', 'FREQROL-E500', 'FREQROL-S500', 'FREQROL-S500E'].includes(d.series));
 const kwFromName = [...legacy.filter((d) => ['FREQROL-D700', 'FREQROL-A700', 'FREQROL-F700PJ', 'FREQROL-F700', 'FREQROL-F700P'].includes(d.series)), ...inv500];
 check('旧機種417件は定格出力電流・定格容量をキーごと持たない。適用モータ容量は FR-E700 30件・FR-D700 30件・FR-A700 41件・FR-F700PJ 36件・FR-A500(L) 39件・FR-E500 20件・FR-S500(E) 42件・FR-F700 41件・FR-F700P 41件・FR-F500(L) 39件が持ち、FR-A024/A044 12件・FR-Z024 7件・FR-U100 39件は compatKey とも持たない（D107・D120 追記5・11）',
-  legacy.length === 417 && e700.length === 30 && a044.length === 58 && f500.length === 39 && inv500.length === 101 && kwFromName.length === 290
+  legacy.length === 417 && e700.length === 30 && noKwSource.length === 58 && f500.length === 39 && inv500.length === 101 && kwFromName.length === 290
   && legacy.every((d) => !('ratedCurrentA' in (d.specs ?? {})) && !('ratedCapacityKVA' in (d.specs ?? {})))
-  && [...e700, ...kwFromName, ...f500].every((d) => hasSpec(d, 'ratedPowerKW')) && a044.every((d) => !('ratedPowerKW' in d.specs) && !('compatKey' in d)),
-  `旧機種 ${legacy.length} / E700 ${e700.length} / A024・Z024・U100 ${a044.length} / F500 ${f500.length} / 500系 ${inv500.length} / 形名から ${kwFromName.length} / 違反 `
+  && [...e700, ...kwFromName, ...f500].every((d) => hasSpec(d, 'ratedPowerKW')) && noKwSource.every((d) => !('ratedPowerKW' in d.specs) && !('compatKey' in d)),
+  `旧機種 ${legacy.length} / E700 ${e700.length} / A024・Z024・U100 ${noKwSource.length} / F500 ${f500.length} / 500系 ${inv500.length} / 形名から ${kwFromName.length} / 違反 `
   + legacy.filter((d) => 'ratedCurrentA' in (d.specs ?? {}) || 'ratedCapacityKVA' in (d.specs ?? {})
-    || a044.includes(d) === hasSpec(d, 'ratedPowerKW') || (a044.includes(d) && 'compatKey' in d))
+    || noKwSource.includes(d) === hasSpec(d, 'ratedPowerKW') || (noKwSource.includes(d) && 'compatKey' in d))
     .map((d) => `${d.model}:${JSON.stringify(d.specs)}`).join(' '));
 
 /**
@@ -1188,6 +1188,18 @@ const MRJ4_NOTE_ONLY = [['MR-J4-10B1-LL', 'MR-J5-10B-LL'], ['MR-J4-20B1-LL', 'MR
   const cmBad = have.filter((m) => cm.includes(m) !== sByModel.get(m).note.includes('MR-CM08K1'));
   check(`三菱 MR-J4-□GF(-RJ) ${gf.length} 件と代替は電圧クラスが同じで、仕様の資料の無い -RJ010・100V 級は仕様を持たない。単相100V で動かすのに要る MR-CM08K1 は 100V 級 ${cm.length} 件だけの note にある`,
     gf.length === 44 && cm.length === 18 && voltBad.length === 0 && cmBad.length === 0, [...voltBad, ...cmBad].slice(0, 5).join(' / '));
+
+  /**
+   * 旧形に指令インタフェースの登録が無いと、カードは「登録が無いので比べていません」としか言わず、代替の通信方式に
+   * 上位（マスタ）側を合わせる必要があることが伝わらない。形名から旧形の方式を決めつけずに、note で確認を促す。
+   */
+  const ifaceUnread = MRJ4_TO_MRJ5.filter(([m, to]) => sByModel.get(to).specs.iface && !sByModel.get(m).specs.iface);
+  const ifaceNoteBad = ifaceUnread.filter(([m, to]) => {
+    const { note } = sByModel.get(m);
+    return !['通信方式', sByModel.get(to).specs.iface, '上位（マスタ）側との通信方式が合うかを必ず確かめる'].every((w) => note.includes(w));
+  });
+  check(`三菱 MR-J4 の生産終了品で、代替だけが指令インタフェースを持つ ${ifaceUnread.length} 組（0組なら NG）の旧形の note に、代替の通信方式と、上位側と合うかの確認がある`,
+    ifaceUnread.length > 0 && ifaceNoteBad.length === 0, ifaceNoteBad.slice(0, 5).map((r) => r[0]).join(' / '));
 }
 
 /* ---- 13. サーボの窓の候補と注意書き（D120 追記7） ---- */
@@ -1257,14 +1269,16 @@ check(`サーボで別容量・他社の型式も候補に出て、後継 → �
 /**
  * 電圧クラスが違う組は出ない。`voltClass` の比較が消えると MR-J3-60A（200V 級）に MR-J4-60A4（400V 級）が並ぶ。
  * 窓の対称は 7 と同じ理由で見る（後継品リンクは一方向の辺なので外す）。
- * 電圧クラスの登録が無い旧形（MR-J4 の -RJ010・100V 級。12c）の後継は比べられないので数えて外す。窓の候補は必ず比べる。
+ * 電圧クラスを確かめていない旧形は、12c の表の -GF・-GF-RJ 以外（-RJ010・100V 級）だけ。その後継の組は比べられないので外す。
+ * 「電圧クラスが無ければ外す」にしないのは、ほかの系列で登録が抜けたときに黙って通さないため。窓の候補は必ず比べる。
  */
-const voltUnread = designatedEdges.filter((e) => !('voltClass' in e.m.specs));
+const VOLT_UNREAD = new Set(MRJ4_TO_MRJ5.map((r) => r[0]).filter((m) => !/GF4?(-RJ)?$/.test(m)));
+const voltUnread = designatedEdges.filter((e) => VOLT_UNREAD.has(e.m.model) && !('voltClass' in e.m.specs));
 const crossVolt = servoEdges.filter((e) => !voltUnread.includes(e) && (!e.m.specs.voltClass || e.m.specs.voltClass !== e.c.specs.voltClass));
 const servoIdsOf = new Map(devicesOf('servo').map((m) => [m.id, new Set(computeCompatibles(m, scat).map((c) => c.id))]));
 const servoAsym = windowEdges.filter((e) => !servoIdsOf.get(e.c.id)?.has(e.m.id));
 check(`サーボの候補（${servoEdges.length} 組。うち旧形の電圧クラスが未登録で比べられない後継 ${voltUnread.length} 組を除く）は電圧クラスが同じで、窓の候補の関係が対称（A→B なら B→A。後継品リンクを除く）`,
-  servoEdges.length > 0 && voltUnread.length === 37 && crossVolt.length === 0 && servoAsym.length === 0,
+  servoEdges.length > 0 && VOLT_UNREAD.size > 0 && voltUnread.length === VOLT_UNREAD.size && crossVolt.length === 0 && servoAsym.length === 0,
   [...crossVolt, ...servoAsym].slice(0, 3).map(edgeName).join(' / '));
 
 /**
