@@ -1620,7 +1620,9 @@ check('移行元HTMLが3つとも存在し読み取れる（1a では変更し�
  * - id が移行由来のレコードでない、key が移行元のそのレコードに無いなら落とす
  *   （追加レコードは出典つきで書いたものなので、宣言で直す対象ではない）。
  * - from が移行元の値と違う、to が from と同じなら落とす。
- * - srcUrl が https でない、レコードの evidence.specs.srcUrl と違うなら落とす
+ * - to と remove は、ちょうど片方だけ。remove（キーを消す宣言）は、data にそのキーが無いことまで見る。
+ *   検査4 は宣言を当てた移行元のキーを回すので、消したキーが data に残っていても気づけないため。
+ * - srcUrl が https でない、レコードの evidence の srcUrl（外形・取付穴は dims、ほかは specs）と違うなら落とす
  *   （data から出典をたどれることと、宣言と data で出典が食い違わないことを守る）。
  * - サーマルリレーの整定範囲は、直したあとも min < max の区間であること（片側だけ直して逆転するのを防ぐ）。
  */
@@ -1635,15 +1637,24 @@ check(`移行元から直した値の宣言 ${MIGRATED_VALUE_FIXES.length} 件�
     const src = sourceById.get(f.id);
     if (!src) { fail(`${where}: 移行由来のレコードではない（追加レコードは宣言で直さない）`); continue; }
     if (!(f.key in src)) { fail(`${where}: 移行元のレコードにこのキーが無い`); continue; }
-    if (src[f.key] !== f.from) fail(`${where}: from=${JSON.stringify(f.from)} が移行元の値 ${JSON.stringify(src[f.key])} と違う`);
-    if (f.to === f.from) fail(`${where}: to が from と同じ（直していない宣言）`);
+    if (!eq(src[f.key], f.from)) fail(`${where}: from=${JSON.stringify(f.from)} が移行元の値 ${JSON.stringify(src[f.key])} と違う`);
+    if ((f.to != null) === (f.remove === true)) fail(`${where}: to（直した値）と remove: true（キーを消す）は、ちょうど片方だけ書く`);
+    if (eq(f.to, f.from)) fail(`${where}: to が from と同じ（直していない宣言）`);
     if (!/^https:\/\//.test(f.srcUrl ?? '')) fail(`${where}: srcUrl が https の URL でない`);
     if (!f.decision) fail(`${where}: decision（D番号）が無い`);
     const dst = byId.get(f.id);
-    if (dst?.evidence?.specs?.srcUrl !== f.srcUrl) {
-      fail(`${where}: レコードの evidence.specs.srcUrl（${dst?.evidence?.specs?.srcUrl}）が宣言の srcUrl と違う`);
+    const aspect = ['dims', 'holes'].includes(f.key) ? 'dims' : 'specs';
+    const ev = dst?.evidence?.[aspect];
+    if (ev?.srcUrl !== f.srcUrl) fail(`${where}: レコードの evidence.${aspect}.srcUrl（${ev?.srcUrl}）が宣言の srcUrl と違う`);
+    if (!ev?.srcNote) fail(`${where}: レコードの evidence.${aspect}.srcNote が無い（確かめた範囲を文で残す）`);
+    if (f.remove) {
+      const specKey = SPEC_MAP[src.category]?.[f.key];
+      const topKey = TOP_LEVEL[f.key];
+      if (!specKey && !topKey) fail(`${where}: 消すキーの移行先が仕様に無い（data に残っていないことを確かめられない）`);
+      if ((specKey && specKey in (dst?.specs ?? {})) || (topKey && topKey in (dst ?? {}))) {
+        fail(`${where}: 消す宣言なのに data にキーが残っている`);
+      }
     }
-    if (!dst?.evidence?.specs?.srcNote) fail(`${where}: レコードの evidence.specs.srcNote が無い（確かめた範囲を文で残す）`);
     if (src.category === 'thermal') {
       const r = dst?.specs?.[THERMAL_RANGE.to];
       if (!(r && r.min < r.max)) fail(`${where}: 直したあとの ${THERMAL_RANGE.to} が min < max の区間でない（${JSON.stringify(r)}）`);
