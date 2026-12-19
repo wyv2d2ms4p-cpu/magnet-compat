@@ -54,8 +54,12 @@ export const ADDED_SPEC_KEYS = {
    * インバータの多重定格(ND/LD)のうち **ND定格** の値だけを入れる。
    * 主スペックの ratedCurrentA も同じくND定格で、形名の容量表記・電流コードが
    * ND基準であることに合わせてある。LD定格は登録しない（README「データの約束」）。
+   *
+   * loadClass … 負荷区分。適用モータ容量（ratedPowerKW）が軽負荷の定格の値である機種だけが '軽負荷' を持つ（D120 追記12）。
+   * 三菱 FR-F800 は ND 定格が無く、容量は LD 定格の値。区分を持たずに容量だけで比べると、過負荷に弱い機種が
+   * 重負荷側（ND・HHD）の機種の候補に混ざる。キーの無い機種は「軽負荷と分かっていない」の意味で、重負荷側とは名乗らせない。
    */
-  inverter: ['ratedCapacityKVA'],
+  inverter: ['ratedCapacityKVA', 'loadClass'],
 
   /**
    * 絶縁変換器（MTT MS3749 系・渡辺電機工業 WVP / WGP 系・エムジー WRPP）。移行元の3アプリには存在しない
@@ -182,6 +186,9 @@ export const ADDED_SPEC_KEYS = {
    *   （注文の記号で選ぶ・仕様ページに複数の構成が並ぶ）ので、キーごと持たない。
    *   銘板の情報だけで登録した MM2XP-JE も、資料で接点構成を確かめられないのでキーごと持たない（D105 と同じ扱い。
    *   取付の形も持たないので候補は0件）。例外はシリーズ単位・MM2XP-JE・取付の値が資料に無い富士 HH22P/HH23P の鉄道車両向け特殊品だけで、`tools/test-relay.mjs` が名指しで確かめる。
+   * - `aux` … 補助接点の数 `{ a, b }`（整数。電磁接触器の `aux` と同じ形）。主接点（`contacts`）と定格が違うので足さずに別に持つ
+   *   （D120 追記21。富士 RN40 の補助接点付）。登録の無い型式はキーごと不在で、画面では「登録なし」と出す（「補助接点なし」と言い切らない）。
+   *   補助接点の定格は比べる項目にしていないので note に書く。
    * - `coilVoltage` … コイルの交流・直流の別と定格電圧の表記（`DC24V`）。表記どうしで比べる（D110 7-2 の2）。
    * - `sockets` / `mountHolePatterns` … 取付の形。ソケット形は適用ソケットの形式の配列、取付穴形は
    *   取付穴のパターン（縦×横の表記。穴が2つで1方向のピッチしか無い富士 RN は「縦35（2穴）」のように向きと穴数を書く）の配列。1つの型式はどちらか一方だけを持つ（`tools/test-relay.mjs`）。
@@ -192,7 +199,7 @@ export const ADDED_SPEC_KEYS = {
    * - `coilPolarity` … コイルの極性の表記。資料で極性が読めた型式だけが持つ（読めない型式はキーごと不在）。
    */
   relay: [
-    'contacts', 'coilVoltage', 'sockets', 'mountHolePatterns', 'contactRating', 'coilPolarity',
+    'contacts', 'aux', 'coilVoltage', 'sockets', 'mountHolePatterns', 'contactRating', 'coilPolarity',
   ],
 
   /**
@@ -548,6 +555,7 @@ export function docLinkProblems(docLinks, kinds) {
  * note とは別枠にする。note には仕様説明・来歴・データ品質の注記が入っており、
  * 「置換えに FR-E8AT03 が必要」という発注に必須の条件が同じ枠に埋もれる。
  * 分けておけば、表示側は条件だけを後継型式の隣に出せる。
+ * note と同時に持ってよいが、partModel の形名を note に重ねて書かない（D120 追記15）。
  */
 export const REPLACEMENT_NOTE_KEYS = ['partType', 'partModel'];
 
