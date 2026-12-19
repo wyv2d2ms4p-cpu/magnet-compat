@@ -155,13 +155,19 @@ BCN-C21002-214C ただ1つで、これは定格表ではなく置換え対応表
 `note` に同じ情報を残さない理由は、二重管理の禁止です（コミット d2b6f0e:
 「note には残さない（二重管理の禁止）」）。これは検査で機械的に止めています。
 
+> **（2026-12-19 上書き。D120 追記15）** `replacementNote` と `note` は同じレコードに併存してよい。
+> 「note を持たない」としていた間は、アタッチメントの要る機種だけ、受注終了日・修理対応期限・置換え後の注意を
+> ②の枠に出せず、出典の欄（`evidence.specs.srcNote`）に埋もれていた。二重管理の禁止は「別途要る部品の形名は
+> `replacementNote` だけに書き、`note` に同じ形名を書かない」という形で残し、`verify-data` が綴りをそろえて検査する。
+> 表示の場所は変えない（部品の行は後継品枠、注意は `note` の枠）。件数は当時の数で、今の件数は `verify-data` の出力を見る。
+
 #### これを守っている検査
 
 | 検査 | 名前 |
 |---|---|
 | `verify-data` 14 | replacementNote を持つのは生産終了品だけ |
 | `verify-data` 15 | replacementNote の partType / partModel が両方とも非空文字列 |
-| `verify-data` 16 | replacementNote を持つレコードは note を持たない（二重管理の禁止） |
+| `verify-data` 16 | replacementNote を持つレコードは note に同じ部品の形名を書かない（二重管理の禁止。2026-12-19 に上書き） |
 | `verify-legacy` 13 | TSV の note 列と replacementNote が一致する |
 | `smoke` 49 | 後継品枠の中に品名と型式（取付互換アタッチメント / FR-E8AT03）が出る |
 | `smoke` 52 | 置換えの条件を持たない生産終了品の後継品枠には、その行が出ない |
