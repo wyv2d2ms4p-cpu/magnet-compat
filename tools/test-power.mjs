@@ -143,8 +143,8 @@ G24 24 10 > VG24 10`.trim().split('\n').map((line) => {
 /*
  * コーセル PBA のカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版）の、生産中止品の一覧に載る8モデルの表の書き写し。`出力電圧の記号:定格電流`。
  * 一覧に無い PBA75F・1000F・1500F・1500T と、末尾にオプション記号の付く形は登録しない。そろえて作らない。
- * 300F・600F の 24V は、AC100V 入力のときの電流（14A・27A）。AC200V 入力の（16.5）・（31）A を入れると、
- * AC100V で使う盤に足りない電源を候補に出すおそれがある。
+ * 300F・600F の定格電流は AC100V・AC200V 入力とも同じ値で、括弧書きは 24V だけ（16.5A・31A。表を画像にして確かめた）。
+ * 括弧内はピーク電流（カタログの ※3）なので入れない。入れると、負荷の電流に足りない電源を候補に出すおそれがある。
  */
 const COSEL_TABLE = {
   '10F': '5:2 12:0.9 24:0.5',
@@ -229,6 +229,7 @@ const sameSet = (list, models) => JSON.stringify(list.map((d) => d.model).sort()
     else if (d.specs.outputVoltageV !== v || d.specs.ratedOutputCurrentA !== a || inputs !== `交流,85,264/直流,${dc.join()}`) bad.push(`${model}: 値`);
     // 中止の日付は PBA50F の製品ページでだけ確かめた。ほかのモデルに同じ日付を書き写さない
     else if (/2026年10月20日/.test(d.note) !== (family === '50F')) bad.push(`${model}: 中止の日付`);
+    else if (/ピーク電流で、定格ではない/.test(d.note) !== ['PBA300F-24', 'PBA600F-24'].includes(model)) bad.push(`${model}: ピーク電流の注意`);
     else if (d.note.includes(`PDA${family} は PBA${family} と同一外形`) === (family === '10F')) bad.push(`${model}: PDA の案内`);
   }
   check(`コーセル PBA ${COSEL_LIST.length} 型式は生産終了で、電圧・電流・入力の範囲がカタログの表と一致し、後継は持たない（メーカーの案内は PDA の系列単位なので note に書く）`,
