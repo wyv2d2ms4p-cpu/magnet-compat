@@ -519,8 +519,8 @@ check('絶縁変換器のカテゴリチップが出る',
   (await page.$('[data-act="cat"][data-v="insulation"]')) !== null, chips.join(','));
 
 const isoCount = await page.$eval('[data-act="cat"][data-v="insulation"] .cnt', (e) => Number(e.textContent));
-check('絶縁変換器が96件で表示される（MTT MS3749 14件 + 渡辺電機工業 WVP-DS/DE/DZ 41件・WVP-FZH 1件・WGP-DS/DE 9件・WGP-FZ 3件・WGP-MS 4件・WGP-FV 2件 + エムジー WRPP 1件・RPPD 5件・M2VS 6件・SV 1件・SVH 1件・KVS 2件・AC 1件 + サムタク SHC 3件 + 東洋計器 DGP 1件・DGP-F 1件）',
-  isoCount === 96, `実際 ${isoCount}件`);
+check('絶縁変換器が345件で表示される（MTT MS3749 14件 + 渡辺電機工業 WVP-DS/DE/DZ 41件・WVP-FZH 1件・WGP-DS/DE 9件・WGP-FZ 3件・WGP-MS 4件・WGP-FV 2件 + エムジー WRPP 1件・RPPD 5件・M2VS 6件・SV 1件・SVH 1件・KVS 2件・AC 1件 + サムタク SHC 3件 + 東洋計器 DGP 1件・DGP-F 1件 + 機種の記号だけの生産終了の行 富士電機 217件・エムジー 32件）',
+  isoCount === 345, `実際 ${isoCount}件`);
 
 /**
  * ②の仕様欄を「ラベル → 値」の組で DOM 順のまま拾う。
@@ -2095,6 +2095,30 @@ const servoResult = await page.textContent('#app');
 check('シリーズ単位の行では互換判定をせず理由を説明する',
   (await page.$$('.card')).length === 0 && servoResult.includes('型式ごとの互換判定は行いません'));
 check('代替シリーズをメーカー案内として出す', servoResult.includes('Σ-Xシリーズ'));
+
+/* ---- 絶縁変換器: 機種の記号だけの生産終了の行（D120 追記13） ---- */
+
+/**
+ * 代替を1つ持つ行・複数持つ行・持たない行を1件ずつ、検索 → ② → ③ と画面で歩く。全件の中身は
+ * `tools/test-insulation-classes.mjs` が見るので、ここは利用者が記号を打って代替の案内に着けることを見る。
+ * 別のカテゴリを選んだまま検索するのは、銘板の記号だけを見た人はカテゴリを選んでいないため。
+ */
+for (const [model, alt] of [['CV1', 'WS6V1'], ['LDC', 'WS2DC / WF1DC（補助電源DC24V用） / WF2DC（補助電源AC100～240V用）'], ['PTD', 'なし'], ['JPAD', 'JPA2']]) {
+  await gotoCategory('contactor');
+  await search(model);
+  await page.waitForSelector('.model.big');
+  const shown = (await page.textContent('.model.big')).trim();
+  const body = await page.textContent('#app');
+  const altRow = (await confirmSpecRows()).find(([l]) => l === 'メーカー案内の代替')?.[1];
+  await page.click('[data-act="step"][data-v="3"]');
+  await page.waitForTimeout(150);
+  const result = (await page.textContent('#app')).replace(/\s+/g, ' ');
+  check(`絶縁変換器の生産終了の記号「${model}」を検索すると、②にシリーズ単位・生産終了と代替「${alt}」が出て、③は候補0件で同じ案内が出る`,
+    shown === model && body.includes('シリーズ単位') && body.includes('生産終了') && altRow === alt
+    && (await page.$$('.card')).length === 0 && result.includes('型式ごとの互換判定は行いません')
+    && (alt === 'なし' ? result.includes('代替の機種の案内がありません') : result.includes(`代替は ${alt} です`)),
+    `②=${shown} / 代替=${altRow} / ③=${result.slice(0, 200)}`);
+}
 
 /* ---- インバータ: 出典付きで昇格した実データだけを出す ---- */
 await gotoCategory('inverter');
