@@ -542,8 +542,8 @@ check('絶縁変換器のカテゴリチップが出る',
   (await page.$('[data-act="cat"][data-v="insulation"]')) !== null, chips.join(','));
 
 const isoCount = await page.$eval('[data-act="cat"][data-v="insulation"] .cnt', (e) => Number(e.textContent));
-check('絶縁変換器が527件で表示される（MTT MS3749 14件 + 渡辺電機工業 WVP-DS/DE/DZ 41件・WVP-FZH 1件・WGP-DS/DE 9件・WGP-FZ 3件・WGP-MS 4件・WGP-FV 2件 + エムジー WRPP 1件・RPPD 5件・M2VS 6件・SV 1件・SVH 1件・KVS 2件・AC 1件 + サムタク SHC 3件 + 東洋計器 DGP 1件・DGP-F 1件 + 機種の記号だけの生産終了の行 富士電機 217件・エムジー 32件・エムティティ 109件・横河電機 73件）',
-  isoCount === 527, `実際 ${isoCount}件`);
+check('絶縁変換器が613件で表示される（MTT MS3749 14件 + 渡辺電機工業 WVP-DS/DE/DZ 41件・WVP-FZH 1件・WGP-DS/DE 9件・WGP-FZ 3件・WGP-MS 4件・WGP-FV 2件 + エムジー WRPP 1件・RPPD 5件・M2VS 6件・SV 1件・SVH 1件・KVS 2件・AC 1件 + サムタク SHC 3件 + 東洋計器 DGP 1件・DGP-F 1件 + 機種の記号だけの生産終了の行 富士電機 217件・エムジー 32件・エムティティ 109件・横河電機 119件 + 横河電機 JUXTA Jシリーズの形名 40件）',
+  isoCount === 613, `実際 ${isoCount}件`);
 
 /**
  * ②の仕様欄を「ラベル → 値」の組で DOM 順のまま拾う。
@@ -2128,9 +2128,11 @@ check('代替シリーズをメーカー案内として出す', servoResult.incl
  * 別のカテゴリを選んだまま検索するのは、銘板の記号だけを見た人はカテゴリを選んでいないため。
  * エムティティの「M4701 B」は案内の綴りに空白があり、製品ページは「M4701B」なので、詰めて打っても着けることを見る。
  * 横河の「MS2」は、エムティティの MS2301 などの頭と重なる短い記号なので、完全一致が先に選ばれることを見る。
+ * 「JA11」は JA11-14-1AA などの形名の行の頭と重なるので、記号の行に着くことを見る（形名の側は下で見る）。
  */
 for (const [model, alt, label = model] of [['CV1', 'WS6V1'], ['LDC', 'WS2DC / WF1DC（補助電源DC24V用） / WF2DC（補助電源AC100～240V用）'], ['PTD', 'なし'], ['JPAD', 'JPA2'],
-  ['MS3301', 'MS3701 / MS3701F / MS5301'], ['M4701B', 'なし', 'M4701 B'], ['WB1V', 'JUXTA VJシリーズ：VJB1、JUXTA Mシリーズ：MB1, MCT7'], ['MS2', 'JUXTA Mシリーズ：MS5']]) {
+  ['MS3301', 'MS3701 / MS3701F / MS5301'], ['M4701B', 'なし', 'M4701 B'], ['WB1V', 'JUXTA VJシリーズ：VJB1、JUXTA Mシリーズ：MB1, MCT7'], ['MS2', 'JUXTA Mシリーズ：MS5'],
+  ['JA11', 'JUXTA Mシリーズ：MA5'], ['FA1A', 'VJA1、MA1、MA7、MA7D'], ['WB2V', 'JUXTA VJシリーズ：VJB1、JUXTA Mシリーズ：MB1, MCT7']]) {
   await gotoCategory('contactor');
   await search(model);
   await page.waitForSelector('.model.big');
@@ -2146,6 +2148,32 @@ for (const [model, alt, label = model] of [['CV1', 'WS6V1'], ['LDC', 'WS2DC / WF
     && (alt === 'なし' ? result.includes('代替の機種の案内がありません') : result.includes(`代替は ${alt} です`)),
     `②=${shown} / 代替=${altRow} / ③=${result.slice(0, 200)}`);
 }
+
+/**
+ * 横河の形名まで決まった行（D120 追記32）。記号の行（JA11）と同じ頭を持つので、形名を打てば形名の行に1件で着き、
+ * ②に推奨代替の形名が出て、③は候補0件であること。ハイフンを省いた入力でも同じ行に着く。
+ * 「JA11-14」のような途中までの入力は、4件の一覧から選ばせる（どれかに決めない）。
+ */
+for (const [q, model, alt] of [['JA11-14-1AA', 'JA11-14-1AA', 'MA5-016-AA00'], ['JH11141AA', 'JH11-14-1AA', 'MH5-016-AA00'], ['JH12-14-1AA6', 'JH12-14-1AA6', 'MH5D-026-AA60']]) {
+  await gotoCategory('contactor');
+  await search(q);
+  await page.waitForSelector('.model.big');
+  const shown = (await page.textContent('.model.big')).trim();
+  const body = await page.textContent('#app');
+  await page.click('[data-act="step"][data-v="3"]');
+  await page.waitForTimeout(150);
+  const cards = (await page.$$('.card')).length;
+  check(`横河の形名「${q}」を検索すると ${model} の②に生産終了と推奨代替 ${alt} が出て、シリーズ単位とは出ず、③は候補0件`,
+    shown === model && body.includes('生産終了') && body.includes(`推奨代替は ${alt}`) && !body.includes('シリーズ単位の記載') && cards === 0,
+    `②=${shown} / カード ${cards}`);
+}
+await gotoCategory('contactor');
+await search('JA11-14');
+await page.waitForTimeout(150);
+const ja11List = await page.textContent('#app');
+check('横河の形名を途中まで「JA11-14」と打つと、1件に決めず JA11-14-1AA・-1A6・-2AA・-2A6 の一覧から選ばせる',
+  (await page.$('.model.big')) === null && ['JA11-14-1AA', 'JA11-14-1A6', 'JA11-14-2AA', 'JA11-14-2A6'].every((m) => ja11List.includes(m)),
+  ja11List.replace(/\s+/g, ' ').slice(0, 200));
 
 /* ---- インバータ: 出典付きで昇格した実データだけを出す ---- */
 await gotoCategory('inverter');

@@ -1060,13 +1060,16 @@ check('上の検査の「電流で比べた組」SC-N6 → SC-N5 は、実際に
  * 並び順（D106）。容量で比べた組の差を、無い電流を 0 で補って作ると、SC-6N の候補が
  * 「候補の電流が小さい順」に並び、カードの「適用モータ容量で比べた」と食い違う（PR #97 のレビューで見つけた）。
  * 容量で比べた候補は容量の差の小さい順、電流で比べた候補がある基準機ではその後ろに並ぶ。
+ * 差の順を見るのは、発売中どうし・生産終了どうしの中（D120 追記28 で、発売中が先に並ぶ。区切りそのものは 18 が見る）。
+ * 片方が1件以下だと順を見ないまま通るので、どちらも2件以上あることまで見る。
  */
 const cCandDevs = (model) => computeCompatibles(cByModel.get(model), ccat);
 const sc6n = cCandDevs('SC-6N');
-const sc6nKwDiffs = sc6n.map((c) => Math.abs(c.specs.ratedPowerKW - cByModel.get('SC-6N').specs.ratedPowerKW));
-check('SC-6N（電流なし・30kW）の候補は2件以上あり、適用モータ容量の差が小さい順に並ぶ（D106）',
-  sc6n.length >= 2 && sc6nKwDiffs.every((d, i) => i === 0 || sc6nKwDiffs[i - 1] <= d),
-  sc6n.map((c) => `${c.model}(${c.specs.ratedPowerKW}kW)`).join(' '));
+const sc6nGroups = [false, true].map((ended) => sc6n.filter((c) => !!c.discontinued === ended)
+  .map((c) => Math.abs(c.specs.ratedPowerKW - cByModel.get('SC-6N').specs.ratedPowerKW)));
+check('SC-6N（電流なし・30kW）の候補は、発売中・生産終了のどちらも2件以上あり、それぞれの中で適用モータ容量の差が小さい順に並ぶ（D106・D120 追記28）',
+  sc6nGroups.every((diffs) => diffs.length >= 2 && diffs.every((d, i) => i === 0 || diffs[i - 1] <= d)),
+  sc6n.map((c) => `${c.model}(${c.specs.ratedPowerKW}kW${c.discontinued ? '・生産終了' : ''})`).join(' '));
 const scn6 = cCands('SC-N6');
 check('SC-N6（電流あり）の候補では、容量で比べた SC-6N が電流で比べた候補すべての後ろに並ぶ（D106）',
   scn6.length >= 2 && scn6.indexOf('SC-6N') === scn6.length - 1, scn6.join(' '));
