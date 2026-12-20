@@ -1,2 +1,6 @@
 model	series	phaseIn	voltageIn	phaseOut	voltageOut	motorKW	ratedCurrentA	capacityKVA	successors	srcModel	srcSpec	note
 FR-A044-0.4K	FR-A024	3	400	3	400				FR-E840-0.4K-1	BCN-C21002-225		置換えに FR-E7AT02 が必要
+FR-A044-0.75K	FR-A024	3	400						FR-E840-0.75K-1	BCN-C21002-225		置換えに FR-E7AT02 が必要
+FR-A044-1.5K	FR-A024	3	400						FR-E840-1.5K-1	BCN-C21002-225		置換えに FR-E7AT03 が必要
+FR-A044-2.2K	FR-A024	3	400						FR-E840-2.2K-1	BCN-C21002-225		置換えに FR-E7AT03 が必要
+FR-A044-3.7K	FR-A024	3	400						FR-E840-3.7K-1	BCN-C21002-225		置換えに FR-E7AT03 が必要

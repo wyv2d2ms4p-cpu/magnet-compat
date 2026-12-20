@@ -8461,5 +8461,3360 @@
         "checkedAt": "2026-12-19"
       }
     }
+  },
+  {
+    "id": "PWR_IDEC_PS5R_A12",
+    "category": "power",
+    "maker": "IDEC",
+    "model": "PS5R-A12",
+    "series": "PS5R",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PWR_IDEC_PS5R_VB12",
+    "mounting": "DINレール",
+    "dims": { "w": 45, "h": 75, "d": 70 },
+    "note": "入力電圧の範囲は AC85〜264V／DC105〜370V 共用、後継は AC85〜264V／DC100〜370V 共用。定格出力電流は 0.6A から 1.3A に上がる。出力容量は 7.5W から 15W に上がる。外形が違う（高さ 75・幅 45・奥行き 70 から、高さ 90・幅 22.5・奥行き 95mm）。端子の並びの比較は資料に無いので、今の並びのままつながず、現物の表示で確かめる。最終注文受付は2016年12月28日、最終出荷は2017年4月28日、保守対応期限は2019年12月28日（IDEC のお知らせ）。このお知らせは、この形番を基本としたカスタム仕様品も販売中止に含めている。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 12,
+      "ratedOutputCurrentA": 0.6,
+      "outputPowerW": 7.5
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。1枚目の表「対象製品」の形番（ご注文形番）の欄。後継は2枚目の表「推奨代替製品」の同じ行の PS5R-VB12。取付の DIN レールは1枚目の写真（レールに付いている）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。1枚目の表の外形寸法の欄 75H×45W×70D。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。1枚目の表の出力電圧・出力電流・出力容量の欄。入力電圧の範囲は資料にあるが、交流の相数を書いた欄が無いので、比べる値には入れず note に書いた。端子の欄は資料に無い。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_IDEC_PS5R_A24",
+    "category": "power",
+    "maker": "IDEC",
+    "model": "PS5R-A24",
+    "series": "PS5R",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PWR_IDEC_PS5R_VB24",
+    "mounting": "DINレール",
+    "dims": { "w": 45, "h": 75, "d": 70 },
+    "note": "入力電圧の範囲は AC85〜264V／DC105〜370V 共用、後継は AC85〜264V／DC100〜370V 共用。定格出力電流は 0.3A から 0.65A に上がる。出力容量は 7.5W から 15W に上がる。外形が違う（高さ 75・幅 45・奥行き 70 から、高さ 90・幅 22.5・奥行き 95mm）。端子の並びの比較は資料に無いので、今の並びのままつながず、現物の表示で確かめる。最終注文受付は2016年12月28日、最終出荷は2017年4月28日、保守対応期限は2019年12月28日（IDEC のお知らせ）。このお知らせは、この形番を基本としたカスタム仕様品も販売中止に含めている。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 24,
+      "ratedOutputCurrentA": 0.3,
+      "outputPowerW": 7.5
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。1枚目の表「対象製品」の形番（ご注文形番）の欄。後継は2枚目の表「推奨代替製品」の同じ行の PS5R-VB24。取付の DIN レールは1枚目の写真（レールに付いている）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。1枚目の表の外形寸法の欄 75H×45W×70D。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。1枚目の表の出力電圧・出力電流・出力容量の欄。入力電圧の範囲は資料にあるが、交流の相数を書いた欄が無いので、比べる値には入れず note に書いた。端子の欄は資料に無い。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_IDEC_PS5R_B12",
+    "category": "power",
+    "maker": "IDEC",
+    "model": "PS5R-B12",
+    "series": "PS5R",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PWR_IDEC_PS5R_VB12",
+    "mounting": "DINレール",
+    "dims": { "w": 45, "h": 75, "d": 95 },
+    "note": "入力電圧の範囲は AC85〜264V／DC105〜370V 共用、後継は AC85〜264V／DC100〜370V 共用。定格出力電流は 1.2A から 1.3A に上がる。出力容量は 15W で同じ。外形が違う（高さ 75・幅 45・奥行き 95 から、高さ 90・幅 22.5・奥行き 95mm）。端子の並びの比較は資料に無いので、今の並びのままつながず、現物の表示で確かめる。最終注文受付は2016年12月28日、最終出荷は2017年4月28日、保守対応期限は2019年12月28日（IDEC のお知らせ）。このお知らせは、この形番を基本としたカスタム仕様品も販売中止に含めている。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 12,
+      "ratedOutputCurrentA": 1.2,
+      "outputPowerW": 15
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。1枚目の表「対象製品」の形番（ご注文形番）の欄。後継は2枚目の表「推奨代替製品」の同じ行の PS5R-VB12。取付の DIN レールは1枚目の写真（レールに付いている）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。1枚目の表の外形寸法の欄 75H×45W×95D。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。1枚目の表の出力電圧・出力電流・出力容量の欄。入力電圧の範囲は資料にあるが、交流の相数を書いた欄が無いので、比べる値には入れず note に書いた。端子の欄は資料に無い。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_IDEC_PS5R_B24",
+    "category": "power",
+    "maker": "IDEC",
+    "model": "PS5R-B24",
+    "series": "PS5R",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PWR_IDEC_PS5R_VB24",
+    "mounting": "DINレール",
+    "dims": { "w": 45, "h": 75, "d": 95 },
+    "note": "入力電圧の範囲は AC85〜264V／DC105〜370V 共用、後継は AC85〜264V／DC100〜370V 共用。定格出力電流は 0.6A から 0.65A に上がる。出力容量は 15W で同じ。外形が違う（高さ 75・幅 45・奥行き 95 から、高さ 90・幅 22.5・奥行き 95mm）。端子の並びの比較は資料に無いので、今の並びのままつながず、現物の表示で確かめる。最終注文受付は2016年12月28日、最終出荷は2017年4月28日、保守対応期限は2019年12月28日（IDEC のお知らせ）。このお知らせは、この形番を基本としたカスタム仕様品も販売中止に含めている。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 24,
+      "ratedOutputCurrentA": 0.6,
+      "outputPowerW": 15
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。1枚目の表「対象製品」の形番（ご注文形番）の欄。後継は2枚目の表「推奨代替製品」の同じ行の PS5R-VB24。取付の DIN レールは1枚目の写真（レールに付いている）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。1枚目の表の外形寸法の欄 75H×45W×95D。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。1枚目の表の出力電圧・出力電流・出力容量の欄。入力電圧の範囲は資料にあるが、交流の相数を書いた欄が無いので、比べる値には入れず note に書いた。端子の欄は資料に無い。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_IDEC_PS5R_C12",
+    "category": "power",
+    "maker": "IDEC",
+    "model": "PS5R-C12",
+    "series": "PS5R",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PWR_IDEC_PS5R_VC12",
+    "mounting": "DINレール",
+    "dims": { "w": 90, "h": 75, "d": 95 },
+    "note": "入力電圧の範囲は AC85〜264V／DC105〜370V 共用、後継は AC85〜264V／DC100〜370V 共用。定格出力電流は 2.5A で同じ。出力容量は 30W で同じ。外形が違う（高さ 75・幅 90・奥行き 95 から、高さ 90・幅 22.5・奥行き 95mm）。端子の並びの比較は資料に無いので、今の並びのままつながず、現物の表示で確かめる。最終注文受付は2016年12月28日、最終出荷は2017年4月28日、保守対応期限は2019年12月28日（IDEC のお知らせ）。このお知らせは、この形番を基本としたカスタム仕様品も販売中止に含めている。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 12,
+      "ratedOutputCurrentA": 2.5,
+      "outputPowerW": 30
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。1枚目の表「対象製品」の形番（ご注文形番）の欄。後継は2枚目の表「推奨代替製品」の同じ行の PS5R-VC12。取付の DIN レールは1枚目の写真（レールに付いている）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。1枚目の表の外形寸法の欄 75H×90W×95D。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。1枚目の表の出力電圧・出力電流・出力容量の欄。入力電圧の範囲は資料にあるが、交流の相数を書いた欄が無いので、比べる値には入れず note に書いた。端子の欄は資料に無い。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_IDEC_PS5R_C24",
+    "category": "power",
+    "maker": "IDEC",
+    "model": "PS5R-C24",
+    "series": "PS5R",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PWR_IDEC_PS5R_VC24",
+    "mounting": "DINレール",
+    "dims": { "w": 90, "h": 75, "d": 95 },
+    "note": "入力電圧の範囲は AC85〜264V／DC105〜370V 共用、後継は AC85〜264V／DC100〜370V 共用。定格出力電流は 1.3A で同じ。出力容量は 30W で同じ。外形が違う（高さ 75・幅 90・奥行き 95 から、高さ 90・幅 22.5・奥行き 95mm）。端子の並びの比較は資料に無いので、今の並びのままつながず、現物の表示で確かめる。最終注文受付は2016年12月28日、最終出荷は2017年4月28日、保守対応期限は2019年12月28日（IDEC のお知らせ）。このお知らせは、この形番を基本としたカスタム仕様品も販売中止に含めている。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 24,
+      "ratedOutputCurrentA": 1.3,
+      "outputPowerW": 30
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。1枚目の表「対象製品」の形番（ご注文形番）の欄。後継は2枚目の表「推奨代替製品」の同じ行の PS5R-VC24。取付の DIN レールは1枚目の写真（レールに付いている）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。1枚目の表の外形寸法の欄 75H×90W×95D。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。1枚目の表の出力電圧・出力電流・出力容量の欄。入力電圧の範囲は資料にあるが、交流の相数を書いた欄が無いので、比べる値には入れず note に書いた。端子の欄は資料に無い。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_IDEC_PS5R_D24",
+    "category": "power",
+    "maker": "IDEC",
+    "model": "PS5R-D24",
+    "series": "PS5R",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PWR_IDEC_PS5R_VD24",
+    "mounting": "DINレール",
+    "dims": { "w": 90, "h": 75, "d": 95 },
+    "note": "入力電圧の範囲は AC85〜264V／DC105〜370V 共用、後継は AC85〜264V／DC100〜370V 共用。定格出力電流は 2.1A から 2.5A に上がる。出力容量は 50W から 60W に上がる。外形が違う（高さ 75・幅 90・奥行き 95 から、高さ 95・幅 36・奥行き 108mm）。端子の並びの比較は資料に無いので、今の並びのままつながず、現物の表示で確かめる。最終注文受付は2016年12月28日、最終出荷は2017年4月28日、保守対応期限は2019年12月28日（IDEC のお知らせ）。このお知らせは、この形番を基本としたカスタム仕様品も販売中止に含めている。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 24,
+      "ratedOutputCurrentA": 2.1,
+      "outputPowerW": 50
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。1枚目の表「対象製品」の形番（ご注文形番）の欄。後継は2枚目の表「推奨代替製品」の同じ行の PS5R-VD24。取付の DIN レールは1枚目の写真（レールに付いている）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。1枚目の表の外形寸法の欄 75H×90W×95D。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。1枚目の表の出力電圧・出力電流・出力容量の欄。入力電圧の範囲は資料にあるが、交流の相数を書いた欄が無いので、比べる値には入れず note に書いた。端子の欄は資料に無い。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_IDEC_PS5R_Q24",
+    "category": "power",
+    "maker": "IDEC",
+    "model": "PS5R-Q24",
+    "series": "PS5R",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PWR_IDEC_PS5R_VE24",
+    "mounting": "DINレール",
+    "dims": { "w": 85, "h": 120, "d": 140 },
+    "note": "入力電圧の範囲は AC85〜264V／DC110〜350V 共用、後継は AC85〜264V／DC100〜370V 共用。定格出力電流は 3.1A から 3.75A に上がる。出力容量は 75W から 90W に上がる。外形が違う（高さ 120・幅 85・奥行き 140 から、高さ 95・幅 36・奥行き 108mm）。端子の並びの比較は資料に無いので、今の並びのままつながず、現物の表示で確かめる。最終注文受付は2016年12月28日、最終出荷は2017年4月28日、保守対応期限は2019年12月28日（IDEC のお知らせ）。このお知らせは、この形番を基本としたカスタム仕様品も販売中止に含めている。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 24,
+      "ratedOutputCurrentA": 3.1,
+      "outputPowerW": 75
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。1枚目の表「対象製品」の形番（ご注文形番）の欄。後継は2枚目の表「推奨代替製品」の同じ行の PS5R-VE24。取付の DIN レールは1枚目の写真（レールに付いている）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。1枚目の表の外形寸法の欄 120H×85W×140D。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。1枚目の表の出力電圧・出力電流・出力容量の欄。入力電圧の範囲は資料にあるが、交流の相数を書いた欄が無いので、比べる値には入れず note に書いた。端子の欄は資料に無い。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_IDEC_PS5R_E24",
+    "category": "power",
+    "maker": "IDEC",
+    "model": "PS5R-E24",
+    "series": "PS5R",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PWR_IDEC_PS5R_VF24",
+    "mounting": "DINレール",
+    "dims": { "w": 145, "h": 75, "d": 95 },
+    "note": "入力電圧の範囲は AC85〜132V、または AC170〜264V／DC240〜370V、後継は AC85〜264V／DC100〜370V 共用。後継は AC100V 系と AC200V 系の両方を1つの範囲で受ける。旧形で2つの入力をどう切り替えるかは資料に無いので、交換のときは現物で確かめる。定格出力電流は 4.2A から 5A に上がる。出力容量は 100W から 120W に上がる。外形が違う（高さ 75・幅 145・奥行き 95 から、高さ 115・幅 46・奥行き 121mm）。端子の並びの比較は資料に無いので、今の並びのままつながず、現物の表示で確かめる。最終注文受付は2016年12月28日、最終出荷は2017年4月28日、保守対応期限は2019年12月28日（IDEC のお知らせ）。このお知らせは、この形番を基本としたカスタム仕様品も販売中止に含めている。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 24,
+      "ratedOutputCurrentA": 4.2,
+      "outputPowerW": 100
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。1枚目の表「対象製品」の形番（ご注文形番）の欄。後継は2枚目の表「推奨代替製品」の同じ行の PS5R-VF24。取付の DIN レールは1枚目の写真（レールに付いている）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。1枚目の表の外形寸法の欄 75H×145W×95D。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。1枚目の表の出力電圧・出力電流・出力容量の欄。入力電圧の範囲は資料にあるが、交流の相数を書いた欄が無いので、比べる値には入れず note に書いた。端子の欄は資料に無い。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_IDEC_PS5R_F24",
+    "category": "power",
+    "maker": "IDEC",
+    "model": "PS5R-F24",
+    "series": "PS5R",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PWR_IDEC_PS5R_VF24",
+    "mounting": "DINレール",
+    "dims": { "w": 115, "h": 120, "d": 140 },
+    "note": "入力電圧の範囲は AC85〜264V／DC110〜350V 共用、後継は AC85〜264V／DC100〜370V 共用。定格出力電流は 5A で同じ。出力容量は 120W で同じ。外形が違う（高さ 120・幅 115・奥行き 140 から、高さ 115・幅 46・奥行き 121mm）。端子の並びの比較は資料に無いので、今の並びのままつながず、現物の表示で確かめる。最終注文受付は2016年12月28日、最終出荷は2017年4月28日、保守対応期限は2019年12月28日（IDEC のお知らせ）。このお知らせは、この形番を基本としたカスタム仕様品も販売中止に含めている。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 24,
+      "ratedOutputCurrentA": 5,
+      "outputPowerW": 120
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。1枚目の表「対象製品」の形番（ご注文形番）の欄。後継は2枚目の表「推奨代替製品」の同じ行の PS5R-VF24。取付の DIN レールは1枚目の写真（レールに付いている）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。1枚目の表の外形寸法の欄 120H×115W×140D。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。1枚目の表の出力電圧・出力電流・出力容量の欄。入力電圧の範囲は資料にあるが、交流の相数を書いた欄が無いので、比べる値には入れず note に書いた。端子の欄は資料に無い。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_IDEC_PS5R_G24",
+    "category": "power",
+    "maker": "IDEC",
+    "model": "PS5R-G24",
+    "series": "PS5R",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PWR_IDEC_PS5R_VG24",
+    "mounting": "DINレール",
+    "dims": { "w": 200, "h": 120, "d": 140 },
+    "note": "入力電圧の範囲は AC85〜264V／DC110〜350V 共用、後継は AC85〜264V／DC100〜370V 共用。定格出力電流は 10A で同じ。出力容量は 240W で同じ。外形が違う（高さ 120・幅 200・奥行き 140 から、高さ 125・幅 60・奥行き 125mm）。端子の並びの比較は資料に無いので、今の並びのままつながず、現物の表示で確かめる。最終注文受付は2016年12月28日、最終出荷は2017年4月28日、保守対応期限は2019年12月28日（IDEC のお知らせ）。このお知らせは、この形番を基本としたカスタム仕様品も販売中止に含めている。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 24,
+      "ratedOutputCurrentA": 10,
+      "outputPowerW": 240
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。1枚目の表「対象製品」の形番（ご注文形番）の欄。後継は2枚目の表「推奨代替製品」の同じ行の PS5R-VG24。取付の DIN レールは1枚目の写真（レールに付いている）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。1枚目の表の外形寸法の欄 120H×200W×140D。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。1枚目の表の出力電圧・出力電流・出力容量の欄。入力電圧の範囲は資料にあるが、交流の相数を書いた欄が無いので、比べる値には入れず note に書いた。端子の欄は資料に無い。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_IDEC_PS5R_VB12",
+    "category": "power",
+    "maker": "IDEC",
+    "model": "PS5R-VB12",
+    "series": "PS5R-V",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "DINレール",
+    "dims": { "w": 22.5, "h": 90, "d": 95 },
+    "note": "入力電圧の範囲は AC85〜264V／DC100〜370V 共用。IDEC の推奨代替品の表で、PS5R-A12・PS5R-B12 の代替。直接取付には別売の直付金具が要る。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 12,
+      "ratedOutputCurrentA": 1.3,
+      "outputPowerW": 15,
+      "terminal": { "input": "ねじ（M3.5・スクリューアップ端子）", "output": "ねじ（M3.5・スクリューアップ端子）" }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。2枚目の表「推奨代替製品」の代替推奨 PS5R-V形の形番の欄。2026-12-20 に IDEC の PS5R-V形の製品ページ（https://www.idec.com/ja-jp/industrial-components/power-supplies/power-supply/ps5r-v-compact-series）の製品一覧（販売中止品を除いた一覧）に載っていることを確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。2枚目の表の外形寸法の欄 90H×22.5W×95D。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。2枚目の表の出力電圧・出力電流・出力容量の欄。入力電圧の範囲は資料にあるが、交流の相数を書いた欄が無いので、比べる値には入れず note に書いた。端子は製品ページ（https://www.idec.com/ja-jp/industrial-components/power-supplies/power-supply/ps5r-v-compact-series）の「スクリューアップ端子構造（SS端子）」と、IDEC「PSR-S形スイッチングパワーサプライ 代替製品」（https://iss.idec.com/documents/FAQ/%E4%BB%A3%E6%9B%BF/4252-PSR-S.pdf。2026/3。全4ページ） p.2 の仕様比較表の PS5R-VB形の欄の端子ねじ M3.5（同じページの外形図にも「5-M3.5端子ねじ」）。直付金具は同じ製品ページの「直付金具の使用により、パネルなどに直接取付け可能」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_IDEC_PS5R_VB24",
+    "category": "power",
+    "maker": "IDEC",
+    "model": "PS5R-VB24",
+    "series": "PS5R-V",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "DINレール",
+    "dims": { "w": 22.5, "h": 90, "d": 95 },
+    "note": "入力電圧の範囲は AC85〜264V／DC100〜370V 共用。IDEC の推奨代替品の表で、PS5R-A24・PS5R-B24 の代替。直接取付には別売の直付金具が要る。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 24,
+      "ratedOutputCurrentA": 0.65,
+      "outputPowerW": 15,
+      "terminal": { "input": "ねじ（M3.5・スクリューアップ端子）", "output": "ねじ（M3.5・スクリューアップ端子）" }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。2枚目の表「推奨代替製品」の代替推奨 PS5R-V形の形番の欄。2026-12-20 に IDEC の PS5R-V形の製品ページ（https://www.idec.com/ja-jp/industrial-components/power-supplies/power-supply/ps5r-v-compact-series）の製品一覧（販売中止品を除いた一覧）に載っていることを確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。2枚目の表の外形寸法の欄 90H×22.5W×95D。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。2枚目の表の出力電圧・出力電流・出力容量の欄。入力電圧の範囲は資料にあるが、交流の相数を書いた欄が無いので、比べる値には入れず note に書いた。端子は製品ページ（https://www.idec.com/ja-jp/industrial-components/power-supplies/power-supply/ps5r-v-compact-series）の「スクリューアップ端子構造（SS端子）」と、IDEC「PSR-S形スイッチングパワーサプライ 代替製品」（https://iss.idec.com/documents/FAQ/%E4%BB%A3%E6%9B%BF/4252-PSR-S.pdf。2026/3。全4ページ） p.2 の仕様比較表の PS5R-VB形の欄の端子ねじ M3.5（同じページの外形図にも「5-M3.5端子ねじ」）。直付金具は同じ製品ページの「直付金具の使用により、パネルなどに直接取付け可能」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_IDEC_PS5R_VC12",
+    "category": "power",
+    "maker": "IDEC",
+    "model": "PS5R-VC12",
+    "series": "PS5R-V",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "DINレール",
+    "dims": { "w": 22.5, "h": 90, "d": 95 },
+    "note": "入力電圧の範囲は AC85〜264V／DC100〜370V 共用。IDEC の推奨代替品の表で、PS5R-C12 の代替。直接取付には別売の直付金具が要る。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 12,
+      "ratedOutputCurrentA": 2.5,
+      "outputPowerW": 30,
+      "terminal": { "input": "ねじ（M3.5・スクリューアップ端子）", "output": "ねじ（M3.5・スクリューアップ端子）" }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。2枚目の表「推奨代替製品」の代替推奨 PS5R-V形の形番の欄。2026-12-20 に IDEC の PS5R-V形の製品ページ（https://www.idec.com/ja-jp/industrial-components/power-supplies/power-supply/ps5r-v-compact-series）の製品一覧（販売中止品を除いた一覧）に載っていることを確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。2枚目の表の外形寸法の欄 90H×22.5W×95D。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。2枚目の表の出力電圧・出力電流・出力容量の欄。入力電圧の範囲は資料にあるが、交流の相数を書いた欄が無いので、比べる値には入れず note に書いた。端子は製品ページ（https://www.idec.com/ja-jp/industrial-components/power-supplies/power-supply/ps5r-v-compact-series）の「スクリューアップ端子構造（SS端子）」と、IDEC「PSR-S形スイッチングパワーサプライ 代替製品」（https://iss.idec.com/documents/FAQ/%E4%BB%A3%E6%9B%BF/4252-PSR-S.pdf。2026/3。全4ページ） p.3 の仕様比較表の PS5R-VC形の欄の端子ねじ M3.5（同じページの外形図にも「5-M3.5端子ねじ」）。直付金具は同じ製品ページの「直付金具の使用により、パネルなどに直接取付け可能」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_IDEC_PS5R_VC24",
+    "category": "power",
+    "maker": "IDEC",
+    "model": "PS5R-VC24",
+    "series": "PS5R-V",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "DINレール",
+    "dims": { "w": 22.5, "h": 90, "d": 95 },
+    "note": "入力電圧の範囲は AC85〜264V／DC100〜370V 共用。IDEC の推奨代替品の表で、PS5R-C24 の代替。直接取付には別売の直付金具が要る。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 24,
+      "ratedOutputCurrentA": 1.3,
+      "outputPowerW": 30,
+      "terminal": { "input": "ねじ（M3.5・スクリューアップ端子）", "output": "ねじ（M3.5・スクリューアップ端子）" }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。2枚目の表「推奨代替製品」の代替推奨 PS5R-V形の形番の欄。2026-12-20 に IDEC の PS5R-V形の製品ページ（https://www.idec.com/ja-jp/industrial-components/power-supplies/power-supply/ps5r-v-compact-series）の製品一覧（販売中止品を除いた一覧）に載っていることを確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。2枚目の表の外形寸法の欄 90H×22.5W×95D。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。2枚目の表の出力電圧・出力電流・出力容量の欄。入力電圧の範囲は資料にあるが、交流の相数を書いた欄が無いので、比べる値には入れず note に書いた。端子は製品ページ（https://www.idec.com/ja-jp/industrial-components/power-supplies/power-supply/ps5r-v-compact-series）の「スクリューアップ端子構造（SS端子）」と、IDEC「PSR-S形スイッチングパワーサプライ 代替製品」（https://iss.idec.com/documents/FAQ/%E4%BB%A3%E6%9B%BF/4252-PSR-S.pdf。2026/3。全4ページ） p.3 の仕様比較表の PS5R-VC形の欄の端子ねじ M3.5（同じページの外形図にも「5-M3.5端子ねじ」）。直付金具は同じ製品ページの「直付金具の使用により、パネルなどに直接取付け可能」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_IDEC_PS5R_VD24",
+    "category": "power",
+    "maker": "IDEC",
+    "model": "PS5R-VD24",
+    "series": "PS5R-V",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "DINレール",
+    "dims": { "w": 36, "h": 95, "d": 108 },
+    "note": "入力電圧の範囲は AC85〜264V／DC100〜370V 共用。IDEC の推奨代替品の表で、PS5R-D24 の代替。直接取付には別売の直付金具が要る。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 24,
+      "ratedOutputCurrentA": 2.5,
+      "outputPowerW": 60,
+      "terminal": { "input": "ねじ（M3.5・スクリューアップ端子）", "output": "ねじ（M3.5・スクリューアップ端子）" }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。2枚目の表「推奨代替製品」の代替推奨 PS5R-V形の形番の欄。2026-12-20 に IDEC の PS5R-V形の製品ページ（https://www.idec.com/ja-jp/industrial-components/power-supplies/power-supply/ps5r-v-compact-series）の製品一覧（販売中止品を除いた一覧）に載っていることを確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。2枚目の表の外形寸法の欄 95H×36W×108D。IDEC「PSR-S形スイッチングパワーサプライ 代替製品」（https://iss.idec.com/documents/FAQ/%E4%BB%A3%E6%9B%BF/4252-PSR-S.pdf。2026/3。全4ページ） p.4 の仕様比較表の PS5R-VD形の欄は 90H と書いているが、同じページの PS5R-VD の外形図は高さ 95 なので、95 を入れた。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。2枚目の表の出力電圧・出力電流・出力容量の欄。入力電圧の範囲は資料にあるが、交流の相数を書いた欄が無いので、比べる値には入れず note に書いた。端子は製品ページ（https://www.idec.com/ja-jp/industrial-components/power-supplies/power-supply/ps5r-v-compact-series）の「スクリューアップ端子構造（SS端子）」と、IDEC「PSR-S形スイッチングパワーサプライ 代替製品」（https://iss.idec.com/documents/FAQ/%E4%BB%A3%E6%9B%BF/4252-PSR-S.pdf。2026/3。全4ページ） p.4 の仕様比較表の PS5R-VD形の欄の端子ねじ M3.5（同じページの外形図にも「5-M3.5端子ねじ」）。直付金具は同じ製品ページの「直付金具の使用により、パネルなどに直接取付け可能」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_IDEC_PS5R_VE24",
+    "category": "power",
+    "maker": "IDEC",
+    "model": "PS5R-VE24",
+    "series": "PS5R-V",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "DINレール",
+    "dims": { "w": 36, "h": 95, "d": 108 },
+    "note": "入力電圧の範囲は AC85〜264V／DC100〜370V 共用。IDEC の推奨代替品の表で、PS5R-Q24 の代替。直接取付には別売の直付金具が要る。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 24,
+      "ratedOutputCurrentA": 3.75,
+      "outputPowerW": 90,
+      "terminal": { "input": "ねじ（スクリューアップ端子）", "output": "ねじ（スクリューアップ端子）" }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。2枚目の表「推奨代替製品」の代替推奨 PS5R-V形の形番の欄。2026-12-20 に IDEC の PS5R-V形の製品ページ（https://www.idec.com/ja-jp/industrial-components/power-supplies/power-supply/ps5r-v-compact-series）の製品一覧（販売中止品を除いた一覧）に載っていることを確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。2枚目の表の外形寸法の欄 95H×36W×108D。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。2枚目の表の出力電圧・出力電流・出力容量の欄。入力電圧の範囲は資料にあるが、交流の相数を書いた欄が無いので、比べる値には入れず note に書いた。端子は製品ページ（https://www.idec.com/ja-jp/industrial-components/power-supplies/power-supply/ps5r-v-compact-series）の「スクリューアップ端子構造（SS端子）」。ねじの大きさは、読んだ資料に無い。直付金具は同じ製品ページの「直付金具の使用により、パネルなどに直接取付け可能」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_IDEC_PS5R_VG24",
+    "category": "power",
+    "maker": "IDEC",
+    "model": "PS5R-VG24",
+    "series": "PS5R-V",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "DINレール",
+    "dims": { "w": 60, "h": 125, "d": 125 },
+    "note": "入力電圧の範囲は AC85〜264V／DC100〜370V 共用。IDEC の推奨代替品の表で、PS5R-G24 の代替。直接取付には別売の直付金具が要る。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 24,
+      "ratedOutputCurrentA": 10,
+      "outputPowerW": 240,
+      "terminal": { "input": "ねじ（スクリューアップ端子）", "output": "ねじ（スクリューアップ端子）" }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。2枚目の表「推奨代替製品」の代替推奨 PS5R-V形の形番の欄。2026-12-20 に IDEC の PS5R-V形の製品ページ（https://www.idec.com/ja-jp/industrial-components/power-supplies/power-supply/ps5r-v-compact-series）の製品一覧（販売中止品を除いた一覧）に載っていることを確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。2枚目の表の外形寸法の欄 125H×60W×125D。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。2枚目の表の出力電圧・出力電流・出力容量の欄。入力電圧の範囲は資料にあるが、交流の相数を書いた欄が無いので、比べる値には入れず note に書いた。端子は製品ページ（https://www.idec.com/ja-jp/industrial-components/power-supplies/power-supply/ps5r-v-compact-series）の「スクリューアップ端子構造（SS端子）」。ねじの大きさは、読んだ資料に無い。直付金具は同じ製品ページの「直付金具の使用により、パネルなどに直接取付け可能」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_IDEC_PS5R_VF24",
+    "category": "power",
+    "maker": "IDEC",
+    "model": "PS5R-VF24",
+    "series": "PS5R-V",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "DINレール",
+    "dims": { "w": 46, "h": 115, "d": 121 },
+    "note": "入力電圧の範囲は AC85〜264V／DC100〜370V 共用。IDEC の推奨代替品の表で、PS5R-E24・PS5R-F24 の代替。直接取付には別売の直付金具が要る。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 24,
+      "ratedOutputCurrentA": 5,
+      "outputPowerW": 120,
+      "terminal": { "input": "ねじ（スクリューアップ端子）", "output": "ねじ（スクリューアップ端子）" }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。2枚目の表「推奨代替製品」の代替推奨 PS5R-V形の形番の欄。2026-12-20 に IDEC の PS5R-V形の製品ページ（https://www.idec.com/ja-jp/industrial-components/power-supplies/power-supply/ps5r-v-compact-series）の製品一覧（販売中止品を除いた一覧）に載っていることを確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。2枚目の表の外形寸法の欄 115H×46W×121D。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.idec.com/api/asset/ja/4rPeLxznnFEMqjkPEOBpNg/A-2016053.pdf",
+        "srcNote": "IDEC「販売中止のご案内 PS5R 形スイッチングパワーサプライ」A-2016053（2016年10月。全2枚）。2枚目の表の出力電圧・出力電流・出力容量の欄。入力電圧の範囲は資料にあるが、交流の相数を書いた欄が無いので、比べる値には入れず note に書いた。端子は製品ページ（https://www.idec.com/ja-jp/industrial-components/power-supplies/power-supply/ps5r-v-compact-series）の「スクリューアップ端子構造（SS端子）」。ねじの大きさは、読んだ資料に無い。直付金具は同じ製品ページの「直付金具の使用により、パネルなどに直接取付け可能」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA10F_5",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA10F-5",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 31, "h": 78, "d": 68 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。切替の推奨品は確かめていない。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 110, "maxV": 370, "text": "110〜370V DC" }
+      ],
+      "outputVoltageV": 5,
+      "outputVoltageAdjustV": { "min": 4.5, "max": 5.5 },
+      "ratedOutputCurrentA": 2,
+      "outputPowerW": 10,
+      "terminal": { "input": "ねじ（M3・正面）", "output": "ねじ（M3・正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA10F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.2 の表のモデルの欄に1つずつ載っているもの。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.2 の外形寸法の欄 31×78×68mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.2 の仕様の表：入力の電圧「AC85〜264 1φ or DC110〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.3 の外形図、直列・並列運転は p.35 の表と p.2 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA10F_12",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA10F-12",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 31, "h": 78, "d": 68 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。切替の推奨品は確かめていない。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 110, "maxV": 370, "text": "110〜370V DC" }
+      ],
+      "outputVoltageV": 12,
+      "outputVoltageAdjustV": { "min": 10, "max": 13.2 },
+      "ratedOutputCurrentA": 0.9,
+      "outputPowerW": 10.8,
+      "terminal": { "input": "ねじ（M3・正面）", "output": "ねじ（M3・正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA10F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.2 の表のモデルの欄に1つずつ載っているもの。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.2 の外形寸法の欄 31×78×68mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.2 の仕様の表：入力の電圧「AC85〜264 1φ or DC110〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.3 の外形図、直列・並列運転は p.35 の表と p.2 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA10F_24",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA10F-24",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 31, "h": 78, "d": 68 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。切替の推奨品は確かめていない。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 110, "maxV": 370, "text": "110〜370V DC" }
+      ],
+      "outputVoltageV": 24,
+      "outputVoltageAdjustV": { "min": 19.2, "max": 27 },
+      "ratedOutputCurrentA": 0.5,
+      "outputPowerW": 12,
+      "terminal": { "input": "ねじ（M3・正面）", "output": "ねじ（M3・正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA10F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.2 の表のモデルの欄に1つずつ載っているもの。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.2 の外形寸法の欄 31×78×68mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.2 の仕様の表：入力の電圧「AC85〜264 1φ or DC110〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.3 の外形図、直列・並列運転は p.35 の表と p.2 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA15F_3R3",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA15F-3R3",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 31, "h": 78, "d": 85 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA15F は PBA15F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 110, "maxV": 370, "text": "110〜370V DC" }
+      ],
+      "outputVoltageV": 3.3,
+      "outputVoltageAdjustV": { "min": 2.85, "max": 3.6 },
+      "ratedOutputCurrentA": 3,
+      "outputPowerW": 9.9,
+      "terminal": { "input": "ねじ（正面）", "output": "ねじ（正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA15F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.4 の表のモデルの欄に1つずつ載っているもの。PDA15F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.3「PBA15Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.4 の外形寸法の欄 31×78×85mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.4 の仕様の表：入力の電圧「AC85〜264 1φ or DC110〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.5 の外形図（図の文字が作業環境で表示できず、ねじの大きさは読めていない）、直列・並列運転は p.35 の表と p.4 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA15F_5",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA15F-5",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 31, "h": 78, "d": 85 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA15F は PBA15F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 110, "maxV": 370, "text": "110〜370V DC" }
+      ],
+      "outputVoltageV": 5,
+      "outputVoltageAdjustV": { "min": 4.5, "max": 5.5 },
+      "ratedOutputCurrentA": 3,
+      "outputPowerW": 15,
+      "terminal": { "input": "ねじ（正面）", "output": "ねじ（正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA15F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.4 の表のモデルの欄に1つずつ載っているもの。PDA15F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.3「PBA15Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.4 の外形寸法の欄 31×78×85mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.4 の仕様の表：入力の電圧「AC85〜264 1φ or DC110〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.5 の外形図（図の文字が作業環境で表示できず、ねじの大きさは読めていない）、直列・並列運転は p.35 の表と p.4 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA15F_9",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA15F-9",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 31, "h": 78, "d": 85 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA15F は PBA15F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 110, "maxV": 370, "text": "110〜370V DC" }
+      ],
+      "outputVoltageV": 9,
+      "outputVoltageAdjustV": { "min": 7.5, "max": 10 },
+      "ratedOutputCurrentA": 1.7,
+      "outputPowerW": 15.3,
+      "terminal": { "input": "ねじ（正面）", "output": "ねじ（正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA15F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.4 の表のモデルの欄に1つずつ載っているもの。PDA15F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.3「PBA15Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.4 の外形寸法の欄 31×78×85mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.4 の仕様の表：入力の電圧「AC85〜264 1φ or DC110〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.5 の外形図（図の文字が作業環境で表示できず、ねじの大きさは読めていない）、直列・並列運転は p.35 の表と p.4 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA15F_12",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA15F-12",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 31, "h": 78, "d": 85 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA15F は PBA15F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 110, "maxV": 370, "text": "110〜370V DC" }
+      ],
+      "outputVoltageV": 12,
+      "outputVoltageAdjustV": { "min": 10, "max": 13.2 },
+      "ratedOutputCurrentA": 1.3,
+      "outputPowerW": 15.6,
+      "terminal": { "input": "ねじ（正面）", "output": "ねじ（正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA15F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.4 の表のモデルの欄に1つずつ載っているもの。PDA15F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.3「PBA15Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.4 の外形寸法の欄 31×78×85mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.4 の仕様の表：入力の電圧「AC85〜264 1φ or DC110〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.5 の外形図（図の文字が作業環境で表示できず、ねじの大きさは読めていない）、直列・並列運転は p.35 の表と p.4 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA15F_15",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA15F-15",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 31, "h": 78, "d": 85 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA15F は PBA15F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 110, "maxV": 370, "text": "110〜370V DC" }
+      ],
+      "outputVoltageV": 15,
+      "outputVoltageAdjustV": { "min": 13.2, "max": 18 },
+      "ratedOutputCurrentA": 1,
+      "outputPowerW": 15,
+      "terminal": { "input": "ねじ（正面）", "output": "ねじ（正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA15F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.4 の表のモデルの欄に1つずつ載っているもの。PDA15F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.3「PBA15Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.4 の外形寸法の欄 31×78×85mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.4 の仕様の表：入力の電圧「AC85〜264 1φ or DC110〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.5 の外形図（図の文字が作業環境で表示できず、ねじの大きさは読めていない）、直列・並列運転は p.35 の表と p.4 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA15F_24",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA15F-24",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 31, "h": 78, "d": 85 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA15F は PBA15F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 110, "maxV": 370, "text": "110〜370V DC" }
+      ],
+      "outputVoltageV": 24,
+      "outputVoltageAdjustV": { "min": 19.2, "max": 27 },
+      "ratedOutputCurrentA": 0.7,
+      "outputPowerW": 16.8,
+      "terminal": { "input": "ねじ（正面）", "output": "ねじ（正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA15F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.4 の表のモデルの欄に1つずつ載っているもの。PDA15F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.3「PBA15Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.4 の外形寸法の欄 31×78×85mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.4 の仕様の表：入力の電圧「AC85〜264 1φ or DC110〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.5 の外形図（図の文字が作業環境で表示できず、ねじの大きさは読めていない）、直列・並列運転は p.35 の表と p.4 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA15F_48",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA15F-48",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 31, "h": 78, "d": 85 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA15F は PBA15F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 110, "maxV": 370, "text": "110〜370V DC" }
+      ],
+      "outputVoltageV": 48,
+      "outputVoltageAdjustV": { "min": 39, "max": 53 },
+      "ratedOutputCurrentA": 0.35,
+      "outputPowerW": 16.8,
+      "terminal": { "input": "ねじ（正面）", "output": "ねじ（正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA15F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.4 の表のモデルの欄に1つずつ載っているもの。PDA15F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.3「PBA15Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.4 の外形寸法の欄 31×78×85mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.4 の仕様の表：入力の電圧「AC85〜264 1φ or DC110〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.5 の外形図（図の文字が作業環境で表示できず、ねじの大きさは読めていない）、直列・並列運転は p.35 の表と p.4 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA30F_3R3",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA30F-3R3",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 31, "h": 78, "d": 103 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA30F は PBA30F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 110, "maxV": 370, "text": "110〜370V DC" }
+      ],
+      "outputVoltageV": 3.3,
+      "outputVoltageAdjustV": { "min": 2.85, "max": 3.6 },
+      "ratedOutputCurrentA": 6,
+      "outputPowerW": 19.8,
+      "terminal": { "input": "ねじ（正面）", "output": "ねじ（正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA30F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.6 の表のモデルの欄に1つずつ載っているもの。PDA30F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.5「PBA30Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.6 の外形寸法の欄 31×78×103mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.6 の仕様の表：入力の電圧「AC85〜264 1φ or DC110〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.7 の外形図（図の文字が作業環境で表示できず、ねじの大きさは読めていない）、直列・並列運転は p.35 の表と p.6 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA30F_5",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA30F-5",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 31, "h": 78, "d": 103 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA30F は PBA30F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 110, "maxV": 370, "text": "110〜370V DC" }
+      ],
+      "outputVoltageV": 5,
+      "outputVoltageAdjustV": { "min": 4.5, "max": 5.5 },
+      "ratedOutputCurrentA": 6,
+      "outputPowerW": 30,
+      "terminal": { "input": "ねじ（正面）", "output": "ねじ（正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA30F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.6 の表のモデルの欄に1つずつ載っているもの。PDA30F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.5「PBA30Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.6 の外形寸法の欄 31×78×103mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.6 の仕様の表：入力の電圧「AC85〜264 1φ or DC110〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.7 の外形図（図の文字が作業環境で表示できず、ねじの大きさは読めていない）、直列・並列運転は p.35 の表と p.6 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA30F_9",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA30F-9",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 31, "h": 78, "d": 103 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA30F は PBA30F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 110, "maxV": 370, "text": "110〜370V DC" }
+      ],
+      "outputVoltageV": 9,
+      "outputVoltageAdjustV": { "min": 7.5, "max": 10 },
+      "ratedOutputCurrentA": 3.4,
+      "outputPowerW": 30.6,
+      "terminal": { "input": "ねじ（正面）", "output": "ねじ（正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA30F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.6 の表のモデルの欄に1つずつ載っているもの。PDA30F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.5「PBA30Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.6 の外形寸法の欄 31×78×103mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.6 の仕様の表：入力の電圧「AC85〜264 1φ or DC110〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.7 の外形図（図の文字が作業環境で表示できず、ねじの大きさは読めていない）、直列・並列運転は p.35 の表と p.6 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA30F_12",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA30F-12",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 31, "h": 78, "d": 103 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA30F は PBA30F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 110, "maxV": 370, "text": "110〜370V DC" }
+      ],
+      "outputVoltageV": 12,
+      "outputVoltageAdjustV": { "min": 10, "max": 13.2 },
+      "ratedOutputCurrentA": 2.5,
+      "outputPowerW": 30,
+      "terminal": { "input": "ねじ（正面）", "output": "ねじ（正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA30F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.6 の表のモデルの欄に1つずつ載っているもの。PDA30F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.5「PBA30Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.6 の外形寸法の欄 31×78×103mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.6 の仕様の表：入力の電圧「AC85〜264 1φ or DC110〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.7 の外形図（図の文字が作業環境で表示できず、ねじの大きさは読めていない）、直列・並列運転は p.35 の表と p.6 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA30F_15",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA30F-15",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 31, "h": 78, "d": 103 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA30F は PBA30F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 110, "maxV": 370, "text": "110〜370V DC" }
+      ],
+      "outputVoltageV": 15,
+      "outputVoltageAdjustV": { "min": 13.2, "max": 18 },
+      "ratedOutputCurrentA": 2,
+      "outputPowerW": 30,
+      "terminal": { "input": "ねじ（正面）", "output": "ねじ（正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA30F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.6 の表のモデルの欄に1つずつ載っているもの。PDA30F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.5「PBA30Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.6 の外形寸法の欄 31×78×103mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.6 の仕様の表：入力の電圧「AC85〜264 1φ or DC110〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.7 の外形図（図の文字が作業環境で表示できず、ねじの大きさは読めていない）、直列・並列運転は p.35 の表と p.6 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA30F_24",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA30F-24",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 31, "h": 78, "d": 103 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA30F は PBA30F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 110, "maxV": 370, "text": "110〜370V DC" }
+      ],
+      "outputVoltageV": 24,
+      "outputVoltageAdjustV": { "min": 19.2, "max": 27 },
+      "ratedOutputCurrentA": 1.3,
+      "outputPowerW": 31.2,
+      "terminal": { "input": "ねじ（正面）", "output": "ねじ（正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA30F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.6 の表のモデルの欄に1つずつ載っているもの。PDA30F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.5「PBA30Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.6 の外形寸法の欄 31×78×103mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.6 の仕様の表：入力の電圧「AC85〜264 1φ or DC110〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.7 の外形図（図の文字が作業環境で表示できず、ねじの大きさは読めていない）、直列・並列運転は p.35 の表と p.6 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA30F_48",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA30F-48",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 31, "h": 78, "d": 103 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA30F は PBA30F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 110, "maxV": 370, "text": "110〜370V DC" }
+      ],
+      "outputVoltageV": 48,
+      "outputVoltageAdjustV": { "min": 39, "max": 53 },
+      "ratedOutputCurrentA": 0.65,
+      "outputPowerW": 31.2,
+      "terminal": { "input": "ねじ（正面）", "output": "ねじ（正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA30F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.6 の表のモデルの欄に1つずつ載っているもの。PDA30F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.5「PBA30Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.6 の外形寸法の欄 31×78×103mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.6 の仕様の表：入力の電圧「AC85〜264 1φ or DC110〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.7 の外形図（図の文字が作業環境で表示できず、ねじの大きさは読めていない）、直列・並列運転は p.35 の表と p.6 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA50F_3R3",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA50F-3R3",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 31, "h": 82, "d": 120 },
+    "note": "生産中止（2026年10月20日。コーセルの製品ページ）。同じページの「切替（類似）推奨品」は PDA50F と PJA50F の系列単位で、形名ごとの対応は書いていないので、後継には入れていない。PDA50F は PBA50F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログと製品ページの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 370, "text": "120〜370V DC" }
+      ],
+      "outputVoltageV": 3.3,
+      "outputVoltageAdjustV": { "min": 2.85, "max": 3.63 },
+      "ratedOutputCurrentA": 10,
+      "outputPowerW": 33,
+      "terminal": { "input": "ねじ（M3・正面）", "output": "ねじ（M3・正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/product/powersupply/PBA/PBA50F/",
+        "srcNote": "コーセルの製品ページ「PBA50F」。「生産中止（2026年10月20日）」の表示と、「PBA50F仕様（概要）」の表の機種の欄。生産中止品の一覧（https://www.cosel.com/contact/product/discontinued/）にも PBA50F モデルとして載っている。PDA50F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.7「PBA50Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.8 の外形寸法の欄 31×82×120mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.8 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.9 の外形図、直列・並列運転は p.35 の表と p.8 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA50F_5",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA50F-5",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 31, "h": 82, "d": 120 },
+    "note": "生産中止（2026年10月20日。コーセルの製品ページ）。同じページの「切替（類似）推奨品」は PDA50F と PJA50F の系列単位で、形名ごとの対応は書いていないので、後継には入れていない。PDA50F は PBA50F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログと製品ページの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 370, "text": "120〜370V DC" }
+      ],
+      "outputVoltageV": 5,
+      "outputVoltageAdjustV": { "min": 4, "max": 5.5 },
+      "ratedOutputCurrentA": 10,
+      "outputPowerW": 50,
+      "terminal": { "input": "ねじ（M3・正面）", "output": "ねじ（M3・正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/product/powersupply/PBA/PBA50F/",
+        "srcNote": "コーセルの製品ページ「PBA50F」。「生産中止（2026年10月20日）」の表示と、「PBA50F仕様（概要）」の表の機種の欄。生産中止品の一覧（https://www.cosel.com/contact/product/discontinued/）にも PBA50F モデルとして載っている。PDA50F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.7「PBA50Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.8 の外形寸法の欄 31×82×120mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.8 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.9 の外形図、直列・並列運転は p.35 の表と p.8 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA50F_9",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA50F-9",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 31, "h": 82, "d": 120 },
+    "note": "生産中止（2026年10月20日。コーセルの製品ページ）。同じページの「切替（類似）推奨品」は PDA50F と PJA50F の系列単位で、形名ごとの対応は書いていないので、後継には入れていない。PDA50F は PBA50F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログと製品ページの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 370, "text": "120〜370V DC" }
+      ],
+      "outputVoltageV": 9,
+      "outputVoltageAdjustV": { "min": 7.5, "max": 10 },
+      "ratedOutputCurrentA": 5.6,
+      "outputPowerW": 50.4,
+      "terminal": { "input": "ねじ（M3・正面）", "output": "ねじ（M3・正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/product/powersupply/PBA/PBA50F/",
+        "srcNote": "コーセルの製品ページ「PBA50F」。「生産中止（2026年10月20日）」の表示と、「PBA50F仕様（概要）」の表の機種の欄。生産中止品の一覧（https://www.cosel.com/contact/product/discontinued/）にも PBA50F モデルとして載っている。PDA50F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.7「PBA50Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.8 の外形寸法の欄 31×82×120mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.8 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.9 の外形図、直列・並列運転は p.35 の表と p.8 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA50F_12",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA50F-12",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 31, "h": 82, "d": 120 },
+    "note": "生産中止（2026年10月20日。コーセルの製品ページ）。同じページの「切替（類似）推奨品」は PDA50F と PJA50F の系列単位で、形名ごとの対応は書いていないので、後継には入れていない。PDA50F は PBA50F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログと製品ページの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 370, "text": "120〜370V DC" }
+      ],
+      "outputVoltageV": 12,
+      "outputVoltageAdjustV": { "min": 10, "max": 13.2 },
+      "ratedOutputCurrentA": 4.3,
+      "outputPowerW": 51.6,
+      "terminal": { "input": "ねじ（M3・正面）", "output": "ねじ（M3・正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/product/powersupply/PBA/PBA50F/",
+        "srcNote": "コーセルの製品ページ「PBA50F」。「生産中止（2026年10月20日）」の表示と、「PBA50F仕様（概要）」の表の機種の欄。生産中止品の一覧（https://www.cosel.com/contact/product/discontinued/）にも PBA50F モデルとして載っている。PDA50F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.7「PBA50Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.8 の外形寸法の欄 31×82×120mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.8 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.9 の外形図、直列・並列運転は p.35 の表と p.8 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA50F_15",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA50F-15",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 31, "h": 82, "d": 120 },
+    "note": "生産中止（2026年10月20日。コーセルの製品ページ）。同じページの「切替（類似）推奨品」は PDA50F と PJA50F の系列単位で、形名ごとの対応は書いていないので、後継には入れていない。PDA50F は PBA50F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログと製品ページの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 370, "text": "120〜370V DC" }
+      ],
+      "outputVoltageV": 15,
+      "outputVoltageAdjustV": { "min": 13.2, "max": 18 },
+      "ratedOutputCurrentA": 3.5,
+      "outputPowerW": 52.5,
+      "terminal": { "input": "ねじ（M3・正面）", "output": "ねじ（M3・正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/product/powersupply/PBA/PBA50F/",
+        "srcNote": "コーセルの製品ページ「PBA50F」。「生産中止（2026年10月20日）」の表示と、「PBA50F仕様（概要）」の表の機種の欄。生産中止品の一覧（https://www.cosel.com/contact/product/discontinued/）にも PBA50F モデルとして載っている。PDA50F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.7「PBA50Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.8 の外形寸法の欄 31×82×120mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.8 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.9 の外形図、直列・並列運転は p.35 の表と p.8 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA50F_24",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA50F-24",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 31, "h": 82, "d": 120 },
+    "note": "生産中止（2026年10月20日。コーセルの製品ページ）。同じページの「切替（類似）推奨品」は PDA50F と PJA50F の系列単位で、形名ごとの対応は書いていないので、後継には入れていない。PDA50F は PBA50F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログと製品ページの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 370, "text": "120〜370V DC" }
+      ],
+      "outputVoltageV": 24,
+      "outputVoltageAdjustV": { "min": 19.2, "max": 27 },
+      "ratedOutputCurrentA": 2.2,
+      "outputPowerW": 52.8,
+      "terminal": { "input": "ねじ（M3・正面）", "output": "ねじ（M3・正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/product/powersupply/PBA/PBA50F/",
+        "srcNote": "コーセルの製品ページ「PBA50F」。「生産中止（2026年10月20日）」の表示と、「PBA50F仕様（概要）」の表の機種の欄。生産中止品の一覧（https://www.cosel.com/contact/product/discontinued/）にも PBA50F モデルとして載っている。PDA50F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.7「PBA50Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.8 の外形寸法の欄 31×82×120mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.8 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.9 の外形図、直列・並列運転は p.35 の表と p.8 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA50F_36",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA50F-36",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 31, "h": 82, "d": 120 },
+    "note": "生産中止（2026年10月20日。コーセルの製品ページ）。同じページの「切替（類似）推奨品」は PDA50F と PJA50F の系列単位で、形名ごとの対応は書いていないので、後継には入れていない。PDA50F は PBA50F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログと製品ページの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 370, "text": "120〜370V DC" }
+      ],
+      "outputVoltageV": 36,
+      "outputVoltageAdjustV": { "min": 28.8, "max": 39.6 },
+      "ratedOutputCurrentA": 1.4,
+      "outputPowerW": 50.4,
+      "terminal": { "input": "ねじ（M3・正面）", "output": "ねじ（M3・正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/product/powersupply/PBA/PBA50F/",
+        "srcNote": "コーセルの製品ページ「PBA50F」。「生産中止（2026年10月20日）」の表示と、「PBA50F仕様（概要）」の表の機種の欄。生産中止品の一覧（https://www.cosel.com/contact/product/discontinued/）にも PBA50F モデルとして載っている。PDA50F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.7「PBA50Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.8 の外形寸法の欄 31×82×120mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.8 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.9 の外形図、直列・並列運転は p.35 の表と p.8 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA50F_48",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA50F-48",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 31, "h": 82, "d": 120 },
+    "note": "生産中止（2026年10月20日。コーセルの製品ページ）。同じページの「切替（類似）推奨品」は PDA50F と PJA50F の系列単位で、形名ごとの対応は書いていないので、後継には入れていない。PDA50F は PBA50F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログと製品ページの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 370, "text": "120〜370V DC" }
+      ],
+      "outputVoltageV": 48,
+      "outputVoltageAdjustV": { "min": 39, "max": 53 },
+      "ratedOutputCurrentA": 1.1,
+      "outputPowerW": 52.8,
+      "terminal": { "input": "ねじ（M3・正面）", "output": "ねじ（M3・正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/product/powersupply/PBA/PBA50F/",
+        "srcNote": "コーセルの製品ページ「PBA50F」。「生産中止（2026年10月20日）」の表示と、「PBA50F仕様（概要）」の表の機種の欄。生産中止品の一覧（https://www.cosel.com/contact/product/discontinued/）にも PBA50F モデルとして載っている。PDA50F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.7「PBA50Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.8 の外形寸法の欄 31×82×120mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.8 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.9 の外形図、直列・並列運転は p.35 の表と p.8 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA100F_3R3",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA100F-3R3",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 32, "h": 93, "d": 147 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA100F は PBA100F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 370, "text": "120〜370V DC" }
+      ],
+      "outputVoltageV": 3.3,
+      "outputVoltageAdjustV": { "min": 2.85, "max": 3.63 },
+      "ratedOutputCurrentA": 20,
+      "outputPowerW": 66,
+      "terminal": { "input": "ねじ（M4・正面）", "output": "ねじ（M4・正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA100F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.12 の表のモデルの欄に1つずつ載っているもの。PDA100F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.11「PBA100Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.12 の外形寸法の欄 32×93×147mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.12 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.13 の外形図、直列・並列運転は p.35 の表と p.12 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA100F_5",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA100F-5",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 32, "h": 93, "d": 147 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA100F は PBA100F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 370, "text": "120〜370V DC" }
+      ],
+      "outputVoltageV": 5,
+      "outputVoltageAdjustV": { "min": 4, "max": 5.5 },
+      "ratedOutputCurrentA": 20,
+      "outputPowerW": 100,
+      "terminal": { "input": "ねじ（M4・正面）", "output": "ねじ（M4・正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA100F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.12 の表のモデルの欄に1つずつ載っているもの。PDA100F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.11「PBA100Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.12 の外形寸法の欄 32×93×147mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.12 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.13 の外形図、直列・並列運転は p.35 の表と p.12 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA100F_9",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA100F-9",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 32, "h": 93, "d": 147 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA100F は PBA100F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 370, "text": "120〜370V DC" }
+      ],
+      "outputVoltageV": 9,
+      "outputVoltageAdjustV": { "min": 7.5, "max": 10 },
+      "ratedOutputCurrentA": 10.5,
+      "outputPowerW": 94.5,
+      "terminal": { "input": "ねじ（M4・正面）", "output": "ねじ（M4・正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA100F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.12 の表のモデルの欄に1つずつ載っているもの。PDA100F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.11「PBA100Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.12 の外形寸法の欄 32×93×147mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.12 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.13 の外形図、直列・並列運転は p.35 の表と p.12 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA100F_12",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA100F-12",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 32, "h": 93, "d": 147 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA100F は PBA100F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 370, "text": "120〜370V DC" }
+      ],
+      "outputVoltageV": 12,
+      "outputVoltageAdjustV": { "min": 10, "max": 13.2 },
+      "ratedOutputCurrentA": 8.5,
+      "outputPowerW": 102,
+      "terminal": { "input": "ねじ（M4・正面）", "output": "ねじ（M4・正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA100F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.12 の表のモデルの欄に1つずつ載っているもの。PDA100F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.11「PBA100Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.12 の外形寸法の欄 32×93×147mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.12 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.13 の外形図、直列・並列運転は p.35 の表と p.12 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA100F_15",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA100F-15",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 32, "h": 93, "d": 147 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA100F は PBA100F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 370, "text": "120〜370V DC" }
+      ],
+      "outputVoltageV": 15,
+      "outputVoltageAdjustV": { "min": 13.2, "max": 18 },
+      "ratedOutputCurrentA": 7,
+      "outputPowerW": 105,
+      "terminal": { "input": "ねじ（M4・正面）", "output": "ねじ（M4・正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA100F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.12 の表のモデルの欄に1つずつ載っているもの。PDA100F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.11「PBA100Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.12 の外形寸法の欄 32×93×147mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.12 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.13 の外形図、直列・並列運転は p.35 の表と p.12 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA100F_24",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA100F-24",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 32, "h": 93, "d": 147 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA100F は PBA100F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 370, "text": "120〜370V DC" }
+      ],
+      "outputVoltageV": 24,
+      "outputVoltageAdjustV": { "min": 19.2, "max": 27 },
+      "ratedOutputCurrentA": 4.5,
+      "outputPowerW": 108,
+      "terminal": { "input": "ねじ（M4・正面）", "output": "ねじ（M4・正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA100F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.12 の表のモデルの欄に1つずつ載っているもの。PDA100F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.11「PBA100Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.12 の外形寸法の欄 32×93×147mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.12 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.13 の外形図、直列・並列運転は p.35 の表と p.12 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA100F_36",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA100F-36",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 32, "h": 93, "d": 147 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA100F は PBA100F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 370, "text": "120〜370V DC" }
+      ],
+      "outputVoltageV": 36,
+      "outputVoltageAdjustV": { "min": 28.8, "max": 39.6 },
+      "ratedOutputCurrentA": 2.8,
+      "outputPowerW": 100.8,
+      "terminal": { "input": "ねじ（M4・正面）", "output": "ねじ（M4・正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA100F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.12 の表のモデルの欄に1つずつ載っているもの。PDA100F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.11「PBA100Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.12 の外形寸法の欄 32×93×147mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.12 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.13 の外形図、直列・並列運転は p.35 の表と p.12 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA100F_48",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA100F-48",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 32, "h": 93, "d": 147 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA100F は PBA100F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 370, "text": "120〜370V DC" }
+      ],
+      "outputVoltageV": 48,
+      "outputVoltageAdjustV": { "min": 39, "max": 53 },
+      "ratedOutputCurrentA": 2.1,
+      "outputPowerW": 100.8,
+      "terminal": { "input": "ねじ（M4・正面）", "output": "ねじ（M4・正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA100F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.12 の表のモデルの欄に1つずつ載っているもの。PDA100F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.11「PBA100Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.12 の外形寸法の欄 32×93×147mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.12 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.13 の外形図、直列・並列運転は p.35 の表と p.12 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA150F_3R3",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA150F-3R3",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 34, "h": 93, "d": 168 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA150F は PBA150F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 370, "text": "120〜370V DC" }
+      ],
+      "outputVoltageV": 3.3,
+      "outputVoltageAdjustV": { "min": 2.85, "max": 3.63 },
+      "ratedOutputCurrentA": 30,
+      "outputPowerW": 99,
+      "terminal": { "input": "ねじ（M4・正面）", "output": "ねじ（M4・正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA150F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.14 の表のモデルの欄に1つずつ載っているもの。PDA150F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.13「PBA150Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.14 の外形寸法の欄 34×93×168mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.14 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.15 の外形図、直列・並列運転は p.35 の表と p.14 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA150F_5",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA150F-5",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 34, "h": 93, "d": 168 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA150F は PBA150F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 370, "text": "120〜370V DC" }
+      ],
+      "outputVoltageV": 5,
+      "outputVoltageAdjustV": { "min": 4, "max": 5.5 },
+      "ratedOutputCurrentA": 30,
+      "outputPowerW": 150,
+      "terminal": { "input": "ねじ（M4・正面）", "output": "ねじ（M4・正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA150F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.14 の表のモデルの欄に1つずつ載っているもの。PDA150F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.13「PBA150Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.14 の外形寸法の欄 34×93×168mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.14 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.15 の外形図、直列・並列運転は p.35 の表と p.14 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA150F_9",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA150F-9",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 34, "h": 93, "d": 168 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA150F は PBA150F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 370, "text": "120〜370V DC" }
+      ],
+      "outputVoltageV": 9,
+      "outputVoltageAdjustV": { "min": 7.5, "max": 10 },
+      "ratedOutputCurrentA": 16.7,
+      "outputPowerW": 150.3,
+      "terminal": { "input": "ねじ（M4・正面）", "output": "ねじ（M4・正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA150F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.14 の表のモデルの欄に1つずつ載っているもの。PDA150F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.13「PBA150Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.14 の外形寸法の欄 34×93×168mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.14 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.15 の外形図、直列・並列運転は p.35 の表と p.14 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA150F_12",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA150F-12",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 34, "h": 93, "d": 168 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA150F は PBA150F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 370, "text": "120〜370V DC" }
+      ],
+      "outputVoltageV": 12,
+      "outputVoltageAdjustV": { "min": 10, "max": 13.2 },
+      "ratedOutputCurrentA": 13,
+      "outputPowerW": 156,
+      "terminal": { "input": "ねじ（M4・正面）", "output": "ねじ（M4・正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA150F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.14 の表のモデルの欄に1つずつ載っているもの。PDA150F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.13「PBA150Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.14 の外形寸法の欄 34×93×168mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.14 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.15 の外形図、直列・並列運転は p.35 の表と p.14 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA150F_15",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA150F-15",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 34, "h": 93, "d": 168 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA150F は PBA150F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 370, "text": "120〜370V DC" }
+      ],
+      "outputVoltageV": 15,
+      "outputVoltageAdjustV": { "min": 13.2, "max": 18 },
+      "ratedOutputCurrentA": 10,
+      "outputPowerW": 150,
+      "terminal": { "input": "ねじ（M4・正面）", "output": "ねじ（M4・正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA150F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.14 の表のモデルの欄に1つずつ載っているもの。PDA150F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.13「PBA150Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.14 の外形寸法の欄 34×93×168mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.14 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.15 の外形図、直列・並列運転は p.35 の表と p.14 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA150F_24",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA150F-24",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 34, "h": 93, "d": 168 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA150F は PBA150F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 370, "text": "120〜370V DC" }
+      ],
+      "outputVoltageV": 24,
+      "outputVoltageAdjustV": { "min": 19.2, "max": 27 },
+      "ratedOutputCurrentA": 6.5,
+      "outputPowerW": 156,
+      "terminal": { "input": "ねじ（M4・正面）", "output": "ねじ（M4・正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA150F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.14 の表のモデルの欄に1つずつ載っているもの。PDA150F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.13「PBA150Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.14 の外形寸法の欄 34×93×168mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.14 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.15 の外形図、直列・並列運転は p.35 の表と p.14 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA150F_36",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA150F-36",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 34, "h": 93, "d": 168 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA150F は PBA150F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 370, "text": "120〜370V DC" }
+      ],
+      "outputVoltageV": 36,
+      "outputVoltageAdjustV": { "min": 28.8, "max": 39.6 },
+      "ratedOutputCurrentA": 4.3,
+      "outputPowerW": 154.8,
+      "terminal": { "input": "ねじ（M4・正面）", "output": "ねじ（M4・正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA150F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.14 の表のモデルの欄に1つずつ載っているもの。PDA150F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.13「PBA150Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.14 の外形寸法の欄 34×93×168mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.14 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.15 の外形図、直列・並列運転は p.35 の表と p.14 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA150F_48",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA150F-48",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 34, "h": 93, "d": 168 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA150F は PBA150F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。並列運転はできない。形名の末尾にオプション記号（-N、-N1、-T、-J1 など）が付くものは、仕様や外形が変わる。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 370, "text": "120〜370V DC" }
+      ],
+      "outputVoltageV": 48,
+      "outputVoltageAdjustV": { "min": 39, "max": 53 },
+      "ratedOutputCurrentA": 3.3,
+      "outputPowerW": 158.4,
+      "terminal": { "input": "ねじ（M4・正面）", "output": "ねじ（M4・正面）" },
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA150F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.14 の表のモデルの欄に1つずつ載っているもの。PDA150F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.13「PBA150Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.14 の外形寸法の欄 34×93×168mm（W×H×D。端子台は含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.14 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜370」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.15 の外形図、直列・並列運転は p.35 の表と p.14 の「並列運転はできません」。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA300F_3R3",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA300F-3R3",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 102, "h": 42, "d": 170 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA300F は PBA300F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。形名の末尾にオプション記号が付くものは、仕様や外形が変わることがある。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 350, "text": "120〜350V DC" }
+      ],
+      "outputVoltageV": 3.3,
+      "outputVoltageAdjustV": { "min": 2.64, "max": 3.96 },
+      "ratedOutputCurrentA": 60,
+      "outputPowerW": 198,
+      "terminal": { "input": "ねじ（M4・正面）", "output": "ねじ（M4・正面）" },
+      "parallelConnection": true,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA300F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.16 の表のモデルの欄に1つずつ載っているもの。PDA300F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.15「PBA300Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.16 の外形寸法の欄 102×42×170mm（W×H×D。端子台およびねじは含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.16 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜350」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.17 の外形図、直列・並列運転は p.35 の表。定格電流の欄は AC100V 入力と AC200V 入力で同じ値で、括弧書き（ピーク電流。※3）は 24V だけ（表を画像にして確かめた）。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA300F_5",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA300F-5",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 102, "h": 42, "d": 170 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA300F は PBA300F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。形名の末尾にオプション記号が付くものは、仕様や外形が変わることがある。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 350, "text": "120〜350V DC" }
+      ],
+      "outputVoltageV": 5,
+      "outputVoltageAdjustV": { "min": 3.96, "max": 6 },
+      "ratedOutputCurrentA": 60,
+      "outputPowerW": 300,
+      "terminal": { "input": "ねじ（M4・正面）", "output": "ねじ（M4・正面）" },
+      "parallelConnection": true,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA300F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.16 の表のモデルの欄に1つずつ載っているもの。PDA300F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.15「PBA300Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.16 の外形寸法の欄 102×42×170mm（W×H×D。端子台およびねじは含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.16 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜350」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.17 の外形図、直列・並列運転は p.35 の表。定格電流の欄は AC100V 入力と AC200V 入力で同じ値で、括弧書き（ピーク電流。※3）は 24V だけ（表を画像にして確かめた）。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA300F_7R5",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA300F-7R5",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 102, "h": 42, "d": 170 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA300F は PBA300F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。形名の末尾にオプション記号が付くものは、仕様や外形が変わることがある。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 350, "text": "120〜350V DC" }
+      ],
+      "outputVoltageV": 7.5,
+      "outputVoltageAdjustV": { "min": 5.25, "max": 8.25 },
+      "ratedOutputCurrentA": 40,
+      "outputPowerW": 300,
+      "terminal": { "input": "ねじ（M4・正面）", "output": "ねじ（M4・正面）" },
+      "parallelConnection": true,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA300F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.16 の表のモデルの欄に1つずつ載っているもの。PDA300F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.15「PBA300Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.16 の外形寸法の欄 102×42×170mm（W×H×D。端子台およびねじは含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.16 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜350」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.17 の外形図、直列・並列運転は p.35 の表。定格電流の欄は AC100V 入力と AC200V 入力で同じ値で、括弧書き（ピーク電流。※3）は 24V だけ（表を画像にして確かめた）。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA300F_12",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA300F-12",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 102, "h": 42, "d": 170 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA300F は PBA300F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。形名の末尾にオプション記号が付くものは、仕様や外形が変わることがある。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 350, "text": "120〜350V DC" }
+      ],
+      "outputVoltageV": 12,
+      "outputVoltageAdjustV": { "min": 8.25, "max": 13.2 },
+      "ratedOutputCurrentA": 27,
+      "outputPowerW": 324,
+      "terminal": { "input": "ねじ（M4・正面）", "output": "ねじ（M4・正面）" },
+      "parallelConnection": true,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA300F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.16 の表のモデルの欄に1つずつ載っているもの。PDA300F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.15「PBA300Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.16 の外形寸法の欄 102×42×170mm（W×H×D。端子台およびねじは含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.16 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜350」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.17 の外形図、直列・並列運転は p.35 の表。定格電流の欄は AC100V 入力と AC200V 入力で同じ値で、括弧書き（ピーク電流。※3）は 24V だけ（表を画像にして確かめた）。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA300F_15",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA300F-15",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 102, "h": 42, "d": 170 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA300F は PBA300F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。形名の末尾にオプション記号が付くものは、仕様や外形が変わることがある。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 350, "text": "120〜350V DC" }
+      ],
+      "outputVoltageV": 15,
+      "outputVoltageAdjustV": { "min": 10.5, "max": 16.5 },
+      "ratedOutputCurrentA": 22,
+      "outputPowerW": 330,
+      "terminal": { "input": "ねじ（M4・正面）", "output": "ねじ（M4・正面）" },
+      "parallelConnection": true,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA300F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.16 の表のモデルの欄に1つずつ載っているもの。PDA300F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.15「PBA300Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.16 の外形寸法の欄 102×42×170mm（W×H×D。端子台およびねじは含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.16 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜350」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.17 の外形図、直列・並列運転は p.35 の表。定格電流の欄は AC100V 入力と AC200V 入力で同じ値で、括弧書き（ピーク電流。※3）は 24V だけ（表を画像にして確かめた）。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA300F_24",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA300F-24",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 102, "h": 42, "d": 170 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA300F は PBA300F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。定格出力電流は AC100V 入力・AC200V 入力とも 14A。カタログの AC200V 入力の欄の（16.5）A はピーク電流で、定格ではない。形名の末尾にオプション記号が付くものは、仕様や外形が変わることがある。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 350, "text": "120〜350V DC" }
+      ],
+      "outputVoltageV": 24,
+      "outputVoltageAdjustV": { "min": 16.5, "max": 26.4 },
+      "ratedOutputCurrentA": 14,
+      "outputPowerW": 336,
+      "terminal": { "input": "ねじ（M4・正面）", "output": "ねじ（M4・正面）" },
+      "parallelConnection": true,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA300F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.16 の表のモデルの欄に1つずつ載っているもの。PDA300F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.15「PBA300Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.16 の外形寸法の欄 102×42×170mm（W×H×D。端子台およびねじは含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.16 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜350」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.17 の外形図、直列・並列運転は p.35 の表。定格電流の欄は AC100V 入力と AC200V 入力で同じ値で、括弧書き（ピーク電流。※3）は 24V だけ（表を画像にして確かめた）。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA300F_36",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA300F-36",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 102, "h": 42, "d": 170 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA300F は PBA300F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。形名の末尾にオプション記号が付くものは、仕様や外形が変わることがある。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 350, "text": "120〜350V DC" }
+      ],
+      "outputVoltageV": 36,
+      "outputVoltageAdjustV": { "min": 25.2, "max": 39.6 },
+      "ratedOutputCurrentA": 9,
+      "outputPowerW": 324,
+      "terminal": { "input": "ねじ（M4・正面）", "output": "ねじ（M4・正面）" },
+      "parallelConnection": true,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA300F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.16 の表のモデルの欄に1つずつ載っているもの。PDA300F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.15「PBA300Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.16 の外形寸法の欄 102×42×170mm（W×H×D。端子台およびねじは含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.16 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜350」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.17 の外形図、直列・並列運転は p.35 の表。定格電流の欄は AC100V 入力と AC200V 入力で同じ値で、括弧書き（ピーク電流。※3）は 24V だけ（表を画像にして確かめた）。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA300F_48",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA300F-48",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 102, "h": 42, "d": 170 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA300F は PBA300F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。形名の末尾にオプション記号が付くものは、仕様や外形が変わることがある。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 350, "text": "120〜350V DC" }
+      ],
+      "outputVoltageV": 48,
+      "outputVoltageAdjustV": { "min": 38.4, "max": 56 },
+      "ratedOutputCurrentA": 7,
+      "outputPowerW": 336,
+      "terminal": { "input": "ねじ（M4・正面）", "output": "ねじ（M4・正面）" },
+      "parallelConnection": true,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA300F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.16 の表のモデルの欄に1つずつ載っているもの。PDA300F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.15「PBA300Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.16 の外形寸法の欄 102×42×170mm（W×H×D。端子台およびねじは含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.16 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜350」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.17 の外形図、直列・並列運転は p.35 の表。定格電流の欄は AC100V 入力と AC200V 入力で同じ値で、括弧書き（ピーク電流。※3）は 24V だけ（表を画像にして確かめた）。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA600F_3R3",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA600F-3R3",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 120, "h": 61, "d": 190 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA600F は PBA600F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。形名の末尾にオプション記号が付くものは、仕様や外形が変わることがある。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 350, "text": "120〜350V DC" }
+      ],
+      "outputVoltageV": 3.3,
+      "outputVoltageAdjustV": { "min": 2.64, "max": 3.96 },
+      "ratedOutputCurrentA": 120,
+      "outputPowerW": 396,
+      "terminal": { "input": "ねじ（M4・正面）", "output": "ねじ（M5・正面）" },
+      "parallelConnection": true,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA600F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.18 の表のモデルの欄に1つずつ載っているもの。PDA600F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.17「PBA600Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.18 の外形寸法の欄 120×61×190mm（W×H×D。端子台およびねじは含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.18 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜350」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.19 の外形図、直列・並列運転は p.35 の表。定格電流の欄は AC100V 入力と AC200V 入力で同じ値で、括弧書き（ピーク電流。※3）は 24V だけ（表を画像にして確かめた）。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA600F_5",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA600F-5",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 120, "h": 61, "d": 190 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA600F は PBA600F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。形名の末尾にオプション記号が付くものは、仕様や外形が変わることがある。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 350, "text": "120〜350V DC" }
+      ],
+      "outputVoltageV": 5,
+      "outputVoltageAdjustV": { "min": 3.96, "max": 6 },
+      "ratedOutputCurrentA": 120,
+      "outputPowerW": 600,
+      "terminal": { "input": "ねじ（M4・正面）", "output": "ねじ（M5・正面）" },
+      "parallelConnection": true,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA600F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.18 の表のモデルの欄に1つずつ載っているもの。PDA600F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.17「PBA600Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.18 の外形寸法の欄 120×61×190mm（W×H×D。端子台およびねじは含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.18 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜350」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.19 の外形図、直列・並列運転は p.35 の表。定格電流の欄は AC100V 入力と AC200V 入力で同じ値で、括弧書き（ピーク電流。※3）は 24V だけ（表を画像にして確かめた）。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA600F_7R5",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA600F-7R5",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 120, "h": 61, "d": 190 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA600F は PBA600F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。形名の末尾にオプション記号が付くものは、仕様や外形が変わることがある。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 350, "text": "120〜350V DC" }
+      ],
+      "outputVoltageV": 7.5,
+      "outputVoltageAdjustV": { "min": 5.25, "max": 8.25 },
+      "ratedOutputCurrentA": 80,
+      "outputPowerW": 600,
+      "terminal": { "input": "ねじ（M4・正面）", "output": "ねじ（M5・正面）" },
+      "parallelConnection": true,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA600F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.18 の表のモデルの欄に1つずつ載っているもの。PDA600F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.17「PBA600Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.18 の外形寸法の欄 120×61×190mm（W×H×D。端子台およびねじは含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.18 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜350」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.19 の外形図、直列・並列運転は p.35 の表。定格電流の欄は AC100V 入力と AC200V 入力で同じ値で、括弧書き（ピーク電流。※3）は 24V だけ（表を画像にして確かめた）。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA600F_12",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA600F-12",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 120, "h": 61, "d": 190 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA600F は PBA600F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。形名の末尾にオプション記号が付くものは、仕様や外形が変わることがある。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 350, "text": "120〜350V DC" }
+      ],
+      "outputVoltageV": 12,
+      "outputVoltageAdjustV": { "min": 8.25, "max": 13.2 },
+      "ratedOutputCurrentA": 53,
+      "outputPowerW": 636,
+      "terminal": { "input": "ねじ（M4・正面）", "output": "ねじ（M5・正面）" },
+      "parallelConnection": true,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA600F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.18 の表のモデルの欄に1つずつ載っているもの。PDA600F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.17「PBA600Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.18 の外形寸法の欄 120×61×190mm（W×H×D。端子台およびねじは含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.18 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜350」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.19 の外形図、直列・並列運転は p.35 の表。定格電流の欄は AC100V 入力と AC200V 入力で同じ値で、括弧書き（ピーク電流。※3）は 24V だけ（表を画像にして確かめた）。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA600F_15",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA600F-15",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 120, "h": 61, "d": 190 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA600F は PBA600F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。形名の末尾にオプション記号が付くものは、仕様や外形が変わることがある。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 350, "text": "120〜350V DC" }
+      ],
+      "outputVoltageV": 15,
+      "outputVoltageAdjustV": { "min": 10.5, "max": 16.5 },
+      "ratedOutputCurrentA": 43,
+      "outputPowerW": 645,
+      "terminal": { "input": "ねじ（M4・正面）", "output": "ねじ（M5・正面）" },
+      "parallelConnection": true,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA600F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.18 の表のモデルの欄に1つずつ載っているもの。PDA600F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.17「PBA600Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.18 の外形寸法の欄 120×61×190mm（W×H×D。端子台およびねじは含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.18 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜350」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.19 の外形図、直列・並列運転は p.35 の表。定格電流の欄は AC100V 入力と AC200V 入力で同じ値で、括弧書き（ピーク電流。※3）は 24V だけ（表を画像にして確かめた）。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA600F_24",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA600F-24",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 120, "h": 61, "d": 190 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA600F は PBA600F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。定格出力電流は AC100V 入力・AC200V 入力とも 27A。カタログの AC200V 入力の欄の（31）A はピーク電流で、定格ではない。形名の末尾にオプション記号が付くものは、仕様や外形が変わることがある。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 350, "text": "120〜350V DC" }
+      ],
+      "outputVoltageV": 24,
+      "outputVoltageAdjustV": { "min": 16.5, "max": 26.4 },
+      "ratedOutputCurrentA": 27,
+      "outputPowerW": 648,
+      "terminal": { "input": "ねじ（M4・正面）", "output": "ねじ（M5・正面）" },
+      "parallelConnection": true,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA600F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.18 の表のモデルの欄に1つずつ載っているもの。PDA600F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.17「PBA600Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.18 の外形寸法の欄 120×61×190mm（W×H×D。端子台およびねじは含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.18 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜350」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.19 の外形図、直列・並列運転は p.35 の表。定格電流の欄は AC100V 入力と AC200V 入力で同じ値で、括弧書き（ピーク電流。※3）は 24V だけ（表を画像にして確かめた）。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA600F_36",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA600F-36",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 120, "h": 61, "d": 190 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA600F は PBA600F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。形名の末尾にオプション記号が付くものは、仕様や外形が変わることがある。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 350, "text": "120〜350V DC" }
+      ],
+      "outputVoltageV": 36,
+      "outputVoltageAdjustV": { "min": 25.2, "max": 39.6 },
+      "ratedOutputCurrentA": 18,
+      "outputPowerW": 648,
+      "terminal": { "input": "ねじ（M4・正面）", "output": "ねじ（M5・正面）" },
+      "parallelConnection": true,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA600F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.18 の表のモデルの欄に1つずつ載っているもの。PDA600F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.17「PBA600Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.18 の外形寸法の欄 120×61×190mm（W×H×D。端子台およびねじは含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.18 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜350」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.19 の外形図、直列・並列運転は p.35 の表。定格電流の欄は AC100V 入力と AC200V 入力で同じ値で、括弧書き（ピーク電流。※3）は 24V だけ（表を画像にして確かめた）。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "PWR_COSEL_PBA600F_48",
+    "category": "power",
+    "maker": "コーセル",
+    "model": "PBA600F-48",
+    "series": "PBA",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "dims": { "w": 120, "h": 61, "d": 190 },
+    "note": "コーセルの生産中止品の一覧に載っている（中止の時期は一覧に無い）。PDA600F は PBA600F と同一外形で、取付穴の互換性がある（PDA シリーズのカタログ）。PDA のカタログの仕様の表に DC 入力の範囲は無いので、DC で給電しているときは確かめる。形名の末尾にオプション記号が付くものは、仕様や外形が変わることがある。",
+    "specs": {
+      "powerType": "DC電源",
+      "inputRanges": [
+        { "kind": "交流", "phases": 1, "minV": 85, "maxV": 264, "text": "85〜264V AC" },
+        { "kind": "直流", "minV": 120, "maxV": 350, "text": "120〜350V DC" }
+      ],
+      "outputVoltageV": 48,
+      "outputVoltageAdjustV": { "min": 38.4, "max": 56 },
+      "ratedOutputCurrentA": 13,
+      "outputPowerW": 624,
+      "terminal": { "input": "ねじ（M4・正面）", "output": "ねじ（M5・正面）" },
+      "parallelConnection": true,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/contact/product/discontinued/",
+        "srcNote": "コーセル「生産中止品」の一覧の PBA600F モデルの行。形名は コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.18 の表のモデルの欄に1つずつ載っているもの。PDA600F の外形・取付穴の互換は、PDA・PDW シリーズのカタログ（https://www.cosel.com/tool/tag/pdf/SFJ_PDA-PDW.pdf）p.17「PBA600Fと同一外形、取付穴互換性あり」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.18 の外形寸法の欄 120×61×190mm（W×H×D。端子台およびねじは含まない）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.cosel.com/tool/tag/pdf/SFJ_PBA-PBW.pdf",
+        "srcNote": "コーセル PBA・PBW シリーズのカタログ（SFJ_PBA-PBW.pdf。2026年2月5日版。全35ページ） p.18 の仕様の表：入力の電圧「AC85〜264 1φ or DC120〜350」、定格電圧、電圧可変範囲、定格電流、最大出力電力。カタログは、これより低い入力（AC50V、DC70V から）にも条件つきで対応すると書いているが、範囲には入れていない。端子は p.19 の外形図、直列・並列運転は p.35 の表。定格電流の欄は AC100V 入力と AC200V 入力で同じ値で、括弧書き（ピーク電流。※3）は 24V だけ（表を画像にして確かめた）。出力を下げ始める温度は取付の向きとケースカバーで変わる（p.34 のグラフ）ので登録していない。",
+        "checkedAt": "2026-12-20"
+      }
+    }
   }
 ]
