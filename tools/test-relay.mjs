@@ -192,8 +192,61 @@ const PANA_HC_TABLES = [
 // 1c〜3c は接点材質の記号 -F が末尾に付き、4c には付かない（カタログ p.1 の形名の説明と、どの表も同じ）
 const PANA_HC_MODELS = PANA_HC_TABLES.flatMap(({ heads, coils, tail }) => coils.flatMap((c) => heads.map((h) => `${h}-${c}${tail}${h[2] === '4' ? '' : '-F'}`)));
 const PANA_IDS = [...PANA_HC_MODELS, 'HJ2-L-DC12V'].map((m) => `PANA-${m}`);
-const WANT_IDS = [...FIRST_IDS, ...MIT_OLD_IDS, ...MIT_NEW_IDS, ...HH_IDS, ...IDEC_IDS, ...RN_IDS, ...RN_AUX_IDS, ...HH2_IDS, ...PANA_IDS];
-check(`登録は ${WANT_IDS.length} 件（D110 の4件・MM2XP-JE・三菱の旧形 ${MIT_OLD_IDS.length} 件・代替 ${MIT_NEW_IDS.length} 件・富士 HH63/HH64 ${HH_IDS.length} 件・代替の IDEC RH ${IDEC_IDS.length} 件・富士 RN ${RN_IDS.length} 件・補助接点付 ${RN_AUX_IDS.length} 件・富士 HH22P/HH23P 特殊品 ${HH2_IDS.length} 件・パナソニック HC/HJ ${PANA_IDS.length} 件）で、id は宣言どおり（登録順）`,
+/**
+ * パナソニック HL・HJ・HG・HP リレーの、プラグイン端子の表（D120。2026-12-20 に読んだ）。
+ * - HL：カタログ ds_61C03_en_hl p.2 の表1・2。プリント板形（表3・4）と TM形（表5）は、盤のソケットに差す品ではないので登録していない
+ * - HJ：カタログ ASCTB6E p.2・3 の全表（どれもプラグイン端子）
+ * - HG：カタログ ds_61C08_en_hg p.2 の表。HP：カタログ ds_61C07_en_hp p.2 の表1・2。TM形と直付け形（表3・4）は登録していない
+ * - HG・HP の AC6V・AC12V・DC6V はカタログの表に無く、品番ページだけにある（`page: true`）。受注終了も 2008年5月31日で、
+ *   表にある電圧の 2012年8月31日と違う
+ * コイルは [型式の綴り, 登録する表記, 品番の電圧の桁]。品番の桁まで書き写すのは、note の品番と型式の取り違えを止めるため
+ * （現物には品番だけが書かれていることがあり、品番がずれると別の電圧の品を指す）。
+ */
+const same = (v, digit) => [v, v, digit];
+const HL_COILS = [same('AC6V', 0), same('AC12V', 1), same('AC24V', 2), same('AC48V', 3), ['AC100V', 'AC100/110V', 4], ['AC120V', 'AC110/120V', 6],
+  ['AC200V', 'AC200/220V', 5], ['AC240V', 'AC220/240V', 8], same('DC6V', 0), same('DC12V', 1), same('DC24V', 2), same('DC48V', 3), ['DC100V', 'DC100/110V', 4]];
+const HJ_DC = [same('DC12V', 1), same('DC24V', 2), same('DC48V', 3), ['DC110V', 'DC100/110V', 9]];
+const HJ_AC_HIGH = [['AC100V', 'AC100/110V', 4], ['AC120V', 'AC110/120V', 6], ['AC200V', 'AC200/220V', 5], same('AC220/240V', 8)];
+const HJ_AC = [same('AC12V', 1), same('AC24V', 2), same('AC48V', 3), ...HJ_AC_HIGH];
+const HJ_TEST = [HJ_DC[0], HJ_DC[1], HJ_AC_HIGH[0], HJ_AC_HIGH[2]];
+const HG_COILS = [same('AC24V', 2), same('AC48V', 3), same('AC100V', 4), same('AC115V', 7), same('AC200V', 5), same('AC220V', 8), same('AC240V', 9),
+  same('DC12V', 1), same('DC24V', 2), same('DC48V', 3), same('DC100V', 4), same('DC110V', 6), same('DC200V', 5)];
+const HP_COILS = HG_COILS.filter(([v]) => v !== 'DC200V');
+const PAGE_COILS = [same('AC6V', 0), same('AC12V', 1), same('DC6V', 0)];
+const PANA_PLUGIN_TABLES = [
+  { s: 'HL', poles: [1, 2], mark: '-H', coils: HL_COILS, tail: '-F' },
+  { s: 'HL', poles: [1, 2], mark: '-L', coils: HL_COILS, tail: '-F', lamp: true },
+  ...['-6', ''].flatMap((au) => [false, true].flatMap((lamp) => [
+    { s: 'HJ', poles: [2, 4], mark: lamp ? '-L' : '', coils: [...HJ_DC, ...HJ_AC], tail: au, lamp },
+    { s: 'HJ', poles: [2, 4], mark: lamp ? '-L' : '', coils: HJ_DC, tail: `-D${au}`, lamp, diode: true },
+    { s: 'HJ', poles: [2, 4], mark: lamp ? '-L' : '', coils: HJ_AC_HIGH, tail: `-R${au}`, lamp },
+  ])),
+  { s: 'HJ', poles: [2, 4], mark: '-T', coils: HJ_TEST, tail: '', button: true },
+  { s: 'HJ', poles: [2, 4], mark: '-L-T', coils: HJ_TEST, tail: '', lamp: true, button: true },
+  { s: 'HG', poles: [2, 3, 4], mark: '', coils: HG_COILS, tail: '-F' },
+  { s: 'HG', poles: [2, 3, 4], mark: '', coils: PAGE_COILS, tail: '-F', page: true },
+  { s: 'HP', poles: [2, 3, 4], mark: '', coils: HP_COILS, tail: '' },
+  // 表示灯付に AC48V は無い
+  { s: 'HP', poles: [2, 3, 4], mark: '-L', coils: HP_COILS.filter(([v]) => v !== 'AC48V'), tail: '', lamp: true },
+  { s: 'HP', poles: [2, 3, 4], mark: '', coils: PAGE_COILS, tail: '', page: true },
+  { s: 'HP', poles: [2, 3, 4], mark: '-L', coils: PAGE_COILS, tail: '', lamp: true, page: true },
+];
+const panaPartNo = (t, pole, coil, digit) => {
+  const acdc = coil.startsWith('AC') ? 1 : 2;
+  const lamp = t.lamp ? '06' : '';
+  if (t.s === 'HL') return `AP5${acdc}${pole}${digit}${lamp}F`;
+  if (t.s === 'HG') return `AP6${acdc}${pole}${digit}F`;
+  if (t.s === 'HP') return `AW5${acdc}${pole}${digit}${lamp}${pole === 4 ? 'F' : ''}`;
+  const kind = t.button ? 2 : t.diode ? 9 : t.tail.startsWith('-R') ? 8 : 3;
+  return `AHJ${kind}${acdc}${pole}${digit}${lamp}${t.tail.endsWith('-6') ? '30' : ''}`;
+};
+// HP は 4c だけ接点材質の記号 -F が付く（カタログ p.1 の形名の説明と、どの表も同じ）
+const PANA_PLUGIN = PANA_PLUGIN_TABLES.flatMap((t) => t.poles.flatMap((pole) => t.coils.map(([v, coil, digit]) => ({
+  ...t, pole, coil, partNo: panaPartNo(t, pole, v, digit), model: `${t.s}${pole}${t.mark}-${v}${t.tail}${t.s === 'HP' && pole === 4 ? '-F' : ''}`,
+})))).filter((x) => x.model !== 'HJ2-L-DC12V'); // 先に PANA_IDS で登録した1件
+const PANA_PLUGIN_IDS = PANA_PLUGIN.map((x) => `PANA-${x.model}`);
+const WANT_IDS = [...FIRST_IDS, ...MIT_OLD_IDS, ...MIT_NEW_IDS, ...HH_IDS, ...IDEC_IDS, ...RN_IDS, ...RN_AUX_IDS, ...HH2_IDS, ...PANA_IDS, ...PANA_PLUGIN_IDS];
+check(`登録は ${WANT_IDS.length} 件（D110 の4件・MM2XP-JE・三菱の旧形 ${MIT_OLD_IDS.length} 件・代替 ${MIT_NEW_IDS.length} 件・富士 HH63/HH64 ${HH_IDS.length} 件・代替の IDEC RH ${IDEC_IDS.length} 件・富士 RN ${RN_IDS.length} 件・補助接点付 ${RN_AUX_IDS.length} 件・富士 HH22P/HH23P 特殊品 ${HH2_IDS.length} 件・パナソニック HC/HJ ${PANA_IDS.length} 件・HL/HJ/HG/HP ${PANA_PLUGIN_IDS.length} 件）で、id は宣言どおり（登録順）`,
   JSON.stringify(all.map((d) => d.id)) === JSON.stringify(WANT_IDS),
   `宣言に無い: ${all.map((d) => d.id).filter((id) => !WANT_IDS.includes(id)).join('・')} ／ data に無い: ${WANT_IDS.filter((id) => !byId.has(id)).join('・')}`);
 check('5件がそろっている（以下の検査の前提）', !!(SH_4A && SH_2A2B && SCH4XG && MY4ZN && MM2XP));
@@ -219,15 +272,15 @@ check('5件がそろっている（以下の検査の前提）', !!(SH_4A && SH_
   // 型式単位のレコードは、候補の条件に使う3つ（取付・コイル・接点）を必ず持つ。欠けると黙って0件になる。
   // 例外は、銘板の情報だけで登録した MM2XP-JE（上の検査が、持たないことを確かめている）と、資料に適用ソケットの無い
   // 富士 HH22P・HH23P の特殊品（下の検査が、接点とコイルを持ち取付だけを持たないことを確かめている）。どれも id で名指しで外す。
-  // パナソニック HC・HJ も取付を持たない（理由は下の「パナソニック HC・HJ」の検査）
-  const single = all.filter((d) => !isSeriesScope(d) && d !== MM2XP && !HH2_IDS.includes(d.id) && !PANA_IDS.includes(d.id));
+  // パナソニック HC・HJ・HL・HG・HP も取付を持たない（理由は下の「パナソニック HC・HJ」の検査）
+  const single = all.filter((d) => !isSeriesScope(d) && d !== MM2XP && !HH2_IDS.includes(d.id) && !PANA_IDS.includes(d.id) && !PANA_PLUGIN_IDS.includes(d.id));
   const bad = single.filter((d) => {
     const s = d.specs || {};
     const mounts = [Array.isArray(s.sockets) && s.sockets.length > 0, Array.isArray(s.mountHolePatterns) && s.mountHolePatterns.length > 0]
       .filter(Boolean).length;
     return !contactsOf(d) || typeof s.coilVoltage !== 'string' || !s.coilVoltage || mounts !== 1;
   });
-  check(`型式単位の ${single.length} 件（MM2XP-JE・富士 HH22P/HH23P 特殊品・パナソニック HC/HJ を除く）はすべて、接点の数 a・b・c（整数）・コイルの表記・取付の形（適用ソケットか取付穴のどちらか一方）を持つ`,
+  check(`型式単位の ${single.length} 件（MM2XP-JE・富士 HH22P/HH23P 特殊品・パナソニック HC/HJ/HL/HG/HP を除く）はすべて、接点の数 a・b・c（整数）・コイルの表記・取付の形（適用ソケットか取付穴のどちらか一方）を持つ`,
     single.length === 3 + HH_IDS.length + IDEC_IDS.length + RN_IDS.length + RN_AUX_IDS.length && bad.length === 0, bad.map((d) => d.model).join('・'));
   const series = all.filter(isSeriesScope);
   // 三菱の SR 系は、形名だけではコイル電圧と接点の構成が決まらない（仕様ページの接点構成が複数・コイル電圧の記載なし）ので
@@ -391,9 +444,62 @@ check('5件がそろっている（以下の検査の前提）', !!(SH_4A && SH_
       || ['model', 'specs'].some((e) => d.evidence?.[e]?.state !== 'verified'
         || !/^https:\/\/(mediap\.industry\.panasonic\.eu|industry\.panasonic\.com)\//.test(d.evidence[e].srcUrl));
   });
-  const inData = all.filter((d) => d.maker === 'パナソニック');
+  const inData = all.filter((d) => d.maker === 'パナソニック' && !PANA_PLUGIN_IDS.includes(d.id));
   check(`パナソニック HC・HJ の ${PANA_IDS.length} 件は受注終了で、後継と取付を持たず（候補 0 件）、代替なしを note に持つ（接点・コイル・極性の有無は型式の記号と一致。宣言に無いパナソニック 0 件）`,
     PANA_IDS.length === 330 && bad.length === 0 && inData.length === PANA_IDS.length, bad.slice(0, 10).join('・'));
+}
+
+{
+  /*
+   * パナソニック HL・HJ・HG・HP（D120）。`sockets` を持たせない理由は上の HC・HJ と同じ。
+   * 値は資料（カタログの仕様の表・外形図・接続図）からの書き写しで、data からは作らない。
+   */
+  const rated = (...v) => v.map((x) => `${x}（抵抗負荷）`);
+  const RATING = {
+    // HL 2c の 250V AC は、カタログの容量の欄に無く、寿命の欄と品番ページの定格制御容量にある
+    HL: { 1: rated('AC125V 15A', 'AC250V 10A'), 2: rated('AC125V 10A', 'AC250V 10A') },
+    HJ: { 2: rated('AC250V 7A', 'DC30V 7A'), 4: rated('AC250V 5A', 'DC30V 5A') },
+    HG: { 2: rated('AC250V 20A'), 3: rated('AC250V 20A'), 4: rated('AC250V 20A') },
+    HP: { 2: rated('AC250V 10A'), 3: rated('AC250V 10A'), 4: rated('AC250V 10A') },
+  };
+  const DIMS = {
+    HL: () => [20.8, 27.2, 41.75],
+    HJ: (x) => [21.5, 28, x.button ? 43.8 : 40.8],
+    HG: (x) => [{ 2: 34, 3: 50, 4: 68 }[x.pole], 36, 64.5],
+    HP: (x) => [{ 2: 25, 3: 38, 4: 50 }[x.pole], 36, 51],
+  };
+  // (+)・(−) の端子番号。HP の極性の表は LED（直流 48V まで）のもので、ネオンランプ（100V 以上）の接続図に極性は無い
+  const polarityOf = (x) => {
+    if (!x.coil.startsWith('DC') || x.page) return undefined;
+    const pin = x.s === 'HL' && x.lamp ? [8, 7]
+      : x.s === 'HJ' && (x.lamp || x.diode) ? [14, 13]
+        : x.s === 'HP' && x.lamp && Number(x.coil.match(/\d+/)[0]) <= 48 ? { 2: [7, 2], 3: [10, 2], 4: [10, 1] }[x.pole] : null;
+    return pin ? `(+)(−) の表示あり（${pin[0]} が (+)、${pin[1]} が (−)）` : undefined;
+  };
+  // 「数字6桁＋英大文字」の品番（表示灯付の HL と HP 4c）は、verify-data の社内ロット番号の書式の検査に当たる。検査を緩めず、
+  // 品番を note に書かない。出典の品番ページの URL（小文字）で1件ずつたどれる
+  const lotLike = (no) => /\d{6,}[A-Z]/.test(no);
+  const bad = PANA_PLUGIN.filter((x) => {
+    const d = byId.get(`PANA-${x.model}`);
+    const s = d?.specs ?? {};
+    const dims = x.page ? undefined : DIMS[x.s](x);
+    const end = x.s === 'HL' || x.s === 'HJ' ? '受注終了：2018年9月末' : x.page ? '受注終了：2008年5月31日' : '受注終了：2012年8月31日';
+    const none = x.s === 'HL' || x.s === 'HJ' ? '代替商品・代替品番は「なし」' : '代替推奨品は「ございません」';
+    return !d || d.model !== x.model || d.maker !== 'パナソニック' || d.series !== `${x.s}リレー` || d.discontinued !== true || 'successorId' in d
+      || 'sockets' in s || 'mountHolePatterns' in s
+      || JSON.stringify(s.contacts) !== JSON.stringify({ a: 0, b: 0, c: x.pole }) || s.coilVoltage !== x.coil
+      || JSON.stringify(s.contactRating) !== JSON.stringify(RATING[x.s][x.pole]) || s.coilPolarity !== polarityOf(x)
+      || JSON.stringify(d.dims && [d.dims.w, d.dims.h, d.dims.d]) !== JSON.stringify(dims)
+      || d.note.includes('品番 ') === lotLike(x.partNo) || (!lotLike(x.partNo) && !d.note.includes(`（品番 ${x.partNo}）`)) || !d.note.includes(end) || !d.note.includes(none)
+      || ['model', 'specs'].some((e) => d.evidence?.[e]?.state !== 'verified'
+        || !(x.page ? d.evidence[e].srcUrl === `https://industry.panasonic.com/jp/ja/products/control/relay/general/number/${x.partNo.toLowerCase()}`
+          : d.evidence[e].srcUrl.startsWith(`https://mediap.industry.panasonic.eu/assets/download-files/import/ds_${x.s.toLowerCase()}_en_discon`)));
+  });
+  const count = (s) => PANA_PLUGIN.filter((x) => x.s === s).length;
+  const inData = all.filter((d) => d.maker === 'パナソニック' && !PANA_IDS.includes(d.id));
+  check(`パナソニック HL ${count('HL')}・HJ ${count('HJ')}・HG ${count('HG')}・HP ${count('HP')} 件は受注終了で、後継と取付を持たず（候補 0 件）、接点・コイル・容量・極性・外形・品番（ロット番号の書式に当たる ${PANA_PLUGIN.filter((x) => lotLike(x.partNo)).length} 件は書かない）・受注終了日が資料の書き写しと一致する（宣言に無いパナソニック 0 件）`,
+    count('HL') === 52 && count('HJ') === 167 && count('HG') === 48 && count('HP') === 87 && new Set(PANA_PLUGIN_IDS).size === 354
+      && bad.length === 0 && inData.length === PANA_PLUGIN.length, bad.slice(0, 10).map((x) => x.model).join('・'));
 }
 
 /** 全型式で段を作る。例外（`todoOrder` の抜けなど）はここで1回だけ拾う */
@@ -420,7 +526,7 @@ for (const m of all) for (const t of Object.keys(edges)) for (const c of tiersBy
  * - MY4ZN DC24 はソケット形で、SH-4/G は取付穴形（取付の形が違う）
  * - SCH4XG と三菱の SR 系はシリーズ単位で、コアが基準にも候補にもしない（`computeCompatibles`・`tiersOf`）
  * - 富士 HH22P・HH23P の特殊品は取付の値を持たないので、コイルと接点が同じ形式どうしも出ない
- * - パナソニック HC・HJ も取付の値を持たないので出ない（持たせない理由は上の検査）
+ * - パナソニック HC・HJ・HL・HG・HP も取付の値を持たないので出ない（持たせない理由は上の検査）
  * - MM2XP-JE は取付と接点の値を持たないので、どの組でも候補の条件を満たさない（値が片方に無い組は出さない）
  * 型式が増えて本数が変わったら、この期待値を理由ごと直す。
  */

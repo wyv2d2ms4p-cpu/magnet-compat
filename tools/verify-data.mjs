@@ -1286,16 +1286,26 @@ check(`modelScope は宣言された値だけ（宣言 ${MODEL_SCOPES.length} �
 // ---- 追加: 絶縁変換器の機種の記号だけの生産終了の行 ------------------------
 
 /**
+ * 代替の無い行の出典が引くべき、メーカーの資料の言葉（資料ごとに欄の名前と記号が違う）。
+ * メーカーごとに分けるのは、別のメーカーの言葉で通ってしまう行を作らないため。ここに無いメーカーは落とす。
+ * エムティティの MS3330 だけは欄が空欄で、同社の製品ページの「後継機種: なし」まで確かめて代替なしとした。
+ */
+const ISO_NO_ALT_PHRASES = {
+  富士電機: ['代替機種の欄は「-」'],
+  エムティティ: ['代替機種の欄は「－」', '後継機種の欄は「無し」', '代替機種の欄は空欄で、製品ページ（https://mtt.co.jp/?s=MS3330）に「後継機種: なし」'],
+};
+
+/**
  * 絶縁変換器のシリーズ単位の行（D120 追記13）が、代替の記号の案内だけを持つことの検査。
  *
  * - 信号・電源のキーを持たせない。機種の記号からは決まらない値で、入れると②で確かめた仕様に見える
  * - `successorId` を持たせない。後継品の欄は「その型式を発注すればよい」と読まれる
- * - 代替の無い行はキーごと省く（0番兵と同じ考え方）。省いた行は、一覧の欄が「-」だったことを出典に書く。
+ * - 代替の無い行はキーごと省く（0番兵と同じ考え方）。省いた行は、一覧の欄が「-」だったことを出典に書く（言葉は上の表）。
  *   書かないと、付け忘れと見分けられない
  * - 逆に、型式ごとのレコードが `altSeries` を持つのも落とす（画面のどこにも出ず、黙って埋もれる）
  */
 const isoSeries = dataRecords.filter((r) => r.category === 'insulation' && r.modelScope === 'series');
-check(`絶縁変換器の機種の記号だけの行 ${isoSeries.length} 件は、生産終了で、代替の記号（無い行は「欄が -」の出典）と時期だけを持ち、後継も信号も持たない`, (fail) => {
+check(`絶縁変換器の機種の記号だけの行 ${isoSeries.length} 件は、生産終了で、代替の記号（無い行は、資料の欄が「-」「無し」などだった旨の出典）と時期だけを持ち、後継も信号も持たない`, (fail) => {
   if (!isoSeries.length) fail('シリーズ単位の行が1件も無い … 対象0件のまま PASS しないよう落とす');
   for (const r of isoSeries) {
     const at = `${r.id} (${r.model})`;
@@ -1305,7 +1315,8 @@ check(`絶縁変換器の機種の記号だけの行 ${isoSeries.length} 件は�
     if (extra.length) fail(`${at}: specs に ${extra.join('・')} を持つ … 機種の記号からは決まらない`);
     const alt = r.specs?.altSeries;
     if (alt === undefined) {
-      if (!r.evidence?.specs?.srcNote?.includes('代替機種の欄は「-」')) fail(`${at}: 代替の記号も、欄が「-」だった旨の出典も無い`);
+      const words = ISO_NO_ALT_PHRASES[r.maker] ?? [];
+      if (!words.some((w) => r.evidence?.specs?.srcNote?.includes(w))) fail(`${at}: 代替の記号も、代替の欄が「-」「無し」などだった旨の出典も無い`);
     } else if (typeof alt !== 'string' || DISCONTINUED_SERIES.ABSENT.includes(alt.trim())) {
       fail(`${at}: altSeries=${JSON.stringify(alt)} … 代替が無い行はキーごと省く`);
     }
