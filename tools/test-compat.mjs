@@ -42,6 +42,7 @@ import { num, normLoose } from '../src/core/util.mjs';
 import { servoSupplyPhases } from '../src/categories/drive.mjs';
 import { comparedQuantity } from '../src/categories/contactor.mjs';
 import '../src/categories/thermal.mjs';
+import { FUJI_ADDED, FUJI_G2P, FUJI_P, FUJI_RATINGS } from './fuji-inverter-tables.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -111,13 +112,20 @@ const g2 = all.filter((d) => d.series === 'FRENIC-MEGA G2');
 const vf5100h = all.filter((d) => d.series === 'VF5100H');
 const vs616g5 = all.filter((d) => d.series === 'VS-616G5');
 const NAMEPLATE_ONLY = ['CIMR-G7A45P5', 'CIMR-G7A4015'];
+/**
+ * 富士電機の表から登録した型式（D120 追記29）。件数は表の書き写し（`fuji-inverter-tables.mjs`）から取り、data からは数えない。
+ * 定格・後継・候補は `test-fuji-inverters.mjs` が見る。ここでは、全体の件数と「旧機種は電流を持たない・候補は後継1件・
+ * 発売中の候補に混ざらない」などの全機種に掛かる検査の対象に含める。
+ */
+const g2p = all.filter((d) => d.series === 'FRENIC-MEGA G2P');
+const fujiOld = legacy.filter((d) => d.maker === '富士電機');
 const nameplateOnly = current.filter((d) => NAMEPLATE_ONLY.includes(d.model));
-const rated = current.filter((d) => !NAMEPLATE_ONLY.includes(d.model) && !f800.includes(d));
+const rated = current.filter((d) => !NAMEPLATE_ONLY.includes(d.model) && !f800.includes(d) && !g2p.includes(d));
 
-check('現行品の内訳が FR-E800 40件・FR-D800 30件・FR-A800 41件・FR-F800 41件・FRENIC-MEGA G2 2件・VF5100H 2件・VS-616G5 1件・銘板の容量だけの2件で、FR-F800 と銘板の容量だけの型式を除く全件が定格出力電流と定格容量を持つ',
-  all.length === 658 && current.length === 159 && f800.length === 41 && e800.length === 40 && d800.length === 30 && a800.length === 41 && g2.length === 2 && vf5100h.length === 2 && vs616g5.length === 1
+check(`現行品の内訳が FR-E800 40件・FR-D800 30件・FR-A800 41件・FR-F800 41件・写真の FRENIC-MEGA G2 2件・富士電機の表の代替 ${FUJI_ADDED.current}件・VF5100H 2件・VS-616G5 1件・銘板の容量だけの2件で、FR-F800・FRENIC-MEGA G2P と銘板の容量だけの型式を除く全件が定格出力電流と定格容量を持つ`,
+  all.length === 658 + FUJI_ADDED.old + FUJI_ADDED.current && current.length === 159 + FUJI_ADDED.current && f800.length === 41 && e800.length === 40 && d800.length === 30 && a800.length === 41 && ['FRN0.75G2S-4J', 'FRN7.5G2S-4J'].every((m) => byModel.has(m)) && vf5100h.length === 2 && vs616g5.length === 1
   && nameplateOnly.length === 2
-  && rated.length === 116 && rated.every((d) => hasSpec(d, 'ratedCurrentA') && hasSpec(d, 'ratedCapacityKVA')),
+  && rated.length === 116 + FUJI_ADDED.current - FUJI_G2P.length && g2p.length === FUJI_G2P.length && rated.every((d) => hasSpec(d, 'ratedCurrentA') && hasSpec(d, 'ratedCapacityKVA')),
   `全 ${all.length} / 現行 ${current.length} / E800 ${e800.length} / D800 ${d800.length} / A800 ${a800.length} / F800 ${f800.length} / G2 ${g2.length} / VF5100H ${vf5100h.length} / VS-616G5 ${vs616g5.length} / 銘板の容量だけ ${nameplateOnly.length} / 欠け `
   + rated.filter((d) => !hasSpec(d, 'ratedCurrentA') || !hasSpec(d, 'ratedCapacityKVA')).map((d) => d.model).join(' '));
 
@@ -180,10 +188,10 @@ const f500 = legacy.filter((d) => ['FREQROL-F500', 'FREQROL-F500L'].includes(d.s
 const v500 = legacy.filter((d) => ['FREQROL-V500', 'FREQROL-V500L'].includes(d.series));
 const inv500 = legacy.filter((d) => ['FREQROL-A500', 'FREQROL-A500L', 'FREQROL-E500', 'FREQROL-S500', 'FREQROL-S500E'].includes(d.series));
 const kwFromName = [...legacy.filter((d) => ['FREQROL-D700', 'FREQROL-A700', 'FREQROL-F700PJ', 'FREQROL-F700', 'FREQROL-F700P', 'FREQROL-A200E', 'FREQROL-Z200'].includes(d.series)), ...inv500];
-check('旧機種499件は定格出力電流・定格容量をキーごと持たない。適用モータ容量は FR-E700 30件・FR-D700 30件・FR-A700 41件・FR-F700PJ 36件・FR-A500(L) 39件・FR-E500 20件・FR-S500(E) 42件・FR-F700 41件・FR-F700P 41件・FR-F500(L) 39件・FR-V500(L) 34件・FR-A200E 30件・FR-Z200 18件が持ち、FR-A024/A044 12件・FR-Z024 7件・FR-U100 39件は compatKey とも持たない（D107・D120 追記5・11・30）',
-  legacy.length === 499 && e700.length === 30 && noKwSource.length === 58 && f500.length === 39 && v500.length === 34 && inv500.length === 101 && kwFromName.length === 338
+check(`旧機種 ${499 + FUJI_ADDED.old}件（三菱電機 499・富士電機 ${FUJI_ADDED.old}）は定格出力電流・定格容量をキーごと持たない。適用モータ容量は富士電機の全件と FR-E700 30件・FR-D700 30件・FR-A700 41件・FR-F700PJ 36件・FR-A500(L) 39件・FR-E500 20件・FR-S500(E) 42件・FR-F700 41件・FR-F700P 41件・FR-F500(L) 39件・FR-V500(L) 34件・FR-A200E 30件・FR-Z200 18件が持ち、FR-A024/A044 12件・FR-Z024 7件・FR-U100 39件は compatKey とも持たない（D107・D120 追記5・11・29・30）`,
+  legacy.length === 499 + FUJI_ADDED.old && fujiOld.length === FUJI_ADDED.old && e700.length === 30 && noKwSource.length === 58 && f500.length === 39 && v500.length === 34 && inv500.length === 101 && kwFromName.length === 338
   && legacy.every((d) => !('ratedCurrentA' in (d.specs ?? {})) && !('ratedCapacityKVA' in (d.specs ?? {})))
-  && [...e700, ...kwFromName, ...f500, ...v500].every((d) => hasSpec(d, 'ratedPowerKW')) && noKwSource.every((d) => !('ratedPowerKW' in d.specs) && !('compatKey' in d)),
+  && [...e700, ...kwFromName, ...f500, ...v500, ...fujiOld].every((d) => hasSpec(d, 'ratedPowerKW')) && noKwSource.every((d) => !('ratedPowerKW' in d.specs) && !('compatKey' in d)),
   `旧機種 ${legacy.length} / E700 ${e700.length} / A024・Z024・U100 ${noKwSource.length} / F500 ${f500.length} / V500 ${v500.length} / 500系 ${inv500.length} / 形名から ${kwFromName.length} / 違反 `
   + legacy.filter((d) => 'ratedCurrentA' in (d.specs ?? {}) || 'ratedCapacityKVA' in (d.specs ?? {})
     || noKwSource.includes(d) === hasSpec(d, 'ratedPowerKW') || (noKwSource.includes(d) && 'compatKey' in d))
@@ -331,7 +339,7 @@ const legacyWrong = legacy.filter((d) => {
   const cs = computeCompatibles(d, cat);
   return cs.length !== 1 || cs[0].id !== d.successorId;
 });
-check('旧機種499件の候補は登録した後継品ちょうど1件',
+check(`旧機種 ${499 + FUJI_ADDED.old}件の候補は登録した後継品ちょうど1件`,
   legacyWrong.length === 0,
   legacyWrong.slice(0, 3).map((d) => `${d.model}: ${candidates(d.model).join(',') || '(0件)'}`).join(' / '));
 
@@ -684,13 +692,15 @@ const F700_TO_F800 = [
    * 負荷区分の綴りが1件でも違うと、その型式だけ黙って候補から消えるので、値も固定する。
    */
   const light = all.filter((d) => 'loadClass' in d.specs);
+  // 富士電機のファン・ポンプ用の旧形と、HND 仕様しか無い G2P（D120 追記29）。形名は表の書き写しから名指しする
+  const FUJI_LIGHT = [...FUJI_P, ...FUJI_G2P].map((r) => r[0]);
   const f8Bad = [
-    ...light.filter((d) => d.series !== 'FREQROL-F800' || d.specs.loadClass !== '軽負荷').map((d) => `${d.model}: 負荷区分 ${d.specs.loadClass}`),
+    ...light.filter((d) => (d.series !== 'FREQROL-F800' && !FUJI_LIGHT.includes(d.model)) || d.specs.loadClass !== '軽負荷').map((d) => `${d.model}: 負荷区分 ${d.specs.loadClass}`),
     ...f800.filter((d) => !light.includes(d) || 'ratedCurrentA' in d.specs || 'ratedCapacityKVA' in d.specs
       || d.specs.ratedPowerKW !== Number(/-([\d.]+)K$/.exec(d.model)[1])).map((d) => `${d.model}: ${JSON.stringify(d.specs)}`),
   ];
-  check('FR-F800 41 件だけが負荷区分「軽負荷」を持ち、適用モータ容量は形名どおりで、定格出力電流・定格容量をキーごと持たない（D120 追記12）',
-    f800.length === 41 && light.length === 41 && f8Bad.length === 0, f8Bad.slice(0, 5).join(' / '));
+  check(`FR-F800 41 件と富士電機のファン・ポンプ用 ${FUJI_LIGHT.length} 件だけが負荷区分「軽負荷」を持ち、FR-F800 の適用モータ容量は形名どおりで、定格出力電流・定格容量をキーごと持たない（D120 追記12・29）`,
+    f800.length === 41 && light.length === 41 + FUJI_LIGHT.length && f8Bad.length === 0, f8Bad.slice(0, 5).join(' / '));
 
   /**
    * 負荷区分の違う機種が、容量の窓で混ざらないこと（両向き。後継の組は除く）。
@@ -703,9 +713,9 @@ const F700_TO_F800 = [
   const heavy = all.filter((d) => !light.includes(d) && hasSpec(d, 'ratedPowerKW'));
   check('負荷区分の違う機種は、容量が近くても互いの候補に出ない（後継を除く。両向きとも、区分の条件が無ければ混ざる組がある。D120 追記12）',
     mixed.length === 0 && wouldMix(light, heavy) && wouldMix(heavy, light), mixed.slice(0, 5).join(' / ') || '区分の条件が効く組が無い');
-  check('FR-F840-15K と、同じ 400V・15kW の FR-E840-15K-1・FR-A840-15K・CIMR-G7A4015 は互いの候補に出ず、FR-F840-15K の候補は FR-F800 だけで1件以上ある',
+  check('FR-F840-15K と、同じ 400V・15kW の FR-E840-15K-1・FR-A840-15K・CIMR-G7A4015 は互いの候補に出ず、FR-F840-15K の候補は同じ軽負荷の FR-F800 と富士電機 G2P だけで、FR-F800 が1件以上ある',
     ['FR-E840-15K-1', 'FR-A840-15K', 'CIMR-G7A4015'].every((m) => get(m).specs.ratedPowerKW === 15 && !candidates(m).some((c) => /^FR-F8/.test(c)))
-    && candidates('FR-F840-15K').length > 0 && candidates('FR-F840-15K').every((c) => /^FR-F840-/.test(c)),
+    && candidates('FR-F840-15K').some((c) => /^FR-F840-/.test(c)) && candidates('FR-F840-15K').every((c) => /^(FR-F840-|FRN[\d.]+G2P-4J$)/.test(c)),
     `F840-15K → ${candidates('FR-F840-15K').join(' ')} / G7A4015 → ${candidates('CIMR-G7A4015').join(' ')}`);
 }
 
@@ -951,9 +961,11 @@ check('相数条件が無ければ3相機が混ざる（この条件が実際に
 // 単相100V入力（FR-E810W・FR-D810W）は voltClass=100 なので、そもそも 200V 機と交わらない。
 // FR-D810W（D120 順番表6）を足したので、同じ単相100V入力の FR-D810W は候補に出てよい。
 // 綴りの並びで名指しするのは、電源の欄（specs.voltage）だけで見ると、その欄を書き違えた 200V 機が混ざっても通るため。
+// 富士電機の単相100V入力（形名の末尾が -6J）も同じ理由で、表の書き写しにある形名を名指しする（D120 追記29）。
 // 空振り（候補0件で every が真）を防ぐため、FR-D810W が実際に候補に出ることも見る。
-check('FR-E810W（単相100V入力）の候補は単相100V入力の FR-E810W・FR-D810W だけで、FR-D810W が実際に出る',
-  candidates('FR-E810W-0.75K-1').every((m) => /^FR-(E810W|D810W)-/.test(m))
+check('FR-E810W（単相100V入力）の候補は単相100V入力の FR-E810W・FR-D810W・富士電機の -6J だけで、FR-D810W が実際に出る',
+  candidates('FR-E810W-0.75K-1').every((m) => /^FR-(E810W|D810W)-/.test(m)
+    || (/-6J$/.test(m) && FUJI_RATINGS.some((r) => r[0] === m && r[4] === '単相100〜120V')))
   && candidates('FR-E810W-0.75K-1').some((m) => /^FR-D810W-/.test(m)),
   candidates('FR-E810W-0.75K-1').join(' '));
 

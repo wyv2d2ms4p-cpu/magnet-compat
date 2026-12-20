@@ -5,9 +5,9 @@
  * data/*.json のようにスキーマで守られていない。どこからも読まれないまま
  * 内容が壊れていくのを防ぐため、規約だけを独立に検査する（検査1〜7）。
  *
- * さらに、同じ情報が TSV と data/inverter.json の旧機種（後継を持つ三菱の型式）の2箇所にある。
+ * さらに、同じ情報が TSV と data/inverter.json の旧機種（後継を持つ三菱・富士電機の型式）の2箇所にある。
  * 片方だけ更新されても画面は動いてしまうので、TSV を単一の情報源として
- * JSON 側を機械照合する（検査8〜14）。TSV の綴りが資料どおりであることは
+ * JSON 側を機械照合する（検査8〜15）。TSV の綴りが資料どおりであることは
  * 人が資料と見比べて担保し、そこから先の写し崩れはこの検査が止める。
  *
  * 1項目でも落ちたら非ゼロ終了。data/legacy と data/*.json は読み取りのみで変更しない。
@@ -385,6 +385,29 @@ check(`容量を形名から取った行（資料 ${SOURCES_KW_FROM_NAME.join('�
     if (!m) { fail(`${rec.model}: 形名から容量記号を読めない`); continue; }
     if (row.get('motorKW') !== m[1]) fail(`${rec.model}: motorKW=${row.get('motorKW')} ≠ 形名の容量記号 ${m[1]}`);
     if (!rec.evidence?.specs?.srcNote?.includes('容量は形名の容量記号から')) fail(`${rec.model}: evidence.specs.srcNote に「容量は形名の容量記号から」が無い`);
+  }
+  if (seen === 0) fail('対象の行が0件');
+});
+
+// ---- 15. 富士電機の形名から取った容量 ------------------------------------
+
+/**
+ * 富士電機の旧形（D120 追記29）。置き換え形式一覧に容量の欄が無く、容量は形名の頭（FRN・FVR の直後）の数字から取る。
+ * 三菱の容量記号（末尾の「1.5K」）とは位置も書き方も違うので、検査14 の資料の一覧に混ぜず、別に見る。
+ * 形名から数字を読めない行は、読み飛ばさず NG にする。
+ */
+const KW_FROM_FUJI_NAME = '形名の容量の数字';
+check(`富士電機の行は motorKW が形名の頭の容量の数字と同じで、TSV の srcSpec と JSON の出典に「${KW_FROM_FUJI_NAME}」と書いてある（ほかのメーカーの行には書かない）`, (fail) => {
+  let seen = 0;
+  for (const { row, rec } of paired) {
+    const fuji = rec.maker === '富士電機';
+    if ((row.get('srcSpec') === KW_FROM_FUJI_NAME) !== fuji) fail(`${row.file}:${row.lineNo}: ${rec.model}: srcSpec="${row.get('srcSpec')}" がメーカー ${rec.maker} と合わない`);
+    if (!fuji) continue;
+    seen++;
+    const m = /^F(?:RN|VR)(\d+(?:\.\d+)?)[A-Z]/.exec(rec.model);
+    if (!m) { fail(`${rec.model}: 形名から容量の数字を読めない`); continue; }
+    if (row.get('motorKW') !== m[1]) fail(`${rec.model}: motorKW=${row.get('motorKW')} ≠ 形名の容量の数字 ${m[1]}`);
+    if (!rec.evidence?.specs?.srcNote?.includes(`容量は${KW_FROM_FUJI_NAME}から`)) fail(`${rec.model}: evidence.specs.srcNote に「容量は${KW_FROM_FUJI_NAME}から」が無い`);
   }
   if (seen === 0) fail('対象の行が0件');
 });

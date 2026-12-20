@@ -1,0 +1,101 @@
+model	series	phaseIn	voltageIn	phaseOut	voltageOut	motorKW	ratedCurrentA	capacityKVA	successors	srcModel	srcSpec	note
+FRN0.1E1S-2J	FRENIC-Multi	3	200			0.1			FRN0.1E3S-2J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-0.75 が必要
+FRN0.2E1S-2J	FRENIC-Multi	3	200			0.2			FRN0.2E3S-2J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-0.75 が必要
+FRN0.4E1S-2J	FRENIC-Multi	3	200			0.4			FRN0.4E3S-2J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-0.75 が必要
+FRN0.75E1S-2J	FRENIC-Multi	3	200			0.75			FRN0.75E3S-2J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-0.75 が必要
+FRN1.5E1S-2J	FRENIC-Multi	3	200			1.5			FRN1.5E3S-2J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN2.2E1S-2J	FRENIC-Multi	3	200			2.2			FRN2.2E3S-2J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN3.7E1S-2J	FRENIC-Multi	3	200			3.7			FRN3.7E3S-2J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-3.7 が必要
+FRN5.5E1S-2J	FRENIC-Multi	3	200			5.5			FRN5.5E3S-2J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN7.5E1S-2J	FRENIC-Multi	3	200			7.5			FRN7.5E3S-2J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN11E1S-2J	FRENIC-Multi	3	200			11			FRN11E3S-2J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN15E1S-2J	FRENIC-Multi	3	200			15			FRN15E3S-2J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN0.4E1S-4J	FRENIC-Multi	3	400			0.4			FRN0.4E3S-4J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN0.75E1S-4J	FRENIC-Multi	3	400			0.75			FRN0.75E3S-4J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN1.5E1S-4J	FRENIC-Multi	3	400			1.5			FRN1.5E3S-4J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN2.2E1S-4J	FRENIC-Multi	3	400			2.2			FRN2.2E3S-4J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN3.7E1S-4J	FRENIC-Multi	3	400			3.7			FRN3.7E3S-4J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-3.7 が必要
+FRN5.5E1S-4J	FRENIC-Multi	3	400			5.5			FRN5.5E3S-4J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN7.5E1S-4J	FRENIC-Multi	3	400			7.5			FRN7.5E3S-4J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN11E1S-4J	FRENIC-Multi	3	400			11			FRN11E3S-4J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN15E1S-4J	FRENIC-Multi	3	400			15			FRN15E3S-4J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN0.1E1S-7J	FRENIC-Multi	1	200			0.1			FRN0.1E3S-7J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-0.75 が必要
+FRN0.2E1S-7J	FRENIC-Multi	1	200			0.2			FRN0.2E3S-7J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-0.75 が必要
+FRN0.4E1S-7J	FRENIC-Multi	1	200			0.4			FRN0.4E3S-7J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-0.75 が必要
+FRN0.75E1S-7J	FRENIC-Multi	1	200			0.75			FRN0.75E3S-7J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-0.75 が必要
+FRN1.5E1S-7J	FRENIC-Multi	1	200			1.5			FRN1.5E3S-7J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN2.2E1S-7J	FRENIC-Multi	1	200			2.2			FRN2.2E3S-7J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-3.7 が必要
+FRN0.1E1E-2J	FRENIC-Multi	3	200			0.1			FRN0.1E3E-2J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-0.75 が必要
+FRN0.2E1E-2J	FRENIC-Multi	3	200			0.2			FRN0.2E3E-2J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-0.75 が必要
+FRN0.4E1E-2J	FRENIC-Multi	3	200			0.4			FRN0.4E3E-2J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-0.75 が必要
+FRN0.75E1E-2J	FRENIC-Multi	3	200			0.75			FRN0.75E3E-2J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-0.75 が必要
+FRN1.5E1E-2J	FRENIC-Multi	3	200			1.5			FRN1.5E3E-2J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-3.7 が必要
+FRN2.2E1E-2J	FRENIC-Multi	3	200			2.2			FRN2.2E3E-2J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-3.7 が必要
+FRN3.7E1E-2J	FRENIC-Multi	3	200			3.7			FRN3.7E3E-2J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-3.7 が必要
+FRN5.5E1E-2J	FRENIC-Multi	3	200			5.5			FRN5.5E3E-2J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN7.5E1E-2J	FRENIC-Multi	3	200			7.5			FRN7.5E3E-2J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN11E1E-2J	FRENIC-Multi	3	200			11			FRN11E3E-2J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN15E1E-2J	FRENIC-Multi	3	200			15			FRN15E3E-2J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN0.4E1E-4J	FRENIC-Multi	3	400			0.4			FRN0.4E3E-4J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN0.75E1E-4J	FRENIC-Multi	3	400			0.75			FRN0.75E3E-4J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN1.5E1E-4J	FRENIC-Multi	3	400			1.5			FRN1.5E3E-4J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-3.7 が必要
+FRN2.2E1E-4J	FRENIC-Multi	3	400			2.2			FRN2.2E3E-4J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-3.7 が必要
+FRN3.7E1E-4J	FRENIC-Multi	3	400			3.7			FRN3.7E3E-4J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-3.7 が必要
+FRN5.5E1E-4J	FRENIC-Multi	3	400			5.5			FRN5.5E3E-4J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN7.5E1E-4J	FRENIC-Multi	3	400			7.5			FRN7.5E3E-4J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN11E1E-4J	FRENIC-Multi	3	400			11			FRN11E3E-4J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN15E1E-4J	FRENIC-Multi	3	400			15			FRN15E3E-4J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN0.1E1E-7J	FRENIC-Multi	1	200			0.1			FRN0.1E3E-7J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-0.75 が必要
+FRN0.2E1E-7J	FRENIC-Multi	1	200			0.2			FRN0.2E3E-7J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-0.75 が必要
+FRN0.4E1E-7J	FRENIC-Multi	1	200			0.4			FRN0.4E3E-7J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-0.75 が必要
+FRN0.75E1E-7J	FRENIC-Multi	1	200			0.75			FRN0.75E3E-7J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN1.5E1E-7J	FRENIC-Multi	1	200			1.5			FRN1.5E3E-7J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-3.7 が必要
+FRN2.2E1E-7J	FRENIC-Multi	1	200			2.2			FRN2.2E3E-7J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-3.7 が必要
+FRN0.1E1S-2J12	FRENIC-Multi	3	200			0.1			FRN0.1E3S-2J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-0.75 が必要
+FRN0.2E1S-2J12	FRENIC-Multi	3	200			0.2			FRN0.2E3S-2J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-0.75 が必要
+FRN0.4E1S-2J12	FRENIC-Multi	3	200			0.4			FRN0.4E3S-2J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-0.75 が必要
+FRN0.75E1S-2J12	FRENIC-Multi	3	200			0.75			FRN0.75E3S-2J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-0.75 が必要
+FRN2.2E1S-2J12	FRENIC-Multi	3	200			2.2			FRN2.2E3S-2J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-3.7 が必要
+FRN3.7E1S-2J12	FRENIC-Multi	3	200			3.7			FRN3.7E3S-2J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-3.7 が必要
+FRN5.5E1S-2J12	FRENIC-Multi	3	200			5.5			FRN5.5E3S-2J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN7.5E1S-2J12	FRENIC-Multi	3	200			7.5			FRN7.5E3S-2J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN11E1S-2J12	FRENIC-Multi	3	200			11			FRN11E3S-2J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN0.4E1S-4J12	FRENIC-Multi	3	400			0.4			FRN0.4E3S-4J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN0.75E1S-4J12	FRENIC-Multi	3	400			0.75			FRN0.75E3S-4J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN1.5E1S-4J12	FRENIC-Multi	3	400			1.5			FRN1.5E3S-4J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN2.2E1S-4J12	FRENIC-Multi	3	400			2.2			FRN2.2E3S-4J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN3.7E1S-4J12	FRENIC-Multi	3	400			3.7			FRN3.7E3S-4J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-3.7 が必要
+FRN5.5E1S-4J12	FRENIC-Multi	3	400			5.5			FRN5.5E3S-4J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN7.5E1S-4J12	FRENIC-Multi	3	400			7.5			FRN7.5E3S-4J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN11E1S-4J12	FRENIC-Multi	3	400			11			FRN11E3S-4J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN15E1S-4J12	FRENIC-Multi	3	400			15			FRN15E3S-4J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN0.1E1S-7J12	FRENIC-Multi	1	200			0.1			FRN0.1E3S-7J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-0.75 が必要
+FRN0.2E1S-7J12	FRENIC-Multi	1	200			0.2			FRN0.2E3S-7J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-0.75 が必要
+FRN0.4E1S-7J12	FRENIC-Multi	1	200			0.4			FRN0.4E3S-7J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-0.75 が必要
+FRN0.75E1S-7J12	FRENIC-Multi	1	200			0.75			FRN0.75E3S-7J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-0.75 が必要
+FRN1.5E1S-7J12	FRENIC-Multi	1	200			1.5			FRN1.5E3S-7J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN2.2E1S-7J12	FRENIC-Multi	1	200			2.2			FRN2.2E3S-7J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-3.7 が必要
+FRN0.1E1S-2JSF1	FRENIC-Multi	3	200			0.1			FRN0.1E3S-2J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-0.75 が必要
+FRN0.2E1S-2JSF1	FRENIC-Multi	3	200			0.2			FRN0.2E3S-2J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-0.75 が必要
+FRN0.4E1S-2JSF1	FRENIC-Multi	3	200			0.4			FRN0.4E3S-2J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-0.75 が必要
+FRN0.75E1S-2JSF1	FRENIC-Multi	3	200			0.75			FRN0.75E3S-2J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-0.75 が必要
+FRN2.2E1S-2JSF1	FRENIC-Multi	3	200			2.2			FRN2.2E3S-2J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-3.7 が必要
+FRN3.7E1S-2JSF1	FRENIC-Multi	3	200			3.7			FRN3.7E3S-2J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-3.7 が必要
+FRN5.5E1S-2JSF1	FRENIC-Multi	3	200			5.5			FRN5.5E3S-2J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN7.5E1S-2JSF1	FRENIC-Multi	3	200			7.5			FRN7.5E3S-2J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN11E1S-2JSF1	FRENIC-Multi	3	200			11			FRN11E3S-2J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN0.4E1S-4JSF1	FRENIC-Multi	3	400			0.4			FRN0.4E3S-4J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN0.75E1S-4JSF1	FRENIC-Multi	3	400			0.75			FRN0.75E3S-4J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN1.5E1S-4JSF1	FRENIC-Multi	3	400			1.5			FRN1.5E3S-4J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN2.2E1S-4JSF1	FRENIC-Multi	3	400			2.2			FRN2.2E3S-4J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN3.7E1S-4JSF1	FRENIC-Multi	3	400			3.7			FRN3.7E3S-4J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-3.7 が必要
+FRN5.5E1S-4JSF1	FRENIC-Multi	3	400			5.5			FRN5.5E3S-4J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN7.5E1S-4JSF1	FRENIC-Multi	3	400			7.5			FRN7.5E3S-4J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN11E1S-4JSF1	FRENIC-Multi	3	400			11			FRN11E3S-4J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN15E1S-4JSF1	FRENIC-Multi	3	400			15			FRN15E3S-4J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN0.1E1S-7JSF1	FRENIC-Multi	1	200			0.1			FRN0.1E3S-7J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-0.75 が必要
+FRN0.2E1S-7JSF1	FRENIC-Multi	1	200			0.2			FRN0.2E3S-7J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-0.75 が必要
+FRN0.4E1S-7JSF1	FRENIC-Multi	1	200			0.4			FRN0.4E3S-7J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-0.75 が必要
+FRN0.75E1S-7JSF1	FRENIC-Multi	1	200			0.75			FRN0.75E3S-7J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-0.75 が必要
+FRN1.5E1S-7JSF1	FRENIC-Multi	1	200			1.5			FRN1.5E3S-7J	discontinued_frenic-ace.html	形名の容量の数字	
+FRN2.2E1S-7JSF1	FRENIC-Multi	1	200			2.2			FRN2.2E3S-7J	discontinued_frenic-ace.html	形名の容量の数字	置換えに MA-E2-3.7 が必要
