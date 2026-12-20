@@ -1,0 +1,38 @@
+model	series	phaseIn	voltageIn	phaseOut	voltageOut	motorKW	ratedCurrentA	capacityKVA	successors	srcModel	srcSpec	note
+FRN5.5P11S-2	FRENIC5000P11S	3	200			5.5			FRN5.5G2S-2J	discontinued_frenic-mega-ld.html	形名の容量の数字	
+FRN7.5P11S-2	FRENIC5000P11S	3	200			7.5			FRN5.5G2S-2J	discontinued_frenic-mega-ld.html	形名の容量の数字	
+FRN11P11S-2	FRENIC5000P11S	3	200			11			FRN7.5G2S-2J	discontinued_frenic-mega-ld.html	形名の容量の数字	
+FRN15P11S-2	FRENIC5000P11S	3	200			15			FRN11G2S-2J	discontinued_frenic-mega-ld.html	形名の容量の数字	置換えに MA-F1-15 が必要
+FRN18.5P11S-2	FRENIC5000P11S	3	200			18.5			FRN15G2S-2J	discontinued_frenic-mega-ld.html	形名の容量の数字	
+FRN22P11S-2	FRENIC5000P11S	3	200			22			FRN18.5G2S-2J	discontinued_frenic-mega-ld.html	形名の容量の数字	
+FRN30P11S-2	FRENIC5000P11S	3	200			30			FRN22G2S-2J	discontinued_frenic-mega-ld.html	形名の容量の数字	置換えに MA-F1-30 が必要
+FRN37P11S-2	FRENIC5000P11S	3	200			37			FRN30G2S-2J	discontinued_frenic-mega-ld.html	形名の容量の数字	
+FRN45P11S-2	FRENIC5000P11S	3	200			45			FRN37G2S-2J	discontinued_frenic-mega-ld.html	形名の容量の数字	
+FRN55P11S-2	FRENIC5000P11S	3	200			55			FRN45G2S-2J	discontinued_frenic-mega-ld.html	形名の容量の数字	
+FRN75P11S-2	FRENIC5000P11S	3	200			75			FRN55G2S-2J	discontinued_frenic-mega-ld.html	形名の容量の数字	
+FRN90P11S-2	FRENIC5000P11S	3	200			90			FRN75G2S-2J	discontinued_frenic-mega-ld.html	形名の容量の数字	
+FRN110P11S-2	FRENIC5000P11S	3	200			110			FRN90G2S-2J	discontinued_frenic-mega-ld.html	形名の容量の数字	
+FRN5.5P11S-4	FRENIC5000P11S	3	400			5.5			FRN5.5G2S-4J	discontinued_frenic-mega-ld.html	形名の容量の数字	
+FRN7.5P11S-4	FRENIC5000P11S	3	400			7.5			FRN5.5G2S-4J	discontinued_frenic-mega-ld.html	形名の容量の数字	
+FRN11P11S-4	FRENIC5000P11S	3	400			11			FRN7.5G2S-4J	discontinued_frenic-mega-ld.html	形名の容量の数字	
+FRN15P11S-4	FRENIC5000P11S	3	400			15			FRN11G2S-4J	discontinued_frenic-mega-ld.html	形名の容量の数字	置換えに MA-F1-15 が必要
+FRN18.5P11S-4	FRENIC5000P11S	3	400			18.5			FRN15G2S-4J	discontinued_frenic-mega-ld.html	形名の容量の数字	
+FRN22P11S-4	FRENIC5000P11S	3	400			22			FRN18.5G2S-4J	discontinued_frenic-mega-ld.html	形名の容量の数字	
+FRN30P11S-4	FRENIC5000P11S	3	400			30			FRN22G2S-4J	discontinued_frenic-mega-ld.html	形名の容量の数字	置換えに MA-F1-30 が必要
+FRN37P11S-4	FRENIC5000P11S	3	400			37			FRN30G2S-4J	discontinued_frenic-mega-ld.html	形名の容量の数字	
+FRN45P11S-4	FRENIC5000P11S	3	400			45			FRN37G2S-4J	discontinued_frenic-mega-ld.html	形名の容量の数字	
+FRN55P11S-4	FRENIC5000P11S	3	400			55			FRN45G2S-4J	discontinued_frenic-mega-ld.html	形名の容量の数字	
+FRN75P11S-4	FRENIC5000P11S	3	400			75			FRN55G2S-4J	discontinued_frenic-mega-ld.html	形名の容量の数字	
+FRN90P11S-4	FRENIC5000P11S	3	400			90			FRN75G2S-4J	discontinued_frenic-mega-ld.html	形名の容量の数字	
+FRN110P11S-4	FRENIC5000P11S	3	400			110			FRN90G2S-4J	discontinued_frenic-mega-ld.html	形名の容量の数字	
+FRN132P11S-4	FRENIC5000P11S	3	400			132			FRN110G2S-4J	discontinued_frenic-mega-ld.html	形名の容量の数字	
+FRN160P11S-4	FRENIC5000P11S	3	400			160			FRN132G2S-4J	discontinued_frenic-mega-ld.html	形名の容量の数字	
+FRN200P11S-4	FRENIC5000P11S	3	400			200			FRN160G2S-4J	discontinued_frenic-mega-ld.html	形名の容量の数字	
+FRN220P11S-4	FRENIC5000P11S	3	400			220			FRN200G2S-4J	discontinued_frenic-mega-ld.html	形名の容量の数字	
+FRN280P11S-4	FRENIC5000P11S	3	400			280			FRN220G2S-4J	discontinued_frenic-mega-ld.html	形名の容量の数字	
+FRN355P11S-4	FRENIC5000P11S	3	400			355			FRN280G2S-4J	discontinued_frenic-mega-ld.html	形名の容量の数字	
+FRN400P11S-4	FRENIC5000P11S	3	400			400			FRN315G2S-4J	discontinued_frenic-mega-ld.html	形名の容量の数字	
+FRN450P11S-4	FRENIC5000P11S	3	400			450			FRN355G2S-4J	discontinued_frenic-mega-ld.html	形名の容量の数字	
+FRN500P11S-4	FRENIC5000P11S	3	400			500			FRN400G2S-4J	discontinued_frenic-mega-ld.html	形名の容量の数字	
+FRN630P11S-4	FRENIC5000P11S	3	400			630			FRN500G2S-4J	discontinued_frenic-mega-ld.html	形名の容量の数字	
+FRN710P11S-4	FRENIC5000P11S	3	400			710			FRN630G2S-4J	discontinued_frenic-mega-ld.html	形名の容量の数字	
