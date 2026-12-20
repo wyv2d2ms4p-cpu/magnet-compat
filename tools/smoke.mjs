@@ -533,8 +533,8 @@ check('絶縁変換器のカテゴリチップが出る',
   (await page.$('[data-act="cat"][data-v="insulation"]')) !== null, chips.join(','));
 
 const isoCount = await page.$eval('[data-act="cat"][data-v="insulation"] .cnt', (e) => Number(e.textContent));
-check('絶縁変換器が345件で表示される（MTT MS3749 14件 + 渡辺電機工業 WVP-DS/DE/DZ 41件・WVP-FZH 1件・WGP-DS/DE 9件・WGP-FZ 3件・WGP-MS 4件・WGP-FV 2件 + エムジー WRPP 1件・RPPD 5件・M2VS 6件・SV 1件・SVH 1件・KVS 2件・AC 1件 + サムタク SHC 3件 + 東洋計器 DGP 1件・DGP-F 1件 + 機種の記号だけの生産終了の行 富士電機 217件・エムジー 32件）',
-  isoCount === 345, `実際 ${isoCount}件`);
+check('絶縁変換器が527件で表示される（MTT MS3749 14件 + 渡辺電機工業 WVP-DS/DE/DZ 41件・WVP-FZH 1件・WGP-DS/DE 9件・WGP-FZ 3件・WGP-MS 4件・WGP-FV 2件 + エムジー WRPP 1件・RPPD 5件・M2VS 6件・SV 1件・SVH 1件・KVS 2件・AC 1件 + サムタク SHC 3件 + 東洋計器 DGP 1件・DGP-F 1件 + 機種の記号だけの生産終了の行 富士電機 217件・エムジー 32件・エムティティ 109件・横河電機 73件）',
+  isoCount === 527, `実際 ${isoCount}件`);
 
 /**
  * ②の仕様欄を「ラベル → 値」の組で DOM 順のまま拾う。
@@ -2117,8 +2117,11 @@ check('代替シリーズをメーカー案内として出す', servoResult.incl
  * 代替を1つ持つ行・複数持つ行・持たない行を1件ずつ、検索 → ② → ③ と画面で歩く。全件の中身は
  * `tools/test-insulation-classes.mjs` が見るので、ここは利用者が記号を打って代替の案内に着けることを見る。
  * 別のカテゴリを選んだまま検索するのは、銘板の記号だけを見た人はカテゴリを選んでいないため。
+ * エムティティの「M4701 B」は案内の綴りに空白があり、製品ページは「M4701B」なので、詰めて打っても着けることを見る。
+ * 横河の「MS2」は、エムティティの MS2301 などの頭と重なる短い記号なので、完全一致が先に選ばれることを見る。
  */
-for (const [model, alt] of [['CV1', 'WS6V1'], ['LDC', 'WS2DC / WF1DC（補助電源DC24V用） / WF2DC（補助電源AC100～240V用）'], ['PTD', 'なし'], ['JPAD', 'JPA2']]) {
+for (const [model, alt, label = model] of [['CV1', 'WS6V1'], ['LDC', 'WS2DC / WF1DC（補助電源DC24V用） / WF2DC（補助電源AC100～240V用）'], ['PTD', 'なし'], ['JPAD', 'JPA2'],
+  ['MS3301', 'MS3701 / MS3701F / MS5301'], ['M4701B', 'なし', 'M4701 B'], ['WB1V', 'JUXTA VJシリーズ：VJB1、JUXTA Mシリーズ：MB1, MCT7'], ['MS2', 'JUXTA Mシリーズ：MS5']]) {
   await gotoCategory('contactor');
   await search(model);
   await page.waitForSelector('.model.big');
@@ -2129,7 +2132,7 @@ for (const [model, alt] of [['CV1', 'WS6V1'], ['LDC', 'WS2DC / WF1DC（補助電
   await page.waitForTimeout(150);
   const result = (await page.textContent('#app')).replace(/\s+/g, ' ');
   check(`絶縁変換器の生産終了の記号「${model}」を検索すると、②にシリーズ単位・生産終了と代替「${alt}」が出て、③は候補0件で同じ案内が出る`,
-    shown === model && body.includes('シリーズ単位') && body.includes('生産終了') && altRow === alt
+    shown === label && body.includes('シリーズ単位') && body.includes('生産終了') && altRow === alt
     && (await page.$$('.card')).length === 0 && result.includes('型式ごとの互換判定は行いません')
     && (alt === 'なし' ? result.includes('代替の機種の案内がありません') : result.includes(`代替は ${alt} です`)),
     `②=${shown} / 代替=${altRow} / ③=${result.slice(0, 200)}`);
@@ -2146,8 +2149,9 @@ const invCount = await page.$eval('[data-act="cat"][data-v="inverter"] .cnt', (e
 // 旧機種 FR-F700PJ が36件（セールスとサービス No.832 の「３．対象機種」。後継は登録済みの FR-D800。D120 順番表20）、
 // 旧機種 FR-E500 が20件（置換え資料 BCN-C21002-218B）、FR-S500・FR-S500E が21件ずつ（同 232A）、FR-A500(L) が39件（同 163F）、
 // 旧機種 FR-F700・FR-F700P と現行品 FR-F800 が41件ずつ（同 171M）、
-// 旧機種 FR-F500(L) が39件（同 173D）、FR-A024/A044 の残り11件（同 225）、FR-Z024 が7件（同 226）、FR-U100 が39件（同 209）
-check('インバータが実在確認済み576件で表示される', invCount === 576, `実際 ${invCount}件`);
+// 旧機種 FR-F500(L) が39件（同 173D）、FR-A024/A044 の残り11件（同 225）、FR-Z024 が7件（同 226）、FR-U100 が39件（同 209）、
+// 旧機種 FR-V500 が26件（同 165H）、FR-A200E が14件（同 164C）、FR-Z200 が6件（同 193）
+check('インバータが実在確認済み622件で表示される', invCount === 622, `実際 ${invCount}件`);
 check('インバータで「データが未登録」と出ない', !(await page.textContent('#app')).includes('実在確認済みのデータが未登録'));
 
 await page.click('[data-act="browse"]');
@@ -2193,9 +2197,16 @@ const INV500_RE = /^FR-(A5[24]0-(\d\.\d+|[1-5]\d(\.5)?)K|A5[24]0L-(7\d|9\d|\d{3}
 /** FR-F500 は 75K 以上だけ L が付く。FR-A044-0.4K は写真の8件の側で数える。FR-U100 の N は多機能低騒音形（末尾 -F）にだけ付く（表の (N) は登録していない）。 */
 const invOlder = invModels.filter((m) => /^FR-(F5|A0|Z0|U1)/.test(m) && m !== 'FR-A044-0.4K');
 const INV_OLDER_RE = /^FR-(F5[24]0-(\d\.\d+|[1-5]\d(\.5)?)K|F5[24]0L-(7\d|9\d|\d{3})K|A0[24]4-[0-3]\.\d+K|Z024-[0-3]\.\d+K|U1(20S?|10W)-[01]\.\d+K(-F?C|-F)?|U120-N[01]\.\d+K-F)$/;
-const otherInv = invModels.filter((m) => !/^FR-E[578]/.test(m) && !/^FR-[AD][78]/.test(m) && !/^FR-(F[78]|S5|A5)/.test(m) && !invOlder.includes(m));
-check('公式形名で登録されている（FR-E800 は末尾 -1 まで／FR-D800 は末尾の3桁の定格電流コードまで／FR-E700・D700・A700・A800 は容量記号まで／FR-F700PJ は容量記号とフィルタパック付の F まで／FR-A500(L)・E500・S500(E)・F700(P)・F800・F500(L)・A024・Z024 は容量記号まで／FR-U100 は機能・保護構造の記号まで／写真の8件は銘板どおり）',
-  invModels.length === 576
+/**
+ * FR-V500・FR-A200E・FR-Z200。容量の欄が無い FR-A200E・FR-Z200 は、小数点を落とすと同じ綴りになる組（1.5K と 15K など）を登録していないので、
+ * 登録した容量を1つずつ書く。FR-V500 の 75K 以上は形名の綴りが資料どうしで食い違うので登録していない。
+ */
+const invVAZ = invModels.filter((m) => /^FR-(V5|A2|Z2)/.test(m));
+const INV_VAZ_RE = /^FR-(V5[24]0-(1\.5|2\.2|3\.7|5\.5|7\.5|11|15|18\.5|22|30|37|45|55)K|A2[24]0E-(0\.4|0\.75|7\.5|11|18\.5|30|45)K|Z220-(0\.4|0\.75|7\.5|11|30|45)K)$/;
+const otherInv = invModels.filter((m) => !/^FR-E[578]/.test(m) && !/^FR-[AD][78]/.test(m) && !/^FR-(F[78]|S5|A5)/.test(m) && !invOlder.includes(m) && !invVAZ.includes(m));
+check('公式形名で登録されている（FR-E800 は末尾 -1 まで／FR-D800 は末尾の3桁の定格電流コードまで／FR-E700・D700・A700・A800 は容量記号まで／FR-F700PJ は容量記号とフィルタパック付の F まで／FR-A500(L)・E500・S500(E)・F700(P)・F800・F500(L)・A024・Z024・V500・A200E・Z200 は容量記号まで／FR-U100 は機能・保護構造の記号まで／写真の8件は銘板どおり）',
+  invModels.length === 622
+  && invVAZ.length === 46 && invVAZ.every((m) => INV_VAZ_RE.test(m))
   && invOlder.length === 96 && invOlder.every((m) => INV_OLDER_RE.test(m))
   && f700Models.length === 123 && f700Models.every((m) => /^FR-F(7[24]0P?|8[24]0)-(\d\.\d+|\d\d(\.5)?|\d{3})K$/.test(m))
   && inv500.length === 101 && inv500.every((m) => INV500_RE.test(m))
@@ -2245,6 +2256,9 @@ check('FR-F500(L)・FR-A024/A044・FR-Z024・FR-U100 の電圧クラス別の機
   [[/^FR-F520-/, 14], [/^FR-F520L-/, 3], [/^FR-F540-/, 14], [/^FR-F540L-/, 8], [/^FR-A024-/, 7], [/^FR-A044-/, 5], [/^FR-Z024-/, 7],
     [/^FR-U120-/, 25], [/^FR-U120S-/, 8], [/^FR-U110W-/, 6]].every(([re, n]) => invByClass(re) === n),
   invOlder.join(' '));
+check('FR-V500・FR-A200E・FR-Z200 の電圧クラス別の機種数が、置換え資料の表から登録していない行を除いた数と一致する',
+  [[/^FR-V520-/, 13], [/^FR-V540-/, 13], [/^FR-A220E-/, 7], [/^FR-A240E-/, 7], [/^FR-Z220-/, 6], [/^FR-Z240-/, 0]].every(([re, n]) => invByClass(re) === n),
+  invVAZ.join(' '));
 // FR-E846 は SCE 仕様のみで末尾 -1 の標準仕様品が無い
 check('ラインアップに無い FR-E846 を出さない', !invModels.some((m) => /^FR-E846-/.test(m)));
 // _seed の生成データは末尾 -1 が欠けている。昇格時にそれをコピーしていないことを見る。
@@ -3997,6 +4011,9 @@ check('寸法未確認なら外形図を描かず理由を明示する', noSvg &
     { model: 'FR-F520-1.5K', docNo: 'BCN-C21002-173D' },
     { model: 'FR-Z024-1.5K', docNo: 'BCN-C21002-226' },
     { model: 'FR-U120-1.5K', docNo: 'BCN-C21002-209' },
+    { model: 'FR-V520-1.5K', docNo: 'BCN-C21002-165H' },
+    { model: 'FR-A220E-7.5K', docNo: 'BCN-C21002-164C' },
+    { model: 'FR-Z220-7.5K', docNo: 'BCN-C21002-193' },
     { model: 'FR-A820-1.5K', docNo: 'L(名)06074-R' },
     { model: 'FR-E840-7.5K-1', docNo: 'L(名)06130-J' },
     { model: 'FRN7.5G2S-4J', docNo: '24A1-J-0166h' },
