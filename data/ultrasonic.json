@@ -226,5 +226,77 @@
         "state": "estimated"
       }
     }
+  },
+  {
+    "id": "TAKEX-USS303AN",
+    "category": "ultrasonic",
+    "maker": "竹中TAKEX",
+    "model": "US-S303AN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「超音波センサ」、代替品型式は USA-S1AN。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。USA-S1AN は仕様を確かめておらず登録していないので、後継の表示は付けていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「US-S303AN → USA-S1AN」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-USS305AN",
+    "category": "ultrasonic",
+    "maker": "竹中TAKEX",
+    "model": "US-S305AN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「超音波センサ」、代替品型式は USA-S1AN。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。USA-S1AN は仕様を確かめておらず登録していないので、後継の表示は付けていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「US-S305AN → USA-S1AN」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-USS310AN",
+    "category": "ultrasonic",
+    "maker": "竹中TAKEX",
+    "model": "US-S310AN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「超音波センサ」、代替品型式は USA-S1AN。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。USA-S1AN は仕様を確かめておらず登録していないので、後継の表示は付けていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「US-S310AN → USA-S1AN」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
   }
 ]

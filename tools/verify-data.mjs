@@ -13,7 +13,8 @@ import { pathToFileURL } from 'node:url';
 import { REPO_ROOT, readMagnet, readSensor, readFa } from './read-sources.mjs';
 import { normLoose } from '../src/core/util.mjs';
 import { getCategory, allCategories, distinguishingSpec } from '../src/core/registry.mjs';
-import { isSeriesScope } from '../src/core/compat.mjs';
+import { isSeriesScope, computeCompatibles } from '../src/core/compat.mjs';
+import { loadDevices, devicesOf } from '../src/core/store.mjs';
 import { SIGNAL_CLASS_NAMES, SIGNAL_CLASS_ROWS, SIGNAL_FIELD_OF_KEY } from '../src/categories/insulation-signal-classes.mjs';
 import { PHASE_OUTPUT_ASSIGNS, CONTACT_5V_CLASS } from '../src/categories/insulation.mjs';
 import { ENCLOSURES } from '../src/categories/contactor.mjs';
@@ -494,8 +495,11 @@ const SERVO_MRJ2S_SUFFIXES = ['10A', '20A', '40A', '60A', '70A', '100A', '200A',
 const SERVO_MRJ2_SUFFIXES = ['10A', '20A', '40A', '60A', '70A', '100A', '200A', '350A'];
 const SERVO_D120_J2S_IDS = [...SERVO_MRJ2S_SUFFIXES, ...SERVO_MRJ3_A4_SUFFIXES].map((s) => `SV_MR_J2S_${s}`);
 const SERVO_D120_J2_IDS = SERVO_MRJ2_SUFFIXES.map((s) => `SV_MR_J2_${s}`);
-const SERVO_ADDED_IDS = [...SERVO_D117_IDS, ...SERVO_D120_J3_IDS, ...SERVO_D120_J4_IDS, ...SERVO_D120_J2S_IDS, ...SERVO_D120_J2_IDS];
-check(`サーボの追加レコードは型式ごとの ${SERVO_ADDED_IDS.length} 件（D117 の ${SERVO_D117_IDS.join('・')} と、D120 順番表4 の三菱 MR-J3 ${SERVO_D120_J3_IDS.length} 件〔□A ${SERVO_MRJ3_SUFFIXES.length}・□A4 ${SERVO_MRJ3_A4_SUFFIXES.length}・-LR ${SERVO_MRJ3_LR_SUFFIXES.length}〕・代替の MR-J4 ${SERVO_D120_J4_IDS.length} 件、MR-J2S ${SERVO_D120_J2S_IDS.length} 件〔□A ${SERVO_MRJ2S_SUFFIXES.length}・□A4 ${SERVO_MRJ3_A4_SUFFIXES.length}〕・MR-J2 ${SERVO_D120_J2_IDS.length} 件）で、modelScope を持たない`, (fail) => {
+// MR-J4 の生産終了品（-RJ010・-GF・100V 級）と、代替の MR-J5。対応（どれがどれの代替か）は test-compat の 12c が表の書き写しと照合する
+const SERVO_D120_J4_OLD_IDS = ['10B_RJ010', '20B_RJ010', '40B_RJ010', '60B_RJ010', '70B_RJ010', '100B_RJ010', '200B_RJ010', '350B_RJ010', '500B_RJ010', '700B_RJ010', '11KB_RJ010', '15KB_RJ010', '22KB_RJ010', '60B4_RJ010', '100B4_RJ010', '200B4_RJ010', '350B4_RJ010', '500B4_RJ010', '700B4_RJ010', '11KB4_RJ010', '15KB4_RJ010', '22KB4_RJ010', '10GF', '20GF', '40GF', '60GF', '70GF', '100GF', '200GF', '350GF', '500GF', '700GF', '11KGF', '15KGF', '22KGF', '10GF1', '20GF1', '40GF1', '60GF4', '100GF4', '200GF4', '350GF4', '500GF4', '700GF4', '11KGF4', '15KGF4', '22KGF4', '10GF_RJ', '20GF_RJ', '40GF_RJ', '60GF_RJ', '70GF_RJ', '100GF_RJ', '200GF_RJ', '350GF_RJ', '500GF_RJ', '700GF_RJ', '11KGF_RJ', '15KGF_RJ', '22KGF_RJ', '60GF4_RJ', '100GF4_RJ', '200GF4_RJ', '350GF4_RJ', '500GF4_RJ', '700GF4_RJ', '11KGF4_RJ', '15KGF4_RJ', '22KGF4_RJ', '10B1', '20B1', '40B1', '10B1_RJ', '20B1_RJ', '40B1_RJ', '10B1_LL', '20B1_LL', '40B1_LL', '10A1', '20A1', '40A1', '10A1_RJ', '20A1_RJ', '40A1_RJ'].map((s) => `SV_MR_J4_${s}`);
+const SERVO_D120_J5_IDS = ['10G', '20G', '40G', '60G', '70G', '100G', '200G', '350G', '500G', '700G', '12KG', '17KG', '25KG', '60G4', '100G4', '200G4', '350G4', '500G4', '700G4', '12KG4', '17KG4', '25KG4', '10G_RJ', '20G_RJ', '40G_RJ', '60G_RJ', '70G_RJ', '100G_RJ', '200G_RJ', '350G_RJ', '500G_RJ', '700G_RJ', '12KG_HS', '17KG_HS', '25KG_HS', '60G4_RJ', '100G4_RJ', '200G4_RJ', '350G4_RJ', '500G4_HS', '700G4_HS', '12KG4_HS', '17KG4_HS', '25KG4_HS', '10B', '20B', '40B', '10B_RJ', '20B_RJ', '40B_RJ', '10A', '20A', '40A', '10A_RJ', '20A_RJ', '40A_RJ'].map((s) => `SV_MR_J5_${s}`);
+const SERVO_ADDED_IDS = [...SERVO_D117_IDS, ...SERVO_D120_J3_IDS, ...SERVO_D120_J4_IDS, ...SERVO_D120_J2S_IDS, ...SERVO_D120_J2_IDS, ...SERVO_D120_J4_OLD_IDS, ...SERVO_D120_J5_IDS];
+check(`サーボの追加レコードは型式ごとの ${SERVO_ADDED_IDS.length} 件（D117 の ${SERVO_D117_IDS.join('・')} と、D120 順番表4 の三菱 MR-J3 ${SERVO_D120_J3_IDS.length} 件〔□A ${SERVO_MRJ3_SUFFIXES.length}・□A4 ${SERVO_MRJ3_A4_SUFFIXES.length}・-LR ${SERVO_MRJ3_LR_SUFFIXES.length}〕・代替の MR-J4 ${SERVO_D120_J4_IDS.length} 件、MR-J2S ${SERVO_D120_J2S_IDS.length} 件〔□A ${SERVO_MRJ2S_SUFFIXES.length}・□A4 ${SERVO_MRJ3_A4_SUFFIXES.length}〕・MR-J2 ${SERVO_D120_J2_IDS.length} 件、MR-J4 の生産終了品 ${SERVO_D120_J4_OLD_IDS.length} 件・代替の MR-J5 ${SERVO_D120_J5_IDS.length} 件）で、modelScope を持たない`, (fail) => {
   const got = addedByCategory.servo.map((r) => r.id);
   if (got.length !== SERVO_ADDED_IDS.length || SERVO_ADDED_IDS.some((id) => !got.includes(id))) {
     fail(`期待 ${SERVO_ADDED_IDS.join(' ')} / 実際 ${got.join(' ') || '(0件)'}`);
@@ -1504,10 +1508,11 @@ const FUJI_SC_OTHER_VALUES = { 'SC-2SN': [52, 11], 'SC-6N': [undefined, 30], 'TR
  * 上の表にあるが、まだ登録しない（保留の）生産終了品。表の写しからは消さず、ここで名指しする。
  *
  * なぜ保留か：接触器・開閉器・サーマルの候補の並び順に「発売中を先に」を入れるかが決まっていない（依頼者の決定待ち。2026-12-20）。
- * 今の並び順は生産終了かどうかを見ないので、定格・整定範囲を持つこれらを登録すると、前から登録している型式の候補で、
- * 生産終了品が発売中の型式より前に並ぶことがある。選んだ型式は、登録すると、前から登録している型式
- * （この表の登録を始める前の main にある型式）のどれかの候補に新しく出る生産終了品の全部。
- * 代替だけを先に登録してあるものは、生産終了の印が無いのでこの影響が無い。
+ * 今の並び順は生産終了かどうかを見ない。定格・整定範囲を持つ旧形を登録すると、前からある型式の候補の中で、
+ * 生産終了品が発売中の型式より前に並ぶことがある。
+ * 保留にするのは、登録すると前からある型式（この表の登録を始める前から data にあるもの）の候補に新しく出る生産終了品の全部。
+ * 名指しの漏れと余りは、下の「保留でない生産終了品が…候補に出ない」の検査が候補を計算して見つける。
+ * 代替（発売中）だけを先に登録してあるものは、生産終了品ではないので保留にしない。
  *
  * 並び順が決まって登録するときは、ここから型式を消す。消し忘れも、登録し忘れも、下の検査が落とす。
  */
@@ -1577,6 +1582,66 @@ check(`富士 新SC・NEO SC・New SC の表 ${fujiScAllRows.length} 件のう�
     const r = to && registered.get(to);
     if (r && r.modelScope === 'series' && !referenced.has(r.id)) fail(`${r.id} (${to}): シリーズ単位の代替なのに、後継にしている型式が無い`);
   }
+});
+
+/**
+ * 保留の名指し（FUJI_SC_HELD）の漏れを、候補を計算して見つける。名指しは手で書いた一覧なので、保留でない旧形に
+ * あとから定格を足すと、前からある型式の候補に生産終了品が黙って並ぶ。
+ *
+ * 基準にするのは「この表で新しく登録した型式」を除いた全部。新しい側を名指しして除くので、ほかの資料で型式が増えても
+ * 基準の側に入る（名指しを忘れると厳しいほうに倒れる）。新しい型式どうしの候補は、前からある候補の並びを変えないので見ない。
+ * 表の旧形のうち FUJI_SC_FROM_BEFORE は、この表より前から登録してあったもの（前から候補に出ているので、旧形の側では見ない）。
+ */
+const FUJI_SC_FROM_BEFORE = new Set('SC-03 SC-0 SC-05 SC-4-0 SC-4-1 SC-5-1 SC-N1 SC-N2 SC-N2S SC-2SN SC-6N TR-0N TR-0NH TR-N2'.split(' '));
+/** この表の代替として新しく登録した、型式単位の発売中の型式（シリーズ単位は基準にならないので書かない） */
+const FUJI_SC_NEW_CURRENT = new Set(('SW-N3 SW-N4 SW-N5 SW-N6 SW-N7 SW-N8 SW-N10 SW-N11 SW-N12 SW-N14'
+  + ' TR-N3 TR-N5 TR-N8 TR-N10 TR-N12 TR-N14 TR-N10H TR-N12H TR-N14H').split(' '));
+const magnetRecords = dataRecords.filter((r) => ['contactor', 'starter', 'thermal'].includes(r.category));
+const fujiScNewOld = new Set(fujiScAllRows.map((s) => s.from).filter((m) => !FUJI_SC_FROM_BEFORE.has(m)));
+const isFujiScNew = (r) => r.maker === '富士電機' && (fujiScNewOld.has(r.model) || FUJI_SC_NEW_CURRENT.has(r.model));
+const fujiScBases = magnetRecords.filter((r) => !isFujiScNew(r) && !isSeriesScope(r));
+const fujiScWatched = magnetRecords.filter((r) => r.maker === '富士電機' && fujiScNewOld.has(r.model) && !FUJI_SC_HELD.has(r.model));
+/** 前からある型式の候補に出る、この表の旧形。`extra` は data に無い見本（保留の型式）を足して計算するとき */
+function fujiScLeaks(extra = []) {
+  loadDevices([...magnetRecords, ...extra]);
+  const baseIds = new Set(fujiScBases.map((r) => r.id));
+  const leaks = new Map();
+  let pairs = 0;
+  for (const m of ['contactor', 'starter', 'thermal'].flatMap(devicesOf)) {
+    if (!baseIds.has(m.id)) continue;
+    for (const a of computeCompatibles(m, getCategory(m.category))) {
+      pairs++;
+      if (a.maker === '富士電機' && fujiScNewOld.has(a.model) && !leaks.has(a.model)) leaks.set(a.model, m.model);
+    }
+  }
+  return { leaks, pairs };
+}
+/** 保留の型式を、表の値（標準形の定格・整定範囲）で登録したと仮定した見本。data には書かない */
+const fujiScHeldSamples = fujiScAllRows.filter((s) => FUJI_SC_HELD.has(s.from)).map(({ from, values }) => {
+  const category = from.startsWith('SC-') ? 'contactor' : from.startsWith('SW-') ? 'starter' : 'thermal';
+  const enclosure = category !== 'starter' ? null : /C$/.test(from) ? 'ケースカバー付' : /P$/.test(from) ? '押しボタン付' : null;
+  const [x, y] = values ?? [];
+  return {
+    id: `SAMPLE-${from}`, category, maker: '富士電機', model: from, modelStatus: 'catalog-confirmed', discontinued: true, evidence: {},
+    specs: !values ? {} : category === 'thermal' ? { setRangeA: { min: x, max: y } }
+      : { ratedCurrentA: x, ratedPowerKW: y, ...(enclosure ? { enclosure } : {}) },
+  };
+});
+check(`富士 新SC 系の表で、保留でない生産終了品 ${fujiScWatched.length} 件が、前からある型式 ${fujiScBases.length} 件のどの候補にも出ない（保留の ${fujiScHeldSamples.length} 件は、表の値で仮に足すとどれも候補に出る）`, (fail) => {
+  const registered = new Set(magnetRecords.filter((r) => r.maker === '富士電機').map((r) => r.model));
+  for (const m of [...FUJI_SC_FROM_BEFORE, ...FUJI_SC_NEW_CURRENT]) if (!registered.has(m)) fail(`${m}: 名指しした型式の登録が無い`);
+  for (const c of ['contactor', 'starter', 'thermal']) {
+    if (!fujiScBases.some((r) => r.category === c)) fail(`${c}: 比べた基準機が0件`);
+    if (!fujiScWatched.some((r) => r.category === c)) fail(`${c}: 比べた旧形が0件`);
+  }
+  const now = fujiScLeaks();
+  if (!now.pairs) fail('候補の組が0件（計算が空振りしている）');
+  for (const [a, m] of now.leaks) fail(`${a}: 前からある ${m} の候補に出る（並び順が決まるまで FUJI_SC_HELD に入れて data から外す）`);
+  // 見本を足しても見つからなければ、上の 0 件は「漏れが無い」ではなく「見つける力が無い」。1件ずつ出ることまで見るので、
+  // 保留にする理由の無い型式が FUJI_SC_HELD に混ざったときも落ちる
+  if (!fujiScHeldSamples.length) fail('仮に足す見本が0件（保留が無くなったら、見本を別に用意する）');
+  const { leaks } = fujiScLeaks(fujiScHeldSamples);
+  for (const { model } of fujiScHeldSamples) if (!leaks.has(model)) fail(`${model}: 仮に足しても、前からある型式の候補に出ない（検査の空振りか、保留にする理由が無い）`);
 });
 
 /**

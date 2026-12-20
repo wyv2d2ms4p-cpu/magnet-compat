@@ -13825,5 +13825,2200 @@
         "checkedAt": "2026-12-19"
       }
     }
+  },
+  {
+    "id": "TAKEX-AT10D",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "AT10D",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「電源内蔵形」、代替品型式は NA-T20RA,B。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。NA-T20RA,B は仕様を確かめておらず登録していないので、後継の表示は付けていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「AT10D → NA-T20RA,B」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-AT10F",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "AT10F",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「電源内蔵形」、代替品型式は NA-T20RFA,B。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。NA-T20RFA,B は仕様を確かめておらず登録していないので、後継の表示は付けていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「AT10F → NA-T20RFA,B」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-CSC1",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "CS-C1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「カラーセンサ」、代替品型式は CS-D3。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。CS-D3 は仕様を確かめておらず登録していないので、後継の表示は付けていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「CS-C1 → CS-D3」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-CSC3N",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "CS-C3N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「カラーセンサ」、代替品型式は CS-D3。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。CS-D3 は仕様を確かめておらず登録していないので、後継の表示は付けていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「CS-C3N → CS-D3」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-CSC3NPN",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "CS-C3N-PN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「カラーセンサ」、代替品型式は CS-D3PN。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。CS-D3PN は仕様を確かめておらず登録していないので、後継の表示は付けていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「CS-C3N-PN → CS-D3PN」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-GR02PN",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "GR02PN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「アンプ内蔵センサ Ｇシリーズ」、代替品型式は GS20PN。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。GS20PN は仕様を確かめておらず登録していないので、後継の表示は付けていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「GR02PN → GS20PN」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-GR05",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "GR05",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「アンプ内蔵センサ Ｇシリーズ」、代替品型式は GSR05RN。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。GSR05RN は仕様を確かめておらず登録していないので、後継の表示は付けていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「GR05 → GSR05RN」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-GR2M",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "GR2M",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「アンプ内蔵センサ Ｇシリーズ」、代替品型式は GKS-M4RF。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。GKS-M4RF も同じメーカーの生産終了品の表に載っている（代替品型式は「営業所へ問い合わせ」）。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「GR2M → GKS-M4RF」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-GR2MPN",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "GR2MPN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「アンプ内蔵センサ Ｇシリーズ」、代替品型式は GKS-M4RFPN。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。GKS-M4RFPN も同じメーカーの生産終了品の表に載っている（代替品型式は「営業所へ問い合わせ」）。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「GR2MPN → GKS-M4RFPN」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-GR2MS",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "GR2MS",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「アンプ内蔵センサ Ｇシリーズ」、代替品型式は GKS-M4RF。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。GKS-M4RF も同じメーカーの生産終了品の表に載っている（代替品型式は「営業所へ問い合わせ」）。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「GR2MS → GKS-M4RF」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-GT10",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "GT10",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「アンプ内蔵センサ Ｇシリーズ」、代替品型式は GKS-T10RF。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。GKS-T10RF も同じメーカーの生産終了品の表に載っている（代替品型式は「営業所へ問い合わせ」）。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「GT10 → GKS-T10RF」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-GT10S",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "GT10S",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「アンプ内蔵センサ Ｇシリーズ」、代替品型式は GKS-T10RF。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。GKS-T10RF も同じメーカーの生産終了品の表に載っている（代替品型式は「営業所へ問い合わせ」）。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「GT10S → GKS-T10RF」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-IR3MD",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "IR3MD",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "TAKEX-GSM2RSN",
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「アンプ内蔵センサ Iシリーズ」、代替品型式は GSM2RSN。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。旧形の出力極性・配線は資料に無いので、後継と合うかは確かめていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「IR3MD → GSM2RSN」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-IR3N",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "IR3N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "TAKEX-GS20N",
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「アンプ内蔵センサ Iシリーズ」、代替品型式は GS20N。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。旧形の出力極性・配線は資料に無いので、後継と合うかは確かめていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「IR3N → GS20N」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-IR7",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "IR7",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「アンプ内蔵センサ Iシリーズ」、代替品型式は GKS-R10F。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。GKS-R10F も同じメーカーの生産終了品の表に載っている（代替品型式は「営業所へ問い合わせ」）。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「IR7 → GKS-R10F」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-IT3D",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "IT3D",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "TAKEX-GT3N",
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「アンプ内蔵センサ Iシリーズ」、代替品型式は GT3N。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。旧形の出力極性・配線は資料に無いので、後継と合うかは確かめていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「IT3D → GT3N」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-IT3DS",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "IT3DS",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "TAKEX-GT3RSN",
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「アンプ内蔵センサ Iシリーズ」、代替品型式は GT3RSN。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。旧形の出力極性・配線は資料に無いので、後継と合うかは確かめていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「IT3DS → GT3RSN」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-LDS33TR",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "LD-S33TR",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「レーザセンサ」、代替品型式は LD-S33R。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。LD-S33R は仕様を確かめておらず登録していないので、後継の表示は付けていない。同じページの別の表（品名「アンプ内蔵センサ LＴ/LDシリーズ」）にも LD-S33TR の行があり、そちらは代替品型式の欄が空欄。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「LD-S33TR → LD-S33R」（2026-12-20 に読んだ）。同じページの別の表（品名「アンプ内蔵センサ LＴ/LDシリーズ」）にも LD-S33TR の行があり、そちらは代替品型式の欄が空欄。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-LT20R",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "LT20R",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「レーザセンサ」、代替品型式は LD-T20R。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。LD-T20R は仕様を確かめておらず登録していないので、後継の表示は付けていない。同じページの別の表（品名「アンプ内蔵センサ LＴ/LDシリーズ」）にも LT20R の行があり、そちらは代替品型式の欄が空欄。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「LT20R → LD-T20R」（2026-12-20 に読んだ）。同じページの別の表（品名「アンプ内蔵センサ LＴ/LDシリーズ」）にも LT20R の行があり、そちらは代替品型式の欄が空欄。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-MU10NR",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "MU10NR",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「アンプ内蔵センサ」、代替品型式は MU10N。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。MU10N は仕様を確かめておらず登録していないので、後継の表示は付けていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「MU10NR → MU10N」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-NT30",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "NT30",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "TAKEX-NT30F",
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「アンプ内蔵センサ」、代替品型式は NT30F。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。旧形の出力極性・配線は資料に無いので、後継と合うかは確かめていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「NT30 → NT30F」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-PR01",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "PR01",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "TAKEX-GS20N",
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「アンプ分離センサ」、代替品型式は GS20N。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。旧形は品名どおりアンプ分離形。代替はアンプ内蔵の3線式なので、既設のアンプユニットの扱いも含めて確かめる。旧形の出力極性・配線は資料に無いので、後継と合うかは確かめていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「PR01 → GS20N」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-PR01N",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "PR01N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "TAKEX-GS20N",
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「アンプ分離センサ」、代替品型式は GS20N。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。旧形は品名どおりアンプ分離形。代替はアンプ内蔵の3線式なので、既設のアンプユニットの扱いも含めて確かめる。旧形の出力極性・配線は資料に無いので、後継と合うかは確かめていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「PR01N → GS20N」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-PT02",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "PT02",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "TAKEX-GT1N",
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「アンプ分離センサ」、代替品型式は GT1N。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。旧形は品名どおりアンプ分離形。代替はアンプ内蔵の3線式なので、既設のアンプユニットの扱いも含めて確かめる。旧形の出力極性・配線は資料に無いので、後継と合うかは確かめていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「PT02 → GT1N」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-PT02S",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "PT02S",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「アンプ分離センサ」、代替品型式は UM2-T50DTV。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。UM2-T50DTV は仕様を確かめておらず登録していないので、後継の表示は付けていない。旧形は品名どおりアンプ分離形。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「PT02S → UM2-T50DTV」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-PT10",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "PT10",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "TAKEX-GT1N",
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「アンプ分離センサ」、代替品型式は GT1N。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。旧形は品名どおりアンプ分離形。代替はアンプ内蔵の3線式なので、既設のアンプユニットの扱いも含めて確かめる。旧形の出力極性・配線は資料に無いので、後継と合うかは確かめていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「PT10 → GT1N」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-PT10S",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "PT10S",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "TAKEX-GT1SN",
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「アンプ分離センサ」、代替品型式は GT1SN。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。旧形は品名どおりアンプ分離形。代替はアンプ内蔵の3線式なので、既設のアンプユニットの扱いも含めて確かめる。旧形の出力極性・配線は資料に無いので、後継と合うかは確かめていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「PT10S → GT1SN」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-PT30",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "PT30",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "TAKEX-GT3N",
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「アンプ分離センサ」、代替品型式は GT3N。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。旧形は品名どおりアンプ分離形。代替はアンプ内蔵の3線式なので、既設のアンプユニットの扱いも含めて確かめる。旧形の出力極性・配線は資料に無いので、後継と合うかは確かめていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「PT30 → GT3N」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-SR01",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "SR01",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「アンプ分離センサ」、代替品型式は GN-R40RS。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。GN-R40RS も同じメーカーの生産終了品の表に載っている（代替品型式の欄は空欄）。旧形は品名どおりアンプ分離形。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「SR01 → GN-R40RS」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-ST02IR",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "ST02IR",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "TAKEX-GT1N",
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「アンプ分離形」、代替品型式は GT1N。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。旧形は品名どおりアンプ分離形。代替はアンプ内蔵の3線式なので、既設のアンプユニットの扱いも含めて確かめる。旧形の出力極性・配線は資料に無いので、後継と合うかは確かめていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「ST02IR → GT1N」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-ST10IR",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "ST10IR",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "TAKEX-GT3N",
+    "note": "生産終了品。竹中電子工業の「過去の生産終了品」の表の品名は「アンプ分離形」、代替品型式は GT3N。2012年以前に生産終了（表の説明による。終了した年月日は載っていない）。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。旧形は品名どおりアンプ分離形。代替はアンプ内蔵の3線式なので、既設のアンプユニットの扱いも含めて確かめる。旧形の出力極性・配線は資料に無いので、後継と合うかは確かめていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued/older",
+        "srcNote": "竹中電子工業「過去の生産終了品」のページの「生産終了品（～2012 年）」の表（見出し「品名｜生産終了品型式｜代替品型式」）の行「ST10IR → GT3N」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-UMT50DNS",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "UM-T50DNS",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "生産終了品。竹中電子工業の「生産終了品」の表の品名は「UMシリーズ 小形・サイドオン アンプ内蔵形光電子センサ」、代替品型式は UM-T51DNS。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。UM-T51DNS は仕様を確かめておらず登録していないので、後継の表示は付けていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued",
+        "srcNote": "竹中電子工業「生産終了品」のページの「U の欄（ページが文字ごとに読み込む表）」の表（見出し「品名｜生産終了型式｜代替品型式」）の行「UM-T50DNS → UM-T51DNS」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-UMT50DNSV",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "UM-T50DNSV",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "生産終了品。竹中電子工業の「生産終了品」の表の品名は「UMシリーズ 小形・サイドオン アンプ内蔵形光電子センサ」、代替品型式は UM-T51DNSV。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。UM-T51DNSV は仕様を確かめておらず登録していないので、後継の表示は付けていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued",
+        "srcNote": "竹中電子工業「生産終了品」のページの「U の欄（ページが文字ごとに読み込む表）」の表（見出し「品名｜生産終了型式｜代替品型式」）の行「UM-T50DNSV → UM-T51DNSV」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-UMT50NS",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "UM-T50NS",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "生産終了品。竹中電子工業の「生産終了品」の表の品名は「UMシリーズ 小形・サイドオン アンプ内蔵形光電子センサ」、代替品型式は UM-T51NS。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。UM-T51NS は仕様を確かめておらず登録していないので、後継の表示は付けていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued",
+        "srcNote": "竹中電子工業「生産終了品」のページの「U の欄（ページが文字ごとに読み込む表）」の表（見出し「品名｜生産終了型式｜代替品型式」）の行「UM-T50NS → UM-T51NS」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-UMT50NSV",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "UM-T50NSV",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "生産終了品。竹中電子工業の「生産終了品」の表の品名は「UMシリーズ 小形・サイドオン アンプ内蔵形光電子センサ」、代替品型式は UM-T51NSV。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。UM-T51NSV は仕様を確かめておらず登録していないので、後継の表示は付けていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued",
+        "srcNote": "竹中電子工業「生産終了品」のページの「U の欄（ページが文字ごとに読み込む表）」の表（見出し「品名｜生産終了型式｜代替品型式」）の行「UM-T50NSV → UM-T51NSV」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-UXR5V",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "UX-R5V",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "生産終了品。竹中電子工業の「生産終了品」の表の品名は「UXシリーズ 超極小ねじ式 アンプ内蔵形光電子センサ」、代替品型式は UX3-R5V。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。UX3-R5V は仕様を確かめておらず登録していないので、後継の表示は付けていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued",
+        "srcNote": "竹中電子工業「生産終了品」のページの「U の欄（ページが文字ごとに読み込む表）」の表（見出し「品名｜生産終了型式｜代替品型式」）の行「UX-R5V → UX3-R5V」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-UXR5VPN",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "UX-R5VPN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "生産終了品。竹中電子工業の「生産終了品」の表の品名は「UXシリーズ 超極小ねじ式 アンプ内蔵形光電子センサ」、代替品型式は UX3-R5VPN。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。UX3-R5VPN は仕様を確かめておらず登録していないので、後継の表示は付けていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued",
+        "srcNote": "竹中電子工業「生産終了品」のページの「U の欄（ページが文字ごとに読み込む表）」の表（見出し「品名｜生産終了型式｜代替品型式」）の行「UX-R5VPN → UX3-R5VPN」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-CSR80",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "CS-R80",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "TAKEX-CSR85",
+    "note": "生産終了品。竹中電子工業の「生産終了品」の表の品名は「CS-R80シリーズ パッシブ式 カラーセンサ」、代替品型式は CS-R85。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。旧形の出力極性・配線は資料に無いので、後継と合うかは確かめていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued",
+        "srcNote": "竹中電子工業「生産終了品」のページの「C の欄（ページが文字ごとに読み込む表）」の表（見出し「品名｜生産終了型式｜代替品型式」）の行「CS-R80 → CS-R85」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-CSR80PN",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "CS-R80PN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "TAKEX-CSR85",
+    "note": "生産終了品。竹中電子工業の「生産終了品」の表の品名は「CS-R80シリーズ パッシブ式 カラーセンサ」、代替品型式は CS-R85。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。旧形の出力極性・配線は資料に無いので、後継と合うかは確かめていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued",
+        "srcNote": "竹中電子工業「生産終了品」のページの「C の欄（ページが文字ごとに読み込む表）」の表（見出し「品名｜生産終了型式｜代替品型式」）の行「CS-R80PN → CS-R85」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-CSTR80",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "CST-R80",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "TAKEX-CSTR85",
+    "note": "生産終了品。竹中電子工業の「生産終了品」の表の品名は「CST-R80シリーズ パッシブ式 カラーセンサ」、代替品型式は CST-R85。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。旧形の出力極性・配線は資料に無いので、後継と合うかは確かめていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued",
+        "srcNote": "竹中電子工業「生産終了品」のページの「C の欄（ページが文字ごとに読み込む表）」の表（見出し「品名｜生産終了型式｜代替品型式」）の行「CST-R80 → CST-R85」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "TAKEX-CSTR80PN",
+    "category": "photo",
+    "maker": "竹中TAKEX",
+    "model": "CST-R80PN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "TAKEX-CSTR85",
+    "note": "生産終了品。竹中電子工業の「生産終了品」の表の品名は「CST-R80シリーズ パッシブ式 カラーセンサ」、代替品型式は CST-R85。同じページの注意：代替品は形状・仕様から代替と思われる製品を挙げたもので、使う前にカタログ等で確認する。旧形の出力極性・配線は資料に無いので、後継と合うかは確かめていない。仕様・寸法は公式資料で確かめていないので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.takex-elec.co.jp/ja/product/type/discontinued",
+        "srcNote": "竹中電子工業「生産終了品」のページの「C の欄（ページが文字ごとに読み込む表）」の表（見出し「品名｜生産終了型式｜代替品型式」）の行「CST-R80PN → CST-R85」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PEX105C",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PEX-105C",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "ブラケット取付",
+    "discontinued": true,
+    "note": "生産・販売終了品（北陽電機の PEX のページの表示。終了した年月は載っていない）。公式の代替品は PEY シリーズ（「取付、配線等同じです。検出エリアが異なります」とある）。型式ごとの対応は書かれていないので、後継の表示は付けていない。検出距離は10m。出力動作は入光時動作／遮光時動作をスイッチで選ぶ。",
+    "specs": {
+      "sensingDistanceMM": 10000,
+      "voltage": "DC12-24V",
+      "outputSpec": "NPN NO/NC(3線式)",
+      "tempMaxC": 55,
+      "detectMethod": "透過形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=20",
+        "srcNote": "北陽電機「PEX」の製品ページの「型式一覧」と「製品仕様」の表の形名 PEX-105C。ページに「こちらの製品は生産・販売を終了しています。」とある（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=20",
+        "srcNote": "北陽電機「PEX」の製品ページの「製品仕様」の表の PEX-105C の欄（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PEX105A",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PEX-105A",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "ブラケット取付",
+    "discontinued": true,
+    "note": "生産・販売終了品（北陽電機の PEX のページの表示。終了した年月は載っていない）。公式の代替品は PEY シリーズ（「取付、配線等同じです。検出エリアが異なります」とある）。型式ごとの対応は書かれていないので、後継の表示は付けていない。検出距離は10m。出力動作は入光時動作／遮光時動作をスイッチで選ぶ。",
+    "specs": {
+      "sensingDistanceMM": 10000,
+      "voltage": "DC12-24V",
+      "outputSpec": "PNP NO/NC(3線式)",
+      "tempMaxC": 55,
+      "detectMethod": "透過形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=20",
+        "srcNote": "北陽電機「PEX」の製品ページの「型式一覧」と「製品仕様」の表の形名 PEX-105A。ページに「こちらの製品は生産・販売を終了しています。」とある（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=20",
+        "srcNote": "北陽電機「PEX」の製品ページの「製品仕様」の表の PEX-105A の欄（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PEX263C",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PEX-263C",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "ブラケット取付",
+    "discontinued": true,
+    "note": "生産・販売終了品（北陽電機の PEX のページの表示。終了した年月は載っていない）。公式の代替品は PEY シリーズ（「取付、配線等同じです。検出エリアが異なります」とある）。型式ごとの対応は書かれていないので、後継の表示は付けていない。検出距離は2.6m。出力動作は入光時動作／遮光時動作をスイッチで選ぶ。",
+    "specs": {
+      "sensingDistanceMM": 2600,
+      "voltage": "DC12-24V",
+      "outputSpec": "NPN NO/NC(3線式)",
+      "tempMaxC": 55,
+      "detectMethod": "回帰反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=20",
+        "srcNote": "北陽電機「PEX」の製品ページの「型式一覧」と「製品仕様」の表の形名 PEX-263C。ページに「こちらの製品は生産・販売を終了しています。」とある（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=20",
+        "srcNote": "北陽電機「PEX」の製品ページの「製品仕様」の表の PEX-263C の欄（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PEX263A",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PEX-263A",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "ブラケット取付",
+    "discontinued": true,
+    "note": "生産・販売終了品（北陽電機の PEX のページの表示。終了した年月は載っていない）。公式の代替品は PEY シリーズ（「取付、配線等同じです。検出エリアが異なります」とある）。型式ごとの対応は書かれていないので、後継の表示は付けていない。検出距離は2.6m。出力動作は入光時動作／遮光時動作をスイッチで選ぶ。",
+    "specs": {
+      "sensingDistanceMM": 2600,
+      "voltage": "DC12-24V",
+      "outputSpec": "PNP NO/NC(3線式)",
+      "tempMaxC": 55,
+      "detectMethod": "回帰反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=20",
+        "srcNote": "北陽電機「PEX」の製品ページの「型式一覧」と「製品仕様」の表の形名 PEX-263A。ページに「こちらの製品は生産・販売を終了しています。」とある（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=20",
+        "srcNote": "北陽電機「PEX」の製品ページの「製品仕様」の表の PEX-263A の欄（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PEX501C",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PEX-501C",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "ブラケット取付",
+    "discontinued": true,
+    "note": "生産・販売終了品（北陽電機の PEX のページの表示。終了した年月は載っていない）。公式の代替品は PEY シリーズ（「取付、配線等同じです。検出エリアが異なります」とある）。型式ごとの対応は書かれていないので、後継の表示は付けていない。検出距離は0.5m。出力動作は入光時動作／遮光時動作をスイッチで選ぶ。",
+    "specs": {
+      "sensingDistanceMM": 500,
+      "voltage": "DC12-24V",
+      "outputSpec": "NPN NO/NC(3線式)",
+      "tempMaxC": 55,
+      "detectMethod": "拡散反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=20",
+        "srcNote": "北陽電機「PEX」の製品ページの「型式一覧」と「製品仕様」の表の形名 PEX-501C。ページに「こちらの製品は生産・販売を終了しています。」とある（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=20",
+        "srcNote": "北陽電機「PEX」の製品ページの「製品仕様」の表の PEX-501C の欄（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PEX501A",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PEX-501A",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "ブラケット取付",
+    "discontinued": true,
+    "note": "生産・販売終了品（北陽電機の PEX のページの表示。終了した年月は載っていない）。公式の代替品は PEY シリーズ（「取付、配線等同じです。検出エリアが異なります」とある）。型式ごとの対応は書かれていないので、後継の表示は付けていない。検出距離は0.5m。出力動作は入光時動作／遮光時動作をスイッチで選ぶ。",
+    "specs": {
+      "sensingDistanceMM": 500,
+      "voltage": "DC12-24V",
+      "outputSpec": "PNP NO/NC(3線式)",
+      "tempMaxC": 55,
+      "detectMethod": "拡散反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=20",
+        "srcNote": "北陽電機「PEX」の製品ページの「型式一覧」と「製品仕様」の表の形名 PEX-501A。ページに「こちらの製品は生産・販売を終了しています。」とある（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=20",
+        "srcNote": "北陽電機「PEX」の製品ページの「製品仕様」の表の PEX-501A の欄（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PEX002C",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PEX-002C",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "ブラケット取付",
+    "discontinued": true,
+    "note": "生産・販売終了品（北陽電機の PEX のページの表示。終了した年月は載っていない）。公式の代替品は PEY シリーズ（「取付、配線等同じです。検出エリアが異なります」とある）。型式ごとの対応は書かれていないので、後継の表示は付けていない。近距離タイプ。検出距離は1～ 70mm。出力動作は入光時動作／遮光時動作をスイッチで選ぶ。",
+    "specs": {
+      "sensingDistanceMM": 70,
+      "voltage": "DC12-24V",
+      "outputSpec": "NPN NO/NC(3線式)",
+      "tempMaxC": 55,
+      "detectMethod": "拡散反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=20",
+        "srcNote": "北陽電機「PEX」の製品ページの「型式一覧」と「製品仕様」の表の形名 PEX-002C。ページに「こちらの製品は生産・販売を終了しています。」とある（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=20",
+        "srcNote": "北陽電機「PEX」の製品ページの「製品仕様」の表の PEX-002C の欄（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PEX14TC",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PEX-14TC",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "ブラケット取付",
+    "discontinued": true,
+    "note": "生産・販売終了品（北陽電機の PEX のページの表示。終了した年月は載っていない）。代替品は無い（ページに「透明体検出タイプのPEX-14TCは代替品がございません」とある）。透明体検出タイプ。検出距離は持たない。仕様の表は 0～1.4m、型式一覧の表は 0～1.4m と 0.01～3m の2行で食い違うため。出力動作は入光時動作／遮光時動作をスイッチで選ぶ。",
+    "specs": {
+      "voltage": "DC12-24V",
+      "outputSpec": "NPN NO/NC(3線式)",
+      "tempMaxC": 55,
+      "detectMethod": "回帰反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=20",
+        "srcNote": "北陽電機「PEX」の製品ページの「型式一覧」と「製品仕様」の表の形名 PEX-14TC。ページに「こちらの製品は生産・販売を終了しています。」とある（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=20",
+        "srcNote": "北陽電機「PEX」の製品ページの「製品仕様」の表の PEX-14TC の欄（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PX1C",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PX1-C",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "ブラケット取付",
+    "discontinued": true,
+    "note": "生産・販売終了品（北陽電機の PX1/PX2 のページの表示。終了した年月は載っていない）。公式の代替品は PEY シリーズ（互換ブラケット PX1→PEY・PX2→PEY がある。PX と PEY では高さ位置が異なるとある）。型式ごとの対応は書かれていないので、後継の表示は付けていない。検出距離は3m。出力動作は入光時動作／遮光時動作を制御線（桃）のつなぎ方で選ぶ。制御線（桃）は、電源の 0V 側（青）で入光時動作、＋V 側（茶）で遮光時動作。PX2-C とは仕様の表の値がすべて同じで、外形図が別。",
+    "specs": {
+      "sensingDistanceMM": 3000,
+      "voltage": "DC12-24V",
+      "outputSpec": "NPN NO/NC",
+      "tempMaxC": 60,
+      "detectMethod": "透過形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の形名 PX1-C。ページに「こちらの製品は生産・販売を終了しています。」とある（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の PX1-C の欄（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PX2C",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PX2-C",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "ブラケット取付",
+    "discontinued": true,
+    "note": "生産・販売終了品（北陽電機の PX1/PX2 のページの表示。終了した年月は載っていない）。公式の代替品は PEY シリーズ（互換ブラケット PX1→PEY・PX2→PEY がある。PX と PEY では高さ位置が異なるとある）。型式ごとの対応は書かれていないので、後継の表示は付けていない。検出距離は3m。出力動作は入光時動作／遮光時動作を制御線（桃）のつなぎ方で選ぶ。制御線（桃）は、電源の 0V 側（青）で入光時動作、＋V 側（茶）で遮光時動作。PX1-C とは仕様の表の値がすべて同じで、外形図が別。",
+    "specs": {
+      "sensingDistanceMM": 3000,
+      "voltage": "DC12-24V",
+      "outputSpec": "NPN NO/NC",
+      "tempMaxC": 60,
+      "detectMethod": "透過形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の形名 PX2-C。ページに「こちらの製品は生産・販売を終了しています。」とある（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の PX2-C の欄（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PX11C",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PX11-C",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "ブラケット取付",
+    "discontinued": true,
+    "note": "生産・販売終了品（北陽電機の PX1/PX2 のページの表示。終了した年月は載っていない）。公式の代替品は PEY シリーズ（互換ブラケット PX1→PEY・PX2→PEY がある。PX と PEY では高さ位置が異なるとある）。型式ごとの対応は書かれていないので、後継の表示は付けていない。自己診断出力付。検出距離は3m。出力動作は入光時動作／遮光時動作を制御線（桃）のつなぎ方で選ぶ。制御線（桃）は、電源の 0V 側（青）で入光時動作、＋V 側（茶）で遮光時動作。自己診断出力も持つ。PX21-C とは仕様の表の値がすべて同じで、外形図が別。",
+    "specs": {
+      "sensingDistanceMM": 3000,
+      "voltage": "DC12-24V",
+      "outputSpec": "NPN NO/NC",
+      "tempMaxC": 60,
+      "detectMethod": "透過形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の形名 PX11-C。ページに「こちらの製品は生産・販売を終了しています。」とある（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の PX11-C の欄（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PX21C",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PX21-C",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "ブラケット取付",
+    "discontinued": true,
+    "note": "生産・販売終了品（北陽電機の PX1/PX2 のページの表示。終了した年月は載っていない）。公式の代替品は PEY シリーズ（互換ブラケット PX1→PEY・PX2→PEY がある。PX と PEY では高さ位置が異なるとある）。型式ごとの対応は書かれていないので、後継の表示は付けていない。自己診断出力付。検出距離は3m。出力動作は入光時動作／遮光時動作を制御線（桃）のつなぎ方で選ぶ。制御線（桃）は、電源の 0V 側（青）で入光時動作、＋V 側（茶）で遮光時動作。自己診断出力も持つ。PX11-C とは仕様の表の値がすべて同じで、外形図が別。",
+    "specs": {
+      "sensingDistanceMM": 3000,
+      "voltage": "DC12-24V",
+      "outputSpec": "NPN NO/NC",
+      "tempMaxC": 60,
+      "detectMethod": "透過形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の形名 PX21-C。ページに「こちらの製品は生産・販売を終了しています。」とある（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の PX21-C の欄（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PX110C",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PX1-10C",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "ブラケット取付",
+    "discontinued": true,
+    "note": "生産・販売終了品（北陽電機の PX1/PX2 のページの表示。終了した年月は載っていない）。公式の代替品は PEY シリーズ（互換ブラケット PX1→PEY・PX2→PEY がある。PX と PEY では高さ位置が異なるとある）。型式ごとの対応は書かれていないので、後継の表示は付けていない。高余裕度タイプ。検出距離は10m。出力動作は入光時動作／遮光時動作を制御線（桃）のつなぎ方で選ぶ。制御線（桃）は、電源の 0V 側（青）で入光時動作、＋V 側（茶）で遮光時動作。PX2-10C とは仕様の表の値がすべて同じで、外形図が別。",
+    "specs": {
+      "sensingDistanceMM": 10000,
+      "voltage": "DC12-24V",
+      "outputSpec": "NPN NO/NC",
+      "tempMaxC": 60,
+      "detectMethod": "透過形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の形名 PX1-10C。ページに「こちらの製品は生産・販売を終了しています。」とある（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の PX1-10C の欄（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PX210C",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PX2-10C",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "ブラケット取付",
+    "discontinued": true,
+    "note": "生産・販売終了品（北陽電機の PX1/PX2 のページの表示。終了した年月は載っていない）。公式の代替品は PEY シリーズ（互換ブラケット PX1→PEY・PX2→PEY がある。PX と PEY では高さ位置が異なるとある）。型式ごとの対応は書かれていないので、後継の表示は付けていない。高余裕度タイプ。検出距離は10m。出力動作は入光時動作／遮光時動作を制御線（桃）のつなぎ方で選ぶ。制御線（桃）は、電源の 0V 側（青）で入光時動作、＋V 側（茶）で遮光時動作。PX1-10C とは仕様の表の値がすべて同じで、外形図が別。",
+    "specs": {
+      "sensingDistanceMM": 10000,
+      "voltage": "DC12-24V",
+      "outputSpec": "NPN NO/NC",
+      "tempMaxC": 60,
+      "detectMethod": "透過形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の形名 PX2-10C。ページに「こちらの製品は生産・販売を終了しています。」とある（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の PX2-10C の欄（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PX1CW",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PX1-CW",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "ブラケット取付",
+    "discontinued": true,
+    "note": "生産・販売終了品（北陽電機の PX1/PX2 のページの表示。終了した年月は載っていない）。公式の代替品は PEY シリーズ（互換ブラケット PX1→PEY・PX2→PEY がある。PX と PEY では高さ位置が異なるとある）。型式ごとの対応は書かれていないので、後継の表示は付けていない。広角タイプ。検出距離は持たない。仕様の表の値（50m）が、同じ表の動作角度の欄（動作幅:0.3m以上(設定距離0.4m時)）と合わないため。出力動作は入光時動作／遮光時動作を制御線（桃）のつなぎ方で選ぶ。制御線（桃）は、電源の 0V 側（青）で入光時動作、＋V 側（茶）で遮光時動作。",
+    "specs": {
+      "voltage": "DC12-24V",
+      "outputSpec": "NPN NO/NC",
+      "tempMaxC": 60,
+      "detectMethod": "透過形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の形名 PX1-CW。ページに「こちらの製品は生産・販売を終了しています。」とある（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の PX1-CW の欄（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PX12CW",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PX1-2CW",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "ブラケット取付",
+    "discontinued": true,
+    "note": "生産・販売終了品（北陽電機の PX1/PX2 のページの表示。終了した年月は載っていない）。公式の代替品は PEY シリーズ（互換ブラケット PX1→PEY・PX2→PEY がある。PX と PEY では高さ位置が異なるとある）。型式ごとの対応は書かれていないので、後継の表示は付けていない。広角タイプ。検出距離は持たない。仕様の表の値（2m）が、同じ表の動作角度の欄（動作幅:0.9m以上(設定距離3m時)）と合わないため。出力動作は入光時動作／遮光時動作を制御線（桃）のつなぎ方で選ぶ。制御線（桃）は、電源の 0V 側（青）で入光時動作、＋V 側（茶）で遮光時動作。",
+    "specs": {
+      "voltage": "DC24V",
+      "outputSpec": "NPN NO/NC",
+      "tempMaxC": 60,
+      "detectMethod": "透過形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の形名 PX1-2CW。ページに「こちらの製品は生産・販売を終了しています。」とある（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の PX1-2CW の欄（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PX1H3C",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PX1-H3C",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "ブラケット取付",
+    "discontinued": true,
+    "note": "生産・販売終了品（北陽電機の PX1/PX2 のページの表示。終了した年月は載っていない）。公式の代替品は PEY シリーズ（互換ブラケット PX1→PEY・PX2→PEY がある。PX と PEY では高さ位置が異なるとある）。型式ごとの対応は書かれていないので、後継の表示は付けていない。検出距離は0.1～1.5m。出力動作は入光時動作／遮光時動作を制御線（桃）のつなぎ方で選ぶ。制御線（桃）は、電源の 0V 側（青）で入光時動作、＋V 側（茶）で遮光時動作。PX2-H3C とは仕様の表の値がすべて同じで、外形図が別。",
+    "specs": {
+      "sensingDistanceMM": 1500,
+      "voltage": "DC12-24V",
+      "outputSpec": "NPN NO/NC",
+      "tempMaxC": 60,
+      "detectMethod": "回帰反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の形名 PX1-H3C。ページに「こちらの製品は生産・販売を終了しています。」とある（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の PX1-H3C の欄。検出方式は表の「リフレクタ反射形」を回帰反射形と書いた（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PX2H3C",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PX2-H3C",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "ブラケット取付",
+    "discontinued": true,
+    "note": "生産・販売終了品（北陽電機の PX1/PX2 のページの表示。終了した年月は載っていない）。公式の代替品は PEY シリーズ（互換ブラケット PX1→PEY・PX2→PEY がある。PX と PEY では高さ位置が異なるとある）。型式ごとの対応は書かれていないので、後継の表示は付けていない。検出距離は0.1～1.5m。出力動作は入光時動作／遮光時動作を制御線（桃）のつなぎ方で選ぶ。制御線（桃）は、電源の 0V 側（青）で入光時動作、＋V 側（茶）で遮光時動作。PX1-H3C とは仕様の表の値がすべて同じで、外形図が別。",
+    "specs": {
+      "sensingDistanceMM": 1500,
+      "voltage": "DC12-24V",
+      "outputSpec": "NPN NO/NC",
+      "tempMaxC": 60,
+      "detectMethod": "回帰反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の形名 PX2-H3C。ページに「こちらの製品は生産・販売を終了しています。」とある（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の PX2-H3C の欄。検出方式は表の「リフレクタ反射形」を回帰反射形と書いた（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PX1H3CM",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PX1-H3CM",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "ブラケット取付",
+    "discontinued": true,
+    "note": "生産・販売終了品（北陽電機の PX1/PX2 のページの表示。終了した年月は載っていない）。公式の代替品は PEY シリーズ（互換ブラケット PX1→PEY・PX2→PEY がある。PX と PEY では高さ位置が異なるとある）。型式ごとの対応は書かれていないので、後継の表示は付けていない。偏光フィルタ付。検出距離は0.3～3m。出力動作は入光時動作／遮光時動作を制御線（桃）のつなぎ方で選ぶ。制御線（桃）は、電源の 0V 側（青）で入光時動作、＋V 側（茶）で遮光時動作。PX2-H3CM とは仕様の表の値がすべて同じで、外形図が別。",
+    "specs": {
+      "sensingDistanceMM": 3000,
+      "voltage": "DC12-24V",
+      "outputSpec": "NPN NO/NC",
+      "tempMaxC": 55,
+      "detectMethod": "回帰反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の形名 PX1-H3CM。ページに「こちらの製品は生産・販売を終了しています。」とある（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の PX1-H3CM の欄。検出方式は表の「リフレクタ反射形」を回帰反射形と書いた（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PX2H3CM",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PX2-H3CM",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "ブラケット取付",
+    "discontinued": true,
+    "note": "生産・販売終了品（北陽電機の PX1/PX2 のページの表示。終了した年月は載っていない）。公式の代替品は PEY シリーズ（互換ブラケット PX1→PEY・PX2→PEY がある。PX と PEY では高さ位置が異なるとある）。型式ごとの対応は書かれていないので、後継の表示は付けていない。偏光フィルタ付。検出距離は0.3～3m。出力動作は入光時動作／遮光時動作を制御線（桃）のつなぎ方で選ぶ。制御線（桃）は、電源の 0V 側（青）で入光時動作、＋V 側（茶）で遮光時動作。PX1-H3CM とは仕様の表の値がすべて同じで、外形図が別。",
+    "specs": {
+      "sensingDistanceMM": 3000,
+      "voltage": "DC12-24V",
+      "outputSpec": "NPN NO/NC",
+      "tempMaxC": 55,
+      "detectMethod": "回帰反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の形名 PX2-H3CM。ページに「こちらの製品は生産・販売を終了しています。」とある（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の PX2-H3CM の欄。検出方式は表の「リフレクタ反射形」を回帰反射形と書いた（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PX1H1C",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PX1-H1C",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "ブラケット取付",
+    "discontinued": true,
+    "note": "生産・販売終了品（北陽電機の PX1/PX2 のページの表示。終了した年月は載っていない）。公式の代替品は PEY シリーズ（互換ブラケット PX1→PEY・PX2→PEY がある。PX と PEY では高さ位置が異なるとある）。型式ごとの対応は書かれていないので、後継の表示は付けていない。検出距離は20cm(20cm□白画用紙)。出力動作は入光時動作／遮光時動作を制御線（桃）のつなぎ方で選ぶ。制御線（桃）は、電源の 0V 側（青）で入光時動作、＋V 側（茶）で遮光時動作。検出方式は表の語「反射形」のまま（拡散反射形かどうかは書かれていない）。PX2-H1C とは仕様の表の値がすべて同じで、外形図が別。",
+    "specs": {
+      "sensingDistanceMM": 200,
+      "voltage": "DC12-24V",
+      "outputSpec": "NPN NO/NC",
+      "tempMaxC": 60,
+      "detectMethod": "反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の形名 PX1-H1C。ページに「こちらの製品は生産・販売を終了しています。」とある（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の PX1-H1C の欄（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PX2H1C",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PX2-H1C",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "ブラケット取付",
+    "discontinued": true,
+    "note": "生産・販売終了品（北陽電機の PX1/PX2 のページの表示。終了した年月は載っていない）。公式の代替品は PEY シリーズ（互換ブラケット PX1→PEY・PX2→PEY がある。PX と PEY では高さ位置が異なるとある）。型式ごとの対応は書かれていないので、後継の表示は付けていない。検出距離は20cm(20cm□白画用紙)。出力動作は入光時動作／遮光時動作を制御線（桃）のつなぎ方で選ぶ。制御線（桃）は、電源の 0V 側（青）で入光時動作、＋V 側（茶）で遮光時動作。検出方式は表の語「反射形」のまま（拡散反射形かどうかは書かれていない）。PX1-H1C とは仕様の表の値がすべて同じで、外形図が別。",
+    "specs": {
+      "sensingDistanceMM": 200,
+      "voltage": "DC12-24V",
+      "outputSpec": "NPN NO/NC",
+      "tempMaxC": 60,
+      "detectMethod": "反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の形名 PX2-H1C。ページに「こちらの製品は生産・販売を終了しています。」とある（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の PX2-H1C の欄（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PX150H1C",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PX1-50H1C",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "ブラケット取付",
+    "discontinued": true,
+    "note": "生産・販売終了品（北陽電機の PX1/PX2 のページの表示。終了した年月は載っていない）。公式の代替品は PEY シリーズ（互換ブラケット PX1→PEY・PX2→PEY がある。PX と PEY では高さ位置が異なるとある）。型式ごとの対応は書かれていないので、後継の表示は付けていない。高余裕度タイプ。検出距離は50cm(20cm□白画用紙)。出力動作は入光時動作／遮光時動作を制御線（桃）のつなぎ方で選ぶ。制御線（桃）は、電源の 0V 側（青）で入光時動作、＋V 側（茶）で遮光時動作。検出方式は表の語「反射形」のまま（拡散反射形かどうかは書かれていない）。PX2-50H1C とは仕様の表の値がすべて同じで、外形図が別。",
+    "specs": {
+      "sensingDistanceMM": 500,
+      "voltage": "DC12-24V",
+      "outputSpec": "NPN NO/NC",
+      "tempMaxC": 60,
+      "detectMethod": "反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の形名 PX1-50H1C。ページに「こちらの製品は生産・販売を終了しています。」とある（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の PX1-50H1C の欄（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PX250H1C",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PX2-50H1C",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "ブラケット取付",
+    "discontinued": true,
+    "note": "生産・販売終了品（北陽電機の PX1/PX2 のページの表示。終了した年月は載っていない）。公式の代替品は PEY シリーズ（互換ブラケット PX1→PEY・PX2→PEY がある。PX と PEY では高さ位置が異なるとある）。型式ごとの対応は書かれていないので、後継の表示は付けていない。高余裕度タイプ。検出距離は50cm(20cm□白画用紙)。出力動作は入光時動作／遮光時動作を制御線（桃）のつなぎ方で選ぶ。制御線（桃）は、電源の 0V 側（青）で入光時動作、＋V 側（茶）で遮光時動作。検出方式は表の語「反射形」のまま（拡散反射形かどうかは書かれていない）。PX1-50H1C とは仕様の表の値がすべて同じで、外形図が別。",
+    "specs": {
+      "sensingDistanceMM": 500,
+      "voltage": "DC12-24V",
+      "outputSpec": "NPN NO/NC",
+      "tempMaxC": 60,
+      "detectMethod": "反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の形名 PX2-50H1C。ページに「こちらの製品は生産・販売を終了しています。」とある（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の PX2-50H1C の欄（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PX1H2C",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PX1-H2C",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "ブラケット取付",
+    "discontinued": true,
+    "note": "生産・販売終了品（北陽電機の PX1/PX2 のページの表示。終了した年月は載っていない）。公式の代替品は PEY シリーズ（互換ブラケット PX1→PEY・PX2→PEY がある。PX と PEY では高さ位置が異なるとある）。型式ごとの対応は書かれていないので、後継の表示は付けていない。検出距離は40mm±5mm (5cm□白画用紙)。出力動作は入光時動作／遮光時動作を制御線（桃）のつなぎ方で選ぶ。制御線（桃）は、電源の 0V 側（青）で入光時動作、＋V 側（茶）で遮光時動作。PX2-H2C とは仕様の表の値がすべて同じで、外形図が別。",
+    "specs": {
+      "sensingDistanceMM": 40,
+      "voltage": "DC12-24V",
+      "outputSpec": "NPN NO/NC",
+      "tempMaxC": 60,
+      "detectMethod": "限定反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の形名 PX1-H2C。ページに「こちらの製品は生産・販売を終了しています。」とある（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の PX1-H2C の欄（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PX2H2C",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PX2-H2C",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "ブラケット取付",
+    "discontinued": true,
+    "note": "生産・販売終了品（北陽電機の PX1/PX2 のページの表示。終了した年月は載っていない）。公式の代替品は PEY シリーズ（互換ブラケット PX1→PEY・PX2→PEY がある。PX と PEY では高さ位置が異なるとある）。型式ごとの対応は書かれていないので、後継の表示は付けていない。検出距離は40mm±5mm (5cm□白画用紙)。出力動作は入光時動作／遮光時動作を制御線（桃）のつなぎ方で選ぶ。制御線（桃）は、電源の 0V 側（青）で入光時動作、＋V 側（茶）で遮光時動作。PX1-H2C とは仕様の表の値がすべて同じで、外形図が別。",
+    "specs": {
+      "sensingDistanceMM": 40,
+      "voltage": "DC12-24V",
+      "outputSpec": "NPN NO/NC",
+      "tempMaxC": 60,
+      "detectMethod": "限定反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の形名 PX2-H2C。ページに「こちらの製品は生産・販売を終了しています。」とある（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=73",
+        "srcNote": "北陽電機「PX1/PX2」の製品ページの「製品仕様」の表の PX2-H2C の欄（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PE410C",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PE4-10C",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "ブラケット取付",
+    "discontinued": true,
+    "note": "生産・販売終了品（北陽電機の PE4 のページの表示。終了した年月は載っていない）。公式の代替品は PEY シリーズ（取付ピッチが異なり、取付変換ブラケットは無いとある）。型式ごとの対応は書かれていないので、後継の表示は付けていない。検出距離は10m。出力動作は入光時動作／遮光時動作をボリュームで選ぶ。",
+    "specs": {
+      "sensingDistanceMM": 10000,
+      "voltage": "DC12-24V",
+      "outputSpec": "NPN NO/NC",
+      "detectMethod": "透過形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=77",
+        "srcNote": "北陽電機「PE4」の製品ページの「製品仕様」の表の形名 PE4-10C。ページに「こちらの製品は生産・販売を終了しています。」とある（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=77",
+        "srcNote": "北陽電機「PE4」の製品ページの「製品仕様」の表の PE4-10C の欄（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PE4H3NM",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PE4-H3NM",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "ブラケット取付",
+    "discontinued": true,
+    "note": "生産・販売終了品（北陽電機の PE4 のページの表示。終了した年月は載っていない）。公式の代替品は PEY シリーズ（取付ピッチが異なり、取付変換ブラケットは無いとある）。型式ごとの対応は書かれていないので、後継の表示は付けていない。検出距離は0.1～2.5m。出力動作は遮光時動作。",
+    "specs": {
+      "sensingDistanceMM": 2500,
+      "voltage": "DC12-24V",
+      "outputSpec": "NPN 遮光時ON",
+      "detectMethod": "回帰反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=77",
+        "srcNote": "北陽電機「PE4」の製品ページの「製品仕様」の表の形名 PE4-H3NM。ページに「こちらの製品は生産・販売を終了しています。」とある（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=77",
+        "srcNote": "北陽電機「PE4」の製品ページの「製品仕様」の表の PE4-H3NM の欄。検出方式は表の「リフレクタ反射形」を回帰反射形と書いた（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PE4H1T",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PE4-H1T",
+    "modelStatus": "catalog-confirmed",
+    "mounting": "ブラケット取付",
+    "discontinued": true,
+    "note": "生産・販売終了品（北陽電機の PE4 のページの表示。終了した年月は載っていない）。公式の代替品は PEY シリーズ（取付ピッチが異なり、取付変換ブラケットは無いとある）。型式ごとの対応は書かれていないので、後継の表示は付けていない。検出距離は30cm。出力動作は入光時動作。検出方式は表の語「反射形」のまま（拡散反射形かどうかは書かれていない）。",
+    "specs": {
+      "sensingDistanceMM": 300,
+      "voltage": "DC12-24V",
+      "outputSpec": "NPN 入光時ON",
+      "detectMethod": "反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=77",
+        "srcNote": "北陽電機「PE4」の製品ページの「製品仕様」の表の形名 PE4-H1T。ページに「こちらの製品は生産・販売を終了しています。」とある（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=77",
+        "srcNote": "北陽電機「PE4」の製品ページの「製品仕様」の表の PE4-H1T の欄（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PEY155A",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PEY-155A",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-透過",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "検出距離は15m以下 投光光軸ズレ±2.5°以下。出力動作は入光時動作／遮光時動作をボリウムで選ぶ。応答0.5ms以下・IP67・-25〜+55℃。",
+    "specs": {
+      "sensingDistanceMM": 15000,
+      "voltage": "DC12-24V",
+      "outputSpec": "PNP NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "透過形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=157",
+        "srcNote": "北陽電機「PEY」の製品ページの「型式一覧」と「製品仕様」の表の形名 PEY-155A（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=157",
+        "srcNote": "北陽電機「PEY」の製品ページの「製品仕様」の表の外形寸法「W11 × D20 × H31mm」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=157",
+        "srcNote": "北陽電機「PEY」の製品ページの「製品仕様」の表の PEY-155A の欄（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PEY303A",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PEY-303A",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-回帰反射",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "検出距離は0.01m～3m （反射板 RRP-50S-V 使用時）。出力動作は入光時動作／遮光時動作をボリウムで選ぶ。応答0.5ms以下・IP67・-25〜+55℃。",
+    "specs": {
+      "sensingDistanceMM": 3000,
+      "voltage": "DC12-24V",
+      "outputSpec": "PNP NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "回帰反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=157",
+        "srcNote": "北陽電機「PEY」の製品ページの「型式一覧」と「製品仕様」の表の形名 PEY-303A（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=157",
+        "srcNote": "北陽電機「PEY」の製品ページの「製品仕様」の表の外形寸法「W11 × D20 × H31mm」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=157",
+        "srcNote": "北陽電機「PEY」の製品ページの「製品仕様」の表の PEY-303A の欄（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PEY601A",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PEY-601A",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-拡散",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "検出距離は600mm。出力動作は入光時動作／遮光時動作をボリウムで選ぶ。応答0.5ms以下・IP67・-25〜+55℃。",
+    "specs": {
+      "sensingDistanceMM": 600,
+      "voltage": "DC12-24V",
+      "outputSpec": "PNP NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "拡散反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=157",
+        "srcNote": "北陽電機「PEY」の製品ページの「型式一覧」と「製品仕様」の表の形名 PEY-601A（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=157",
+        "srcNote": "北陽電機「PEY」の製品ページの「製品仕様」の表の外形寸法「W11 × D20 × H31mm」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=157",
+        "srcNote": "北陽電機「PEY」の製品ページの「製品仕様」の表の PEY-601A の欄（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PEY102A",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PEY-102A",
+    "modelStatus": "catalog-confirmed",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "discontinued": true,
+    "note": "生産中止（PEY の型式一覧と仕様の表に「生産中止」とある）。年月と代替は載っていない。検出距離は10～90mm ／□20cm白紙。出力動作は入光時動作／遮光時動作をボリウムで選ぶ。",
+    "specs": {
+      "sensingDistanceMM": 90,
+      "voltage": "DC12-24V",
+      "outputSpec": "PNP NO/NC(3線式)",
+      "tempMaxC": 55,
+      "detectMethod": "限定反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=157",
+        "srcNote": "北陽電機「PEY」の製品ページの「型式一覧」と「製品仕様」の表の形名 PEY-102A（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=157",
+        "srcNote": "北陽電機「PEY」の製品ページの「製品仕様」の表の外形寸法「W11 × D20 × H31mm」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=157",
+        "srcNote": "北陽電機「PEY」の製品ページの「製品仕様」の表の PEY-102A の欄（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "HOKUYO-PEY002C",
+    "category": "photo",
+    "maker": "北陽電機",
+    "model": "PEY-002C",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-限定反射",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "検出距離は1～70mm ／□20cm白紙。出力動作は入光時動作／遮光時動作をボリウムで選ぶ。応答0.5ms以下・IP67・-25〜+55℃。",
+    "specs": {
+      "sensingDistanceMM": 70,
+      "voltage": "DC12-24V",
+      "outputSpec": "NPN NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "限定反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=157",
+        "srcNote": "北陽電機「PEY」の製品ページの「型式一覧」と「製品仕様」の表の形名 PEY-002C（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=157",
+        "srcNote": "北陽電機「PEY」の製品ページの「製品仕様」の表の外形寸法「W11 × D20 × H31mm」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.hokuyo-aut.co.jp/search/single.php?serial=157",
+        "srcNote": "北陽電機「PEY」の製品ページの「製品仕様」の表の PEY-002C の欄（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
   }
 ]
