@@ -938,7 +938,7 @@ check(`${AC_MODEL} は「${AC_CLASS}」を使う唯一の型式で、基準に�
  * 行そのものは信号を持たないので、コアの除外が無くても gate で落ちる。除外が効いていることは、候補を持つ型式を
  * 写してシリーズ単位にした仮のレコードで見る（写しのままなら候補に出て、シリーズ単位にすると消える）。
  */
-const SERIES_COUNTS = { 富士電機: 217, 'エムジー（旧エム・システム技研）': 32 };
+const SERIES_COUNTS = { 富士電機: 217, 'エムジー（旧エム・システム技研）': 32, エムティティ: 109, 横河電機: 73 };
 const seriesRows = all.filter((d) => d.modelScope === 'series');
 const seriesByMaker = {};
 for (const d of seriesRows) seriesByMaker[d.maker] = (seriesByMaker[d.maker] ?? 0) + 1;
@@ -971,6 +971,259 @@ check(`機種の記号だけの行は、代替の記号（${withAlt} 件）を�
 const typed = all.find((d) => d.modelScope !== 'series');
 check('型式ごとのレコードの仕様欄と0件の文には、代替の記号の案内もシリーズ単位の文も出ない',
   altShown(typed) === undefined && !cat.emptyNote(typed).includes('型式ごとの互換判定は行いません') && cat.emptyNote(typed).includes('応答時間'));
+
+/**
+ * エムティティと横河電機の、機種の記号だけの行（D120 追記13）と、メーカーの資料の表の両向きの照合。
+ *
+ * 下の写しは、PDF の文字の位置と横河のページの本文から抜き出したもので、data から作っていない。表の全行を写し、
+ * 登録しなかった記号は理由つきで並べる。どちらにも無い記号が表にあれば落ちるので、行の見落としと
+ * 「登録しない」の付け忘れを区別できる。逆向き（data にあって表に無い記号）も落とす。
+ */
+const MTT_PDF = 'https://mtt.co.jp/wp/wp-content/uploads/';
+/**
+ * `old`・`same` は列の番号。`same[i]` は `old[i]` の列の機種と取付（ソケット・ラック）が同じ代替の列。
+ * 最後の列は必ず推奨品（MS3700 シリーズ）で、`altSeries` では先に書く。「空欄」と「－」は表の見たまま。
+ */
+const MTT_TABLES = [
+  { file: 'info_20150824.pdf', date: ['2015年12月25日', '2016年3月31日'], old: [0, 2], same: [1, 3], rows: `
+MS3301 | MS5301 | MS3501 | MS5501 | MS3701 MS3701F
+MS3302 | MS5302 | MS3502 | MS5502 | MS3702 MS3702B
+MS3302-01 | 空欄 | MS3502-01 | 空欄 | MS3702-01
+MS3303 | MS5303 | MS3503 | MS5503 | MS3703
+MS3304 | MS5304 | MS3504 | MS5504 | MS3704 MS3704SW
+空欄 | 空欄 | MS3504-04 | 空欄 | MS3769
+MS3305 | 空欄 | MS3505 | 空欄 | 空欄
+空欄 | 空欄 | MS3505D | MS5505D | MS3705 MS3705HA
+空欄 | 空欄 | MS3506 | MS5506 | MS3706 MS3706B
+MS3307 | MS5307 | MS3507 | MS5507 | MS3707
+MS3308 | MS5308 | MS3508 | MS5508 | MS3708
+MS3309 | 空欄 | 空欄 | 空欄 | MS3709
+MS3310 | MS5310 | MS3510-02 | MS5510 | MS3710 MS3710-01 MS3710-02
+MS3311 | 空欄 | 空欄 | 空欄 | MS3711
+MS3313 | 空欄 | MS3513 | MS5513 | MS3713
+MS3316 | 空欄 | 空欄 | 空欄 | MS3716
+MS3317 | 空欄 | 空欄 | 空欄 | MS3717
+MS3320 | MS5320 | MS3520 | MS5520 | MS3720
+MS3320-01 | 空欄 | 空欄 | 空欄 | MS3720-01
+MS3321 | MS5321 | MS3521 | MS5521 | MS3721
+MS3324 | 空欄 | 空欄 | 空欄 | MS3724
+MS3327 | 空欄 | 空欄 | 空欄 | MS3727
+MS3330 | 空欄 | 空欄 | 空欄 | 空欄
+空欄 | 空欄 | MS3532 | 空欄 | MS3768
+MS3331 | 空欄 | 空欄 | 空欄 | MS3729
+MS3343 | 空欄 | 空欄 | 空欄 | MS3743
+MS3344 | 空欄 | 空欄 | MS5544 | MS3744` },
+  { file: 'MTT-220913.pdf', date: ['2023年3月31日', '2023年9月29日'], old: [0, 1], same: [2, 2], rows: `
+MS2300-TB | MS4000-TB | MS4100-TB | －
+MS2301 | MS4001 | MS4101 | MS3701
+MS2302 | MS4002 | MS4102 | MS3702
+MS2303 | MS4003 | MS4103 | MS3703
+MS2304 | MS4004 | MS4104 | MS3704
+MS2305 | MS4005 | MS4105 | MS3705
+MS2306 | MS4006 | － | MS3706
+MS2307 | MS4007 | MS4107 | MS3707
+MS2308 | MS4008 | MS4108 | MS3708
+MS2309 | MS4009 | MS4109 | MS3709
+MS2310 | MS4010 | MS4110 | MS3710
+MS2311 | MS4011 | － | MS3711
+MS2311A | － | － | －
+MS2312 | － | － | －
+MS2313 | MS4013 | － | MS3713
+MS2314 | MS4014 | － | MS3714
+MS2316 | MS4016 | － | MS3716
+－ | MS4017 | － | MS3717
+－ | MS4018 | － | MS3718
+MS2319 | － | － | MS3719B
+－ | MS4020 | MS4120 | MS3720
+－ | MS4021 | MS4121 | MS3721
+MS2324 | － | － | MS3724
+－ | MS4026 | － | －
+－ | MS4027 | － | －
+MS2403 | － | － | MS3743
+MS2404 | － | － | MS3744
+PI2300 | PI4000 | － | －
+PS2300 | PS4000 | PS4100-A | －
+－ | CB4000 | － | －
+MP2300 | MP4000 | － | －` },
+  { file: 'MS3800series_eol2.pdf', date: ['2024年3月29日', '2024年9月30日'], old: [0], same: [1], rows: `
+MS3801 | MS3901 | MS3701
+MS3802 | MS3902 | MS3702
+MS3803 | MS3903 | MS3703
+MS3804 | MS3904 | MS3704
+MS3804-01 | － | －
+MS3806 | MS3906 | MS3706
+MS3807 | MS3907 | MS3707
+MS3808 | MS3908 | MS3708
+MS3809 | MS3909 | MS3709
+MS3810 | MS3910 | MS3710
+MS3813 | － | MS3713
+MS3816 | MS3916 | MS3716
+MS3817 | － | MS3717
+MS3820 | MS3920 | MS3720
+MS3821 | MS3921 | MS3721
+MS3826 | － | －
+MS3827 | － | －
+MS3843 | － | MS3743
+MS3844 | MS3944 | MS3744
+RC3800 | RC3900A | －
+BP3800 | MP3900 | －
+CB3800 | － | －` },
+  { file: '9eb1814b518768a48df8e4f55f4f2e3a.pdf', date: ['2024年12月27日', '2025年3月31日'], old: [0], same: [null], rows: `
+MS3201 | MS3701
+MS3202 | MS3702
+MS3203 | MS3703
+MS3204 | MS3704
+MS3204W | MS3704
+MS3205 | MS3705
+MS3207 | MS3707
+MS3207W | MS3707
+MS3208 | MS3708
+MS3209 | MS3709
+MS3210 | MS3710
+MS3213 | MS3713
+MS3220 | MS3720
+MS3221 | MS3721
+MS3222 | MS3763
+MS3224 | MS3724HV
+MS3404 | MS3744
+PI100 | －
+PI100-2W | －
+RC3200 | －` },
+  // 後継機種の欄がどれも「無し」の案内。品名が変換器・アイソレータの行だけ（「M3000 シリーズ」は機種の記号でないので登録しない）
+  { file: 'info_20251015.pdf', date: ['2026年3月31日', '2026年9月30日'], old: [0], same: [null], rows: `
+M4701 B | －
+M4702 B | －
+MS740 | －
+MS741 | －
+MS770 | －` },
+];
+/** 表にあるが登録しない記号。変換器と分からないものと、資料の誤記・食い違いがあるもの */
+const MTT_SKIPPED = {
+  警報設定器: ['MS3305', 'MS3505', 'MS3505D', 'MS2305', 'MS4005', 'MS3205'],
+  '電源・ラック・ケーブルなどの付属品': ['MS2300-TB', 'MS4000-TB', 'PS2300', 'PS4000', 'CB4000', 'MP2300', 'MP4000', 'RC3800', 'BP3800', 'CB3800', 'RC3200'],
+  '品名から変換器と分からない（信号セレクタ・フィルタ・熱電対起電力発生器・カレントシンカ）': ['MS3327', 'MS2319', 'MS4026', 'MS4027', 'MS3826', 'MS3827'],
+  '同じ案内の中で記号が違う（p.2 は MS3510、付表は MS3510-02）': ['MS3510-02'],
+  '品名に誤記とみられる字がある（「スルーパルス分周器」「開閉演算機能付き」）': ['MS2311A', 'MS3817'],
+};
+/** 列は 旧形 | 代替（ページの順） | 販売終了日 | ページの場所 */
+const YOKOGAWA_TABLE = `
+FA4A FA4V | VJA4 MA4 | 2020年3月31日 | fa4a-fa4v
+FB1A FB1V | VJB1 MB1 MCT7 | 2020年3月31日 | fb1a-fb1v
+FB3A FB3V | VJB3 | 2020年3月31日 | fb3a-fb3v
+FC1A FC1V | VJC1 MC1B | 2020年3月31日 | fc1a-fc1v
+FD1A FD1V | VJD1 MD1 | 2020年3月31日 | fd1a-fd1v
+FF1A FF1V | VJF1 | 2020年3月31日 | ff1a-ff1v
+FG1A FG1V | VJG1 MG1 MPT7 | 2020年3月31日 | fg1a-fg1v
+FG3A FG3V | VJB3 | 2020年3月31日 | fg3a-fg3v
+FH3A FH3V | VJHF | 2020年3月31日 | fh3a-fh3v
+FH4A FH4V | VJH1 MH1 MH1D MH7 MH7D | 2020年3月31日 | fh4a-fh4v
+FHRA FHRV | VJHR | 2020年3月31日 | fhra-fhrv
+FP4P | VJP4 VJP8 MP4 | 2020年3月31日 | fp4p
+FQ0P | VJQ0 MQ0 | 2020年3月31日 | fq0p
+FQ1A FQ1V | VJQ8 MQ2 | 2020年3月31日 | fq1a-fq1v
+FQ2A FQ2V | VJQ8 MQ2 | 2020年3月31日 | fq2a-fq2v
+FQ2P | VJQ7 | 2020年3月31日 | fq2p
+FX1A FX1V | VJX7 VJXS MXS MXD MXT XJJM.5□□ | 2020年3月31日 | fx1a-fx1v
+FX2A FX2V | VJX7 VJXS MXS MXD MXT XJJM.5□□ | 2020年3月31日 | fx2a-fx2v
+FX3A FX3V | VJX7 VJXS MXS MXD MXT XJJM.5□□ | 2020年3月31日 | fx3a-fx3v
+FX4A FX4V | VJX7 VJXS MXS MXD MXT XJJM.5□□ | 2020年3月31日 | fx4a-fx4v
+JA11 | MA5 | 2006年1月1日 | ja11-distributor
+JA12 | MA5D | 2006年9月30日 | ja12-distributor-2-outputs-type
+JH11 | MH5 | 2006年9月30日 | jh11-isolator
+JH12 | MH5D | 2006年1月1日 | jh12-isolator-2-outputs-type
+JK12 | MVHK | 2006年7月28日 | jk12-alarm-setter
+JM11 | MU5 | 2006年1月1日 | jm11-isolator-mv-input-type
+JM12 | MU5D | 2006年1月1日 | jm12-isolator-2-output-mv-input-type
+JR11 | MU5 | 2006年1月1日 | jr11-rtd-converter
+JR12 | MU5D | 2006年1月1日 | jr12-rtd-converter-2-output-type
+JS11 | MS5 | 2006年9月30日 | js11-potentiometer-converter
+JS12 | MS5D | 2006年9月30日 | js12-potentiometer-converter-2-output-type
+JT11 | MU5 | 2006年1月1日 | jt11-thermocouple-converter
+JT12 | MU5D | 2006年1月1日 | jt12-thermocouple-converter-2-output-type
+MR6 | MU5 | 2006年1月1日 | mr6-rtd-transmitter
+MS2 | MS5 | 2006年1月1日 | ms2-potentiometer-transmitter
+MT6 | MU5 | 2006年1月1日 | mt6-thermocouple-transmitter
+WA4A WA4V | VJA4 MA4 | 2020年3月31日 | wa4a-wa4v
+WB1A WB1V | VJB1 MB1 MCT7 | 2020年3月31日 | wb1a-wb1v
+WB2A WB2 | VJB1 MB1 MCT7 | 2020年3月31日 | wb2a-wb2v
+WB3A WB3V | VJB3 | 2020年3月31日 | wb3a-wb3v
+WD1A WD1V | VJD1 MD1 | 2020年3月31日 | wd1a-wd1v
+WG1A WG1V | VJG1 MG1 MPT7 | 2020年3月31日 | wg1a-wg1v
+WG3A WG3V | VJB3 | 2020年3月31日 | wg3a-wg3v
+WH1K | VJHK VJUK MVHK | 2020年3月31日 | wh1k
+WH3A WH3V | VJHF | 2020年3月31日 | wh3a-wh3v
+WH4A WH4V | VJH1 MH1 MH1D MH7 MH7D | 2020年3月31日 | wh4a-wh4v
+WH9A WH9V | VJX7 VJXS MH5 MH5D | 2020年3月31日 | wh9a-wh9v
+WHRA WHRV | VJHR | 2020年3月31日 | whra-whrv
+WP4P | VJP4 VJP8 MP4 | 2020年3月31日 | wp4p
+WQ0P | VJQ0 MQ0 | 2020年3月31日 | wq0p
+WQ1A WQ1V | VJQ8 MQ2 | 2020年3月31日 | wq1a-wq1v
+WQ2A WQ2V | VJQ8 MQ2 | 2020年3月31日 | wq2a-wq2v
+WQ2P | VJQ7 | 2020年3月31日 | wq2p
+WR9A WR9V | VJR6 VJU7 | 2020年3月31日 | wr9a-wr9v
+WRUA WRUV | VJR6 VJU7 | 2020年3月31日 | wrua-wruv
+WX1A WX1V | VJX7 VJXS MXS MXD MXT XJJM.5□□ | 2020年3月31日 | wx1a-wx1v
+WX2A WX2V | VJX7 VJXS MXS MXD MXT XJJM.5□□ | 2020年3月31日 | wx2a-wx2v
+WX3A WX3V | VJX7 VJXS MXS MXD MXT XJJM.5□□ | 2020年3月31日 | wx3a-wx3v
+WX4A WX4V | VJX7 VJXS MXS MXD MXT XJJM.5□□ | 2020年3月31日 | wx4a-wx4v`;
+const YOKOGAWA_SKIPPED = {
+  '代替が特注形名のマスク（XJJM.5□□）を含む演算器': ['FX1A', 'FX1V', 'FX2A', 'FX2V', 'FX3A', 'FX3V', 'FX4A', 'FX4V', 'WX1A', 'WX1V', 'WX2A', 'WX2V', 'WX3A', 'WX3V', 'WX4A', 'WX4V'],
+  警報設定器: ['JK12', 'WH1K'],
+  'ページの題の形名に誤記とみられる字がある（「WB2A, WB2」）': ['WB2A', 'WB2'],
+  'ページから変換器と分からない（リニアライザ）': ['WH9A', 'WH9V'],
+};
+const tableRows = (text) => text.trim().split('\n').map((line) => line.split(' | ').map((c) => c.trim()));
+const noCell = (c) => c === '空欄' || c === '－';
+const wantedConverters = [];
+for (const t of MTT_TABLES) {
+  for (const row of tableRows(t.rows)) {
+    const rec = row.at(-1);
+    t.old.forEach((col, i) => {
+      if (noCell(row[col])) return;
+      const same = t.same[i] === null ? '－' : row[t.same[i]];
+      wantedConverters.push({ maker: 'エムティティ', model: row[col], url: MTT_PDF + t.file, dates: t.date,
+        alts: [...(noCell(rec) ? [] : rec.split(' ')), ...(noCell(same) ? [] : [same])] });
+    });
+  }
+}
+for (const [olds, alts, date, slug] of tableRows(YOKOGAWA_TABLE)) {
+  for (const model of olds.split(' ')) {
+    wantedConverters.push({ maker: '横河電機', model, alts: alts.split(' '), dates: [date], url: `https://www.yokogawa.co.jp/solutions/discontinued/${slug}/` });
+  }
+}
+for (const [maker, skippedBy] of [['エムティティ', MTT_SKIPPED], ['横河電機', YOKOGAWA_SKIPPED]]) {
+  const skipped = Object.values(skippedBy).flat();
+  const printed = wantedConverters.filter((w) => w.maker === maker);
+  const wanted = printed.filter((w) => !skipped.includes(w.model));
+  const rows = seriesRows.filter((d) => d.maker === maker);
+  const problems = [];
+  for (const m of skipped) if (!printed.some((w) => w.model === m)) problems.push(`${m}: 登録しない記号なのに表に無い`);
+  for (const m of skipped) if (rows.some((d) => d.model === m)) problems.push(`${m}: 登録しない記号が data にある`);
+  for (const d of rows) if (!wanted.some((w) => w.model === d.model)) problems.push(`${d.model}: data にあって表に無い`);
+  for (const w of wanted) {
+    const hit = rows.filter((d) => d.model === w.model);
+    if (hit.length !== 1) { problems.push(`${w.model}: data に ${hit.length} 件`); continue; }
+    const alt = hit[0].specs.altSeries ?? '';
+    // 横河は「JUXTA VJシリーズ：VJB1、JUXTA Mシリーズ：MB1, MCT7」の文のまま持つので、シリーズ名を除いた形名を読む
+    const got = maker === '横河電機' ? alt.replace(/JUXTA (?:VJ|M)(?:シリーズ：| Series: )/g, '').replace('（絶縁）', '').split(/、|, /) : alt.split(' / ').filter(Boolean);
+    if (JSON.stringify(got) !== JSON.stringify(w.alts)) problems.push(`${w.model}: 代替 ${got.join('・') || 'なし'} … 表は ${w.alts.join('・') || 'なし'}`);
+    for (const x of w.dates) if (!hit[0].note.includes(x)) problems.push(`${w.model}: 注意書きに ${x} が無い`);
+    for (const k of ['model', 'specs']) if (hit[0].evidence[k].srcUrl !== w.url) problems.push(`${w.model}: evidence.${k} の出典が ${w.url} でない`);
+  }
+  check(`${maker}の機種の記号だけの行は、資料の表の ${printed.length} 記号から登録しない ${skipped.length} 記号を除いた ${wanted.length} 件と、代替・期日・出典まで両向きで一致する`,
+    wanted.length > 0 && rows.length === wanted.length && problems.length === 0, problems.slice(0, 10).join(' / '));
+}
+/**
+ * ソケットの違いは、代替を選ぶときに現場が最初に困る点なので、11PFA・8PFA の機種の注意書きに必ず出す。
+ * 代替が両方ある行は、同じソケットで使える MS5300・MS5500 と、専用ソケットになる MS3700 の区別まで見る。
+ */
+const socketRows = tableRows(MTT_TABLES[0].rows).flatMap((r) => [[r[0], r[1], '11PFA'], [r[2], r[3], '8PFA']])
+  .map(([old, same, socket]) => ({ d: seriesRows.find((x) => x.maker === 'エムティティ' && x.model === old), same, socket }))
+  .filter((x) => x.d?.specs.altSeries);
+const badSocket = socketRows.filter(({ d, same, socket }) => !d.note.includes('専用ソケットに替える')
+  || !d.note.includes(noCell(same) ? `既設の ${socket} ソケットを続けて使う代替は表に無い` : `既設の ${socket} ソケットを続けて使うなら ${same}。`));
+check(`エムティティ MS3300・MS3500 の代替のある ${socketRows.length} 件は、推奨品が専用ソケットになることと、既設のソケットを続けて使う代替の有無を注意書きに出す`,
+  socketRows.length > 0 && badSocket.length === 0, badSocket.map((x) => x.d.model).join('・'));
 
 console.log('');
 if (failures.length) {
