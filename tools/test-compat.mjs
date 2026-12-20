@@ -2024,6 +2024,49 @@ check(`先頭の候補が同じメーカーの品になる（${INV_TOPS.map((p) 
     && inverterMatchCount(noValues, invBase) === 0 && inverterMatchCount(invBase, noValues) === 0 && inverterMatchCount(get('FRN15C2S-2J'), invBase) === 2,
   INV_TOPS.map(([from]) => `${from} → ${topOf(from)}`).join(' / '));
 
+/* ---- 21. 別メーカーのカードが言う「比べた量と定格」（D120 追記37） ---- */
+
+/**
+ * 後継を除く全部の別メーカーの組で、カードの文を、両方が持つ値と `note` の定格の記載から確かめる。
+ * 前は、軽負荷の定格の容量だけで比べた FR-F800 と FRENIC-MEGA G2P のカードも「定格出力電流は各社の重負荷側の定格で
+ * 比べています」と言っていた。組の種類ごとに件数を出すのは、種類が丸ごと消えたときに0件で通らないようにするため。
+ */
+const ratingText = (m, c) => cat.detailPanels(m, { ...c, isSuccessor: false }).find((p) => p.title === '別メーカーのインバータ')?.body ?? '';
+/** 文が言う定格の名前 → その型式の note にあるはずの記載。文は固定の表から作るので、資料の記載を写した note と突き合わせる */
+const RATING_IN_NOTE = { ND: /ND ?定格/, HHD: /HHD 仕様/, LD: /軽負荷（LD）定格/, HND: /HND 仕様（過負荷電流定格 120%-1min）だけ/ };
+const RATING_PAIR = { 重負荷: { 三菱電機: 'ND', 富士電機: 'HHD' }, 軽負荷: { 三菱電機: 'LD', 富士電機: 'HND' } };
+const crossPairs = devicesOf('inverter').flatMap((m) => computeCompatibles(m, cat).filter((c) => !c.isSuccessor && c.maker !== m.maker).map((c) => [m, c]));
+const ratingKinds = {};
+const ratingBad = crossPairs.filter(([m, c]) => {
+  const text = ratingText(m, c);
+  const amp = bothHave(invAmp(m), invAmp(c));
+  const light = m.specs.loadClass ?? null;
+  const single = [m, c].some((d) => /定格は1種類だけ/.test(d.note));
+  const plate = [m, c].some((d) => !['三菱電機', '富士電機'].includes(d.maker));
+  const kind = `${light ?? ''}${amp ? '電流' : '容量'}${plate ? '・銘板だけの型式' : ''}${single ? '・定格が1種類だけの型式' : ''}`;
+  ratingKinds[kind] = (ratingKinds[kind] ?? 0) + 1;
+  const what = amp ? '定格出力電流' : '適用モータ容量';
+  const other = amp ? '適用モータ容量' : '定格出力電流';
+  const saysWhat = (text.includes(`${what}は各社の`) || text.includes(`比べているのは${what}です。`))
+    && !text.includes(`${other}は各社の`) && !text.includes(`比べているのは${other}です。`);
+  const saysSide = light ? !text.includes('重負荷側') : !text.includes('軽負荷');
+  const perDevice = [m, c].every((d) => {
+    if (/定格は1種類だけ（過負荷電流定格 150%-1min/.test(d.note)) return text.includes(`${d.series} は定格が1種類だけ（過負荷 150% 1分）`) && !text.includes('HHD');
+    const name = RATING_PAIR[light ?? '重負荷'][d.maker];
+    if (!name) return text.includes(`${d.maker}の値は、どの負荷の定格かを確かめていません。`);
+    return RATING_IN_NOTE[name].test(d.note) && (text.includes(`${d.maker}は ${name}`) || (text.includes(`${d.maker}の値は`) && text.includes(`（${name}）`)));
+  });
+  return !(saysWhat && saysSide && perDevice);
+});
+const RATING_KINDS = ['電流', '軽負荷容量', '電流・銘板だけの型式', '容量・銘板だけの型式', '電流・定格が1種類だけの型式'];
+check(`別メーカーのカードは、実際に比べた量（電流か容量）と両方の型式の定格を、登録の記載どおりに言う（${RATING_KINDS.map((k) => `${k} ${ratingKinds[k] ?? 0}`).join('・')} 組。どれか0組なら NG。D120 追記37）`,
+  RATING_KINDS.every((k) => ratingKinds[k] > 0) && ratingBad.length === 0,
+  `${ratingBad.length} 組: ${ratingBad.slice(0, 3).map(([m, c]) => `${m.model} × ${c.model}「${ratingText(m, c)}」`).join(' / ')}`);
+check('FR-F820-5.5K と FRN5.5G2P-2J のカードは、どちらから引いても同じ文で「適用モータ容量は各社の軽負荷の定格（三菱電機は LD、富士電機は HND）で比べています。」と言う（D120 追記37）',
+  [['FR-F820-5.5K', 'FRN5.5G2P-2J'], ['FRN5.5G2P-2J', 'FR-F820-5.5K']].every(([a, b]) => candidates(a).includes(b)
+    && ratingText(get(a), get(b)).includes('適用モータ容量は各社の軽負荷の定格（三菱電機は LD、富士電機は HND）で比べています。')),
+  ratingText(get('FR-F820-5.5K'), get('FRN5.5G2P-2J')));
+
 console.log('');
 if (failures.length) {
   console.error(`互換判定テスト失敗: ${failures.length} / ${n} 項目が NG`);

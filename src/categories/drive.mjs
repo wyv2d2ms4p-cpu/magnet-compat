@@ -72,6 +72,42 @@ function invComparedQuantity(a, m) {
   return null;
 }
 
+/** 登録している値の定格の名前。負荷区分の無い型式は重負荷側、`loadClass` を持つ型式は軽負荷の定格の値 */
+const HEAVY_RATING = { 三菱電機: 'ND', 富士電機: 'HHD' };
+const LIGHT_RATING = { 三菱電機: 'LD', 富士電機: 'HND' };
+/** 定格が1種類しかなく、HHD などの名前が付いていない機種。富士電機だからと HHD と書くと、資料に無い区分を言うことになる */
+const SINGLE_RATING = { 'FRENIC-Mini C2': '過負荷 150% 1分' };
+
+/**
+ * 別メーカーの候補で、どの定格の何を比べたかを言う文（D108・D120 追記37）。
+ *
+ * 実際に比べた量（`invComparedQuantity`）と、両方の型式の定格から文を作る。前はどの組でも「定格出力電流は各社の
+ * 重負荷側の定格（三菱電機は ND、富士電機は HHD）で比べています」と言っていた。軽負荷の定格の適用モータ容量
+ * だけで比べた FR-F800 と FRENIC-MEGA G2P のカードでは、比べていない電流を、それも重負荷側で比べたと読めた。
+ *
+ * 銘板だけで登録した安川電機・東洋電機製造の値は、どの負荷の定格かが銘板から分からない（D105・D114）ので、
+ * 定格の名前を言わず、確かめていないと書く。上の表に無いメーカーを足したときも、黙ってこちらの文になる。
+ */
+function ratingNote(m, c) {
+  const key = invComparedQuantity(c, m);
+  if (!key) return '';
+  const what = key === 'ratedCurrentA' ? '定格出力電流' : '適用モータ容量';
+  const light = m.specs?.loadClass;
+  const names = light ? LIGHT_RATING : HEAVY_RATING;
+  const side = light ? `${esc(light)}の定格` : '重負荷側の定格';
+  const both = [m, c];
+  if (both.every((d) => names[d.maker] && !SINGLE_RATING[d.series])) {
+    // 並びは表の順に固定する。基準機の順にすると、同じ組なのにどちらから引いたかで文が変わる
+    const makers = Object.keys(names).filter((k) => both.some((d) => d.maker === k));
+    return `${what}は各社の${side}（${makers.map((k) => `${k}は ${names[k]}`).join('、')}）で比べています。`;
+  }
+  return `比べているのは${what}です。${both.map((d) => {
+    if (SINGLE_RATING[d.series]) return `${esc(d.maker)} ${esc(d.series)} は定格が1種類だけ（${SINGLE_RATING[d.series]}）で、その値です。`;
+    if (names[d.maker]) return `${esc(d.maker)}の値は${side}（${names[d.maker]}）です。`;
+    return `${esc(d.maker)}の値は、どの負荷の定格かを確かめていません。`;
+  }).join('')}`;
+}
+
 /** 電源相数。単相入力機と3相入力機は電圧クラスが同じでも置換できない。 */
 function supplyPhase(d) {
   return /単相/.test(d.specs?.voltage || '') ? 1 : 3;
@@ -145,8 +181,9 @@ registerCategory({
    * カードの中の注意（D106・D108）。
    * - 適用モータ容量で比べた候補 … 定格出力電流で比べた候補と同じ顔で並ばないように、比べた量を言う。
    * - 別メーカー … 富士電機の HHD 定格（過負荷 150% 1分）を三菱電機の ND 定格（150% 60s）と同じ扱いで
-   *   比べている（D108）。定格の名前・過負荷耐量・制御端子・パラメータはメーカーごとに違うので、
-   *   定格出力電流が近いことだけで置き換えられるとは言わない。
+   *   比べている（D108）。軽負荷の定格どうし・銘板だけの型式との組は、比べた量や定格が違うので文を変える
+   *   （`ratingNote`。D120 追記37）。定格の名前・過負荷耐量・制御端子・パラメータはメーカーごとに違うので、
+   *   定格出力電流や容量が近いことだけで置き換えられるとは言わない。
    */
   detailPanels(m, c) {
     if (c.isSuccessor) return [];
@@ -164,7 +201,7 @@ registerCategory({
         tone: 'warn',
         title: '別メーカーのインバータ',
         body: `${esc(m.maker)} と ${esc(c.maker)} では、定格の決め方（重負荷・通常負荷など）・過負荷耐量・制御端子の並び・パラメータの番号が違います。`
-          + '定格出力電流は各社の重負荷側の定格（三菱電機は ND、富士電機は HHD）で比べています。'
+          + ratingNote(m, c)
           + '交換する前に、主回路と制御回路の配線、パラメータの設定し直し、取付寸法をメーカーの資料で確認してください。',
       });
     }
