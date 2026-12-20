@@ -2359,9 +2359,14 @@ function baseEnrich(a, m) {
   };
 }
 
+/** 電磁接触器と電磁開閉器の候補の並び順。使うのはこの2カテゴリだけ。 */
 function baseRank(a, b) {
   return (
     preferTrue(a.isSuccessor, b.isSuccessor) ||
+    // 発売中を生産終了より先に（D120 追記28。サーボの追記25 と同じ）。生産終了品は電流が同じでも新規には
+    // 買えないので、電流・容量の近さより前に見る。隠さずに後ろへ回すのは、現場に在庫や取り外し品が
+    // 残っていることがあるため。印の無い型式は発売中の側に並ぶ
+    preferTrue(!a.discontinued, !b.discontinued) ||
     ascending(a.currentDiff, b.currentDiff) ||
     ascending(a.powerDiff, b.powerDiff) ||
     preferTrue(a.mountingMatch, b.mountingMatch) ||
@@ -6331,7 +6336,7 @@ registerCategory({
 
 const OVERLAP_THRESHOLD = 0.3;
 
-/** 保護方式の変化。2E→1E は欠相保護を失うので最下位に落とす。 */
+/** 保護方式の変化。2E→1E は欠相保護を失うので、発売中どうし・生産終了どうしの中で最下位に落とす（`rank`）。 */
 function protectDiff(a, m) {
   const pa = a.specs?.protect;
   const pm = m.specs?.protect;
@@ -6391,6 +6396,11 @@ registerCategory({
   rank(a, b) {
     return (
       preferTrue(a.isSuccessor, b.isSuccessor) ||
+      // 発売中を生産終了より先に（D120 追記28。contactor.mjs の baseRank と同じ）。新規に買えない型式なので、
+      // 保護方式・取付先・整定範囲の近さより前に見る。そのため「2E→1E 欠相保護を失う」発売中の候補が、
+      // 2E の生産終了品より前に出ることがある。保護を失うことはカードの「保護方式」の枠（detailPanels）が言う。
+      // 発売中どうし・生産終了どうしの中では、今までどおり保護方式が先に効く。印の無い型式は発売中の側に並ぶ
+      preferTrue(!a.discontinued, !b.discontinued) ||
       PROTECT_ORDER[a.protectDiff.level] - PROTECT_ORDER[b.protectDiff.level] ||
       FIT_ORDER[a.fitLevel.level] - FIT_ORDER[b.fitLevel.level] ||
       b.overlap - a.overlap ||
