@@ -19488,5 +19488,3104 @@
         "checkedAt": "2026-12-19"
       }
     }
+  },
+  {
+    "id": "FUJI-SC09XG",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC09XG",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "直流操作形の電磁接触器のシリーズ（フレーム 09X）。SC-03/G の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 09X の AC-3, AC-3e 200-240V で 11A・2.2kW。標準の型式と直流操作形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.15・24・25 に形式 SC09XG がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC12XG",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC12XG",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "直流操作形の電磁接触器のシリーズ（フレーム 12X）。SC-0/G・SC-05/G の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 12X の AC-3, AC-3e 200-240V で 13A・2.7kW。標準の型式と直流操作形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.15・24・25 に形式 SC12XG がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC18XG",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC18XG",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "直流操作形の電磁接触器のシリーズ（フレーム 18X）。SC-4-0/G の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 18X の AC-3, AC-3e 200-240V で 18A・3.7kW。標準の型式と直流操作形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.15・24・25 に形式 SC18XG がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC20XG",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC20XG",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "直流操作形の電磁接触器のシリーズ（フレーム 20X）。SC-4-1/G の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 20X の AC-3, AC-3e 200-240V で 20A・4kW。標準の型式と直流操作形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.15・24・25 に形式 SC20XG がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC20DG",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC20DG",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "直流操作形の電磁接触器のシリーズ（フレーム 20D）。SC-5-1/G の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 20D の AC-3, AC-3e 200-240V で 20A・4kW。標準の型式と直流操作形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.15・24・25 に形式 SC20DG がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC26DG",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC26DG",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "直流操作形の電磁接触器のシリーズ（フレーム 26D）。SC-N1/G の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 26D の AC-3, AC-3e 200-240V で 26A・5.5kW。標準の型式と直流操作形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.16・24・25 に形式 SC26DG がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC40XS",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC40XS",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "交流，直流両用操作形（スーパーマグネット付）の電磁接触器のシリーズ（フレーム 40X）。SC-N1/SE・SC-N2/SE の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。コイルは交直両用（AC/DC共用）。定格は、REP No.A24008 の形式一覧の表の AC-3, AC-3e 200-240V で 40A・7.5kW。標準の型式と交流，直流両用操作形（スーパーマグネット付）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_DEC_A24008.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24008（2024年12月16日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ ラインアップ拡充のお知らせ」 p.3「形式一覧」の表の形式（＝商品コード）の欄に SC40XS-□。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC38DG",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC38DG",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "直流操作形の電磁接触器のシリーズ（フレーム 38D）。SC-N2/G の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 38D の AC-3, AC-3e 200-240V で 35A・7.5kW。標準の型式と直流操作形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.16・24・25 に形式 SC38DG がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC50XG",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC50XG",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "直流操作形の電磁接触器のシリーズ（フレーム 50X）。SC-N2S/G の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 50X の AC-3, AC-3e 200-240V で 50A・11kW。標準の型式と直流操作形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.16・24・25 に形式 SC50XG がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC50XS",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC50XS",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "交流，直流両用操作形（スーパーマグネット付）の電磁接触器のシリーズ（フレーム 50X）。SC-N2S/SE の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。コイルは交直両用（AC/DC共用）。定格は、REP No.A24008 の形式一覧の表の AC-3, AC-3e 200-240V で 50A・11kW。標準の型式と交流，直流両用操作形（スーパーマグネット付）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_DEC_A24008.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24008（2024年12月16日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ ラインアップ拡充のお知らせ」 p.3「形式一覧」の表の形式（＝商品コード）の欄に SC50XS-□。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC09XAR",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC09XAR",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "可逆形（交流操作形）の電磁接触器のシリーズ（フレーム 09X）。SC-03RM の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 09X の AC-3, AC-3e 200-240V で 11A・2.2kW。標準の型式と可逆形（交流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.63・68・74 に形式 SC09XAR がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC09XGR",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC09XGR",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "可逆形（直流操作形）の電磁接触器のシリーズ（フレーム 09X）。SC-03RM/G の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 09X の AC-3, AC-3e 200-240V で 11A・2.2kW。標準の型式と可逆形（直流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.63・69・74 に形式 SC09XGR がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC12XAR",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC12XAR",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "可逆形（交流操作形）の電磁接触器のシリーズ（フレーム 12X）。SC-0RM・SC-05RM の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 12X の AC-3, AC-3e 200-240V で 13A・2.7kW。標準の型式と可逆形（交流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.63・68 に形式 SC12XAR がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC12XGR",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC12XGR",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "可逆形（直流操作形）の電磁接触器のシリーズ（フレーム 12X）。SC-0RM/G・SC-05RM/G の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 12X の AC-3, AC-3e 200-240V で 13A・2.7kW。標準の型式と可逆形（直流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.63・69 に形式 SC12XGR がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC18XAR",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC18XAR",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "可逆形（交流操作形）の電磁接触器のシリーズ（フレーム 18X）。SC-4-0RM の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 18X の AC-3, AC-3e 200-240V で 18A・3.7kW。標準の型式と可逆形（交流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.63・68 に形式 SC18XAR がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC18XGR",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC18XGR",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "可逆形（直流操作形）の電磁接触器のシリーズ（フレーム 18X）。SC-4-0RM/G の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 18X の AC-3, AC-3e 200-240V で 18A・3.7kW。標準の型式と可逆形（直流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.63・69 に形式 SC18XGR がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC20XAR",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC20XAR",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "可逆形（交流操作形）の電磁接触器のシリーズ（フレーム 20X）。SC-4-1RM の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 20X の AC-3, AC-3e 200-240V で 20A・4kW。標準の型式と可逆形（交流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.63・68 に形式 SC20XAR がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC20XGR",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC20XGR",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "可逆形（直流操作形）の電磁接触器のシリーズ（フレーム 20X）。SC-4-1RM/G の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 20X の AC-3, AC-3e 200-240V で 20A・4kW。標準の型式と可逆形（直流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.63・69 に形式 SC20XGR がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC20DAR",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC20DAR",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "可逆形（交流操作形）の電磁接触器のシリーズ（フレーム 20D）。SC-5-1RM の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 20D の AC-3, AC-3e 200-240V で 20A・4kW。標準の型式と可逆形（交流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.63・68・74 に形式 SC20DAR がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC20DGR",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC20DGR",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "可逆形（直流操作形）の電磁接触器のシリーズ（フレーム 20D）。SC-5-1RM/G の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 20D の AC-3, AC-3e 200-240V で 20A・4kW。標準の型式と可逆形（直流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.63・69・74 に形式 SC20DGR がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC26DAR",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC26DAR",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "可逆形（交流操作形）の電磁接触器のシリーズ（フレーム 26D）。SC-N1RM の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 26D の AC-3, AC-3e 200-240V で 26A・5.5kW。標準の型式と可逆形（交流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.63・68 に形式 SC26DAR がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC26DGR",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC26DGR",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "可逆形（直流操作形）の電磁接触器のシリーズ（フレーム 26D）。SC-N1RM/G の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 26D の AC-3, AC-3e 200-240V で 26A・5.5kW。標準の型式と可逆形（直流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.63・69 に形式 SC26DGR がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC38DAR",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC38DAR",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "可逆形（交流操作形）の電磁接触器のシリーズ（フレーム 38D）。SC-N2RM の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 38D の AC-3, AC-3e 200-240V で 35A・7.5kW。標準の型式と可逆形（交流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.64・68・74 に形式 SC38DAR がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC38DGR",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC38DGR",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "可逆形（直流操作形）の電磁接触器のシリーズ（フレーム 38D）。SC-N2RM/G の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 38D の AC-3, AC-3e 200-240V で 35A・7.5kW。標準の型式と可逆形（直流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.64・69・74 に形式 SC38DGR がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC50XAR",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC50XAR",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "可逆形（交流操作形）の電磁接触器のシリーズ（フレーム 50X）。SC-N2SRM の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 50X の AC-3, AC-3e 200-240V で 50A・11kW。標準の型式と可逆形（交流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.64・68 に形式 SC50XAR がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC50XGR",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC50XGR",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "可逆形（直流操作形）の電磁接触器のシリーズ（フレーム 50X）。SC-N2SRM/G の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 50X の AC-3, AC-3e 200-240V で 50A・11kW。標準の型式と可逆形（直流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.64・69 に形式 SC50XGR がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC09XV",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC09XV",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "機械ラッチ形の電磁接触器のシリーズ（フレーム 09X）。SC-03/V・SC-03/VG の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。コイルは交直両用（AC/DC共用）。定格は、REP No.A24008 の形式一覧の表の AC-3, AC-3e 200-240V で 11A・2.2kW。標準の型式と機械ラッチ形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_DEC_A24008.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24008（2024年12月16日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ ラインアップ拡充のお知らせ」 p.4「形式一覧」の表の形式（＝商品コード）の欄に SC09XV-□。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC12XV",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC12XV",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "機械ラッチ形の電磁接触器のシリーズ（フレーム 12X）。SC-0/V・SC-0/VG・SC-05/V・SC-05/VG の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。コイルは交直両用（AC/DC共用）。定格は、REP No.A24008 の形式一覧の表の AC-3, AC-3e 200-240V で 13A・2.7kW。標準の型式と機械ラッチ形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_DEC_A24008.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24008（2024年12月16日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ ラインアップ拡充のお知らせ」 p.4「形式一覧」の表の形式（＝商品コード）の欄に SC12XV-□。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC18XV",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC18XV",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "機械ラッチ形の電磁接触器のシリーズ（フレーム 18X）。SC-4-0/V・SC-4-0/VG の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。コイルは交直両用（AC/DC共用）。定格は、REP No.A24008 の形式一覧の表の AC-3, AC-3e 200-240V で 18A・3.7kW。標準の型式と機械ラッチ形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_DEC_A24008.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24008（2024年12月16日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ ラインアップ拡充のお知らせ」 p.4「形式一覧」の表の形式（＝商品コード）の欄に SC18XV-□。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC20DV",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC20DV",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "機械ラッチ形の電磁接触器のシリーズ（フレーム 20D）。SC-4-1/V・SC-4-1/VG・SC-5-1/V・SC-5-1/VG の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。コイルは交直両用（AC/DC共用）。定格は、REP No.A24008 の形式一覧の表の AC-3, AC-3e 200-240V で 20A・4kW。標準の型式と機械ラッチ形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_DEC_A24008.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24008（2024年12月16日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ ラインアップ拡充のお知らせ」 p.4「形式一覧」の表の形式（＝商品コード）の欄に SC20DV-□。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC26DV",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC26DV",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "機械ラッチ形の電磁接触器のシリーズ（フレーム 26D）。SC-N1/VS の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。コイルは交直両用（AC/DC共用）。定格は、REP No.A24008 の形式一覧の表の AC-3, AC-3e 200-240V で 26A・5.5kW。標準の型式と機械ラッチ形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_DEC_A24008.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24008（2024年12月16日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ ラインアップ拡充のお知らせ」 p.4「形式一覧」の表の形式（＝商品コード）の欄に SC26DV-□。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC38DV",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC38DV",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "機械ラッチ形の電磁接触器のシリーズ（フレーム 38D）。SC-N2/VS の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。コイルは交直両用（AC/DC共用）。定格は、REP No.A24008 の形式一覧の表の AC-3, AC-3e 200-240V で 35A・7.5kW。標準の型式と機械ラッチ形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_DEC_A24008.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24008（2024年12月16日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ ラインアップ拡充のお知らせ」 p.4「形式一覧」の表の形式（＝商品コード）の欄に SC38DV-□。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC50XV",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC50XV",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "機械ラッチ形の電磁接触器のシリーズ（フレーム 50X）。SC-N2S/VS の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。コイルは交直両用（AC/DC共用）。定格は、REP No.A24008 の形式一覧の表の AC-3, AC-3e 200-240V で 50A・11kW。標準の型式と機械ラッチ形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_DEC_A24008.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24008（2024年12月16日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ ラインアップ拡充のお知らせ」 p.4「形式一覧」の表の形式（＝商品コード）の欄に SC50XV-□。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC09XU",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC09XU",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "低電圧補償形の電磁接触器のシリーズ（フレーム 09X）。SC-03/U の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、REP No.A24011 の「全ラインアップ一覧表」の定格電流（AC200-240V）の欄で 0.1~11A。標準の型式と低電圧補償形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2025/2025_MAR_A24011.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24011（2025年3月18日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ 全ラインアップ拡充完了のお知らせ」 の添付「SC-NEXTシリーズ 全ラインアップ一覧表」（PDF p.4）の新製品形式の欄に SC09XU。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC12XU",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC12XU",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "低電圧補償形の電磁接触器のシリーズ（フレーム 12X）。SC-0/U・SC-05/U の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、REP No.A24011 の「全ラインアップ一覧表」の定格電流（AC200-240V）の欄で 11~13A。標準の型式と低電圧補償形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2025/2025_MAR_A24011.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24011（2025年3月18日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ 全ラインアップ拡充完了のお知らせ」 の添付「SC-NEXTシリーズ 全ラインアップ一覧表」（PDF p.4）の新製品形式の欄に SC12XU。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC18XU",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC18XU",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "低電圧補償形の電磁接触器のシリーズ（フレーム 18X）。SC-4-0/U の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、REP No.A24011 の「全ラインアップ一覧表」の定格電流（AC200-240V）の欄で 13~18A。標準の型式と低電圧補償形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2025/2025_MAR_A24011.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24011（2025年3月18日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ 全ラインアップ拡充完了のお知らせ」 の添付「SC-NEXTシリーズ 全ラインアップ一覧表」（PDF p.4）の新製品形式の欄に SC18XU。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC20XU",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC20XU",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "低電圧補償形の電磁接触器のシリーズ（フレーム 20X）。SC-4-1/U の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、REP No.A24011 の「全ラインアップ一覧表」の定格電流（AC200-240V）の欄で 18~20A。標準の型式と低電圧補償形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2025/2025_MAR_A24011.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24011（2025年3月18日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ 全ラインアップ拡充完了のお知らせ」 の添付「SC-NEXTシリーズ 全ラインアップ一覧表」（PDF p.4）の新製品形式の欄に SC20XU。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC20DU",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC20DU",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "低電圧補償形の電磁接触器のシリーズ（フレーム 20D）。SC-5-1/U の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、REP No.A24011 の「全ラインアップ一覧表」の定格電流（AC200-240V）の欄で 18~20A。標準の型式と低電圧補償形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2025/2025_MAR_A24011.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24011（2025年3月18日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ 全ラインアップ拡充完了のお知らせ」 の添付「SC-NEXTシリーズ 全ラインアップ一覧表」（PDF p.4）の新製品形式の欄に SC20DU。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC26DU",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC26DU",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "低電圧補償形の電磁接触器のシリーズ（フレーム 26D）。SC-N1/U の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、REP No.A24011 の「全ラインアップ一覧表」の定格電流（AC200-240V）の欄で 20~26A。標準の型式と低電圧補償形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2025/2025_MAR_A24011.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24011（2025年3月18日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ 全ラインアップ拡充完了のお知らせ」 の添付「SC-NEXTシリーズ 全ラインアップ一覧表」（PDF p.4）の新製品形式の欄に SC26X(D)U。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC38DU",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC38DU",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "低電圧補償形の電磁接触器のシリーズ（フレーム 38D）。SC-N2/U の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、REP No.A24011 の「全ラインアップ一覧表」の定格電流（AC200-240V）の欄で 32~35A。標準の型式と低電圧補償形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2025/2025_MAR_A24011.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24011（2025年3月18日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ 全ラインアップ拡充完了のお知らせ」 の添付「SC-NEXTシリーズ 全ラインアップ一覧表」（PDF p.4）の新製品形式の欄に SC38X(D)U。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC50XU",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC50XU",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "低電圧補償形の電磁接触器のシリーズ（フレーム 50X）。SC-N2S/U の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、REP No.A24011 の「全ラインアップ一覧表」の定格電流（AC200-240V）の欄で 40~50A。標準の型式と低電圧補償形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2025/2025_MAR_A24011.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24011（2025年3月18日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ 全ラインアップ拡充完了のお知らせ」 の添付「SC-NEXTシリーズ 全ラインアップ一覧表」（PDF p.4）の新製品形式の欄に SC50XU。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC09XAH",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC09XAH",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "高容量補助接点付（交流操作形）の電磁接触器のシリーズ（フレーム 09X）。SC-03H の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 09X の AC-3, AC-3e 200-240V で 11A・2.2kW。標準の型式と高容量補助接点付（交流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.52 に形式 SC09XAH がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC12XAH",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC12XAH",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "高容量補助接点付（交流操作形）の電磁接触器のシリーズ（フレーム 12X）。SC-0H・SC-05H の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 12X の AC-3, AC-3e 200-240V で 13A・2.7kW。標準の型式と高容量補助接点付（交流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.52 に形式 SC12XAH がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC18XAH",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC18XAH",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "高容量補助接点付（交流操作形）の電磁接触器のシリーズ（フレーム 18X）。SC-4-0H の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 18X の AC-3, AC-3e 200-240V で 18A・3.7kW。標準の型式と高容量補助接点付（交流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.52 に形式 SC18XAH がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC20XAH",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC20XAH",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "高容量補助接点付（交流操作形）の電磁接触器のシリーズ（フレーム 20X）。SC-4-1H の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 20X の AC-3, AC-3e 200-240V で 20A・4kW。標準の型式と高容量補助接点付（交流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.52 に形式 SC20XAH がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC20DAH",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC20DAH",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "高容量補助接点付（交流操作形）の電磁接触器のシリーズ（フレーム 20D）。SC-5-1H の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 20D の AC-3, AC-3e 200-240V で 20A・4kW。標準の型式と高容量補助接点付（交流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.52 に形式 SC20DAH がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC26DAH",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC26DAH",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "高容量補助接点付（交流操作形）の電磁接触器のシリーズ（フレーム 26D）。SC-N1H の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 26D の AC-3, AC-3e 200-240V で 26A・5.5kW。標準の型式と高容量補助接点付（交流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.52 に形式 SC26DAH がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC38DAH",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC38DAH",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "高容量補助接点付（交流操作形）の電磁接触器のシリーズ（フレーム 38D）。SC-N2H の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 38D の AC-3, AC-3e 200-240V で 35A・7.5kW。標準の型式と高容量補助接点付（交流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.53 に形式 SC38DAH がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC50XAH",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC50XAH",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "高容量補助接点付（交流操作形）の電磁接触器のシリーズ（フレーム 50X）。SC-N2SH の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 50X の AC-3, AC-3e 200-240V で 50A・11kW。標準の型式と高容量補助接点付（交流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.53 に形式 SC50XAH がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC12XAC",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC12XAC",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "ケースカバー付の電磁接触器のシリーズ（フレーム 12X）。SC-03C・SC-0C・SC-05C の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、REP No.A24011 の「全ラインアップ一覧表」の定格電流（AC200-240V）の欄で 11~13A。標準の型式とケースカバー付の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2025/2025_MAR_A24011.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24011（2025年3月18日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ 全ラインアップ拡充完了のお知らせ」 の添付「SC-NEXTシリーズ 全ラインアップ一覧表」（PDF p.4）の新製品形式の欄に SC12XAC。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC20DAC",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC20DAC",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "ケースカバー付の電磁接触器のシリーズ（フレーム 20D）。SC-4-0C・SC-4-1C・SC-5-1C の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、REP No.A24011 の「全ラインアップ一覧表」の定格電流（AC200-240V）の欄で 13~20A。標準の型式とケースカバー付の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2025/2025_MAR_A24011.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24011（2025年3月18日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ 全ラインアップ拡充完了のお知らせ」 の添付「SC-NEXTシリーズ 全ラインアップ一覧表」（PDF p.4）の新製品形式の欄に SC20DAC。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC38DAC",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC38DAC",
+    "series": "SC-NEXTシリーズ 電磁接触器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "ケースカバー付の電磁接触器のシリーズ（フレーム 38D）。SC-N1C・SC-N2C の代替機種（Rep No.C25030a 添付資料1）。発注する形式は、コイル電圧コード・補助接点構成の記号で決まる。基準機と同じ構成を選べるかを確かめる。定格は、REP No.A24011 の「全ラインアップ一覧表」の定格電流（AC200-240V）の欄で 20~35A。標準の型式とケースカバー付の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。外形はシリーズの値として持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2025/2025_MAR_A24011.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24011（2025年3月18日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ 全ラインアップ拡充完了のお知らせ」 の添付「SC-NEXTシリーズ 全ラインアップ一覧表」（PDF p.4）の新製品形式の欄に SC38DAC。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料1 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC03G",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-03/G",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC09XG",
+    "note": "直流操作形の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC09XG（同資料 添付資料1 ■電磁接触器（PDF p.2）。表の形式は SC09XG-□10・SC09XG-□01。□はコイル電圧コード）。操作電源が直流であることと、その電圧を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 11A・2.2kW。標準の型式と直流操作形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■電磁接触器（PDF p.2） の形式の欄の SC-03/G（旧形の商品コード SC11AG-□10）、新製品の形式の欄 SC09XG-□10・SC09XG-□01。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC0G",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-0/G",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC12XG",
+    "note": "直流操作形の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC12XG（同資料 添付資料1 ■電磁接触器（PDF p.2）。表の形式は SC12XG-□10・SC12XG-□01。□はコイル電圧コード）。操作電源が直流であることと、その電圧を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 13A・2.7kW。標準の型式と直流操作形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■電磁接触器（PDF p.2） の形式の欄の SC-0/G（旧形の商品コード SC13AG-□10）、新製品の形式の欄 SC12XG-□10・SC12XG-□01。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC05G",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-05/G",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC12XG",
+    "note": "直流操作形の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC12XG（同資料 添付資料1 ■電磁接触器（PDF p.2）。表の形式は SC12XG-□21・SC12XG-□12。□はコイル電圧コード）。表の備考：補助接点構成が2a1bになります。 補助接点構成が1a2bになります。交換前に、使っている補助接点の数を確かめる。操作電源が直流であることと、その電圧を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 13A・2.7kW。標準の型式と直流操作形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■電磁接触器（PDF p.2） の形式の欄の SC-05/G（旧形の商品コード SC14AG-□20）、新製品の形式の欄 SC12XG-□21・SC12XG-□12。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC40G",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-4-0/G",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC18XG",
+    "note": "直流操作形の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC18XG（同資料 添付資料1 ■電磁接触器（PDF p.2）。表の形式は SC18XG-□10・SC18XG-□01。□はコイル電圧コード）。操作電源が直流であることと、その電圧を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 18A・3.7kW。標準の型式と直流操作形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■電磁接触器（PDF p.2） の形式の欄の SC-4-0/G（旧形の商品コード SC18AG-□10）、新製品の形式の欄 SC18XG-□10・SC18XG-□01。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC41G",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-4-1/G",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC20XG",
+    "note": "直流操作形の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC20XG（同資料 添付資料1 ■電磁接触器（PDF p.2）。表の形式は SC20XG-□10・SC20XG-□01。□はコイル電圧コード）。操作電源が直流であることと、その電圧を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 19A・4kW。標準の型式と直流操作形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■電磁接触器（PDF p.2） の形式の欄の SC-4-1/G（旧形の商品コード SC19AG-□10）、新製品の形式の欄 SC20XG-□10・SC20XG-□01。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC51G",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-5-1/G",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC20DG",
+    "note": "直流操作形の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC20DG（同資料 添付資料1 ■電磁接触器（PDF p.2）。表の形式は SC20DG-□20・SC20DG-□11・SC20DG-□02。□はコイル電圧コード）。操作電源が直流であることと、その電圧を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 19A・4kW。標準の型式と直流操作形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■電磁接触器（PDF p.2） の形式の欄の SC-5-1/G（旧形の商品コード SC20AG-□20）、新製品の形式の欄 SC20DG-□20・SC20DG-□11・SC20DG-□02。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SCN1G",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-N1/G",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC26DG",
+    "note": "直流操作形の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC26DG（同資料 添付資料1 ■電磁接触器（PDF p.2）。表の形式は SC26DG-□22・SC26DG-□11・SC26XG-□10・SC26XG-□01。□はコイル電圧コード）。SC26DG は補助接点を旧形と同じ 2a2b にできる形式で、SC26XG は備考に「選定可能」とある。操作電源が直流であることと、その電圧を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 26A・5.5kW。標準の型式と直流操作形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■電磁接触器（PDF p.2） の形式の欄の SC-N1/G（旧形の商品コード SC25BAG-□22）、新製品の形式の欄 SC26DG-□22・SC26DG-□11・SC26XG-□10・SC26XG-□01。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SCN1SE",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-N1/SE",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC40XS",
+    "note": "交流，直流両用操作形の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC40XS（同資料 添付資料1 ■電磁接触器（PDF p.2）。表の形式は SC40XG-□22・SC40XG-□11・SC40XS-□22・SC40XS-□11。□はコイル電圧コード）。代替が2形式あるうち、旧形と同じ交流，直流両用操作形の SC40XS を後継にした（D120 追記1）。もう一方の SC40XG は直流操作形。操作電源の種類と電圧を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 26A・5.5kW。標準の型式と交流，直流両用操作形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■電磁接触器（PDF p.2） の形式の欄の SC-N1/SE（旧形の商品コード SC25BAS-□22）、新製品の形式の欄 SC40XG-□22・SC40XG-□11・SC40XS-□22・SC40XS-□11。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SCN2G",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-N2/G",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC38DG",
+    "note": "直流操作形の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC38DG（同資料 添付資料1 ■電磁接触器（PDF p.2）。表の形式は SC38DG-□22・SC38DG-□11・SC38XG-□10・SC38XG-□01。□はコイル電圧コード）。SC38DG は補助接点を旧形と同じ 2a2b にできる形式で、SC38XG は備考に「選定可能」とある。操作電源が直流であることと、その電圧を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 35A・7.5kW。標準の型式と直流操作形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■電磁接触器（PDF p.2） の形式の欄の SC-N2/G（旧形の商品コード SC35BAG-□22）、新製品の形式の欄 SC38DG-□22・SC38DG-□11・SC38XG-□10・SC38XG-□01。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SCN2SE",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-N2/SE",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC40XS",
+    "note": "交流，直流両用操作形の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC40XS（同資料 添付資料1 ■電磁接触器（PDF p.2）。表の形式は SC40XG-□22・SC40XG-□11・SC40XS-□22・SC40XS-□11。□はコイル電圧コード）。代替が2形式あるうち、旧形と同じ交流，直流両用操作形の SC40XS を後継にした（D120 追記1）。もう一方の SC40XG は直流操作形。操作電源の種類と電圧を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 35A・7.5kW。標準の型式と交流，直流両用操作形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■電磁接触器（PDF p.2） の形式の欄の SC-N2/SE（旧形の商品コード SC35BAS-□22）、新製品の形式の欄 SC40XG-□22・SC40XG-□11・SC40XS-□22・SC40XS-□11。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SCN2SG",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-N2S/G",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC50XG",
+    "note": "直流操作形の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC50XG（同資料 添付資料1 ■電磁接触器（PDF p.2）。表の形式は SC50XG-□22・SC50XG-□11。□はコイル電圧コード）。操作電源が直流であることと、その電圧を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 50A・11kW。標準の型式と直流操作形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■電磁接触器（PDF p.2） の形式の欄の SC-N2S/G（旧形の商品コード SC50BAG-□22）、新製品の形式の欄 SC50XG-□22・SC50XG-□11。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SCN2SSE",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-N2S/SE",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC50XS",
+    "note": "交流，直流両用操作形の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC50XS（同資料 添付資料1 ■電磁接触器（PDF p.2）。表の形式は SC50XG-□22・SC50XG-□11・SC50XS-□22・SC50XS-□11。□はコイル電圧コード）。代替が2形式あるうち、旧形と同じ交流，直流両用操作形の SC50XS を後継にした（D120 追記1）。もう一方の SC50XG は直流操作形。操作電源の種類と電圧を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 50A・11kW。標準の型式と交流，直流両用操作形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■電磁接触器（PDF p.2） の形式の欄の SC-N2S/SE（旧形の商品コード SC50BAS-□22）、新製品の形式の欄 SC50XG-□22・SC50XG-□11・SC50XS-□22・SC50XS-□11。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC03RM",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-03RM",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC09XAR",
+    "note": "可逆形（交流操作形）の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC09XAR（同資料 添付資料1 ■可逆形電磁接触器（PDF p.3）。表の形式は SC09XAR-□10・SC09XAR-□01。□はコイル電圧コード）。交換するときは、インタロックと配線を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 11A・2.2kW。標準の型式と可逆形（交流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■可逆形電磁接触器（PDF p.3） の形式の欄の SC-03RM（旧形の商品コード SC11RA-□10）、新製品の形式の欄 SC09XAR-□10・SC09XAR-□01。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC03RMG",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-03RM/G",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC09XGR",
+    "note": "可逆形（直流操作形）の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC09XGR（同資料 添付資料1 ■可逆形電磁接触器（PDF p.3）。表の形式は SC09XGR-□10・SC09XGR-□01。□はコイル電圧コード）。交換するときは、インタロックと配線を確かめる。操作電源が直流であることと、その電圧を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 11A・2.2kW。標準の型式と可逆形（直流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■可逆形電磁接触器（PDF p.3） の形式の欄の SC-03RM/G（旧形の商品コード SC11RG-□10）、新製品の形式の欄 SC09XGR-□10・SC09XGR-□01。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC0RM",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-0RM",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC12XAR",
+    "note": "可逆形（交流操作形）の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC12XAR（同資料 添付資料1 ■可逆形電磁接触器（PDF p.3）。表の形式は SC12XAR-□10・SC12XAR-□01。□はコイル電圧コード）。交換するときは、インタロックと配線を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 13A・2.7kW。標準の型式と可逆形（交流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■可逆形電磁接触器（PDF p.3） の形式の欄の SC-0RM（旧形の商品コード SC13RA-□10）、新製品の形式の欄 SC12XAR-□10・SC12XAR-□01。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC0RMG",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-0RM/G",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC12XGR",
+    "note": "可逆形（直流操作形）の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC12XGR（同資料 添付資料1 ■可逆形電磁接触器（PDF p.3）。表の形式は SC12XGR-□10・SC12XGR-□01。□はコイル電圧コード）。交換するときは、インタロックと配線を確かめる。操作電源が直流であることと、その電圧を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 13A・2.7kW。標準の型式と可逆形（直流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■可逆形電磁接触器（PDF p.3） の形式の欄の SC-0RM/G（旧形の商品コード SC13RG-□10）、新製品の形式の欄 SC12XGR-□10・SC12XGR-□01。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC05RM",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-05RM",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC12XAR",
+    "note": "可逆形（交流操作形）の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC12XAR（同資料 添付資料1 ■可逆形電磁接触器（PDF p.3）。表の形式は SC12XAR-□21・SC12XAR-□12。□はコイル電圧コード）。表の備考：補助接点構成が2a1bになります。 補助接点構成が1a2bになります。交換前に、使っている補助接点の数を確かめる。交換するときは、インタロックと配線を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 13A・2.7kW。標準の型式と可逆形（交流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■可逆形電磁接触器（PDF p.3） の形式の欄の SC-05RM（旧形の商品コード SC14RA-□20）、新製品の形式の欄 SC12XAR-□21・SC12XAR-□12。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC05RMG",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-05RM/G",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC12XGR",
+    "note": "可逆形（直流操作形）の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC12XGR（同資料 添付資料1 ■可逆形電磁接触器（PDF p.3）。表の形式は SC12XGR-□21・SC12XGR-□12。□はコイル電圧コード）。表の備考：補助接点構成が2a1bになります。 補助接点構成が1a2bになります。交換前に、使っている補助接点の数を確かめる。交換するときは、インタロックと配線を確かめる。操作電源が直流であることと、その電圧を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 13A・2.7kW。標準の型式と可逆形（直流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■可逆形電磁接触器（PDF p.3） の形式の欄の SC-05RM/G（旧形の商品コード SC14RG-□20）、新製品の形式の欄 SC12XGR-□21・SC12XGR-□12。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC40RM",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-4-0RM",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC18XAR",
+    "note": "可逆形（交流操作形）の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC18XAR（同資料 添付資料1 ■可逆形電磁接触器（PDF p.3）。表の形式は SC18XAR-□10・SC18XAR-□01。□はコイル電圧コード）。交換するときは、インタロックと配線を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 18A・3.7kW。標準の型式と可逆形（交流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■可逆形電磁接触器（PDF p.3） の形式の欄の SC-4-0RM（旧形の商品コード SC18RA-□10）、新製品の形式の欄 SC18XAR-□10・SC18XAR-□01。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC40RMG",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-4-0RM/G",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC18XGR",
+    "note": "可逆形（直流操作形）の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC18XGR（同資料 添付資料1 ■可逆形電磁接触器（PDF p.3）。表の形式は SC18XGR-□10・SC18XGR-□01。□はコイル電圧コード）。交換するときは、インタロックと配線を確かめる。操作電源が直流であることと、その電圧を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 18A・3.7kW。標準の型式と可逆形（直流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■可逆形電磁接触器（PDF p.3） の形式の欄の SC-4-0RM/G（旧形の商品コード SC18RG-□10）、新製品の形式の欄 SC18XGR-□10・SC18XGR-□01。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC41RM",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-4-1RM",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC20XAR",
+    "note": "可逆形（交流操作形）の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC20XAR（同資料 添付資料1 ■可逆形電磁接触器（PDF p.3）。表の形式は SC20XAR-□10・SC20XAR-□01。□はコイル電圧コード）。交換するときは、インタロックと配線を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 19A・4kW。標準の型式と可逆形（交流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■可逆形電磁接触器（PDF p.3） の形式の欄の SC-4-1RM（旧形の商品コード SC19RA-□10）、新製品の形式の欄 SC20XAR-□10・SC20XAR-□01。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC41RMG",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-4-1RM/G",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC20XGR",
+    "note": "可逆形（直流操作形）の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC20XGR（同資料 添付資料1 ■可逆形電磁接触器（PDF p.3）。表の形式は SC20XGR-□10・SC20XGR-□01。□はコイル電圧コード）。交換するときは、インタロックと配線を確かめる。操作電源が直流であることと、その電圧を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 19A・4kW。標準の型式と可逆形（直流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■可逆形電磁接触器（PDF p.3） の形式の欄の SC-4-1RM/G（旧形の商品コード SC19RG-□10）、新製品の形式の欄 SC20XGR-□10・SC20XGR-□01。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC51RM",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-5-1RM",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC20DAR",
+    "note": "可逆形（交流操作形）の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC20DAR（同資料 添付資料1 ■可逆形電磁接触器（PDF p.3）。表の形式は SC20DAR-□20・SC20DAR-□11・SC20DAR-□02。□はコイル電圧コード）。交換するときは、インタロックと配線を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 19A・4kW。標準の型式と可逆形（交流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■可逆形電磁接触器（PDF p.3） の形式の欄の SC-5-1RM（旧形の商品コード SC20RA-□20）、新製品の形式の欄 SC20DAR-□20・SC20DAR-□11・SC20DAR-□02。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC51RMG",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-5-1RM/G",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC20DGR",
+    "note": "可逆形（直流操作形）の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC20DGR（同資料 添付資料1 ■可逆形電磁接触器（PDF p.3）。表の形式は SC20DGR-□20・SC20DGR-□11・SC20DGR-□02。□はコイル電圧コード）。交換するときは、インタロックと配線を確かめる。操作電源が直流であることと、その電圧を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 19A・4kW。標準の型式と可逆形（直流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■可逆形電磁接触器（PDF p.3） の形式の欄の SC-5-1RM/G（旧形の商品コード SC20RG-□20）、新製品の形式の欄 SC20DGR-□20・SC20DGR-□11・SC20DGR-□02。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SCN1RM",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-N1RM",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC26DAR",
+    "note": "可逆形（交流操作形）の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC26DAR（同資料 添付資料1 ■可逆形電磁接触器（PDF p.3）。表の形式は SC26DAR-□22・SC26DAR-□11・SC26XAR-□10・SC26XAR-□01。□はコイル電圧コード）。SC26DAR は補助接点を旧形と同じ 2a2b にできる形式で、SC26XAR は備考に「選定可能」とある。交換するときは、インタロックと配線を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 26A・5.5kW。標準の型式と可逆形（交流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■可逆形電磁接触器（PDF p.3） の形式の欄の SC-N1RM（旧形の商品コード SC25BRA-□22）、新製品の形式の欄 SC26DAR-□22・SC26DAR-□11・SC26XAR-□10・SC26XAR-□01。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SCN1RMG",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-N1RM/G",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC26DGR",
+    "note": "可逆形（直流操作形）の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC26DGR（同資料 添付資料1 ■可逆形電磁接触器（PDF p.3）。表の形式は SC26DGR-□22・SC26DGR-□11・SC26XGR-□10・SC26XGR-□01。□はコイル電圧コード）。SC26DGR は補助接点を旧形と同じ 2a2b にできる形式で、SC26XGR は備考に「選定可能」とある。交換するときは、インタロックと配線を確かめる。操作電源が直流であることと、その電圧を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 26A・5.5kW。標準の型式と可逆形（直流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■可逆形電磁接触器（PDF p.3） の形式の欄の SC-N1RM/G（旧形の商品コード SC25BRG-□22）、新製品の形式の欄 SC26DGR-□22・SC26DGR-□11・SC26XGR-□10・SC26XGR-□01。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SCN2RM",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-N2RM",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC38DAR",
+    "note": "可逆形（交流操作形）の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC38DAR（同資料 添付資料1 ■可逆形電磁接触器（PDF p.3）。表の形式は SC38DAR-□22・SC38DAR-□11・SC38XAR-□10・SC38XAR-□01。□はコイル電圧コード）。SC38DAR は補助接点を旧形と同じ 2a2b にできる形式で、SC38XAR は備考に「選定可能」とある。交換するときは、インタロックと配線を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 35A・7.5kW。標準の型式と可逆形（交流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■可逆形電磁接触器（PDF p.3） の形式の欄の SC-N2RM（旧形の商品コード SC35BRA-□22）、新製品の形式の欄 SC38DAR-□22・SC38DAR-□11・SC38XAR-□10・SC38XAR-□01。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SCN2RMG",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-N2RM/G",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC38DGR",
+    "note": "可逆形（直流操作形）の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC38DGR（同資料 添付資料1 ■可逆形電磁接触器（PDF p.3）。表の形式は SC38DGR-□22・SC38DGR-□11・SC38XGR-□10・SC38XGR-□01。□はコイル電圧コード）。SC38DGR は補助接点を旧形と同じ 2a2b にできる形式で、SC38XGR は備考に「選定可能」とある。交換するときは、インタロックと配線を確かめる。操作電源が直流であることと、その電圧を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 35A・7.5kW。標準の型式と可逆形（直流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■可逆形電磁接触器（PDF p.3） の形式の欄の SC-N2RM/G（旧形の商品コード SC35BRG-□22）、新製品の形式の欄 SC38DGR-□22・SC38DGR-□11・SC38XGR-□10・SC38XGR-□01。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SCN2SRM",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-N2SRM",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC50XAR",
+    "note": "可逆形（交流操作形）の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC50XAR（同資料 添付資料1 ■可逆形電磁接触器（PDF p.3）。表の形式は SC50XAR-□22・SC50XAR-□11。□はコイル電圧コード）。交換するときは、インタロックと配線を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 50A・11kW。標準の型式と可逆形（交流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■可逆形電磁接触器（PDF p.3） の形式の欄の SC-N2SRM（旧形の商品コード SC50BRA-□22）、新製品の形式の欄 SC50XAR-□22・SC50XAR-□11。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SCN2SRMG",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-N2SRM/G",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC50XGR",
+    "note": "可逆形（直流操作形）の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC50XGR（同資料 添付資料1 ■可逆形電磁接触器（PDF p.3）。表の形式は SC50XGR-□22・SC50XGR-□11。□はコイル電圧コード）。交換するときは、インタロックと配線を確かめる。操作電源が直流であることと、その電圧を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 50A・11kW。標準の型式と可逆形（直流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■可逆形電磁接触器（PDF p.3） の形式の欄の SC-N2SRM/G（旧形の商品コード SC50BRG-□22）、新製品の形式の欄 SC50XGR-□22・SC50XGR-□11。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC03V",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-03/V",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC09XV",
+    "note": "機械ラッチ形（交流操作形）の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC09XV（同資料 添付資料1 ■機械ラッチ形電磁接触器（PDF p.4）。表の形式は SC09XV-□10。□はコイル電圧コード）。表の備考：補助接点構成が1aになります。交換前に、使っている補助接点の数を確かめる。投入と引外しの両方のコイルの電圧と配線を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 11A・2.2kW。標準の型式と機械ラッチ形（交流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■機械ラッチ形電磁接触器（PDF p.4） の形式の欄の SC-03/V（旧形の商品コード SC11AV-□00）、新製品の形式の欄 SC09XV-□10。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC03VG",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-03/VG",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC09XV",
+    "note": "機械ラッチ形（直流操作形）の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC09XV（同資料 添付資料1 ■機械ラッチ形電磁接触器（PDF p.4）。表の形式は SC09XV-□10。□はコイル電圧コード）。代替の欄は、すぐ上の交流操作形の行と共通の1つの欄に書かれている。表の備考：補助接点構成が1aになります。交換前に、使っている補助接点の数を確かめる。操作電源が直流であることと、その電圧を確かめる。投入と引外しの両方のコイルの電圧と配線を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 11A・2.2kW。標準の型式と機械ラッチ形（直流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■機械ラッチ形電磁接触器（PDF p.4） の形式の欄の SC-03/VG（旧形の商品コード SC11AD-□00）、新製品の形式の欄 SC09XV-□10。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC0V",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-0/V",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC12XV",
+    "note": "機械ラッチ形（交流操作形）の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC12XV（同資料 添付資料1 ■機械ラッチ形電磁接触器（PDF p.4）。表の形式は SC12XV-□10。□はコイル電圧コード）。表の備考：補助接点構成が1aになります。交換前に、使っている補助接点の数を確かめる。投入と引外しの両方のコイルの電圧と配線を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 13A・2.7kW。標準の型式と機械ラッチ形（交流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■機械ラッチ形電磁接触器（PDF p.4） の形式の欄の SC-0/V（旧形の商品コード SC13AV-□00）、新製品の形式の欄 SC12XV-□10。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC0VG",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-0/VG",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC12XV",
+    "note": "機械ラッチ形（直流操作形）の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC12XV（同資料 添付資料1 ■機械ラッチ形電磁接触器（PDF p.4）。表の形式は SC12XV-□10。□はコイル電圧コード）。代替の欄は、すぐ上の交流操作形の行と共通の1つの欄に書かれている。表の備考：補助接点構成が1aになります。交換前に、使っている補助接点の数を確かめる。操作電源が直流であることと、その電圧を確かめる。投入と引外しの両方のコイルの電圧と配線を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 13A・2.7kW。標準の型式と機械ラッチ形（直流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■機械ラッチ形電磁接触器（PDF p.4） の形式の欄の SC-0/VG（旧形の商品コード SC13AD-□00）、新製品の形式の欄 SC12XV-□10。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC05V",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-05/V",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC12XV",
+    "note": "機械ラッチ形（交流操作形）の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC12XV（同資料 添付資料1 ■機械ラッチ形電磁接触器（PDF p.4）。表の形式は SC12XV-□10・SC12XV-□01。□はコイル電圧コード）。発売通知 REP No.A24011 の一覧表では SC-05/V に並ぶ新製品形式が SC18XV で、この資料と違う。後継は、後から出た生産終了のお知らせ（2026年4月）の表に合わせた。投入と引外しの両方のコイルの電圧と配線を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 13A・2.7kW。標準の型式と機械ラッチ形（交流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■機械ラッチ形電磁接触器（PDF p.4） の形式の欄の SC-05/V（旧形の商品コード SC14AV-□10）、新製品の形式の欄 SC12XV-□10・SC12XV-□01。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC05VG",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-05/VG",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC12XV",
+    "note": "機械ラッチ形（直流操作形）の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC12XV（同資料 添付資料1 ■機械ラッチ形電磁接触器（PDF p.4）。表の形式は SC12XV-□10・SC12XV-□01。□はコイル電圧コード）。発売通知 REP No.A24011 の一覧表では SC-05/V に並ぶ新製品形式が SC18XV で、この資料と違う。後継は、後から出た生産終了のお知らせ（2026年4月）の表に合わせた。操作電源が直流であることと、その電圧を確かめる。投入と引外しの両方のコイルの電圧と配線を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 13A・2.7kW。標準の型式と機械ラッチ形（直流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■機械ラッチ形電磁接触器（PDF p.4） の形式の欄の SC-05/VG（旧形の商品コード SC14AD-□10）、新製品の形式の欄 SC12XV-□10・SC12XV-□01。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC40V",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-4-0/V",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC18XV",
+    "note": "機械ラッチ形（交流操作形）の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC18XV（同資料 添付資料1 ■機械ラッチ形電磁接触器（PDF p.4）。表の形式は SC18XV-□10。□はコイル電圧コード）。表の備考：補助接点構成が1aになります。交換前に、使っている補助接点の数を確かめる。発売通知 REP No.A24008 p.1 と A24011 の一覧表では SC-4-0/V に並ぶ新製品形式が SC20DV で、この資料と違う。後継は、後から出た生産終了のお知らせ（2026年4月）の表に合わせた。投入と引外しの両方のコイルの電圧と配線を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 18A・3.7kW。標準の型式と機械ラッチ形（交流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■機械ラッチ形電磁接触器（PDF p.4） の形式の欄の SC-4-0/V（旧形の商品コード SC18AV-□00）、新製品の形式の欄 SC18XV-□10。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC40VG",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-4-0/VG",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC18XV",
+    "note": "機械ラッチ形（直流操作形）の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC18XV（同資料 添付資料1 ■機械ラッチ形電磁接触器（PDF p.4）。表の形式は SC18XV-□10。□はコイル電圧コード）。代替の欄は、すぐ上の交流操作形の行と共通の1つの欄に書かれている。表の備考：補助接点構成が1aになります。交換前に、使っている補助接点の数を確かめる。発売通知 REP No.A24008 p.1 と A24011 の一覧表では SC-4-0/V に並ぶ新製品形式が SC20DV で、この資料と違う。後継は、後から出た生産終了のお知らせ（2026年4月）の表に合わせた。操作電源が直流であることと、その電圧を確かめる。投入と引外しの両方のコイルの電圧と配線を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 18A・3.7kW。標準の型式と機械ラッチ形（直流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■機械ラッチ形電磁接触器（PDF p.4） の形式の欄の SC-4-0/VG（旧形の商品コード SC18AD-□00）、新製品の形式の欄 SC18XV-□10。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC41V",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-4-1/V",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC20DV",
+    "note": "機械ラッチ形（交流操作形）の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC20DV（同資料 添付資料1 ■機械ラッチ形電磁接触器（PDF p.4）。表の形式は SC20DV-□11。□はコイル電圧コード）。表の備考：補助接点構成が1a1bになります。交換前に、使っている補助接点の数を確かめる。投入と引外しの両方のコイルの電圧と配線を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 19A・4kW。標準の型式と機械ラッチ形（交流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■機械ラッチ形電磁接触器（PDF p.4） の形式の欄の SC-4-1/V（旧形の商品コード SC19AV-□00）、新製品の形式の欄 SC20DV-□11。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC41VG",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-4-1/VG",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC20DV",
+    "note": "機械ラッチ形（直流操作形）の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC20DV（同資料 添付資料1 ■機械ラッチ形電磁接触器（PDF p.4）。表の形式は SC20DV-□11。□はコイル電圧コード）。代替の欄は、すぐ上の交流操作形の行と共通の1つの欄に書かれている。表の備考：補助接点構成が1a1bになります。交換前に、使っている補助接点の数を確かめる。操作電源が直流であることと、その電圧を確かめる。投入と引外しの両方のコイルの電圧と配線を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 19A・4kW。標準の型式と機械ラッチ形（直流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■機械ラッチ形電磁接触器（PDF p.4） の形式の欄の SC-4-1/VG（旧形の商品コード SC19AD-□00）、新製品の形式の欄 SC20DV-□11。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC51V",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-5-1/V",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC20DV",
+    "note": "機械ラッチ形（交流操作形）の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC20DV（同資料 添付資料1 ■機械ラッチ形電磁接触器（PDF p.4）。表の形式は SC20DV-□11・SC20DV-□22。□はコイル電圧コード）。表の備考：補助接点構成が1a1bになります。 補助接点構成が2a2bになります。交換前に、使っている補助接点の数を確かめる。投入と引外しの両方のコイルの電圧と配線を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 19A・4kW。標準の型式と機械ラッチ形（交流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■機械ラッチ形電磁接触器（PDF p.4） の形式の欄の SC-5-1/V（旧形の商品コード SC20AV-□10）、新製品の形式の欄 SC20DV-□11・SC20DV-□22。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC51VG",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-5-1/VG",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC20DV",
+    "note": "機械ラッチ形（直流操作形）の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC20DV（同資料 添付資料1 ■機械ラッチ形電磁接触器（PDF p.4）。表の形式は SC20DV-□11・SC20DV-□22。□はコイル電圧コード）。表の備考：補助接点構成が1a1bになります。 補助接点構成が2a2bになります。交換前に、使っている補助接点の数を確かめる。操作電源が直流であることと、その電圧を確かめる。投入と引外しの両方のコイルの電圧と配線を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 19A・4kW。標準の型式と機械ラッチ形（直流操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■機械ラッチ形電磁接触器（PDF p.4） の形式の欄の SC-5-1/VG（旧形の商品コード SC20AD-□10）、新製品の形式の欄 SC20DV-□11・SC20DV-□22。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SCN1VS",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-N1/VS",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC26DV",
+    "note": "機械ラッチ形（交流，直流両用操作形）の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC26DV（同資料 添付資料1 ■機械ラッチ形電磁接触器（PDF p.4）。表の形式は SC26DV-□22・SC26DV-□11。□はコイル電圧コード）。投入と引外しの両方のコイルの電圧と配線を確かめる。操作電源の種類と電圧を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 26A・5.5kW。標準の型式と機械ラッチ形（交流，直流両用操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■機械ラッチ形電磁接触器（PDF p.4） の形式の欄の SC-N1/VS（旧形の商品コード SC25BAE-□22）、新製品の形式の欄 SC26DV-□22・SC26DV-□11。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SCN2VS",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-N2/VS",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC38DV",
+    "note": "機械ラッチ形（交流，直流両用操作形）の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC38DV（同資料 添付資料1 ■機械ラッチ形電磁接触器（PDF p.4）。表の形式は SC38DV-□22・SC38DV-□11。□はコイル電圧コード）。投入と引外しの両方のコイルの電圧と配線を確かめる。操作電源の種類と電圧を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 35A・7.5kW。標準の型式と機械ラッチ形（交流，直流両用操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■機械ラッチ形電磁接触器（PDF p.4） の形式の欄の SC-N2/VS（旧形の商品コード SC25BAE-□22）、新製品の形式の欄 SC38DV-□22・SC38DV-□11。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SCN2SVS",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-N2S/VS",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC50XV",
+    "note": "機械ラッチ形（交流，直流両用操作形）の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC50XV（同資料 添付資料1 ■機械ラッチ形電磁接触器（PDF p.4）。表の形式は SC50XV-□22・SC50XV-□11。□はコイル電圧コード）。投入と引外しの両方のコイルの電圧と配線を確かめる。操作電源の種類と電圧を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 50A・11kW。標準の型式と機械ラッチ形（交流，直流両用操作形）の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■機械ラッチ形電磁接触器（PDF p.4） の形式の欄の SC-N2S/VS（旧形の商品コード SC50BAE-□22）、新製品の形式の欄 SC50XV-□22・SC50XV-□11。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC03U",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-03/U",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC09XU",
+    "note": "低電圧補償形の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC09XU（同資料 添付資料1 ■低電圧補償形（PDF p.4）。表の形式は SC09XU-□10。□はコイル電圧コード）。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 11A・2.2kW。標準の型式と低電圧補償形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■低電圧補償形（PDF p.4） の形式の欄の SC-03/U（旧形の商品コード SC11AU-□10）、新製品の形式の欄 SC09XU-□10。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC0U",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-0/U",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC12XU",
+    "note": "低電圧補償形の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC12XU（同資料 添付資料1 ■低電圧補償形（PDF p.4）。表の形式は SC12XU-□10。□はコイル電圧コード）。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 13A・2.7kW。標準の型式と低電圧補償形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■低電圧補償形（PDF p.4） の形式の欄の SC-0/U（旧形の商品コード SC13AU-□10）、新製品の形式の欄 SC12XU-□10。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC05U",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-05/U",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC12XU",
+    "note": "低電圧補償形の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC12XU（同資料 添付資料1 ■低電圧補償形（PDF p.4）。表の形式は SC12XU-□10。□はコイル電圧コード）。旧形の補助接点 1a1b に合わせるには、追加の補助接点ユニット SZ3AS1 が要る（表の代替の欄・備考）。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 13A・2.7kW。標準の型式と低電圧補償形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■低電圧補償形（PDF p.4） の形式の欄の SC-05/U（旧形の商品コード SC14AU-□11）、新製品の形式の欄 SC12XU-□10。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC40U",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-4-0/U",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC18XU",
+    "note": "低電圧補償形の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC18XU（同資料 添付資料1 ■低電圧補償形（PDF p.4）。表の形式は SC18XU-□10。□はコイル電圧コード）。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 18A・3.7kW。標準の型式と低電圧補償形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■低電圧補償形（PDF p.4） の形式の欄の SC-4-0/U（旧形の商品コード SC18AU-□10）、新製品の形式の欄 SC18XU-□10。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC41U",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-4-1/U",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC20XU",
+    "note": "低電圧補償形の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC20XU（同資料 添付資料1 ■低電圧補償形（PDF p.4）。表の形式は SC20XU-□10。□はコイル電圧コード）。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 19A・4kW。標準の型式と低電圧補償形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■低電圧補償形（PDF p.4） の形式の欄の SC-4-1/U（旧形の商品コード SC19AU-□10）、新製品の形式の欄 SC20XU-□10。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC51U",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-5-1/U",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC20DU",
+    "note": "低電圧補償形の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC20DU（同資料 添付資料1 ■低電圧補償形（PDF p.4）。表の形式は SC20DU-□11。□はコイル電圧コード）。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 19A・4kW。標準の型式と低電圧補償形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■低電圧補償形（PDF p.4） の形式の欄の SC-5-1/U（旧形の商品コード SC20AU-□11）、新製品の形式の欄 SC20DU-□11。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SCN1U",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-N1/U",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC26DU",
+    "note": "低電圧補償形の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC26DU（同資料 添付資料1 ■低電圧補償形（PDF p.4）。表の形式は SC26DU-□11。□はコイル電圧コード）。表の備考：補助接点構成が1a1bになります。交換前に、使っている補助接点の数を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 26A・5.5kW。標準の型式と低電圧補償形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■低電圧補償形（PDF p.4） の形式の欄の SC-N1/U（旧形の商品コード SC25BAU-□22）、新製品の形式の欄 SC26DU-□11。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SCN2U",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-N2/U",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC38DU",
+    "note": "低電圧補償形の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC38DU（同資料 添付資料1 ■低電圧補償形（PDF p.4）。表の形式は SC38DU-□11。□はコイル電圧コード）。表の備考：補助接点構成が1a1bになります。交換前に、使っている補助接点の数を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 35A・7.5kW。標準の型式と低電圧補償形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■低電圧補償形（PDF p.4） の形式の欄の SC-N2/U（旧形の商品コード SC35BAU-□22）、新製品の形式の欄 SC38DU-□11。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SCN2SU",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-N2S/U",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC50XU",
+    "note": "低電圧補償形の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC50XU（同資料 添付資料1 ■低電圧補償形（PDF p.4）。表の形式は SC50XU-□11。□はコイル電圧コード）。表の備考：補助接点構成が1a1bになります。交換前に、使っている補助接点の数を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 50A・11kW。標準の型式と低電圧補償形の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■低電圧補償形（PDF p.4） の形式の欄の SC-N2S/U（旧形の商品コード SC50BAU-□22）、新製品の形式の欄 SC50XU-□11。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC03H",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-03H",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC09XAH",
+    "note": "高容量補助接点付の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC09XAH（同資料 添付資料1 ■高容量補助接点付（PDF p.4）。表の形式は SC09XAH-□10。□はコイル電圧コード）。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 11A・2.2kW。標準の型式と高容量補助接点付の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■高容量補助接点付（PDF p.4） の形式の欄の SC-03H（旧形の商品コード SC11AH-□10）、新製品の形式の欄 SC09XAH-□10。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC0H",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-0H",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC12XAH",
+    "note": "高容量補助接点付の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC12XAH（同資料 添付資料1 ■高容量補助接点付（PDF p.4）。表の形式は SC12XAH-□10。□はコイル電圧コード）。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 13A・2.7kW。標準の型式と高容量補助接点付の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■高容量補助接点付（PDF p.4） の形式の欄の SC-0H（旧形の商品コード SC13AH-□10）、新製品の形式の欄 SC12XAH-□10。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC05H",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-05H",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC12XAH",
+    "note": "高容量補助接点付の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC12XAH（同資料 添付資料1 ■高容量補助接点付（PDF p.4）。表の形式は SC12XAH-□10。□はコイル電圧コード）。旧形の補助接点 1a1b に合わせるには、追加の補助接点ユニット SZ3AS1 が要る（表の代替の欄・備考）。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 13A・2.7kW。標準の型式と高容量補助接点付の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■高容量補助接点付（PDF p.4） の形式の欄の SC-05H（旧形の商品コード SC14AH-□11）、新製品の形式の欄 SC12XAH-□10。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC40H",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-4-0H",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC18XAH",
+    "note": "高容量補助接点付の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC18XAH（同資料 添付資料1 ■高容量補助接点付（PDF p.4）。表の形式は SC18XAH-□10。□はコイル電圧コード）。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 18A・3.7kW。標準の型式と高容量補助接点付の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■高容量補助接点付（PDF p.4） の形式の欄の SC-4-0H（旧形の商品コード SC18AH-□10）、新製品の形式の欄 SC18XAH-□10。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC41H",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-4-1H",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC20XAH",
+    "note": "高容量補助接点付の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC20XAH（同資料 添付資料1 ■高容量補助接点付（PDF p.4）。表の形式は SC20XAH-□10。□はコイル電圧コード）。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 19A・4kW。標準の型式と高容量補助接点付の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■高容量補助接点付（PDF p.4） の形式の欄の SC-4-1H（旧形の商品コード SC19AH-□10）、新製品の形式の欄 SC20XAH-□10。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC51H",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-5-1H",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC20DAH",
+    "note": "高容量補助接点付の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC20DAH（同資料 添付資料1 ■高容量補助接点付（PDF p.4）。表の形式は SC20DAH-□11。□はコイル電圧コード）。表の備考：補助接点構成が1a1bになります。交換前に、使っている補助接点の数を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 19A・4kW。標準の型式と高容量補助接点付の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■高容量補助接点付（PDF p.4） の形式の欄の SC-5-1H（旧形の商品コード SC20AH-□11）、新製品の形式の欄 SC20DAH-□11。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SCN1H",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-N1H",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC26DAH",
+    "note": "高容量補助接点付の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC26DAH（同資料 添付資料1 ■高容量補助接点付（PDF p.4）。表の形式は SC26DAH-□11。□はコイル電圧コード）。表の備考：補助接点構成が1a1bになります。交換前に、使っている補助接点の数を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 26A・5.5kW。標準の型式と高容量補助接点付の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■高容量補助接点付（PDF p.4） の形式の欄の SC-N1H（旧形の商品コード SC25BAH-□22）、新製品の形式の欄 SC26DAH-□11。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SCN2H",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-N2H",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC38DAH",
+    "note": "高容量補助接点付の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC38DAH（同資料 添付資料1 ■高容量補助接点付（PDF p.4）。表の形式は SC38DAH-□11。□はコイル電圧コード）。表の備考：補助接点構成が1a1bになります。交換前に、使っている補助接点の数を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 35A・7.5kW。標準の型式と高容量補助接点付の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■高容量補助接点付（PDF p.4） の形式の欄の SC-N2H（旧形の商品コード SC35BAH-□22）、新製品の形式の欄 SC38DAH-□11。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SCN2SH",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-N2SH",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC50XAH",
+    "note": "高容量補助接点付の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC50XAH（同資料 添付資料1 ■高容量補助接点付（PDF p.4）。表の形式は SC50XAH-□11。□はコイル電圧コード）。表の備考：補助接点構成が1a1bになります。交換前に、使っている補助接点の数を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 50A・11kW。標準の型式と高容量補助接点付の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■高容量補助接点付（PDF p.4） の形式の欄の SC-N2SH（旧形の商品コード SC50BAH-□22）、新製品の形式の欄 SC50XAH-□11。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC03C",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-03C",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC12XAC",
+    "note": "ケースカバー付の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC12XAC（同資料 添付資料1 ■ケースカバー付（PDF p.5）。表の形式は SC12XAC-□10。□はコイル電圧コード）。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 11A・2.2kW。標準の型式とケースカバー付の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■ケースカバー付（PDF p.5） の形式の欄の SC-03C（旧形の商品コード SC11CA-□10）、新製品の形式の欄 SC12XAC-□10。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC0C",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-0C",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC12XAC",
+    "note": "ケースカバー付の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC12XAC（同資料 添付資料1 ■ケースカバー付（PDF p.5）。表の形式は SC12XAC-□10。□はコイル電圧コード）。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 13A・2.7kW。標準の型式とケースカバー付の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■ケースカバー付（PDF p.5） の形式の欄の SC-0C（旧形の商品コード SC13CA-□10）、新製品の形式の欄 SC12XAC-□10。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC05C",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-05C",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC12XAC",
+    "note": "ケースカバー付の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC12XAC（同資料 添付資料1 ■ケースカバー付（PDF p.5）。表の形式は SC12XAC-□10。□はコイル電圧コード）。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 13A・2.7kW。標準の型式とケースカバー付の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■ケースカバー付（PDF p.5） の形式の欄の SC-05C（旧形の商品コード SC14CA-□11）、新製品の形式の欄 SC12XAC-□10。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC40C",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-4-0C",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC20DAC",
+    "note": "ケースカバー付の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC20DAC（同資料 添付資料1 ■ケースカバー付（PDF p.5）。表の形式は SC20DAC-□11。□はコイル電圧コード）。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 18A・3.7kW。標準の型式とケースカバー付の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■ケースカバー付（PDF p.5） の形式の欄の SC-4-0C（旧形の商品コード SC18CA-□10）、新製品の形式の欄 SC20DAC-□11。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC41C",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-4-1C",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC20DAC",
+    "note": "ケースカバー付の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC20DAC（同資料 添付資料1 ■ケースカバー付（PDF p.5）。表の形式は SC20DAC-□11。□はコイル電圧コード）。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 19A・4kW。標準の型式とケースカバー付の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■ケースカバー付（PDF p.5） の形式の欄の SC-4-1C（旧形の商品コード SC19CA-□10）、新製品の形式の欄 SC20DAC-□11。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC51C",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-5-1C",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC20DAC",
+    "note": "ケースカバー付の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC20DAC（同資料 添付資料1 ■ケースカバー付（PDF p.5）。表の形式は SC20DAC-□11。□はコイル電圧コード）。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 19A・4kW。標準の型式とケースカバー付の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■ケースカバー付（PDF p.5） の形式の欄の SC-5-1C（旧形の商品コード SC20CA-□11）、新製品の形式の欄 SC20DAC-□11。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SCN1C",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-N1C",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC38DAC",
+    "note": "ケースカバー付の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC38DAC（同資料 添付資料1 ■ケースカバー付（PDF p.5）。表の形式は SC38DAC-□11。□はコイル電圧コード）。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 26A・5.5kW。標準の型式とケースカバー付の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■ケースカバー付（PDF p.5） の形式の欄の SC-N1C（旧形の商品コード SC25BCA-□22）、新製品の形式の欄 SC38DAC-□11。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SCN2C",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-N2C",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SC38DAC",
+    "note": "ケースカバー付の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SC38DAC（同資料 添付資料1 ■ケースカバー付（PDF p.5）。表の形式は SC38DAC-□11。□はコイル電圧コード）。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。定格は、同じ表の AC-3, 200V で 35A・7.5kW。標準の型式とケースカバー付の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補の一覧には何も出ず、メーカー指定の後継の案内だけが出る。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■ケースカバー付（PDF p.5） の形式の欄の SC-N2C（旧形の商品コード SC35BCA-□22）、新製品の形式の欄 SC38DAC-□11。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SCN2SC",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-N2SC",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "ケースカバー付の電磁接触器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。同資料 添付資料1 ■ケースカバー付（PDF p.5） の代替の欄は「-」で、代替機種が無い。定格は、同じ表の AC-3, 200V で 50A・11kW。標準の型式とケースカバー付の違いを区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補は出ない。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁接触器：SC-03 ～ SC-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料1 ■ケースカバー付（PDF p.5） の形式の欄の SC-N2SC（旧形の商品コード SC50BCA-□22）、新製品の形式の欄「-」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
   }
 ]

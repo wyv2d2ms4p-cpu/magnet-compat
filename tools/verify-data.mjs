@@ -13,7 +13,8 @@ import { pathToFileURL } from 'node:url';
 import { REPO_ROOT, readMagnet, readSensor, readFa } from './read-sources.mjs';
 import { normLoose } from '../src/core/util.mjs';
 import { getCategory, allCategories, distinguishingSpec } from '../src/core/registry.mjs';
-import { isSeriesScope } from '../src/core/compat.mjs';
+import { isSeriesScope, computeCompatibles } from '../src/core/compat.mjs';
+import { loadDevices, devicesOf } from '../src/core/store.mjs';
 import { SIGNAL_CLASS_NAMES, SIGNAL_CLASS_ROWS, SIGNAL_FIELD_OF_KEY } from '../src/categories/insulation-signal-classes.mjs';
 import { PHASE_OUTPUT_ASSIGNS, CONTACT_5V_CLASS } from '../src/categories/insulation.mjs';
 import { ENCLOSURES } from '../src/categories/contactor.mjs';
@@ -1417,7 +1418,7 @@ check(`三菱の旧形の追加レコード ${legacyRecords.length} 件の note 
  * `toA` は旧形と代替で電流が違う行だけに書く。`enclosure` はお知らせ p.1 の形式の欄の分け方（ケースカバー付・押しボタン付）。
  * 付け忘れると、ケースの無い開閉器が電流だけで候補に並ぶので、持たない型式に無いことまで見る。
  *
- * 電磁開閉器の富士電機はこの表の型式だけであることも見る。FW-1C・1SC・2SC・1P は比較表が無く代替の形式が分からない。
+ * 電磁開閉器の富士電機が、この表か下の `FUJI_SC_ALTERNATIVES` の型式だけであることも見る。FW-1C・1SC・2SC・1P は比較表が無く代替の形式が分からない。
  * FW-3C・4C は資料に「代替機種はございません」とある。どちらも資料に定格が無く、登録しても比べる値が無い。
  */
 const FUJI_FW_SUCCESSORS = [
@@ -1426,9 +1427,253 @@ const FUJI_FW_SUCCESSORS = [
   { from: 'FW-0C', to: 'SW12XAC', a: 12, toA: 13, enclosure: 'ケースカバー付' }, { from: 'FW-0SC', to: 'SW12XAC', a: 12, toA: 13, enclosure: 'ケースカバー付' },
   { from: 'FW-0P', to: 'SW12XAP', a: 12, toA: 13, enclosure: '押しボタン付' }, { from: 'FW-0SP', to: 'SW12XAP', a: 12, toA: 13, enclosure: '押しボタン付' },
 ];
+// ---- 追加: 富士 新SC・NEO SC・New SC の生産終了品 -------------------------
+
+/**
+ * 富士電機機器制御 Rep No.C25030a（2026年4月10日）添付資料1・2・4 の代替機種の表と、富士電機「New SCシリーズ
+ * （5.5～200kW）生産中止のお知らせ」（2002年10月）p.1 の表の写し（2026-12-20 に読んだ）。
+ * `旧形@定格電流A/適用モータ容量kW→代替`。data から作らないのは、`FUJI_FW_SUCCESSORS` と同じ理由（書き換えを食い違いとして落とす）。
+ *
+ * `@` の無い型式（直流操作形・可逆形・機械ラッチ形など）は、標準の型式と見分ける条件がこのアプリに無いので、
+ * 定格を仕様欄に持っていないことまで見る。持たせると、交流の非可逆形の候補に直流操作形や可逆形が電流だけで並ぶ。
+ * `→なし` は、資料の代替の欄が「-」か、代替が組み合わせる接触器・範囲で分かれて1つに決まらない型式。
+ *
+ * 写していない行：SC-N3・SW-N3 の行（継続供給で生産終了ではない）と、二種耐熱形 (H2) の4行
+ * （資料は SC-N1/VS(H2) の代替を SC38DAE とするが、REP No.A24011 の一覧表は SC38DVE で、資料どうしが食い違う）。
+ * サーマルの `!` は、3素子品で値を持たないもの（2素子・2E と区別する値が無い）。
+ */
+const FUJI_SC_ALTERNATIVES = {
+  'C25030a p.2 ■電磁接触器': `
+    SC-03@11/2.2→SC09XA SC-03/G→SC09XG SC-0@13/2.7→SC12XA SC-0/G→SC12XG SC-05@13/2.7→SC12XA SC-05/G→SC12XG
+    SC-4-0@18/3.7→SC18XA SC-4-0/G→SC18XG SC-4-1@19/4→SC20XA SC-4-1/G→SC20XG SC-5-1@19/4→SC20DA SC-5-1/G→SC20DG
+    SC-N1@26/5.5→SC26DA SC-N1/G→SC26DG SC-N1/SE→SC40XS SC-N2@35/7.5→SC38DA SC-N2/G→SC38DG SC-N2/SE→SC40XS SC-N2S@50/11→SC50XA
+    SC-N2S/G→SC50XG SC-N2S/SE→SC50XS`,
+  'C25030a p.3 ■可逆形電磁接触器': `
+    SC-03RM→SC09XAR SC-03RM/G→SC09XGR SC-0RM→SC12XAR SC-0RM/G→SC12XGR SC-05RM→SC12XAR SC-05RM/G→SC12XGR SC-4-0RM→SC18XAR
+    SC-4-0RM/G→SC18XGR SC-4-1RM→SC20XAR SC-4-1RM/G→SC20XGR SC-5-1RM→SC20DAR SC-5-1RM/G→SC20DGR SC-N1RM→SC26DAR
+    SC-N1RM/G→SC26DGR SC-N2RM→SC38DAR SC-N2RM/G→SC38DGR SC-N2SRM→SC50XAR SC-N2SRM/G→SC50XGR`,
+  'C25030a p.4 ■機械ラッチ形電磁接触器': `
+    SC-03/V→SC09XV SC-03/VG→SC09XV SC-0/V→SC12XV SC-0/VG→SC12XV SC-05/V→SC12XV SC-05/VG→SC12XV SC-4-0/V→SC18XV
+    SC-4-0/VG→SC18XV SC-4-1/V→SC20DV SC-4-1/VG→SC20DV SC-5-1/V→SC20DV SC-5-1/VG→SC20DV SC-N1/VS→SC26DV SC-N2/VS→SC38DV
+    SC-N2S/VS→SC50XV`,
+  'C25030a p.4 ■低電圧補償形': `
+    SC-03/U→SC09XU SC-0/U→SC12XU SC-05/U→SC12XU SC-4-0/U→SC18XU SC-4-1/U→SC20XU SC-5-1/U→SC20DU SC-N1/U→SC26DU SC-N2/U→SC38DU
+    SC-N2S/U→SC50XU`,
+  'C25030a p.4 ■高容量補助接点付': `
+    SC-03H→SC09XAH SC-0H→SC12XAH SC-05H→SC12XAH SC-4-0H→SC18XAH SC-4-1H→SC20XAH SC-5-1H→SC20DAH SC-N1H→SC26DAH SC-N2H→SC38DAH
+    SC-N2SH→SC50XAH`,
+  'C25030a p.5 ■ケースカバー付': `
+    SC-03C→SC12XAC SC-0C→SC12XAC SC-05C→SC12XAC SC-4-0C→SC20DAC SC-4-1C→SC20DAC SC-5-1C→SC20DAC SC-N1C→SC38DAC SC-N2C→SC38DAC
+    SC-N2SC→なし`,
+  'C25030a p.6 ■電磁開閉器': `
+    SW-03@11/2.2→SW09XA SW-03/G→SW09XG SW-0@13/2.7→SW12XA SW-0/G→SW12XG SW-05@13/2.7→SW12XA SW-05/G→SW12XG
+    SW-4-0@18/3.7→SW18XA SW-4-0/G→SW18XG SW-4-1@18/4→SW20XA SW-4-1/G→SW20XG SW-5-1@19/4→SW20DA SW-5-1/G→SW20DG
+    SW-N1@26/5.5→SW26DA SW-N1/G→SW26DG SW-N2@35/7.5→SW38DA SW-N2/G→SW38DG SW-N2S@50/11→SW50XA SW-N2S/G→SW50XG`,
+  'C25030a p.7 ■可逆形電磁開閉器': `
+    SW-03RM→SW09XAR SW-03RM/G→SW09XGR SW-0RM→SW12XAR SW-0RM/G→SW12XGR SW-05RM→SW12XAR SW-05RM/G→SW12XGR SW-4-0RM→SW18XAR
+    SW-4-0RM/G→SW18XGR SW-4-1RM→SW20XAR SW-4-1RM/G→SW20XGR SW-5-1RM→SW20DAR SW-5-1RM/G→SW20DGR SW-N1RM→SW26DAR
+    SW-N1RM/G→SW26DGR SW-N2RM→SW38DAR SW-N2RM/G→SW38DGR SW-N2SRM→SW50XAR SW-N2SRM/G→SW50XGR`,
+  'C25030a p.7 ■電磁開閉器（ケースカバー付）': `
+    SW-03C@11/2.2→SW12XAC SW-0C@13/2.7→SW12XAC SW-05C@13/2.7→SW12XAC SW-4-0C@18/3.7→SW20DAC SW-4-1C@18/4→SW20DAC
+    SW-5-1C@19/4→SW20DAC SW-N1C@26/5.5→SW38DAC SW-N2C@35/7.5→SW38DAC SW-N2SC@50/11→なし`,
+  'C25030a p.8 ■電磁開閉器（押しボタン付）': `
+    SW-03P@11/2.2→SW12XAP SW-0P@13/2.7→SW12XAP SW-05P@13/2.7→SW12XAP SW-4-0P@18/3.7→SW18XAP SW-4-1P@18/4→SW18XAP
+    SW-5-1P@19/4→SW18XAP`,
+  'C25030a p.8 ■TKサーマル付き電磁開閉器': `
+    SW-N03→SW09XA SW-N03/G→SW09XG SW-N0→SW12XA SW-N0/G→SW12XG SW-N05→SW12XA SW-N05/G→SW12XG SW-N4-0→SW18XA SW-N4-0/G→SW18XG
+    SW-N4-1→SW20XA SW-N4-1/G→SW20XG SW-N5-1→SW20DA SW-N5-1/G→SW20DG`,
+  '2002年10月 p.1': `
+    SC-1N@26/5.5→SC-N1 SC-2N@35/7.5→SC-N2 SC-2SN@50/11→SC-N2S SC-3N@65/15→SC-N3 SC-4N@80/19→SC-N4 SC-5N@93/22→SC-N5
+    SC-6N@125/30→SC-N6 SC-7N@152/37→SC-N7 SC-8N@180/45→SC-N8 SC-10N@220/55→SC-N10 SC-11N@300/75→SC-N11 SC-12N@400/110→SC-N12
+    SC-14N@600/150→SC-N14 SC-16N@800/200→SC-N16 SW-1N@26/5.5→SW-N1 SW-2N@35/7.5→SW-N2 SW-2SN@50/11→SW-N2S SW-3N@65/15→SW-N3
+    SW-4N@80/19→SW-N4 SW-5N@93/22→SW-N5 SW-6N@125/30→SW-N6 SW-7N@152/37→SW-N7 SW-8N@180/45→SW-N8 SW-10N@220/55→SW-N10
+    SW-11N@300/75→SW-N11 SW-12N@400/110→SW-N12 SW-14N@600/150→SW-N14`,
+  'C25030a p.10 サーマルリレー': `
+    TR-0N@0.1-13→TR18X2 TR-0NH@0.1-13→TR18X2H TR-0N/3!→TR18X3 TR-0NH/3!→TR18X3H TK-0N@0.1-13→TR18XK TK-0NH@0.1-13→TR18XKH
+    TR-5-1N@0.1-22→なし TR-5-1NH@0.1-22→なし TR-5-1N/3!→なし TR-5-1NH/3!→なし TK-5-1N@0.1-22→なし TK-5-1NH@0.1-22→なし TR-N2@4-42→TR38X2
+    TR-N2H@4-42→TR38X2H TR-N2/3!→TR38X3 TR-N2H/3!→TR38X3H TK-N2@4-42→TR38XK TK-N2H@4-42→TR38XKH`,
+  '2002年10月 p.1 サーマルリレー': `
+    TR-2N@4-36→TR-N2 TR-3N@7-67→TR-N3 TR-4N@18-80→TR-N5 TR-6N@45-160→なし TR-8N@65-185→TR-N8 TR-10N@85-240→TR-N10
+    TR-11N@110-300→TR-N12 TR-12N@160-450→TR-N12 TR-14N@240-600→TR-N14 TR-1SN@0.1-26→TR-N2H TR-10NH@85-240→TR-N10H
+    TR-12NH@160-450→TR-N12H TR-14NH@240-600→TR-N14H`,
+};
+/**
+ * 表の値と違う値を持っている登録済みの型式と、その値（定格電流・適用モータ容量か、整定範囲の下・上）。
+ * 値を見ずに飛ばすと、黙って別の値に変わっても気づけないので、今の値と一致することまで見る。
+ * SC-2SN・SC-6N は銘板の値（D105。2SN は IEC の 52A、6N は電流の表記なし）。
+ * TR-N2 は移行元の値（54A は C25030a の 4〜42A と違う。直すかは依頼者の判断待ち）。
+ */
+const FUJI_SC_OTHER_VALUES = { 'SC-2SN': [52, 11], 'SC-6N': [undefined, 30], 'TR-N2': [4, 54] };
+/**
+ * 上の表にあるが、まだ登録しない（保留の）生産終了品。表の写しからは消さず、ここで名指しする。
+ *
+ * なぜ保留か：接触器・開閉器・サーマルの候補の並び順に「発売中を先に」を入れるかが決まっていない（依頼者の決定待ち。2026-12-20）。
+ * 今の並び順は生産終了かどうかを見ない。定格・整定範囲を持つ旧形を登録すると、前からある型式の候補の中で、
+ * 生産終了品が発売中の型式より前に並ぶことがある。
+ * 保留にするのは、登録すると前からある型式（この表の登録を始める前から data にあるもの）の候補に新しく出る生産終了品の全部。
+ * 名指しの漏れと余りは、下の「保留でない生産終了品が…候補に出ない」の検査が候補を計算して見つける。
+ * 代替（発売中）だけを先に登録してあるものは、生産終了品ではないので保留にしない。
+ *
+ * 並び順が決まって登録するときは、ここから型式を消す。消し忘れも、登録し忘れも、下の検査が落とす。
+ */
+const FUJI_SC_HELD = new Set(`
+  SC-1N SC-2N SC-3N SC-4N SC-5N SC-7N SC-8N SC-10N SC-11N SC-12N SC-14N SC-16N
+  SW-03 SW-0 SW-05 SW-4-0 SW-4-1 SW-5-1 SW-N1 SW-N2 SW-N2S SW-03C SW-0C SW-05C SW-03P SW-0P SW-05P
+  SW-1N SW-2N SW-2SN SW-3N SW-4N SW-5N SW-6N SW-7N SW-8N SW-10N SW-11N SW-12N
+  TK-0N TK-0NH TR-5-1N TR-5-1NH TK-5-1N TK-5-1NH TR-N2H TK-N2 TK-N2H
+  TR-2N TR-3N TR-4N TR-6N TR-8N TR-10N TR-11N TR-12N TR-14N TR-1SN TR-10NH TR-12NH TR-14NH
+`.trim().split(/\s+/));
+/**
+ * 保留の旧形だけが後継にしている代替（シリーズ単位）。候補に出ず、後継の案内からも開けないので、旧形と一緒に保留する。
+ * 旧形を登録すると「代替の登録が無い」で落ちるので、一緒に戻し忘れることは無い。
+ */
+const FUJI_SC_HELD_ALTERNATIVES = new Set(['SW26DA', 'SW38DA', 'TR18XK', 'TR18XKH', 'TR38X2H', 'TR38XK', 'TR38XKH']);
+const fujiScAllRows = Object.values(FUJI_SC_ALTERNATIVES).flatMap((s) => s.trim().split(/\s+/)).map((s) => {
+  const m = s.match(/^([^@!→]+)(?:@([\d.]+)[/-]([\d.]+)|(!))?→(.+)$/);
+  if (!m) throw new Error(`FUJI_SC_ALTERNATIVES: 読めない書き方「${s}」`);
+  return { from: m[1], values: m[2] ? [Number(m[2]), Number(m[3])] : null, to: m[5] === 'なし' ? null : m[5] };
+});
+/** 登録してあるべき行。保留の行は、下の検査が「data に無いこと」を見る */
+const fujiScRows = fujiScAllRows.filter((s) => !FUJI_SC_HELD.has(s.from));
+const fujiMagnets = dataRecords.filter((r) => ['contactor', 'starter', 'thermal'].includes(r.category) && r.maker === '富士電機');
+check(`富士 新SC・NEO SC・New SC の生産終了品 ${fujiScRows.length} 件の後継と定格・整定範囲は、Rep No.C25030a と 2002年10月の生産中止のお知らせの表と一致し、直流操作形・可逆形などは定格を仕様欄に持たない（表に無い富士の生産終了品 0 件。表のうち ${FUJI_SC_HELD.size} 件は保留で、下の検査が見る）`, (fail) => {
+  const byModel = new Map(fujiMagnets.map((r) => [r.model, r]));
+  const declared = new Set([...fujiScRows, ...FUJI_FW_SUCCESSORS].map((s) => s.from));
+  if (new Set(fujiScAllRows.map((s) => s.from)).size !== fujiScAllRows.length) fail('表の写しに同じ旧形が2回ある');
+  for (const r of fujiMagnets) if (r.discontinued && !declared.has(r.model)) fail(`${r.id} (${r.model}): 表の写しに無い富士の生産終了品`);
+  for (const { from, values, to } of fujiScRows) {
+    const old = byModel.get(from);
+    if (!old) { fail(`${from}: 登録が無い`); continue; }
+    if (old.discontinued !== true) fail(`${from}: 生産終了の印が無い`);
+    const succ = to ? byModel.get(to) : null;
+    if (to && !succ) { fail(`${from}: 代替 ${to} の登録が無い`); continue; }
+    if (old.successorId !== succ?.id) fail(`${from}: 後継が ${to ?? 'なし'} であること（今は ${old.successorId}）`);
+    // 代替が決まらない・無い型式は、その理由を note で言う。黙って空にすると、確かめていないだけに見える
+    if (!to && !/代替機種が無い|1つに決まらない/.test(old.note ?? '')) fail(`${from}: 後継を持たない理由が note に無い`);
+    const { ratedCurrentA: amp, ratedPowerKW: kw, setRangeA: range, enclosure } = old.specs ?? {};
+    const want = /C$/.test(from) && old.category === 'starter' ? 'ケースカバー付' : /P$/.test(from) ? '押しボタン付' : undefined;
+    if (enclosure !== want) fail(`${from}: ケース・押しボタンの有無 ${enclosure} … 資料は ${want ?? '（どちらの欄でもない）'}`);
+    const got = old.category === 'thermal' ? [range?.min, range?.max] : [amp, kw];
+    const other = FUJI_SC_OTHER_VALUES[from];
+    // 表と同じ値に直したときは、名指しも消す。残すと「表と違う」という説明が嘘になる
+    if (other && values && other.every((v, i) => v === values[i])) fail(`${from}: 表と同じ値なので FUJI_SC_OTHER_VALUES から外す`);
+    const expected = other ?? values ?? [undefined, undefined];
+    if (expected.some((v, i) => got[i] !== v)) fail(`${from}: 仕様欄の値 ${got.join('・')} … ${other ? '名指しした値' : '表の写し'}は ${values || other ? expected.join('・') : '（持たせない）'}`);
+  }
+});
+
+check(`富士 新SC・NEO SC・New SC の表 ${fujiScAllRows.length} 件のうち、並び順の決定待ちで保留の生産終了品 ${FUJI_SC_HELD.size} 件と、その代替だけの ${FUJI_SC_HELD_ALTERNATIVES.size} 件は data に無い`, (fail) => {
+  const registered = new Map(fujiMagnets.map((r) => [r.model, r]));
+  const inTable = new Set(fujiScAllRows.map((s) => s.from));
+  for (const m of FUJI_SC_HELD) {
+    // 綴りを間違えた名指しは、data に無いので黙って通り、本当の型式のほうは「登録が無い」と出て原因が分かりにくい
+    if (!inTable.has(m)) fail(`${m}: 保留の名指しが表の写しに無い`);
+    if (registered.has(m)) fail(`${registered.get(m).id} (${m}): 保留の型式が登録されている（並び順が決まって登録したなら FUJI_SC_HELD から外す）`);
+  }
+  for (const m of FUJI_SC_HELD_ALTERNATIVES) {
+    const from = fujiScAllRows.filter((s) => s.to === m).map((s) => s.from);
+    if (!from.length) fail(`${m}: 保留の代替の名指しが表の写しに無い`);
+    for (const f of from) if (!FUJI_SC_HELD.has(f)) fail(`${m}: 保留でない ${f} の代替なので、保留にできない`);
+    if (registered.has(m)) fail(`${registered.get(m).id} (${m}): 保留の代替が登録されている（旧形と一緒に登録したなら FUJI_SC_HELD_ALTERNATIVES から外す）`);
+  }
+  // 逆向き：保留にしていない代替が、どこからも後継にされずに残っていないか。旧形だけを保留へ移したときの取り残しを落とす
+  const referenced = new Set(dataRecords.map((r) => r.successorId));
+  for (const { to } of fujiScAllRows) {
+    const r = to && registered.get(to);
+    if (r && r.modelScope === 'series' && !referenced.has(r.id)) fail(`${r.id} (${to}): シリーズ単位の代替なのに、後継にしている型式が無い`);
+  }
+});
+
+/**
+ * 保留の名指し（FUJI_SC_HELD）の漏れを、候補を計算して見つける。名指しは手で書いた一覧なので、保留でない旧形に
+ * あとから定格を足すと、前からある型式の候補に生産終了品が黙って並ぶ。
+ *
+ * 基準にするのは「この表で新しく登録した型式」を除いた全部。新しい側を名指しして除くので、ほかの資料で型式が増えても
+ * 基準の側に入る（名指しを忘れると厳しいほうに倒れる）。新しい型式どうしの候補は、前からある候補の並びを変えないので見ない。
+ * 表の旧形のうち FUJI_SC_FROM_BEFORE は、この表より前から登録してあったもの（前から候補に出ているので、旧形の側では見ない）。
+ */
+const FUJI_SC_FROM_BEFORE = new Set('SC-03 SC-0 SC-05 SC-4-0 SC-4-1 SC-5-1 SC-N1 SC-N2 SC-N2S SC-2SN SC-6N TR-0N TR-0NH TR-N2'.split(' '));
+/** この表の代替として新しく登録した、型式単位の発売中の型式（シリーズ単位は基準にならないので書かない） */
+const FUJI_SC_NEW_CURRENT = new Set(('SW-N3 SW-N4 SW-N5 SW-N6 SW-N7 SW-N8 SW-N10 SW-N11 SW-N12 SW-N14'
+  + ' TR-N3 TR-N5 TR-N8 TR-N10 TR-N12 TR-N14 TR-N10H TR-N12H TR-N14H').split(' '));
+const magnetRecords = dataRecords.filter((r) => ['contactor', 'starter', 'thermal'].includes(r.category));
+const fujiScNewOld = new Set(fujiScAllRows.map((s) => s.from).filter((m) => !FUJI_SC_FROM_BEFORE.has(m)));
+const isFujiScNew = (r) => r.maker === '富士電機' && (fujiScNewOld.has(r.model) || FUJI_SC_NEW_CURRENT.has(r.model));
+const fujiScBases = magnetRecords.filter((r) => !isFujiScNew(r) && !isSeriesScope(r));
+const fujiScWatched = magnetRecords.filter((r) => r.maker === '富士電機' && fujiScNewOld.has(r.model) && !FUJI_SC_HELD.has(r.model));
+/** 前からある型式の候補に出る、この表の旧形。`extra` は data に無い見本（保留の型式）を足して計算するとき */
+function fujiScLeaks(extra = []) {
+  loadDevices([...magnetRecords, ...extra]);
+  const baseIds = new Set(fujiScBases.map((r) => r.id));
+  const leaks = new Map();
+  let pairs = 0;
+  for (const m of ['contactor', 'starter', 'thermal'].flatMap(devicesOf)) {
+    if (!baseIds.has(m.id)) continue;
+    for (const a of computeCompatibles(m, getCategory(m.category))) {
+      pairs++;
+      if (a.maker === '富士電機' && fujiScNewOld.has(a.model) && !leaks.has(a.model)) leaks.set(a.model, m.model);
+    }
+  }
+  return { leaks, pairs };
+}
+/** 保留の型式を、表の値（標準形の定格・整定範囲）で登録したと仮定した見本。data には書かない */
+const fujiScHeldSamples = fujiScAllRows.filter((s) => FUJI_SC_HELD.has(s.from)).map(({ from, values }) => {
+  const category = from.startsWith('SC-') ? 'contactor' : from.startsWith('SW-') ? 'starter' : 'thermal';
+  const enclosure = category !== 'starter' ? null : /C$/.test(from) ? 'ケースカバー付' : /P$/.test(from) ? '押しボタン付' : null;
+  const [x, y] = values ?? [];
+  return {
+    id: `SAMPLE-${from}`, category, maker: '富士電機', model: from, modelStatus: 'catalog-confirmed', discontinued: true, evidence: {},
+    specs: !values ? {} : category === 'thermal' ? { setRangeA: { min: x, max: y } }
+      : { ratedCurrentA: x, ratedPowerKW: y, ...(enclosure ? { enclosure } : {}) },
+  };
+});
+check(`富士 新SC 系の表で、保留でない生産終了品 ${fujiScWatched.length} 件が、前からある型式 ${fujiScBases.length} 件のどの候補にも出ない（保留の ${fujiScHeldSamples.length} 件は、表の値で仮に足すとどれも候補に出る）`, (fail) => {
+  const registered = new Set(magnetRecords.filter((r) => r.maker === '富士電機').map((r) => r.model));
+  for (const m of [...FUJI_SC_FROM_BEFORE, ...FUJI_SC_NEW_CURRENT]) if (!registered.has(m)) fail(`${m}: 名指しした型式の登録が無い`);
+  for (const c of ['contactor', 'starter', 'thermal']) {
+    if (!fujiScBases.some((r) => r.category === c)) fail(`${c}: 比べた基準機が0件`);
+    if (!fujiScWatched.some((r) => r.category === c)) fail(`${c}: 比べた旧形が0件`);
+  }
+  const now = fujiScLeaks();
+  if (!now.pairs) fail('候補の組が0件（計算が空振りしている）');
+  for (const [a, m] of now.leaks) fail(`${a}: 前からある ${m} の候補に出る（並び順が決まるまで FUJI_SC_HELD に入れて data から外す）`);
+  // 見本を足しても見つからなければ、上の 0 件は「漏れが無い」ではなく「見つける力が無い」。1件ずつ出ることまで見るので、
+  // 保留にする理由の無い型式が FUJI_SC_HELD に混ざったときも落ちる
+  if (!fujiScHeldSamples.length) fail('仮に足す見本が0件（保留が無くなったら、見本を別に用意する）');
+  const { leaks } = fujiScLeaks(fujiScHeldSamples);
+  for (const { model } of fujiScHeldSamples) if (!leaks.has(model)) fail(`${model}: 仮に足しても、前からある型式の候補に出ない（検査の空振りか、保留にする理由が無い）`);
+});
+
+/**
+ * 代替の側（SC-NEXT）も、標準の型式でないものは定格を仕様欄に持たない。旧形だけを見ていると、代替に電流や範囲を
+ * 足したときに、シリーズ単位から型式単位へ直した瞬間に、直流操作形・可逆形・3素子品などが標準の型式の候補に並ぶ。
+ * 標準の型式は、接触器・開閉器が交流操作形（フレームの後が `A` だけ）、サーマルが2素子（2）と 2E（K）。
+ *
+ * 定格電流を持ってよいのは、`enclosure` が同じどうしだけを比べるケースカバー付・押しボタン付の電磁開閉器だけ（D120 追記16）。
+ * 値は Rep No.C25031 の新旧比較表（SW12XAC・SW12XAP）と REP No.A24011 の一覧表の範囲の上の端（ほかの3つ）。
+ */
+const FUJI_NEXT_ENCLOSED_AMPS = { SW12XAC: 13, SW20DAC: 20, SW38DAC: 35, SW12XAP: 13, SW18XAP: 18 };
+const fujiNextVariants = fujiMagnets.filter((r) => /^S[CW]\d\d[XD](?!A$)[A-Z]+$/.test(r.model) || /^TR\d\dX(?![2K]H?$)/.test(r.model));
+check(`富士 SC-NEXT の標準形でない代替 ${fujiNextVariants.length} 件（直流操作形・可逆形・機械ラッチ形・3素子など）は、定格・整定範囲・保護方式を仕様欄に持たない（持つのは名指しした電磁開閉器 ${Object.keys(FUJI_NEXT_ENCLOSED_AMPS).length} 件の電流だけ）`, (fail) => {
+  for (const m of Object.keys(FUJI_NEXT_ENCLOSED_AMPS)) if (!fujiNextVariants.some((r) => r.model === m)) fail(`${m}: 名指しした型式の登録が無い`);
+  // 綴りの判定が空振りすると何も見ずに PASS するので、表の写しに出る標準形でない代替が全部入っていることを見る
+  const seen = new Set(fujiNextVariants.map((r) => r.model));
+  for (const { from, to } of fujiScRows) if (to && /\/|RM|H$|C$|P$/.test(from) && /^S[CW]\d\d/.test(to) && !seen.has(to)) fail(`${to}: ${from} の代替なのに、標準形でない代替に数えていない`);
+  for (const r of fujiNextVariants) {
+    const { ratedCurrentA: amp, ratedPowerKW: kw, setRangeA: range, protect } = r.specs ?? {};
+    const want = FUJI_NEXT_ENCLOSED_AMPS[r.model];
+    if (amp !== want) fail(`${r.model}: 定格使用電流 ${amp} … ${want ?? '持たせない'}`);
+    if (want !== undefined && !r.specs.enclosure) fail(`${r.model}: 電流を持つのにケース・押しボタンの項目が無い`);
+    if (kw !== undefined || range !== undefined || protect !== undefined) fail(`${r.model}: 適用モータ容量・整定範囲・保護方式は持たせない`);
+  }
+});
+
 const fujiStarters = dataRecords.filter((r) => r.category === 'starter' && r.maker === '富士電機');
 check(`富士 FW 電磁開閉器 ${FUJI_FW_SUCCESSORS.length} 件の後継・電流・ケースや押しボタンの有無は Rep No.C25031 の新旧比較表と一致し、後継はシリーズ単位で、旧形・後継とも note に「取付寸法は互換性なし」がある（表に無い富士の電磁開閉器 0 件）`, (fail) => {
-  const declared = new Set(FUJI_FW_SUCCESSORS.flatMap((s) => [s.from, s.to]));
+  // FW（FCシリーズ）だけを見る。SW-（新SC・NEO SC・New SC）と、その代替の SC-NEXT は、上の FUJI_SC_ALTERNATIVES の検査が見る
+  // （2026-12-20 に SW- の旧形を登録するまで、富士の電磁開閉器は FW とその代替だけだった）
+  // 代替は保留の行のぶんも入れる。SW-N3〜N14 は、旧形（SW-3N など）が保留でも、発売中の型式として先に登録してある
+  const declared = new Set([...FUJI_FW_SUCCESSORS.flatMap((s) => [s.from, s.to]), ...fujiScRows.map((s) => s.from), ...fujiScAllRows.map((s) => s.to)]);
   for (const r of fujiStarters) if (!declared.has(r.model)) fail(`${r.id} (${r.model}): 表の写しに無い富士の電磁開閉器`);
   for (const { from, to, a, toA = a, enclosure } of FUJI_FW_SUCCESSORS) {
     const old = fujiStarters.filter((r) => r.model === from);
