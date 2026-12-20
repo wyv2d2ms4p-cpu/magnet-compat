@@ -40,6 +40,7 @@ import { getCategory, primarySpec, distinguishingSpec } from '../src/core/regist
 import { computeCompatibles, withinWindow } from '../src/core/compat.mjs';
 import { num, normLoose } from '../src/core/util.mjs';
 import { servoSupplyPhases } from '../src/categories/drive.mjs';
+import '../src/categories/sensors.mjs';
 import { comparedQuantity } from '../src/categories/contactor.mjs';
 import '../src/categories/thermal.mjs';
 import { FUJI_ADDED, FUJI_G2P, FUJI_P, FUJI_RATINGS } from './fuji-inverter-tables.mjs';
@@ -1946,6 +1947,30 @@ for (const id of ['contactor', 'starter', 'thermal']) {
   check(`${cat.label}の候補は、どの基準機でも 後継 → 発売中 → 生産終了 の順（両方が並ぶ基準機 ${mixed.length} 台。0台なら NG。D120 追記28）`,
     mixed.length > 0 && bad.length === 0, `${bad.length} 台: ${bad.slice(0, 3).map(({ m }) => m.model).join(' ')}`);
 }
+
+/* ---- 19. 光電・近接センサの候補の並びの区切り（D120 追記35） ---- */
+
+/**
+ * 18 と同じ区切りを、フォトスイッチと近接スイッチで分けて見る（まとめると片方の対象が0台になっても気づけない）。
+ * `sensorRank` は超音波・特殊とも共有している。その2カテゴリは依頼に入っていないので、今は発売中と生産終了が
+ * 並ぶ基準機が1台も無く、並びが変わらないことも固定する。該当の基準機が出来たら NG になるので、そのとき
+ * 同じ決まりを当ててよいかを依頼者に確かめる。
+ */
+loadDevices(['photo', 'proximity', 'ultrasonic', 'special'].flatMap((id) => JSON.parse(readFileSync(join(ROOT, 'data', `${id}.json`), 'utf8'))));
+const sensorGroup = (m, c) => (m.successorId === c.id ? 0 : c.discontinued ? 2 : 1);
+const sensorLists = (id) => devicesOf(id).map((m) => ({ m, list: computeCompatibles(m, getCategory(id)) }));
+const bothGroups = ({ m, list }) => [1, 2].every((g) => list.some((c) => sensorGroup(m, c) === g));
+for (const id of ['photo', 'proximity']) {
+  const lists = sensorLists(id);
+  const mixed = lists.filter(bothGroups);
+  const bad = lists.filter(({ m, list }) => list.some((c, i) => i > 0 && sensorGroup(m, list[i - 1]) > sensorGroup(m, c)));
+  check(`${getCategory(id).label}の候補は、どの基準機でも 後継 → 発売中 → 生産終了 の順（両方が並ぶ基準機 ${mixed.length} 台。0台なら NG。D120 追記35）`,
+    mixed.length > 0 && bad.length === 0, `${bad.length} 台: ${bad.slice(0, 3).map(({ m }) => m.model).join(' ')}`);
+}
+const otherSensors = ['ultrasonic', 'special'].flatMap(sensorLists);
+const otherMixed = otherSensors.filter(bothGroups);
+check(`超音波センサ・特殊には、発売中と生産終了の候補が両方並ぶ基準機が無い（候補の出る基準機 ${otherSensors.filter(({ list }) => list.length).length} 台。追記35 の対象外なので、並びが変わる型式が出たら依頼者に確かめる）`,
+  otherSensors.some(({ list }) => list.length > 0) && otherMixed.length === 0, otherMixed.map(({ m }) => m.model).join(' '));
 
 console.log('');
 if (failures.length) {
