@@ -1,0 +1,7 @@
+model	series	phaseIn	voltageIn	phaseOut	voltageOut	motorKW	ratedCurrentA	capacityKVA	successors	srcModel	srcSpec	note
+FR-Z220-0.4K	FR-Z200	3	200						FR-A820-0.4K	BCN-C21002-193		置換えに FR-AAT01 が必要
+FR-Z220-0.75K	FR-Z200	3	200						FR-A820-0.75K	BCN-C21002-193		置換えに FR-AAT01 が必要
+FR-Z220-7.5K	FR-Z200	3	200						FR-A820-7.5K	BCN-C21002-193		置換えに FR-AAT02 が必要
+FR-Z220-11K	FR-Z200	3	200						FR-A820-11K	BCN-C21002-193		置換えに FR-AAT24 が必要
+FR-Z220-30K	FR-Z200	3	200						FR-A820-30K	BCN-C21002-193		置換えに FR-AAT05 が必要
+FR-Z220-45K	FR-Z200	3	200						FR-A820-45K	BCN-C21002-193		置換えに FR-AAT07 が必要
