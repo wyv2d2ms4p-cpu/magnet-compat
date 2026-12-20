@@ -5408,6 +5408,4123 @@
     ]
   },
   {
+    "id": "INV_FRN0p1C2S_2J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.1C2S-2J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.1kW-200V",
+    "note": "定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。キャリア周波数が 4kHz 以上のとき、または周囲温度が 40℃を超えるときは、出力電流を 0.7A 以下で使う。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 0.8,
+      "ratedCapacityKVA": 0.3,
+      "ratedPowerKW": 0.1,
+      "voltage": "3相200〜240V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_01.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「ベーシックタイプ」（3相200V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_01.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。定格電流は（ ）の外の値で、（ ）内の低減した値は含まない。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p2C2S_2J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.2C2S-2J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.2kW-200V",
+    "note": "定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。キャリア周波数が 4kHz 以上のとき、または周囲温度が 40℃を超えるときは、出力電流を 1.4A 以下で使う。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 1.5,
+      "ratedCapacityKVA": 0.57,
+      "ratedPowerKW": 0.2,
+      "voltage": "3相200〜240V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_01.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「ベーシックタイプ」（3相200V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_01.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。定格電流は（ ）の外の値で、（ ）内の低減した値は含まない。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p4C2S_2J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.4C2S-2J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-200V",
+    "note": "定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。キャリア周波数が 4kHz 以上のとき、または周囲温度が 40℃を超えるときは、出力電流を 2.5A 以下で使う。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 3,
+      "ratedCapacityKVA": 1.1,
+      "ratedPowerKW": 0.4,
+      "voltage": "3相200〜240V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_01.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「ベーシックタイプ」（3相200V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_01.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。定格電流は（ ）の外の値で、（ ）内の低減した値は含まない。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p75C2S_2J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.75C2S-2J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-200V",
+    "note": "定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。キャリア周波数が 4kHz 以上のとき、または周囲温度が 40℃を超えるときは、出力電流を 4.2A 以下で使う。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 5,
+      "ratedCapacityKVA": 1.9,
+      "ratedPowerKW": 0.75,
+      "voltage": "3相200〜240V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_01.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「ベーシックタイプ」（3相200V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_01.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。定格電流は（ ）の外の値で、（ ）内の低減した値は含まない。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN1p5C2S_2J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN1.5C2S-2J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-200V",
+    "note": "定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。キャリア周波数が 4kHz 以上のとき、または周囲温度が 40℃を超えるときは、出力電流を 7.0A 以下で使う。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 8,
+      "ratedCapacityKVA": 3,
+      "ratedPowerKW": 1.5,
+      "voltage": "3相200〜240V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_01.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「ベーシックタイプ」（3相200V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_01.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。定格電流は（ ）の外の値で、（ ）内の低減した値は含まない。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN2p2C2S_2J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN2.2C2S-2J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-200V",
+    "note": "定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。キャリア周波数が 4kHz 以上のとき、または周囲温度が 40℃を超えるときは、出力電流を 10.0A 以下で使う。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 11,
+      "ratedCapacityKVA": 4.2,
+      "ratedPowerKW": 2.2,
+      "voltage": "3相200〜240V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_01.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「ベーシックタイプ」（3相200V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_01.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。定格電流は（ ）の外の値で、（ ）内の低減した値は含まない。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN3p7C2S_2J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN3.7C2S-2J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-3.7kW-200V",
+    "note": "定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。キャリア周波数が 4kHz 以上のとき、または周囲温度が 40℃を超えるときは、出力電流を 16.5A 以下で使う。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 17,
+      "ratedCapacityKVA": 6.5,
+      "ratedPowerKW": 3.7,
+      "voltage": "3相200〜240V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_01.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「ベーシックタイプ」（3相200V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_01.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。定格電流は（ ）の外の値で、（ ）内の低減した値は含まない。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN15C2S_2J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN15C2S-2J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-15kW-200V",
+    "note": "定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。キャリア周波数が 4kHz 以上のとき、または周囲温度が 40℃を超えるときは、出力電流を 57.0A 以下で使う。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 60,
+      "ratedCapacityKVA": 22,
+      "ratedPowerKW": 15,
+      "voltage": "3相200〜240V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_01.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「ベーシックタイプ」（3相200V系列）の表。置換え表で旧形の代替になる容量ではないが、FRN15C2S-2J と打ったときに小数点の位置だけが違う形式（1.5kW）へ黙って進まないように登録した。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_01.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。定格電流は（ ）の外の値で、（ ）内の低減した値は含まない。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p1C2E_2J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.1C2E-2J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.1kW-200V",
+    "note": "EMCフィルタ内蔵タイプ。定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。キャリア周波数が 4kHz 以上のとき、または周囲温度が 40℃を超えるときは、出力電流を 0.7A 以下で使う。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 0.8,
+      "ratedCapacityKVA": 0.3,
+      "ratedPowerKW": 0.1,
+      "voltage": "3相200〜240V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_01.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「EMCフィルタ内蔵タイプ」（3相200V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_01.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。定格電流は（ ）の外の値で、（ ）内の低減した値は含まない。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p2C2E_2J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.2C2E-2J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.2kW-200V",
+    "note": "EMCフィルタ内蔵タイプ。定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。キャリア周波数が 4kHz 以上のとき、または周囲温度が 40℃を超えるときは、出力電流を 1.4A 以下で使う。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 1.5,
+      "ratedCapacityKVA": 0.57,
+      "ratedPowerKW": 0.2,
+      "voltage": "3相200〜240V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_01.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「EMCフィルタ内蔵タイプ」（3相200V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_01.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。定格電流は（ ）の外の値で、（ ）内の低減した値は含まない。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p4C2E_2J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.4C2E-2J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-200V",
+    "note": "EMCフィルタ内蔵タイプ。定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。キャリア周波数が 4kHz 以上のとき、または周囲温度が 40℃を超えるときは、出力電流を 2.5A 以下で使う。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 3,
+      "ratedCapacityKVA": 1.1,
+      "ratedPowerKW": 0.4,
+      "voltage": "3相200〜240V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_01.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「EMCフィルタ内蔵タイプ」（3相200V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_01.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。定格電流は（ ）の外の値で、（ ）内の低減した値は含まない。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p75C2E_2J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.75C2E-2J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-200V",
+    "note": "EMCフィルタ内蔵タイプ。定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。キャリア周波数が 4kHz 以上のとき、または周囲温度が 40℃を超えるときは、出力電流を 4.2A 以下で使う。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 5,
+      "ratedCapacityKVA": 1.9,
+      "ratedPowerKW": 0.75,
+      "voltage": "3相200〜240V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_01.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「EMCフィルタ内蔵タイプ」（3相200V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_01.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。定格電流は（ ）の外の値で、（ ）内の低減した値は含まない。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN1p5C2E_2J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN1.5C2E-2J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-200V",
+    "note": "EMCフィルタ内蔵タイプ。定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。キャリア周波数が 4kHz 以上のとき、または周囲温度が 40℃を超えるときは、出力電流を 7.0A 以下で使う。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 8,
+      "ratedCapacityKVA": 3,
+      "ratedPowerKW": 1.5,
+      "voltage": "3相200〜240V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_01.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「EMCフィルタ内蔵タイプ」（3相200V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_01.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。定格電流は（ ）の外の値で、（ ）内の低減した値は含まない。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN2p2C2E_2J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN2.2C2E-2J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-200V",
+    "note": "EMCフィルタ内蔵タイプ。定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。キャリア周波数が 4kHz 以上のとき、または周囲温度が 40℃を超えるときは、出力電流を 10.0A 以下で使う。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 11,
+      "ratedCapacityKVA": 4.2,
+      "ratedPowerKW": 2.2,
+      "voltage": "3相200〜240V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_01.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「EMCフィルタ内蔵タイプ」（3相200V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_01.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。定格電流は（ ）の外の値で、（ ）内の低減した値は含まない。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN3p7C2E_2J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN3.7C2E-2J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-3.7kW-200V",
+    "note": "EMCフィルタ内蔵タイプ。定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。キャリア周波数が 4kHz 以上のとき、または周囲温度が 40℃を超えるときは、出力電流を 16.5A 以下で使う。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 17,
+      "ratedCapacityKVA": 6.5,
+      "ratedPowerKW": 3.7,
+      "voltage": "3相200〜240V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_01.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「EMCフィルタ内蔵タイプ」（3相200V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_01.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。定格電流は（ ）の外の値で、（ ）内の低減した値は含まない。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN15C2E_2J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN15C2E-2J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-15kW-200V",
+    "note": "EMCフィルタ内蔵タイプ。定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。キャリア周波数が 4kHz 以上のとき、または周囲温度が 40℃を超えるときは、出力電流を 57.0A 以下で使う。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 60,
+      "ratedCapacityKVA": 22,
+      "ratedPowerKW": 15,
+      "voltage": "3相200〜240V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_01.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「EMCフィルタ内蔵タイプ」（3相200V系列）の表。置換え表で旧形の代替になる容量ではないが、FRN15C2E-2J と打ったときに小数点の位置だけが違う形式（1.5kW）へ黙って進まないように登録した。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_01.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。定格電流は（ ）の外の値で、（ ）内の低減した値は含まない。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p4C2S_4J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.4C2S-4J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-400V",
+    "note": "定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 1.5,
+      "ratedCapacityKVA": 1.1,
+      "ratedPowerKW": 0.4,
+      "voltage": "3相380〜480V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_02.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「ベーシックタイプ」（3相400V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_02.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p75C2S_4J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.75C2S-4J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-400V",
+    "note": "定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 2.5,
+      "ratedCapacityKVA": 1.9,
+      "ratedPowerKW": 0.75,
+      "voltage": "3相380〜480V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_02.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「ベーシックタイプ」（3相400V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_02.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN1p5C2S_4J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN1.5C2S-4J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-400V",
+    "note": "定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 3.7,
+      "ratedCapacityKVA": 2.8,
+      "ratedPowerKW": 1.5,
+      "voltage": "3相380〜480V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_02.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「ベーシックタイプ」（3相400V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_02.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN2p2C2S_4J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN2.2C2S-4J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-400V",
+    "note": "定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 5.5,
+      "ratedCapacityKVA": 4.1,
+      "ratedPowerKW": 2.2,
+      "voltage": "3相380〜480V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_02.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「ベーシックタイプ」（3相400V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_02.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN3p7C2S_4J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN3.7C2S-4J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-3.7kW-400V",
+    "note": "定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 9,
+      "ratedCapacityKVA": 6.8,
+      "ratedPowerKW": 3.7,
+      "voltage": "3相380〜480V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_02.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「ベーシックタイプ」（3相400V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_02.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN15C2S_4J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN15C2S-4J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-15kW-400V",
+    "note": "定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 30,
+      "ratedCapacityKVA": 22,
+      "ratedPowerKW": 15,
+      "voltage": "3相380〜480V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_02.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「ベーシックタイプ」（3相400V系列）の表。置換え表で旧形の代替になる容量ではないが、FRN15C2S-4J と打ったときに小数点の位置だけが違う形式（1.5kW）へ黙って進まないように登録した。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_02.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p4C2E_4J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.4C2E-4J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-400V",
+    "note": "EMCフィルタ内蔵タイプ。定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 1.5,
+      "ratedCapacityKVA": 1.1,
+      "ratedPowerKW": 0.4,
+      "voltage": "3相380〜480V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_02.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「EMCフィルタ内蔵タイプ」（3相400V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_02.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p75C2E_4J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.75C2E-4J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-400V",
+    "note": "EMCフィルタ内蔵タイプ。定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 2.5,
+      "ratedCapacityKVA": 1.9,
+      "ratedPowerKW": 0.75,
+      "voltage": "3相380〜480V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_02.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「EMCフィルタ内蔵タイプ」（3相400V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_02.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN1p5C2E_4J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN1.5C2E-4J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-400V",
+    "note": "EMCフィルタ内蔵タイプ。定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 3.7,
+      "ratedCapacityKVA": 2.8,
+      "ratedPowerKW": 1.5,
+      "voltage": "3相380〜480V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_02.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「EMCフィルタ内蔵タイプ」（3相400V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_02.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN2p2C2E_4J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN2.2C2E-4J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-400V",
+    "note": "EMCフィルタ内蔵タイプ。定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 5.5,
+      "ratedCapacityKVA": 4.1,
+      "ratedPowerKW": 2.2,
+      "voltage": "3相380〜480V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_02.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「EMCフィルタ内蔵タイプ」（3相400V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_02.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN3p7C2E_4J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN3.7C2E-4J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-3.7kW-400V",
+    "note": "EMCフィルタ内蔵タイプ。定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 9,
+      "ratedCapacityKVA": 6.8,
+      "ratedPowerKW": 3.7,
+      "voltage": "3相380〜480V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_02.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「EMCフィルタ内蔵タイプ」（3相400V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_02.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN15C2E_4J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN15C2E-4J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-15kW-400V",
+    "note": "EMCフィルタ内蔵タイプ。定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 30,
+      "ratedCapacityKVA": 22,
+      "ratedPowerKW": 15,
+      "voltage": "3相380〜480V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_02.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「EMCフィルタ内蔵タイプ」（3相400V系列）の表。置換え表で旧形の代替になる容量ではないが、FRN15C2E-4J と打ったときに小数点の位置だけが違う形式（1.5kW）へ黙って進まないように登録した。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_02.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p1C2S_7J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.1C2S-7J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.1kW-単相200V",
+    "note": "定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。キャリア周波数が 4kHz 以上のとき、または周囲温度が 40℃を超えるときは、出力電流を 0.7A 以下で使う。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 0.8,
+      "ratedCapacityKVA": 0.3,
+      "ratedPowerKW": 0.1,
+      "voltage": "単相200〜240V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_03.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「ベーシックタイプ」（単相200V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_03.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。定格電流は（ ）の外の値で、（ ）内の低減した値は含まない。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p2C2S_7J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.2C2S-7J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.2kW-単相200V",
+    "note": "定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。キャリア周波数が 4kHz 以上のとき、または周囲温度が 40℃を超えるときは、出力電流を 1.4A 以下で使う。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 1.5,
+      "ratedCapacityKVA": 0.57,
+      "ratedPowerKW": 0.2,
+      "voltage": "単相200〜240V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_03.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「ベーシックタイプ」（単相200V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_03.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。定格電流は（ ）の外の値で、（ ）内の低減した値は含まない。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p4C2S_7J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.4C2S-7J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-単相200V",
+    "note": "定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。キャリア周波数が 4kHz 以上のとき、または周囲温度が 40℃を超えるときは、出力電流を 2.5A 以下で使う。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 3,
+      "ratedCapacityKVA": 1.1,
+      "ratedPowerKW": 0.4,
+      "voltage": "単相200〜240V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_03.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「ベーシックタイプ」（単相200V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_03.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。定格電流は（ ）の外の値で、（ ）内の低減した値は含まない。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p75C2S_7J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.75C2S-7J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-単相200V",
+    "note": "定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。キャリア周波数が 4kHz 以上のとき、または周囲温度が 40℃を超えるときは、出力電流を 4.2A 以下で使う。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 5,
+      "ratedCapacityKVA": 1.9,
+      "ratedPowerKW": 0.75,
+      "voltage": "単相200〜240V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_03.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「ベーシックタイプ」（単相200V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_03.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。定格電流は（ ）の外の値で、（ ）内の低減した値は含まない。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN1p5C2S_7J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN1.5C2S-7J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-単相200V",
+    "note": "定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。キャリア周波数が 4kHz 以上のとき、または周囲温度が 40℃を超えるときは、出力電流を 7.0A 以下で使う。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 8,
+      "ratedCapacityKVA": 3,
+      "ratedPowerKW": 1.5,
+      "voltage": "単相200〜240V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_03.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「ベーシックタイプ」（単相200V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_03.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。定格電流は（ ）の外の値で、（ ）内の低減した値は含まない。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN2p2C2S_7J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN2.2C2S-7J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-単相200V",
+    "note": "定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。キャリア周波数が 4kHz 以上のとき、または周囲温度が 40℃を超えるときは、出力電流を 10.0A 以下で使う。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 11,
+      "ratedCapacityKVA": 4.1,
+      "ratedPowerKW": 2.2,
+      "voltage": "単相200〜240V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_03.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「ベーシックタイプ」（単相200V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_03.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。定格電流は（ ）の外の値で、（ ）内の低減した値は含まない。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p1C2E_7J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.1C2E-7J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.1kW-単相200V",
+    "note": "EMCフィルタ内蔵タイプ。定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。キャリア周波数が 4kHz 以上のとき、または周囲温度が 40℃を超えるときは、出力電流を 0.7A 以下で使う。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 0.8,
+      "ratedCapacityKVA": 0.3,
+      "ratedPowerKW": 0.1,
+      "voltage": "単相200〜240V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_03.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「EMCフィルタ内蔵タイプ」（単相200V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_03.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。定格電流は（ ）の外の値で、（ ）内の低減した値は含まない。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p2C2E_7J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.2C2E-7J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.2kW-単相200V",
+    "note": "EMCフィルタ内蔵タイプ。定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。キャリア周波数が 4kHz 以上のとき、または周囲温度が 40℃を超えるときは、出力電流を 1.4A 以下で使う。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 1.5,
+      "ratedCapacityKVA": 0.57,
+      "ratedPowerKW": 0.2,
+      "voltage": "単相200〜240V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_03.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「EMCフィルタ内蔵タイプ」（単相200V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_03.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。定格電流は（ ）の外の値で、（ ）内の低減した値は含まない。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p4C2E_7J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.4C2E-7J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-単相200V",
+    "note": "EMCフィルタ内蔵タイプ。定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。キャリア周波数が 4kHz 以上のとき、または周囲温度が 40℃を超えるときは、出力電流を 2.5A 以下で使う。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 3,
+      "ratedCapacityKVA": 1.1,
+      "ratedPowerKW": 0.4,
+      "voltage": "単相200〜240V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_03.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「EMCフィルタ内蔵タイプ」（単相200V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_03.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。定格電流は（ ）の外の値で、（ ）内の低減した値は含まない。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p75C2E_7J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.75C2E-7J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-単相200V",
+    "note": "EMCフィルタ内蔵タイプ。定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。キャリア周波数が 4kHz 以上のとき、または周囲温度が 40℃を超えるときは、出力電流を 4.2A 以下で使う。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 5,
+      "ratedCapacityKVA": 1.9,
+      "ratedPowerKW": 0.75,
+      "voltage": "単相200〜240V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_03.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「EMCフィルタ内蔵タイプ」（単相200V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_03.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。定格電流は（ ）の外の値で、（ ）内の低減した値は含まない。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN1p5C2E_7J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN1.5C2E-7J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-単相200V",
+    "note": "EMCフィルタ内蔵タイプ。定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。キャリア周波数が 4kHz 以上のとき、または周囲温度が 40℃を超えるときは、出力電流を 7.0A 以下で使う。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 8,
+      "ratedCapacityKVA": 3,
+      "ratedPowerKW": 1.5,
+      "voltage": "単相200〜240V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_03.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「EMCフィルタ内蔵タイプ」（単相200V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_03.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。定格電流は（ ）の外の値で、（ ）内の低減した値は含まない。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN2p2C2E_7J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN2.2C2E-7J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-単相200V",
+    "note": "EMCフィルタ内蔵タイプ。定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。キャリア周波数が 4kHz 以上のとき、または周囲温度が 40℃を超えるときは、出力電流を 10.0A 以下で使う。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 11,
+      "ratedCapacityKVA": 4.1,
+      "ratedPowerKW": 2.2,
+      "voltage": "単相200〜240V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_03.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「EMCフィルタ内蔵タイプ」（単相200V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_03.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。定格電流は（ ）の外の値で、（ ）内の低減した値は含まない。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p1C2S_6J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.1C2S-6J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.1kW-単相100V",
+    "note": "定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 0.7,
+      "ratedCapacityKVA": 0.26,
+      "ratedPowerKW": 0.1,
+      "voltage": "単相100〜120V",
+      "voltClass": 100
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_03.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「ベーシックタイプ」（単相100V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_03.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p2C2S_6J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.2C2S-6J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.2kW-単相100V",
+    "note": "定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 1.4,
+      "ratedCapacityKVA": 0.53,
+      "ratedPowerKW": 0.2,
+      "voltage": "単相100〜120V",
+      "voltClass": 100
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_03.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「ベーシックタイプ」（単相100V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_03.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p4C2S_6J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.4C2S-6J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-単相100V",
+    "note": "定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 2.5,
+      "ratedCapacityKVA": 0.95,
+      "ratedPowerKW": 0.4,
+      "voltage": "単相100〜120V",
+      "voltClass": 100
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_03.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「ベーシックタイプ」（単相100V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_03.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p75C2S_6J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.75C2S-6J",
+    "series": "FRENIC-Mini C2",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-単相100V",
+    "note": "定格は1種類だけ（過負荷電流定格 150%-1min, 200%-0.5s）。外形寸法・取付穴は登録していない。",
+    "specs": {
+      "ratedCurrentA": 4.2,
+      "ratedCapacityKVA": 1.6,
+      "ratedPowerKW": 0.75,
+      "voltage": "単相100〜120V",
+      "voltClass": 100
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_03.html",
+        "srcNote": "富士電機 FRENIC-Mini（C2）「標準仕様」「ベーシックタイプ」（単相100V系列）の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini_specification_03.html",
+        "srcNote": "同じ表の 「定格容量［kVA］」「定格電流［A］」「標準適用モータ［kW］」。電源電圧は主電源の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FVR0p1C9S_2",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FVR0.1C9S-2",
+    "series": "FVR-C9S",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.1kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p1C2S_2J",
+    "note": "公式の表の取り付け互換性は「有り」。旧形だけ取付穴が2点留めで、後継は4点留め。機能コードの体系が変わり、設定値の読替えが要る。奥行が変わる容量がある。生産終了は 1999年11月、修理・補用部品の供給は 2006年11月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 0.7A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 0.1,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FVR-C9S（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_detail/fvr-c9s.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/fvr-c9s/c9s_manual_english.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FVR-C9S の英文取扱説明書「9. Specifications」（p.24、PDF 24）の「Applicable motor output」と一致する。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FVR0p2C9S_2",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FVR0.2C9S-2",
+    "series": "FVR-C9S",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.2kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p2C2S_2J",
+    "note": "公式の表の取り付け互換性は「有り」。旧形だけ取付穴が2点留めで、後継は4点留め。機能コードの体系が変わり、設定値の読替えが要る。奥行が変わる容量がある。生産終了は 1999年11月、修理・補用部品の供給は 2006年11月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 1.4A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 0.2,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FVR-C9S（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_detail/fvr-c9s.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/fvr-c9s/c9s_manual_english.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FVR-C9S の英文取扱説明書「9. Specifications」（p.24、PDF 24）の「Applicable motor output」と一致する。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FVR0p4C9S_2",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FVR0.4C9S-2",
+    "series": "FVR-C9S",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p4C2S_2J",
+    "note": "公式の表の取り付け互換性は「有り」。旧形だけ取付穴が2点留めで、後継は4点留め。機能コードの体系が変わり、設定値の読替えが要る。奥行が変わる容量がある。生産終了は 1999年11月、修理・補用部品の供給は 2006年11月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 2.5A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 0.4,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FVR-C9S（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_detail/fvr-c9s.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/fvr-c9s/c9s_manual_english.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FVR-C9S の英文取扱説明書「9. Specifications」（p.24、PDF 24）の「Applicable motor output」と一致する。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FVR0p75C9S_2",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FVR0.75C9S-2",
+    "series": "FVR-C9S",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p75C2S_2J",
+    "note": "公式の表の取り付け互換性は「有り」。旧形だけ取付穴が2点留めで、後継は4点留め。機能コードの体系が変わり、設定値の読替えが要る。奥行が変わる容量がある。生産終了は 1999年11月、修理・補用部品の供給は 2006年11月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 4A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 0.75,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FVR-C9S（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_detail/fvr-c9s.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/fvr-c9s/c9s_manual_english.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FVR-C9S の英文取扱説明書「9. Specifications」（p.24、PDF 24）の「Applicable motor output」と一致する。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FVR1p5C9S_2",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FVR1.5C9S-2",
+    "series": "FVR-C9S",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN1p5C2S_2J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系が変わり、設定値の読替えが要る。奥行が変わる容量がある。生産終了は 1999年11月、修理・補用部品の供給は 2006年11月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 7A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 1.5,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FVR-C9S（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_detail/fvr-c9s.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/fvr-c9s/c9s_manual_english.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FVR-C9S の英文取扱説明書「9. Specifications」（p.24、PDF 24）の「Applicable motor output」と一致する。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FVR2p2C9S_2",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FVR2.2C9S-2",
+    "series": "FVR-C9S",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN2p2C2S_2J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系が変わり、設定値の読替えが要る。奥行が変わる容量がある。生産終了は 1999年11月、修理・補用部品の供給は 2006年11月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 10A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 2.2,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FVR-C9S（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_detail/fvr-c9s.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/fvr-c9s/c9s_manual_english.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FVR-C9S の英文取扱説明書「9. Specifications」（p.24、PDF 24）の「Applicable motor output」と一致する。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FVR3p7C9S_2",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FVR3.7C9S-2",
+    "series": "FVR-C9S",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-3.7kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN3p7C2S_2J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系が変わり、設定値の読替えが要る。奥行が変わる容量がある。生産終了は 1999年11月、修理・補用部品の供給は 2006年11月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 16.5A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 3.7,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FVR-C9S（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_detail/fvr-c9s.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/fvr-c9s/c9s_manual_english.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FVR-C9S の英文取扱説明書「9. Specifications」（p.24、PDF 24）の「Applicable motor output」と一致する。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FVR0p1C9S_6",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FVR0.1C9S-6",
+    "series": "FVR-C9S",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.1kW-単相100V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p1C2S_6J",
+    "note": "公式の表の取り付け互換性は「有り」。旧形だけ取付穴が2点留めで、後継は4点留め。機能コードの体系が変わり、設定値の読替えが要る。奥行が変わる容量がある。生産終了は 1999年11月、修理・補用部品の供給は 2006年11月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "specs": {
+      "ratedPowerKW": 0.1,
+      "voltage": "単相100V",
+      "voltClass": 100
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FVR-C9S（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_detail/fvr-c9s.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FVR0p2C9S_6",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FVR0.2C9S-6",
+    "series": "FVR-C9S",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.2kW-単相100V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p2C2S_6J",
+    "note": "公式の表の取り付け互換性は「有り」。旧形だけ取付穴が2点留めで、後継は4点留め。機能コードの体系が変わり、設定値の読替えが要る。奥行が変わる容量がある。生産終了は 1999年11月、修理・補用部品の供給は 2006年11月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "specs": {
+      "ratedPowerKW": 0.2,
+      "voltage": "単相100V",
+      "voltClass": 100
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FVR-C9S（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_detail/fvr-c9s.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FVR0p4C9S_6",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FVR0.4C9S-6",
+    "series": "FVR-C9S",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-単相100V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p4C2S_6J",
+    "note": "公式の表の取り付け互換性は「有り」。旧形だけ取付穴が2点留めで、後継は4点留め。機能コードの体系が変わり、設定値の読替えが要る。奥行が変わる容量がある。生産終了は 1999年11月、修理・補用部品の供給は 2006年11月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "specs": {
+      "ratedPowerKW": 0.4,
+      "voltage": "単相100V",
+      "voltClass": 100
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FVR-C9S（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_detail/fvr-c9s.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FVR0p1C11S_2",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FVR0.1C11S-2",
+    "series": "FVR-C11S",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.1kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p1C2S_2J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。奥行が変わる容量がある。生産終了は 2003年12月、修理・補用部品の供給は 2010年12月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "specs": {
+      "ratedPowerKW": 0.1,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FVR-C11S（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_detail/fvr-c11s.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FVR0p2C11S_2",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FVR0.2C11S-2",
+    "series": "FVR-C11S",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.2kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p2C2S_2J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。奥行が変わる容量がある。生産終了は 2003年12月、修理・補用部品の供給は 2010年12月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "specs": {
+      "ratedPowerKW": 0.2,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FVR-C11S（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_detail/fvr-c11s.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FVR0p4C11S_2",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FVR0.4C11S-2",
+    "series": "FVR-C11S",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p4C2S_2J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。奥行が変わる容量がある。生産終了は 2003年12月、修理・補用部品の供給は 2010年12月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "specs": {
+      "ratedPowerKW": 0.4,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FVR-C11S（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_detail/fvr-c11s.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FVR0p75C11S_2",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FVR0.75C11S-2",
+    "series": "FVR-C11S",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p75C2S_2J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。奥行が変わる容量がある。生産終了は 2003年12月、修理・補用部品の供給は 2010年12月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "specs": {
+      "ratedPowerKW": 0.75,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FVR-C11S（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_detail/fvr-c11s.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FVR1p5C11S_2",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FVR1.5C11S-2",
+    "series": "FVR-C11S",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN1p5C2S_2J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。奥行が変わる容量がある。生産終了は 2003年12月、修理・補用部品の供給は 2010年12月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "specs": {
+      "ratedPowerKW": 1.5,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FVR-C11S（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_detail/fvr-c11s.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FVR2p2C11S_2",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FVR2.2C11S-2",
+    "series": "FVR-C11S",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN2p2C2S_2J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。奥行が変わる容量がある。生産終了は 2003年12月、修理・補用部品の供給は 2010年12月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "specs": {
+      "ratedPowerKW": 2.2,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FVR-C11S（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_detail/fvr-c11s.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FVR3p7C11S_2",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FVR3.7C11S-2",
+    "series": "FVR-C11S",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-3.7kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN3p7C2S_2J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。奥行が変わる容量がある。生産終了は 2003年12月、修理・補用部品の供給は 2010年12月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "specs": {
+      "ratedPowerKW": 3.7,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FVR-C11S（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_detail/fvr-c11s.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FVR0p1C11S_7",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FVR0.1C11S-7",
+    "series": "FVR-C11S",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.1kW-単相200V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p1C2S_7J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。奥行が変わる容量がある。生産終了は 2003年12月、修理・補用部品の供給は 2010年12月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "specs": {
+      "ratedPowerKW": 0.1,
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FVR-C11S（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_detail/fvr-c11s.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FVR0p2C11S_7",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FVR0.2C11S-7",
+    "series": "FVR-C11S",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.2kW-単相200V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p2C2S_7J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。奥行が変わる容量がある。生産終了は 2003年12月、修理・補用部品の供給は 2010年12月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "specs": {
+      "ratedPowerKW": 0.2,
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FVR-C11S（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_detail/fvr-c11s.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FVR0p4C11S_7",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FVR0.4C11S-7",
+    "series": "FVR-C11S",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-単相200V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p4C2S_7J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。奥行が変わる容量がある。生産終了は 2003年12月、修理・補用部品の供給は 2010年12月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "specs": {
+      "ratedPowerKW": 0.4,
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FVR-C11S（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_detail/fvr-c11s.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FVR0p75C11S_7",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FVR0.75C11S-7",
+    "series": "FVR-C11S",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-単相200V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p75C2S_7J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。奥行が変わる容量がある。生産終了は 2003年12月、修理・補用部品の供給は 2010年12月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "specs": {
+      "ratedPowerKW": 0.75,
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FVR-C11S（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_detail/fvr-c11s.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FVR1p5C11S_7",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FVR1.5C11S-7",
+    "series": "FVR-C11S",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-単相200V",
+    "discontinued": true,
+    "successorId": "INV_FRN1p5C2S_7J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。奥行が変わる容量がある。生産終了は 2003年12月、修理・補用部品の供給は 2010年12月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "specs": {
+      "ratedPowerKW": 1.5,
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FVR-C11S（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_detail/fvr-c11s.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FVR2p2C11S_7",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FVR2.2C11S-7",
+    "series": "FVR-C11S",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-単相200V",
+    "discontinued": true,
+    "successorId": "INV_FRN2p2C2S_7J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。奥行が変わる容量がある。生産終了は 2003年12月、修理・補用部品の供給は 2010年12月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "specs": {
+      "ratedPowerKW": 2.2,
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FVR-C11S（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_detail/fvr-c11s.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FVR0p1C11S_6",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FVR0.1C11S-6",
+    "series": "FVR-C11S",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.1kW-単相100V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p1C2S_6J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。奥行が変わる容量がある。生産終了は 2003年12月、修理・補用部品の供給は 2010年12月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "specs": {
+      "ratedPowerKW": 0.1,
+      "voltage": "単相100V",
+      "voltClass": 100
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FVR-C11S（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_detail/fvr-c11s.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FVR0p2C11S_6",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FVR0.2C11S-6",
+    "series": "FVR-C11S",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.2kW-単相100V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p2C2S_6J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。奥行が変わる容量がある。生産終了は 2003年12月、修理・補用部品の供給は 2010年12月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "specs": {
+      "ratedPowerKW": 0.2,
+      "voltage": "単相100V",
+      "voltClass": 100
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FVR-C11S（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_detail/fvr-c11s.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FVR0p4C11S_6",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FVR0.4C11S-6",
+    "series": "FVR-C11S",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-単相100V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p4C2S_6J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。奥行が変わる容量がある。生産終了は 2003年12月、修理・補用部品の供給は 2010年12月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "specs": {
+      "ratedPowerKW": 0.4,
+      "voltage": "単相100V",
+      "voltClass": 100
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FVR-C11S（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_detail/fvr-c11s.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FVR0p75C11S_6",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FVR0.75C11S-6",
+    "series": "FVR-C11S",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-単相100V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p75C2S_6J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。奥行が変わる容量がある。生産終了は 2003年12月、修理・補用部品の供給は 2010年12月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "specs": {
+      "ratedPowerKW": 0.75,
+      "voltage": "単相100V",
+      "voltClass": 100
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FVR-C11S（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_detail/fvr-c11s.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p1C1S_2J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.1C1S-2J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.1kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p1C2S_2J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 0.8A（キャリア周波数が 4kHz を超えるとき、または周囲温度が 40℃以上のときは 0.7A 以下）（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 0.1,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FRENIC-Mini（FRN-C1S）（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini-c1.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-1（PDF 162）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p2C1S_2J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.2C1S-2J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.2kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p2C2S_2J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 1.5A（キャリア周波数が 4kHz を超えるとき、または周囲温度が 40℃以上のときは 1.4A 以下）（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 0.2,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FRENIC-Mini（FRN-C1S）（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini-c1.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-1（PDF 162）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p4C1S_2J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.4C1S-2J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p4C2S_2J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 3A（キャリア周波数が 4kHz を超えるとき、または周囲温度が 40℃以上のときは 2.5A 以下）（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 0.4,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FRENIC-Mini（FRN-C1S）（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini-c1.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-1（PDF 162）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p75C1S_2J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.75C1S-2J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p75C2S_2J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 5A（キャリア周波数が 4kHz を超えるとき、または周囲温度が 40℃以上のときは 4.2A 以下）（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 0.75,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FRENIC-Mini（FRN-C1S）（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini-c1.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-1（PDF 162）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN1p5C1S_2J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN1.5C1S-2J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN1p5C2S_2J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 8A（キャリア周波数が 4kHz を超えるとき、または周囲温度が 40℃以上のときは 7A 以下）（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 1.5,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FRENIC-Mini（FRN-C1S）（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini-c1.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-1（PDF 162）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN2p2C1S_2J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN2.2C1S-2J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN2p2C2S_2J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 11A（キャリア周波数が 4kHz を超えるとき、または周囲温度が 40℃以上のときは 10A 以下）（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 2.2,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FRENIC-Mini（FRN-C1S）（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini-c1.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-1（PDF 162）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN3p7C1S_2J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN3.7C1S-2J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-3.7kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN3p7C2S_2J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 17A（キャリア周波数が 4kHz を超えるとき、または周囲温度が 40℃以上のときは 16.5A 以下）（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 3.7,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FRENIC-Mini（FRN-C1S）（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini-c1.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-1（PDF 162）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p4C1S_4J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.4C1S-4J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p4C2S_4J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 1.5A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 0.4,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FRENIC-Mini（FRN-C1S）（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini-c1.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-2（PDF 163）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p75C1S_4J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.75C1S-4J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p75C2S_4J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 2.5A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 0.75,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FRENIC-Mini（FRN-C1S）（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini-c1.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-2（PDF 163）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN1p5C1S_4J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN1.5C1S-4J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRN1p5C2S_4J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 3.7A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 1.5,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FRENIC-Mini（FRN-C1S）（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini-c1.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-2（PDF 163）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN2p2C1S_4J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN2.2C1S-4J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRN2p2C2S_4J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 5.5A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 2.2,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FRENIC-Mini（FRN-C1S）（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini-c1.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-2（PDF 163）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN3p7C1S_4J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN3.7C1S-4J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-3.7kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRN3p7C2S_4J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 9A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 3.7,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FRENIC-Mini（FRN-C1S）（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini-c1.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-2（PDF 163）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p1C1S_7J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.1C1S-7J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.1kW-単相200V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p1C2S_7J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 0.8A（キャリア周波数が 4kHz を超えるとき、または周囲温度が 40℃以上のときは 0.7A 以下）（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 0.1,
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FRENIC-Mini（FRN-C1S）（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini-c1.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-3（PDF 164）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p2C1S_7J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.2C1S-7J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.2kW-単相200V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p2C2S_7J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 1.5A（キャリア周波数が 4kHz を超えるとき、または周囲温度が 40℃以上のときは 1.4A 以下）（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 0.2,
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FRENIC-Mini（FRN-C1S）（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini-c1.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-3（PDF 164）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p4C1S_7J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.4C1S-7J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-単相200V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p4C2S_7J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 3A（キャリア周波数が 4kHz を超えるとき、または周囲温度が 40℃以上のときは 2.5A 以下）（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 0.4,
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FRENIC-Mini（FRN-C1S）（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini-c1.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-3（PDF 164）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p75C1S_7J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.75C1S-7J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-単相200V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p75C2S_7J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 5A（キャリア周波数が 4kHz を超えるとき、または周囲温度が 40℃以上のときは 4.2A 以下）（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 0.75,
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FRENIC-Mini（FRN-C1S）（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini-c1.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-3（PDF 164）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN1p5C1S_7J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN1.5C1S-7J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-単相200V",
+    "discontinued": true,
+    "successorId": "INV_FRN1p5C2S_7J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 8A（キャリア周波数が 4kHz を超えるとき、または周囲温度が 40℃以上のときは 7A 以下）（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 1.5,
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FRENIC-Mini（FRN-C1S）（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini-c1.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-3（PDF 164）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN2p2C1S_7J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN2.2C1S-7J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-単相200V",
+    "discontinued": true,
+    "successorId": "INV_FRN2p2C2S_7J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 11A（キャリア周波数が 4kHz を超えるとき、または周囲温度が 40℃以上のときは 10A 以下）（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 2.2,
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FRENIC-Mini（FRN-C1S）（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini-c1.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-3（PDF 164）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p1C1S_6J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.1C1S-6J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.1kW-単相100V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p1C2S_6J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 0.7A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 0.1,
+      "voltage": "単相100V",
+      "voltClass": 100
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FRENIC-Mini（FRN-C1S）（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini-c1.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-4（PDF 165）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p2C1S_6J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.2C1S-6J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.2kW-単相100V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p2C2S_6J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 1.4A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 0.2,
+      "voltage": "単相100V",
+      "voltClass": 100
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FRENIC-Mini（FRN-C1S）（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini-c1.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-4（PDF 165）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p4C1S_6J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.4C1S-6J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-単相100V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p4C2S_6J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 2.5A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 0.4,
+      "voltage": "単相100V",
+      "voltClass": 100
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FRENIC-Mini（FRN-C1S）（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini-c1.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-4（PDF 165）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p75C1S_6J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.75C1S-6J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-単相100V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p75C2S_6J",
+    "note": "公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 4.2A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 0.75,
+      "voltage": "単相100V",
+      "voltClass": 100
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini.html",
+        "srcNote": "「FRENIC-Mini（FRN-C1S）（標準タイプ）から置き換え」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了品ページ https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-mini-c1.html の形式一覧の「代替機種」欄も同じ形式。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-4（PDF 165）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p1C1E_2J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.1C1E-2J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.1kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p1C2E_2J",
+    "note": "EMCフィルタ内蔵形。後継も EMCフィルタ内蔵タイプ。公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 0.8A（キャリア周波数が 4kHz を超えるとき、または周囲温度が 40℃以上のときは 0.7A 以下）（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 0.1,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini-semi.html",
+        "srcNote": "「準標準タイプ」の「EMCフィルタ内蔵形」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-1（PDF 162）・p.8-5（PDF 166）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p2C1E_2J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.2C1E-2J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.2kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p2C2E_2J",
+    "note": "EMCフィルタ内蔵形。後継も EMCフィルタ内蔵タイプ。公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 1.5A（キャリア周波数が 4kHz を超えるとき、または周囲温度が 40℃以上のときは 1.4A 以下）（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 0.2,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini-semi.html",
+        "srcNote": "「準標準タイプ」の「EMCフィルタ内蔵形」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-1（PDF 162）・p.8-5（PDF 166）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p4C1E_2J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.4C1E-2J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p4C2E_2J",
+    "note": "EMCフィルタ内蔵形。後継も EMCフィルタ内蔵タイプ。公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 3A（キャリア周波数が 4kHz を超えるとき、または周囲温度が 40℃以上のときは 2.5A 以下）（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 0.4,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini-semi.html",
+        "srcNote": "「準標準タイプ」の「EMCフィルタ内蔵形」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-1（PDF 162）・p.8-5（PDF 166）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p75C1E_2J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.75C1E-2J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p75C2E_2J",
+    "note": "EMCフィルタ内蔵形。後継も EMCフィルタ内蔵タイプ。公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 5A（キャリア周波数が 4kHz を超えるとき、または周囲温度が 40℃以上のときは 4.2A 以下）（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 0.75,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini-semi.html",
+        "srcNote": "「準標準タイプ」の「EMCフィルタ内蔵形」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-1（PDF 162）・p.8-5（PDF 166）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN1p5C1E_2J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN1.5C1E-2J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN1p5C2E_2J",
+    "note": "EMCフィルタ内蔵形。後継も EMCフィルタ内蔵タイプ。公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 8A（キャリア周波数が 4kHz を超えるとき、または周囲温度が 40℃以上のときは 7A 以下）（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 1.5,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini-semi.html",
+        "srcNote": "「準標準タイプ」の「EMCフィルタ内蔵形」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-1（PDF 162）・p.8-5（PDF 166）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN2p2C1E_2J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN2.2C1E-2J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN2p2C2E_2J",
+    "note": "EMCフィルタ内蔵形。後継も EMCフィルタ内蔵タイプ。公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 11A（キャリア周波数が 4kHz を超えるとき、または周囲温度が 40℃以上のときは 10A 以下）（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 2.2,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini-semi.html",
+        "srcNote": "「準標準タイプ」の「EMCフィルタ内蔵形」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-1（PDF 162）・p.8-5（PDF 166）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN3p7C1E_2J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN3.7C1E-2J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-3.7kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN3p7C2E_2J",
+    "note": "EMCフィルタ内蔵形。後継も EMCフィルタ内蔵タイプ。公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 17A（キャリア周波数が 4kHz を超えるとき、または周囲温度が 40℃以上のときは 16.5A 以下）（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 3.7,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini-semi.html",
+        "srcNote": "「準標準タイプ」の「EMCフィルタ内蔵形」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-1（PDF 162）・p.8-5（PDF 166）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p4C1E_4J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.4C1E-4J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p4C2E_4J",
+    "note": "EMCフィルタ内蔵形。後継も EMCフィルタ内蔵タイプ。公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 1.5A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 0.4,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini-semi.html",
+        "srcNote": "「準標準タイプ」の「EMCフィルタ内蔵形」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-2（PDF 163）・p.8-5（PDF 166）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p75C1E_4J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.75C1E-4J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p75C2E_4J",
+    "note": "EMCフィルタ内蔵形。後継も EMCフィルタ内蔵タイプ。公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 2.5A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 0.75,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini-semi.html",
+        "srcNote": "「準標準タイプ」の「EMCフィルタ内蔵形」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-2（PDF 163）・p.8-5（PDF 166）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN1p5C1E_4J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN1.5C1E-4J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRN1p5C2E_4J",
+    "note": "EMCフィルタ内蔵形。後継も EMCフィルタ内蔵タイプ。公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 3.7A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 1.5,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini-semi.html",
+        "srcNote": "「準標準タイプ」の「EMCフィルタ内蔵形」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-2（PDF 163）・p.8-5（PDF 166）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN2p2C1E_4J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN2.2C1E-4J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRN2p2C2E_4J",
+    "note": "EMCフィルタ内蔵形。後継も EMCフィルタ内蔵タイプ。公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 5.5A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 2.2,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini-semi.html",
+        "srcNote": "「準標準タイプ」の「EMCフィルタ内蔵形」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-2（PDF 163）・p.8-5（PDF 166）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN3p7C1E_4J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN3.7C1E-4J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-3.7kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRN3p7C2E_4J",
+    "note": "EMCフィルタ内蔵形。後継も EMCフィルタ内蔵タイプ。公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 9A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 3.7,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini-semi.html",
+        "srcNote": "「準標準タイプ」の「EMCフィルタ内蔵形」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-2（PDF 163）・p.8-5（PDF 166）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p1C1E_7J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.1C1E-7J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.1kW-単相200V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p1C2E_7J",
+    "note": "EMCフィルタ内蔵形。後継も EMCフィルタ内蔵タイプ。公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 0.8A（キャリア周波数が 4kHz を超えるとき、または周囲温度が 40℃以上のときは 0.7A 以下）（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 0.1,
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini-semi.html",
+        "srcNote": "「準標準タイプ」の「EMCフィルタ内蔵形」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-3（PDF 164）・p.8-5（PDF 166）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p2C1E_7J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.2C1E-7J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.2kW-単相200V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p2C2E_7J",
+    "note": "EMCフィルタ内蔵形。後継も EMCフィルタ内蔵タイプ。公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 1.5A（キャリア周波数が 4kHz を超えるとき、または周囲温度が 40℃以上のときは 1.4A 以下）（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 0.2,
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini-semi.html",
+        "srcNote": "「準標準タイプ」の「EMCフィルタ内蔵形」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-3（PDF 164）・p.8-5（PDF 166）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p4C1E_7J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.4C1E-7J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-単相200V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p4C2E_7J",
+    "note": "EMCフィルタ内蔵形。後継も EMCフィルタ内蔵タイプ。公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 3A（キャリア周波数が 4kHz を超えるとき、または周囲温度が 40℃以上のときは 2.5A 以下）（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 0.4,
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini-semi.html",
+        "srcNote": "「準標準タイプ」の「EMCフィルタ内蔵形」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-3（PDF 164）・p.8-5（PDF 166）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p75C1E_7J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.75C1E-7J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-単相200V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p75C2E_7J",
+    "note": "EMCフィルタ内蔵形。後継も EMCフィルタ内蔵タイプ。公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 5A（キャリア周波数が 4kHz を超えるとき、または周囲温度が 40℃以上のときは 4.2A 以下）（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 0.75,
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini-semi.html",
+        "srcNote": "「準標準タイプ」の「EMCフィルタ内蔵形」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-3（PDF 164）・p.8-5（PDF 166）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN1p5C1E_7J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN1.5C1E-7J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-単相200V",
+    "discontinued": true,
+    "successorId": "INV_FRN1p5C2E_7J",
+    "note": "EMCフィルタ内蔵形。後継も EMCフィルタ内蔵タイプ。公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 8A（キャリア周波数が 4kHz を超えるとき、または周囲温度が 40℃以上のときは 7A 以下）（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 1.5,
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini-semi.html",
+        "srcNote": "「準標準タイプ」の「EMCフィルタ内蔵形」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-3（PDF 164）・p.8-5（PDF 166）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN2p2C1E_7J",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN2.2C1E-7J",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-単相200V",
+    "discontinued": true,
+    "successorId": "INV_FRN2p2C2E_7J",
+    "note": "EMCフィルタ内蔵形。後継も EMCフィルタ内蔵タイプ。公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 11A（キャリア周波数が 4kHz を超えるとき、または周囲温度が 40℃以上のときは 10A 以下）（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "specs": {
+      "ratedPowerKW": 2.2,
+      "voltage": "単相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini-semi.html",
+        "srcNote": "「準標準タイプ」の「EMCフィルタ内蔵形」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-c1/c1_user_manual.pdf",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Mini の英文ユーザーズマニュアル MEH446 p.8-3（PDF 164）・p.8-5（PDF 166）の「Applicable motor rating」と一致する（形名の末尾は A・C・E・J のどれにも当てはまると注記がある）。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p2C1S_2J12",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.2C1S-2J12",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.2kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p2C2S_2J",
+    "note": "RS-485 通信対応形。後継は RS-485 通信が標準で付いている。公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "specs": {
+      "ratedPowerKW": 0.2,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini-semi.html",
+        "srcNote": "「準標準タイプ」の「RS-485通信対応形」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。形式末尾の付く形は、海外向けの公式マニュアルの容量の表に載っていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p4C1S_2J12",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.4C1S-2J12",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p4C2S_2J",
+    "note": "RS-485 通信対応形。後継は RS-485 通信が標準で付いている。公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "specs": {
+      "ratedPowerKW": 0.4,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini-semi.html",
+        "srcNote": "「準標準タイプ」の「RS-485通信対応形」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。形式末尾の付く形は、海外向けの公式マニュアルの容量の表に載っていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p75C1S_2J12",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.75C1S-2J12",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p75C2S_2J",
+    "note": "RS-485 通信対応形。後継は RS-485 通信が標準で付いている。公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "specs": {
+      "ratedPowerKW": 0.75,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini-semi.html",
+        "srcNote": "「準標準タイプ」の「RS-485通信対応形」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。形式末尾の付く形は、海外向けの公式マニュアルの容量の表に載っていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN1p5C1S_2J12",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN1.5C1S-2J12",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN1p5C2S_2J",
+    "note": "RS-485 通信対応形。後継は RS-485 通信が標準で付いている。公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "specs": {
+      "ratedPowerKW": 1.5,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini-semi.html",
+        "srcNote": "「準標準タイプ」の「RS-485通信対応形」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。形式末尾の付く形は、海外向けの公式マニュアルの容量の表に載っていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN2p2C1S_2J12",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN2.2C1S-2J12",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN2p2C2S_2J",
+    "note": "RS-485 通信対応形。後継は RS-485 通信が標準で付いている。公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "specs": {
+      "ratedPowerKW": 2.2,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini-semi.html",
+        "srcNote": "「準標準タイプ」の「RS-485通信対応形」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。形式末尾の付く形は、海外向けの公式マニュアルの容量の表に載っていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN3p7C1S_2J12",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN3.7C1S-2J12",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-3.7kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRN3p7C2S_2J",
+    "note": "RS-485 通信対応形。後継は RS-485 通信が標準で付いている。公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "specs": {
+      "ratedPowerKW": 3.7,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini-semi.html",
+        "srcNote": "「準標準タイプ」の「RS-485通信対応形」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。形式末尾の付く形は、海外向けの公式マニュアルの容量の表に載っていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p4C1S_4J12",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.4C1S-4J12",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p4C2S_4J",
+    "note": "RS-485 通信対応形。後継は RS-485 通信が標準で付いている。公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "specs": {
+      "ratedPowerKW": 0.4,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini-semi.html",
+        "srcNote": "「準標準タイプ」の「RS-485通信対応形」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。形式末尾の付く形は、海外向けの公式マニュアルの容量の表に載っていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN0p75C1S_4J12",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN0.75C1S-4J12",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRN0p75C2S_4J",
+    "note": "RS-485 通信対応形。後継は RS-485 通信が標準で付いている。公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "specs": {
+      "ratedPowerKW": 0.75,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini-semi.html",
+        "srcNote": "「準標準タイプ」の「RS-485通信対応形」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。形式末尾の付く形は、海外向けの公式マニュアルの容量の表に載っていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN1p5C1S_4J12",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN1.5C1S-4J12",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRN1p5C2S_4J",
+    "note": "RS-485 通信対応形。後継は RS-485 通信が標準で付いている。公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "specs": {
+      "ratedPowerKW": 1.5,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini-semi.html",
+        "srcNote": "「準標準タイプ」の「RS-485通信対応形」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。形式末尾の付く形は、海外向けの公式マニュアルの容量の表に載っていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN2p2C1S_4J12",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN2.2C1S-4J12",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRN2p2C2S_4J",
+    "note": "RS-485 通信対応形。後継は RS-485 通信が標準で付いている。公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "specs": {
+      "ratedPowerKW": 2.2,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini-semi.html",
+        "srcNote": "「準標準タイプ」の「RS-485通信対応形」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。形式末尾の付く形は、海外向けの公式マニュアルの容量の表に載っていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "INV_FRN3p7C1S_4J12",
+    "category": "inverter",
+    "maker": "富士電機",
+    "model": "FRN3.7C1S-4J12",
+    "series": "FRENIC-Mini C1",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-3.7kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRN3p7C2S_4J",
+    "note": "RS-485 通信対応形。後継は RS-485 通信が標準で付いている。公式の表の取り付け互換性は「有り」。機能コードの体系は同じだが、ローダのデータは移せない。制御端子台はマイナスねじに変わる。生産終了は 2015年12月、修理・補用部品の供給は 2022年12月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "specs": {
+      "ratedPowerKW": 3.7,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_frenic-mini-semi.html",
+        "srcNote": "「準標準タイプ」の「RS-485通信対応形」の置き換え形式一覧の「既設インバータ」欄。後継は同じ行の「置換えインバータ」欄。生産終了と部品供給の時期は「新旧機種対応表」https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/discontinued_compatible.html。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。形式末尾の付く形は、海外向けの公式マニュアルの容量の表に載っていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
     "id": "INV_CIMR_G7A45P5",
     "category": "inverter",
     "maker": "安川電機",

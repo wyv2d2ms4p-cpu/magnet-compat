@@ -337,10 +337,10 @@ check(`21件以上一致する短い入力「${CUT_Q}」（data で数えて ${c
     && cutText.includes(`同じ綴りに読める型式が ${cutTotal} 件あります`),
   `一覧 ${cutRows}行 / 文: ${cutText.slice(0, 120)}`);
 /**
- * 上限以下の側は「N220」で見る。「T100」を使っていたが、三菱の派生形名（D120 追記19）を登録して 37 件に増え、
- * 上限を超えて切る側の入力になった。data で数えた件数が 2〜20 でなければ NG にする（切る側の入力で PASS しない）。
+ * 上限以下の側は「N300」で見る。「T100」は三菱の派生形名（D120 追記19）を登録して 37 件に、次に使った「N220」は
+ * 富士電機のインバータ FRN220…（同 追記29）を登録して12件を超え、切る側の入力になった。data で数えた件数が 2〜20 でなければ NG にする（切る側の入力で PASS しない）。
  */
-const UNDER_Q = 'N220';
+const UNDER_Q = 'N300';
 const underTotal = expectedHits(UNDER_Q);
 await gotoCategory('inverter');
 await search(UNDER_Q);
@@ -379,10 +379,12 @@ await gotoCategory('contactor');
 await search('FRENIC');
 await page.waitForTimeout(120);
 const frenicRows = await seriesRows('.gsearch .rows [data-act="pick"]');
-check(`「FRENIC」で②へ進まず、FRN0.75G2S-4J と FRN7.5G2S-4J が「シリーズ名で一致（シリーズ名）」を添えた一覧に出る（data で数えて ${frenicExpect.length} 件）`,
-  (await page.$('.model.big')) === null && frenicExpect.length >= 2
+// 富士電機の旧形と代替（D120 追記29）で一覧の上限 20 行を超えたので、data の並びの先頭 20 件と、総数を言う文を見る
+const frenicText = (await gsearchText()).replace(/\s+/g, ' ');
+check(`「FRENIC」で②へ進まず、FRN0.75G2S-4J と FRN7.5G2S-4J が「シリーズ名で一致（シリーズ名）」を添えた一覧に出る（data で数えて ${frenicExpect.length} 件。20 行に切って総数を言う）`,
+  (await page.$('.model.big')) === null && frenicExpect.length > 20 && frenicText.includes(`${frenicExpect.length} 件中 20 件を表示`)
     && ['FRN0.75G2S-4J', 'FRN7.5G2S-4J'].every((m) => frenicExpect.some((d) => d.model === m))
-    && sameModels(frenicRows, frenicExpect),
+    && sameModels(frenicRows, frenicExpect.slice(0, 20)),
   frenicRows.map((r) => `${r.model}［${r.series}］`).join(' | ') || '一覧が無い');
 // シリーズ名だけの一致で「同じ綴りの型式」と言わない（型式名は違うので事実と合わない）
 const frenicWarn = await page.$eval('.gsearch .warn', (e) => e.textContent).catch(() => '');
@@ -404,13 +406,13 @@ check(`シリーズ名だけで1件に当たる「${SINGLE_SERIES_Q}」（data �
 
 // 型式名で当たる入力は今までどおり。1件なら②へ直行し、複数でもシリーズ名の一致を混ぜない
 const directJumps = [];
-for (const q of ['FRN7.5G2S-4J', 'SC-05']) {
+for (const q of ['FRN0.75G2S-4J', 'SC-05']) {
   await gotoCategory('inverter');
   await search(q);
   const r = await confirmAndCategory();
   directJumps.push({ q, model: r.model, n: expectedHits(q) });
 }
-check('型式名で1件に当たる FRN7.5G2S-4J・SC-05 は、今までどおり②へ直行する（data で数えて型式名の一致が各1件）',
+check('型式名で1件に当たる FRN0.75G2S-4J・SC-05 は、今までどおり②へ直行する（data で数えて型式名の一致が各1件）',
   directJumps.every((r) => r.n === 1 && r.model === r.q),
   directJumps.map((r) => `${r.q}→${r.model}（型式名の一致 ${r.n}件）`).join(' / '));
 // 「SC」は型式名で複数、シリーズ名でも別の型式に当たる。一覧は型式名の一致だけで、添え書きが無い
@@ -2151,7 +2153,10 @@ const invCount = await page.$eval('[data-act="cat"][data-v="inverter"] .cnt', (e
 // 旧機種 FR-F700・FR-F700P と現行品 FR-F800 が41件ずつ（同 171M）、
 // 旧機種 FR-F500(L) が39件（同 173D）、FR-A024/A044 の残り11件（同 225）、FR-Z024 が7件（同 226）、FR-U100 が39件（同 209）、
 // 旧機種 FR-V500 が26件（同 165H）、FR-A200E が14件（同 164C）、FR-Z200 が6件（同 193）
-check('インバータが実在確認済み622件で表示される', invCount === 622, `実際 ${invCount}件`);
+// 富士電機の旧形と代替（置き換え形式一覧・仕様ページ。D120 追記29）の数は、表の書き写しから取る
+const { FUJI_ADDED, FUJI_OLD, FUJI_RATINGS, FUJI_G2P } = await import('./fuji-inverter-tables.mjs');
+const INV_TOTAL = 622 + FUJI_ADDED.old + FUJI_ADDED.current;
+check(`インバータが実在確認済み${INV_TOTAL}件で表示される`, invCount === INV_TOTAL, `実際 ${invCount}件`);
 check('インバータで「データが未登録」と出ない', !(await page.textContent('#app')).includes('実在確認済みのデータが未登録'));
 
 await page.click('[data-act="browse"]');
@@ -2203,9 +2208,12 @@ const INV_OLDER_RE = /^FR-(F5[24]0-(\d\.\d+|[1-5]\d(\.5)?)K|F5[24]0L-(7\d|9\d|\d
  */
 const invVAZ = invModels.filter((m) => /^FR-(V5|A2|Z2)/.test(m));
 const INV_VAZ_RE = /^FR-(V5[24]0-(1\.5|2\.2|3\.7|5\.5|7\.5|11|15|18\.5|22|30|37|45|55)K|A2[24]0E-(0\.4|0\.75|7\.5|11|18\.5|30|45)K|Z220-(0\.4|0\.75|7\.5|11|30|45)K)$/;
-const otherInv = invModels.filter((m) => !/^FR-E[578]/.test(m) && !/^FR-[AD][78]/.test(m) && !/^FR-(F[78]|S5|A5)/.test(m) && !invOlder.includes(m) && !invVAZ.includes(m));
-check('公式形名で登録されている（FR-E800 は末尾 -1 まで／FR-D800 は末尾の3桁の定格電流コードまで／FR-E700・D700・A700・A800 は容量記号まで／FR-F700PJ は容量記号とフィルタパック付の F まで／FR-A500(L)・E500・S500(E)・F700(P)・F800・F500(L)・A024・Z024・V500・A200E・Z200 は容量記号まで／FR-U100 は機能・保護構造の記号まで／写真の8件は銘板どおり）',
-  invModels.length === 622
+/** 富士電機は形名を1件ずつ表の書き写しと突き合わせる。写真から登録した G2 の2件は写真の8件の側で数える */
+const fujiTable = [...FUJI_OLD, ...FUJI_RATINGS, ...FUJI_G2P].map((r) => r[0]).filter((m) => !PHOTO_INVERTERS.includes(m));
+const fujiModels = invModels.filter((m) => fujiTable.includes(m));
+const otherInv = invModels.filter((m) => !fujiTable.includes(m) && !/^FR-E[578]/.test(m) && !/^FR-[AD][78]/.test(m) && !/^FR-(F[78]|S5|A5)/.test(m) && !invOlder.includes(m) && !invVAZ.includes(m));
+check('公式形名で登録されている（FR-E800 は末尾 -1 まで／FR-D800 は末尾の3桁の定格電流コードまで／FR-E700・D700・A700・A800 は容量記号まで／FR-F700PJ は容量記号とフィルタパック付の F まで／FR-A500(L)・E500・S500(E)・F700(P)・F800・F500(L)・A024・Z024・V500・A200E・Z200 は容量記号まで／FR-U100 は機能・保護構造の記号まで／写真の8件は銘板どおり／富士電機は置き換え形式一覧・仕様ページの綴りどおり）',
+  invModels.length === INV_TOTAL && fujiModels.length === fujiTable.length && new Set(fujiTable).size === FUJI_ADDED.old + FUJI_ADDED.current
   && invVAZ.length === 46 && invVAZ.every((m) => INV_VAZ_RE.test(m))
   && invOlder.length === 96 && invOlder.every((m) => INV_OLDER_RE.test(m))
   && f700Models.length === 123 && f700Models.every((m) => /^FR-F(7[24]0P?|8[24]0)-(\d\.\d+|\d\d(\.5)?|\d{3})K$/.test(m))
@@ -2284,9 +2292,10 @@ await page.click('[data-act="step"][data-v="3"]');
 await page.waitForTimeout(200);
 const invCards = await page.$$eval('.card', (els) => els.map((e) => e.textContent.replace(/\s+/g, ' ')));
 check('インバータで互換候補が表示される', invCards.length > 0, `${invCards.length}件`);
+// 富士電機は形名の末尾 -2J が3相200V。FRN…G2S・C2S・C2E・E3S・E3E（D120 追記29）
 // FR-D800（D120 順番表6）の FR-D820 と FR-A800（同5）の FR-A820 も、3相200V で同じ電圧クラス・同じ電源相数なので候補に出てよい
 check('候補は同じ電圧クラス(3相200V)の型式だけ',
-  invCards.every((t) => /FR-[EDA]820-/.test(t) && !/FR-[EDA]8(40|60|20S|10W)-/.test(t)), invCards.join(' | '));
+  invCards.every((t) => /FR-[EDA]820-|FRN[\d.]+(G2S|C2[SE]|E3[SE])-2J/.test(t) && !/FRN[\d.]+\w+-[467]J/.test(t) && !/FR-[EDA]8(40|60|20S|10W)-/.test(t)), invCards.join(' | '));
 check('寸法未確認の候補には「寸法未確認」と出る', invCards.every((t) => t.includes('寸法未確認')));
 
 // 単相入力機は電源相数が違う。出力が3相200Vであることを注記から読めること
@@ -2310,9 +2319,9 @@ const singleCards = await page.$$eval('.card', (els) => els.map((e) => e.textCon
 check('単相200V入力機でも候補が出る', singleCards.length > 0, `${singleCards.length}件`);
 check('単相入力機の候補に3相入力の FR-E820 が混ざらない（電源相数の一致条件）',
   singleCards.every((t) => !/FR-[EDA]820-\d/.test(t)), singleCards.join(' | '));
-// FR-D820S（単相200V入力。D120 順番表6）も単相入力機なので候補に出てよい
+// FR-D820S（単相200V入力。D120 順番表6）も単相入力機なので候補に出てよい。富士電機は形名の末尾 -7J が単相200V（D120 追記29）
 check('単相入力機の候補は単相入力機だけ',
-  singleCards.every((t) => /FR-[ED]820S-/.test(t)), singleCards.join(' | '));
+  singleCards.every((t) => /FR-[ED]820S-|FRN[\d.]+(C2|E3)[SE]-7J/.test(t) && !/FRN[\d.]+\w+-[246]J/.test(t)), singleCards.join(' | '));
 
 /* ---- 生産終了品の表示（発注してはいけない型式を目立たせる） ---- */
 
