@@ -938,7 +938,7 @@ check(`${AC_MODEL} は「${AC_CLASS}」を使う唯一の型式で、基準に�
  * 行そのものは信号を持たないので、コアの除外が無くても gate で落ちる。除外が効いていることは、候補を持つ型式を
  * 写してシリーズ単位にした仮のレコードで見る（写しのままなら候補に出て、シリーズ単位にすると消える）。
  */
-const SERIES_COUNTS = { 富士電機: 217, 'エムジー（旧エム・システム技研）': 32, エムティティ: 109, 横河電機: 73 };
+const SERIES_COUNTS = { 富士電機: 217, 'エムジー（旧エム・システム技研）': 32, エムティティ: 109, 横河電機: 119 };
 const seriesRows = all.filter((d) => d.modelScope === 'series');
 const seriesByMaker = {};
 for (const d of seriesRows) seriesByMaker[d.maker] = (seriesByMaker[d.maker] ?? 0) + 1;
@@ -1105,7 +1105,11 @@ const MTT_SKIPPED = {
   '同じ案内の中で記号が違う（p.2 は MS3510、付表は MS3510-02）': ['MS3510-02'],
   '品名に誤記とみられる字がある（「スルーパルス分周器」「開閉演算機能付き」）': ['MS2311A', 'MS3817'],
 };
-/** 列は 旧形 | 代替（ページの順） | 販売終了日 | ページの場所 */
+/**
+ * 列は 旧形 | 代替（ページの順） | 販売終了日 | ページの場所。
+ * WB2A の行だけはページの題が「WB2A, WB2」で V が抜けている。同じページからリンクしている一般仕様書（GS 77J09B02-01）と
+ * リプレースガイド p.20 がどちらも「WB2V」なので、そちらで写した。食い違いは data の出典に書いてあることを下で見る。
+ */
 const YOKOGAWA_TABLE = `
 FA4A FA4V | VJA4 MA4 | 2020年3月31日 | fa4a-fa4v
 FB1A FB1V | VJB1 MB1 MCT7 | 2020年3月31日 | fb1a-fb1v
@@ -1145,7 +1149,7 @@ MS2 | MS5 | 2006年1月1日 | ms2-potentiometer-transmitter
 MT6 | MU5 | 2006年1月1日 | mt6-thermocouple-transmitter
 WA4A WA4V | VJA4 MA4 | 2020年3月31日 | wa4a-wa4v
 WB1A WB1V | VJB1 MB1 MCT7 | 2020年3月31日 | wb1a-wb1v
-WB2A WB2 | VJB1 MB1 MCT7 | 2020年3月31日 | wb2a-wb2v
+WB2A WB2V | VJB1 MB1 MCT7 | 2020年3月31日 | wb2a-wb2v
 WB3A WB3V | VJB3 | 2020年3月31日 | wb3a-wb3v
 WD1A WD1V | VJD1 MD1 | 2020年3月31日 | wd1a-wd1v
 WG1A WG1V | VJG1 MG1 MPT7 | 2020年3月31日 | wg1a-wg1v
@@ -1169,9 +1173,80 @@ WX4A WX4V | VJX7 VJXS MXS MXD MXT XJJM.5□□ | 2020年3月31日 | wx4a-wx4v`;
 const YOKOGAWA_SKIPPED = {
   '代替が特注形名のマスク（XJJM.5□□）を含む演算器': ['FX1A', 'FX1V', 'FX2A', 'FX2V', 'FX3A', 'FX3V', 'FX4A', 'FX4V', 'WX1A', 'WX1V', 'WX2A', 'WX2V', 'WX3A', 'WX3V', 'WX4A', 'WX4V'],
   警報設定器: ['JK12', 'WH1K'],
-  'ページの題の形名に誤記とみられる字がある（「WB2A, WB2」）': ['WB2A', 'WB2'],
   'ページから変換器と分からない（リニアライザ）': ['WH9A', 'WH9V'],
 };
+/**
+ * リプレースガイド（TI 04L01L09-01JA 2版）p.18〜21 の表の全行。列は 旧形 | 販売終了年月 | 推奨代替製品（「、」を空白に） | ページ。
+ * 2022/03 の行は販売終了製品のページが無く、この表が登録の出典になる。2020/03 の行は製品ページの側で登録済みなので、
+ * 記号に抜けが無いことと、代替がページと違う行が宣言した4件だけであることを見る。
+ * 演算器の代替は「および XJJM.5□□」まで1つのセルなので、ここでは記号だけを写した。
+ */
+const YOKOGAWA_GUIDE = 'https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf';
+const YOKOGAWA_GUIDE_TABLE = `
+FA0A | 2022/03 | VJH1 | 18
+FA1A FA1V | 2022/03 | VJA1 MA1 MA7 MA7D | 18
+FA4A FA4V | 2020/03 | VJA4 MA4 | 18
+FA5A FA5V | 2022/03 | VJA5 MA5 MA5D | 18
+FB1A FB1V | 2020/03 | VJB1 MB1 MCT7 | 18
+FB3A FB3V | 2020/03 | VJB3 | 18
+FC0A | 2022/03 | VJH1（付加仕様：/C） | 18
+FC1A FC1V | 2020/03 | VJC1 MC1B | 18
+FD1A FD1V | 2020/03 | VJD1 MD1 | 18
+FF1A FF1V | 2020/03 | VJF1 | 18
+FG1A FG1V | 2020/03 | VJG1 MG1 MPT7 | 18
+FG3A FG3V | 2020/03 | VJB3 | 18
+FH0V | 2022/03 | VJH1 | 18
+FH1A FH1V | 2022/03 | VJH1 MH1 MH1D MH7 MH7D | 18
+FH2A FH2V | 2022/03 | VJH7 VJXS MH5 MH5D | 18
+FH3A FH3V | 2020/03 | VJHF | 18
+FH4A FH4V | 2020/03 | VJH1 MH1 MH1D MH7 MH7D | 18
+FH5A FH5V | 2022/03 | VJX7 VJXS MH5 MH5D | 18
+FHRA FHRV | 2020/03 | VJHR | 19
+FM1A FM1V | 2022/03 | VJU7 MU5 MU5D | 19
+FP1P | 2022/03 | VJP1 VJP8 MP1 | 19
+FP4P | 2020/03 | VJP8 MP4 | 19
+FQ1A FQ1V | 2020/03 | VJQ8 MQ2 | 19
+FQ2A FQ2V | 2020/03 | VJQ8 MQ2 | 19
+FQ0P | 2020/03 | MQ0 | 19
+FR5A FR5V | 2022/03 | VJU7 MU5 MU5D | 19
+FS1A FS1V | 2022/03 | VJS7 MS5 MS5D | 19
+FT5A FT5V | 2022/03 | VJU7 MU5 MU5D | 19
+FX1A FX1V FX2A FX2V FX3A FX3V FX4A FX4V | 2020/03 | VJX7 VJXS MXS MXD MXT XJJM.5□□ | 19
+WA0A | 2022/03 | VJH1 | 20
+WA1A WA1V | 2022/03 | VJA1 MA1 MA7 MA7D | 20
+WA4A WA4V | 2020/03 | VJA4 MA4 | 20
+WA5A WA5V | 2022/03 | VJA5 MA5 MA5D | 20
+WB1A WB1V | 2020/03 | VJB1 MB1 MCT7 | 20
+WB2A WB2V | 2020/03 | VJB1 MB1 MCT7 | 20
+WB3A WB3V | 2020/03 | VJB3 | 20
+WC0A | 2022/03 | VJH1（付加仕様：/C） | 20
+WD1A WD1V | 2020/03 | VJD1 MD1 | 20
+WG1A WG1V | 2020/03 | VJG1 MG1 MPT7 | 20
+WG3A WG3V | 2020/03 | VJB3 | 20
+WH0V | 2022/03 | VJH1 | 20
+WH1A WH1V | 2022/03 | VJH1 MH1 MH1D MH7 MH7D | 20
+WH2A WH2V | 2022/03 | VJH7 VJXS MH5 MH5D | 20
+WH3A WH3V | 2020/03 | VJHF | 20
+WH4A WH4V | 2020/03 | VJH1 MH1 MH1D MH7 MH7D | 20
+WH5A WH5V | 2022/03 | VJX7 VJXS MH5 MH5D | 20
+WH9A WH9V | 2020/03 | VJX7 VJXS MH5 MH5D | 20
+WHRA WHRV | 2020/03 | VJHR | 21
+WH1K | 2020/03 | VJHK VJUK MVHK | 21
+WM1A WM1V | 2022/03 | VJU7 MU5 MU5D | 21
+WP1P | 2022/03 | VJP1 VJP8 MP1 | 21
+WP4P | 2020/03 | VJP8 MP4 | 21
+WQ1A WQ1V | 2020/03 | VJQ8 MQ2 | 21
+WQ2A WQ2V | 2020/03 | VJQ8 MQ2 | 21
+WQ0P | 2020/03 | MQ0 | 21
+WQ2P | 2020/03 | VJQ7 | 21
+WR5A WR5V | 2022/03 | VJU7 MU5 MU5D | 21
+WR9A WR9V | 2020/03 | VJR6 VJU7 | 21
+WRUA WRUV | 2020/03 | VJR6 VJU7 | 21
+WS1A WS1V | 2022/03 | VJS7 MS5 MS5D | 21
+WT5A WT5V | 2022/03 | VJU7 MU5 MU5D | 21
+WX1A WX1V WX2A WX2V WX3A WX3V WX4A WX4V | 2020/03 | VJX7 VJXS MXS MXD MXT XJJM.5□□ | 21`;
+/** 製品ページの代替にあって、ガイドの代替に無い記号（VJP4・VJQ0）。登録は製品ページの側の綴りで持つ */
+const YOKOGAWA_GUIDE_DIFFS = ['FP4P', 'FQ0P', 'WP4P', 'WQ0P'];
 const tableRows = (text) => text.trim().split('\n').map((line) => line.split(' | ').map((c) => c.trim()));
 const noCell = (c) => c === '空欄' || c === '－';
 const wantedConverters = [];
@@ -1191,6 +1266,17 @@ for (const [olds, alts, date, slug] of tableRows(YOKOGAWA_TABLE)) {
     wantedConverters.push({ maker: '横河電機', model, alts: alts.split(' '), dates: [date], url: `https://www.yokogawa.co.jp/solutions/discontinued/${slug}/` });
   }
 }
+const guideRows = tableRows(YOKOGAWA_GUIDE_TABLE).flatMap(([olds, ym, alts, page]) => olds.split(' ').map((model) => ({ model, ym, alts: alts.split(' '), page })));
+const pageRows = wantedConverters.filter((w) => w.maker === '横河電機');
+const guideOld = guideRows.filter((g) => g.ym === '2020/03');
+const guideDiff = guideOld.filter((g) => JSON.stringify(pageRows.find((w) => w.model === g.model)?.alts) !== JSON.stringify(g.alts)).map((g) => g.model);
+const guideDateOdd = guideOld.filter((g) => !pageRows.find((w) => w.model === g.model)?.dates[0].startsWith('2020年3月'));
+check(`横河電機リプレースガイドの 2020/03 の ${guideOld.length} 記号はすべて製品ページの表にあり、販売終了の月が同じで、代替が違うのは ${YOKOGAWA_GUIDE_DIFFS.join('・')} だけ`,
+  guideOld.length > 0 && guideDateOdd.length === 0 && JSON.stringify([...guideDiff].sort()) === JSON.stringify(YOKOGAWA_GUIDE_DIFFS),
+  `代替が違う: ${guideDiff.join('・')} / 月が違う・ページに無い: ${guideDateOdd.map((g) => g.model).join('・')}`);
+for (const g of guideRows.filter((x) => x.ym === '2022/03')) {
+  wantedConverters.push({ maker: '横河電機', model: g.model, alts: g.alts, dates: ['2022年3月'], url: YOKOGAWA_GUIDE, page: g.page });
+}
 for (const [maker, skippedBy] of [['エムティティ', MTT_SKIPPED], ['横河電機', YOKOGAWA_SKIPPED]]) {
   const skipped = Object.values(skippedBy).flat();
   const printed = wantedConverters.filter((w) => w.maker === maker);
@@ -1208,11 +1294,112 @@ for (const [maker, skippedBy] of [['エムティティ', MTT_SKIPPED], ['横河�
     const got = maker === '横河電機' ? alt.replace(/JUXTA (?:VJ|M)(?:シリーズ：| Series: )/g, '').replace('（絶縁）', '').split(/、|, /) : alt.split(' / ').filter(Boolean);
     if (JSON.stringify(got) !== JSON.stringify(w.alts)) problems.push(`${w.model}: 代替 ${got.join('・') || 'なし'} … 表は ${w.alts.join('・') || 'なし'}`);
     for (const x of w.dates) if (!hit[0].note.includes(x)) problems.push(`${w.model}: 注意書きに ${x} が無い`);
-    for (const k of ['model', 'specs']) if (hit[0].evidence[k].srcUrl !== w.url) problems.push(`${w.model}: evidence.${k} の出典が ${w.url} でない`);
+    for (const k of ['model', 'specs']) {
+      if (hit[0].evidence[k].srcUrl !== w.url) problems.push(`${w.model}: evidence.${k} の出典が ${w.url} でない`);
+      if (w.page && !hit[0].evidence[k].srcNote.includes(`p.${w.page}`)) problems.push(`${w.model}: evidence.${k} に p.${w.page} が無い`);
+    }
   }
   check(`${maker}の機種の記号だけの行は、資料の表の ${printed.length} 記号から登録しない ${skipped.length} 記号を除いた ${wanted.length} 件と、代替・期日・出典まで両向きで一致する`,
     wanted.length > 0 && rows.length === wanted.length && problems.length === 0, problems.slice(0, 10).join(' / '));
 }
+const wb2 = seriesRows.filter((d) => d.maker === '横河電機' && d.model.startsWith('WB2'));
+check('横河電機 WB2A・WB2V は、製品ページの題が「WB2A, WB2」であることと、記号を確かめた一般仕様書・リプレースガイドを出典に書く',
+  wb2.length === 2 && wb2.every((d) => ['「WB2A, WB2 CT', 'GS77J09B02-01.pdf', YOKOGAWA_GUIDE].every((x) => d.evidence.model.srcNote.includes(x))),
+  wb2.map((d) => d.model).join('・'));
+
+/**
+ * 横河電機の形名どうしの対応（D120 追記32）。ガイド p.2〜17 の「形名・仕様コード」の表の全行の写しで、data から作っていない。
+ * 列は ページ | 旧形 | 推奨代替 | 入力（無い欄は －） | 出力（2出力形は第1出力） | 開平演算かバーンアウト。
+ *
+ * - 代替は注意書きにだけ書き、`successorId` も代替のレコードも作らない（代替の仕様をまだ公式で確かめていない）
+ * - 入力・出力の値を持つのは、行から両方が読めて、分類表に綴りがあり、開平演算も第2出力も無い行だけ。
+ *   それ以外の行に値を入れると、開平演算や第2出力のある機種が、無い機種と同じに見える
+ * - 登録しない行（「*」を含む形名と警報設定器）も写し、理由を付けて並べる
+ */
+const YOKOGAWA_CODE_TABLE = `
+2 | JA11-14-1AA | MA5-016-AA00 | － | 4～20mADC | 開平なし
+2 | JA11-14-1A6 | MA5-016-A100 | － | 1～5VDC | 開平なし
+2 | JA11-14-2AA | MA5-016-AA00 | － | 4～20mADC | 開平あり
+2 | JA11-14-2A6 | MA5-016-A100 | － | 1～5VDC | 開平あり
+3 | JA12-14-1AAA | MA5D-026-AAA0 | － | 4～20mADC | 開平なし
+3 | JA12-14-1AA6 | MA5D-026-AA60 | － | 4～20mADC | 開平なし
+3 | JA12-14-2AAA | MA5D-026-AAA0 | － | 4～20mADC | 開平あり
+3 | JA12-14-2AA6 | MA5D-026-AA60 | － | 4～20mADC | 開平あり
+4 | JH11-14-1AA | MH5-016-AA00 | 4～20mADC | 4～20mADC | 開平なし
+4 | JH11-14-16A | MH5-016-1A00 | 1～5VDC | 4～20mADC | 開平なし
+4 | JH11-14-2AA | MH5-016-AA00 | 4～20mADC | 4～20mADC | 開平あり
+4 | JH11-14-26A | MH5-016-1A00 | 1～5VDC | 4～20mADC | 開平あり
+5 | JH12-14-1AAA | MH5D-026-AAA0 | 4～20mADC | 4～20mADC | 開平なし
+5 | JH12-14-16AA | MH5D-026-1AA0 | 1～5VDC | 4～20mADC | 開平なし
+5 | JH12-14-1AA6 | MH5D-026-AA60 | 4～20mADC | 4～20mADC | 開平なし
+5 | JH12-14-2AAA | MH5D-026-AAA0 | 4～20mADC | 4～20mADC | 開平あり
+5 | JH12-14-26AA | MH5D-026-1AA0 | 1～5VDC | 4～20mADC | 開平あり
+5 | JH12-14-2AA6 | MH5D-026-AA60 | 4～20mADC | 4～20mADC | 開平あり
+6 | JM11-14-1AU | MU5-016-UA00 | mV | 4～20mADC | UP
+6 | JM11-14-16U | MU5-016-U100 | mV | 1～5VDC | UP
+7 | JM12-14-1A6U | MU5D-026-UA60 | mV | 4～20mADC | UP
+7 | JM12-14-1AAU | MU5D-026-UAA0 | mV | 4～20mADC | UP
+8 | JT11-14-1AU | MU5-016-UA00 | Type K | 4～20mADC | UP
+8 | JT11-14-16U | MU5-016-U100 | Type K | 1～5VDC | UP
+8 | JT11-14-5AU | MU5-016-UA00 | Type R | 4～20mADC | UP
+8 | JT11-14-56U | MU5-016-U100 | Type R | 1～5VDC | UP
+9 | JT12-14-1AAU | MU5D-026-UAA0 | Type K | 4～20mADC | UP
+9 | JT12-14-1A6U | MU5D-026-UA60 | Type K | 4～20mADC | UP
+9 | JT12-14-5AAU | MU5D-026-UAA0 | Type R | 4～20mADC | UP
+9 | JT12-14-5A6U | MU5D-026-UA60 | Type R | 4～20mADC | UP
+10 | JR11-14-1AU | MU5-016-UA00 | Pt100（IPTS-68） | 4～20mADC | UP
+10 | JR11-14-2AU | MU5-016-UA00 | JPt100（JIS'89） | 4～20mADC | UP
+10 | JR11-14-4AU | MU5-016-UA00 | Pt100（ITS-90） | 4～20mADC | UP
+11 | JR12-14-1AAU | MU5D-026-UAA0 | Pt100（IPTS-68） | 4～20mADC | UP
+11 | JR12-14-2AAU | MU5D-026-UAA0 | JPt100（JIS'89） | 4～20mADC | UP
+11 | JR12-14-4AAU | MU5D-026-UAA0 | Pt100（ITS-90） | 4～20mADC | UP
+12 | JS11-14-1AU | MS5-016-1A00 | － | 4～20mADC | UP
+12 | JS11-14-16U | MS5-016-1100 | － | 1～5VDC | UP
+13 | JS12-14-1A6U | MS5D-026-1A60 | － | 4～20mADC | UP
+13 | JS12-14-1AAU | MS5D-026-1AA0 | － | 4～20mADC | UP
+14 | JK12-14-A1 | MVHK-106-A1N0 | － | － | －
+14 | JK12-14-61 | MVHK-106-61N0 | － | － | －
+15 | MT6-1A-2*A/BU | MU5-016-UA00 | Type K | 4～20mADC | UP
+15 | MT6-16-2*A/BU | MU5-016-U100 | Type K | 1～5VDC | UP
+15 | MT6-5A-2*A/BU | MU5-016-UA00 | Type R | 4～20mADC | UP
+15 | MT6-56-2*A/BU | MU5-016-U100 | Type R | 1～5VDC | UP
+16 | MR6-1A-2*A/BU | MU5-016-UA00 | Pt100（IPTS-68） | 4～20mADC | UP
+16 | MR6-16-2*A/BU | MU5-016-U100 | Pt100（IPTS-68） | 1～5VDC | UP
+16 | MR6-2A-2*A/BU | MU5-016-UA00 | JPt100（JIS'89） | 4～20mADC | UP
+16 | MR6-26-2*A/BU | MU5-016-U100 | JPt100（JIS'89） | 1～5VDC | UP
+17 | MS2-1A-2*A/BU | MS5-016-1A00 | － | 4～20mADC | UP
+17 | MS2-16-2*A/BU | MS5-016-1100 | － | 1～5VDC | UP`;
+/** 値を持ってよい行の、ガイドの綴り → 分類表の綴り。空白の有無だけの違いに限る（「1～5VDC」は分類表に無い） */
+const YOKOGAWA_SPELLING = { '4～20mADC': '4～20mA DC' };
+const codeRows = tableRows(YOKOGAWA_CODE_TABLE).map(([page, model, alt, input, output, last]) => ({ page, model, alt, input, output, last }));
+const codeSkipped = codeRows.filter((r) => r.model.includes('*') || r.model.startsWith('JK12'));
+const codeWanted = codeRows.filter((r) => !codeSkipped.includes(r));
+const codeData = all.filter((d) => d.maker === '横河電機' && d.modelScope !== 'series');
+const codeProblems = [];
+for (const d of codeData) if (!codeWanted.some((r) => r.model === d.model)) codeProblems.push(`${d.model}: data にあって、登録する行に無い`);
+for (const r of codeWanted) {
+  const hit = codeData.filter((d) => d.model === r.model);
+  if (hit.length !== 1) { codeProblems.push(`${r.model}: data に ${hit.length} 件`); continue; }
+  const [d] = hit;
+  const two = /^J.12-/.test(r.model);
+  const spaced = (v) => v.replace(/(mA|V)DC$/, '$1 DC');
+  const words = [`メーカーの推奨代替は ${r.alt}（`, `${two ? '第1出力' : '出力'} ${spaced(r.output)}`, '販売終了 2006年9月',
+    r.last === 'UP' ? 'バーンアウト UP' : `開平演算${r.last.slice(2)}`, ...(noCell(r.input) ? [] : [spaced(r.input)]), ...(two ? ['第2出力 '] : [])];
+  for (const w of words) if (!d.note.includes(w)) codeProblems.push(`${r.model}: 注意書きに「${w}」が無い`);
+  if (d.discontinued !== true || 'successorId' in d) codeProblems.push(`${r.model}: 生産終了でないか、後継を持つ`);
+  if (d.evidence.model.srcUrl !== YOKOGAWA_GUIDE || !d.evidence.model.srcNote.includes(`p.${r.page}「`)) codeProblems.push(`${r.model}: 出典がガイドの p.${r.page} でない`);
+  const input = YOKOGAWA_SPELLING[r.input];
+  const output = YOKOGAWA_SPELLING[r.output];
+  const want = !two && r.last === '開平なし' && input && output ? { inputSignal: input, outputSignal: output } : {};
+  if (JSON.stringify(d.specs) !== JSON.stringify(want)) codeProblems.push(`${r.model}: specs ${JSON.stringify(d.specs)} … 行から持てる値は ${JSON.stringify(want)}`);
+}
+for (const r of codeRows) if (all.some((d) => d.model === r.alt)) codeProblems.push(`${r.alt}: 代替の側は登録しない`);
+const codeWithSpecs = codeData.filter((d) => Object.keys(d.specs).length);
+check(`横河電機の形名どうしの対応は、ガイドの ${codeRows.length} 行から「*」を含む行と警報設定器の ${codeSkipped.length} 行を除いた ${codeWanted.length} 件と、代替・仕様の言葉・ページまで両向きで一致し、値を持つのは ${codeWithSpecs.length} 件だけ`,
+  codeSkipped.length > 0 && codeWanted.length > 0 && codeWithSpecs.length > 0 && codeProblems.length === 0, codeProblems.slice(0, 10).join(' / '));
+/** 生産終了の旧形が、ほかの型式の候補に割り込まないこと（応答時間が読めず、開平演算・2出力の行は値も持たない） */
+const codeEdges = acEdgesOf(all, (m) => computeTiers(m, cat, {}), new Set(codeData.map((d) => d.id)));
+check(`横河電機の形名の行 ${codeData.length} 件は、4段のどこにも、基準としても候補としても出ない`, codeData.length > 0 && codeEdges.length === 0, codeEdges.slice(0, 10).join(' / '));
 /**
  * ソケットの違いは、代替を選ぶときに現場が最初に困る点なので、11PFA・8PFA の機種の注意書きに必ず出す。
  * 代替が両方ある行は、同じソケットで使える MS5300・MS5500 と、専用ソケットになる MS3700 の区別まで見る。

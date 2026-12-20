@@ -17042,5 +17042,2515 @@
         "checkedAt": "2026-12-20"
       }
     }
+  },
+  {
+    "id": "ISO_YK_FA0A",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "FA0A",
+    "series": "JUXTA Fシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：アイソレータ（出力用・電圧入力／電流出力形）（リプレースガイドの表記）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJH1"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.18「JUXTA F シリーズの推奨代替製品リスト」の行「FA0A アイソレータ（出力用・電圧入力／電流出力形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。この機種の一般仕様書と販売終了製品のページは見つからず、リプレースガイドの表だけが根拠。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.18 の同じ行の推奨代替製品「VJH1」、販売終了年月 2022/03。取付・端子の注意は同 p.18「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_FA1A",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "FA1A",
+    "series": "JUXTA Fシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：ディストリビュータ。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJA1、MA1、MA7、MA7D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.18「JUXTA F シリーズの推奨代替製品リスト」の行「FA1A・FA1V デイストリビユータ」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J08A01-01「FA1A、FA1V ディストリビュータ」（https://web-material3.yokogawa.com/GS77J08A01-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.18 の同じ行の推奨代替製品「VJA1、MA1、MA7、MA7D」、販売終了年月 2022/03。代替は FA1A・FA1V をまとめて案内している。取付・端子の注意は同 p.18「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_FA1V",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "FA1V",
+    "series": "JUXTA Fシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：ディストリビュータ。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJA1、MA1、MA7、MA7D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.18「JUXTA F シリーズの推奨代替製品リスト」の行「FA1A・FA1V デイストリビユータ」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J08A01-01「FA1A、FA1V ディストリビュータ」（https://web-material3.yokogawa.com/GS77J08A01-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.18 の同じ行の推奨代替製品「VJA1、MA1、MA7、MA7D」、販売終了年月 2022/03。代替は FA1A・FA1V をまとめて案内している。取付・端子の注意は同 p.18「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_FA5A",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "FA5A",
+    "series": "JUXTA Fシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：ディストリビュータ（開平演算形）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJA5、MA5、MA5D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.18「JUXTA F シリーズの推奨代替製品リスト」の行「FA5A・FA5V ディストリビュータ（開平演算形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J08A05-01「FA5A、FA5V ディストリビュータ（開平演算形）」（https://web-material3.yokogawa.com/GS77J08A05-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.18 の同じ行の推奨代替製品「VJA5、MA5、MA5D」、販売終了年月 2022/03。代替は FA5A・FA5V をまとめて案内している。取付・端子の注意は同 p.18「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_FA5V",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "FA5V",
+    "series": "JUXTA Fシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：ディストリビュータ（開平演算形）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJA5、MA5、MA5D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.18「JUXTA F シリーズの推奨代替製品リスト」の行「FA5A・FA5V ディストリビュータ（開平演算形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J08A05-01「FA5A、FA5V ディストリビュータ（開平演算形）」（https://web-material3.yokogawa.com/GS77J08A05-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.18 の同じ行の推奨代替製品「VJA5、MA5、MA5D」、販売終了年月 2022/03。代替は FA5A・FA5V をまとめて案内している。取付・端子の注意は同 p.18「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_FC0A",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "FC0A",
+    "series": "JUXTA Fシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：アイソレータ（出力用・電流入出力形）（リプレースガイドの表記）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJH1（付加仕様：/C）"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.18「JUXTA F シリーズの推奨代替製品リスト」の行「FC0A アイソレータ（出力用・電流入出力形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。この機種の一般仕様書と販売終了製品のページは見つからず、リプレースガイドの表だけが根拠。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.18 の同じ行の推奨代替製品「VJH1（付加仕様：/C）」、販売終了年月 2022/03。取付・端子の注意は同 p.18「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_FH0V",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "FH0V",
+    "series": "JUXTA Fシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：アイソレータ（出力用・電圧入出力形）（リプレースガイドの表記）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJH1"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.18「JUXTA F シリーズの推奨代替製品リスト」の行「FH0V アイソレータ（出力用・電圧入出力形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。この機種の一般仕様書と販売終了製品のページは見つからず、リプレースガイドの表だけが根拠。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.18 の同じ行の推奨代替製品「VJH1」、販売終了年月 2022/03。取付・端子の注意は同 p.18「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_FH1A",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "FH1A",
+    "series": "JUXTA Fシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：アイソレータ。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJH1、MH1、MH1D、MH7、MH7D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.18「JUXTA F シリーズの推奨代替製品リスト」の行「FH1A・FH1V アイソレータ」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J08H01-01「FH1A、FH1V アイソレータ」（https://web-material3.yokogawa.com/GS77J08H01-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.18 の同じ行の推奨代替製品「VJH1、MH1、MH1D、MH7、MH7D」、販売終了年月 2022/03。代替は FH1A・FH1V をまとめて案内している。取付・端子の注意は同 p.18「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_FH1V",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "FH1V",
+    "series": "JUXTA Fシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：アイソレータ。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJH1、MH1、MH1D、MH7、MH7D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.18「JUXTA F シリーズの推奨代替製品リスト」の行「FH1A・FH1V アイソレータ」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J08H01-01「FH1A、FH1V アイソレータ」（https://web-material3.yokogawa.com/GS77J08H01-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.18 の同じ行の推奨代替製品「VJH1、MH1、MH1D、MH7、MH7D」、販売終了年月 2022/03。代替は FH1A・FH1V をまとめて案内している。取付・端子の注意は同 p.18「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_FH2A",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "FH2A",
+    "series": "JUXTA Fシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：アイソレータ（フリーレンジ形）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJH7、VJXS、MH5、MH5D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.18「JUXTA F シリーズの推奨代替製品リスト」の行「FH2A・FH2V アイソレータ（フリーレンジ形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J08H02-01「FH2A、FH2V アイソレータ（フリーレンジ形）」（https://web-material3.yokogawa.com/GS77J08H02-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.18 の同じ行の推奨代替製品「VJH7、VJXS、MH5、MH5D」、販売終了年月 2022/03。代替は FH2A・FH2V をまとめて案内している。取付・端子の注意は同 p.18「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_FH2V",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "FH2V",
+    "series": "JUXTA Fシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：アイソレータ（フリーレンジ形）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJH7、VJXS、MH5、MH5D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.18「JUXTA F シリーズの推奨代替製品リスト」の行「FH2A・FH2V アイソレータ（フリーレンジ形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J08H02-01「FH2A、FH2V アイソレータ（フリーレンジ形）」（https://web-material3.yokogawa.com/GS77J08H02-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.18 の同じ行の推奨代替製品「VJH7、VJXS、MH5、MH5D」、販売終了年月 2022/03。代替は FH2A・FH2V をまとめて案内している。取付・端子の注意は同 p.18「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_FH5A",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "FH5A",
+    "series": "JUXTA Fシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：アイソレータ（開平演算形）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJX7、VJXS、MH5、MH5D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.18「JUXTA F シリーズの推奨代替製品リスト」の行「FH5A・FH5V アイソレータ（開平演算形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J08H05-01「FH5A、FH5V アイソレータ（開平演算形）」（https://web-material3.yokogawa.com/GS77J08H05-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.18 の同じ行の推奨代替製品「VJX7、VJXS、MH5、MH5D」、販売終了年月 2022/03。代替は FH5A・FH5V をまとめて案内している。取付・端子の注意は同 p.18「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_FH5V",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "FH5V",
+    "series": "JUXTA Fシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：アイソレータ（開平演算形）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJX7、VJXS、MH5、MH5D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.18「JUXTA F シリーズの推奨代替製品リスト」の行「FH5A・FH5V アイソレータ（開平演算形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J08H05-01「FH5A、FH5V アイソレータ（開平演算形）」（https://web-material3.yokogawa.com/GS77J08H05-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.18 の同じ行の推奨代替製品「VJX7、VJXS、MH5、MH5D」、販売終了年月 2022/03。代替は FH5A・FH5V をまとめて案内している。取付・端子の注意は同 p.18「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_FM1A",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "FM1A",
+    "series": "JUXTA Fシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：アイソレータ（mV 入力フリーレンジ形）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJU7、MU5、MU5D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.19「JUXTA F シリーズの推奨代替製品リスト」の行「FM1A・FM1V アイソレータ（mV 入力フリーレンジ形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J08M01-01「FM1A、FM1V アイソレータ（mV 入力フリーレンジ形）」（https://web-material3.yokogawa.com/GS77J08M01-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.19 の同じ行の推奨代替製品「VJU7、MU5、MU5D」、販売終了年月 2022/03。代替は FM1A・FM1V をまとめて案内している。取付・端子の注意は同 p.18「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_FM1V",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "FM1V",
+    "series": "JUXTA Fシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：アイソレータ（mV 入力フリーレンジ形）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJU7、MU5、MU5D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.19「JUXTA F シリーズの推奨代替製品リスト」の行「FM1A・FM1V アイソレータ（mV 入力フリーレンジ形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J08M01-01「FM1A、FM1V アイソレータ（mV 入力フリーレンジ形）」（https://web-material3.yokogawa.com/GS77J08M01-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.19 の同じ行の推奨代替製品「VJU7、MU5、MU5D」、販売終了年月 2022/03。代替は FM1A・FM1V をまとめて案内している。取付・端子の注意は同 p.18「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_FP1P",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "FP1P",
+    "series": "JUXTA Fシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：パルス信号リピータ。パルス入力を絶縁してパルスで出す変換器。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJP1、VJP8、MP1"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.19「JUXTA F シリーズの推奨代替製品リスト」の行「FP1P パルス信号リピータ」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J08P01-01「FP1P パルス信号リピータ」（https://web-material3.yokogawa.com/GS77J08P01-01.pdf）でも確かめた。同書の概要に「絶縁したトランジスタ接点パルスに変換する信号変換器です」とあり、変換器であることを確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.19 の同じ行の推奨代替製品「VJP1、VJP8、MP1」、販売終了年月 2022/03。取付・端子の注意は同 p.18「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_FR5A",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "FR5A",
+    "series": "JUXTA Fシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：測温抵抗体温度変換器（フリーレンジ形）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJU7、MU5、MU5D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.19「JUXTA F シリーズの推奨代替製品リスト」の行「FR5A・FR5V 測温抵抗体温度変換器（フリーレンジ形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J08R05-01「FR5A、FR5V 測温抵抗体温度変換器（フリーレンジ形）」（https://web-material3.yokogawa.com/GS77J08R05-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.19 の同じ行の推奨代替製品「VJU7、MU5、MU5D」、販売終了年月 2022/03。代替は FR5A・FR5V をまとめて案内している。取付・端子の注意は同 p.18「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_FR5V",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "FR5V",
+    "series": "JUXTA Fシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：測温抵抗体温度変換器（フリーレンジ形）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJU7、MU5、MU5D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.19「JUXTA F シリーズの推奨代替製品リスト」の行「FR5A・FR5V 測温抵抗体温度変換器（フリーレンジ形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J08R05-01「FR5A、FR5V 測温抵抗体温度変換器（フリーレンジ形）」（https://web-material3.yokogawa.com/GS77J08R05-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.19 の同じ行の推奨代替製品「VJU7、MU5、MU5D」、販売終了年月 2022/03。代替は FR5A・FR5V をまとめて案内している。取付・端子の注意は同 p.18「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_FS1A",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "FS1A",
+    "series": "JUXTA Fシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：ポテンショメータ変換器（フリーレンジ形）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJS7、MS5、MS5D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.19「JUXTA F シリーズの推奨代替製品リスト」の行「FS1A・FS1V ポテンショメータ変換器（フリーレンジ形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J08S01-01「FS1A、FS1V ポテンショメータ変換器（フリーレンジ形）」（https://web-material3.yokogawa.com/GS77J08S01-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.19 の同じ行の推奨代替製品「VJS7、MS5、MS5D」、販売終了年月 2022/03。代替は FS1A・FS1V をまとめて案内している。取付・端子の注意は同 p.18「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_FS1V",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "FS1V",
+    "series": "JUXTA Fシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：ポテンショメータ変換器（フリーレンジ形）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJS7、MS5、MS5D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.19「JUXTA F シリーズの推奨代替製品リスト」の行「FS1A・FS1V ポテンショメータ変換器（フリーレンジ形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J08S01-01「FS1A、FS1V ポテンショメータ変換器（フリーレンジ形）」（https://web-material3.yokogawa.com/GS77J08S01-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.19 の同じ行の推奨代替製品「VJS7、MS5、MS5D」、販売終了年月 2022/03。代替は FS1A・FS1V をまとめて案内している。取付・端子の注意は同 p.18「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_FT5A",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "FT5A",
+    "series": "JUXTA Fシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：熱電対温度変換器（フリーレンジ形）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJU7、MU5、MU5D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.19「JUXTA F シリーズの推奨代替製品リスト」の行「FT5A・FT5V 熱電対温度変換器（フリーレンジ形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J08T05-01「FT5A、FT5V 熱電対温度変換器（フリーレンジ形）」（https://web-material3.yokogawa.com/GS77J08T05-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.19 の同じ行の推奨代替製品「VJU7、MU5、MU5D」、販売終了年月 2022/03。代替は FT5A・FT5V をまとめて案内している。取付・端子の注意は同 p.18「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_FT5V",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "FT5V",
+    "series": "JUXTA Fシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：熱電対温度変換器（フリーレンジ形）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJU7、MU5、MU5D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.19「JUXTA F シリーズの推奨代替製品リスト」の行「FT5A・FT5V 熱電対温度変換器（フリーレンジ形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J08T05-01「FT5A、FT5V 熱電対温度変換器（フリーレンジ形）」（https://web-material3.yokogawa.com/GS77J08T05-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.19 の同じ行の推奨代替製品「VJU7、MU5、MU5D」、販売終了年月 2022/03。代替は FT5A・FT5V をまとめて案内している。取付・端子の注意は同 p.18「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_WA0A",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "WA0A",
+    "series": "JUXTA Wシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：アイソレータ（出力用・電圧入力／電流出力形）（リプレースガイドの表記）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJH1"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.20「JUXTA W シリーズの推奨代替製品リスト」の行「WA0A アイソレータ（出力用・電圧入力／電流出力形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。この機種の一般仕様書と販売終了製品のページは見つからず、リプレースガイドの表だけが根拠。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.20 の同じ行の推奨代替製品「VJH1」、販売終了年月 2022/03。取付・端子の注意は同 p.20「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_WA1A",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "WA1A",
+    "series": "JUXTA Wシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：ディストリビュータ。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJA1、MA1、MA7、MA7D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.20「JUXTA W シリーズの推奨代替製品リスト」の行「WA1A・WA1V デイストリビユータ」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J09A01-01「WA1A、WA1V ディストリビュータ」（https://web-material3.yokogawa.com/GS77J09A01-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.20 の同じ行の推奨代替製品「VJA1、MA1、MA7、MA7D」、販売終了年月 2022/03。代替は WA1A・WA1V をまとめて案内している。取付・端子の注意は同 p.20「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_WA1V",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "WA1V",
+    "series": "JUXTA Wシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：ディストリビュータ。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJA1、MA1、MA7、MA7D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.20「JUXTA W シリーズの推奨代替製品リスト」の行「WA1A・WA1V デイストリビユータ」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J09A01-01「WA1A、WA1V ディストリビュータ」（https://web-material3.yokogawa.com/GS77J09A01-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.20 の同じ行の推奨代替製品「VJA1、MA1、MA7、MA7D」、販売終了年月 2022/03。代替は WA1A・WA1V をまとめて案内している。取付・端子の注意は同 p.20「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_WA5A",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "WA5A",
+    "series": "JUXTA Wシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：ディストリビュータ（開平演算形）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJA5、MA5、MA5D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.20「JUXTA W シリーズの推奨代替製品リスト」の行「WA5A・WA5V ディストリビュータ（開平演算形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J09A05-01「WA5A、WA5V ディストリビュータ（開平演算形）」（https://web-material3.yokogawa.com/GS77J09A05-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.20 の同じ行の推奨代替製品「VJA5、MA5、MA5D」、販売終了年月 2022/03。代替は WA5A・WA5V をまとめて案内している。取付・端子の注意は同 p.20「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_WA5V",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "WA5V",
+    "series": "JUXTA Wシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：ディストリビュータ（開平演算形）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJA5、MA5、MA5D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.20「JUXTA W シリーズの推奨代替製品リスト」の行「WA5A・WA5V ディストリビュータ（開平演算形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J09A05-01「WA5A、WA5V ディストリビュータ（開平演算形）」（https://web-material3.yokogawa.com/GS77J09A05-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.20 の同じ行の推奨代替製品「VJA5、MA5、MA5D」、販売終了年月 2022/03。代替は WA5A・WA5V をまとめて案内している。取付・端子の注意は同 p.20「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_WC0A",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "WC0A",
+    "series": "JUXTA Wシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：アイソレータ（出力用・電流入出力形）（リプレースガイドの表記）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJH1（付加仕様：/C）"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.20「JUXTA W シリーズの推奨代替製品リスト」の行「WC0A アイソレータ（出力用・電流入出力形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。この機種の一般仕様書と販売終了製品のページは見つからず、リプレースガイドの表だけが根拠。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.20 の同じ行の推奨代替製品「VJH1（付加仕様：/C）」、販売終了年月 2022/03。取付・端子の注意は同 p.20「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_WH0V",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "WH0V",
+    "series": "JUXTA Wシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：アイソレータ（出力用・電圧入出力形）（リプレースガイドの表記）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJH1"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.20「JUXTA W シリーズの推奨代替製品リスト」の行「WH0V アイソレータ（出力用・電圧入出力形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。この機種の一般仕様書と販売終了製品のページは見つからず、リプレースガイドの表だけが根拠。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.20 の同じ行の推奨代替製品「VJH1」、販売終了年月 2022/03。取付・端子の注意は同 p.20「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_WH1A",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "WH1A",
+    "series": "JUXTA Wシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：アイソレータ。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJH1、MH1、MH1D、MH7、MH7D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.20「JUXTA W シリーズの推奨代替製品リスト」の行「WH1A・WH1V アイソレータ」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J09H01-01「WH1A、WH1V アイソレータ」（https://web-material3.yokogawa.com/GS77J09H01-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.20 の同じ行の推奨代替製品「VJH1、MH1、MH1D、MH7、MH7D」、販売終了年月 2022/03。代替は WH1A・WH1V をまとめて案内している。取付・端子の注意は同 p.20「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_WH1V",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "WH1V",
+    "series": "JUXTA Wシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：アイソレータ。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJH1、MH1、MH1D、MH7、MH7D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.20「JUXTA W シリーズの推奨代替製品リスト」の行「WH1A・WH1V アイソレータ」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J09H01-01「WH1A、WH1V アイソレータ」（https://web-material3.yokogawa.com/GS77J09H01-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.20 の同じ行の推奨代替製品「VJH1、MH1、MH1D、MH7、MH7D」、販売終了年月 2022/03。代替は WH1A・WH1V をまとめて案内している。取付・端子の注意は同 p.20「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_WH2A",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "WH2A",
+    "series": "JUXTA Wシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：アイソレータ（フリーレンジ形）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJH7、VJXS、MH5、MH5D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.20「JUXTA W シリーズの推奨代替製品リスト」の行「WH2A・WH2V アイソレータ（フリーレンジ形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J09H02-01「WH2A、WH2V アイソレータ（フリーレンジ形）」（https://web-material3.yokogawa.com/GS77J09H02-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.20 の同じ行の推奨代替製品「VJH7、VJXS、MH5、MH5D」、販売終了年月 2022/03。代替は WH2A・WH2V をまとめて案内している。取付・端子の注意は同 p.20「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_WH2V",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "WH2V",
+    "series": "JUXTA Wシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：アイソレータ（フリーレンジ形）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJH7、VJXS、MH5、MH5D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.20「JUXTA W シリーズの推奨代替製品リスト」の行「WH2A・WH2V アイソレータ（フリーレンジ形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J09H02-01「WH2A、WH2V アイソレータ（フリーレンジ形）」（https://web-material3.yokogawa.com/GS77J09H02-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.20 の同じ行の推奨代替製品「VJH7、VJXS、MH5、MH5D」、販売終了年月 2022/03。代替は WH2A・WH2V をまとめて案内している。取付・端子の注意は同 p.20「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_WH5A",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "WH5A",
+    "series": "JUXTA Wシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：アイソレータ（開平演算形）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJX7、VJXS、MH5、MH5D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.20「JUXTA W シリーズの推奨代替製品リスト」の行「WH5A・WH5V アイソレータ（開平演算形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J09H05-01「WH5A、WH5V アイソレータ（開平演算形）」（https://web-material3.yokogawa.com/GS77J09H05-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.20 の同じ行の推奨代替製品「VJX7、VJXS、MH5、MH5D」、販売終了年月 2022/03。代替は WH5A・WH5V をまとめて案内している。取付・端子の注意は同 p.20「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_WH5V",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "WH5V",
+    "series": "JUXTA Wシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：アイソレータ（開平演算形）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJX7、VJXS、MH5、MH5D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.20「JUXTA W シリーズの推奨代替製品リスト」の行「WH5A・WH5V アイソレータ（開平演算形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J09H05-01「WH5A、WH5V アイソレータ（開平演算形）」（https://web-material3.yokogawa.com/GS77J09H05-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.20 の同じ行の推奨代替製品「VJX7、VJXS、MH5、MH5D」、販売終了年月 2022/03。代替は WH5A・WH5V をまとめて案内している。取付・端子の注意は同 p.20「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_WM1A",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "WM1A",
+    "series": "JUXTA Wシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：アイソレータ（mV 入力フリーレンジ形）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJU7、MU5、MU5D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.21「JUXTA W シリーズの推奨代替製品リスト」の行「WM1A・WM1V アイソレータ（mV 入力フリーレンジ形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J09M01-01「WM1A、WM1V アイソレータ（mV 入力フリーレンジ形）」（https://web-material3.yokogawa.com/GS77J09M01-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.21 の同じ行の推奨代替製品「VJU7、MU5、MU5D」、販売終了年月 2022/03。代替は WM1A・WM1V をまとめて案内している。取付・端子の注意は同 p.20「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_WM1V",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "WM1V",
+    "series": "JUXTA Wシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：アイソレータ（mV 入力フリーレンジ形）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJU7、MU5、MU5D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.21「JUXTA W シリーズの推奨代替製品リスト」の行「WM1A・WM1V アイソレータ（mV 入力フリーレンジ形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J09M01-01「WM1A、WM1V アイソレータ（mV 入力フリーレンジ形）」（https://web-material3.yokogawa.com/GS77J09M01-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.21 の同じ行の推奨代替製品「VJU7、MU5、MU5D」、販売終了年月 2022/03。代替は WM1A・WM1V をまとめて案内している。取付・端子の注意は同 p.20「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_WP1P",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "WP1P",
+    "series": "JUXTA Wシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：パルス信号リピータ。パルス入力を絶縁してパルスで出す変換器。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJP1、VJP8、MP1"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.21「JUXTA W シリーズの推奨代替製品リスト」の行「WP1P パルス信号リピータ」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J09P01-01「WP1P パルス信号リピータ」（https://web-material3.yokogawa.com/GS77J09P01-01.pdf）でも確かめた。同書の概要に「絶縁したトランジスタ接点パルスに変換する信号変換器です」とあり、変換器であることを確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.21 の同じ行の推奨代替製品「VJP1、VJP8、MP1」、販売終了年月 2022/03。取付・端子の注意は同 p.20「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_WR5A",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "WR5A",
+    "series": "JUXTA Wシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：測温抵抗体温度変換器（フリーレンジ形）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJU7、MU5、MU5D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.21「JUXTA W シリーズの推奨代替製品リスト」の行「WR5A・WR5V 測温抵抗体温度変換器（フリーレンジ形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J09R05-01「WR5A、WR5V 測温抵抗体温度変換器（フリーレンジ形）」（https://web-material3.yokogawa.com/GS77J09R05-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.21 の同じ行の推奨代替製品「VJU7、MU5、MU5D」、販売終了年月 2022/03。代替は WR5A・WR5V をまとめて案内している。取付・端子の注意は同 p.20「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_WR5V",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "WR5V",
+    "series": "JUXTA Wシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：測温抵抗体温度変換器（フリーレンジ形）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJU7、MU5、MU5D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.21「JUXTA W シリーズの推奨代替製品リスト」の行「WR5A・WR5V 測温抵抗体温度変換器（フリーレンジ形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J09R05-01「WR5A、WR5V 測温抵抗体温度変換器（フリーレンジ形）」（https://web-material3.yokogawa.com/GS77J09R05-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.21 の同じ行の推奨代替製品「VJU7、MU5、MU5D」、販売終了年月 2022/03。代替は WR5A・WR5V をまとめて案内している。取付・端子の注意は同 p.20「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_WS1A",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "WS1A",
+    "series": "JUXTA Wシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：ポテンショメータ変換器（フリーレンジ形）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJS7、MS5、MS5D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.21「JUXTA W シリーズの推奨代替製品リスト」の行「WS1A・WS1V ポテンショメータ変換器（フリーレンジ形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J09S01-01「WS1A、WS1V ポテンショメータ変換器（フリーレンジ形）」（https://web-material3.yokogawa.com/GS77J09S01-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.21 の同じ行の推奨代替製品「VJS7、MS5、MS5D」、販売終了年月 2022/03。代替は WS1A・WS1V をまとめて案内している。取付・端子の注意は同 p.20「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_WS1V",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "WS1V",
+    "series": "JUXTA Wシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：ポテンショメータ変換器（フリーレンジ形）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJS7、MS5、MS5D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.21「JUXTA W シリーズの推奨代替製品リスト」の行「WS1A・WS1V ポテンショメータ変換器（フリーレンジ形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J09S01-01「WS1A、WS1V ポテンショメータ変換器（フリーレンジ形）」（https://web-material3.yokogawa.com/GS77J09S01-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.21 の同じ行の推奨代替製品「VJS7、MS5、MS5D」、販売終了年月 2022/03。代替は WS1A・WS1V をまとめて案内している。取付・端子の注意は同 p.20「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_WT5A",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "WT5A",
+    "series": "JUXTA Wシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：熱電対温度変換器（フリーレンジ形）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJU7、MU5、MU5D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.21「JUXTA W シリーズの推奨代替製品リスト」の行「WT5A・WT5V 熱電対温度変換器（フリーレンジ形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J09T05-01「WT5A、WT5V 熱電対温度変換器（フリーレンジ形）」（https://web-material3.yokogawa.com/GS77J09T05-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.21 の同じ行の推奨代替製品「VJU7、MU5、MU5D」、販売終了年月 2022/03。代替は WT5A・WT5V をまとめて案内している。取付・端子の注意は同 p.20「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_WT5V",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "WT5V",
+    "series": "JUXTA Wシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：熱電対温度変換器（フリーレンジ形）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2022年3月（リプレースガイド）。",
+    "specs": {
+      "altSeries": "VJU7、MU5、MU5D"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.21「JUXTA W シリーズの推奨代替製品リスト」の行「WT5A・WT5V 熱電対温度変換器（フリーレンジ形）」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ形名と品名は横河電機の一般仕様書 GS 77J09T05-01「WT5A、WT5V 熱電対温度変換器（フリーレンジ形）」（https://web-material3.yokogawa.com/GS77J09T05-01.pdf）でも確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.21 の同じ行の推奨代替製品「VJU7、MU5、MU5D」、販売終了年月 2022/03。代替は WT5A・WT5V をまとめて案内している。取付・端子の注意は同 p.20「推奨代替品に置き換える場合の注意点」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_WB2A",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "WB2A",
+    "series": "JUXTA Wシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：CT信号変換器（平均値演算形）（横河の製品ページの表記）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2020年3月31日。",
+    "specs": {
+      "altSeries": "JUXTA VJシリーズ：VJB1、JUXTA Mシリーズ：MB1, MCT7"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.yokogawa.co.jp/solutions/discontinued/wb2a-wb2v/",
+        "srcNote": "横河電機 販売終了製品のページ「WB2A, WB2 CT信号変換器（平均値演算形）（販売終了製品）」。ページの題の「WB2」は「WB2V」の V の抜けとみられる。正しい記号は、同じページからリンクしている一般仕様書 GS 77J09B02-01「WB2A，WB2V CT 信号変換器（平均値演算形）」（https://web-material3.yokogawa.com/GS77J09B02-01.pdf）と、リプレースガイド p.20 の行「WB2A・WB2V」（https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf）の2つで確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.yokogawa.co.jp/solutions/discontinued/wb2a-wb2v/",
+        "srcNote": "横河電機 販売終了製品のページ「WB2A, WB2 CT信号変換器（平均値演算形）（販売終了製品）」の「代替形名は、JUXTA VJシリーズ：VJB1、JUXTA Mシリーズ：MB1, MCT7になります。」。代替形名は2つの記号をまとめて案内している。リプレースガイド p.20 の行「WB2A・WB2V」の代替（VJB1、MB1、MCT7）・販売終了年月（2020/03）とも合う。取付・端子の注意は横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.20「推奨代替品に置き換える場合の注意点」（https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_WB2V",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "WB2V",
+    "series": "JUXTA Wシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：CT信号変換器（平均値演算形）（横河の製品ページの表記）。代替品は形状が異なり、取付方法・端子配列に互換性は無い（リプレースガイド）。販売終了 2020年3月31日。",
+    "specs": {
+      "altSeries": "JUXTA VJシリーズ：VJB1、JUXTA Mシリーズ：MB1, MCT7"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.yokogawa.co.jp/solutions/discontinued/wb2a-wb2v/",
+        "srcNote": "横河電機 販売終了製品のページ「WB2A, WB2 CT信号変換器（平均値演算形）（販売終了製品）」。ページの題の「WB2」は「WB2V」の V の抜けとみられる。正しい記号は、同じページからリンクしている一般仕様書 GS 77J09B02-01「WB2A，WB2V CT 信号変換器（平均値演算形）」（https://web-material3.yokogawa.com/GS77J09B02-01.pdf）と、リプレースガイド p.20 の行「WB2A・WB2V」（https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf）の2つで確かめた。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.yokogawa.co.jp/solutions/discontinued/wb2a-wb2v/",
+        "srcNote": "横河電機 販売終了製品のページ「WB2A, WB2 CT信号変換器（平均値演算形）（販売終了製品）」の「代替形名は、JUXTA VJシリーズ：VJB1、JUXTA Mシリーズ：MB1, MCT7になります。」。代替形名は2つの記号をまとめて案内している。リプレースガイド p.20 の行「WB2A・WB2V」の代替（VJB1、MB1、MCT7）・販売終了年月（2020/03）とも合う。取付・端子の注意は横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.20「推奨代替品に置き換える場合の注意点」（https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JA11_14_1AA",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JA11-14-1AA",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "ディストリビュータ（開平演算機能付）。出力 4～20mA DC、開平演算なし、電源 100-130V AC/DC。メーカーの推奨代替は MA5-016-AA00（注文時に出力レンジ・開平演算を指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。販売終了 2006年9月（リプレースガイド。製品ページは 2006年1月1日で、月が食い違う）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.2「JA11」の表「形名・仕様コード」の行「JA11-14-1AA → MA5-016-AA00」（出力レンジ 4～20mADC、開平演算 なし）。電源は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JA11 だけの案内）の販売終了日は 2006年1月1日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "行に入力の欄が無く、伝送器へ電源を供給する機種をアイソレータと分けて比べる項目も無いので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JA11_14_1A6",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JA11-14-1A6",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "ディストリビュータ（開平演算機能付）。出力 1～5V DC、開平演算なし、電源 100-130V AC/DC。メーカーの推奨代替は MA5-016-A100（注文時に出力レンジ・開平演算を指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。販売終了 2006年9月（リプレースガイド。製品ページは 2006年1月1日で、月が食い違う）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.2「JA11」の表「形名・仕様コード」の行「JA11-14-1A6 → MA5-016-A100」（出力レンジ 1～5VDC、開平演算 なし）。電源は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JA11 だけの案内）の販売終了日は 2006年1月1日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "行に入力の欄が無く、伝送器へ電源を供給する機種をアイソレータと分けて比べる項目も無いので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JA11_14_2AA",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JA11-14-2AA",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "ディストリビュータ（開平演算機能付）。出力 4～20mA DC、開平演算あり、電源 100-130V AC/DC。メーカーの推奨代替は MA5-016-AA00（注文時に出力レンジ・開平演算を指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。販売終了 2006年9月（リプレースガイド。製品ページは 2006年1月1日で、月が食い違う）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.2「JA11」の表「形名・仕様コード」の行「JA11-14-2AA → MA5-016-AA00」（出力レンジ 4～20mADC、開平演算 あり）。電源は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JA11 だけの案内）の販売終了日は 2006年1月1日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "開平演算の有無を比べる項目が無く、値を入れると開平演算の無い変換器と同じに見えるので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JA11_14_2A6",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JA11-14-2A6",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "ディストリビュータ（開平演算機能付）。出力 1～5V DC、開平演算あり、電源 100-130V AC/DC。メーカーの推奨代替は MA5-016-A100（注文時に出力レンジ・開平演算を指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。販売終了 2006年9月（リプレースガイド。製品ページは 2006年1月1日で、月が食い違う）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.2「JA11」の表「形名・仕様コード」の行「JA11-14-2A6 → MA5-016-A100」（出力レンジ 1～5VDC、開平演算 あり）。電源は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JA11 だけの案内）の販売終了日は 2006年1月1日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "開平演算の有無を比べる項目が無く、値を入れると開平演算の無い変換器と同じに見えるので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JA12_14_1AAA",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JA12-14-1AAA",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "ディストリビュータ（2 出力形・開平演算機能付）。第1出力 4～20mA DC、第2出力 4～20mA DC、開平演算なし、電源 100-130V AC/DC。メーカーの推奨代替は MA5D-026-AAA0（注文時に出力レンジ・開平演算を指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。販売終了 2006年9月（リプレースガイド。製品ページは 2006年9月30日）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.3「JA12」の表「形名・仕様コード」の行「JA12-14-1AAA → MA5D-026-AAA0」（第1出力レンジ 4～20mADC、開平演算 なし）。電源と第2出力は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V、第2出力 A＝4～20mA DC）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JA12 だけの案内）の販売終了日は 2006年9月30日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "出力が2つのアナログ形を比べる項目が無いので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JA12_14_1AA6",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JA12-14-1AA6",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "ディストリビュータ（2 出力形・開平演算機能付）。第1出力 4～20mA DC、第2出力 1～5V DC、開平演算なし、電源 100-130V AC/DC。メーカーの推奨代替は MA5D-026-AA60（注文時に出力レンジ・開平演算を指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。販売終了 2006年9月（リプレースガイド。製品ページは 2006年9月30日）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.3「JA12」の表「形名・仕様コード」の行「JA12-14-1AA6 → MA5D-026-AA60」（第1出力レンジ 4～20mADC、開平演算 なし）。電源と第2出力は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V、第2出力 6＝1～5V DC）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JA12 だけの案内）の販売終了日は 2006年9月30日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "出力が2つのアナログ形を比べる項目が無いので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JA12_14_2AAA",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JA12-14-2AAA",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "ディストリビュータ（2 出力形・開平演算機能付）。第1出力 4～20mA DC、第2出力 4～20mA DC、開平演算あり、電源 100-130V AC/DC。メーカーの推奨代替は MA5D-026-AAA0（注文時に出力レンジ・開平演算を指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。販売終了 2006年9月（リプレースガイド。製品ページは 2006年9月30日）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.3「JA12」の表「形名・仕様コード」の行「JA12-14-2AAA → MA5D-026-AAA0」（第1出力レンジ 4～20mADC、開平演算 あり）。電源と第2出力は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V、第2出力 A＝4～20mA DC）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JA12 だけの案内）の販売終了日は 2006年9月30日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "出力が2つのアナログ形を比べる項目が無いので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JA12_14_2AA6",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JA12-14-2AA6",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "ディストリビュータ（2 出力形・開平演算機能付）。第1出力 4～20mA DC、第2出力 1～5V DC、開平演算あり、電源 100-130V AC/DC。メーカーの推奨代替は MA5D-026-AA60（注文時に出力レンジ・開平演算を指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。販売終了 2006年9月（リプレースガイド。製品ページは 2006年9月30日）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.3「JA12」の表「形名・仕様コード」の行「JA12-14-2AA6 → MA5D-026-AA60」（第1出力レンジ 4～20mADC、開平演算 あり）。電源と第2出力は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V、第2出力 6＝1～5V DC）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JA12 だけの案内）の販売終了日は 2006年9月30日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "出力が2つのアナログ形を比べる項目が無いので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JH11_14_1AA",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JH11-14-1AA",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "アイソレータ（フリーレンジ形・開平演算機能付）。入力 4～20mA DC、出力 4～20mA DC、開平演算なし、電源 100-130V AC/DC。メーカーの推奨代替は MH5-016-AA00（注文時に入力レンジ・出力レンジ・開平演算を指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。販売終了 2006年9月（リプレースガイド。製品ページは 2006年9月30日）。",
+    "specs": {
+      "inputSignal": "4～20mA DC",
+      "outputSignal": "4～20mA DC"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.4「JH11」の表「形名・仕様コード」の行「JH11-14-1AA → MH5-016-AA00」（入力 4～20mADC、出力レンジ 4～20mADC、開平演算 なし）。電源は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JH11 だけの案内）の販売終了日は 2006年9月30日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.4 の行「JH11-14-1AA」。入力・出力は同じ行の「4～20mADC」を、分類表にある綴り「4～20mA DC」（同じページの形名の記号の説明の綴りも同じ）で入れた。応答時間は、同じページの「200ms → 150ms」が何％応答の値かが書かれておらず、ほかの型式の応答時間と比べられないので値を持たない。電源は記号 4 の説明「100-130V AC/DC」を注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JH11_14_16A",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JH11-14-16A",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "アイソレータ（フリーレンジ形・開平演算機能付）。入力 1～5V DC、出力 4～20mA DC、開平演算なし、電源 100-130V AC/DC。メーカーの推奨代替は MH5-016-1A00（注文時に入力レンジ・出力レンジ・開平演算を指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。販売終了 2006年9月（リプレースガイド。製品ページは 2006年9月30日）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.4「JH11」の表「形名・仕様コード」の行「JH11-14-16A → MH5-016-1A00」（入力 1～5VDC、出力レンジ 4～20mADC、開平演算 なし）。電源は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JH11 だけの案内）の販売終了日は 2006年9月30日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "入力「1～5VDC」の綴りが分類表に無いので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JH11_14_2AA",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JH11-14-2AA",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "アイソレータ（フリーレンジ形・開平演算機能付）。入力 4～20mA DC、出力 4～20mA DC、開平演算あり、電源 100-130V AC/DC。メーカーの推奨代替は MH5-016-AA00（注文時に入力レンジ・出力レンジ・開平演算を指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。販売終了 2006年9月（リプレースガイド。製品ページは 2006年9月30日）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.4「JH11」の表「形名・仕様コード」の行「JH11-14-2AA → MH5-016-AA00」（入力 4～20mADC、出力レンジ 4～20mADC、開平演算 あり）。電源は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JH11 だけの案内）の販売終了日は 2006年9月30日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "開平演算の有無を比べる項目が無く、値を入れると開平演算の無い変換器と同じに見えるので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JH11_14_26A",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JH11-14-26A",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "アイソレータ（フリーレンジ形・開平演算機能付）。入力 1～5V DC、出力 4～20mA DC、開平演算あり、電源 100-130V AC/DC。メーカーの推奨代替は MH5-016-1A00（注文時に入力レンジ・出力レンジ・開平演算を指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。販売終了 2006年9月（リプレースガイド。製品ページは 2006年9月30日）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.4「JH11」の表「形名・仕様コード」の行「JH11-14-26A → MH5-016-1A00」（入力 1～5VDC、出力レンジ 4～20mADC、開平演算 あり）。電源は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JH11 だけの案内）の販売終了日は 2006年9月30日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "開平演算の有無を比べる項目が無く、値を入れると開平演算の無い変換器と同じに見えるので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JH12_14_1AAA",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JH12-14-1AAA",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "アイソレータ（2 出力・フリーレンジ形・開平演算機能付）。入力 4～20mA DC、第1出力 4～20mA DC、第2出力 4～20mA DC、開平演算なし、電源 100-130V AC/DC。メーカーの推奨代替は MH5D-026-AAA0（注文時に入力レンジ・出力レンジ・開平演算を指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。販売終了 2006年9月（リプレースガイド。製品ページは 2006年1月1日で、月が食い違う）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.5「JH12」の表「形名・仕様コード」の行「JH12-14-1AAA → MH5D-026-AAA0」（入力 4～20mADC、第1出力レンジ 4～20mADC、開平演算 なし）。電源と第2出力は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V、第2出力 A＝4～20mA DC）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JH12 だけの案内）の販売終了日は 2006年1月1日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "出力が2つのアナログ形を比べる項目が無いので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JH12_14_16AA",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JH12-14-16AA",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "アイソレータ（2 出力・フリーレンジ形・開平演算機能付）。入力 1～5V DC、第1出力 4～20mA DC、第2出力 4～20mA DC、開平演算なし、電源 100-130V AC/DC。メーカーの推奨代替は MH5D-026-1AA0（注文時に入力レンジ・出力レンジ・開平演算を指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。販売終了 2006年9月（リプレースガイド。製品ページは 2006年1月1日で、月が食い違う）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.5「JH12」の表「形名・仕様コード」の行「JH12-14-16AA → MH5D-026-1AA0」（入力 1～5VDC、第1出力レンジ 4～20mADC、開平演算 なし）。電源と第2出力は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V、第2出力 A＝4～20mA DC）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JH12 だけの案内）の販売終了日は 2006年1月1日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "出力が2つのアナログ形を比べる項目が無いので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JH12_14_1AA6",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JH12-14-1AA6",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "アイソレータ（2 出力・フリーレンジ形・開平演算機能付）。入力 4～20mA DC、第1出力 4～20mA DC、第2出力 1～5V DC、開平演算なし、電源 100-130V AC/DC。メーカーの推奨代替は MH5D-026-AA60（注文時に入力レンジ・出力レンジ・開平演算を指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。販売終了 2006年9月（リプレースガイド。製品ページは 2006年1月1日で、月が食い違う）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.5「JH12」の表「形名・仕様コード」の行「JH12-14-1AA6 → MH5D-026-AA60」（入力 4～20mADC、第1出力レンジ 4～20mADC、開平演算 なし）。電源と第2出力は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V、第2出力 6＝1～5V DC）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JH12 だけの案内）の販売終了日は 2006年1月1日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "出力が2つのアナログ形を比べる項目が無いので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JH12_14_2AAA",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JH12-14-2AAA",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "アイソレータ（2 出力・フリーレンジ形・開平演算機能付）。入力 4～20mA DC、第1出力 4～20mA DC、第2出力 4～20mA DC、開平演算あり、電源 100-130V AC/DC。メーカーの推奨代替は MH5D-026-AAA0（注文時に入力レンジ・出力レンジ・開平演算を指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。販売終了 2006年9月（リプレースガイド。製品ページは 2006年1月1日で、月が食い違う）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.5「JH12」の表「形名・仕様コード」の行「JH12-14-2AAA → MH5D-026-AAA0」（入力 4～20mADC、第1出力レンジ 4～20mADC、開平演算 あり）。電源と第2出力は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V、第2出力 A＝4～20mA DC）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JH12 だけの案内）の販売終了日は 2006年1月1日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "出力が2つのアナログ形を比べる項目が無いので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JH12_14_26AA",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JH12-14-26AA",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "アイソレータ（2 出力・フリーレンジ形・開平演算機能付）。入力 1～5V DC、第1出力 4～20mA DC、第2出力 4～20mA DC、開平演算あり、電源 100-130V AC/DC。メーカーの推奨代替は MH5D-026-1AA0（注文時に入力レンジ・出力レンジ・開平演算を指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。販売終了 2006年9月（リプレースガイド。製品ページは 2006年1月1日で、月が食い違う）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.5「JH12」の表「形名・仕様コード」の行「JH12-14-26AA → MH5D-026-1AA0」（入力 1～5VDC、第1出力レンジ 4～20mADC、開平演算 あり）。電源と第2出力は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V、第2出力 A＝4～20mA DC）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JH12 だけの案内）の販売終了日は 2006年1月1日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "出力が2つのアナログ形を比べる項目が無いので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JH12_14_2AA6",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JH12-14-2AA6",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "アイソレータ（2 出力・フリーレンジ形・開平演算機能付）。入力 4～20mA DC、第1出力 4～20mA DC、第2出力 1～5V DC、開平演算あり、電源 100-130V AC/DC。メーカーの推奨代替は MH5D-026-AA60（注文時に入力レンジ・出力レンジ・開平演算を指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。販売終了 2006年9月（リプレースガイド。製品ページは 2006年1月1日で、月が食い違う）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.5「JH12」の表「形名・仕様コード」の行「JH12-14-2AA6 → MH5D-026-AA60」（入力 4～20mADC、第1出力レンジ 4～20mADC、開平演算 あり）。電源と第2出力は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V、第2出力 6＝1～5V DC）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JH12 だけの案内）の販売終了日は 2006年1月1日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "出力が2つのアナログ形を比べる項目が無いので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JM11_14_1AU",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JM11-14-1AU",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "アイソレータ（mV 入力フリーレンジ形）。入力 mV、出力 4～20mA DC、バーンアウト UP、電源 100-130V AC/DC。メーカーの推奨代替は MU5-016-UA00（注文時に入力タイプ・入力レンジ・出力レンジ・バーンアウトを指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。販売終了 2006年9月（リプレースガイド。製品ページは 2006年1月1日で、月が食い違う）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.6「JM11」の表「形名・仕様コード」の行「JM11-14-1AU → MU5-016-UA00」（入力 mV、出力レンジ 4～20mADC、バーンアウト UP）。電源は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JM11 だけの案内）の販売終了日は 2006年1月1日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "入力レンジが「JM11 と同じ」で値が読めないので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JM11_14_16U",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JM11-14-16U",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "アイソレータ（mV 入力フリーレンジ形）。入力 mV、出力 1～5V DC、バーンアウト UP、電源 100-130V AC/DC。メーカーの推奨代替は MU5-016-U100（注文時に入力タイプ・入力レンジ・出力レンジ・バーンアウトを指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。販売終了 2006年9月（リプレースガイド。製品ページは 2006年1月1日で、月が食い違う）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.6「JM11」の表「形名・仕様コード」の行「JM11-14-16U → MU5-016-U100」（入力 mV、出力レンジ 1～5VDC、バーンアウト UP）。電源は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JM11 だけの案内）の販売終了日は 2006年1月1日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "入力レンジが「JM11 と同じ」で値が読めないので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JM12_14_1A6U",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JM12-14-1A6U",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "アイソレータ（2 出力・mV 入力フリーレンジ形）。入力 mV、第1出力 4～20mA DC、第2出力 1～5V DC、バーンアウト UP、電源 100-130V AC/DC。メーカーの推奨代替は MU5D-026-UA60（注文時に入力タイプ・入力レンジ・出力レンジ・バーンアウトを指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。販売終了 2006年9月（リプレースガイド。製品ページは 2006年1月1日で、月が食い違う）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.7「JM12」の表「形名・仕様コード」の行「JM12-14-1A6U → MU5D-026-UA60」（入力 mV、第1出力レンジ 4～20mADC、バーンアウト UP）。電源と第2出力は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V、第2出力 6＝1～5V DC）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JM12 だけの案内）の販売終了日は 2006年1月1日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "出力が2つのアナログ形を比べる項目が無いので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JM12_14_1AAU",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JM12-14-1AAU",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "アイソレータ（2 出力・mV 入力フリーレンジ形）。入力 mV、第1出力 4～20mA DC、第2出力 4～20mA DC、バーンアウト UP、電源 100-130V AC/DC。メーカーの推奨代替は MU5D-026-UAA0（注文時に入力タイプ・入力レンジ・出力レンジ・バーンアウトを指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。販売終了 2006年9月（リプレースガイド。製品ページは 2006年1月1日で、月が食い違う）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.7「JM12」の表「形名・仕様コード」の行「JM12-14-1AAU → MU5D-026-UAA0」（入力 mV、第1出力レンジ 4～20mADC、バーンアウト UP）。電源と第2出力は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V、第2出力 A＝4～20mA DC）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JM12 だけの案内）の販売終了日は 2006年1月1日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "出力が2つのアナログ形を比べる項目が無いので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JT11_14_1AU",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JT11-14-1AU",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "熱電対温度変換器（フリーレンジ形）。入力 熱電対 Type K、出力 4～20mA DC、バーンアウト UP、電源 100-130V AC/DC。メーカーの推奨代替は MU5-016-UA00（注文時に入力タイプ・入力レンジ・出力レンジ・バーンアウトを指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。MU5 付属の RJC センサーを必ず使う（入力端子4と5）。販売終了 2006年9月（リプレースガイド。製品ページは 2006年1月1日で、月が食い違う）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.8「JT11」の表「形名・仕様コード」の行「JT11-14-1AU → MU5-016-UA00」（入力 Type K、出力レンジ 4～20mADC、バーンアウト UP）。電源は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JT11 だけの案内）の販売終了日は 2006年1月1日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "温度センサ入力の綴りが分類表に無く、入力レンジも値が読めないので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JT11_14_16U",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JT11-14-16U",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "熱電対温度変換器（フリーレンジ形）。入力 熱電対 Type K、出力 1～5V DC、バーンアウト UP、電源 100-130V AC/DC。メーカーの推奨代替は MU5-016-U100（注文時に入力タイプ・入力レンジ・出力レンジ・バーンアウトを指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。MU5 付属の RJC センサーを必ず使う（入力端子4と5）。販売終了 2006年9月（リプレースガイド。製品ページは 2006年1月1日で、月が食い違う）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.8「JT11」の表「形名・仕様コード」の行「JT11-14-16U → MU5-016-U100」（入力 Type K、出力レンジ 1～5VDC、バーンアウト UP）。電源は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JT11 だけの案内）の販売終了日は 2006年1月1日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "温度センサ入力の綴りが分類表に無く、入力レンジも値が読めないので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JT11_14_5AU",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JT11-14-5AU",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "熱電対温度変換器（フリーレンジ形）。入力 熱電対 Type R、出力 4～20mA DC、バーンアウト UP、電源 100-130V AC/DC。メーカーの推奨代替は MU5-016-UA00（注文時に入力タイプ・入力レンジ・出力レンジ・バーンアウトを指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。MU5 付属の RJC センサーを必ず使う（入力端子4と5）。販売終了 2006年9月（リプレースガイド。製品ページは 2006年1月1日で、月が食い違う）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.8「JT11」の表「形名・仕様コード」の行「JT11-14-5AU → MU5-016-UA00」（入力 Type R、出力レンジ 4～20mADC、バーンアウト UP）。電源は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JT11 だけの案内）の販売終了日は 2006年1月1日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "温度センサ入力の綴りが分類表に無く、入力レンジも値が読めないので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JT11_14_56U",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JT11-14-56U",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "熱電対温度変換器（フリーレンジ形）。入力 熱電対 Type R、出力 1～5V DC、バーンアウト UP、電源 100-130V AC/DC。メーカーの推奨代替は MU5-016-U100（注文時に入力タイプ・入力レンジ・出力レンジ・バーンアウトを指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。MU5 付属の RJC センサーを必ず使う（入力端子4と5）。販売終了 2006年9月（リプレースガイド。製品ページは 2006年1月1日で、月が食い違う）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.8「JT11」の表「形名・仕様コード」の行「JT11-14-56U → MU5-016-U100」（入力 Type R、出力レンジ 1～5VDC、バーンアウト UP）。電源は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JT11 だけの案内）の販売終了日は 2006年1月1日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "温度センサ入力の綴りが分類表に無く、入力レンジも値が読めないので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JT12_14_1AAU",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JT12-14-1AAU",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "熱電対温度変換器（2 出力・フリーレンジ形）。入力 熱電対 Type K、第1出力 4～20mA DC、第2出力 4～20mA DC、バーンアウト UP、電源 100-130V AC/DC。メーカーの推奨代替は MU5D-026-UAA0（注文時に入力タイプ・入力レンジ・出力レンジ・バーンアウトを指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。MU5D 付属の RJC センサーを必ず使う（入力端子4と6）。販売終了 2006年9月（リプレースガイド。製品ページは 2006年1月1日で、月が食い違う）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.9「JT12」の表「形名・仕様コード」の行「JT12-14-1AAU → MU5D-026-UAA0」（入力 Type K、第1出力レンジ 4～20mADC、バーンアウト UP）。電源と第2出力は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V、第2出力 A＝4～20mA DC）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JT12 だけの案内）の販売終了日は 2006年1月1日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "出力が2つのアナログ形を比べる項目が無いので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JT12_14_1A6U",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JT12-14-1A6U",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "熱電対温度変換器（2 出力・フリーレンジ形）。入力 熱電対 Type K、第1出力 4～20mA DC、第2出力 1～5V DC、バーンアウト UP、電源 100-130V AC/DC。メーカーの推奨代替は MU5D-026-UA60（注文時に入力タイプ・入力レンジ・出力レンジ・バーンアウトを指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。MU5D 付属の RJC センサーを必ず使う（入力端子4と6）。販売終了 2006年9月（リプレースガイド。製品ページは 2006年1月1日で、月が食い違う）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.9「JT12」の表「形名・仕様コード」の行「JT12-14-1A6U → MU5D-026-UA60」（入力 Type K、第1出力レンジ 4～20mADC、バーンアウト UP）。電源と第2出力は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V、第2出力 6＝1～5V DC）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JT12 だけの案内）の販売終了日は 2006年1月1日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "出力が2つのアナログ形を比べる項目が無いので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JT12_14_5AAU",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JT12-14-5AAU",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "熱電対温度変換器（2 出力・フリーレンジ形）。入力 熱電対 Type R、第1出力 4～20mA DC、第2出力 4～20mA DC、バーンアウト UP、電源 100-130V AC/DC。メーカーの推奨代替は MU5D-026-UAA0（注文時に入力タイプ・入力レンジ・出力レンジ・バーンアウトを指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。MU5D 付属の RJC センサーを必ず使う（入力端子4と6）。販売終了 2006年9月（リプレースガイド。製品ページは 2006年1月1日で、月が食い違う）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.9「JT12」の表「形名・仕様コード」の行「JT12-14-5AAU → MU5D-026-UAA0」（入力 Type R、第1出力レンジ 4～20mADC、バーンアウト UP）。電源と第2出力は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V、第2出力 A＝4～20mA DC）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JT12 だけの案内）の販売終了日は 2006年1月1日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "出力が2つのアナログ形を比べる項目が無いので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JT12_14_5A6U",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JT12-14-5A6U",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "熱電対温度変換器（2 出力・フリーレンジ形）。入力 熱電対 Type R、第1出力 4～20mA DC、第2出力 1～5V DC、バーンアウト UP、電源 100-130V AC/DC。メーカーの推奨代替は MU5D-026-UA60（注文時に入力タイプ・入力レンジ・出力レンジ・バーンアウトを指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。MU5D 付属の RJC センサーを必ず使う（入力端子4と6）。販売終了 2006年9月（リプレースガイド。製品ページは 2006年1月1日で、月が食い違う）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.9「JT12」の表「形名・仕様コード」の行「JT12-14-5A6U → MU5D-026-UA60」（入力 Type R、第1出力レンジ 4～20mADC、バーンアウト UP）。電源と第2出力は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V、第2出力 6＝1～5V DC）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JT12 だけの案内）の販売終了日は 2006年1月1日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "出力が2つのアナログ形を比べる項目が無いので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JR11_14_1AU",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JR11-14-1AU",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "測温抵抗体温度変換器（フリーレンジ形）。入力 測温抵抗体 Pt100（IPTS-68）、出力 4～20mA DC、バーンアウト UP、電源 100-130V AC/DC。メーカーの推奨代替は MU5-016-UA00（注文時に入力タイプ・入力レンジ・出力レンジ・バーンアウトを指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。MU5 の入力端子3と4の配線抵抗を一致させる。販売終了 2006年9月（リプレースガイド。製品ページは 2006年1月1日で、月が食い違う）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.10「JR11」の表「形名・仕様コード」の行「JR11-14-1AU → MU5-016-UA00」（入力 Pt100（IPTS-68）、出力レンジ 4～20mADC、バーンアウト UP）。電源は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JR11 だけの案内）の販売終了日は 2006年1月1日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "温度センサ入力の綴りが分類表に無く、入力レンジも値が読めないので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JR11_14_2AU",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JR11-14-2AU",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "測温抵抗体温度変換器（フリーレンジ形）。入力 測温抵抗体 JPt100（JIS'89）、出力 4～20mA DC、バーンアウト UP、電源 100-130V AC/DC。メーカーの推奨代替は MU5-016-UA00（注文時に入力タイプ・入力レンジ・出力レンジ・バーンアウトを指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。MU5 の入力端子3と4の配線抵抗を一致させる。販売終了 2006年9月（リプレースガイド。製品ページは 2006年1月1日で、月が食い違う）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.10「JR11」の表「形名・仕様コード」の行「JR11-14-2AU → MU5-016-UA00」（入力 JPt100（JIS'89）、出力レンジ 4～20mADC、バーンアウト UP）。電源は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JR11 だけの案内）の販売終了日は 2006年1月1日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "温度センサ入力の綴りが分類表に無く、入力レンジも値が読めないので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JR11_14_4AU",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JR11-14-4AU",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "測温抵抗体温度変換器（フリーレンジ形）。入力 測温抵抗体 Pt100（ITS-90）、出力 4～20mA DC、バーンアウト UP、電源 100-130V AC/DC。メーカーの推奨代替は MU5-016-UA00（注文時に入力タイプ・入力レンジ・出力レンジ・バーンアウトを指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。MU5 の入力端子3と4の配線抵抗を一致させる。販売終了 2006年9月（リプレースガイド。製品ページは 2006年1月1日で、月が食い違う）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.10「JR11」の表「形名・仕様コード」の行「JR11-14-4AU → MU5-016-UA00」（入力 Pt100（ITS-90）、出力レンジ 4～20mADC、バーンアウト UP）。電源は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JR11 だけの案内）の販売終了日は 2006年1月1日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "温度センサ入力の綴りが分類表に無く、入力レンジも値が読めないので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JR12_14_1AAU",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JR12-14-1AAU",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "測温抵抗体温度変換器（2 出力・フリーレンジ形）。入力 測温抵抗体 Pt100（IPTS-68）、第1出力 4～20mA DC、第2出力 4～20mA DC、バーンアウト UP、電源 100-130V AC/DC。メーカーの推奨代替は MU5D-026-UAA0（注文時に入力タイプ・入力レンジ・出力レンジ・バーンアウトを指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。MU5D の入力端子4と6の配線抵抗を一致させる。販売終了 2006年9月（リプレースガイド。製品ページは 2006年1月1日で、月が食い違う）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.11「JR12」の表「形名・仕様コード」の行「JR12-14-1AAU → MU5D-026-UAA0」（入力 Pt100（IPTS-68）、第1出力レンジ 4～20mADC、バーンアウト UP）。電源と第2出力は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V、第2出力 A＝4～20mA DC）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JR12 だけの案内）の販売終了日は 2006年1月1日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "出力が2つのアナログ形を比べる項目が無いので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JR12_14_2AAU",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JR12-14-2AAU",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "測温抵抗体温度変換器（2 出力・フリーレンジ形）。入力 測温抵抗体 JPt100（JIS'89）、第1出力 4～20mA DC、第2出力 4～20mA DC、バーンアウト UP、電源 100-130V AC/DC。メーカーの推奨代替は MU5D-026-UAA0（注文時に入力タイプ・入力レンジ・出力レンジ・バーンアウトを指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。MU5D の入力端子4と6の配線抵抗を一致させる。販売終了 2006年9月（リプレースガイド。製品ページは 2006年1月1日で、月が食い違う）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.11「JR12」の表「形名・仕様コード」の行「JR12-14-2AAU → MU5D-026-UAA0」（入力 JPt100（JIS'89）、第1出力レンジ 4～20mADC、バーンアウト UP）。電源と第2出力は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V、第2出力 A＝4～20mA DC）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JR12 だけの案内）の販売終了日は 2006年1月1日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "出力が2つのアナログ形を比べる項目が無いので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JR12_14_4AAU",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JR12-14-4AAU",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "測温抵抗体温度変換器（2 出力・フリーレンジ形）。入力 測温抵抗体 Pt100（ITS-90）、第1出力 4～20mA DC、第2出力 4～20mA DC、バーンアウト UP、電源 100-130V AC/DC。メーカーの推奨代替は MU5D-026-UAA0（注文時に入力タイプ・入力レンジ・出力レンジ・バーンアウトを指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。MU5D の入力端子4と6の配線抵抗を一致させる。販売終了 2006年9月（リプレースガイド。製品ページは 2006年1月1日で、月が食い違う）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.11「JR12」の表「形名・仕様コード」の行「JR12-14-4AAU → MU5D-026-UAA0」（入力 Pt100（ITS-90）、第1出力レンジ 4～20mADC、バーンアウト UP）。電源と第2出力は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V、第2出力 A＝4～20mA DC）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JR12 だけの案内）の販売終了日は 2006年1月1日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "出力が2つのアナログ形を比べる項目が無いので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JS11_14_1AU",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JS11-14-1AU",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "ポテンショメータ変換器（フリーレンジ形）。入力 ポテンショメータ、出力 4～20mA DC、バーンアウト UP、電源 100-130V AC/DC。メーカーの推奨代替は MS5-016-1A00（注文時に入力レンジ・全抵抗・出力レンジ・バーンアウトを指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。販売終了 2006年9月（リプレースガイド。製品ページは 2006年9月30日）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.12「JS11」の表「形名・仕様コード」の行「JS11-14-1AU → MS5-016-1A00」（出力レンジ 4～20mADC、バーンアウト UP）。電源は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JS11 だけの案内）の販売終了日は 2006年9月30日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "入力の全抵抗が「JS11 と同じ」で値が読めないので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JS11_14_16U",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JS11-14-16U",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "ポテンショメータ変換器（フリーレンジ形）。入力 ポテンショメータ、出力 1～5V DC、バーンアウト UP、電源 100-130V AC/DC。メーカーの推奨代替は MS5-016-1100（注文時に入力レンジ・全抵抗・出力レンジ・バーンアウトを指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。販売終了 2006年9月（リプレースガイド。製品ページは 2006年9月30日）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.12「JS11」の表「形名・仕様コード」の行「JS11-14-16U → MS5-016-1100」（出力レンジ 1～5VDC、バーンアウト UP）。電源は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JS11 だけの案内）の販売終了日は 2006年9月30日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "入力の全抵抗が「JS11 と同じ」で値が読めないので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JS12_14_1A6U",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JS12-14-1A6U",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "ポテンショメータ変換器（2 出力・フリーレンジ形）。入力 ポテンショメータ、第1出力 4～20mA DC、第2出力 1～5V DC、バーンアウト UP、電源 100-130V AC/DC。メーカーの推奨代替は MS5D-026-1A60（注文時に入力レンジ・全抵抗・出力レンジ・バーンアウトを指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。販売終了 2006年9月（リプレースガイド。製品ページは 2006年9月30日）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.13「JS12」の表「形名・仕様コード」の行「JS12-14-1A6U → MS5D-026-1A60」（第1出力レンジ 4～20mADC、バーンアウト UP）。電源と第2出力は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V、第2出力 6＝1～5V DC）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JS12 だけの案内）の販売終了日は 2006年9月30日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "出力が2つのアナログ形を比べる項目が無いので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_YK_JS12_14_1AAU",
+    "category": "insulation",
+    "maker": "横河電機",
+    "model": "JS12-14-1AAU",
+    "series": "JUXTA Jシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "ポテンショメータ変換器（2 出力・フリーレンジ形）。入力 ポテンショメータ、第1出力 4～20mA DC、第2出力 4～20mA DC、バーンアウト UP、電源 100-130V AC/DC。メーカーの推奨代替は MS5D-026-1AA0（注文時に入力レンジ・全抵抗・出力レンジ・バーンアウトを指定する）。端子配列は代替品と互換性がある。応答は 200ms → 150ms と速くなる。販売終了 2006年9月（リプレースガイド。製品ページは 2006年9月30日）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://web-material3.yokogawa.com/TI04L01L09-01JA.pdf",
+        "srcNote": "横河電機「信号変換器JUXTAシリーズ リプレースガイド」（TI 04L01L09-01JA、2024年4月 2版） p.13「JS12」の表「形名・仕様コード」の行「JS12-14-1AAU → MS5D-026-1AA0」（第1出力レンジ 4～20mADC、バーンアウト UP）。電源と第2出力は同じページの形名の記号の説明（供給電源 4＝100-130V AC/DC、動作範囲 85～150V、第2出力 A＝4～20mA DC）から。販売終了年月 2006/09 は p.1。製品ページ（機種の記号 JS12 だけの案内）の販売終了日は 2006年9月30日。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "出力が2つのアナログ形を比べる項目が無いので、仕様の欄には値を入れず、注意書きにだけ書いた。",
+        "checkedAt": "2026-12-20"
+      }
+    }
   }
 ]
