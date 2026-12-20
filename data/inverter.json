@@ -52376,6 +52376,59 @@
     ]
   },
   {
+    "id": "INV_FRV520L_75K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-V520L-75K",
+    "series": "FREQROL-V500L",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-75kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRA820_90K",
+    "note": "生産終了は 2017年1月末日受注受付分まで、修理・サービス対応は 2024年1月末日受付分まで（三菱電機「セールスとサービス No.471」）。置換え資料 p.2 の表では L の無い「FR-V520-75K」と書かれている。後継は1ランク上の容量。定格電流が V500 は 330A、同じ容量の FR-A800 は 288A で足りないため、資料が FR-A820-90K（346A）を指定している（置換え資料 p.2・p.4）。ベクトル制御には、内蔵オプション FR-A8AP か FR-A8AL と、PLG（モータの回転検出器）の電圧に合わせた別電源が要る（同 p.2）。工場出荷時は V/F 制御なので、ベクトル制御の設定に変える（同 p.3）。置換え資料の取付け寸法の欄は「寸法異なる」で、取付互換アタッチメントの記載は無い。外形寸法図（同 p.10）を見て、取付け穴を空け直す。同じ図で、V500 は付属の DC リアクトル、FR-A800 は DC リアクトル FR-HEL になっているので、FR-A800 用の手配を確かめる。ブレーキユニット MT-BU5 は使えない（同 p.42）。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子はネジ式からスプリングクランプ式に変わり、配列も違うので、端子名に合わせて配線する（同 p.26）。DA2 端子など、つなぎ方を変える配線がある（同 p.44）。制御端子オプション FR-A8TP を使う置換えは、別の資料 BCN-C21002-176 に載っている。",
+    "specs": {
+      "ratedPowerKW": 75,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-165j/bcn-c21002-165h.pdf",
+        "srcNote": "FREQROL-V500(L)シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-165H p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。この表の綴りは「FR-V520-75K」。登録した形名は、L の付いた「セールスとサービス No.471」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/471/sales471.pdf）の「３．対象機種」の綴り（依頼者の決定。D120 追記31）。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-V500(L)」の行（生産終了 2017年1月、修理・部品供給の対応 2024年1月、代替シリーズ FREQROL-A800+FR-A8TP、リニューアル資料 BCN-C21002-165 / BCN-C21002-176）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は置換え資料 BCN-C21002-165H p.4「定格電流値比較表」の「容量」欄（3相 200V の V520、75K、定格電流 330A）。定格電流は、旧機種を後継だけの候補にするため specs に入れず note に書いた。電源電圧は同じ表の見出し（3 相 200V）。定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-V500(L)シリーズから FREQROL-A800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-165H",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-165j/bcn-c21002-165h.pdf#page=23",
+        "page": "p.23（PDF 23）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-V500(L)シリーズから FREQROL-A800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-165H",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-165j/bcn-c21002-165h.pdf#page=30",
+        "page": "p.30〜39（PDF 30〜39）",
+        "section": "４．１ パラメータ一覧表",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
     "id": "INV_FRV540_1p5K",
     "category": "inverter",
     "maker": "三菱電機",
@@ -53077,12 +53130,384 @@
     ]
   },
   {
+    "id": "INV_FRV540L_75K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-V540L-75K",
+    "series": "FREQROL-V500L",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-75kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRA840_90K",
+    "note": "生産終了は 2017年1月末日受注受付分まで、修理・サービス対応は 2024年1月末日受付分まで（三菱電機「セールスとサービス No.471」）。置換え資料 p.2 の表では L の無い「FR-V540-75K」と書かれている。後継は1ランク上の容量。定格電流が V500 は 165A、同じ容量の FR-A800 は 144A で足りないため、資料が FR-A840-90K（180A）を指定している（置換え資料 p.2・p.4）。ベクトル制御には、内蔵オプション FR-A8AP か FR-A8AL と、PLG（モータの回転検出器）の電圧に合わせた別電源が要る（同 p.2）。工場出荷時は V/F 制御なので、ベクトル制御の設定に変える（同 p.3）。置換え資料の取付け寸法の欄は「寸法異なる」で、取付互換アタッチメントの記載は無い。外形寸法図（同 p.16）を見て、取付け穴を空け直す。同じ図で、V500 は付属の DC リアクトル、FR-A800 は DC リアクトル FR-HEL になっているので、FR-A800 用の手配を確かめる。ブレーキユニット MT-BU5 は使えない（同 p.42）。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子はネジ式からスプリングクランプ式に変わり、配列も違うので、端子名に合わせて配線する（同 p.26）。DA2 端子など、つなぎ方を変える配線がある（同 p.44）。制御端子オプション FR-A8TP を使う置換えは、別の資料 BCN-C21002-176 に載っている。",
+    "specs": {
+      "ratedPowerKW": 75,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-165j/bcn-c21002-165h.pdf",
+        "srcNote": "FREQROL-V500(L)シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-165H p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。この表の綴りは「FR-V540-75K」。登録した形名は、L の付いた「セールスとサービス No.471」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/471/sales471.pdf）の「３．対象機種」の綴り（依頼者の決定。D120 追記31）。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-V500(L)」の行（生産終了 2017年1月、修理・部品供給の対応 2024年1月、代替シリーズ FREQROL-A800+FR-A8TP、リニューアル資料 BCN-C21002-165 / BCN-C21002-176）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は置換え資料 BCN-C21002-165H p.4「定格電流値比較表」の「容量」欄（3相 400V の V540、75K、定格電流 165A）。定格電流は、旧機種を後継だけの候補にするため specs に入れず note に書いた。電源電圧は同じ表の見出し（3 相 400V）。定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-V500(L)シリーズから FREQROL-A800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-165H",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-165j/bcn-c21002-165h.pdf#page=23",
+        "page": "p.23（PDF 23）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-V500(L)シリーズから FREQROL-A800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-165H",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-165j/bcn-c21002-165h.pdf#page=30",
+        "page": "p.30〜39（PDF 30〜39）",
+        "section": "４．１ パラメータ一覧表",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRV540L_90K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-V540L-90K",
+    "series": "FREQROL-V500L",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-90kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRA840_110K",
+    "note": "生産終了は 2017年1月末日受注受付分まで、修理・サービス対応は 2024年1月末日受付分まで（三菱電機「セールスとサービス No.471」）。置換え資料 p.2 の表では L の無い「FR-V540-90K」と書かれている。後継は1ランク上の容量。定格電流が V500 は 195A、同じ容量の FR-A800 は 180A で足りないため、資料が FR-A840-110K（216A）を指定している（置換え資料 p.2・p.4）。ベクトル制御には、内蔵オプション FR-A8AP か FR-A8AL と、PLG（モータの回転検出器）の電圧に合わせた別電源が要る（同 p.2）。工場出荷時は V/F 制御なので、ベクトル制御の設定に変える（同 p.3）。置換え資料の取付け寸法の欄は「寸法異なる」で、取付互換アタッチメントの記載は無い。外形寸法図（同 p.17）を見て、取付け穴を空け直す。同じ図で、V500 は付属の DC リアクトル、FR-A800 は DC リアクトル FR-HEL になっているので、FR-A800 用の手配を確かめる。ブレーキユニット MT-BU5 は使えない（同 p.42）。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子はネジ式からスプリングクランプ式に変わり、配列も違うので、端子名に合わせて配線する（同 p.26）。DA2 端子など、つなぎ方を変える配線がある（同 p.44）。制御端子オプション FR-A8TP を使う置換えは、別の資料 BCN-C21002-176 に載っている。",
+    "specs": {
+      "ratedPowerKW": 90,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-165j/bcn-c21002-165h.pdf",
+        "srcNote": "FREQROL-V500(L)シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-165H p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。この表の綴りは「FR-V540-90K」。登録した形名は、L の付いた「セールスとサービス No.471」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/471/sales471.pdf）の「３．対象機種」の綴り（依頼者の決定。D120 追記31）。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-V500(L)」の行（生産終了 2017年1月、修理・部品供給の対応 2024年1月、代替シリーズ FREQROL-A800+FR-A8TP、リニューアル資料 BCN-C21002-165 / BCN-C21002-176）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は置換え資料 BCN-C21002-165H p.4「定格電流値比較表」の「容量」欄（3相 400V の V540、90K、定格電流 195A）。定格電流は、旧機種を後継だけの候補にするため specs に入れず note に書いた。電源電圧は同じ表の見出し（3 相 400V）。定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-V500(L)シリーズから FREQROL-A800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-165H",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-165j/bcn-c21002-165h.pdf#page=23",
+        "page": "p.23（PDF 23）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-V500(L)シリーズから FREQROL-A800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-165H",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-165j/bcn-c21002-165h.pdf#page=30",
+        "page": "p.30〜39（PDF 30〜39）",
+        "section": "４．１ パラメータ一覧表",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRV540L_110K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-V540L-110K",
+    "series": "FREQROL-V500L",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-110kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRA840_132K",
+    "note": "生産終了は 2017年1月末日受注受付分まで、修理・サービス対応は 2024年1月末日受付分まで（三菱電機「セールスとサービス No.471」）。置換え資料 p.2 の表では L の無い「FR-V540-110K」と書かれている。後継は1ランク上の容量。定格電流が V500 は 240A、同じ容量の FR-A800 は 216A で足りないため、資料が FR-A840-132K（260A）を指定している（置換え資料 p.2・p.4）。ベクトル制御には、内蔵オプション FR-A8AP か FR-A8AL と、PLG（モータの回転検出器）の電圧に合わせた別電源が要る（同 p.2）。工場出荷時は V/F 制御なので、ベクトル制御の設定に変える（同 p.3）。置換え資料の取付け寸法の欄は「寸法異なる」で、取付互換アタッチメントの記載は無い。外形寸法図（同 p.18）を見て、取付け穴を空け直す。同じ図で、V500 は付属の DC リアクトル、FR-A800 は DC リアクトル FR-HEL になっているので、FR-A800 用の手配を確かめる。ブレーキユニット MT-BU5 は使えない（同 p.42）。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子はネジ式からスプリングクランプ式に変わり、配列も違うので、端子名に合わせて配線する（同 p.26）。DA2 端子など、つなぎ方を変える配線がある（同 p.44）。制御端子オプション FR-A8TP を使う置換えは、別の資料 BCN-C21002-176 に載っている。",
+    "specs": {
+      "ratedPowerKW": 110,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-165j/bcn-c21002-165h.pdf",
+        "srcNote": "FREQROL-V500(L)シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-165H p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。この表の綴りは「FR-V540-110K」。登録した形名は、L の付いた「セールスとサービス No.471」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/471/sales471.pdf）の「３．対象機種」の綴り（依頼者の決定。D120 追記31）。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-V500(L)」の行（生産終了 2017年1月、修理・部品供給の対応 2024年1月、代替シリーズ FREQROL-A800+FR-A8TP、リニューアル資料 BCN-C21002-165 / BCN-C21002-176）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は置換え資料 BCN-C21002-165H p.4「定格電流値比較表」の「容量」欄（3相 400V の V540、110K、定格電流 240A）。定格電流は、旧機種を後継だけの候補にするため specs に入れず note に書いた。電源電圧は同じ表の見出し（3 相 400V）。定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-V500(L)シリーズから FREQROL-A800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-165H",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-165j/bcn-c21002-165h.pdf#page=23",
+        "page": "p.23（PDF 23）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-V500(L)シリーズから FREQROL-A800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-165H",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-165j/bcn-c21002-165h.pdf#page=30",
+        "page": "p.30〜39（PDF 30〜39）",
+        "section": "４．１ パラメータ一覧表",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRV540L_132K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-V540L-132K",
+    "series": "FREQROL-V500L",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-132kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRA840_160K",
+    "note": "生産終了は 2017年1月末日受注受付分まで、修理・サービス対応は 2024年1月末日受付分まで（三菱電機「セールスとサービス No.471」）。置換え資料 p.2 の表では L の無い「FR-V540-132K」と書かれている。後継は1ランク上の容量。定格電流が V500 は 270A、同じ容量の FR-A800 は 260A で足りないため、資料が FR-A840-160K（325A）を指定している（置換え資料 p.2・p.4）。ベクトル制御には、内蔵オプション FR-A8AP か FR-A8AL と、PLG（モータの回転検出器）の電圧に合わせた別電源が要る（同 p.2）。工場出荷時は V/F 制御なので、ベクトル制御の設定に変える（同 p.3）。置換え資料の取付け寸法の欄は「寸法異なる」で、取付互換アタッチメントの記載は無い。外形寸法図（同 p.19）を見て、取付け穴を空け直す。同じ図で、V500 は付属の DC リアクトル、FR-A800 は DC リアクトル FR-HEL になっているので、FR-A800 用の手配を確かめる。ブレーキユニット MT-BU5 は使えない（同 p.42）。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子はネジ式からスプリングクランプ式に変わり、配列も違うので、端子名に合わせて配線する（同 p.26）。DA2 端子など、つなぎ方を変える配線がある（同 p.44）。制御端子オプション FR-A8TP を使う置換えは、別の資料 BCN-C21002-176 に載っている。",
+    "specs": {
+      "ratedPowerKW": 132,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-165j/bcn-c21002-165h.pdf",
+        "srcNote": "FREQROL-V500(L)シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-165H p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。この表の綴りは「FR-V540-132K」。登録した形名は、L の付いた「セールスとサービス No.471」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/471/sales471.pdf）の「３．対象機種」の綴り（依頼者の決定。D120 追記31）。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-V500(L)」の行（生産終了 2017年1月、修理・部品供給の対応 2024年1月、代替シリーズ FREQROL-A800+FR-A8TP、リニューアル資料 BCN-C21002-165 / BCN-C21002-176）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は置換え資料 BCN-C21002-165H p.4「定格電流値比較表」の「容量」欄（3相 400V の V540、132K、定格電流 270A）。定格電流は、旧機種を後継だけの候補にするため specs に入れず note に書いた。電源電圧は同じ表の見出し（3 相 400V）。定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-V500(L)シリーズから FREQROL-A800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-165H",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-165j/bcn-c21002-165h.pdf#page=23",
+        "page": "p.23（PDF 23）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-V500(L)シリーズから FREQROL-A800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-165H",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-165j/bcn-c21002-165h.pdf#page=30",
+        "page": "p.30〜39（PDF 30〜39）",
+        "section": "４．１ パラメータ一覧表",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRV540L_160K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-V540L-160K",
+    "series": "FREQROL-V500L",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-160kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRA840_185K",
+    "note": "生産終了は 2017年1月末日受注受付分まで、修理・サービス対応は 2024年1月末日受付分まで（三菱電機「セールスとサービス No.471」）。置換え資料 p.2 の表では L の無い「FR-V540-160K」と書かれている。後継は1ランク上の容量。定格電流が V500 は 330A、同じ容量の FR-A800 は 325A で足りないため、資料が FR-A840-185K（361A）を指定している（置換え資料 p.2・p.4）。ベクトル制御には、内蔵オプション FR-A8AP か FR-A8AL と、PLG（モータの回転検出器）の電圧に合わせた別電源が要る（同 p.2）。工場出荷時は V/F 制御なので、ベクトル制御の設定に変える（同 p.3）。置換え資料の取付け寸法の欄は「寸法異なる」で、取付互換アタッチメントの記載は無い。外形寸法図（同 p.20）を見て、取付け穴を空け直す。同じ図で、V500 は付属の DC リアクトル、FR-A800 は DC リアクトル FR-HEL になっているので、FR-A800 用の手配を確かめる。ブレーキユニット MT-BU5 は使えない（同 p.42）。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子はネジ式からスプリングクランプ式に変わり、配列も違うので、端子名に合わせて配線する（同 p.26）。DA2 端子など、つなぎ方を変える配線がある（同 p.44）。制御端子オプション FR-A8TP を使う置換えは、別の資料 BCN-C21002-176 に載っている。",
+    "specs": {
+      "ratedPowerKW": 160,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-165j/bcn-c21002-165h.pdf",
+        "srcNote": "FREQROL-V500(L)シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-165H p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。この表の綴りは「FR-V540-160K」。登録した形名は、L の付いた「セールスとサービス No.471」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/471/sales471.pdf）の「３．対象機種」の綴り（依頼者の決定。D120 追記31）。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-V500(L)」の行（生産終了 2017年1月、修理・部品供給の対応 2024年1月、代替シリーズ FREQROL-A800+FR-A8TP、リニューアル資料 BCN-C21002-165 / BCN-C21002-176）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は置換え資料 BCN-C21002-165H p.4「定格電流値比較表」の「容量」欄（3相 400V の V540、160K、定格電流 330A）。定格電流は、旧機種を後継だけの候補にするため specs に入れず note に書いた。電源電圧は同じ表の見出し（3 相 400V）。定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-V500(L)シリーズから FREQROL-A800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-165H",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-165j/bcn-c21002-165h.pdf#page=23",
+        "page": "p.23（PDF 23）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-V500(L)シリーズから FREQROL-A800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-165H",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-165j/bcn-c21002-165h.pdf#page=30",
+        "page": "p.30〜39（PDF 30〜39）",
+        "section": "４．１ パラメータ一覧表",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRV540L_200K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-V540L-200K",
+    "series": "FREQROL-V500L",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-200kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRA840_220K",
+    "note": "生産終了は 2017年1月末日受注受付分まで、修理・サービス対応は 2024年1月末日受付分まで（三菱電機「セールスとサービス No.471」）。置換え資料 p.2 の表では L の無い「FR-V540-200K」と書かれている。後継は1ランク上の容量。定格電流は V500 が 415A で、同じ容量の FR-A800 は資料の表に無く、資料が FR-A840-220K（432A）を指定している（置換え資料 p.2・p.4）。ベクトル制御には、内蔵オプション FR-A8AP か FR-A8AL と、PLG（モータの回転検出器）の電圧に合わせた別電源が要る（同 p.2）。工場出荷時は V/F 制御なので、ベクトル制御の設定に変える（同 p.3）。置換え資料の取付け寸法の欄は「寸法異なる」で、取付互換アタッチメントの記載は無い。外形寸法図（同 p.21）を見て、取付け穴を空け直す。同じ図で、V500 は付属の DC リアクトル、FR-A800 は DC リアクトル FR-HEL になっているので、FR-A800 用の手配を確かめる。ブレーキユニット MT-BU5 は使えない（同 p.42）。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子はネジ式からスプリングクランプ式に変わり、配列も違うので、端子名に合わせて配線する（同 p.26）。DA2 端子など、つなぎ方を変える配線がある（同 p.44）。制御端子オプション FR-A8TP を使う置換えは、別の資料 BCN-C21002-176 に載っている。",
+    "specs": {
+      "ratedPowerKW": 200,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-165j/bcn-c21002-165h.pdf",
+        "srcNote": "FREQROL-V500(L)シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-165H p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。この表の綴りは「FR-V540-200K」。登録した形名は、L の付いた「セールスとサービス No.471」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/471/sales471.pdf）の「３．対象機種」の綴り（依頼者の決定。D120 追記31）。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-V500(L)」の行（生産終了 2017年1月、修理・部品供給の対応 2024年1月、代替シリーズ FREQROL-A800+FR-A8TP、リニューアル資料 BCN-C21002-165 / BCN-C21002-176）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は置換え資料 BCN-C21002-165H p.4「定格電流値比較表」の「容量」欄（3相 400V の V540、200K、定格電流 415A）。定格電流は、旧機種を後継だけの候補にするため specs に入れず note に書いた。電源電圧は同じ表の見出し（3 相 400V）。定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-V500(L)シリーズから FREQROL-A800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-165H",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-165j/bcn-c21002-165h.pdf#page=23",
+        "page": "p.23（PDF 23）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-V500(L)シリーズから FREQROL-A800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-165H",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-165j/bcn-c21002-165h.pdf#page=30",
+        "page": "p.30〜39（PDF 30〜39）",
+        "section": "４．１ パラメータ一覧表",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRV540L_250K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-V540L-250K",
+    "series": "FREQROL-V500L",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-250kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRA840_280K",
+    "note": "生産終了は 2017年1月末日受注受付分まで、修理・サービス対応は 2024年1月末日受付分まで（三菱電機「セールスとサービス No.471」）。置換え資料 p.2 の表では L の無い「FR-V540-250K」と書かれている。後継は1ランク上の容量。定格電流が V500 は 505A、同じ容量の FR-A800 は 481A で足りないため、資料が FR-A840-280K（547A）を指定している（置換え資料 p.2・p.4）。ベクトル制御には、内蔵オプション FR-A8AP か FR-A8AL と、PLG（モータの回転検出器）の電圧に合わせた別電源が要る（同 p.2）。工場出荷時は V/F 制御なので、ベクトル制御の設定に変える（同 p.3）。置換え資料の取付け寸法の欄は「寸法異なる」で、取付互換アタッチメントの記載は無い。外形寸法図（同 p.22）を見て、取付け穴を空け直す。同じ図で、V500 は付属の DC リアクトル、FR-A800 は DC リアクトル FR-HEL になっているので、FR-A800 用の手配を確かめる。ブレーキユニット MT-BU5 は使えない（同 p.42）。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子はネジ式からスプリングクランプ式に変わり、配列も違うので、端子名に合わせて配線する（同 p.26）。DA2 端子など、つなぎ方を変える配線がある（同 p.44）。制御端子オプション FR-A8TP を使う置換えは、別の資料 BCN-C21002-176 に載っている。",
+    "specs": {
+      "ratedPowerKW": 250,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-165j/bcn-c21002-165h.pdf",
+        "srcNote": "FREQROL-V500(L)シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-165H p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。この表の綴りは「FR-V540-250K」。登録した形名は、L の付いた「セールスとサービス No.471」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/471/sales471.pdf）の「３．対象機種」の綴り（依頼者の決定。D120 追記31）。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-V500(L)」の行（生産終了 2017年1月、修理・部品供給の対応 2024年1月、代替シリーズ FREQROL-A800+FR-A8TP、リニューアル資料 BCN-C21002-165 / BCN-C21002-176）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は置換え資料 BCN-C21002-165H p.4「定格電流値比較表」の「容量」欄（3相 400V の V540、250K、定格電流 505A）。定格電流は、旧機種を後継だけの候補にするため specs に入れず note に書いた。電源電圧は同じ表の見出し（3 相 400V）。定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-V500(L)シリーズから FREQROL-A800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-165H",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-165j/bcn-c21002-165h.pdf#page=23",
+        "page": "p.23（PDF 23）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-V500(L)シリーズから FREQROL-A800 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-165H",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-165j/bcn-c21002-165h.pdf#page=30",
+        "page": "p.30〜39（PDF 30〜39）",
+        "section": "４．１ パラメータ一覧表",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
     "id": "INV_FRA220E_0p4K",
     "category": "inverter",
     "maker": "三菱電機",
     "model": "FR-A220E-0.4K",
     "series": "FREQROL-A200E",
     "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-200V",
     "discontinued": true,
     "successorId": "INV_FRA820_0p4K",
     "replacementNote": {
@@ -53091,6 +53516,7 @@
     },
     "note": "標準仕込み終了は 1999年10月末日、生産終了は 2000年4月末日、修理・部品供給は 2007年4月末日受付分まで（三菱電機「セールスとサービス No.147B」2026年10月改訂）。置換え資料の取付け寸法の欄は取付互換アタッチメントの形名。取付けには長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.14・p.19）。内蔵オプションは使えず、FR-A800 用に替える。シーケンサリンクの MINI-S3（FR-EPC）に当たるものは無い（同 p.27）。No.147B の後継機種は FR-A500 シリーズだが、FR-A500 も生産終了のため、新しい置換え資料の FR-A800 を後継にした。",
     "specs": {
+      "ratedPowerKW": 0.4,
       "voltage": "3相200V",
       "voltClass": 200
     },
@@ -53106,7 +53532,7 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "電源電圧は置換え資料 BCN-C21002-164C p.14〜16「主回路端子の端子配列」の見出し（200V クラス）と、p.13 の電源端子 R・S・T（3相）。適用モータ容量の欄が無いので、適用モータ容量は登録していない（形名から読まない。D107）。定格出力電流・定格容量も資料に無い。",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-164C p.14〜16「主回路端子の端子配列」の見出し（200V クラス）と、p.13 の電源端子 R・S・T（3相）。定格出力電流・定格容量は資料に無いため未登録。",
         "checkedAt": "2026-12-20"
       }
     },
@@ -53138,6 +53564,7 @@
     "model": "FR-A220E-0.75K",
     "series": "FREQROL-A200E",
     "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-200V",
     "discontinued": true,
     "successorId": "INV_FRA820_0p75K",
     "replacementNote": {
@@ -53146,6 +53573,7 @@
     },
     "note": "標準仕込み終了は 1999年10月末日、生産終了は 2000年4月末日、修理・部品供給は 2007年4月末日受付分まで（三菱電機「セールスとサービス No.147B」2026年10月改訂）。置換え資料の取付け寸法の欄は取付互換アタッチメントの形名。取付けには長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.14・p.19）。内蔵オプションは使えず、FR-A800 用に替える。シーケンサリンクの MINI-S3（FR-EPC）に当たるものは無い（同 p.27）。No.147B の後継機種は FR-A500 シリーズだが、FR-A500 も生産終了のため、新しい置換え資料の FR-A800 を後継にした。",
     "specs": {
+      "ratedPowerKW": 0.75,
       "voltage": "3相200V",
       "voltClass": 200
     },
@@ -53161,7 +53589,235 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "電源電圧は置換え資料 BCN-C21002-164C p.14〜16「主回路端子の端子配列」の見出し（200V クラス）と、p.13 の電源端子 R・S・T（3相）。適用モータ容量の欄が無いので、適用モータ容量は登録していない（形名から読まない。D107）。定格出力電流・定格容量も資料に無い。",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-164C p.14〜16「主回路端子の端子配列」の見出し（200V クラス）と、p.13 の電源端子 R・S・T（3相）。定格出力電流・定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A200EシリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-164C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A200EシリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-164C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf#page=22",
+        "page": "p.22〜25（PDF 22〜25）",
+        "section": "４．１．パラメータ一覧表",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA220E_1p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A220E-1.5K",
+    "series": "FREQROL-A200E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRA820_1p5K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT02"
+    },
+    "note": "標準仕込み終了は 1999年10月末日、生産終了は 2000年4月末日、修理・部品供給は 2007年4月末日受付分まで（三菱電機「セールスとサービス No.147B」2026年10月改訂）。置換え資料の取付け寸法の欄は取付互換アタッチメントの形名。取付けには長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.14・p.19）。内蔵オプションは使えず、FR-A800 用に替える。シーケンサリンクの MINI-S3（FR-EPC）に当たるものは無い（同 p.27）。No.147B の後継機種は FR-A500 シリーズだが、FR-A500 も生産終了のため、新しい置換え資料の FR-A800 を後継にした。",
+    "specs": {
+      "ratedPowerKW": 1.5,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf",
+        "srcNote": "FREQROL-A200E シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-164C p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。この形名は「セールスとサービス No.147B」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/147/sales147b.pdf）の「標準仕込終了および生産終了当該機種一覧表」にもある。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A200E」の行（生産終了 2000年4月、修理・部品供給の対応 2007年4月、代替シリーズ FREQROL-A800、リニューアル資料 BCN-C21002-164）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-164C p.14〜16「主回路端子の端子配列」の見出し（200V クラス）と、p.13 の電源端子 R・S・T（3相）。定格出力電流・定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A200EシリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-164C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A200EシリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-164C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf#page=22",
+        "page": "p.22〜25（PDF 22〜25）",
+        "section": "４．１．パラメータ一覧表",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA220E_2p2K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A220E-2.2K",
+    "series": "FREQROL-A200E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRA820_2p2K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT02"
+    },
+    "note": "標準仕込み終了は 1999年10月末日、生産終了は 2000年4月末日、修理・部品供給は 2007年4月末日受付分まで（三菱電機「セールスとサービス No.147B」2026年10月改訂）。置換え資料の取付け寸法の欄は取付互換アタッチメントの形名。取付けには長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.14・p.19）。内蔵オプションは使えず、FR-A800 用に替える。シーケンサリンクの MINI-S3（FR-EPC）に当たるものは無い（同 p.27）。No.147B の後継機種は FR-A500 シリーズだが、FR-A500 も生産終了のため、新しい置換え資料の FR-A800 を後継にした。",
+    "specs": {
+      "ratedPowerKW": 2.2,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf",
+        "srcNote": "FREQROL-A200E シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-164C p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。この形名は「セールスとサービス No.147B」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/147/sales147b.pdf）の「標準仕込終了および生産終了当該機種一覧表」にもある。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A200E」の行（生産終了 2000年4月、修理・部品供給の対応 2007年4月、代替シリーズ FREQROL-A800、リニューアル資料 BCN-C21002-164）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-164C p.14〜16「主回路端子の端子配列」の見出し（200V クラス）と、p.13 の電源端子 R・S・T（3相）。定格出力電流・定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A200EシリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-164C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A200EシリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-164C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf#page=22",
+        "page": "p.22〜25（PDF 22〜25）",
+        "section": "４．１．パラメータ一覧表",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA220E_3p7K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A220E-3.7K",
+    "series": "FREQROL-A200E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-3.7kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRA820_3p7K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT02"
+    },
+    "note": "標準仕込み終了は 1999年10月末日、生産終了は 2000年4月末日、修理・部品供給は 2007年4月末日受付分まで（三菱電機「セールスとサービス No.147B」2026年10月改訂）。置換え資料の取付け寸法の欄は取付互換アタッチメントの形名。取付けには長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.14・p.19）。内蔵オプションは使えず、FR-A800 用に替える。シーケンサリンクの MINI-S3（FR-EPC）に当たるものは無い（同 p.27）。No.147B の後継機種は FR-A500 シリーズだが、FR-A500 も生産終了のため、新しい置換え資料の FR-A800 を後継にした。",
+    "specs": {
+      "ratedPowerKW": 3.7,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf",
+        "srcNote": "FREQROL-A200E シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-164C p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。この形名は「セールスとサービス No.147B」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/147/sales147b.pdf）の「標準仕込終了および生産終了当該機種一覧表」にもある。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A200E」の行（生産終了 2000年4月、修理・部品供給の対応 2007年4月、代替シリーズ FREQROL-A800、リニューアル資料 BCN-C21002-164）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-164C p.14〜16「主回路端子の端子配列」の見出し（200V クラス）と、p.13 の電源端子 R・S・T（3相）。定格出力電流・定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A200EシリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-164C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A200EシリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-164C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf#page=22",
+        "page": "p.22〜25（PDF 22〜25）",
+        "section": "４．１．パラメータ一覧表",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA220E_5p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A220E-5.5K",
+    "series": "FREQROL-A200E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-5.5kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRA820_5p5K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT03"
+    },
+    "note": "標準仕込み終了は 1999年10月末日、生産終了は 2000年4月末日、修理・部品供給は 2007年4月末日受付分まで（三菱電機「セールスとサービス No.147B」2026年10月改訂）。置換え資料の取付け寸法の欄は取付互換アタッチメントの形名。取付けには長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.14・p.19）。内蔵オプションは使えず、FR-A800 用に替える。シーケンサリンクの MINI-S3（FR-EPC）に当たるものは無い（同 p.27）。No.147B の後継機種は FR-A500 シリーズだが、FR-A500 も生産終了のため、新しい置換え資料の FR-A800 を後継にした。",
+    "specs": {
+      "ratedPowerKW": 5.5,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf",
+        "srcNote": "FREQROL-A200E シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-164C p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。この形名は「セールスとサービス No.147B」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/147/sales147b.pdf）の「標準仕込終了および生産終了当該機種一覧表」にもある。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A200E」の行（生産終了 2000年4月、修理・部品供給の対応 2007年4月、代替シリーズ FREQROL-A800、リニューアル資料 BCN-C21002-164）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-164C p.14〜16「主回路端子の端子配列」の見出し（200V クラス）と、p.13 の電源端子 R・S・T（3相）。定格出力電流・定格容量は資料に無いため未登録。",
         "checkedAt": "2026-12-20"
       }
     },
@@ -53193,6 +53849,7 @@
     "model": "FR-A220E-7.5K",
     "series": "FREQROL-A200E",
     "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-7.5kW-200V",
     "discontinued": true,
     "successorId": "INV_FRA820_7p5K",
     "replacementNote": {
@@ -53201,6 +53858,7 @@
     },
     "note": "標準仕込み終了は 1999年10月末日、生産終了は 2000年4月末日、修理・部品供給は 2007年4月末日受付分まで（三菱電機「セールスとサービス No.147B」2026年10月改訂）。置換え資料の取付け寸法の欄は取付互換アタッチメントの形名。取付けには長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.14・p.19）。内蔵オプションは使えず、FR-A800 用に替える。シーケンサリンクの MINI-S3（FR-EPC）に当たるものは無い（同 p.27）。No.147B の後継機種は FR-A500 シリーズだが、FR-A500 も生産終了のため、新しい置換え資料の FR-A800 を後継にした。",
     "specs": {
+      "ratedPowerKW": 7.5,
       "voltage": "3相200V",
       "voltClass": 200
     },
@@ -53216,7 +53874,7 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "電源電圧は置換え資料 BCN-C21002-164C p.14〜16「主回路端子の端子配列」の見出し（200V クラス）と、p.13 の電源端子 R・S・T（3相）。適用モータ容量の欄が無いので、適用モータ容量は登録していない（形名から読まない。D107）。定格出力電流・定格容量も資料に無い。",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-164C p.14〜16「主回路端子の端子配列」の見出し（200V クラス）と、p.13 の電源端子 R・S・T（3相）。定格出力電流・定格容量は資料に無いため未登録。",
         "checkedAt": "2026-12-20"
       }
     },
@@ -53248,10 +53906,12 @@
     "model": "FR-A220E-11K",
     "series": "FREQROL-A200E",
     "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-11kW-200V",
     "discontinued": true,
     "successorId": "INV_FRA820_11K",
     "note": "標準仕込み終了は 1999年10月末日、生産終了は 2000年4月末日、修理・部品供給は 2007年4月末日受付分まで（三菱電機「セールスとサービス No.147B」2026年10月改訂）。置換え資料の取付け寸法の欄は「同一寸法」。取付けには長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.14・p.19）。内蔵オプションは使えず、FR-A800 用に替える。シーケンサリンクの MINI-S3（FR-EPC）に当たるものは無い（同 p.27）。No.147B の後継機種は FR-A500 シリーズだが、FR-A500 も生産終了のため、新しい置換え資料の FR-A800 を後継にした。",
     "specs": {
+      "ratedPowerKW": 11,
       "voltage": "3相200V",
       "voltClass": 200
     },
@@ -53267,7 +53927,60 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "電源電圧は置換え資料 BCN-C21002-164C p.14〜16「主回路端子の端子配列」の見出し（200V クラス）と、p.13 の電源端子 R・S・T（3相）。適用モータ容量の欄が無いので、適用モータ容量は登録していない（形名から読まない。D107）。定格出力電流・定格容量も資料に無い。",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-164C p.14〜16「主回路端子の端子配列」の見出し（200V クラス）と、p.13 の電源端子 R・S・T（3相）。定格出力電流・定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A200EシリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-164C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A200EシリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-164C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf#page=22",
+        "page": "p.22〜25（PDF 22〜25）",
+        "section": "４．１．パラメータ一覧表",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA220E_15K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A220E-15K",
+    "series": "FREQROL-A200E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-15kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRA820_15K",
+    "note": "標準仕込み終了は 1999年10月末日、生産終了は 2000年4月末日、修理・部品供給は 2007年4月末日受付分まで（三菱電機「セールスとサービス No.147B」2026年10月改訂）。置換え資料の取付け寸法の欄は「同一寸法」。取付けには長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.14・p.19）。内蔵オプションは使えず、FR-A800 用に替える。シーケンサリンクの MINI-S3（FR-EPC）に当たるものは無い（同 p.27）。No.147B の後継機種は FR-A500 シリーズだが、FR-A500 も生産終了のため、新しい置換え資料の FR-A800 を後継にした。",
+    "specs": {
+      "ratedPowerKW": 15,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf",
+        "srcNote": "FREQROL-A200E シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-164C p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。この形名は「セールスとサービス No.147B」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/147/sales147b.pdf）の「標準仕込終了および生産終了当該機種一覧表」にもある。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A200E」の行（生産終了 2000年4月、修理・部品供給の対応 2007年4月、代替シリーズ FREQROL-A800、リニューアル資料 BCN-C21002-164）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-164C p.14〜16「主回路端子の端子配列」の見出し（200V クラス）と、p.13 の電源端子 R・S・T（3相）。定格出力電流・定格容量は資料に無いため未登録。",
         "checkedAt": "2026-12-20"
       }
     },
@@ -53299,6 +54012,7 @@
     "model": "FR-A220E-18.5K",
     "series": "FREQROL-A200E",
     "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-18.5kW-200V",
     "discontinued": true,
     "successorId": "INV_FRA820_18p5K",
     "replacementNote": {
@@ -53307,6 +54021,7 @@
     },
     "note": "標準仕込み終了は 1999年10月末日、生産終了は 2000年4月末日、修理・部品供給は 2007年4月末日受付分まで（三菱電機「セールスとサービス No.147B」2026年10月改訂）。置換え資料の取付け寸法の欄は取付互換アタッチメントの形名。取付けには長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.14・p.19）。内蔵オプションは使えず、FR-A800 用に替える。シーケンサリンクの MINI-S3（FR-EPC）に当たるものは無い（同 p.27）。No.147B の後継機種は FR-A500 シリーズだが、FR-A500 も生産終了のため、新しい置換え資料の FR-A800 を後継にした。",
     "specs": {
+      "ratedPowerKW": 18.5,
       "voltage": "3相200V",
       "voltClass": 200
     },
@@ -53322,7 +54037,64 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "電源電圧は置換え資料 BCN-C21002-164C p.14〜16「主回路端子の端子配列」の見出し（200V クラス）と、p.13 の電源端子 R・S・T（3相）。適用モータ容量の欄が無いので、適用モータ容量は登録していない（形名から読まない。D107）。定格出力電流・定格容量も資料に無い。",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-164C p.14〜16「主回路端子の端子配列」の見出し（200V クラス）と、p.13 の電源端子 R・S・T（3相）。定格出力電流・定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A200EシリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-164C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A200EシリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-164C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf#page=22",
+        "page": "p.22〜25（PDF 22〜25）",
+        "section": "４．１．パラメータ一覧表",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA220E_22K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A220E-22K",
+    "series": "FREQROL-A200E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-22kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRA820_22K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT04"
+    },
+    "note": "標準仕込み終了は 1999年10月末日、生産終了は 2000年4月末日、修理・部品供給は 2007年4月末日受付分まで（三菱電機「セールスとサービス No.147B」2026年10月改訂）。置換え資料の取付け寸法の欄は取付互換アタッチメントの形名。取付けには長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.14・p.19）。内蔵オプションは使えず、FR-A800 用に替える。シーケンサリンクの MINI-S3（FR-EPC）に当たるものは無い（同 p.27）。No.147B の後継機種は FR-A500 シリーズだが、FR-A500 も生産終了のため、新しい置換え資料の FR-A800 を後継にした。",
+    "specs": {
+      "ratedPowerKW": 22,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf",
+        "srcNote": "FREQROL-A200E シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-164C p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。この形名は「セールスとサービス No.147B」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/147/sales147b.pdf）の「標準仕込終了および生産終了当該機種一覧表」にもある。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A200E」の行（生産終了 2000年4月、修理・部品供給の対応 2007年4月、代替シリーズ FREQROL-A800、リニューアル資料 BCN-C21002-164）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-164C p.14〜16「主回路端子の端子配列」の見出し（200V クラス）と、p.13 の電源端子 R・S・T（3相）。定格出力電流・定格容量は資料に無いため未登録。",
         "checkedAt": "2026-12-20"
       }
     },
@@ -53354,10 +54126,12 @@
     "model": "FR-A220E-30K",
     "series": "FREQROL-A200E",
     "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-30kW-200V",
     "discontinued": true,
     "successorId": "INV_FRA820_30K",
     "note": "標準仕込み終了は 1999年10月末日、生産終了は 2000年4月末日、修理・部品供給は 2007年4月末日受付分まで（三菱電機「セールスとサービス No.147B」2026年10月改訂）。置換え資料の取付け寸法の欄は「同一寸法」。取付けには長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.14・p.19）。内蔵オプションは使えず、FR-A800 用に替える。シーケンサリンクの MINI-S3（FR-EPC）に当たるものは無い（同 p.27）。No.147B の後継機種は FR-A500 シリーズだが、FR-A500 も生産終了のため、新しい置換え資料の FR-A800 を後継にした。",
     "specs": {
+      "ratedPowerKW": 30,
       "voltage": "3相200V",
       "voltClass": 200
     },
@@ -53373,7 +54147,60 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "電源電圧は置換え資料 BCN-C21002-164C p.14〜16「主回路端子の端子配列」の見出し（200V クラス）と、p.13 の電源端子 R・S・T（3相）。適用モータ容量の欄が無いので、適用モータ容量は登録していない（形名から読まない。D107）。定格出力電流・定格容量も資料に無い。",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-164C p.14〜16「主回路端子の端子配列」の見出し（200V クラス）と、p.13 の電源端子 R・S・T（3相）。定格出力電流・定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A200EシリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-164C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A200EシリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-164C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf#page=22",
+        "page": "p.22〜25（PDF 22〜25）",
+        "section": "４．１．パラメータ一覧表",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA220E_37K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A220E-37K",
+    "series": "FREQROL-A200E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-37kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRA820_37K",
+    "note": "標準仕込み終了は 1999年10月末日、生産終了は 2000年4月末日、修理・部品供給は 2007年4月末日受付分まで（三菱電機「セールスとサービス No.147B」2026年10月改訂）。置換え資料の取付け寸法の欄は「同一寸法」。取付けには長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.14・p.19）。内蔵オプションは使えず、FR-A800 用に替える。シーケンサリンクの MINI-S3（FR-EPC）に当たるものは無い（同 p.27）。No.147B の後継機種は FR-A500 シリーズだが、FR-A500 も生産終了のため、新しい置換え資料の FR-A800 を後継にした。",
+    "specs": {
+      "ratedPowerKW": 37,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf",
+        "srcNote": "FREQROL-A200E シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-164C p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。この形名は「セールスとサービス No.147B」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/147/sales147b.pdf）の「標準仕込終了および生産終了当該機種一覧表」にもある。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A200E」の行（生産終了 2000年4月、修理・部品供給の対応 2007年4月、代替シリーズ FREQROL-A800、リニューアル資料 BCN-C21002-164）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-164C p.14〜16「主回路端子の端子配列」の見出し（200V クラス）と、p.13 の電源端子 R・S・T（3相）。定格出力電流・定格容量は資料に無いため未登録。",
         "checkedAt": "2026-12-20"
       }
     },
@@ -53405,10 +54232,12 @@
     "model": "FR-A220E-45K",
     "series": "FREQROL-A200E",
     "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-45kW-200V",
     "discontinued": true,
     "successorId": "INV_FRA820_45K",
     "note": "標準仕込み終了は 1999年10月末日、生産終了は 2000年4月末日、修理・部品供給は 2007年4月末日受付分まで（三菱電機「セールスとサービス No.147B」2026年10月改訂）。置換え資料の取付け寸法の欄は「同一寸法」。取付けには長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.14・p.19）。内蔵オプションは使えず、FR-A800 用に替える。シーケンサリンクの MINI-S3（FR-EPC）に当たるものは無い（同 p.27）。No.147B の後継機種は FR-A500 シリーズだが、FR-A500 も生産終了のため、新しい置換え資料の FR-A800 を後継にした。",
     "specs": {
+      "ratedPowerKW": 45,
       "voltage": "3相200V",
       "voltClass": 200
     },
@@ -53424,7 +54253,60 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "電源電圧は置換え資料 BCN-C21002-164C p.14〜16「主回路端子の端子配列」の見出し（200V クラス）と、p.13 の電源端子 R・S・T（3相）。適用モータ容量の欄が無いので、適用モータ容量は登録していない（形名から読まない。D107）。定格出力電流・定格容量も資料に無い。",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-164C p.14〜16「主回路端子の端子配列」の見出し（200V クラス）と、p.13 の電源端子 R・S・T（3相）。定格出力電流・定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A200EシリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-164C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A200EシリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-164C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf#page=22",
+        "page": "p.22〜25（PDF 22〜25）",
+        "section": "４．１．パラメータ一覧表",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA220E_55K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A220E-55K",
+    "series": "FREQROL-A200E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-55kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRA820_55K",
+    "note": "標準仕込み終了は 1999年10月末日、生産終了は 2000年4月末日、修理・部品供給は 2007年4月末日受付分まで（三菱電機「セールスとサービス No.147B」2026年10月改訂）。置換え資料の取付け寸法の欄は「同一寸法」。取付けには長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.14・p.19）。内蔵オプションは使えず、FR-A800 用に替える。シーケンサリンクの MINI-S3（FR-EPC）に当たるものは無い（同 p.27）。No.147B の後継機種は FR-A500 シリーズだが、FR-A500 も生産終了のため、新しい置換え資料の FR-A800 を後継にした。",
+    "specs": {
+      "ratedPowerKW": 55,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf",
+        "srcNote": "FREQROL-A200E シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-164C p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。この形名は「セールスとサービス No.147B」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/147/sales147b.pdf）の「標準仕込終了および生産終了当該機種一覧表」にもある。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A200E」の行（生産終了 2000年4月、修理・部品供給の対応 2007年4月、代替シリーズ FREQROL-A800、リニューアル資料 BCN-C21002-164）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-164C p.14〜16「主回路端子の端子配列」の見出し（200V クラス）と、p.13 の電源端子 R・S・T（3相）。定格出力電流・定格容量は資料に無いため未登録。",
         "checkedAt": "2026-12-20"
       }
     },
@@ -53456,6 +54338,7 @@
     "model": "FR-A240E-0.4K",
     "series": "FREQROL-A200E",
     "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-400V",
     "discontinued": true,
     "successorId": "INV_FRA840_0p4K",
     "replacementNote": {
@@ -53464,6 +54347,7 @@
     },
     "note": "標準仕込み終了は 1999年10月末日、生産終了は 2000年4月末日、修理・部品供給は 2007年4月末日受付分まで（三菱電機「セールスとサービス No.147B」2026年10月改訂）。置換え資料の取付け寸法の欄は取付互換アタッチメントの形名。取付けには長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.14・p.19）。内蔵オプションは使えず、FR-A800 用に替える。シーケンサリンクの MINI-S3（FR-EPC）に当たるものは無い（同 p.27）。No.147B の後継機種は FR-A500 シリーズだが、FR-A500 も生産終了のため、新しい置換え資料の FR-A800 を後継にした。",
     "specs": {
+      "ratedPowerKW": 0.4,
       "voltage": "3相400V",
       "voltClass": 400
     },
@@ -53479,7 +54363,7 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "電源電圧は置換え資料 BCN-C21002-164C p.17・18「主回路端子の端子配列」の見出し（400V クラス）と、p.13 の電源端子 R・S・T（3相）。適用モータ容量の欄が無いので、適用モータ容量は登録していない（形名から読まない。D107）。定格出力電流・定格容量も資料に無い。",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-164C p.17・18「主回路端子の端子配列」の見出し（400V クラス）と、p.13 の電源端子 R・S・T（3相）。定格出力電流・定格容量は資料に無いため未登録。",
         "checkedAt": "2026-12-20"
       }
     },
@@ -53511,6 +54395,7 @@
     "model": "FR-A240E-0.75K",
     "series": "FREQROL-A200E",
     "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-400V",
     "discontinued": true,
     "successorId": "INV_FRA840_0p75K",
     "replacementNote": {
@@ -53519,6 +54404,7 @@
     },
     "note": "標準仕込み終了は 1999年10月末日、生産終了は 2000年4月末日、修理・部品供給は 2007年4月末日受付分まで（三菱電機「セールスとサービス No.147B」2026年10月改訂）。置換え資料の取付け寸法の欄は取付互換アタッチメントの形名。取付けには長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.14・p.19）。内蔵オプションは使えず、FR-A800 用に替える。シーケンサリンクの MINI-S3（FR-EPC）に当たるものは無い（同 p.27）。No.147B の後継機種は FR-A500 シリーズだが、FR-A500 も生産終了のため、新しい置換え資料の FR-A800 を後継にした。",
     "specs": {
+      "ratedPowerKW": 0.75,
       "voltage": "3相400V",
       "voltClass": 400
     },
@@ -53534,7 +54420,235 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "電源電圧は置換え資料 BCN-C21002-164C p.17・18「主回路端子の端子配列」の見出し（400V クラス）と、p.13 の電源端子 R・S・T（3相）。適用モータ容量の欄が無いので、適用モータ容量は登録していない（形名から読まない。D107）。定格出力電流・定格容量も資料に無い。",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-164C p.17・18「主回路端子の端子配列」の見出し（400V クラス）と、p.13 の電源端子 R・S・T（3相）。定格出力電流・定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A200EシリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-164C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A200EシリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-164C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf#page=22",
+        "page": "p.22〜25（PDF 22〜25）",
+        "section": "４．１．パラメータ一覧表",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA240E_1p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A240E-1.5K",
+    "series": "FREQROL-A200E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRA840_1p5K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT02"
+    },
+    "note": "標準仕込み終了は 1999年10月末日、生産終了は 2000年4月末日、修理・部品供給は 2007年4月末日受付分まで（三菱電機「セールスとサービス No.147B」2026年10月改訂）。置換え資料の取付け寸法の欄は取付互換アタッチメントの形名。取付けには長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.14・p.19）。内蔵オプションは使えず、FR-A800 用に替える。シーケンサリンクの MINI-S3（FR-EPC）に当たるものは無い（同 p.27）。No.147B の後継機種は FR-A500 シリーズだが、FR-A500 も生産終了のため、新しい置換え資料の FR-A800 を後継にした。",
+    "specs": {
+      "ratedPowerKW": 1.5,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf",
+        "srcNote": "FREQROL-A200E シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-164C p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。この形名は「セールスとサービス No.147B」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/147/sales147b.pdf）の「標準仕込終了および生産終了当該機種一覧表」にもある。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A200E」の行（生産終了 2000年4月、修理・部品供給の対応 2007年4月、代替シリーズ FREQROL-A800、リニューアル資料 BCN-C21002-164）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-164C p.17・18「主回路端子の端子配列」の見出し（400V クラス）と、p.13 の電源端子 R・S・T（3相）。定格出力電流・定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A200EシリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-164C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A200EシリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-164C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf#page=22",
+        "page": "p.22〜25（PDF 22〜25）",
+        "section": "４．１．パラメータ一覧表",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA240E_2p2K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A240E-2.2K",
+    "series": "FREQROL-A200E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRA840_2p2K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT02"
+    },
+    "note": "標準仕込み終了は 1999年10月末日、生産終了は 2000年4月末日、修理・部品供給は 2007年4月末日受付分まで（三菱電機「セールスとサービス No.147B」2026年10月改訂）。置換え資料の取付け寸法の欄は取付互換アタッチメントの形名。取付けには長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.14・p.19）。内蔵オプションは使えず、FR-A800 用に替える。シーケンサリンクの MINI-S3（FR-EPC）に当たるものは無い（同 p.27）。No.147B の後継機種は FR-A500 シリーズだが、FR-A500 も生産終了のため、新しい置換え資料の FR-A800 を後継にした。",
+    "specs": {
+      "ratedPowerKW": 2.2,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf",
+        "srcNote": "FREQROL-A200E シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-164C p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。この形名は「セールスとサービス No.147B」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/147/sales147b.pdf）の「標準仕込終了および生産終了当該機種一覧表」にもある。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A200E」の行（生産終了 2000年4月、修理・部品供給の対応 2007年4月、代替シリーズ FREQROL-A800、リニューアル資料 BCN-C21002-164）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-164C p.17・18「主回路端子の端子配列」の見出し（400V クラス）と、p.13 の電源端子 R・S・T（3相）。定格出力電流・定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A200EシリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-164C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A200EシリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-164C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf#page=22",
+        "page": "p.22〜25（PDF 22〜25）",
+        "section": "４．１．パラメータ一覧表",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA240E_3p7K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A240E-3.7K",
+    "series": "FREQROL-A200E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-3.7kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRA840_3p7K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT02"
+    },
+    "note": "標準仕込み終了は 1999年10月末日、生産終了は 2000年4月末日、修理・部品供給は 2007年4月末日受付分まで（三菱電機「セールスとサービス No.147B」2026年10月改訂）。置換え資料の取付け寸法の欄は取付互換アタッチメントの形名。取付けには長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.14・p.19）。内蔵オプションは使えず、FR-A800 用に替える。シーケンサリンクの MINI-S3（FR-EPC）に当たるものは無い（同 p.27）。No.147B の後継機種は FR-A500 シリーズだが、FR-A500 も生産終了のため、新しい置換え資料の FR-A800 を後継にした。",
+    "specs": {
+      "ratedPowerKW": 3.7,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf",
+        "srcNote": "FREQROL-A200E シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-164C p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。この形名は「セールスとサービス No.147B」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/147/sales147b.pdf）の「標準仕込終了および生産終了当該機種一覧表」にもある。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A200E」の行（生産終了 2000年4月、修理・部品供給の対応 2007年4月、代替シリーズ FREQROL-A800、リニューアル資料 BCN-C21002-164）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-164C p.17・18「主回路端子の端子配列」の見出し（400V クラス）と、p.13 の電源端子 R・S・T（3相）。定格出力電流・定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A200EシリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-164C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A200EシリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-164C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf#page=22",
+        "page": "p.22〜25（PDF 22〜25）",
+        "section": "４．１．パラメータ一覧表",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA240E_5p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A240E-5.5K",
+    "series": "FREQROL-A200E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-5.5kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRA840_5p5K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT03"
+    },
+    "note": "標準仕込み終了は 1999年10月末日、生産終了は 2000年4月末日、修理・部品供給は 2007年4月末日受付分まで（三菱電機「セールスとサービス No.147B」2026年10月改訂）。置換え資料の取付け寸法の欄は取付互換アタッチメントの形名。取付けには長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.14・p.19）。内蔵オプションは使えず、FR-A800 用に替える。シーケンサリンクの MINI-S3（FR-EPC）に当たるものは無い（同 p.27）。No.147B の後継機種は FR-A500 シリーズだが、FR-A500 も生産終了のため、新しい置換え資料の FR-A800 を後継にした。",
+    "specs": {
+      "ratedPowerKW": 5.5,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf",
+        "srcNote": "FREQROL-A200E シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-164C p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。この形名は「セールスとサービス No.147B」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/147/sales147b.pdf）の「標準仕込終了および生産終了当該機種一覧表」にもある。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A200E」の行（生産終了 2000年4月、修理・部品供給の対応 2007年4月、代替シリーズ FREQROL-A800、リニューアル資料 BCN-C21002-164）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-164C p.17・18「主回路端子の端子配列」の見出し（400V クラス）と、p.13 の電源端子 R・S・T（3相）。定格出力電流・定格容量は資料に無いため未登録。",
         "checkedAt": "2026-12-20"
       }
     },
@@ -53566,6 +54680,7 @@
     "model": "FR-A240E-7.5K",
     "series": "FREQROL-A200E",
     "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-7.5kW-400V",
     "discontinued": true,
     "successorId": "INV_FRA840_7p5K",
     "replacementNote": {
@@ -53574,6 +54689,7 @@
     },
     "note": "標準仕込み終了は 1999年10月末日、生産終了は 2000年4月末日、修理・部品供給は 2007年4月末日受付分まで（三菱電機「セールスとサービス No.147B」2026年10月改訂）。置換え資料の取付け寸法の欄は取付互換アタッチメントの形名。取付けには長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.14・p.19）。内蔵オプションは使えず、FR-A800 用に替える。シーケンサリンクの MINI-S3（FR-EPC）に当たるものは無い（同 p.27）。No.147B の後継機種は FR-A500 シリーズだが、FR-A500 も生産終了のため、新しい置換え資料の FR-A800 を後継にした。",
     "specs": {
+      "ratedPowerKW": 7.5,
       "voltage": "3相400V",
       "voltClass": 400
     },
@@ -53589,7 +54705,7 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "電源電圧は置換え資料 BCN-C21002-164C p.17・18「主回路端子の端子配列」の見出し（400V クラス）と、p.13 の電源端子 R・S・T（3相）。適用モータ容量の欄が無いので、適用モータ容量は登録していない（形名から読まない。D107）。定格出力電流・定格容量も資料に無い。",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-164C p.17・18「主回路端子の端子配列」の見出し（400V クラス）と、p.13 の電源端子 R・S・T（3相）。定格出力電流・定格容量は資料に無いため未登録。",
         "checkedAt": "2026-12-20"
       }
     },
@@ -53621,6 +54737,7 @@
     "model": "FR-A240E-11K",
     "series": "FREQROL-A200E",
     "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-11kW-400V",
     "discontinued": true,
     "successorId": "INV_FRA840_11K",
     "replacementNote": {
@@ -53629,6 +54746,7 @@
     },
     "note": "標準仕込み終了は 1999年10月末日、生産終了は 2000年4月末日、修理・部品供給は 2007年4月末日受付分まで（三菱電機「セールスとサービス No.147B」2026年10月改訂）。置換え資料の取付け寸法の欄は取付互換アタッチメントの形名。取付けには長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.14・p.19）。内蔵オプションは使えず、FR-A800 用に替える。シーケンサリンクの MINI-S3（FR-EPC）に当たるものは無い（同 p.27）。No.147B の後継機種は FR-A500 シリーズだが、FR-A500 も生産終了のため、新しい置換え資料の FR-A800 を後継にした。",
     "specs": {
+      "ratedPowerKW": 11,
       "voltage": "3相400V",
       "voltClass": 400
     },
@@ -53644,7 +54762,64 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "電源電圧は置換え資料 BCN-C21002-164C p.17・18「主回路端子の端子配列」の見出し（400V クラス）と、p.13 の電源端子 R・S・T（3相）。適用モータ容量の欄が無いので、適用モータ容量は登録していない（形名から読まない。D107）。定格出力電流・定格容量も資料に無い。",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-164C p.17・18「主回路端子の端子配列」の見出し（400V クラス）と、p.13 の電源端子 R・S・T（3相）。定格出力電流・定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A200EシリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-164C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A200EシリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-164C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf#page=22",
+        "page": "p.22〜25（PDF 22〜25）",
+        "section": "４．１．パラメータ一覧表",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA240E_15K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A240E-15K",
+    "series": "FREQROL-A200E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-15kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRA840_15K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-AAT24"
+    },
+    "note": "標準仕込み終了は 1999年10月末日、生産終了は 2000年4月末日、修理・部品供給は 2007年4月末日受付分まで（三菱電機「セールスとサービス No.147B」2026年10月改訂）。置換え資料の取付け寸法の欄は取付互換アタッチメントの形名。取付けには長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.14・p.19）。内蔵オプションは使えず、FR-A800 用に替える。シーケンサリンクの MINI-S3（FR-EPC）に当たるものは無い（同 p.27）。No.147B の後継機種は FR-A500 シリーズだが、FR-A500 も生産終了のため、新しい置換え資料の FR-A800 を後継にした。",
+    "specs": {
+      "ratedPowerKW": 15,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf",
+        "srcNote": "FREQROL-A200E シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-164C p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。この形名は「セールスとサービス No.147B」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/147/sales147b.pdf）の「標準仕込終了および生産終了当該機種一覧表」にもある。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A200E」の行（生産終了 2000年4月、修理・部品供給の対応 2007年4月、代替シリーズ FREQROL-A800、リニューアル資料 BCN-C21002-164）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-164C p.17・18「主回路端子の端子配列」の見出し（400V クラス）と、p.13 の電源端子 R・S・T（3相）。定格出力電流・定格容量は資料に無いため未登録。",
         "checkedAt": "2026-12-20"
       }
     },
@@ -53676,6 +54851,7 @@
     "model": "FR-A240E-18.5K",
     "series": "FREQROL-A200E",
     "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-18.5kW-400V",
     "discontinued": true,
     "successorId": "INV_FRA840_18p5K",
     "replacementNote": {
@@ -53684,6 +54860,7 @@
     },
     "note": "標準仕込み終了は 1999年10月末日、生産終了は 2000年4月末日、修理・部品供給は 2007年4月末日受付分まで（三菱電機「セールスとサービス No.147B」2026年10月改訂）。置換え資料の取付け寸法の欄は取付互換アタッチメントの形名。取付けには長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.14・p.19）。内蔵オプションは使えず、FR-A800 用に替える。シーケンサリンクの MINI-S3（FR-EPC）に当たるものは無い（同 p.27）。No.147B の後継機種は FR-A500 シリーズだが、FR-A500 も生産終了のため、新しい置換え資料の FR-A800 を後継にした。",
     "specs": {
+      "ratedPowerKW": 18.5,
       "voltage": "3相400V",
       "voltClass": 400
     },
@@ -53699,7 +54876,64 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "電源電圧は置換え資料 BCN-C21002-164C p.17・18「主回路端子の端子配列」の見出し（400V クラス）と、p.13 の電源端子 R・S・T（3相）。適用モータ容量の欄が無いので、適用モータ容量は登録していない（形名から読まない。D107）。定格出力電流・定格容量も資料に無い。",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-164C p.17・18「主回路端子の端子配列」の見出し（400V クラス）と、p.13 の電源端子 R・S・T（3相）。定格出力電流・定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A200EシリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-164C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A200EシリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-164C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf#page=22",
+        "page": "p.22〜25（PDF 22〜25）",
+        "section": "４．１．パラメータ一覧表",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA240E_22K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A240E-22K",
+    "series": "FREQROL-A200E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-22kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRA840_22K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT04"
+    },
+    "note": "標準仕込み終了は 1999年10月末日、生産終了は 2000年4月末日、修理・部品供給は 2007年4月末日受付分まで（三菱電機「セールスとサービス No.147B」2026年10月改訂）。置換え資料の取付け寸法の欄は取付互換アタッチメントの形名。取付けには長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.14・p.19）。内蔵オプションは使えず、FR-A800 用に替える。シーケンサリンクの MINI-S3（FR-EPC）に当たるものは無い（同 p.27）。No.147B の後継機種は FR-A500 シリーズだが、FR-A500 も生産終了のため、新しい置換え資料の FR-A800 を後継にした。",
+    "specs": {
+      "ratedPowerKW": 22,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf",
+        "srcNote": "FREQROL-A200E シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-164C p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。この形名は「セールスとサービス No.147B」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/147/sales147b.pdf）の「標準仕込終了および生産終了当該機種一覧表」にもある。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A200E」の行（生産終了 2000年4月、修理・部品供給の対応 2007年4月、代替シリーズ FREQROL-A800、リニューアル資料 BCN-C21002-164）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-164C p.17・18「主回路端子の端子配列」の見出し（400V クラス）と、p.13 の電源端子 R・S・T（3相）。定格出力電流・定格容量は資料に無いため未登録。",
         "checkedAt": "2026-12-20"
       }
     },
@@ -53731,10 +54965,12 @@
     "model": "FR-A240E-30K",
     "series": "FREQROL-A200E",
     "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-30kW-400V",
     "discontinued": true,
     "successorId": "INV_FRA840_30K",
     "note": "標準仕込み終了は 1999年10月末日、生産終了は 2000年4月末日、修理・部品供給は 2007年4月末日受付分まで（三菱電機「セールスとサービス No.147B」2026年10月改訂）。置換え資料の取付け寸法の欄は「同一寸法」。取付けには長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.14・p.19）。内蔵オプションは使えず、FR-A800 用に替える。シーケンサリンクの MINI-S3（FR-EPC）に当たるものは無い（同 p.27）。No.147B の後継機種は FR-A500 シリーズだが、FR-A500 も生産終了のため、新しい置換え資料の FR-A800 を後継にした。",
     "specs": {
+      "ratedPowerKW": 30,
       "voltage": "3相400V",
       "voltClass": 400
     },
@@ -53750,7 +54986,60 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "電源電圧は置換え資料 BCN-C21002-164C p.17・18「主回路端子の端子配列」の見出し（400V クラス）と、p.13 の電源端子 R・S・T（3相）。適用モータ容量の欄が無いので、適用モータ容量は登録していない（形名から読まない。D107）。定格出力電流・定格容量も資料に無い。",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-164C p.17・18「主回路端子の端子配列」の見出し（400V クラス）と、p.13 の電源端子 R・S・T（3相）。定格出力電流・定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A200EシリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-164C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A200EシリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-164C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf#page=22",
+        "page": "p.22〜25（PDF 22〜25）",
+        "section": "４．１．パラメータ一覧表",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA240E_37K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A240E-37K",
+    "series": "FREQROL-A200E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-37kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRA840_37K",
+    "note": "標準仕込み終了は 1999年10月末日、生産終了は 2000年4月末日、修理・部品供給は 2007年4月末日受付分まで（三菱電機「セールスとサービス No.147B」2026年10月改訂）。置換え資料の取付け寸法の欄は「同一寸法」。取付けには長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.14・p.19）。内蔵オプションは使えず、FR-A800 用に替える。シーケンサリンクの MINI-S3（FR-EPC）に当たるものは無い（同 p.27）。No.147B の後継機種は FR-A500 シリーズだが、FR-A500 も生産終了のため、新しい置換え資料の FR-A800 を後継にした。",
+    "specs": {
+      "ratedPowerKW": 37,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf",
+        "srcNote": "FREQROL-A200E シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-164C p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。この形名は「セールスとサービス No.147B」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/147/sales147b.pdf）の「標準仕込終了および生産終了当該機種一覧表」にもある。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A200E」の行（生産終了 2000年4月、修理・部品供給の対応 2007年4月、代替シリーズ FREQROL-A800、リニューアル資料 BCN-C21002-164）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-164C p.17・18「主回路端子の端子配列」の見出し（400V クラス）と、p.13 の電源端子 R・S・T（3相）。定格出力電流・定格容量は資料に無いため未登録。",
         "checkedAt": "2026-12-20"
       }
     },
@@ -53782,10 +55071,12 @@
     "model": "FR-A240E-45K",
     "series": "FREQROL-A200E",
     "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-45kW-400V",
     "discontinued": true,
     "successorId": "INV_FRA840_45K",
     "note": "標準仕込み終了は 1999年10月末日、生産終了は 2000年4月末日、修理・部品供給は 2007年4月末日受付分まで（三菱電機「セールスとサービス No.147B」2026年10月改訂）。置換え資料の取付け寸法の欄は「同一寸法」。取付けには長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.14・p.19）。内蔵オプションは使えず、FR-A800 用に替える。シーケンサリンクの MINI-S3（FR-EPC）に当たるものは無い（同 p.27）。No.147B の後継機種は FR-A500 シリーズだが、FR-A500 も生産終了のため、新しい置換え資料の FR-A800 を後継にした。",
     "specs": {
+      "ratedPowerKW": 45,
       "voltage": "3相400V",
       "voltClass": 400
     },
@@ -53801,7 +55092,64 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "電源電圧は置換え資料 BCN-C21002-164C p.17・18「主回路端子の端子配列」の見出し（400V クラス）と、p.13 の電源端子 R・S・T（3相）。適用モータ容量の欄が無いので、適用モータ容量は登録していない（形名から読まない。D107）。定格出力電流・定格容量も資料に無い。",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-164C p.17・18「主回路端子の端子配列」の見出し（400V クラス）と、p.13 の電源端子 R・S・T（3相）。定格出力電流・定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A200EシリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-164C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A200EシリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-164C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf#page=22",
+        "page": "p.22〜25（PDF 22〜25）",
+        "section": "４．１．パラメータ一覧表",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA240E_55K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A240E-55K",
+    "series": "FREQROL-A200E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-55kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRA840_55K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT05"
+    },
+    "note": "標準仕込み終了は 1999年10月末日、生産終了は 2000年4月末日、修理・部品供給は 2007年4月末日受付分まで（三菱電機「セールスとサービス No.147B」2026年10月改訂）。置換え資料の取付け寸法の欄は取付互換アタッチメントの形名。取付けには長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.14・p.19）。内蔵オプションは使えず、FR-A800 用に替える。シーケンサリンクの MINI-S3（FR-EPC）に当たるものは無い（同 p.27）。No.147B の後継機種は FR-A500 シリーズだが、FR-A500 も生産終了のため、新しい置換え資料の FR-A800 を後継にした。",
+    "specs": {
+      "ratedPowerKW": 55,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-164j/bcn-c21002-164c.pdf",
+        "srcNote": "FREQROL-A200E シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-164C p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。この形名は「セールスとサービス No.147B」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/147/sales147b.pdf）の「標準仕込終了および生産終了当該機種一覧表」にもある。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A200E」の行（生産終了 2000年4月、修理・部品供給の対応 2007年4月、代替シリーズ FREQROL-A800、リニューアル資料 BCN-C21002-164）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-164C p.17・18「主回路端子の端子配列」の見出し（400V クラス）と、p.13 の電源端子 R・S・T（3相）。定格出力電流・定格容量は資料に無いため未登録。",
         "checkedAt": "2026-12-20"
       }
     },
@@ -53833,6 +55181,7 @@
     "model": "FR-Z220-0.4K",
     "series": "FREQROL-Z200",
     "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-200V",
     "discontinued": true,
     "successorId": "INV_FRA820_0p4K",
     "replacementNote": {
@@ -53841,6 +55190,7 @@
     },
     "note": "生産終了は 1996年6月、修理・部品供給の対応は 2003年4月まで（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の FREQROL-Z200 の行）。取付け寸法が違い、資料は取付互換アタッチメントを使うとしている。取付けには必要に応じて長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.10・p.15）。FR-A800 に S200・R200 端子は無い（同 p.9）。パラメータは番号や設定値が違うものがあるので、資料に従って設定し直す（同 p.18）。",
     "specs": {
+      "ratedPowerKW": 0.4,
       "voltage": "3相200V",
       "voltClass": 200
     },
@@ -53856,7 +55206,7 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "電源電圧は置換え資料 BCN-C21002-193 p.2 の「電源電圧」欄（3 相 200V）。適用モータ容量の欄が無いので、適用モータ容量は登録していない（形名から読まない。D107）。定格出力電流・定格容量も資料に無い。",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-193 p.2 の「電源電圧」欄（3 相 200V）。定格出力電流・定格容量は資料に無いため未登録。",
         "checkedAt": "2026-12-20"
       }
     },
@@ -53888,6 +55238,7 @@
     "model": "FR-Z220-0.75K",
     "series": "FREQROL-Z200",
     "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-200V",
     "discontinued": true,
     "successorId": "INV_FRA820_0p75K",
     "replacementNote": {
@@ -53896,6 +55247,7 @@
     },
     "note": "生産終了は 1996年6月、修理・部品供給の対応は 2003年4月まで（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の FREQROL-Z200 の行）。取付け寸法が違い、資料は取付互換アタッチメントを使うとしている。取付けには必要に応じて長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.10・p.15）。FR-A800 に S200・R200 端子は無い（同 p.9）。パラメータは番号や設定値が違うものがあるので、資料に従って設定し直す（同 p.18）。",
     "specs": {
+      "ratedPowerKW": 0.75,
       "voltage": "3相200V",
       "voltClass": 200
     },
@@ -53911,7 +55263,235 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "電源電圧は置換え資料 BCN-C21002-193 p.2 の「電源電圧」欄（3 相 200V）。適用モータ容量の欄が無いので、適用モータ容量は登録していない（形名から読まない。D107）。定格出力電流・定格容量も資料に無い。",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-193 p.2 の「電源電圧」欄（3 相 200V）。定格出力電流・定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-Z200シリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-193",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf#page=9",
+        "page": "p.9（PDF 9）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-Z200シリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-193",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf#page=18",
+        "page": "p.18〜20（PDF 18〜20）",
+        "section": "４．パラメータ（パラメータ一覧表）",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRZ220_1p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-Z220-1.5K",
+    "series": "FREQROL-Z200",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRA820_1p5K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-AAT01"
+    },
+    "note": "生産終了は 1996年6月、修理・部品供給の対応は 2003年4月まで（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の FREQROL-Z200 の行）。取付け寸法が違い、資料は取付互換アタッチメントを使うとしている。取付けには必要に応じて長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.10・p.15）。FR-A800 に S200・R200 端子は無い（同 p.9）。パラメータは番号や設定値が違うものがあるので、資料に従って設定し直す（同 p.18）。",
+    "specs": {
+      "ratedPowerKW": 1.5,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf",
+        "srcNote": "FREQROL-Z200 シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-193 p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-Z200」の行（生産終了 1996年6月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-A800、リニューアル資料 BCN-C21002-193）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-193 p.2 の「電源電圧」欄（3 相 200V）。定格出力電流・定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-Z200シリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-193",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf#page=9",
+        "page": "p.9（PDF 9）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-Z200シリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-193",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf#page=18",
+        "page": "p.18〜20（PDF 18〜20）",
+        "section": "４．パラメータ（パラメータ一覧表）",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRZ220_2p2K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-Z220-2.2K",
+    "series": "FREQROL-Z200",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRA820_2p2K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-AAT01"
+    },
+    "note": "生産終了は 1996年6月、修理・部品供給の対応は 2003年4月まで（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の FREQROL-Z200 の行）。取付け寸法が違い、資料は取付互換アタッチメントを使うとしている。取付けには必要に応じて長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.10・p.15）。FR-A800 に S200・R200 端子は無い（同 p.9）。パラメータは番号や設定値が違うものがあるので、資料に従って設定し直す（同 p.18）。",
+    "specs": {
+      "ratedPowerKW": 2.2,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf",
+        "srcNote": "FREQROL-Z200 シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-193 p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-Z200」の行（生産終了 1996年6月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-A800、リニューアル資料 BCN-C21002-193）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-193 p.2 の「電源電圧」欄（3 相 200V）。定格出力電流・定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-Z200シリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-193",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf#page=9",
+        "page": "p.9（PDF 9）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-Z200シリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-193",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf#page=18",
+        "page": "p.18〜20（PDF 18〜20）",
+        "section": "４．パラメータ（パラメータ一覧表）",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRZ220_3p7K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-Z220-3.7K",
+    "series": "FREQROL-Z200",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-3.7kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRA820_3p7K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-AAT01"
+    },
+    "note": "生産終了は 1996年6月、修理・部品供給の対応は 2003年4月まで（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の FREQROL-Z200 の行）。取付け寸法が違い、資料は取付互換アタッチメントを使うとしている。取付けには必要に応じて長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.10・p.15）。FR-A800 に S200・R200 端子は無い（同 p.9）。パラメータは番号や設定値が違うものがあるので、資料に従って設定し直す（同 p.18）。",
+    "specs": {
+      "ratedPowerKW": 3.7,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf",
+        "srcNote": "FREQROL-Z200 シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-193 p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-Z200」の行（生産終了 1996年6月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-A800、リニューアル資料 BCN-C21002-193）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-193 p.2 の「電源電圧」欄（3 相 200V）。定格出力電流・定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-Z200シリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-193",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf#page=9",
+        "page": "p.9（PDF 9）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-Z200シリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-193",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf#page=18",
+        "page": "p.18〜20（PDF 18〜20）",
+        "section": "４．パラメータ（パラメータ一覧表）",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRZ220_5p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-Z220-5.5K",
+    "series": "FREQROL-Z200",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-5.5kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRA820_5p5K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-AAT02"
+    },
+    "note": "生産終了は 1996年6月、修理・部品供給の対応は 2003年4月まで（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の FREQROL-Z200 の行）。取付け寸法が違い、資料は取付互換アタッチメントを使うとしている。取付けには必要に応じて長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.10・p.15）。FR-A800 に S200・R200 端子は無い（同 p.9）。パラメータは番号や設定値が違うものがあるので、資料に従って設定し直す（同 p.18）。",
+    "specs": {
+      "ratedPowerKW": 5.5,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf",
+        "srcNote": "FREQROL-Z200 シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-193 p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-Z200」の行（生産終了 1996年6月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-A800、リニューアル資料 BCN-C21002-193）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-193 p.2 の「電源電圧」欄（3 相 200V）。定格出力電流・定格容量は資料に無いため未登録。",
         "checkedAt": "2026-12-20"
       }
     },
@@ -53943,6 +55523,7 @@
     "model": "FR-Z220-7.5K",
     "series": "FREQROL-Z200",
     "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-7.5kW-200V",
     "discontinued": true,
     "successorId": "INV_FRA820_7p5K",
     "replacementNote": {
@@ -53951,6 +55532,7 @@
     },
     "note": "生産終了は 1996年6月、修理・部品供給の対応は 2003年4月まで（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の FREQROL-Z200 の行）。取付け寸法が違い、資料は取付互換アタッチメントを使うとしている。取付けには必要に応じて長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.10・p.15）。FR-A800 に S200・R200 端子は無い（同 p.9）。パラメータは番号や設定値が違うものがあるので、資料に従って設定し直す（同 p.18）。",
     "specs": {
+      "ratedPowerKW": 7.5,
       "voltage": "3相200V",
       "voltClass": 200
     },
@@ -53966,7 +55548,7 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "電源電圧は置換え資料 BCN-C21002-193 p.2 の「電源電圧」欄（3 相 200V）。適用モータ容量の欄が無いので、適用モータ容量は登録していない（形名から読まない。D107）。定格出力電流・定格容量も資料に無い。",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-193 p.2 の「電源電圧」欄（3 相 200V）。定格出力電流・定格容量は資料に無いため未登録。",
         "checkedAt": "2026-12-20"
       }
     },
@@ -53998,6 +55580,7 @@
     "model": "FR-Z220-11K",
     "series": "FREQROL-Z200",
     "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-11kW-200V",
     "discontinued": true,
     "successorId": "INV_FRA820_11K",
     "replacementNote": {
@@ -54006,6 +55589,7 @@
     },
     "note": "生産終了は 1996年6月、修理・部品供給の対応は 2003年4月まで（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の FREQROL-Z200 の行）。取付け寸法が違い、資料は取付互換アタッチメントを使うとしている。取付けには必要に応じて長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.10・p.15）。FR-A800 に S200・R200 端子は無い（同 p.9）。パラメータは番号や設定値が違うものがあるので、資料に従って設定し直す（同 p.18）。",
     "specs": {
+      "ratedPowerKW": 11,
       "voltage": "3相200V",
       "voltClass": 200
     },
@@ -54021,7 +55605,121 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "電源電圧は置換え資料 BCN-C21002-193 p.2 の「電源電圧」欄（3 相 200V）。適用モータ容量の欄が無いので、適用モータ容量は登録していない（形名から読まない。D107）。定格出力電流・定格容量も資料に無い。",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-193 p.2 の「電源電圧」欄（3 相 200V）。定格出力電流・定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-Z200シリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-193",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf#page=9",
+        "page": "p.9（PDF 9）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-Z200シリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-193",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf#page=18",
+        "page": "p.18〜20（PDF 18〜20）",
+        "section": "４．パラメータ（パラメータ一覧表）",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRZ220_15K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-Z220-15K",
+    "series": "FREQROL-Z200",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-15kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRA820_15K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-AAT03"
+    },
+    "note": "生産終了は 1996年6月、修理・部品供給の対応は 2003年4月まで（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の FREQROL-Z200 の行）。取付け寸法が違い、資料は取付互換アタッチメントを使うとしている。取付けには必要に応じて長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.10・p.15）。FR-A800 に S200・R200 端子は無い（同 p.9）。パラメータは番号や設定値が違うものがあるので、資料に従って設定し直す（同 p.18）。",
+    "specs": {
+      "ratedPowerKW": 15,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf",
+        "srcNote": "FREQROL-Z200 シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-193 p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-Z200」の行（生産終了 1996年6月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-A800、リニューアル資料 BCN-C21002-193）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-193 p.2 の「電源電圧」欄（3 相 200V）。定格出力電流・定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-Z200シリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-193",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf#page=9",
+        "page": "p.9（PDF 9）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-Z200シリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-193",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf#page=18",
+        "page": "p.18〜20（PDF 18〜20）",
+        "section": "４．パラメータ（パラメータ一覧表）",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRZ220_22K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-Z220-22K",
+    "series": "FREQROL-Z200",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-22kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRA820_22K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-AAT04"
+    },
+    "note": "置換え資料 p.2 は、この形名の置換えに FR-A820-18.5K と FR-A820-22K の2つを並べている（どちらを選ぶかの条件は書かれていない）。旧形と同じ容量の FR-A820-22K を後継にした。生産終了は 1996年6月、修理・部品供給の対応は 2003年4月まで（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の FREQROL-Z200 の行）。取付け寸法が違い、資料は取付互換アタッチメントを使うとしている。取付けには必要に応じて長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.10・p.15）。FR-A800 に S200・R200 端子は無い（同 p.9）。パラメータは番号や設定値が違うものがあるので、資料に従って設定し直す（同 p.18）。",
+    "specs": {
+      "ratedPowerKW": 22,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf",
+        "srcNote": "FREQROL-Z200 シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-193 p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-Z200」の行（生産終了 1996年6月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-A800、リニューアル資料 BCN-C21002-193）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-193 p.2 の「電源電圧」欄（3 相 200V）。定格出力電流・定格容量は資料に無いため未登録。",
         "checkedAt": "2026-12-20"
       }
     },
@@ -54053,6 +55751,7 @@
     "model": "FR-Z220-30K",
     "series": "FREQROL-Z200",
     "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-30kW-200V",
     "discontinued": true,
     "successorId": "INV_FRA820_30K",
     "replacementNote": {
@@ -54061,6 +55760,7 @@
     },
     "note": "生産終了は 1996年6月、修理・部品供給の対応は 2003年4月まで（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の FREQROL-Z200 の行）。取付け寸法が違い、資料は取付互換アタッチメントを使うとしている。取付けには必要に応じて長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.10・p.15）。FR-A800 に S200・R200 端子は無い（同 p.9）。パラメータは番号や設定値が違うものがあるので、資料に従って設定し直す（同 p.18）。",
     "specs": {
+      "ratedPowerKW": 30,
       "voltage": "3相200V",
       "voltClass": 200
     },
@@ -54076,7 +55776,64 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "電源電圧は置換え資料 BCN-C21002-193 p.2 の「電源電圧」欄（3 相 200V）。適用モータ容量の欄が無いので、適用モータ容量は登録していない（形名から読まない。D107）。定格出力電流・定格容量も資料に無い。",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-193 p.2 の「電源電圧」欄（3 相 200V）。定格出力電流・定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-Z200シリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-193",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf#page=9",
+        "page": "p.9（PDF 9）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-Z200シリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-193",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf#page=18",
+        "page": "p.18〜20（PDF 18〜20）",
+        "section": "４．パラメータ（パラメータ一覧表）",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRZ220_37K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-Z220-37K",
+    "series": "FREQROL-Z200",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-37kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRA820_37K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-AAT06"
+    },
+    "note": "生産終了は 1996年6月、修理・部品供給の対応は 2003年4月まで（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の FREQROL-Z200 の行）。取付け寸法が違い、資料は取付互換アタッチメントを使うとしている。取付けには必要に応じて長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.10・p.15）。FR-A800 に S200・R200 端子は無い（同 p.9）。パラメータは番号や設定値が違うものがあるので、資料に従って設定し直す（同 p.18）。",
+    "specs": {
+      "ratedPowerKW": 37,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf",
+        "srcNote": "FREQROL-Z200 シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-193 p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-Z200」の行（生産終了 1996年6月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-A800、リニューアル資料 BCN-C21002-193）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-193 p.2 の「電源電圧」欄（3 相 200V）。定格出力電流・定格容量は資料に無いため未登録。",
         "checkedAt": "2026-12-20"
       }
     },
@@ -54108,6 +55865,7 @@
     "model": "FR-Z220-45K",
     "series": "FREQROL-Z200",
     "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-45kW-200V",
     "discontinued": true,
     "successorId": "INV_FRA820_45K",
     "replacementNote": {
@@ -54116,6 +55874,7 @@
     },
     "note": "生産終了は 1996年6月、修理・部品供給の対応は 2003年4月まで（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の FREQROL-Z200 の行）。取付け寸法が違い、資料は取付互換アタッチメントを使うとしている。取付けには必要に応じて長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.10・p.15）。FR-A800 に S200・R200 端子は無い（同 p.9）。パラメータは番号や設定値が違うものがあるので、資料に従って設定し直す（同 p.18）。",
     "specs": {
+      "ratedPowerKW": 45,
       "voltage": "3相200V",
       "voltClass": 200
     },
@@ -54131,7 +55890,292 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "電源電圧は置換え資料 BCN-C21002-193 p.2 の「電源電圧」欄（3 相 200V）。適用モータ容量の欄が無いので、適用モータ容量は登録していない（形名から読まない。D107）。定格出力電流・定格容量も資料に無い。",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-193 p.2 の「電源電圧」欄（3 相 200V）。定格出力電流・定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-Z200シリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-193",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf#page=9",
+        "page": "p.9（PDF 9）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-Z200シリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-193",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf#page=18",
+        "page": "p.18〜20（PDF 18〜20）",
+        "section": "４．パラメータ（パラメータ一覧表）",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRZ220_55K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-Z220-55K",
+    "series": "FREQROL-Z200",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-55kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRA820_55K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-AAT07"
+    },
+    "note": "生産終了は 1996年6月、修理・部品供給の対応は 2003年4月まで（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の FREQROL-Z200 の行）。取付け寸法が違い、資料は取付互換アタッチメントを使うとしている。取付けには必要に応じて長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.10・p.15）。FR-A800 に S200・R200 端子は無い（同 p.9）。パラメータは番号や設定値が違うものがあるので、資料に従って設定し直す（同 p.18）。",
+    "specs": {
+      "ratedPowerKW": 55,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf",
+        "srcNote": "FREQROL-Z200 シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-193 p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-Z200」の行（生産終了 1996年6月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-A800、リニューアル資料 BCN-C21002-193）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-193 p.2 の「電源電圧」欄（3 相 200V）。定格出力電流・定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-Z200シリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-193",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf#page=9",
+        "page": "p.9（PDF 9）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-Z200シリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-193",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf#page=18",
+        "page": "p.18〜20（PDF 18〜20）",
+        "section": "４．パラメータ（パラメータ一覧表）",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRZ240_2p2K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-Z240-2.2K",
+    "series": "FREQROL-Z200",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRA840_2p2K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-AAT02"
+    },
+    "note": "生産終了は 1996年6月、修理・部品供給の対応は 2003年4月まで（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の FREQROL-Z200 の行）。取付け寸法が違い、資料は取付互換アタッチメントを使うとしている。取付けには必要に応じて長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.10・p.15）。FR-A800 に S200・R200 端子は無い（同 p.9）。パラメータは番号や設定値が違うものがあるので、資料に従って設定し直す（同 p.18）。",
+    "specs": {
+      "ratedPowerKW": 2.2,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf",
+        "srcNote": "FREQROL-Z200 シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-193 p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-Z200」の行（生産終了 1996年6月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-A800、リニューアル資料 BCN-C21002-193）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-193 p.2 の「電源電圧」欄（3 相 400V）。定格出力電流・定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-Z200シリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-193",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf#page=9",
+        "page": "p.9（PDF 9）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-Z200シリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-193",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf#page=18",
+        "page": "p.18〜20（PDF 18〜20）",
+        "section": "４．パラメータ（パラメータ一覧表）",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRZ240_3p7K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-Z240-3.7K",
+    "series": "FREQROL-Z200",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-3.7kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRA840_3p7K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-AAT02"
+    },
+    "note": "生産終了は 1996年6月、修理・部品供給の対応は 2003年4月まで（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の FREQROL-Z200 の行）。取付け寸法が違い、資料は取付互換アタッチメントを使うとしている。取付けには必要に応じて長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.10・p.15）。FR-A800 に S200・R200 端子は無い（同 p.9）。パラメータは番号や設定値が違うものがあるので、資料に従って設定し直す（同 p.18）。",
+    "specs": {
+      "ratedPowerKW": 3.7,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf",
+        "srcNote": "FREQROL-Z200 シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-193 p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-Z200」の行（生産終了 1996年6月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-A800、リニューアル資料 BCN-C21002-193）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-193 p.2 の「電源電圧」欄（3 相 400V）。定格出力電流・定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-Z200シリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-193",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf#page=9",
+        "page": "p.9（PDF 9）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-Z200シリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-193",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf#page=18",
+        "page": "p.18〜20（PDF 18〜20）",
+        "section": "４．パラメータ（パラメータ一覧表）",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRZ240_22K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-Z240-22K",
+    "series": "FREQROL-Z200",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-22kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRA840_22K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-AAT04"
+    },
+    "note": "置換え資料 p.2 は、この形名の置換えに FR-A840-18.5K と FR-A840-22K の2つを並べている（どちらを選ぶかの条件は書かれていない）。旧形と同じ容量の FR-A840-22K を後継にした。生産終了は 1996年6月、修理・部品供給の対応は 2003年4月まで（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の FREQROL-Z200 の行）。取付け寸法が違い、資料は取付互換アタッチメントを使うとしている。取付けには必要に応じて長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.10・p.15）。FR-A800 に S200・R200 端子は無い（同 p.9）。パラメータは番号や設定値が違うものがあるので、資料に従って設定し直す（同 p.18）。",
+    "specs": {
+      "ratedPowerKW": 22,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf",
+        "srcNote": "FREQROL-Z200 シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-193 p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-Z200」の行（生産終了 1996年6月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-A800、リニューアル資料 BCN-C21002-193）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-193 p.2 の「電源電圧」欄（3 相 400V）。定格出力電流・定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-Z200シリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-193",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf#page=9",
+        "page": "p.9（PDF 9）",
+        "section": "３．結線（端子名称の表）",
+        "checkedAt": "2026-12-20"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-Z200シリーズからFREQROL-A800シリーズへの置換え資料",
+        "docNo": "BCN-C21002-193",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf#page=18",
+        "page": "p.18〜20（PDF 18〜20）",
+        "section": "４．パラメータ（パラメータ一覧表）",
+        "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRZ240_37K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-Z240-37K",
+    "series": "FREQROL-Z200",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-37kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRA840_37K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-AAT06"
+    },
+    "note": "置換え資料 p.2 は、この形名の置換えに FR-A840-30K と FR-A840-37K の2つを並べている（どちらを選ぶかの条件は書かれていない）。旧形と同じ容量の FR-A840-37K を後継にした。生産終了は 1996年6月、修理・部品供給の対応は 2003年4月まで（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の FREQROL-Z200 の行）。取付け寸法が違い、資料は取付互換アタッチメントを使うとしている。取付けには必要に応じて長さの合ったビスを準備する。置換えは FM タイプ（末尾 -1 の形名）を選ぶ。制御回路端子の配列が違い、主回路端子の配列・端子ねじサイズが違う容量もあるので、端子名に合わせて配線する（置換え資料 p.2・p.10・p.15）。FR-A800 に S200・R200 端子は無い（同 p.9）。パラメータは番号や設定値が違うものがあるので、資料に従って設定し直す（同 p.18）。",
+    "specs": {
+      "ratedPowerKW": 37,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-193j/bcn-c21002-193.pdf",
+        "srcNote": "FREQROL-Z200 シリーズから FREQROL-A800 シリーズへの置換え資料 BCN-C21002-193 p.2「２．寸法」の表の「既設インバータ」欄と「置換えインバータ」欄。生産終了は三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-Z200」の行（生産終了 1996年6月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-A800、リニューアル資料 BCN-C21002-193）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記30）。電源電圧は置換え資料 BCN-C21002-193 p.2 の「電源電圧」欄（3 相 400V）。定格出力電流・定格容量は資料に無いため未登録。",
         "checkedAt": "2026-12-20"
       }
     },
