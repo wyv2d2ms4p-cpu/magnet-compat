@@ -3,7 +3,7 @@
  *
  * 設計は `docs/design-photo-batch-2026-12-13.md` 8章（D111）。守っていること：
  * - 登録した型式は、8-1 の3型式（生産の状態も後継も持たない）と、オムロンの推奨代替品の資料の旧形・代替、IDEC の PS5R と代替の PS5R-V、
- *   コーセルの生産中止品 PBA だけ（多くても少なくても落ちる）
+ *   コーセルの生産中止品 PBA・PAA・R・PLA（15F・30F・50F）だけ（多くても少なくても落ちる）
  * - 後継は候補の条件を問わず先頭に出て、入力電圧・出力電流・外形・端子の違いがカードの確認項目に出る（D120 追記14）
  * - 種類（DC 電源・冗長モジュール）が違う組は、どの段にも出ない
  * - DC 電源：出力電圧（公称）が同じ／入力の種類と範囲が基準機を含む／定格出力電流が同じか大きい、の組だけが出る。
@@ -160,8 +160,49 @@ const COSEL_LIST = Object.entries(COSEL_TABLE).flatMap(([f, row]) => row.split('
   const [v, a] = x.split(':');
   return { model: `PBA${f}-${v}`, family: f, v: Number(v.replace('R', '.')), a: Number(a) };
 }));
+/*
+ * コーセル PAA・R・PLA のカタログ（SFJ_PAA.pdf・SFJ_R.pdf。2011年6月3日版、SFJ_PLA.pdf。2026年2月5日版）の表の書き写し（表を画像にして確かめた）。
+ * `モデル 幅x高さx奥行き 切替の推奨品 | 出力電圧:定格電流`。推奨品はモデルごとの製品ページの「切替（類似）推奨品」（PAA75F のページには欄が無い）。
+ * 推奨品までここに持つのは、note の系列名の写し間違いが data だけを見ても分からないため。
+ * PLA は製品ページに「生産中止」と書かれた3モデルだけ。100F・150F・300F・600F は「量産中（新規設計非推奨）」なので登録しない。
+ * 生産中止品の一覧に形名で載る PLA600F-5 は、カタログの表に無いので登録しない。
+ */
+const COSEL_OLD_TABLE = `
+PAA50F 37x85x159 PDA50F | 3:10 5:10 12:4.3 15:3.5 24:2.2 48:1.1
+PAA75F 42x93x175 - | 3:15 5:15 12:6.3 15:5 24:3.2 48:1.6
+PAA100F 50x93x189 PDA100F | 3:20 5:20 12:8.5 15:7 24:4.5 48:2.1
+PAA150F 65x93x199 PDA150F | 3:30 5:30 12:13 15:10 24:6.5 48:3.3
+PAA300F 120x92x190 PCA300F・PDA300F | 3:60 5:60 12:27 15:22 24:14 48:7
+PAA600F 190x92x200 PCA600F・PDA600F | 3:120 5:120 12:53 15:43 24:27 48:13
+R10A 26x68x68 PDA15F・PJA15F | 3:2 5:2 12:0.9 15:0.7 24:0.5
+R15A 30x69x84 PDA15F・PJA15F | 3:3 5:3 9:1.7 12:1.3 15:1 18:0.85 24:0.7
+R25A 31x69x104 PDA30F・PJA30F | 3:5 5:5 9:2.8 12:2.1 15:1.7 18:1.4 24:1.1
+R50A 33x85x119 PDA50F・PJA50F | 3:10 5:10 9:5.6 12:4.2 15:3.4 18:2.8 24:2.2
+R100 34.5x93x160 PDA100F・PJA100F | 3:20 5:20 9:11.5 12:8.5 15:7 18:5.6 24:4.5
+R150 44.5x93x175 PDA150F・PJA150F | 3:30 5:30 9:17 12:13 15:10 18:8.5 24:6.5
+PLA15F 38x80x73 PDA15F・PJA15F | 5:3 12:1.3 15:1 24:0.7
+PLA30F 38x80x88 PDA30F・PJA30F | 5:6 12:2.5 15:2 24:1.3
+PLA50F 38x80x99 PDA50F・PJA50F | 5:8 12:4.3 15:3.5 24:2.2`.trim().split('\n');
+/*
+ * 入力の範囲は、定格の電流をそのまま出せる範囲だけにしている（PBA と同じ）。
+ * PLA は AC115V 未満（AC100V で90%）、R10A は DC110V 未満で出力が下がる（取扱説明の図）。その範囲まで入れると、
+ * AC100V の盤で電流が足りない PLA が「定格出力電流が同じ」候補として出る。
+ */
+const COSEL_OLD_INPUT = { PAA: { ac: [85, 264], dc: [120, 340] }, R: { ac: [85, 132], dc: [110, 170] }, PLA: { ac: [115, 264] } };
+const COSEL_OLD_DATE = { PAA: '2015年5月31日', R: '2016年5月31日', PLA: '2025年10月20日' };
+const COSEL_OLD_LIST = COSEL_OLD_TABLE.flatMap((line) => {
+  const [head, row] = line.split(' | ');
+  const [family, size, rec] = head.split(' ');
+  const series = /^[A-Z]+?(?=\d)/.exec(family)[0];
+  // PAA50F・75F の入力の欄に DC の記載は無い
+  const input = ['PAA50F', 'PAA75F'].includes(family) ? { ac: [85, 264] } : COSEL_OLD_INPUT[series];
+  return row.split(' ').map((x) => {
+    const [v, a] = x.split(':').map(Number);
+    return { model: `${family}-${v}`, family, series, size, rec: rec === '-' ? [] : rec.split('・'), v, a, ...input };
+  });
+});
 const IDEC_NEW = [...new Set(IDEC_PAIRS.map((p) => p.to))];
-const TOTAL = EXPECTED.length + OMRON_OLD.length + OMRON_NEW.length + IDEC_PAIRS.length + IDEC_NEW.length + COSEL_LIST.length;
+const TOTAL = EXPECTED.length + OMRON_OLD.length + OMRON_NEW.length + IDEC_PAIRS.length + IDEC_NEW.length + COSEL_LIST.length + COSEL_OLD_LIST.length;
 const idec = all.filter((d) => d.maker === 'IDEC');
 const cosel = all.filter((d) => d.maker === 'コーセル');
 const phoenix = all.filter((d) => EXPECTED.some(([id]) => id === d.id));
@@ -172,9 +213,9 @@ const sameSet = (list, models) => JSON.stringify(list.map((d) => d.model).sort()
   const got = phoenix.map((d) => [d.id, d.model]).sort((x, y) => x[0].localeCompare(y[0]));
   const gotOmron = omron.map((d) => d.model).sort();
   const want = [...OMRON_OLD, ...OMRON_NEW].sort();
-  check(`登録は 8-1 の3型式（id と型式の綴り）と、オムロンの資料の表の旧形 ${OMRON_OLD.length}・代替 ${OMRON_NEW.length}、IDEC の表の旧形 ${IDEC_PAIRS.length}・代替 ${IDEC_NEW.length}、コーセル PBA ${COSEL_LIST.length} 型式だけ（登録 ${all.length} 件）`,
+  check(`登録は 8-1 の3型式（id と型式の綴り）と、オムロンの資料の表の旧形 ${OMRON_OLD.length}・代替 ${OMRON_NEW.length}、IDEC の表の旧形 ${IDEC_PAIRS.length}・代替 ${IDEC_NEW.length}、コーセル PBA ${COSEL_LIST.length}・PAA と R と PLA ${COSEL_OLD_LIST.length} 型式だけ（登録 ${all.length} 件）`,
     all.length === TOTAL && JSON.stringify(got) === JSON.stringify(EXPECTED) && JSON.stringify(gotOmron) === JSON.stringify(want)
-      && sameSet(idec, [...IDEC_PAIRS.map((p) => p.from), ...IDEC_NEW]) && sameSet(cosel, COSEL_LIST.map((x) => x.model)),
+      && sameSet(idec, [...IDEC_PAIRS.map((p) => p.from), ...IDEC_NEW]) && sameSet(cosel, [...COSEL_LIST, ...COSEL_OLD_LIST].map((x) => x.model)),
     [...gotOmron.filter((m) => !want.includes(m)).map((m) => `表に無い ${m}`), ...want.filter((m) => !gotOmron.includes(m)).map((m) => `登録に無い ${m}`), JSON.stringify(got)].join('・'));
   const flagged = phoenix.filter((d) => 'discontinued' in d || 'successorId' in d);
   check(`8-1 の ${phoenix.length} 型式は生産の状態（discontinued）と後継（successorId）をキーごと持たない（D111）`,
@@ -236,6 +277,30 @@ const sameSet = (list, models) => JSON.stringify(list.map((d) => d.model).sort()
     COSEL_LIST.length === 57 && bad.length === 0, bad.join('・'));
 }
 {
+  const bad = [];
+  const ng = (ok, text) => { if (!ok) bad.push(text); };
+  for (const { model, family, series, size, rec, v, a, ac, dc } of COSEL_OLD_LIST) {
+    const d = byModel.get(model);
+    if (!d) { bad.push(`${model}: 登録に無い`); continue; }
+    ng(d.discontinued === true && !('successorId' in d) && d.series === series, `${model}: 生産の状態・後継・系列`);
+    const inputs = d.specs.inputRanges.map((r) => [r.kind, r.phases ?? '', r.minV, r.maxV].join()).join('/');
+    ng(inputs === `交流,1,${ac.join()}${dc ? `/直流,,${dc.join()}` : ''}`, `${model}: 入力 ${inputs}`);
+    ng(d.specs.outputVoltageV === v && d.specs.ratedOutputCurrentA === a, `${model}: 電圧・電流`);
+    ng([d.dims.w, d.dims.h, d.dims.d].join('x') === size, `${model}: 外形`);
+    // 3V 品だけ可変範囲が ±10% でない（300F・600F は上限が 3.45V）
+    const adj = v === 3 ? [2.85, /^PAA[36]00F$/.test(family) ? 3.45 : 3.6] : [v * 0.9, v * 1.1];
+    const { min, max } = d.specs.outputVoltageAdjustV;
+    ng(Math.abs(min - adj[0]) < 1e-9 && Math.abs(max - adj[1]) < 1e-9, `${model}: 調整範囲`);
+    ng(d.specs.parallelConnection === /^PAA[36]00F$/.test(family) && d.specs.seriesConnection === true, `${model}: 並列・直列`);
+    ng(d.note.startsWith(`生産中止（${COSEL_OLD_DATE[series]}。`), `${model}: 中止の日付`);
+    const named = [...new Set(d.note.match(/P[A-Z]A\d+F/g) || [])].sort().join();
+    ng(named === [...rec].sort().join() && (rec.length > 0) === /形名ごとの対応は書いていない/.test(d.note), `${model}: 切替の推奨品 ${named}`);
+    ng((series === 'PLA') === /AC100V で定格の90%/.test(d.note) && (family === 'R10A') === /DC90V でも使えるが、出力は定格の80%まで/.test(d.note), `${model}: 出力が下がる入力の注意`);
+  }
+  check(`コーセル PAA・R・PLA の ${COSEL_OLD_LIST.length} 型式は生産終了で、電圧・電流・入力の範囲（定格どおり出せる範囲）・外形・中止日・切替の推奨品が資料と一致し、後継は持たない`,
+    ['PAA:36', 'R:40', 'PLA:12'].every((x) => { const [k, n] = x.split(':'); return COSEL_OLD_LIST.filter((y) => y.series === k).length === Number(n); }) && bad.length === 0, bad.slice(0, 8).join('・'));
+}
+{
   const kinds = all.map((d) => `${d.model}:${powerKindOf(d)}`);
   check('種類は 2866310・1159037 が DC 電源、2907380 が冗長モジュール',
     powerKindOf(byId.get('PWR_PHOENIX_2866310')) === POWER_DC && powerKindOf(byId.get('PWR_PHOENIX_1159037')) === POWER_DC
@@ -262,15 +327,15 @@ const same5V = (m, c) => {
 };
 {
   /*
-   * コーセル PBA は電圧・電流・入力の範囲を全部持つので、D111 の条件のとおり他社の型式の候補にも出る。
-   * その組は下の専用の検査で見て、ここでは PBA が入らない組が登録の前と変わらないことを見る。
+   * コーセルの生産中止品は電圧・電流・入力の範囲を全部持つので、D111 の条件のとおり他社の型式の候補にも出る。
+   * その組は下の専用の検査で見て、ここではコーセルが入らない組が登録の前と変わらないことを見る。
    */
   const low = edges.classMatch.filter(([m, c]) => m.maker !== 'コーセル' && c.maker !== 'コーセル');
   const phx = low.filter(([m, c]) => m.maker !== 'オムロン' || c.maker !== 'オムロン');
   const other = low.filter(([m, c]) => m.maker === 'オムロン' && c.maker === 'オムロン' && !same5V(m, c)).map(([m, c]) => `${m.model}→${c.model}`);
   const old5 = omron.filter((d) => /^S82J-10005/.test(d.model));
   const want5 = old5.flatMap((m) => old5.filter((c) => c.id !== m.id && same5V(m, c))).length;
-  check(`段の本数は 上の段 0本・配線変更 0本・後継 ${OMRON_PAIRS.length + IDEC_PAIRS.length}本（オムロンと IDEC の旧形1件に1本）で、Phoenix Contact が入る下の段はコーセル PBA のほかは 2866310 → 1159037 の1本だけ（オムロンとの他社の組は 0）`,
+  check(`段の本数は 上の段 0本・配線変更 0本・後継 ${OMRON_PAIRS.length + IDEC_PAIRS.length}本（オムロンと IDEC の旧形1件に1本）で、Phoenix Contact が入る下の段はコーセルのほかは 2866310 → 1159037 の1本だけ（オムロンとの他社の組は 0）`,
     edges.exact.length === 0 && edges.rework.length === 0 && edges.successor.length === OMRON_PAIRS.length + IDEC_PAIRS.length
       && phx.length === 1 && phx[0][0].id === 'PWR_PHOENIX_2866310' && phx[0][1].id === 'PWR_PHOENIX_1159037',
     `上 ${edges.exact.length}・下 ${phx.map(([m, c]) => `${m.model}→${c.model}`).join('・') || 'なし'}・後継 ${edges.successor.length}・配線変更 ${edges.rework.length}`);
@@ -291,10 +356,54 @@ const same5V = (m, c) => {
       if (m !== c && m.v === c.v && c.a >= m.a && c1 <= m1 && m2 <= c2) want.add(`${m.model}→${c.model}`);
     }
   }
-  const got = edges.classMatch.filter(([m, c]) => m.maker === 'コーセル' || c.maker === 'コーセル').map(([m, c]) => `${m.model}→${c.model}`);
+  const isOld = (d) => COSEL_OLD_LIST.some((x) => x.model === d.model);
+  const got = edges.classMatch.filter(([m, c]) => (m.maker === 'コーセル' || c.maker === 'コーセル') && !isOld(m) && !isOld(c)).map(([m, c]) => `${m.model}→${c.model}`);
   const diff = [...got.filter((x) => !want.has(x)).map((x) => `余分 ${x}`), ...[...want].filter((x) => !got.includes(x)).map((x) => `足りない ${x}`)];
   check(`コーセル PBA が入る下の段 ${want.size}本は、出力電圧が同じで、入力の範囲（DC も）を含み、定格出力電流が同じか大きい組だけ（入力を持たない IDEC とは組にならない）`,
     big5.length > 0 && got.length === want.size && diff.length === 0, diff.slice(0, 8).join('・'));
+
+  /*
+   * PAA・R・PLA が入る組。期待値は表の書き写しと、相手の型式ごとにここへ書いた入力・電流から数える
+   * （src の判定関数や data の値を使うと、値の写し間違いも判定の壊れも両方そのまま期待値になる）。
+   */
+  const FULL = [85, 264];
+  const others = [
+    { model: 'TRIO-PS/1AC/24DC/ 5', v: 24, a: 5, ac: [FULL] },
+    { model: 'TRIO3-PS/1AC/24DC/5', v: 24, a: 5, ac: [FULL], dc: [90, 264] },
+    ...['S8FS-G10005C', 'S8FS-G10005CD'].map((model) => ({ model, v: 5, a: 16, ac: [FULL], dc: [120, 130] })),
+    ...omron.filter((d) => /^S82J-10005/.test(d.model)).map((d) => {
+      const k = /^S82J-10005[A-F]([12]?)D?$/.exec(d.model)[1];
+      return { model: d.model, v: 5, a: 20, ac: k === '1' ? [[85, 132]] : k === '2' ? [[170, 264]] : [[85, 132], [170, 264]], ...(k === '1' ? { dc: [110, 170] } : {}) };
+    }),
+    ...COSEL_LIST.map((x) => ({ model: x.model, v: x.v, a: x.a, ac: [FULL], dc: dcRange(x.family) })),
+  ];
+  const olds = COSEL_OLD_LIST.map((x) => ({ model: x.model, v: x.v, a: x.a, ac: [x.ac], dc: x.dc, old: true }));
+  const inside = (x, y) => y[0] <= x[0] && x[1] <= y[1];
+  const wantOld = new Set();
+  for (const m of [...others, ...olds]) {
+    for (const c of [...others, ...olds]) {
+      if (m === c || !(m.old || c.old) || m.v !== c.v || c.a < m.a) continue;
+      if (m.ac.every((x) => c.ac.some((y) => inside(x, y))) && (!m.dc || (c.dc && inside(m.dc, c.dc)))) wantOld.add(`${m.model}→${c.model}`);
+    }
+  }
+  const gotOld = edges.classMatch.filter(([m, c]) => isOld(m) || isOld(c)).map(([m, c]) => `${m.model}→${c.model}`);
+  const diffOld = [...gotOld.filter((x) => !wantOld.has(x)).map((x) => `余分 ${x}`), ...[...wantOld].filter((x) => !gotOld.includes(x)).map((x) => `足りない ${x}`)];
+  check(`コーセル PAA・R・PLA が入る下の段 ${wantOld.size}本は、出力電圧が同じで、入力の範囲（DC も）を含み、定格出力電流が同じか大きい組だけ`,
+    wantOld.size > 0 && gotOld.length === wantOld.size && diffOld.length === 0, diffOld.slice(0, 8).join('・'));
+  /*
+   * 並びは登録順なので、コーセルの生産中止品を data の前のほうへ移すと、生産終了と書かれていない型式より先に並ぶ。
+   * そういう並びの型式が両方ある基準機が0件なら、この検査は何も見ていないので落とす。
+   */
+  let mixed = 0;
+  const early = [];
+  for (const m of all) {
+    const cards = ['successor', 'exact', 'classMatch', 'rework'].flatMap((k) => tiersOf.get(m.id)[k]);
+    const first = cards.findIndex((c) => c.maker === 'コーセル');
+    if (first < 0 || cards.every((c) => c.discontinued)) continue;
+    mixed++;
+    if (cards.slice(first).some((c) => !c.discontinued)) early.push(m.model);
+  }
+  check(`コーセルの生産中止品は、生産終了と書かれていない型式より前に並ばない（両方が出る基準機 ${mixed} 件）`, mixed > 0 && early.length === 0, early.join('・'));
 }
 
 // ---- 後継のカード（D120 追記14） ----
@@ -444,8 +553,8 @@ const variant = (base, id, patch, top = {}) => ({ ...base, ...top, id, model: id
   const t = computeTiers(trio, cat, {});
   loadDevices(DATA);
   const ids = Object.values(t).flat().map((c) => c.id);
-  check('仮：2.5A と 10A を登録に足すと、2866310 の候補は 1159037 と 10A と、コーセル PBA の 5A 以上の3件の計5件で、2.5A は出ない',
-    ids.length === 5 && ids.filter((id) => /^PWR_COSEL_PBA(150|300|600)F_24$/.test(id)).length === 3 && ids.includes(trio3.id) && ids.includes('TEST-10A') && !ids.includes('TEST-2.5A'), ids.join('・'));
+  check('仮：2.5A と 10A を登録に足すと、2866310 の候補は 1159037 と 10A と、コーセル PBA・PAA の 5A 以上の6件の計8件で、2.5A は出ない',
+    ids.length === 8 && ids.filter((id) => /^PWR_COSEL_P[AB]A(150|300|600)F_24$/.test(id)).length === 6 && ids.includes(trio3.id) && ids.includes('TEST-10A') && !ids.includes('TEST-2.5A'), ids.join('・'));
 }
 {
   const narrow = variant(trio3, 'TEST-100-240', { inputRanges: [{ kind: '交流', phases: 1, minV: 100, maxV: 240, text: '仮' }] });
