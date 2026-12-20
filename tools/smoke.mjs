@@ -390,8 +390,9 @@ check('シリーズ名だけの一致の警告文は「シリーズ名に入力�
   frenicWarn.includes(`シリーズ名に入力を含む型式が ${frenicExpect.length} 件`) && !frenicWarn.includes('同じ綴りに読める'),
   frenicWarn.replace(/\s+/g, ' ').slice(0, 80));
 
-// シリーズ名だけで1件に当たる入力も、②へ自動で進まない（同じシリーズは後から増えうる）
-const SINGLE_SERIES_Q = 'FREQROL-A024';
+// シリーズ名だけで1件に当たる入力も、②へ自動で進まない（同じシリーズは後から増えうる）。
+// 「FREQROL-A024」を使っていたが、残りの形名を登録して 12 件になり、1件に当たる入力でなくなったので「VS-616G5」に替えた
+const SINGLE_SERIES_Q = 'VS-616G5';
 const singleExpect = expectedSeriesHits(SINGLE_SERIES_Q);
 await gotoCategory('contactor');
 await search(SINGLE_SERIES_Q);
@@ -2068,14 +2069,15 @@ check('②の出典行の検査が、本文を持つレコードと持たない�
   `${withBody?.model}: 本文${withBody?.body.notes}件・リンク${withBody?.body.links}件・${withBody?.body.len}字`
   + ` / ${withoutBody?.model}: 本文${withoutBody?.body.notes}件・リンク${withoutBody?.body.links}件・${withoutBody?.body.len}字`);
 
-/* ---- サーボ: 安川の生産中止シリーズ27件と、型式ごとのレコード80件（D117・D120 順番表4 と MR-J2S・MR-J2） ---- */
+/* ---- サーボ: 安川の生産中止シリーズ27件と、型式ごとのレコード220件（D117・D120 順番表4 と MR-J2S・MR-J2、MR-J4 の生産終了品と MR-J5） ---- */
 await gotoCategory('servo');
 const servoCount = await page.$eval('[data-act="cat"][data-v="servo"] .cnt', (e) => Number(e.textContent));
 // 生産中止一覧のシリーズの行27件と、銘板の値で登録した SGDB-10ADG・CACR-HR20BB の2件（D117）と、
 // 三菱電機の生産終了品（代替機種）の表による MR-J3-□A 13件・代替の MR-J4-□A 13件、
 // MR-J3-□A4 9件・代替の MR-J4-□A4 9件、MR-J3-□A-LR・□A4-LR 4件（代替は登録済みの MR-J4。D120 順番表4）、
-// 置換え資料の表による MR-J2S-□A 13件・□A4 9件・MR-J2-□A 8件（代替は登録済みの MR-J4）
-check('サーボが107件（生産中止シリーズ27件＋型式ごとの80件）で表示される', servoCount === 107, `実際 ${servoCount}件`);
+// 置換え資料の表による MR-J2S-□A 13件・□A4 9件・MR-J2-□A 8件（代替は登録済みの MR-J4）、
+// MR-J4 の生産終了品（-RJ010・-GF・100V 級）84件と代替の MR-J5 56件
+check('サーボが247件（生産中止シリーズ27件＋型式ごとの220件）で表示される', servoCount === 247, `実際 ${servoCount}件`);
 check('サーボで「データが未登録」と出ない', !(await page.textContent('#app')).includes('実在確認済みのデータが未登録'));
 
 await search('SGDM');
@@ -2143,8 +2145,9 @@ const invCount = await page.$eval('[data-act="cat"][data-v="inverter"] .cnt', (e
 // その旧機種 FR-D700 が30件、旧機種 FR-A700 と現行品 FR-A800 が41件ずつ（置換え資料 BCN-C21002-162H。D120 順番表5）、
 // 旧機種 FR-F700PJ が36件（セールスとサービス No.832 の「３．対象機種」。後継は登録済みの FR-D800。D120 順番表20）、
 // 旧機種 FR-E500 が20件（置換え資料 BCN-C21002-218B）、FR-S500・FR-S500E が21件ずつ（同 232A）、FR-A500(L) が39件（同 163F）、
-// 旧機種 FR-F700・FR-F700P と現行品 FR-F800 が41件ずつ（同 171M）
-check('インバータが実在確認済み480件で表示される', invCount === 480, `実際 ${invCount}件`);
+// 旧機種 FR-F700・FR-F700P と現行品 FR-F800 が41件ずつ（同 171M）、
+// 旧機種 FR-F500(L) が39件（同 173D）、FR-A024/A044 の残り11件（同 225）、FR-Z024 が7件（同 226）、FR-U100 が39件（同 209）
+check('インバータが実在確認済み576件で表示される', invCount === 576, `実際 ${invCount}件`);
 check('インバータで「データが未登録」と出ない', !(await page.textContent('#app')).includes('実在確認済みのデータが未登録'));
 
 await page.click('[data-act="browse"]');
@@ -2187,9 +2190,13 @@ const f700Models = invModels.filter((m) => /^FR-F[78]/.test(m) && !f700pjModels.
  */
 const inv500 = invModels.filter((m) => /^FR-[AES]5/.test(m));
 const INV500_RE = /^FR-(A5[24]0-(\d\.\d+|[1-5]\d(\.5)?)K|A5[24]0L-(7\d|9\d|\d{3})K|E5(20|40|20S)-[\d.]+K|S5(20|40|20S|10W)E?-[\d.]+K)$/;
-const otherInv = invModels.filter((m) => !/^FR-E[578]/.test(m) && !/^FR-[AD][78]/.test(m) && !/^FR-(F[78]|S5|A5)/.test(m));
-check('公式形名で登録されている（FR-E800 は末尾 -1 まで／FR-D800 は末尾の3桁の定格電流コードまで／FR-E700・D700・A700・A800 は容量記号まで／FR-F700PJ は容量記号とフィルタパック付の F まで／FR-A500(L)・E500・S500(E)・F700(P)・F800 は容量記号まで／写真の8件は銘板どおり）',
-  invModels.length === 480
+/** FR-F500 は 75K 以上だけ L が付く。FR-A044-0.4K は写真の8件の側で数える。FR-U100 の N は多機能低騒音形（末尾 -F）にだけ付く（表の (N) は登録していない）。 */
+const invOlder = invModels.filter((m) => /^FR-(F5|A0|Z0|U1)/.test(m) && m !== 'FR-A044-0.4K');
+const INV_OLDER_RE = /^FR-(F5[24]0-(\d\.\d+|[1-5]\d(\.5)?)K|F5[24]0L-(7\d|9\d|\d{3})K|A0[24]4-[0-3]\.\d+K|Z024-[0-3]\.\d+K|U1(20S?|10W)-[01]\.\d+K(-F?C|-F)?|U120-N[01]\.\d+K-F)$/;
+const otherInv = invModels.filter((m) => !/^FR-E[578]/.test(m) && !/^FR-[AD][78]/.test(m) && !/^FR-(F[78]|S5|A5)/.test(m) && !invOlder.includes(m));
+check('公式形名で登録されている（FR-E800 は末尾 -1 まで／FR-D800 は末尾の3桁の定格電流コードまで／FR-E700・D700・A700・A800 は容量記号まで／FR-F700PJ は容量記号とフィルタパック付の F まで／FR-A500(L)・E500・S500(E)・F700(P)・F800・F500(L)・A024・Z024 は容量記号まで／FR-U100 は機能・保護構造の記号まで／写真の8件は銘板どおり）',
+  invModels.length === 576
+  && invOlder.length === 96 && invOlder.every((m) => INV_OLDER_RE.test(m))
   && f700Models.length === 123 && f700Models.every((m) => /^FR-F(7[24]0P?|8[24]0)-(\d\.\d+|\d\d(\.5)?|\d{3})K$/.test(m))
   && inv500.length === 101 && inv500.every((m) => INV500_RE.test(m))
   && f700pjModels.length === 36 && f700pjModels.every((m) => /^FR-F7[24]0PJ-[\d.]+KF?$/.test(m))
@@ -2234,6 +2241,10 @@ check('FR-A500(L)・FR-E500・FR-S500(E) の電圧クラス別の機種数が置
 check('FR-F700・FR-F700P・FR-F800 の電圧クラス別の機種数が置換え資料と一致する（200V 17・400V 24 ずつ）',
   [/^FR-F720-/, /^FR-F720P-/, /^FR-F820-/].every((re) => invByClass(re) === 17)
   && [/^FR-F740-/, /^FR-F740P-/, /^FR-F840-/].every((re) => invByClass(re) === 24), f700Models.join(' '));
+check('FR-F500(L)・FR-A024/A044・FR-Z024・FR-U100 の電圧クラス別の機種数が置換え資料と一致する',
+  [[/^FR-F520-/, 14], [/^FR-F520L-/, 3], [/^FR-F540-/, 14], [/^FR-F540L-/, 8], [/^FR-A024-/, 7], [/^FR-A044-/, 5], [/^FR-Z024-/, 7],
+    [/^FR-U120-/, 25], [/^FR-U120S-/, 8], [/^FR-U110W-/, 6]].every(([re, n]) => invByClass(re) === n),
+  invOlder.join(' '));
 // FR-E846 は SCE 仕様のみで末尾 -1 の標準仕様品が無い
 check('ラインアップに無い FR-E846 を出さない', !invModels.some((m) => /^FR-E846-/.test(m)));
 // _seed の生成データは末尾 -1 が欠けている。昇格時にそれをコピーしていないことを見る。
@@ -3983,6 +3994,9 @@ check('寸法未確認なら外形図を描かず理由を明示する', noSvg &
     { model: 'FR-A520-1.5K', docNo: 'BCN-C21002-163F' },
     { model: 'FR-E520-1.5K', docNo: 'BCN-C21002-218B' },
     { model: 'FR-S520E-1.5K', docNo: 'BCN-C21002-232A' },
+    { model: 'FR-F520-1.5K', docNo: 'BCN-C21002-173D' },
+    { model: 'FR-Z024-1.5K', docNo: 'BCN-C21002-226' },
+    { model: 'FR-U120-1.5K', docNo: 'BCN-C21002-209' },
     { model: 'FR-A820-1.5K', docNo: 'L(名)06074-R' },
     { model: 'FR-E840-7.5K-1', docNo: 'L(名)06130-J' },
     { model: 'FRN7.5G2S-4J', docNo: '24A1-J-0166h' },
