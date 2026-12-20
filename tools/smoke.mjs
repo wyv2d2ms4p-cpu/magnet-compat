@@ -415,6 +415,13 @@ for (const q of ['FRN0.75G2S-4J', 'SC-05']) {
 check('型式名で1件に当たる FRN0.75G2S-4J・SC-05 は、今までどおり②へ直行する（data で数えて型式名の一致が各1件）',
   directJumps.every((r) => r.n === 1 && r.model === r.q),
   directJumps.map((r) => `${r.q}→${r.model}（型式名の一致 ${r.n}件）`).join(' / '));
+// 小数点を落とすと同じ綴りになる FRN7.5G2S-4J と FRN75G2S-4J は、正確に打っても②へ進まず、容量を添えた一覧で選ばせる
+await gotoCategory('inverter');
+await search('FRN7.5G2S-4J');
+await page.waitForTimeout(120);
+const g2Text = (await gsearchText()).replace(/\s+/g, ' ');
+check('FRN7.5G2S-4J と打つと②へ直行せず、10倍の容量の FRN75G2S-4J と並べて 7.5kW・75kW を添える（D120 追記29）',
+  (await page.$('.model.big')) === null && ['FRN7.5G2S-4J', 'FRN75G2S-4J', '7.5kW', '75kW'].every((w) => g2Text.includes(w)), g2Text.slice(0, 160));
 // 「SC」は型式名で複数、シリーズ名でも別の型式に当たる。一覧は型式名の一致だけで、添え書きが無い
 const MIX_Q = 'SC';
 const mixModel = expectedHits(MIX_Q);
