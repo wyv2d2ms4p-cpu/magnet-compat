@@ -22587,5 +22587,377 @@
         "state": "unverified"
       }
     }
+  },
+  {
+    "id": "FUJI-SC1N",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-1N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SCN1",
+    "note": "New SCシリーズの標準形の電磁接触器。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は SC-N1（NEO SCシリーズ）。SC-N1 も生産終了（2027年3月末日）で、その代替は SC-NEXTシリーズの SC26DA（Rep No.C25030a）。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 26,
+      "ratedPowerKW": 5.5
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の行「5.5 26 SC-1N → 5.5 26 SC-N1」と「４．生産中止時期」「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の欄（JIS AC-3 200-240V）：定格容量 5.5kW・定格使用電流 26A。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC2N",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-2N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SCN2",
+    "note": "New SCシリーズの標準形の電磁接触器。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は SC-N2（NEO SCシリーズ）。SC-N2 も生産終了（2027年3月末日）で、その代替は SC-NEXTシリーズの SC38DA（Rep No.C25030a）。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 35,
+      "ratedPowerKW": 7.5
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の行「7.5 35 SC-2N → 7.5 35 SC-N2」と「４．生産中止時期」「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の欄（JIS AC-3 200-240V）：定格容量 7.5kW・定格使用電流 35A。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC3N",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-3N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SCN3",
+    "note": "New SCシリーズの標準形の電磁接触器。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は SC-N3（NEO SCシリーズ）。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 65,
+      "ratedPowerKW": 15
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の行「15 65 SC-3N → 15 65 SC-N3」と「４．生産中止時期」「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の欄（JIS AC-3 200-240V）：定格容量 15kW・定格使用電流 65A。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC4N",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-4N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SCN4",
+    "note": "New SCシリーズの標準形の電磁接触器。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は SC-N4（NEO SCシリーズ）。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 80,
+      "ratedPowerKW": 19
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の行「19 80 SC-4N → 19 80 SC-N4」と「４．生産中止時期」「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の欄（JIS AC-3 200-240V）：定格容量 19kW・定格使用電流 80A。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC5N",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-5N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SCN5",
+    "note": "New SCシリーズの標準形の電磁接触器。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は SC-N5（NEO SCシリーズ）。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 93,
+      "ratedPowerKW": 22
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の行「22 93 SC-5N → 22 93 SC-N5」と「４．生産中止時期」「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の欄（JIS AC-3 200-240V）：定格容量 22kW・定格使用電流 93A。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC7N",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-7N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SCN7",
+    "note": "New SCシリーズの標準形の電磁接触器。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は SC-N7（NEO SCシリーズ）。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 152,
+      "ratedPowerKW": 37
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の行「37 152 SC-7N → 37 152 SC-N7」と「４．生産中止時期」「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の欄（JIS AC-3 200-240V）：定格容量 37kW・定格使用電流 152A。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC8N",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-8N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SCN8",
+    "note": "New SCシリーズの標準形の電磁接触器。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は SC-N8（NEO SCシリーズ）。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 180,
+      "ratedPowerKW": 45
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の行「45 180 SC-8N → 45 180 SC-N8」と「４．生産中止時期」「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の欄（JIS AC-3 200-240V）：定格容量 45kW・定格使用電流 180A。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC10N",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-10N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SCN10",
+    "note": "New SCシリーズの標準形の電磁接触器。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は SC-N10（NEO SCシリーズ）。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 220,
+      "ratedPowerKW": 55
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の行「55 220 SC-10N → 55 220 SC-N10」と「４．生産中止時期」「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の欄（JIS AC-3 200-240V）：定格容量 55kW・定格使用電流 220A。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC11N",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-11N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SCN11",
+    "note": "New SCシリーズの標準形の電磁接触器。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は SC-N11（NEO SCシリーズ）。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 300,
+      "ratedPowerKW": 75
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の行「75 300 SC-11N → 75 300 SC-N11」と「４．生産中止時期」「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の欄（JIS AC-3 200-240V）：定格容量 75kW・定格使用電流 300A。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC12N",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-12N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SCN12",
+    "note": "New SCシリーズの標準形の電磁接触器。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は SC-N12（NEO SCシリーズ）。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 400,
+      "ratedPowerKW": 110
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の行「110 400 SC-12N → 110 400 SC-N12」と「４．生産中止時期」「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の欄（JIS AC-3 200-240V）：定格容量 110kW・定格使用電流 400A。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC14N",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-14N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SCN14",
+    "note": "New SCシリーズの標準形の電磁接触器。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は SC-N14（NEO SCシリーズ）。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 600,
+      "ratedPowerKW": 150
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の行「150 600 SC-14N → 150 600 SC-N14」と「４．生産中止時期」「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の欄（JIS AC-3 200-240V）：定格容量 150kW・定格使用電流 600A。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SC16N",
+    "category": "contactor",
+    "maker": "富士電機",
+    "model": "SC-16N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SCN16",
+    "note": "New SCシリーズの標準形の電磁接触器。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は SC-N16（NEO SCシリーズ）。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。操作コイルの電圧・補助接点の構成は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 800,
+      "ratedPowerKW": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の行「200 800 SC-16N → 200 800 SC-N16」と「４．生産中止時期」「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の欄（JIS AC-3 200-240V）：定格容量 200kW・定格使用電流 800A。",
+        "checkedAt": "2026-12-20"
+      }
+    }
   }
 ]

@@ -5191,6 +5191,217 @@
     }
   },
   {
+    "id": "FUJI-TR18XK",
+    "category": "thermal",
+    "maker": "富士電機",
+    "model": "TR18XK",
+    "series": "SC-NEXTシリーズ サーマルリレー",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "TR18X 形・2E（欠相検出機能付）・電磁開閉器用のサーマルリレーのシリーズ。TK-0N の代替機種（Rep No.C25030a 添付資料4）。発注する形式（＝商品コード）はヒートエレメント定格コードで決まる（TR18XK-□）。基準機の整定電流を含むコードを選ぶ。整定電流調整範囲は、ヒートエレメント定格の最小〜最大で、1台の調整範囲ではない。取付先の電磁接触器（mountsOn）は登録していない。",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 0.1,
+        "max": 18
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c） p.72（PDF p.75）「形式（＝商品コード）・価格（税抜き）・納期」の TR18X 2E（欠相検出機能付） 電磁開閉器用 の行に TR18XK-□。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料4 ■標準形サーマルリレー、速動形サーマルリレー（PDF p.10）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "整定電流調整範囲は、同カタログ p.14（PDF p.17）「製作機種一覧表」の TR18X のヒートエレメント定格の最小（0.1-0.15）と最大（15-18）。保護方式は p.72（PDF p.75）の表の区分「2E（欠相検出機能付）」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-TK0N",
+    "category": "thermal",
+    "maker": "富士電機",
+    "model": "TK-0N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-TR18XK",
+    "note": "2E（欠相検出機能付）・電磁開閉器用の標準形サーマルリレー。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は TR18XK（同資料 添付資料4 ■標準形サーマルリレー、速動形サーマルリレー（PDF p.10））。ヒートエレメント定格は新旧で範囲が違うものがある（例：5-8A → 5-7.5A）ので、整定電流を含むコードを同資料の表で選ぶ。整定電流調整範囲は、ヒートエレメント定格の最小〜最大で、1台の調整範囲ではない。同資料の注記に「一部製作していない組み合わせがございます」とあるので、この形式で端の定格まであるかは確かめていない。",
+    "specs": {
+      "protect": "2E",
+      "mountsOn": [
+        "SC-03",
+        "SC-0",
+        "SC-05"
+      ],
+      "setRangeA": {
+        "min": 0.1,
+        "max": 13
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「サーマルリレー：TR-0N ～ TR-N2, TK-0N ～ TK-N2」と、添付資料4 ■標準形サーマルリレー、速動形サーマルリレー（PDF p.10） の形式の欄。表の ■ は動作特性で、標準形は「なし」（注1）なので、標準形の形式は TK-0N。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 添付資料4 ■標準形サーマルリレー、速動形サーマルリレー（PDF p.10） の、この形式の行のまとまりのヒートエレメント定格 0.1〜13A（SC-03・SC-0・SC-05 用）。素子数・2E・単独設置用の区分は、富士電機機器制御 REP No.A24011（2025年3月18日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ 全ラインアップ拡充完了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/new/2025/2025_MAR_A24011.pdf）の「全ラインアップ一覧表」（PDF p.4）の製品仕様の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-TR18XKH",
+    "category": "thermal",
+    "maker": "富士電機",
+    "model": "TR18XKH",
+    "series": "SC-NEXTシリーズ サーマルリレー",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "TR18X 形・2E（欠相検出機能付）・単独設置用のサーマルリレーのシリーズ。TK-0NH の代替機種（Rep No.C25030a 添付資料4）。発注する形式（＝商品コード）はヒートエレメント定格コードで決まる（TR18XKH-□）。基準機の整定電流を含むコードを選ぶ。整定電流調整範囲は、ヒートエレメント定格の最小〜最大で、1台の調整範囲ではない。取付先の電磁接触器（mountsOn）は登録していない。",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 0.1,
+        "max": 18
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c） p.72（PDF p.75）「形式（＝商品コード）・価格（税抜き）・納期」の TR18X 2E（欠相検出機能付） 単独設置用 の行に TR18XKH-□。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料4 ■標準形サーマルリレー、速動形サーマルリレー（PDF p.10）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "整定電流調整範囲は、同カタログ p.14（PDF p.17）「製作機種一覧表」の TR18X のヒートエレメント定格の最小（0.1-0.15）と最大（15-18）。保護方式は p.72（PDF p.75）の表の区分「2E（欠相検出機能付）」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-TK0NH",
+    "category": "thermal",
+    "maker": "富士電機",
+    "model": "TK-0NH",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-TR18XKH",
+    "note": "2E（欠相検出機能付）・単独設置用の標準形サーマルリレー。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は TR18XKH（同資料 添付資料4 ■標準形サーマルリレー、速動形サーマルリレー（PDF p.10））。ヒートエレメント定格は新旧で範囲が違うものがある（例：5-8A → 5-7.5A）ので、整定電流を含むコードを同資料の表で選ぶ。整定電流調整範囲は、ヒートエレメント定格の最小〜最大で、1台の調整範囲ではない。同資料の注記に「一部製作していない組み合わせがございます」とあるので、この形式で端の定格まであるかは確かめていない。",
+    "specs": {
+      "protect": "2E",
+      "standalone": "単独設置用",
+      "setRangeA": {
+        "min": 0.1,
+        "max": 13
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「サーマルリレー：TR-0N ～ TR-N2, TK-0N ～ TK-N2」と、添付資料4 ■標準形サーマルリレー、速動形サーマルリレー（PDF p.10） の形式の欄。表の ■ は動作特性で、標準形は「なし」（注1）なので、標準形の形式は TK-0NH。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 添付資料4 ■標準形サーマルリレー、速動形サーマルリレー（PDF p.10） の、この形式の行のまとまりのヒートエレメント定格 0.1〜13A（SC-03・SC-0・SC-05 用）。素子数・2E・単独設置用の区分は、富士電機機器制御 REP No.A24011（2025年3月18日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ 全ラインアップ拡充完了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/new/2025/2025_MAR_A24011.pdf）の「全ラインアップ一覧表」（PDF p.4）の製品仕様の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-TR38X2H",
+    "category": "thermal",
+    "maker": "富士電機",
+    "model": "TR38X2H",
+    "series": "SC-NEXTシリーズ サーマルリレー",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "TR38X 形・2素子・単独設置用のサーマルリレーのシリーズ。TR-N2H の代替機種（Rep No.C25030a 添付資料4）。発注する形式（＝商品コード）はヒートエレメント定格コードで決まる（TR38X2H-□）。基準機の整定電流を含むコードを選ぶ。保護方式は、カタログの区分「2素子」を 1E（過負荷）として登録した（D120 追記9）。整定電流調整範囲は、ヒートエレメント定格の最小〜最大で、1台の調整範囲ではない。取付先の電磁接触器（mountsOn）は登録していない。",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 0.1,
+        "max": 38
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c） p.72（PDF p.75）「形式（＝商品コード）・価格（税抜き）・納期」の TR38X 2素子 単独設置用 の行に TR38X2H-□。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料4 ■標準形サーマルリレー、速動形サーマルリレー（PDF p.10）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "整定電流調整範囲は、同カタログ p.14（PDF p.17）「製作機種一覧表」の TR38X のヒートエレメント定格の最小（0.1-0.15）と最大（32-38）。保護方式は p.72（PDF p.75）の表の区分「2素子」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-TRN2H",
+    "category": "thermal",
+    "maker": "富士電機",
+    "model": "TR-N2H",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-TR38X2H",
+    "note": "2素子・単独設置用の標準形サーマルリレー。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は TR38X2H（同資料 添付資料4 ■標準形サーマルリレー、速動形サーマルリレー（PDF p.10））。新しい形式の最大は 32-38A で、旧形の 32-42A の上の端に届かない。ヒートエレメント定格は新旧で範囲が違うものがある（例：5-8A → 5-7.5A）ので、整定電流を含むコードを同資料の表で選ぶ。範囲の 4〜42A は Rep No.C25030a の値で、富士電機「New SCシリーズ 生産中止のお知らせ」（2002年10月）の製作範囲では 4〜36A。整定電流調整範囲は、ヒートエレメント定格の最小〜最大で、1台の調整範囲ではない。保護方式は、2素子を 1E（過負荷）として登録した（D120 追記9）。同資料の注記に「一部製作していない組み合わせがございます」とあるので、この形式で端の定格まであるかは確かめていない。",
+    "specs": {
+      "protect": "1E",
+      "standalone": "単独設置用",
+      "setRangeA": {
+        "min": 4,
+        "max": 42
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「サーマルリレー：TR-0N ～ TR-N2, TK-0N ～ TK-N2」と、添付資料4 ■標準形サーマルリレー、速動形サーマルリレー（PDF p.10） の形式の欄。表の ■ は動作特性で、標準形は「なし」（注1）なので、標準形の形式は TR-N2H。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 添付資料4 ■標準形サーマルリレー、速動形サーマルリレー（PDF p.10） の、この形式の行のまとまりのヒートエレメント定格 4〜42A（SC-N1・SC-N2 用）。素子数・2E・単独設置用の区分は、富士電機機器制御 REP No.A24011（2025年3月18日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ 全ラインアップ拡充完了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/new/2025/2025_MAR_A24011.pdf）の「全ラインアップ一覧表」（PDF p.4）の製品仕様の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
     "id": "FUJI-TR38X3",
     "category": "thermal",
     "maker": "富士電機",
@@ -5291,6 +5502,219 @@
     }
   },
   {
+    "id": "FUJI-TR38XK",
+    "category": "thermal",
+    "maker": "富士電機",
+    "model": "TR38XK",
+    "series": "SC-NEXTシリーズ サーマルリレー",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "TR38X 形・2E（欠相検出機能付）・電磁開閉器用のサーマルリレーのシリーズ。TK-N2 の代替機種（Rep No.C25030a 添付資料4）。発注する形式（＝商品コード）はヒートエレメント定格コードで決まる（TR38XK-□）。基準機の整定電流を含むコードを選ぶ。整定電流調整範囲は、ヒートエレメント定格の最小〜最大で、1台の調整範囲ではない。取付先の電磁接触器（mountsOn）は登録していない。",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 0.1,
+        "max": 38
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c） p.72（PDF p.75）「形式（＝商品コード）・価格（税抜き）・納期」の TR38X 2E（欠相検出機能付） 電磁開閉器用 の行に TR38XK-□。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料4 ■標準形サーマルリレー、速動形サーマルリレー（PDF p.10）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "整定電流調整範囲は、同カタログ p.14（PDF p.17）「製作機種一覧表」の TR38X のヒートエレメント定格の最小（0.1-0.15）と最大（32-38）。保護方式は p.72（PDF p.75）の表の区分「2E（欠相検出機能付）」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-TKN2",
+    "category": "thermal",
+    "maker": "富士電機",
+    "model": "TK-N2",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-TR38XK",
+    "note": "2E（欠相検出機能付）・電磁開閉器用の標準形サーマルリレー。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は TR38XK（同資料 添付資料4 ■標準形サーマルリレー、速動形サーマルリレー（PDF p.10））。新しい形式の最大は 32-38A で、旧形の 32-42A の上の端に届かない。ヒートエレメント定格は新旧で範囲が違うものがある（例：5-8A → 5-7.5A）ので、整定電流を含むコードを同資料の表で選ぶ。整定電流調整範囲は、ヒートエレメント定格の最小〜最大で、1台の調整範囲ではない。同資料の注記に「一部製作していない組み合わせがございます」とあるので、この形式で端の定格まであるかは確かめていない。",
+    "specs": {
+      "protect": "2E",
+      "mountsOn": [
+        "SC-N1",
+        "SC-N2"
+      ],
+      "setRangeA": {
+        "min": 4,
+        "max": 42
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「サーマルリレー：TR-0N ～ TR-N2, TK-0N ～ TK-N2」と、添付資料4 ■標準形サーマルリレー、速動形サーマルリレー（PDF p.10） の形式の欄。表の ■ は動作特性で、標準形は「なし」（注1）なので、標準形の形式は TK-N2。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 添付資料4 ■標準形サーマルリレー、速動形サーマルリレー（PDF p.10） の、この形式の行のまとまりのヒートエレメント定格 4〜42A（SC-N1・SC-N2 用）。素子数・2E・単独設置用の区分は、富士電機機器制御 REP No.A24011（2025年3月18日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ 全ラインアップ拡充完了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/new/2025/2025_MAR_A24011.pdf）の「全ラインアップ一覧表」（PDF p.4）の製品仕様の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-TR38XKH",
+    "category": "thermal",
+    "maker": "富士電機",
+    "model": "TR38XKH",
+    "series": "SC-NEXTシリーズ サーマルリレー",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "TR38X 形・2E（欠相検出機能付）・単独設置用のサーマルリレーのシリーズ。TK-N2H の代替機種（Rep No.C25030a 添付資料4）。発注する形式（＝商品コード）はヒートエレメント定格コードで決まる（TR38XKH-□）。基準機の整定電流を含むコードを選ぶ。整定電流調整範囲は、ヒートエレメント定格の最小〜最大で、1台の調整範囲ではない。取付先の電磁接触器（mountsOn）は登録していない。",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 0.1,
+        "max": 38
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c） p.72（PDF p.75）「形式（＝商品コード）・価格（税抜き）・納期」の TR38X 2E（欠相検出機能付） 単独設置用 の行に TR38XKH-□。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料4 ■標準形サーマルリレー、速動形サーマルリレー（PDF p.10）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "整定電流調整範囲は、同カタログ p.14（PDF p.17）「製作機種一覧表」の TR38X のヒートエレメント定格の最小（0.1-0.15）と最大（32-38）。保護方式は p.72（PDF p.75）の表の区分「2E（欠相検出機能付）」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-TKN2H",
+    "category": "thermal",
+    "maker": "富士電機",
+    "model": "TK-N2H",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-TR38XKH",
+    "note": "2E（欠相検出機能付）・単独設置用の標準形サーマルリレー。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は TR38XKH（同資料 添付資料4 ■標準形サーマルリレー、速動形サーマルリレー（PDF p.10））。新しい形式の最大は 32-38A で、旧形の 32-42A の上の端に届かない。ヒートエレメント定格は新旧で範囲が違うものがある（例：5-8A → 5-7.5A）ので、整定電流を含むコードを同資料の表で選ぶ。整定電流調整範囲は、ヒートエレメント定格の最小〜最大で、1台の調整範囲ではない。同資料の注記に「一部製作していない組み合わせがございます」とあるので、この形式で端の定格まであるかは確かめていない。",
+    "specs": {
+      "protect": "2E",
+      "standalone": "単独設置用",
+      "setRangeA": {
+        "min": 4,
+        "max": 42
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「サーマルリレー：TR-0N ～ TR-N2, TK-0N ～ TK-N2」と、添付資料4 ■標準形サーマルリレー、速動形サーマルリレー（PDF p.10） の形式の欄。表の ■ は動作特性で、標準形は「なし」（注1）なので、標準形の形式は TK-N2H。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 添付資料4 ■標準形サーマルリレー、速動形サーマルリレー（PDF p.10） の、この形式の行のまとまりのヒートエレメント定格 4〜42A（SC-N1・SC-N2 用）。素子数・2E・単独設置用の区分は、富士電機機器制御 REP No.A24011（2025年3月18日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ 全ラインアップ拡充完了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/new/2025/2025_MAR_A24011.pdf）の「全ラインアップ一覧表」（PDF p.4）の製品仕様の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-TR51N",
+    "category": "thermal",
+    "maker": "富士電機",
+    "model": "TR-5-1N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "2素子・電磁開閉器用の標準形サーマルリレー。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は、組み合わせる電磁接触器で分かれる：SC-4-0 なら TR18X2、SC-4-1・SC-5-1 なら TR38X2（同資料 添付資料4 ■標準形サーマルリレー、速動形サーマルリレー（PDF p.10））。1つに決まらないので後継は登録していない。ヒートエレメント定格は新旧で範囲が違うものがある（例：5-8A → 5-7.5A）ので、整定電流を含むコードを同資料の表で選ぶ。整定電流調整範囲は、ヒートエレメント定格の最小〜最大で、1台の調整範囲ではない。保護方式は、2素子を 1E（過負荷）として登録した（D120 追記9）。同資料の注記に「一部製作していない組み合わせがございます」とあるので、この形式で端の定格まであるかは確かめていない。",
+    "specs": {
+      "protect": "1E",
+      "mountsOn": [
+        "SC-4-0",
+        "SC-4-1",
+        "SC-5-1"
+      ],
+      "setRangeA": {
+        "min": 0.1,
+        "max": 22
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「サーマルリレー：TR-0N ～ TR-N2, TK-0N ～ TK-N2」と、添付資料4 ■標準形サーマルリレー、速動形サーマルリレー（PDF p.10） の形式の欄。表の ■ は動作特性で、標準形は「なし」（注1）なので、標準形の形式は TR-5-1N。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 添付資料4 ■標準形サーマルリレー、速動形サーマルリレー（PDF p.10） の、この形式の行のまとまりのヒートエレメント定格 0.1〜22A（SC-4-0・SC-4-1・SC-5-1 用）。素子数・2E・単独設置用の区分は、富士電機機器制御 REP No.A24011（2025年3月18日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ 全ラインアップ拡充完了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/new/2025/2025_MAR_A24011.pdf）の「全ラインアップ一覧表」（PDF p.4）の製品仕様の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-TR51NH",
+    "category": "thermal",
+    "maker": "富士電機",
+    "model": "TR-5-1NH",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "2素子・単独設置用の標準形サーマルリレー。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は、組み合わせる電磁接触器で分かれる：SC-4-0 なら TR18X2H、SC-4-1・SC-5-1 なら TR38X2H（同資料 添付資料4 ■標準形サーマルリレー、速動形サーマルリレー（PDF p.10））。1つに決まらないので後継は登録していない。ヒートエレメント定格は新旧で範囲が違うものがある（例：5-8A → 5-7.5A）ので、整定電流を含むコードを同資料の表で選ぶ。整定電流調整範囲は、ヒートエレメント定格の最小〜最大で、1台の調整範囲ではない。保護方式は、2素子を 1E（過負荷）として登録した（D120 追記9）。同資料の注記に「一部製作していない組み合わせがございます」とあるので、この形式で端の定格まであるかは確かめていない。",
+    "specs": {
+      "protect": "1E",
+      "standalone": "単独設置用",
+      "setRangeA": {
+        "min": 0.1,
+        "max": 22
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「サーマルリレー：TR-0N ～ TR-N2, TK-0N ～ TK-N2」と、添付資料4 ■標準形サーマルリレー、速動形サーマルリレー（PDF p.10） の形式の欄。表の ■ は動作特性で、標準形は「なし」（注1）なので、標準形の形式は TR-5-1NH。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 添付資料4 ■標準形サーマルリレー、速動形サーマルリレー（PDF p.10） の、この形式の行のまとまりのヒートエレメント定格 0.1〜22A（SC-4-0・SC-4-1・SC-5-1 用）。素子数・2E・単独設置用の区分は、富士電機機器制御 REP No.A24011（2025年3月18日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ 全ラインアップ拡充完了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/new/2025/2025_MAR_A24011.pdf）の「全ラインアップ一覧表」（PDF p.4）の製品仕様の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
     "id": "FUJI-TR51N3",
     "category": "thermal",
     "maker": "富士電機",
@@ -5335,6 +5759,78 @@
       },
       "specs": {
         "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-TK51N",
+    "category": "thermal",
+    "maker": "富士電機",
+    "model": "TK-5-1N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "2E（欠相検出機能付）・電磁開閉器用の標準形サーマルリレー。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は、組み合わせる電磁接触器で分かれる：SC-4-0 なら TR18XK、SC-4-1・SC-5-1 なら TR38XK（同資料 添付資料4 ■標準形サーマルリレー、速動形サーマルリレー（PDF p.10））。1つに決まらないので後継は登録していない。ヒートエレメント定格は新旧で範囲が違うものがある（例：5-8A → 5-7.5A）ので、整定電流を含むコードを同資料の表で選ぶ。整定電流調整範囲は、ヒートエレメント定格の最小〜最大で、1台の調整範囲ではない。同資料の注記に「一部製作していない組み合わせがございます」とあるので、この形式で端の定格まであるかは確かめていない。",
+    "specs": {
+      "protect": "2E",
+      "mountsOn": [
+        "SC-4-0",
+        "SC-4-1",
+        "SC-5-1"
+      ],
+      "setRangeA": {
+        "min": 0.1,
+        "max": 22
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「サーマルリレー：TR-0N ～ TR-N2, TK-0N ～ TK-N2」と、添付資料4 ■標準形サーマルリレー、速動形サーマルリレー（PDF p.10） の形式の欄。表の ■ は動作特性で、標準形は「なし」（注1）なので、標準形の形式は TK-5-1N。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 添付資料4 ■標準形サーマルリレー、速動形サーマルリレー（PDF p.10） の、この形式の行のまとまりのヒートエレメント定格 0.1〜22A（SC-4-0・SC-4-1・SC-5-1 用）。素子数・2E・単独設置用の区分は、富士電機機器制御 REP No.A24011（2025年3月18日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ 全ラインアップ拡充完了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/new/2025/2025_MAR_A24011.pdf）の「全ラインアップ一覧表」（PDF p.4）の製品仕様の欄。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-TK51NH",
+    "category": "thermal",
+    "maker": "富士電機",
+    "model": "TK-5-1NH",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "2E（欠相検出機能付）・単独設置用の標準形サーマルリレー。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は、組み合わせる電磁接触器で分かれる：SC-4-0 なら TR18XKH、SC-4-1・SC-5-1 なら TR38XKH（同資料 添付資料4 ■標準形サーマルリレー、速動形サーマルリレー（PDF p.10））。1つに決まらないので後継は登録していない。ヒートエレメント定格は新旧で範囲が違うものがある（例：5-8A → 5-7.5A）ので、整定電流を含むコードを同資料の表で選ぶ。整定電流調整範囲は、ヒートエレメント定格の最小〜最大で、1台の調整範囲ではない。同資料の注記に「一部製作していない組み合わせがございます」とあるので、この形式で端の定格まであるかは確かめていない。",
+    "specs": {
+      "protect": "2E",
+      "standalone": "単独設置用",
+      "setRangeA": {
+        "min": 0.1,
+        "max": 22
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「サーマルリレー：TR-0N ～ TR-N2, TK-0N ～ TK-N2」と、添付資料4 ■標準形サーマルリレー、速動形サーマルリレー（PDF p.10） の形式の欄。表の ■ は動作特性で、標準形は「なし」（注1）なので、標準形の形式は TK-5-1NH。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 添付資料4 ■標準形サーマルリレー、速動形サーマルリレー（PDF p.10） の、この形式の行のまとまりのヒートエレメント定格 0.1〜22A（SC-4-0・SC-4-1・SC-5-1 用）。素子数・2E・単独設置用の区分は、富士電機機器制御 REP No.A24011（2025年3月18日）「（発売通知）新形電磁接触器・電磁開閉器 SC-NEXTシリーズ 全ラインアップ拡充完了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/new/2025/2025_MAR_A24011.pdf）の「全ラインアップ一覧表」（PDF p.4）の製品仕様の欄。",
+        "checkedAt": "2026-12-20"
       }
     }
   },
@@ -5621,6 +6117,451 @@
         "state": "verified",
         "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
         "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の代替機種の「ヒートエレメント定格 製作範囲」：240〜600A。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-TR2N",
+    "category": "thermal",
+    "maker": "富士電機",
+    "model": "TR-2N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-TRN2",
+    "note": "New SCシリーズの標準形サーマルリレー（電磁開閉器用）。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は TR-N2（NEO SCシリーズ）。TR-N2 の範囲は、2002年の資料の製作範囲では 4〜36A、Rep No.C25030a（2026年4月10日）の添付資料4 では 4〜42A。このアプリの TR-N2 の仕様欄の値（4〜54A）は移行元の値で、どちらの資料とも違う。TR-N2 も生産終了（2027年3月末日）で、その代替は TR38X2（Rep No.C25030a）。整定電流調整範囲は、ヒートエレメント定格の最小〜最大で、1台の調整範囲ではない。保護方式は、同資料 p.2 で TR- の形式が「2素子ｻｰﾏﾙﾘﾚｰ」の欄にあるので、1E（過負荷）として登録した（D120 追記9）。取付先の電磁接触器と外形・取付寸法は登録していない。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 4,
+        "max": 36
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）のサーマルリレーの形式の欄に TR-2N、「４．生産中止時期」に「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の「ヒートエレメント定格 製作範囲」：4〜36A。素子数は p.2「２．生産中止機種一覧表」●サーマルリレー。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-TR3N",
+    "category": "thermal",
+    "maker": "富士電機",
+    "model": "TR-3N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-TRN3",
+    "note": "New SCシリーズの標準形サーマルリレー（電磁開閉器用）。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は TR-N3（NEO SCシリーズ）。表は単独設置用の欄にも同じ TR-3N（7〜67A）を載せ、その代替は TR-N3H（7〜95A）。単独で取り付けて使っているときは TR-N3H を見る。新しい形式の製作範囲は 65A までで、旧形の 67A に届かない。整定電流調整範囲は、ヒートエレメント定格の最小〜最大で、1台の調整範囲ではない。保護方式は、同資料 p.2 で TR- の形式が「2素子ｻｰﾏﾙﾘﾚｰ」の欄にあるので、1E（過負荷）として登録した（D120 追記9）。取付先の電磁接触器と外形・取付寸法は登録していない。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 7,
+        "max": 67
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）のサーマルリレーの形式の欄に TR-3N、「４．生産中止時期」に「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の「ヒートエレメント定格 製作範囲」：7〜67A。素子数は p.2「２．生産中止機種一覧表」●サーマルリレー。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-TR4N",
+    "category": "thermal",
+    "maker": "富士電機",
+    "model": "TR-4N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-TRN5",
+    "note": "New SCシリーズの標準形サーマルリレー（電磁開閉器用）。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は TR-N5（NEO SCシリーズ）。整定電流調整範囲は、ヒートエレメント定格の最小〜最大で、1台の調整範囲ではない。保護方式は、同資料 p.2 で TR- の形式が「2素子ｻｰﾏﾙﾘﾚｰ」の欄にあるので、1E（過負荷）として登録した（D120 追記9）。取付先の電磁接触器と外形・取付寸法は登録していない。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 18,
+        "max": 80
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）のサーマルリレーの形式の欄に TR-4N、「４．生産中止時期」に「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の「ヒートエレメント定格 製作範囲」：18〜80A。素子数は p.2「２．生産中止機種一覧表」●サーマルリレー。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-TR6N",
+    "category": "thermal",
+    "maker": "富士電機",
+    "model": "TR-6N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "New SCシリーズの標準形サーマルリレー（電磁開閉器用）。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は範囲で分かれる：45〜95A は TR-N5、45〜125A は TR-N6、45〜160A は TR-N7（電磁開閉器用）。単独設置用の欄の TR-6N（45〜160A）の代替は TR-N6H。1つに決まらないので後継は登録していない。整定電流調整範囲は、ヒートエレメント定格の最小〜最大で、1台の調整範囲ではない。保護方式は、同資料 p.2 で TR- の形式が「2素子ｻｰﾏﾙﾘﾚｰ」の欄にあるので、1E（過負荷）として登録した（D120 追記9）。取付先の電磁接触器と外形・取付寸法は登録していない。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 45,
+        "max": 160
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）のサーマルリレーの形式の欄に TR-6N、「４．生産中止時期」に「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の「ヒートエレメント定格 製作範囲」：45〜160A。素子数は p.2「２．生産中止機種一覧表」●サーマルリレー。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-TR8N",
+    "category": "thermal",
+    "maker": "富士電機",
+    "model": "TR-8N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-TRN8",
+    "note": "New SCシリーズの標準形サーマルリレー（電磁開閉器用）。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は TR-N8（NEO SCシリーズ）。整定電流調整範囲は、ヒートエレメント定格の最小〜最大で、1台の調整範囲ではない。保護方式は、同資料 p.2 で TR- の形式が「2素子ｻｰﾏﾙﾘﾚｰ」の欄にあるので、1E（過負荷）として登録した（D120 追記9）。取付先の電磁接触器と外形・取付寸法は登録していない。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 65,
+        "max": 185
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）のサーマルリレーの形式の欄に TR-8N、「４．生産中止時期」に「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の「ヒートエレメント定格 製作範囲」：65〜185A。素子数は p.2「２．生産中止機種一覧表」●サーマルリレー。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-TR10N",
+    "category": "thermal",
+    "maker": "富士電機",
+    "model": "TR-10N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-TRN10",
+    "note": "New SCシリーズの標準形サーマルリレー（電磁開閉器用）。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は TR-N10（NEO SCシリーズ）。整定電流調整範囲は、ヒートエレメント定格の最小〜最大で、1台の調整範囲ではない。保護方式は、同資料 p.2 で TR- の形式が「2素子ｻｰﾏﾙﾘﾚｰ」の欄にあるので、1E（過負荷）として登録した（D120 追記9）。取付先の電磁接触器と外形・取付寸法は登録していない。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 85,
+        "max": 240
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）のサーマルリレーの形式の欄に TR-10N、「４．生産中止時期」に「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の「ヒートエレメント定格 製作範囲」：85〜240A。素子数は p.2「２．生産中止機種一覧表」●サーマルリレー。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-TR11N",
+    "category": "thermal",
+    "maker": "富士電機",
+    "model": "TR-11N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-TRN12",
+    "note": "New SCシリーズの標準形サーマルリレー（電磁開閉器用）。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は TR-N12（NEO SCシリーズ）。整定電流調整範囲は、ヒートエレメント定格の最小〜最大で、1台の調整範囲ではない。保護方式は、同資料 p.2 で TR- の形式が「2素子ｻｰﾏﾙﾘﾚｰ」の欄にあるので、1E（過負荷）として登録した（D120 追記9）。取付先の電磁接触器と外形・取付寸法は登録していない。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 110,
+        "max": 300
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）のサーマルリレーの形式の欄に TR-11N、「４．生産中止時期」に「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の「ヒートエレメント定格 製作範囲」：110〜300A。素子数は p.2「２．生産中止機種一覧表」●サーマルリレー。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-TR12N",
+    "category": "thermal",
+    "maker": "富士電機",
+    "model": "TR-12N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-TRN12",
+    "note": "New SCシリーズの標準形サーマルリレー（電磁開閉器用）。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は TR-N12（NEO SCシリーズ）。整定電流調整範囲は、ヒートエレメント定格の最小〜最大で、1台の調整範囲ではない。保護方式は、同資料 p.2 で TR- の形式が「2素子ｻｰﾏﾙﾘﾚｰ」の欄にあるので、1E（過負荷）として登録した（D120 追記9）。取付先の電磁接触器と外形・取付寸法は登録していない。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 160,
+        "max": 450
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）のサーマルリレーの形式の欄に TR-12N、「４．生産中止時期」に「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の「ヒートエレメント定格 製作範囲」：160〜450A。素子数は p.2「２．生産中止機種一覧表」●サーマルリレー。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-TR14N",
+    "category": "thermal",
+    "maker": "富士電機",
+    "model": "TR-14N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-TRN14",
+    "note": "New SCシリーズの標準形サーマルリレー（電磁開閉器用）。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は TR-N14（NEO SCシリーズ）。整定電流調整範囲は、ヒートエレメント定格の最小〜最大で、1台の調整範囲ではない。保護方式は、同資料 p.2 で TR- の形式が「2素子ｻｰﾏﾙﾘﾚｰ」の欄にあるので、1E（過負荷）として登録した（D120 追記9）。取付先の電磁接触器と外形・取付寸法は登録していない。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 240,
+        "max": 600
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）のサーマルリレーの形式の欄に TR-14N、「４．生産中止時期」に「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の「ヒートエレメント定格 製作範囲」：240〜600A。素子数は p.2「２．生産中止機種一覧表」●サーマルリレー。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-TR1SN",
+    "category": "thermal",
+    "maker": "富士電機",
+    "model": "TR-1SN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-TRN2H",
+    "note": "New SCシリーズの標準形サーマルリレー（単独設置用）。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は TR-N2H（NEO SCシリーズ）。表の単独設置用の欄にある形式。TR-N2H の範囲は、2002年の資料の製作範囲では 4〜36A、Rep No.C25030a（2026年4月10日）の添付資料4 では 4〜42A で、どちらでも 4A より小さい整定電流は含まれない。4A 未満で使っているときは、この後継では合わない。TR-N2H も生産終了（2027年3月末日）で、その代替は TR38X2H（Rep No.C25030a）。整定電流調整範囲は、ヒートエレメント定格の最小〜最大で、1台の調整範囲ではない。保護方式は、同資料 p.2 で TR- の形式が「2素子ｻｰﾏﾙﾘﾚｰ」の欄にあるので、1E（過負荷）として登録した（D120 追記9）。取付先の電磁接触器と外形・取付寸法は登録していない。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。",
+    "specs": {
+      "protect": "1E",
+      "standalone": "単独設置用",
+      "setRangeA": {
+        "min": 0.1,
+        "max": 26
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）のサーマルリレーの形式の欄に TR-1SN、「４．生産中止時期」に「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の「ヒートエレメント定格 製作範囲」：0.1〜26A。素子数は p.2「２．生産中止機種一覧表」●サーマルリレー。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-TR10NH",
+    "category": "thermal",
+    "maker": "富士電機",
+    "model": "TR-10NH",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-TRN10H",
+    "note": "New SCシリーズの標準形サーマルリレー（単独設置用）。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は TR-N10H（NEO SCシリーズ）。整定電流調整範囲は、ヒートエレメント定格の最小〜最大で、1台の調整範囲ではない。保護方式は、同資料 p.2 で TR- の形式が「2素子ｻｰﾏﾙﾘﾚｰ」の欄にあるので、1E（過負荷）として登録した（D120 追記9）。取付先の電磁接触器と外形・取付寸法は登録していない。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。",
+    "specs": {
+      "protect": "1E",
+      "standalone": "単独設置用",
+      "setRangeA": {
+        "min": 85,
+        "max": 240
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）のサーマルリレーの形式の欄に TR-10NH、「４．生産中止時期」に「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の「ヒートエレメント定格 製作範囲」：85〜240A。素子数は p.2「２．生産中止機種一覧表」●サーマルリレー。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-TR12NH",
+    "category": "thermal",
+    "maker": "富士電機",
+    "model": "TR-12NH",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-TRN12H",
+    "note": "New SCシリーズの標準形サーマルリレー（単独設置用）。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は TR-N12H（NEO SCシリーズ）。整定電流調整範囲は、ヒートエレメント定格の最小〜最大で、1台の調整範囲ではない。保護方式は、同資料 p.2 で TR- の形式が「2素子ｻｰﾏﾙﾘﾚｰ」の欄にあるので、1E（過負荷）として登録した（D120 追記9）。取付先の電磁接触器と外形・取付寸法は登録していない。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。",
+    "specs": {
+      "protect": "1E",
+      "standalone": "単独設置用",
+      "setRangeA": {
+        "min": 160,
+        "max": 450
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）のサーマルリレーの形式の欄に TR-12NH、「４．生産中止時期」に「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の「ヒートエレメント定格 製作範囲」：160〜450A。素子数は p.2「２．生産中止機種一覧表」●サーマルリレー。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-TR14NH",
+    "category": "thermal",
+    "maker": "富士電機",
+    "model": "TR-14NH",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-TRN14H",
+    "note": "New SCシリーズの標準形サーマルリレー（単独設置用）。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は TR-N14H（NEO SCシリーズ）。整定電流調整範囲は、ヒートエレメント定格の最小〜最大で、1台の調整範囲ではない。保護方式は、同資料 p.2 で TR- の形式が「2素子ｻｰﾏﾙﾘﾚｰ」の欄にあるので、1E（過負荷）として登録した（D120 追記9）。取付先の電磁接触器と外形・取付寸法は登録していない。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。",
+    "specs": {
+      "protect": "1E",
+      "standalone": "単独設置用",
+      "setRangeA": {
+        "min": 240,
+        "max": 600
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）のサーマルリレーの形式の欄に TR-14NH、「４．生産中止時期」に「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の「ヒートエレメント定格 製作範囲」：240〜600A。素子数は p.2「２．生産中止機種一覧表」●サーマルリレー。",
         "checkedAt": "2026-12-20"
       }
     }

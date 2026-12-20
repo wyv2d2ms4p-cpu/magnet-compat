@@ -19364,6 +19364,37 @@
     }
   },
   {
+    "id": "FUJI-SW26DA",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW26DA",
+    "series": "SC-NEXTシリーズ 電磁開閉器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "交流操作形の電磁開閉器のシリーズ（フレーム 26D）。SW-N1 の代替機種（Rep No.C25030a 添付資料2）。発注する形式は、コイル電圧コード・補助接点構成の記号・サーマルリレーの素子数と定格で決まる。基準機と同じ構成を選べるかを確かめる。代替機種の表の形式は SW26DA2-□ で、末尾の 2 は2素子サーマルリレー付を表す（カタログ 62C1-J-0307c p.16「形式説明」）。外形はシリーズの値として持たない。",
+    "specs": {
+      "ratedCurrentA": 26,
+      "ratedPowerKW": 5.5
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.16・54・58 に形式 SW26DA がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料2 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 26D の AC-3, AC-3e 200-240V で 26A・5.5kW。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
     "id": "FUJI-SW26DG",
     "category": "starter",
     "maker": "富士電機",
@@ -19385,6 +19416,37 @@
       },
       "specs": {
         "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SW38DA",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW38DA",
+    "series": "SC-NEXTシリーズ 電磁開閉器",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "交流操作形の電磁開閉器のシリーズ（フレーム 38D）。SW-N2 の代替機種（Rep No.C25030a 添付資料2）。発注する形式は、コイル電圧コード・補助接点構成の記号・サーマルリレーの素子数と定格で決まる。基準機と同じ構成を選べるかを確かめる。代替機種の表の形式は SW38DA2-□ で、末尾の 2 は2素子サーマルリレー付を表す（カタログ 62C1-J-0307c p.16「形式説明」）。外形はシリーズの値として持たない。",
+    "specs": {
+      "ratedCurrentA": 35,
+      "ratedPowerKW": 7.5
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "富士電機機器制御 REP No.A24001（2024年6月27日）の添付「SC-NEXTシリーズ 機種カタログ」（62C1-J-0307c）の PDF p.16・55・58 に形式 SW38DA がある。旧形との対応は 富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf）添付資料2 の代替機種の表。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/new/2024/2024_JUN_A24001.pdf",
+        "srcNote": "SC-NEXT の機種カタログ 62C1-J-0307c p.12・13（PDF p.15・16）「標準機種一覧表」のフレーム 38D の AC-3, AC-3e 200-240V で 35A・7.5kW。",
+        "checkedAt": "2026-12-20"
       }
     }
   },
@@ -19932,6 +19994,37 @@
     }
   },
   {
+    "id": "FUJI-SW03",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW-03",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SW09XA",
+    "note": "交流操作形の電磁開閉器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SW09XA（同資料 添付資料2 ■電磁開閉器（PDF p.6）。表の形式は SW09XA2-□10・SW09XA2-□01。□はコイル電圧コード）。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。操作コイルの電圧・補助接点の構成・サーマルリレーの定格は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 11,
+      "ratedPowerKW": 2.2
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁開閉器：SW-03 ～ SW-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料2 ■電磁開閉器（PDF p.6） の形式の欄の SW-03（旧形の商品コード SC11AAN-□10）、新製品の形式の欄 SW09XA2-□10・SW09XA2-□01。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 添付資料2 ■電磁開閉器（PDF p.6） の仕様の欄（AC-3, 200V）：定格電流 11A・モータ定格容量 2.2kW。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
     "id": "FUJI-SW03G",
     "category": "starter",
     "maker": "富士電機",
@@ -19953,6 +20046,37 @@
       },
       "specs": {
         "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SW0",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW-0",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SW12XA",
+    "note": "交流操作形の電磁開閉器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SW12XA（同資料 添付資料2 ■電磁開閉器（PDF p.6）。表の形式は SW12XA2-□10・SW12XA2-□01。□はコイル電圧コード）。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。操作コイルの電圧・補助接点の構成・サーマルリレーの定格は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 13,
+      "ratedPowerKW": 2.7
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁開閉器：SW-03 ～ SW-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料2 ■電磁開閉器（PDF p.6） の形式の欄の SW-0（旧形の商品コード SC13AAN-□10）、新製品の形式の欄 SW12XA2-□10・SW12XA2-□01。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 添付資料2 ■電磁開閉器（PDF p.6） の仕様の欄（AC-3, 200V）：定格電流 13A・モータ定格容量 2.7kW。",
+        "checkedAt": "2026-12-20"
       }
     }
   },
@@ -19982,6 +20106,37 @@
     }
   },
   {
+    "id": "FUJI-SW05",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW-05",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SW12XA",
+    "note": "交流操作形の電磁開閉器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SW12XA（同資料 添付資料2 ■電磁開閉器（PDF p.6）。表の形式は SW12XA2-□21・SW12XA2-□12。□はコイル電圧コード）。表の備考：補助接点構成が2a1bになります。 補助接点構成が1a2bになります。交換前に、使っている補助接点の数を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。操作コイルの電圧・補助接点の構成・サーマルリレーの定格は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 13,
+      "ratedPowerKW": 2.7
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁開閉器：SW-03 ～ SW-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料2 ■電磁開閉器（PDF p.6） の形式の欄の SW-05（旧形の商品コード SC14AAN-□20）、新製品の形式の欄 SW12XA2-□21・SW12XA2-□12。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 添付資料2 ■電磁開閉器（PDF p.6） の仕様の欄（AC-3, 200V）：定格電流 13A・モータ定格容量 2.7kW。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
     "id": "FUJI-SW05G",
     "category": "starter",
     "maker": "富士電機",
@@ -20003,6 +20158,37 @@
       },
       "specs": {
         "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SW40",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW-4-0",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SW18XA",
+    "note": "交流操作形の電磁開閉器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SW18XA（同資料 添付資料2 ■電磁開閉器（PDF p.6）。表の形式は SW18XA2-□10・SW18XA2-□01。□はコイル電圧コード）。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。操作コイルの電圧・補助接点の構成・サーマルリレーの定格は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 18,
+      "ratedPowerKW": 3.7
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁開閉器：SW-03 ～ SW-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料2 ■電磁開閉器（PDF p.6） の形式の欄の SW-4-0（旧形の商品コード SC18AAN-□10）、新製品の形式の欄 SW18XA2-□10・SW18XA2-□01。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 添付資料2 ■電磁開閉器（PDF p.6） の仕様の欄（AC-3, 200V）：定格電流 18A・モータ定格容量 3.7kW。",
+        "checkedAt": "2026-12-20"
       }
     }
   },
@@ -20032,6 +20218,37 @@
     }
   },
   {
+    "id": "FUJI-SW41",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW-4-1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SW20XA",
+    "note": "交流操作形の電磁開閉器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SW20XA（同資料 添付資料2 ■電磁開閉器（PDF p.6）。表の形式は SW20XA2-□10・SW20XA2-□01。□はコイル電圧コード）。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。操作コイルの電圧・補助接点の構成・サーマルリレーの定格は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 18,
+      "ratedPowerKW": 4.0
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁開閉器：SW-03 ～ SW-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料2 ■電磁開閉器（PDF p.6） の形式の欄の SW-4-1（旧形の商品コード SC19AAN-□10）、新製品の形式の欄 SW20XA2-□10・SW20XA2-□01。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 添付資料2 ■電磁開閉器（PDF p.6） の仕様の欄（AC-3, 200V）：定格電流 18A・モータ定格容量 4kW。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
     "id": "FUJI-SW41G",
     "category": "starter",
     "maker": "富士電機",
@@ -20053,6 +20270,37 @@
       },
       "specs": {
         "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SW51",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW-5-1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SW20DA",
+    "note": "交流操作形の電磁開閉器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SW20DA（同資料 添付資料2 ■電磁開閉器（PDF p.6）。表の形式は SW20DA2-□20・SW20DA2-□11・SW20DA2-□02。□はコイル電圧コード）。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。操作コイルの電圧・補助接点の構成・サーマルリレーの定格は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 19,
+      "ratedPowerKW": 4.0
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁開閉器：SW-03 ～ SW-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料2 ■電磁開閉器（PDF p.6） の形式の欄の SW-5-1（旧形の商品コード SC20AAN-□20）、新製品の形式の欄 SW20DA2-□20・SW20DA2-□11・SW20DA2-□02。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 添付資料2 ■電磁開閉器（PDF p.6） の仕様の欄（AC-3, 200V）：定格電流 19A・モータ定格容量 4kW。",
+        "checkedAt": "2026-12-20"
       }
     }
   },
@@ -20082,6 +20330,37 @@
     }
   },
   {
+    "id": "FUJI-SWN1",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW-N1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SW26DA",
+    "note": "交流操作形の電磁開閉器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SW26DA（同資料 添付資料2 ■電磁開閉器（PDF p.6）。表の形式は SW26DA2-□22・SW26DA2-□11・SW26XA2-□10・SW26XA2-□01。□はコイル電圧コード）。SW26DA は補助接点を旧形と同じ 2a2b にできる形式で、SW26XA は備考に「選定可能」とある。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。操作コイルの電圧・補助接点の構成・サーマルリレーの定格は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 26,
+      "ratedPowerKW": 5.5
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁開閉器：SW-03 ～ SW-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料2 ■電磁開閉器（PDF p.6） の形式の欄の SW-N1（旧形の商品コード SC25BAAN-□22）、新製品の形式の欄 SW26DA2-□22・SW26DA2-□11・SW26XA2-□10・SW26XA2-□01。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 添付資料2 ■電磁開閉器（PDF p.6） の仕様の欄（AC-3, 200V）：定格電流 26A・モータ定格容量 5.5kW。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
     "id": "FUJI-SWN1G",
     "category": "starter",
     "maker": "富士電機",
@@ -20107,6 +20386,37 @@
     }
   },
   {
+    "id": "FUJI-SWN2",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW-N2",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SW38DA",
+    "note": "交流操作形の電磁開閉器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SW38DA（同資料 添付資料2 ■電磁開閉器（PDF p.6）。表の形式は SW38DA2-□22・SW38DA2-□11・SW38XA2-□10・SW38XA2-□01。□はコイル電圧コード）。SW38DA は補助接点を旧形と同じ 2a2b にできる形式で、SW38XA は備考に「選定可能」とある。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。操作コイルの電圧・補助接点の構成・サーマルリレーの定格は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 35,
+      "ratedPowerKW": 7.5
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁開閉器：SW-03 ～ SW-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料2 ■電磁開閉器（PDF p.6） の形式の欄の SW-N2（旧形の商品コード SC35BAAN-□22）、新製品の形式の欄 SW38DA2-□22・SW38DA2-□11・SW38XA2-□10・SW38XA2-□01。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 添付資料2 ■電磁開閉器（PDF p.6） の仕様の欄（AC-3, 200V）：定格電流 35A・モータ定格容量 7.5kW。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
     "id": "FUJI-SWN2G",
     "category": "starter",
     "maker": "富士電機",
@@ -20128,6 +20438,37 @@
       },
       "specs": {
         "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SWN2S",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW-N2S",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SW50XA",
+    "note": "交流操作形の電磁開閉器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SW50XA（同資料 添付資料2 ■電磁開閉器（PDF p.6）。表の形式は SW50XA2-□22・SW50XA2-□11。□はコイル電圧コード）。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。操作コイルの電圧・補助接点の構成・サーマルリレーの定格は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 50,
+      "ratedPowerKW": 11.0
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁開閉器：SW-03 ～ SW-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料2 ■電磁開閉器（PDF p.6） の形式の欄の SW-N2S（旧形の商品コード SC50BAAN-□22）、新製品の形式の欄 SW50XA2-□22・SW50XA2-□11。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 添付資料2 ■電磁開閉器（PDF p.6） の仕様の欄（AC-3, 200V）：定格電流 50A・モータ定格容量 11kW。",
+        "checkedAt": "2026-12-20"
       }
     }
   },
@@ -20607,6 +20948,102 @@
     }
   },
   {
+    "id": "FUJI-SW03C",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW-03C",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SW12XAC",
+    "note": "ケースカバー付の電磁開閉器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SW12XAC（同資料 添付資料2 ■電磁開閉器（ケースカバー付）（PDF p.7）。表の形式は SW12XAC2-□10・SW12XAC2-□01。□はコイル電圧コード）。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。操作コイルの電圧・補助接点の構成・サーマルリレーの定格は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 11,
+      "ratedPowerKW": 2.2,
+      "enclosure": "ケースカバー付"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁開閉器：SW-03 ～ SW-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料2 ■電磁開閉器（ケースカバー付）（PDF p.7） の形式の欄の SW-03C（旧形の商品コード SC11CAN-□10）、新製品の形式の欄 SW12XAC2-□10・SW12XAC2-□01。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 添付資料2 ■電磁開閉器（ケースカバー付）（PDF p.7） の仕様の欄（AC-3, 200V）：定格電流 11A・モータ定格容量 2.2kW。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SW0C",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW-0C",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SW12XAC",
+    "note": "ケースカバー付の電磁開閉器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SW12XAC（同資料 添付資料2 ■電磁開閉器（ケースカバー付）（PDF p.7）。表の形式は SW12XAC2-□10・SW12XAC2-□01。□はコイル電圧コード）。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。操作コイルの電圧・補助接点の構成・サーマルリレーの定格は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 13,
+      "ratedPowerKW": 2.7,
+      "enclosure": "ケースカバー付"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁開閉器：SW-03 ～ SW-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料2 ■電磁開閉器（ケースカバー付）（PDF p.7） の形式の欄の SW-0C（旧形の商品コード SC13CAN-□10）、新製品の形式の欄 SW12XAC2-□10・SW12XAC2-□01。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 添付資料2 ■電磁開閉器（ケースカバー付）（PDF p.7） の仕様の欄（AC-3, 200V）：定格電流 13A・モータ定格容量 2.7kW。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SW05C",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW-05C",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SW12XAC",
+    "note": "ケースカバー付の電磁開閉器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SW12XAC（同資料 添付資料2 ■電磁開閉器（ケースカバー付）（PDF p.7）。表の形式は SW12XAC2-□10。□はコイル電圧コード）。旧形の補助接点 1a1b に合わせるには、追加の補助接点ユニット SZ3AS1 が要る（表の代替の欄・備考）。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。操作コイルの電圧・補助接点の構成・サーマルリレーの定格は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 13,
+      "ratedPowerKW": 2.7,
+      "enclosure": "ケースカバー付"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁開閉器：SW-03 ～ SW-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料2 ■電磁開閉器（ケースカバー付）（PDF p.7） の形式の欄の SW-05C（旧形の商品コード SC14CAN-□11）、新製品の形式の欄 SW12XAC2-□10。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 添付資料2 ■電磁開閉器（ケースカバー付）（PDF p.7） の仕様の欄（AC-3, 200V）：定格電流 13A・モータ定格容量 2.7kW。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
     "id": "FUJI-SW40C",
     "category": "starter",
     "maker": "富士電機",
@@ -20793,6 +21230,102 @@
         "state": "verified",
         "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
         "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 添付資料2 ■電磁開閉器（ケースカバー付）（PDF p.7） の仕様の欄（AC-3, 200V）：定格電流 50A・モータ定格容量 11kW。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SW03P",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW-03P",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SW12XAP",
+    "note": "押しボタン付の電磁開閉器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SW12XAP（同資料 添付資料2 ■電磁開閉器（押しボタン付）（PDF p.8）。表の形式は SW12XAP2-□10。□はコイル電圧コード）。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。操作コイルの電圧・補助接点の構成・サーマルリレーの定格は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 11,
+      "ratedPowerKW": 2.2,
+      "enclosure": "押しボタン付"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁開閉器：SW-03 ～ SW-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料2 ■電磁開閉器（押しボタン付）（PDF p.8） の形式の欄の SW-03P（旧形の商品コード SC11PAN-□10）、新製品の形式の欄 SW12XAP2-□10。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 添付資料2 ■電磁開閉器（押しボタン付）（PDF p.8） の仕様の欄（AC-3, 200V）：定格電流 11A・モータ定格容量 2.2kW。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SW0P",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW-0P",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SW12XAP",
+    "note": "押しボタン付の電磁開閉器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SW12XAP（同資料 添付資料2 ■電磁開閉器（押しボタン付）（PDF p.8）。表の形式は SW12XAP2-□10。□はコイル電圧コード）。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。操作コイルの電圧・補助接点の構成・サーマルリレーの定格は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 13,
+      "ratedPowerKW": 2.7,
+      "enclosure": "押しボタン付"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁開閉器：SW-03 ～ SW-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料2 ■電磁開閉器（押しボタン付）（PDF p.8） の形式の欄の SW-0P（旧形の商品コード SC13PAN-□10）、新製品の形式の欄 SW12XAP2-□10。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 添付資料2 ■電磁開閉器（押しボタン付）（PDF p.8） の仕様の欄（AC-3, 200V）：定格電流 13A・モータ定格容量 2.7kW。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SW05P",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW-05P",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SW12XAP",
+    "note": "押しボタン付の電磁開閉器。Rep No.C25030a（2026年4月10日）で生産終了：生産終了時期 2027年3月末日、ラストオーダは 2026年9月末日で受付終了、補用品は生産終了後7年間（2034年3月まで）供給。代替機種は SW12XAP（同資料 添付資料2 ■電磁開閉器（押しボタン付）（PDF p.8）。表の形式は SW12XAP2-□10・SW12XAP2-□01。□はコイル電圧コード）。表の備考：補助接点構成が1aになります。 補助接点構成が1aあるいは1bになります。交換前に、使っている補助接点の数を確かめる。新旧の取付互換とアダプタプレートは SC-NEXT の機種カタログ 62C1-J-0307c p.101〜108 にある。このレコードでは確かめていないので、取付穴を現物とカタログで確かめる。操作コイルの電圧・補助接点の構成・サーマルリレーの定格は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 13,
+      "ratedPowerKW": 2.7,
+      "enclosure": "押しボタン付"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 表紙の「形式」欄「電磁開閉器：SW-03 ～ SW-N2S」「上記形式で始まる応用機種，オプション品も含みます」と、添付資料2 ■電磁開閉器（押しボタン付）（PDF p.8） の形式の欄の SW-05P（旧形の商品コード SC14PAN-□20）、新製品の形式の欄 SW12XAP2-□10・SW12XAP2-□01。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf",
+        "srcNote": "富士電機機器制御 Rep No.C25030a（2026年4月10日）「新SC，NEO SCシリーズ電磁接触器・開閉器 生産終了のお知らせ」 添付資料2 ■電磁開閉器（押しボタン付）（PDF p.8） の仕様の欄（AC-3, 200V）：定格電流 13A・モータ定格容量 2.7kW。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -21194,6 +21727,99 @@
     }
   },
   {
+    "id": "FUJI-SW1N",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW-1N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SWN1",
+    "note": "New SCシリーズの標準形の電磁開閉器。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は SW-N1（NEO SCシリーズ）。SW-N1 も生産終了（2027年3月末日）で、その代替は SC-NEXTシリーズの SW26DA（Rep No.C25030a）。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。操作コイルの電圧・補助接点の構成・サーマルリレーの定格は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 26,
+      "ratedPowerKW": 5.5
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の行「5.5 26 SW-1N → 5.5 26 SW-N1」と「４．生産中止時期」「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の欄（JIS AC-3 200-240V）：定格容量 5.5kW・定格使用電流 26A。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SW2N",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW-2N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SWN2",
+    "note": "New SCシリーズの標準形の電磁開閉器。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は SW-N2（NEO SCシリーズ）。SW-N2 も生産終了（2027年3月末日）で、その代替は SC-NEXTシリーズの SW38DA（Rep No.C25030a）。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。操作コイルの電圧・補助接点の構成・サーマルリレーの定格は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 35,
+      "ratedPowerKW": 7.5
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の行「7.5 35 SW-2N → 7.5 35 SW-N2」と「４．生産中止時期」「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の欄（JIS AC-3 200-240V）：定格容量 7.5kW・定格使用電流 35A。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SW2SN",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW-2SN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SWN2S",
+    "note": "New SCシリーズの標準形の電磁開閉器。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は SW-N2S（NEO SCシリーズ）。SW-N2S も生産終了（2027年3月末日）で、その代替は SC-NEXTシリーズの SW50XA（Rep No.C25030a）。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。操作コイルの電圧・補助接点の構成・サーマルリレーの定格は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 50,
+      "ratedPowerKW": 11
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の行「11 50 SW-2SN → 11 50 SW-N2S」と「４．生産中止時期」「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の欄（JIS AC-3 200-240V）：定格容量 11kW・定格使用電流 50A。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
     "id": "FUJI-SWN3",
     "category": "starter",
     "maker": "富士電機",
@@ -21218,6 +21844,37 @@
         "state": "verified",
         "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
         "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の代替機種の行「15 65 SW-N3」（JIS AC-3 200-240V の定格容量 kW・定格使用電流 A）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SW3N",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW-3N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SWN3",
+    "note": "New SCシリーズの標準形の電磁開閉器。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は SW-N3（NEO SCシリーズ）。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。操作コイルの電圧・補助接点の構成・サーマルリレーの定格は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 65,
+      "ratedPowerKW": 15
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の行「15 65 SW-3N → 15 65 SW-N3」と「４．生産中止時期」「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の欄（JIS AC-3 200-240V）：定格容量 15kW・定格使用電流 65A。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -21252,6 +21909,37 @@
     }
   },
   {
+    "id": "FUJI-SW4N",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW-4N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SWN4",
+    "note": "New SCシリーズの標準形の電磁開閉器。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は SW-N4（NEO SCシリーズ）。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。操作コイルの電圧・補助接点の構成・サーマルリレーの定格は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 80,
+      "ratedPowerKW": 19
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の行「19 80 SW-4N → 19 80 SW-N4」と「４．生産中止時期」「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の欄（JIS AC-3 200-240V）：定格容量 19kW・定格使用電流 80A。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
     "id": "FUJI-SWN5",
     "category": "starter",
     "maker": "富士電機",
@@ -21276,6 +21964,37 @@
         "state": "verified",
         "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
         "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の代替機種の行「22 93 SW-N5」（JIS AC-3 200-240V の定格容量 kW・定格使用電流 A）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SW5N",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW-5N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SWN5",
+    "note": "New SCシリーズの標準形の電磁開閉器。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は SW-N5（NEO SCシリーズ）。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。操作コイルの電圧・補助接点の構成・サーマルリレーの定格は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 93,
+      "ratedPowerKW": 22
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の行「22 93 SW-5N → 22 93 SW-N5」と「４．生産中止時期」「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の欄（JIS AC-3 200-240V）：定格容量 22kW・定格使用電流 93A。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -21310,6 +22029,37 @@
     }
   },
   {
+    "id": "FUJI-SW6N",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW-6N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SWN6",
+    "note": "New SCシリーズの標準形の電磁開閉器。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は SW-N6（NEO SCシリーズ）。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。操作コイルの電圧・補助接点の構成・サーマルリレーの定格は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 125,
+      "ratedPowerKW": 30
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の行「30 125 SW-6N → 30 125 SW-N6」と「４．生産中止時期」「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の欄（JIS AC-3 200-240V）：定格容量 30kW・定格使用電流 125A。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
     "id": "FUJI-SWN7",
     "category": "starter",
     "maker": "富士電機",
@@ -21334,6 +22084,37 @@
         "state": "verified",
         "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
         "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の代替機種の行「37 152 SW-N7」（JIS AC-3 200-240V の定格容量 kW・定格使用電流 A）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SW7N",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW-7N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SWN7",
+    "note": "New SCシリーズの標準形の電磁開閉器。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は SW-N7（NEO SCシリーズ）。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。操作コイルの電圧・補助接点の構成・サーマルリレーの定格は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 152,
+      "ratedPowerKW": 37
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の行「37 152 SW-7N → 37 152 SW-N7」と「４．生産中止時期」「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の欄（JIS AC-3 200-240V）：定格容量 37kW・定格使用電流 152A。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -21368,6 +22149,37 @@
     }
   },
   {
+    "id": "FUJI-SW8N",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW-8N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SWN8",
+    "note": "New SCシリーズの標準形の電磁開閉器。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は SW-N8（NEO SCシリーズ）。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。操作コイルの電圧・補助接点の構成・サーマルリレーの定格は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 180,
+      "ratedPowerKW": 45
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の行「45 180 SW-8N → 45 180 SW-N8」と「４．生産中止時期」「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の欄（JIS AC-3 200-240V）：定格容量 45kW・定格使用電流 180A。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
     "id": "FUJI-SWN10",
     "category": "starter",
     "maker": "富士電機",
@@ -21392,6 +22204,37 @@
         "state": "verified",
         "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
         "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の代替機種の行「55 220 SW-N10」（JIS AC-3 200-240V の定格容量 kW・定格使用電流 A）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SW10N",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW-10N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SWN10",
+    "note": "New SCシリーズの標準形の電磁開閉器。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は SW-N10（NEO SCシリーズ）。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。操作コイルの電圧・補助接点の構成・サーマルリレーの定格は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 220,
+      "ratedPowerKW": 55
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の行「55 220 SW-10N → 55 220 SW-N10」と「４．生産中止時期」「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の欄（JIS AC-3 200-240V）：定格容量 55kW・定格使用電流 220A。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -21426,6 +22269,37 @@
     }
   },
   {
+    "id": "FUJI-SW11N",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW-11N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SWN11",
+    "note": "New SCシリーズの標準形の電磁開閉器。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は SW-N11（NEO SCシリーズ）。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。操作コイルの電圧・補助接点の構成・サーマルリレーの定格は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 300,
+      "ratedPowerKW": 75
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の行「75 300 SW-11N → 75 300 SW-N11」と「４．生産中止時期」「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の欄（JIS AC-3 200-240V）：定格容量 75kW・定格使用電流 300A。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
     "id": "FUJI-SWN12",
     "category": "starter",
     "maker": "富士電機",
@@ -21450,6 +22324,37 @@
         "state": "verified",
         "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
         "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の代替機種の行「110 400 SW-N12」（JIS AC-3 200-240V の定格容量 kW・定格使用電流 A）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SW12N",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW-12N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SWN12",
+    "note": "New SCシリーズの標準形の電磁開閉器。富士電機「New SCシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月）で、生産中止時期は 2003年3月31日。コイルと接点の補用部品の供給は 2010年3月31日まで。代替機種は SW-N12（NEO SCシリーズ）。同資料は、取付・外形寸法で互換性の無い機種もあると注意し、新旧形式比較・取付互換性・アダプタープレートは「新SC, NEO SC シリーズ カタログ（№ AH230a）」の A6. 付録を見るよう書いている（このアプリでは確かめていない）。操作コイルの電圧・補助接点の構成・サーマルリレーの定格は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 400,
+      "ratedPowerKW": 110
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の行「110 400 SW-12N → 110 400 SW-N12」と「４．生産中止時期」「２００３年３月３１日」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2002_OCT_SC-1N.pdf",
+        "srcNote": "富士電機「富士電磁接触器・電磁開閉器 Ｎｅｗ ＳＣシリーズ（5.5～200kW） 生産中止のお知らせ」（2002年10月） 「１．生産中止機種・代替機種（標準形）」（p.1）の生産中止機種の欄（JIS AC-3 200-240V）：定格容量 110kW・定格使用電流 400A。",
         "checkedAt": "2026-12-20"
       }
     }
