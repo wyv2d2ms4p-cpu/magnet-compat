@@ -2160,6 +2160,416 @@
     ]
   },
   {
+    "id": "INV_FRE820_0p1KNC",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E820-0.1KNC",
+    "series": "FREQROL-E800-NC",
+    "modelStatus": "catalog-confirmed",
+    "note": "CC-Link 通信機能内蔵品（2025年9月発売）。FR-E700-NC の後継機種。制御回路端子は 24V 外部電源・セーフティストップ・RUN 出力だけで、始動・速度などの入力端子は載っていない（新製品ニュース No.25-3A p.3）。適用モータ容量（ND 定格）は 0.1kW（同 p.4）。基板コーティング付（末尾 -60）は登録していない。定格出力電流・定格容量は、形名ごとの値が載った資料を確かめていないため登録していない。外形寸法・質量・取付方式は未登録。",
+    "specs": {
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ」（2026年3月発行）「３．後継機種」の表の「後継機種」欄。新製品ニュース No.25-3A（2026年3月作成 https://www.mitsubishielectric.co.jp/fa/document/nproduct/inv/shin253/shin253a.pdf）p.3 の外形寸法の表にもこの形名がある。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/nproduct/inv/shin253/shin253a.pdf",
+        "srcNote": "新製品ニュース No.25-3A（2026年3月作成）p.4「ラインアップ」の「適用モータ容量（ND 定格）[kW]」の表で、三相 200V の FR-E820-[]KNC の 0.1 の欄が「●：2025年9月発売済み」。この値は note に書き、specs には持たせていない（通信専用で入力端子の無い機種を、標準仕様の機種と容量の窓で比べるかが決まっていないため。後継としてだけ出る）。定格出力電流・定格容量は載っていない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "新製品ニュース No.25-3A FR-E800-NC・FR-E8TS",
+        "docNo": "新製品ニュース No.25-3A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/nproduct/inv/shin253/shin253a.pdf#page=3",
+        "page": "p.3（PDF 3）",
+        "section": "端子仕様",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE820_0p2KNC",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E820-0.2KNC",
+    "series": "FREQROL-E800-NC",
+    "modelStatus": "catalog-confirmed",
+    "note": "CC-Link 通信機能内蔵品（2025年9月発売）。FR-E700-NC の後継機種。制御回路端子は 24V 外部電源・セーフティストップ・RUN 出力だけで、始動・速度などの入力端子は載っていない（新製品ニュース No.25-3A p.3）。適用モータ容量（ND 定格）は 0.2kW（同 p.4）。基板コーティング付（末尾 -60）は登録していない。定格出力電流・定格容量は、形名ごとの値が載った資料を確かめていないため登録していない。外形寸法・質量・取付方式は未登録。",
+    "specs": {
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ」（2026年3月発行）「３．後継機種」の表の「後継機種」欄。新製品ニュース No.25-3A（2026年3月作成 https://www.mitsubishielectric.co.jp/fa/document/nproduct/inv/shin253/shin253a.pdf）p.3 の外形寸法の表にもこの形名がある。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/nproduct/inv/shin253/shin253a.pdf",
+        "srcNote": "新製品ニュース No.25-3A（2026年3月作成）p.4「ラインアップ」の「適用モータ容量（ND 定格）[kW]」の表で、三相 200V の FR-E820-[]KNC の 0.2 の欄が「●：2025年9月発売済み」。この値は note に書き、specs には持たせていない（通信専用で入力端子の無い機種を、標準仕様の機種と容量の窓で比べるかが決まっていないため。後継としてだけ出る）。定格出力電流・定格容量は載っていない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "新製品ニュース No.25-3A FR-E800-NC・FR-E8TS",
+        "docNo": "新製品ニュース No.25-3A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/nproduct/inv/shin253/shin253a.pdf#page=3",
+        "page": "p.3（PDF 3）",
+        "section": "端子仕様",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE820_0p4KNC",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E820-0.4KNC",
+    "series": "FREQROL-E800-NC",
+    "modelStatus": "catalog-confirmed",
+    "note": "CC-Link 通信機能内蔵品（2025年9月発売）。FR-E700-NC の後継機種。制御回路端子は 24V 外部電源・セーフティストップ・RUN 出力だけで、始動・速度などの入力端子は載っていない（新製品ニュース No.25-3A p.3）。適用モータ容量（ND 定格）は 0.4kW（同 p.4）。基板コーティング付（末尾 -60）は登録していない。定格出力電流・定格容量は、形名ごとの値が載った資料を確かめていないため登録していない。外形寸法・質量・取付方式は未登録。",
+    "specs": {
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ」（2026年3月発行）「３．後継機種」の表の「後継機種」欄。新製品ニュース No.25-3A（2026年3月作成 https://www.mitsubishielectric.co.jp/fa/document/nproduct/inv/shin253/shin253a.pdf）p.3 の外形寸法の表にもこの形名がある。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/nproduct/inv/shin253/shin253a.pdf",
+        "srcNote": "新製品ニュース No.25-3A（2026年3月作成）p.4「ラインアップ」の「適用モータ容量（ND 定格）[kW]」の表で、三相 200V の FR-E820-[]KNC の 0.4 の欄が「●：2025年9月発売済み」。この値は note に書き、specs には持たせていない（通信専用で入力端子の無い機種を、標準仕様の機種と容量の窓で比べるかが決まっていないため。後継としてだけ出る）。定格出力電流・定格容量は載っていない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "新製品ニュース No.25-3A FR-E800-NC・FR-E8TS",
+        "docNo": "新製品ニュース No.25-3A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/nproduct/inv/shin253/shin253a.pdf#page=3",
+        "page": "p.3（PDF 3）",
+        "section": "端子仕様",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE820_0p75KNC",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E820-0.75KNC",
+    "series": "FREQROL-E800-NC",
+    "modelStatus": "catalog-confirmed",
+    "note": "CC-Link 通信機能内蔵品（2025年9月発売）。FR-E700-NC の後継機種。制御回路端子は 24V 外部電源・セーフティストップ・RUN 出力だけで、始動・速度などの入力端子は載っていない（新製品ニュース No.25-3A p.3）。適用モータ容量（ND 定格）は 0.75kW（同 p.4）。基板コーティング付（末尾 -60）は登録していない。定格出力電流・定格容量は、形名ごとの値が載った資料を確かめていないため登録していない。外形寸法・質量・取付方式は未登録。",
+    "specs": {
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ」（2026年3月発行）「３．後継機種」の表の「後継機種」欄。新製品ニュース No.25-3A（2026年3月作成 https://www.mitsubishielectric.co.jp/fa/document/nproduct/inv/shin253/shin253a.pdf）p.3 の外形寸法の表にもこの形名がある。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/nproduct/inv/shin253/shin253a.pdf",
+        "srcNote": "新製品ニュース No.25-3A（2026年3月作成）p.4「ラインアップ」の「適用モータ容量（ND 定格）[kW]」の表で、三相 200V の FR-E820-[]KNC の 0.75 の欄が「●：2025年9月発売済み」。この値は note に書き、specs には持たせていない（通信専用で入力端子の無い機種を、標準仕様の機種と容量の窓で比べるかが決まっていないため。後継としてだけ出る）。定格出力電流・定格容量は載っていない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "新製品ニュース No.25-3A FR-E800-NC・FR-E8TS",
+        "docNo": "新製品ニュース No.25-3A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/nproduct/inv/shin253/shin253a.pdf#page=3",
+        "page": "p.3（PDF 3）",
+        "section": "端子仕様",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE820_2p2KNC",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E820-2.2KNC",
+    "series": "FREQROL-E800-NC",
+    "modelStatus": "catalog-confirmed",
+    "note": "CC-Link 通信機能内蔵品（2025年9月発売）。FR-E700-NC の後継機種。制御回路端子は 24V 外部電源・セーフティストップ・RUN 出力だけで、始動・速度などの入力端子は載っていない（新製品ニュース No.25-3A p.3）。適用モータ容量（ND 定格）は 2.2kW（同 p.4）。基板コーティング付（末尾 -60）は登録していない。定格出力電流・定格容量は、形名ごとの値が載った資料を確かめていないため登録していない。外形寸法・質量・取付方式は未登録。",
+    "specs": {
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ」（2026年3月発行）「３．後継機種」の表の「後継機種」欄。新製品ニュース No.25-3A（2026年3月作成 https://www.mitsubishielectric.co.jp/fa/document/nproduct/inv/shin253/shin253a.pdf）p.3 の外形寸法の表にもこの形名がある。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/nproduct/inv/shin253/shin253a.pdf",
+        "srcNote": "新製品ニュース No.25-3A（2026年3月作成）p.4「ラインアップ」の「適用モータ容量（ND 定格）[kW]」の表で、三相 200V の FR-E820-[]KNC の 2.2 の欄が「●：2025年9月発売済み」。この値は note に書き、specs には持たせていない（通信専用で入力端子の無い機種を、標準仕様の機種と容量の窓で比べるかが決まっていないため。後継としてだけ出る）。定格出力電流・定格容量は載っていない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "新製品ニュース No.25-3A FR-E800-NC・FR-E8TS",
+        "docNo": "新製品ニュース No.25-3A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/nproduct/inv/shin253/shin253a.pdf#page=3",
+        "page": "p.3（PDF 3）",
+        "section": "端子仕様",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE820_3p7KNC",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E820-3.7KNC",
+    "series": "FREQROL-E800-NC",
+    "modelStatus": "catalog-confirmed",
+    "note": "CC-Link 通信機能内蔵品（2025年9月発売）。FR-E700-NC の後継機種。制御回路端子は 24V 外部電源・セーフティストップ・RUN 出力だけで、始動・速度などの入力端子は載っていない（新製品ニュース No.25-3A p.3）。適用モータ容量（ND 定格）は 3.7kW（同 p.4）。基板コーティング付（末尾 -60）は登録していない。定格出力電流・定格容量は、形名ごとの値が載った資料を確かめていないため登録していない。外形寸法・質量・取付方式は未登録。",
+    "specs": {
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ」（2026年3月発行）「３．後継機種」の表の「後継機種」欄。新製品ニュース No.25-3A（2026年3月作成 https://www.mitsubishielectric.co.jp/fa/document/nproduct/inv/shin253/shin253a.pdf）p.3 の外形寸法の表にもこの形名がある。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/nproduct/inv/shin253/shin253a.pdf",
+        "srcNote": "新製品ニュース No.25-3A（2026年3月作成）p.4「ラインアップ」の「適用モータ容量（ND 定格）[kW]」の表で、三相 200V の FR-E820-[]KNC の 3.7 の欄が「●：2025年9月発売済み」。この値は note に書き、specs には持たせていない（通信専用で入力端子の無い機種を、標準仕様の機種と容量の窓で比べるかが決まっていないため。後継としてだけ出る）。定格出力電流・定格容量は載っていない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "新製品ニュース No.25-3A FR-E800-NC・FR-E8TS",
+        "docNo": "新製品ニュース No.25-3A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/nproduct/inv/shin253/shin253a.pdf#page=3",
+        "page": "p.3（PDF 3）",
+        "section": "端子仕様",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE840_0p4KNC",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E840-0.4KNC",
+    "series": "FREQROL-E800-NC",
+    "modelStatus": "catalog-confirmed",
+    "note": "CC-Link 通信機能内蔵品（2025年9月発売）。FR-E700-NC の後継機種。制御回路端子は 24V 外部電源・セーフティストップ・RUN 出力だけで、始動・速度などの入力端子は載っていない（新製品ニュース No.25-3A p.3）。適用モータ容量（ND 定格）は 0.4kW（同 p.4）。基板コーティング付（末尾 -60）は登録していない。定格出力電流・定格容量は、形名ごとの値が載った資料を確かめていないため登録していない。外形寸法・質量・取付方式は未登録。",
+    "specs": {
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ」（2026年3月発行）「３．後継機種」の表の「後継機種」欄。新製品ニュース No.25-3A（2026年3月作成 https://www.mitsubishielectric.co.jp/fa/document/nproduct/inv/shin253/shin253a.pdf）p.3 の外形寸法の表にもこの形名がある。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/nproduct/inv/shin253/shin253a.pdf",
+        "srcNote": "新製品ニュース No.25-3A（2026年3月作成）p.4「ラインアップ」の「適用モータ容量（ND 定格）[kW]」の表で、三相 400V の FR-E840-[]KNC の 0.4 の欄が「●：2025年9月発売済み」。この値は note に書き、specs には持たせていない（通信専用で入力端子の無い機種を、標準仕様の機種と容量の窓で比べるかが決まっていないため。後継としてだけ出る）。定格出力電流・定格容量は載っていない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "新製品ニュース No.25-3A FR-E800-NC・FR-E8TS",
+        "docNo": "新製品ニュース No.25-3A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/nproduct/inv/shin253/shin253a.pdf#page=3",
+        "page": "p.3（PDF 3）",
+        "section": "端子仕様",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE840_0p75KNC",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E840-0.75KNC",
+    "series": "FREQROL-E800-NC",
+    "modelStatus": "catalog-confirmed",
+    "note": "CC-Link 通信機能内蔵品（2025年9月発売）。FR-E700-NC の後継機種。制御回路端子は 24V 外部電源・セーフティストップ・RUN 出力だけで、始動・速度などの入力端子は載っていない（新製品ニュース No.25-3A p.3）。適用モータ容量（ND 定格）は 0.75kW（同 p.4）。基板コーティング付（末尾 -60）は登録していない。定格出力電流・定格容量は、形名ごとの値が載った資料を確かめていないため登録していない。外形寸法・質量・取付方式は未登録。",
+    "specs": {
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ」（2026年3月発行）「３．後継機種」の表の「後継機種」欄。新製品ニュース No.25-3A（2026年3月作成 https://www.mitsubishielectric.co.jp/fa/document/nproduct/inv/shin253/shin253a.pdf）p.3 の外形寸法の表にもこの形名がある。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/nproduct/inv/shin253/shin253a.pdf",
+        "srcNote": "新製品ニュース No.25-3A（2026年3月作成）p.4「ラインアップ」の「適用モータ容量（ND 定格）[kW]」の表で、三相 400V の FR-E840-[]KNC の 0.75 の欄が「●：2025年9月発売済み」。この値は note に書き、specs には持たせていない（通信専用で入力端子の無い機種を、標準仕様の機種と容量の窓で比べるかが決まっていないため。後継としてだけ出る）。定格出力電流・定格容量は載っていない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "新製品ニュース No.25-3A FR-E800-NC・FR-E8TS",
+        "docNo": "新製品ニュース No.25-3A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/nproduct/inv/shin253/shin253a.pdf#page=3",
+        "page": "p.3（PDF 3）",
+        "section": "端子仕様",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE840_2p2KNC",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E840-2.2KNC",
+    "series": "FREQROL-E800-NC",
+    "modelStatus": "catalog-confirmed",
+    "note": "CC-Link 通信機能内蔵品（2025年9月発売）。FR-E700-NC の後継機種。制御回路端子は 24V 外部電源・セーフティストップ・RUN 出力だけで、始動・速度などの入力端子は載っていない（新製品ニュース No.25-3A p.3）。適用モータ容量（ND 定格）は 2.2kW（同 p.4）。基板コーティング付（末尾 -60）は登録していない。定格出力電流・定格容量は、形名ごとの値が載った資料を確かめていないため登録していない。外形寸法・質量・取付方式は未登録。",
+    "specs": {
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ」（2026年3月発行）「３．後継機種」の表の「後継機種」欄。新製品ニュース No.25-3A（2026年3月作成 https://www.mitsubishielectric.co.jp/fa/document/nproduct/inv/shin253/shin253a.pdf）p.3 の外形寸法の表にもこの形名がある。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/nproduct/inv/shin253/shin253a.pdf",
+        "srcNote": "新製品ニュース No.25-3A（2026年3月作成）p.4「ラインアップ」の「適用モータ容量（ND 定格）[kW]」の表で、三相 400V の FR-E840-[]KNC の 2.2 の欄が「●：2025年9月発売済み」。この値は note に書き、specs には持たせていない（通信専用で入力端子の無い機種を、標準仕様の機種と容量の窓で比べるかが決まっていないため。後継としてだけ出る）。定格出力電流・定格容量は載っていない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "新製品ニュース No.25-3A FR-E800-NC・FR-E8TS",
+        "docNo": "新製品ニュース No.25-3A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/nproduct/inv/shin253/shin253a.pdf#page=3",
+        "page": "p.3（PDF 3）",
+        "section": "端子仕様",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE840_3p7KNC",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E840-3.7KNC",
+    "series": "FREQROL-E800-NC",
+    "modelStatus": "catalog-confirmed",
+    "note": "CC-Link 通信機能内蔵品（2025年9月発売）。FR-E700-NC の後継機種。制御回路端子は 24V 外部電源・セーフティストップ・RUN 出力だけで、始動・速度などの入力端子は載っていない（新製品ニュース No.25-3A p.3）。適用モータ容量（ND 定格）は 3.7kW（同 p.4）。基板コーティング付（末尾 -60）は登録していない。定格出力電流・定格容量は、形名ごとの値が載った資料を確かめていないため登録していない。外形寸法・質量・取付方式は未登録。",
+    "specs": {
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ」（2026年3月発行）「３．後継機種」の表の「後継機種」欄。新製品ニュース No.25-3A（2026年3月作成 https://www.mitsubishielectric.co.jp/fa/document/nproduct/inv/shin253/shin253a.pdf）p.3 の外形寸法の表にもこの形名がある。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/nproduct/inv/shin253/shin253a.pdf",
+        "srcNote": "新製品ニュース No.25-3A（2026年3月作成）p.4「ラインアップ」の「適用モータ容量（ND 定格）[kW]」の表で、三相 400V の FR-E840-[]KNC の 3.7 の欄が「●：2025年9月発売済み」。この値は note に書き、specs には持たせていない（通信専用で入力端子の無い機種を、標準仕様の機種と容量の窓で比べるかが決まっていないため。後継としてだけ出る）。定格出力電流・定格容量は載っていない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "新製品ニュース No.25-3A FR-E800-NC・FR-E8TS",
+        "docNo": "新製品ニュース No.25-3A",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/nproduct/inv/shin253/shin253a.pdf#page=3",
+        "page": "p.3（PDF 3）",
+        "section": "端子仕様",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
     "id": "INV_FRD820_0p1K_008",
     "category": "inverter",
     "maker": "三菱電機",
@@ -5296,6 +5706,1562 @@
         "page": "p.19〜25（PDF 19〜25）",
         "section": "３．パラメータ（対応パラメータ一覧表）",
         "checkedAt": "2026-12-15"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE720_0p4KNF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E720-0.4KNF",
+    "series": "FREQROL-E700-NF",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRA820_0p4K",
+    "replacementNote": {
+      "partType": "内蔵オプション",
+      "partModel": "FR-A8NF"
+    },
+    "note": "生産終了は 2026年12月末日受注受付分まで（2026年9月1日から受注生産）、修理・サービス対応は 2033年12月末日受付分まで（三菱電機「セールスとサービス No.853」2026年3月発行）。FL リモート通信対応品。資料は、後方互換となる後継機種は無いとしたうえで、FR-A800 と内蔵オプションの組合せを推奨代替機種に挙げている。FL リモート通信の仕様は互換性があり、ネットワークの構成は流用できる。代替の形名は資料では「FR-A820-0.4K-1」（FM タイプ。末尾の -1 まで指定して手配する）。外形寸法・取付け寸法に互換性は無い（W 68→110、H 128→260、D 121.5→110 mm）。主回路端子・制御回路端子・通信コネクタの位置が変わり、今の電線・圧着端子が使えないことがある。24V 外部電源は 0.7A 以上から 1.4A 以上に変わり、24V 外部電源だけで動かしている間はセーフティストップが働かない（同 p.1・p.2）。",
+    "specs": {
+      "ratedPowerKW": 0.4,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ」（2026年3月発行）「３．推奨代替機種」の表の「FR-E700-NF」欄と「FR-A800 + FR-A8NF」欄（FR-A820-0.4K-1）。代替は、置換え資料の綴り（末尾の -1 なし）で登録済みの FR-A820-0.4K。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量はカタログ L(名)06050-T（2019年6月作成）p.10「標準仕様 定格 3相200V電源」の表の「適用モータ容量(kW)」欄（形名の欄が「FR-E720-□K (SC)(NF)(NC)(-NE)(-TM)」で、注記 *10・*11 に FLリモート通信対応品は NF、CC-Link通信対応品は NC が付くとある。https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l06050/l06050t.pdf）。電源電圧も同じ表。定格電流・定格容量は、標準仕様の FR-E700 と同じく登録していない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=2",
+        "page": "p.2〜3（PDF 2〜3）",
+        "section": "４．置換え時の注意事項 (1)制御回路端子",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=6",
+        "page": "p.6〜8（PDF 6〜8）",
+        "section": "４．置換え時の注意事項 (5)パラメータ",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE720_0p75KNF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E720-0.75KNF",
+    "series": "FREQROL-E700-NF",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRA820_0p75K",
+    "replacementNote": {
+      "partType": "内蔵オプション",
+      "partModel": "FR-A8NF"
+    },
+    "note": "生産終了は 2026年12月末日受注受付分まで（2026年9月1日から受注生産）、修理・サービス対応は 2033年12月末日受付分まで（三菱電機「セールスとサービス No.853」2026年3月発行）。FL リモート通信対応品。資料は、後方互換となる後継機種は無いとしたうえで、FR-A800 と内蔵オプションの組合せを推奨代替機種に挙げている。FL リモート通信の仕様は互換性があり、ネットワークの構成は流用できる。代替の形名は資料では「FR-A820-0.75K-1」（FM タイプ。末尾の -1 まで指定して手配する）。外形寸法・取付け寸法に互換性は無い（W 68→110、H 128→260、D 141.5→125 mm）。主回路端子・制御回路端子・通信コネクタの位置が変わり、今の電線・圧着端子が使えないことがある。24V 外部電源は 0.7A 以上から 1.4A 以上に変わり、24V 外部電源だけで動かしている間はセーフティストップが働かない（同 p.1・p.2）。",
+    "specs": {
+      "ratedPowerKW": 0.75,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ」（2026年3月発行）「３．推奨代替機種」の表の「FR-E700-NF」欄と「FR-A800 + FR-A8NF」欄（FR-A820-0.75K-1）。代替は、置換え資料の綴り（末尾の -1 なし）で登録済みの FR-A820-0.75K。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量はカタログ L(名)06050-T（2019年6月作成）p.10「標準仕様 定格 3相200V電源」の表の「適用モータ容量(kW)」欄（形名の欄が「FR-E720-□K (SC)(NF)(NC)(-NE)(-TM)」で、注記 *10・*11 に FLリモート通信対応品は NF、CC-Link通信対応品は NC が付くとある。https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l06050/l06050t.pdf）。電源電圧も同じ表。定格電流・定格容量は、標準仕様の FR-E700 と同じく登録していない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=2",
+        "page": "p.2〜3（PDF 2〜3）",
+        "section": "４．置換え時の注意事項 (1)制御回路端子",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=6",
+        "page": "p.6〜8（PDF 6〜8）",
+        "section": "４．置換え時の注意事項 (5)パラメータ",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE720_1p5KNF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E720-1.5KNF",
+    "series": "FREQROL-E700-NF",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRA820_1p5K",
+    "replacementNote": {
+      "partType": "内蔵オプション",
+      "partModel": "FR-A8NF"
+    },
+    "note": "生産終了は 2026年12月末日受注受付分まで（2026年9月1日から受注生産）、修理・サービス対応は 2033年12月末日受付分まで（三菱電機「セールスとサービス No.853」2026年3月発行）。FL リモート通信対応品。資料は、後方互換となる後継機種は無いとしたうえで、FR-A800 と内蔵オプションの組合せを推奨代替機種に挙げている。FL リモート通信の仕様は互換性があり、ネットワークの構成は流用できる。代替の形名は資料では「FR-A820-1.5K-1」（FM タイプ。末尾の -1 まで指定して手配する）。外形寸法・取付け寸法に互換性は無い（W 108→150、H 128→260、D 144.5→140 mm）。主回路端子・制御回路端子・通信コネクタの位置が変わり、今の電線・圧着端子が使えないことがある。24V 外部電源は 0.7A 以上から 1.4A 以上に変わり、24V 外部電源だけで動かしている間はセーフティストップが働かない（同 p.1・p.2）。",
+    "specs": {
+      "ratedPowerKW": 1.5,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ」（2026年3月発行）「３．推奨代替機種」の表の「FR-E700-NF」欄と「FR-A800 + FR-A8NF」欄（FR-A820-1.5K-1）。代替は、置換え資料の綴り（末尾の -1 なし）で登録済みの FR-A820-1.5K。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量はカタログ L(名)06050-T（2019年6月作成）p.10「標準仕様 定格 3相200V電源」の表の「適用モータ容量(kW)」欄（形名の欄が「FR-E720-□K (SC)(NF)(NC)(-NE)(-TM)」で、注記 *10・*11 に FLリモート通信対応品は NF、CC-Link通信対応品は NC が付くとある。https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l06050/l06050t.pdf）。電源電圧も同じ表。定格電流・定格容量は、標準仕様の FR-E700 と同じく登録していない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=2",
+        "page": "p.2〜3（PDF 2〜3）",
+        "section": "４．置換え時の注意事項 (1)制御回路端子",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=6",
+        "page": "p.6〜8（PDF 6〜8）",
+        "section": "４．置換え時の注意事項 (5)パラメータ",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE720_2p2KNF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E720-2.2KNF",
+    "series": "FREQROL-E700-NF",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRA820_2p2K",
+    "replacementNote": {
+      "partType": "内蔵オプション",
+      "partModel": "FR-A8NF"
+    },
+    "note": "生産終了は 2026年12月末日受注受付分まで（2026年9月1日から受注生産）、修理・サービス対応は 2033年12月末日受付分まで（三菱電機「セールスとサービス No.853」2026年3月発行）。FL リモート通信対応品。資料は、後方互換となる後継機種は無いとしたうえで、FR-A800 と内蔵オプションの組合せを推奨代替機種に挙げている。FL リモート通信の仕様は互換性があり、ネットワークの構成は流用できる。代替の形名は資料では「FR-A820-2.2K-1」（FM タイプ。末尾の -1 まで指定して手配する）。外形寸法・取付け寸法に互換性は無い（W 108→150、H 128→260、D 144.5→140 mm）。主回路端子・制御回路端子・通信コネクタの位置が変わり、今の電線・圧着端子が使えないことがある。24V 外部電源は 0.7A 以上から 1.4A 以上に変わり、24V 外部電源だけで動かしている間はセーフティストップが働かない（同 p.1・p.2）。",
+    "specs": {
+      "ratedPowerKW": 2.2,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ」（2026年3月発行）「３．推奨代替機種」の表の「FR-E700-NF」欄と「FR-A800 + FR-A8NF」欄（FR-A820-2.2K-1）。代替は、置換え資料の綴り（末尾の -1 なし）で登録済みの FR-A820-2.2K。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量はカタログ L(名)06050-T（2019年6月作成）p.10「標準仕様 定格 3相200V電源」の表の「適用モータ容量(kW)」欄（形名の欄が「FR-E720-□K (SC)(NF)(NC)(-NE)(-TM)」で、注記 *10・*11 に FLリモート通信対応品は NF、CC-Link通信対応品は NC が付くとある。https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l06050/l06050t.pdf）。電源電圧も同じ表。定格電流・定格容量は、標準仕様の FR-E700 と同じく登録していない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=2",
+        "page": "p.2〜3（PDF 2〜3）",
+        "section": "４．置換え時の注意事項 (1)制御回路端子",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=6",
+        "page": "p.6〜8（PDF 6〜8）",
+        "section": "４．置換え時の注意事項 (5)パラメータ",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE720_3p7KNF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E720-3.7KNF",
+    "series": "FREQROL-E700-NF",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-3.7kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRA820_3p7K",
+    "replacementNote": {
+      "partType": "内蔵オプション",
+      "partModel": "FR-A8NF"
+    },
+    "note": "生産終了は 2026年12月末日受注受付分まで（2026年9月1日から受注生産）、修理・サービス対応は 2033年12月末日受付分まで（三菱電機「セールスとサービス No.853」2026年3月発行）。FL リモート通信対応品。資料は、後方互換となる後継機種は無いとしたうえで、FR-A800 と内蔵オプションの組合せを推奨代替機種に挙げている。FL リモート通信の仕様は互換性があり、ネットワークの構成は流用できる。代替の形名は資料では「FR-A820-3.7K-1」（FM タイプ。末尾の -1 まで指定して手配する）。外形寸法・取付け寸法に互換性は無い（W 170→150、H 128→260、D 151.5→140 mm）。主回路端子・制御回路端子・通信コネクタの位置が変わり、今の電線・圧着端子が使えないことがある。24V 外部電源は 0.7A 以上から 1.4A 以上に変わり、24V 外部電源だけで動かしている間はセーフティストップが働かない（同 p.1・p.2）。",
+    "specs": {
+      "ratedPowerKW": 3.7,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ」（2026年3月発行）「３．推奨代替機種」の表の「FR-E700-NF」欄と「FR-A800 + FR-A8NF」欄（FR-A820-3.7K-1）。代替は、置換え資料の綴り（末尾の -1 なし）で登録済みの FR-A820-3.7K。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量はカタログ L(名)06050-T（2019年6月作成）p.10「標準仕様 定格 3相200V電源」の表の「適用モータ容量(kW)」欄（形名の欄が「FR-E720-□K (SC)(NF)(NC)(-NE)(-TM)」で、注記 *10・*11 に FLリモート通信対応品は NF、CC-Link通信対応品は NC が付くとある。https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l06050/l06050t.pdf）。電源電圧も同じ表。定格電流・定格容量は、標準仕様の FR-E700 と同じく登録していない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=2",
+        "page": "p.2〜3（PDF 2〜3）",
+        "section": "４．置換え時の注意事項 (1)制御回路端子",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=6",
+        "page": "p.6〜8（PDF 6〜8）",
+        "section": "４．置換え時の注意事項 (5)パラメータ",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE720_5p5KNF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E720-5.5KNF",
+    "series": "FREQROL-E700-NF",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-5.5kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRA820_5p5K",
+    "replacementNote": {
+      "partType": "内蔵オプション",
+      "partModel": "FR-A8NF"
+    },
+    "note": "生産終了は 2026年12月末日受注受付分まで（2026年9月1日から受注生産）、修理・サービス対応は 2033年12月末日受付分まで（三菱電機「セールスとサービス No.853」2026年3月発行）。FL リモート通信対応品。資料は、後方互換となる後継機種は無いとしたうえで、FR-A800 と内蔵オプションの組合せを推奨代替機種に挙げている。FL リモート通信の仕様は互換性があり、ネットワークの構成は流用できる。代替の形名は資料では「FR-A820-5.5K-1」（FM タイプ。末尾の -1 まで指定して手配する）。外形寸法・取付け寸法に互換性は無い（W 180→220、H 260→260、D 174→170 mm）。主回路端子・制御回路端子・通信コネクタの位置が変わり、今の電線・圧着端子が使えないことがある。24V 外部電源は 0.7A 以上から 1.4A 以上に変わり、24V 外部電源だけで動かしている間はセーフティストップが働かない（同 p.1・p.2）。",
+    "specs": {
+      "ratedPowerKW": 5.5,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ」（2026年3月発行）「３．推奨代替機種」の表の「FR-E700-NF」欄と「FR-A800 + FR-A8NF」欄（FR-A820-5.5K-1）。代替は、置換え資料の綴り（末尾の -1 なし）で登録済みの FR-A820-5.5K。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量はカタログ L(名)06050-T（2019年6月作成）p.10「標準仕様 定格 3相200V電源」の表の「適用モータ容量(kW)」欄（形名の欄が「FR-E720-□K (SC)(NF)(NC)(-NE)(-TM)」で、注記 *10・*11 に FLリモート通信対応品は NF、CC-Link通信対応品は NC が付くとある。https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l06050/l06050t.pdf）。電源電圧も同じ表。定格電流・定格容量は、標準仕様の FR-E700 と同じく登録していない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=2",
+        "page": "p.2〜3（PDF 2〜3）",
+        "section": "４．置換え時の注意事項 (1)制御回路端子",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=6",
+        "page": "p.6〜8（PDF 6〜8）",
+        "section": "４．置換え時の注意事項 (5)パラメータ",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE720_7p5KNF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E720-7.5KNF",
+    "series": "FREQROL-E700-NF",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-7.5kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRA820_7p5K",
+    "replacementNote": {
+      "partType": "内蔵オプション",
+      "partModel": "FR-A8NF"
+    },
+    "note": "生産終了は 2026年12月末日受注受付分まで（2026年9月1日から受注生産）、修理・サービス対応は 2033年12月末日受付分まで（三菱電機「セールスとサービス No.853」2026年3月発行）。FL リモート通信対応品。資料は、後方互換となる後継機種は無いとしたうえで、FR-A800 と内蔵オプションの組合せを推奨代替機種に挙げている。FL リモート通信の仕様は互換性があり、ネットワークの構成は流用できる。代替の形名は資料では「FR-A820-7.5K-1」（FM タイプ。末尾の -1 まで指定して手配する）。外形寸法・取付け寸法に互換性は無い（W 180→220、H 260→260、D 174→170 mm）。主回路端子・制御回路端子・通信コネクタの位置が変わり、今の電線・圧着端子が使えないことがある。24V 外部電源は 0.7A 以上から 1.4A 以上に変わり、24V 外部電源だけで動かしている間はセーフティストップが働かない（同 p.1・p.2）。",
+    "specs": {
+      "ratedPowerKW": 7.5,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ」（2026年3月発行）「３．推奨代替機種」の表の「FR-E700-NF」欄と「FR-A800 + FR-A8NF」欄（FR-A820-7.5K-1）。代替は、置換え資料の綴り（末尾の -1 なし）で登録済みの FR-A820-7.5K。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量はカタログ L(名)06050-T（2019年6月作成）p.10「標準仕様 定格 3相200V電源」の表の「適用モータ容量(kW)」欄（形名の欄が「FR-E720-□K (SC)(NF)(NC)(-NE)(-TM)」で、注記 *10・*11 に FLリモート通信対応品は NF、CC-Link通信対応品は NC が付くとある。https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l06050/l06050t.pdf）。電源電圧も同じ表。定格電流・定格容量は、標準仕様の FR-E700 と同じく登録していない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=2",
+        "page": "p.2〜3（PDF 2〜3）",
+        "section": "４．置換え時の注意事項 (1)制御回路端子",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=6",
+        "page": "p.6〜8（PDF 6〜8）",
+        "section": "４．置換え時の注意事項 (5)パラメータ",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE720_11KNF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E720-11KNF",
+    "series": "FREQROL-E700-NF",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-11kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRA820_11K",
+    "replacementNote": {
+      "partType": "内蔵オプション",
+      "partModel": "FR-A8NF"
+    },
+    "note": "生産終了は 2026年12月末日受注受付分まで（2026年9月1日から受注生産）、修理・サービス対応は 2033年12月末日受付分まで（三菱電機「セールスとサービス No.853」2026年3月発行）。FL リモート通信対応品。資料は、後方互換となる後継機種は無いとしたうえで、FR-A800 と内蔵オプションの組合せを推奨代替機種に挙げている。FL リモート通信の仕様は互換性があり、ネットワークの構成は流用できる。代替の形名は資料では「FR-A820-11K-1」（FM タイプ。末尾の -1 まで指定して手配する）。外形寸法・取付け寸法に互換性は無い（W 220→220、H 260→300、D 199→190 mm）。主回路端子・制御回路端子・通信コネクタの位置が変わり、今の電線・圧着端子が使えないことがある。24V 外部電源は 0.7A 以上から 1.4A 以上に変わり、24V 外部電源だけで動かしている間はセーフティストップが働かない（同 p.1・p.2）。",
+    "specs": {
+      "ratedPowerKW": 11,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ」（2026年3月発行）「３．推奨代替機種」の表の「FR-E700-NF」欄と「FR-A800 + FR-A8NF」欄（FR-A820-11K-1）。代替は、置換え資料の綴り（末尾の -1 なし）で登録済みの FR-A820-11K。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量はカタログ L(名)06050-T（2019年6月作成）p.10「標準仕様 定格 3相200V電源」の表の「適用モータ容量(kW)」欄（形名の欄が「FR-E720-□K (SC)(NF)(NC)(-NE)(-TM)」で、注記 *10・*11 に FLリモート通信対応品は NF、CC-Link通信対応品は NC が付くとある。https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l06050/l06050t.pdf）。電源電圧も同じ表。定格電流・定格容量は、標準仕様の FR-E700 と同じく登録していない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=2",
+        "page": "p.2〜3（PDF 2〜3）",
+        "section": "４．置換え時の注意事項 (1)制御回路端子",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=6",
+        "page": "p.6〜8（PDF 6〜8）",
+        "section": "４．置換え時の注意事項 (5)パラメータ",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE720_15KNF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E720-15KNF",
+    "series": "FREQROL-E700-NF",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-15kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRA820_15K",
+    "replacementNote": {
+      "partType": "内蔵オプション",
+      "partModel": "FR-A8NF"
+    },
+    "note": "生産終了は 2026年12月末日受注受付分まで（2026年9月1日から受注生産）、修理・サービス対応は 2033年12月末日受付分まで（三菱電機「セールスとサービス No.853」2026年3月発行）。FL リモート通信対応品。資料は、後方互換となる後継機種は無いとしたうえで、FR-A800 と内蔵オプションの組合せを推奨代替機種に挙げている。FL リモート通信の仕様は互換性があり、ネットワークの構成は流用できる。代替の形名は資料では「FR-A820-15K-1」（FM タイプ。末尾の -1 まで指定して手配する）。外形寸法・取付け寸法に互換性は無い（W 220→250、H 260→400、D 199→190 mm）。主回路端子・制御回路端子・通信コネクタの位置が変わり、今の電線・圧着端子が使えないことがある。24V 外部電源は 0.7A 以上から 1.4A 以上に変わり、24V 外部電源だけで動かしている間はセーフティストップが働かない（同 p.1・p.2）。",
+    "specs": {
+      "ratedPowerKW": 15,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ」（2026年3月発行）「３．推奨代替機種」の表の「FR-E700-NF」欄と「FR-A800 + FR-A8NF」欄（FR-A820-15K-1）。代替は、置換え資料の綴り（末尾の -1 なし）で登録済みの FR-A820-15K。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量はカタログ L(名)06050-T（2019年6月作成）p.10「標準仕様 定格 3相200V電源」の表の「適用モータ容量(kW)」欄（形名の欄が「FR-E720-□K (SC)(NF)(NC)(-NE)(-TM)」で、注記 *10・*11 に FLリモート通信対応品は NF、CC-Link通信対応品は NC が付くとある。https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l06050/l06050t.pdf）。電源電圧も同じ表。定格電流・定格容量は、標準仕様の FR-E700 と同じく登録していない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=2",
+        "page": "p.2〜3（PDF 2〜3）",
+        "section": "４．置換え時の注意事項 (1)制御回路端子",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=6",
+        "page": "p.6〜8（PDF 6〜8）",
+        "section": "４．置換え時の注意事項 (5)パラメータ",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE740_0p4KNF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E740-0.4KNF",
+    "series": "FREQROL-E700-NF",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRA840_0p4K",
+    "replacementNote": {
+      "partType": "内蔵オプション",
+      "partModel": "FR-A8NF"
+    },
+    "note": "生産終了は 2026年12月末日受注受付分まで（2026年9月1日から受注生産）、修理・サービス対応は 2033年12月末日受付分まで（三菱電機「セールスとサービス No.853」2026年3月発行）。FL リモート通信対応品。資料は、後方互換となる後継機種は無いとしたうえで、FR-A800 と内蔵オプションの組合せを推奨代替機種に挙げている。FL リモート通信の仕様は互換性があり、ネットワークの構成は流用できる。代替の形名は資料では「FR-A840-0.4K-1」（FM タイプ。末尾の -1 まで指定して手配する）。外形寸法・取付け寸法に互換性は無い（W 140→150、H 150→260、D 123→140 mm）。主回路端子・制御回路端子・通信コネクタの位置が変わり、今の電線・圧着端子が使えないことがある。24V 外部電源は 0.7A 以上から 1.4A 以上に変わり、24V 外部電源だけで動かしている間はセーフティストップが働かない（同 p.1・p.2）。",
+    "specs": {
+      "ratedPowerKW": 0.4,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ」（2026年3月発行）「３．推奨代替機種」の表の「FR-E700-NF」欄と「FR-A800 + FR-A8NF」欄（FR-A840-0.4K-1）。代替は、置換え資料の綴り（末尾の -1 なし）で登録済みの FR-A840-0.4K。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量はカタログ L(名)06050-T（2019年6月作成）p.10「標準仕様 定格 3相400V電源」の表の「適用モータ容量(kW)」欄（形名の欄が「FR-E740-□K (SC)(NF)(NC)(-NE)(-TM)」で、注記 *10・*11 に FLリモート通信対応品は NF、CC-Link通信対応品は NC が付くとある。https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l06050/l06050t.pdf）。電源電圧も同じ表。定格電流・定格容量は、標準仕様の FR-E700 と同じく登録していない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=2",
+        "page": "p.2〜3（PDF 2〜3）",
+        "section": "４．置換え時の注意事項 (1)制御回路端子",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=6",
+        "page": "p.6〜8（PDF 6〜8）",
+        "section": "４．置換え時の注意事項 (5)パラメータ",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE740_0p75KNF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E740-0.75KNF",
+    "series": "FREQROL-E700-NF",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRA840_0p75K",
+    "replacementNote": {
+      "partType": "内蔵オプション",
+      "partModel": "FR-A8NF"
+    },
+    "note": "生産終了は 2026年12月末日受注受付分まで（2026年9月1日から受注生産）、修理・サービス対応は 2033年12月末日受付分まで（三菱電機「セールスとサービス No.853」2026年3月発行）。FL リモート通信対応品。資料は、後方互換となる後継機種は無いとしたうえで、FR-A800 と内蔵オプションの組合せを推奨代替機種に挙げている。FL リモート通信の仕様は互換性があり、ネットワークの構成は流用できる。代替の形名は資料では「FR-A840-0.75K-1」（FM タイプ。末尾の -1 まで指定して手配する）。外形寸法・取付け寸法に互換性は無い（W 140→150、H 150→260、D 123→140 mm）。主回路端子・制御回路端子・通信コネクタの位置が変わり、今の電線・圧着端子が使えないことがある。24V 外部電源は 0.7A 以上から 1.4A 以上に変わり、24V 外部電源だけで動かしている間はセーフティストップが働かない（同 p.1・p.2）。",
+    "specs": {
+      "ratedPowerKW": 0.75,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ」（2026年3月発行）「３．推奨代替機種」の表の「FR-E700-NF」欄と「FR-A800 + FR-A8NF」欄（FR-A840-0.75K-1）。代替は、置換え資料の綴り（末尾の -1 なし）で登録済みの FR-A840-0.75K。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量はカタログ L(名)06050-T（2019年6月作成）p.10「標準仕様 定格 3相400V電源」の表の「適用モータ容量(kW)」欄（形名の欄が「FR-E740-□K (SC)(NF)(NC)(-NE)(-TM)」で、注記 *10・*11 に FLリモート通信対応品は NF、CC-Link通信対応品は NC が付くとある。https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l06050/l06050t.pdf）。電源電圧も同じ表。定格電流・定格容量は、標準仕様の FR-E700 と同じく登録していない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=2",
+        "page": "p.2〜3（PDF 2〜3）",
+        "section": "４．置換え時の注意事項 (1)制御回路端子",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=6",
+        "page": "p.6〜8（PDF 6〜8）",
+        "section": "４．置換え時の注意事項 (5)パラメータ",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE740_1p5KNF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E740-1.5KNF",
+    "series": "FREQROL-E700-NF",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRA840_1p5K",
+    "replacementNote": {
+      "partType": "内蔵オプション",
+      "partModel": "FR-A8NF"
+    },
+    "note": "生産終了は 2026年12月末日受注受付分まで（2026年9月1日から受注生産）、修理・サービス対応は 2033年12月末日受付分まで（三菱電機「セールスとサービス No.853」2026年3月発行）。FL リモート通信対応品。資料は、後方互換となる後継機種は無いとしたうえで、FR-A800 と内蔵オプションの組合せを推奨代替機種に挙げている。FL リモート通信の仕様は互換性があり、ネットワークの構成は流用できる。代替の形名は資料では「FR-A840-1.5K-1」（FM タイプ。末尾の -1 まで指定して手配する）。外形寸法・取付け寸法に互換性は無い（W 140→150、H 150→260、D 144→140 mm）。主回路端子・制御回路端子・通信コネクタの位置が変わり、今の電線・圧着端子が使えないことがある。24V 外部電源は 0.7A 以上から 1.4A 以上に変わり、24V 外部電源だけで動かしている間はセーフティストップが働かない（同 p.1・p.2）。",
+    "specs": {
+      "ratedPowerKW": 1.5,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ」（2026年3月発行）「３．推奨代替機種」の表の「FR-E700-NF」欄と「FR-A800 + FR-A8NF」欄（FR-A840-1.5K-1）。代替は、置換え資料の綴り（末尾の -1 なし）で登録済みの FR-A840-1.5K。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量はカタログ L(名)06050-T（2019年6月作成）p.10「標準仕様 定格 3相400V電源」の表の「適用モータ容量(kW)」欄（形名の欄が「FR-E740-□K (SC)(NF)(NC)(-NE)(-TM)」で、注記 *10・*11 に FLリモート通信対応品は NF、CC-Link通信対応品は NC が付くとある。https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l06050/l06050t.pdf）。電源電圧も同じ表。定格電流・定格容量は、標準仕様の FR-E700 と同じく登録していない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=2",
+        "page": "p.2〜3（PDF 2〜3）",
+        "section": "４．置換え時の注意事項 (1)制御回路端子",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=6",
+        "page": "p.6〜8（PDF 6〜8）",
+        "section": "４．置換え時の注意事項 (5)パラメータ",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE740_2p2KNF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E740-2.2KNF",
+    "series": "FREQROL-E700-NF",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRA840_2p2K",
+    "replacementNote": {
+      "partType": "内蔵オプション",
+      "partModel": "FR-A8NF"
+    },
+    "note": "生産終了は 2026年12月末日受注受付分まで（2026年9月1日から受注生産）、修理・サービス対応は 2033年12月末日受付分まで（三菱電機「セールスとサービス No.853」2026年3月発行）。FL リモート通信対応品。資料は、後方互換となる後継機種は無いとしたうえで、FR-A800 と内蔵オプションの組合せを推奨代替機種に挙げている。FL リモート通信の仕様は互換性があり、ネットワークの構成は流用できる。代替の形名は資料では「FR-A840-2.2K-1」（FM タイプ。末尾の -1 まで指定して手配する）。外形寸法・取付け寸法に互換性は無い（W 140→150、H 150→260、D 144→140 mm）。主回路端子・制御回路端子・通信コネクタの位置が変わり、今の電線・圧着端子が使えないことがある。24V 外部電源は 0.7A 以上から 1.4A 以上に変わり、24V 外部電源だけで動かしている間はセーフティストップが働かない（同 p.1・p.2）。",
+    "specs": {
+      "ratedPowerKW": 2.2,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ」（2026年3月発行）「３．推奨代替機種」の表の「FR-E700-NF」欄と「FR-A800 + FR-A8NF」欄（FR-A840-2.2K-1）。代替は、置換え資料の綴り（末尾の -1 なし）で登録済みの FR-A840-2.2K。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量はカタログ L(名)06050-T（2019年6月作成）p.10「標準仕様 定格 3相400V電源」の表の「適用モータ容量(kW)」欄（形名の欄が「FR-E740-□K (SC)(NF)(NC)(-NE)(-TM)」で、注記 *10・*11 に FLリモート通信対応品は NF、CC-Link通信対応品は NC が付くとある。https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l06050/l06050t.pdf）。電源電圧も同じ表。定格電流・定格容量は、標準仕様の FR-E700 と同じく登録していない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=2",
+        "page": "p.2〜3（PDF 2〜3）",
+        "section": "４．置換え時の注意事項 (1)制御回路端子",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=6",
+        "page": "p.6〜8（PDF 6〜8）",
+        "section": "４．置換え時の注意事項 (5)パラメータ",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE740_3p7KNF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E740-3.7KNF",
+    "series": "FREQROL-E700-NF",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-3.7kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRA840_3p7K",
+    "replacementNote": {
+      "partType": "内蔵オプション",
+      "partModel": "FR-A8NF"
+    },
+    "note": "生産終了は 2026年12月末日受注受付分まで（2026年9月1日から受注生産）、修理・サービス対応は 2033年12月末日受付分まで（三菱電機「セールスとサービス No.853」2026年3月発行）。FL リモート通信対応品。資料は、後方互換となる後継機種は無いとしたうえで、FR-A800 と内蔵オプションの組合せを推奨代替機種に挙げている。FL リモート通信の仕様は互換性があり、ネットワークの構成は流用できる。代替の形名は資料では「FR-A840-3.7K-1」（FM タイプ。末尾の -1 まで指定して手配する）。外形寸法・取付け寸法に互換性は無い（W 140→150、H 150→260、D 144→140 mm）。主回路端子・制御回路端子・通信コネクタの位置が変わり、今の電線・圧着端子が使えないことがある。24V 外部電源は 0.7A 以上から 1.4A 以上に変わり、24V 外部電源だけで動かしている間はセーフティストップが働かない（同 p.1・p.2）。",
+    "specs": {
+      "ratedPowerKW": 3.7,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ」（2026年3月発行）「３．推奨代替機種」の表の「FR-E700-NF」欄と「FR-A800 + FR-A8NF」欄（FR-A840-3.7K-1）。代替は、置換え資料の綴り（末尾の -1 なし）で登録済みの FR-A840-3.7K。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量はカタログ L(名)06050-T（2019年6月作成）p.10「標準仕様 定格 3相400V電源」の表の「適用モータ容量(kW)」欄（形名の欄が「FR-E740-□K (SC)(NF)(NC)(-NE)(-TM)」で、注記 *10・*11 に FLリモート通信対応品は NF、CC-Link通信対応品は NC が付くとある。https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l06050/l06050t.pdf）。電源電圧も同じ表。定格電流・定格容量は、標準仕様の FR-E700 と同じく登録していない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=2",
+        "page": "p.2〜3（PDF 2〜3）",
+        "section": "４．置換え時の注意事項 (1)制御回路端子",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=6",
+        "page": "p.6〜8（PDF 6〜8）",
+        "section": "４．置換え時の注意事項 (5)パラメータ",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE740_5p5KNF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E740-5.5KNF",
+    "series": "FREQROL-E700-NF",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-5.5kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRA840_5p5K",
+    "replacementNote": {
+      "partType": "内蔵オプション",
+      "partModel": "FR-A8NF"
+    },
+    "note": "生産終了は 2026年12月末日受注受付分まで（2026年9月1日から受注生産）、修理・サービス対応は 2033年12月末日受付分まで（三菱電機「セールスとサービス No.853」2026年3月発行）。FL リモート通信対応品。資料は、後方互換となる後継機種は無いとしたうえで、FR-A800 と内蔵オプションの組合せを推奨代替機種に挙げている。FL リモート通信の仕様は互換性があり、ネットワークの構成は流用できる。代替の形名は資料では「FR-A840-5.5K-1」（FM タイプ。末尾の -1 まで指定して手配する）。外形寸法・取付け寸法に互換性は無い（W 220→220、H 150→260、D 156→170 mm）。主回路端子・制御回路端子・通信コネクタの位置が変わり、今の電線・圧着端子が使えないことがある。24V 外部電源は 0.7A 以上から 1.4A 以上に変わり、24V 外部電源だけで動かしている間はセーフティストップが働かない（同 p.1・p.2）。",
+    "specs": {
+      "ratedPowerKW": 5.5,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ」（2026年3月発行）「３．推奨代替機種」の表の「FR-E700-NF」欄と「FR-A800 + FR-A8NF」欄（FR-A840-5.5K-1）。代替は、置換え資料の綴り（末尾の -1 なし）で登録済みの FR-A840-5.5K。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量はカタログ L(名)06050-T（2019年6月作成）p.10「標準仕様 定格 3相400V電源」の表の「適用モータ容量(kW)」欄（形名の欄が「FR-E740-□K (SC)(NF)(NC)(-NE)(-TM)」で、注記 *10・*11 に FLリモート通信対応品は NF、CC-Link通信対応品は NC が付くとある。https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l06050/l06050t.pdf）。電源電圧も同じ表。定格電流・定格容量は、標準仕様の FR-E700 と同じく登録していない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=2",
+        "page": "p.2〜3（PDF 2〜3）",
+        "section": "４．置換え時の注意事項 (1)制御回路端子",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=6",
+        "page": "p.6〜8（PDF 6〜8）",
+        "section": "４．置換え時の注意事項 (5)パラメータ",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE740_7p5KNF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E740-7.5KNF",
+    "series": "FREQROL-E700-NF",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-7.5kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRA840_7p5K",
+    "replacementNote": {
+      "partType": "内蔵オプション",
+      "partModel": "FR-A8NF"
+    },
+    "note": "生産終了は 2026年12月末日受注受付分まで（2026年9月1日から受注生産）、修理・サービス対応は 2033年12月末日受付分まで（三菱電機「セールスとサービス No.853」2026年3月発行）。FL リモート通信対応品。資料は、後方互換となる後継機種は無いとしたうえで、FR-A800 と内蔵オプションの組合せを推奨代替機種に挙げている。FL リモート通信の仕様は互換性があり、ネットワークの構成は流用できる。代替の形名は資料では「FR-A840-7.5K-1」（FM タイプ。末尾の -1 まで指定して手配する）。外形寸法・取付け寸法に互換性は無い（W 220→220、H 150→260、D 156→170 mm）。主回路端子・制御回路端子・通信コネクタの位置が変わり、今の電線・圧着端子が使えないことがある。24V 外部電源は 0.7A 以上から 1.4A 以上に変わり、24V 外部電源だけで動かしている間はセーフティストップが働かない（同 p.1・p.2）。",
+    "specs": {
+      "ratedPowerKW": 7.5,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ」（2026年3月発行）「３．推奨代替機種」の表の「FR-E700-NF」欄と「FR-A800 + FR-A8NF」欄（FR-A840-7.5K-1）。代替は、置換え資料の綴り（末尾の -1 なし）で登録済みの FR-A840-7.5K。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量はカタログ L(名)06050-T（2019年6月作成）p.10「標準仕様 定格 3相400V電源」の表の「適用モータ容量(kW)」欄（形名の欄が「FR-E740-□K (SC)(NF)(NC)(-NE)(-TM)」で、注記 *10・*11 に FLリモート通信対応品は NF、CC-Link通信対応品は NC が付くとある。https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l06050/l06050t.pdf）。電源電圧も同じ表。定格電流・定格容量は、標準仕様の FR-E700 と同じく登録していない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=2",
+        "page": "p.2〜3（PDF 2〜3）",
+        "section": "４．置換え時の注意事項 (1)制御回路端子",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=6",
+        "page": "p.6〜8（PDF 6〜8）",
+        "section": "４．置換え時の注意事項 (5)パラメータ",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE740_11KNF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E740-11KNF",
+    "series": "FREQROL-E700-NF",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-11kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRA840_11K",
+    "replacementNote": {
+      "partType": "内蔵オプション",
+      "partModel": "FR-A8NF"
+    },
+    "note": "生産終了は 2026年12月末日受注受付分まで（2026年9月1日から受注生産）、修理・サービス対応は 2033年12月末日受付分まで（三菱電機「セールスとサービス No.853」2026年3月発行）。FL リモート通信対応品。資料は、後方互換となる後継機種は無いとしたうえで、FR-A800 と内蔵オプションの組合せを推奨代替機種に挙げている。FL リモート通信の仕様は互換性があり、ネットワークの構成は流用できる。代替の形名は資料では「FR-A840-11K-1」（FM タイプ。末尾の -1 まで指定して手配する）。外形寸法・取付け寸法に互換性は無い（W 220→220、H 260→300、D 199→190 mm）。主回路端子・制御回路端子・通信コネクタの位置が変わり、今の電線・圧着端子が使えないことがある。24V 外部電源は 0.7A 以上から 1.4A 以上に変わり、24V 外部電源だけで動かしている間はセーフティストップが働かない（同 p.1・p.2）。",
+    "specs": {
+      "ratedPowerKW": 11,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ」（2026年3月発行）「３．推奨代替機種」の表の「FR-E700-NF」欄と「FR-A800 + FR-A8NF」欄（FR-A840-11K-1）。代替は、置換え資料の綴り（末尾の -1 なし）で登録済みの FR-A840-11K。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量はカタログ L(名)06050-T（2019年6月作成）p.10「標準仕様 定格 3相400V電源」の表の「適用モータ容量(kW)」欄（形名の欄が「FR-E740-□K (SC)(NF)(NC)(-NE)(-TM)」で、注記 *10・*11 に FLリモート通信対応品は NF、CC-Link通信対応品は NC が付くとある。https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l06050/l06050t.pdf）。電源電圧も同じ表。定格電流・定格容量は、標準仕様の FR-E700 と同じく登録していない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=2",
+        "page": "p.2〜3（PDF 2〜3）",
+        "section": "４．置換え時の注意事項 (1)制御回路端子",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=6",
+        "page": "p.6〜8（PDF 6〜8）",
+        "section": "４．置換え時の注意事項 (5)パラメータ",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE740_15KNF",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E740-15KNF",
+    "series": "FREQROL-E700-NF",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-15kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRA840_15K",
+    "replacementNote": {
+      "partType": "内蔵オプション",
+      "partModel": "FR-A8NF"
+    },
+    "note": "生産終了は 2026年12月末日受注受付分まで（2026年9月1日から受注生産）、修理・サービス対応は 2033年12月末日受付分まで（三菱電機「セールスとサービス No.853」2026年3月発行）。FL リモート通信対応品。資料は、後方互換となる後継機種は無いとしたうえで、FR-A800 と内蔵オプションの組合せを推奨代替機種に挙げている。FL リモート通信の仕様は互換性があり、ネットワークの構成は流用できる。代替の形名は資料では「FR-A840-15K-1」（FM タイプ。末尾の -1 まで指定して手配する）。外形寸法・取付け寸法に互換性は無い（W 220→220、H 260→300、D 199→190 mm）。主回路端子・制御回路端子・通信コネクタの位置が変わり、今の電線・圧着端子が使えないことがある。24V 外部電源は 0.7A 以上から 1.4A 以上に変わり、24V 外部電源だけで動かしている間はセーフティストップが働かない（同 p.1・p.2）。",
+    "specs": {
+      "ratedPowerKW": 15,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ」（2026年3月発行）「３．推奨代替機種」の表の「FR-E700-NF」欄と「FR-A800 + FR-A8NF」欄（FR-A840-15K-1）。代替は、置換え資料の綴り（末尾の -1 なし）で登録済みの FR-A840-15K。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量はカタログ L(名)06050-T（2019年6月作成）p.10「標準仕様 定格 3相400V電源」の表の「適用モータ容量(kW)」欄（形名の欄が「FR-E740-□K (SC)(NF)(NC)(-NE)(-TM)」で、注記 *10・*11 に FLリモート通信対応品は NF、CC-Link通信対応品は NC が付くとある。https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l06050/l06050t.pdf）。電源電圧も同じ表。定格電流・定格容量は、標準仕様の FR-E700 と同じく登録していない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=2",
+        "page": "p.2〜3（PDF 2〜3）",
+        "section": "４．置換え時の注意事項 (1)制御回路端子",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "セールスとサービス No.853 汎用インバータ FR-E700-NF 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.853",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/853/sales853.pdf#page=6",
+        "page": "p.6〜8（PDF 6〜8）",
+        "section": "４．置換え時の注意事項 (5)パラメータ",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE720_0p1KNC",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E720-0.1KNC",
+    "series": "FREQROL-E700-NC",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.1kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRE820_0p1KNC",
+    "note": "生産終了は 2026年12月末日受注受付分まで（2026年9月1日から受注生産）、修理・サービス対応は 2033年12月末日受付分まで（三菱電機「セールスとサービス No.856」2026年3月発行）。CC-Link 通信機能内蔵品。資料の表では、代替の FR-E800-NC との外形寸法（W・H・D）の差異は無い。24V 外部電源入力とセーフティストップは置換え後も使える。出力端子の名称が Y0 から RUN に変わる。MRS 入力選択（Pr.17）の「4」と、リセット選択（Pr.75）の「2・3・16・17」は使えないので設定し直す（同 p.3）。",
+    "specs": {
+      "ratedPowerKW": 0.1,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ」（2026年3月発行）「３．後継機種」の表の「現行機種」欄と「後継機種」欄。「１．生産終了機種」の一覧にもこの形名がある。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量はカタログ L(名)06050-T（2019年6月作成）p.10「標準仕様 定格 3相200V電源」の表の「適用モータ容量(kW)」欄（形名の欄が「FR-E720-□K (SC)(NF)(NC)(-NE)(-TM)」で、注記 *10・*11 に FLリモート通信対応品は NF、CC-Link通信対応品は NC が付くとある。https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l06050/l06050t.pdf）。電源電圧も同じ表。定格電流・定格容量は、標準仕様の FR-E700 と同じく登録していない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.856",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf#page=3",
+        "page": "p.3（PDF 3）",
+        "section": "４．置き換え時の注意事項 (1)制御回路端子",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.856",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf#page=3",
+        "page": "p.3〜4（PDF 3〜4）",
+        "section": "４．置き換え時の注意事項 (2)パラメータ変更内容",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE720_0p2KNC",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E720-0.2KNC",
+    "series": "FREQROL-E700-NC",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.2kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRE820_0p2KNC",
+    "note": "生産終了は 2026年12月末日受注受付分まで（2026年9月1日から受注生産）、修理・サービス対応は 2033年12月末日受付分まで（三菱電機「セールスとサービス No.856」2026年3月発行）。CC-Link 通信機能内蔵品。資料の表では、代替の FR-E800-NC との外形寸法（W・H・D）の差異は無い。24V 外部電源入力とセーフティストップは置換え後も使える。出力端子の名称が Y0 から RUN に変わる。MRS 入力選択（Pr.17）の「4」と、リセット選択（Pr.75）の「2・3・16・17」は使えないので設定し直す（同 p.3）。",
+    "specs": {
+      "ratedPowerKW": 0.2,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ」（2026年3月発行）「３．後継機種」の表の「現行機種」欄と「後継機種」欄。「１．生産終了機種」の一覧にもこの形名がある。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量はカタログ L(名)06050-T（2019年6月作成）p.10「標準仕様 定格 3相200V電源」の表の「適用モータ容量(kW)」欄（形名の欄が「FR-E720-□K (SC)(NF)(NC)(-NE)(-TM)」で、注記 *10・*11 に FLリモート通信対応品は NF、CC-Link通信対応品は NC が付くとある。https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l06050/l06050t.pdf）。電源電圧も同じ表。定格電流・定格容量は、標準仕様の FR-E700 と同じく登録していない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.856",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf#page=3",
+        "page": "p.3（PDF 3）",
+        "section": "４．置き換え時の注意事項 (1)制御回路端子",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.856",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf#page=3",
+        "page": "p.3〜4（PDF 3〜4）",
+        "section": "４．置き換え時の注意事項 (2)パラメータ変更内容",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE720_0p4KNC",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E720-0.4KNC",
+    "series": "FREQROL-E700-NC",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRE820_0p4KNC",
+    "note": "生産終了は 2026年12月末日受注受付分まで（2026年9月1日から受注生産）、修理・サービス対応は 2033年12月末日受付分まで（三菱電機「セールスとサービス No.856」2026年3月発行）。CC-Link 通信機能内蔵品。資料の表では、代替の FR-E800-NC との外形寸法（W・H・D）の差異は無い。24V 外部電源入力とセーフティストップは置換え後も使える。出力端子の名称が Y0 から RUN に変わる。MRS 入力選択（Pr.17）の「4」と、リセット選択（Pr.75）の「2・3・16・17」は使えないので設定し直す（同 p.3）。",
+    "specs": {
+      "ratedPowerKW": 0.4,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ」（2026年3月発行）「３．後継機種」の表の「現行機種」欄と「後継機種」欄。「１．生産終了機種」の一覧にもこの形名がある。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量はカタログ L(名)06050-T（2019年6月作成）p.10「標準仕様 定格 3相200V電源」の表の「適用モータ容量(kW)」欄（形名の欄が「FR-E720-□K (SC)(NF)(NC)(-NE)(-TM)」で、注記 *10・*11 に FLリモート通信対応品は NF、CC-Link通信対応品は NC が付くとある。https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l06050/l06050t.pdf）。電源電圧も同じ表。定格電流・定格容量は、標準仕様の FR-E700 と同じく登録していない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.856",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf#page=3",
+        "page": "p.3（PDF 3）",
+        "section": "４．置き換え時の注意事項 (1)制御回路端子",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.856",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf#page=3",
+        "page": "p.3〜4（PDF 3〜4）",
+        "section": "４．置き換え時の注意事項 (2)パラメータ変更内容",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE720_0p75KNC",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E720-0.75KNC",
+    "series": "FREQROL-E700-NC",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRE820_0p75KNC",
+    "note": "生産終了は 2026年12月末日受注受付分まで（2026年9月1日から受注生産）、修理・サービス対応は 2033年12月末日受付分まで（三菱電機「セールスとサービス No.856」2026年3月発行）。CC-Link 通信機能内蔵品。資料の表では、代替の FR-E800-NC との外形寸法（W・H・D）の差異は無い。24V 外部電源入力とセーフティストップは置換え後も使える。出力端子の名称が Y0 から RUN に変わる。MRS 入力選択（Pr.17）の「4」と、リセット選択（Pr.75）の「2・3・16・17」は使えないので設定し直す（同 p.3）。",
+    "specs": {
+      "ratedPowerKW": 0.75,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ」（2026年3月発行）「３．後継機種」の表の「現行機種」欄と「後継機種」欄。「１．生産終了機種」の一覧にもこの形名がある。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量はカタログ L(名)06050-T（2019年6月作成）p.10「標準仕様 定格 3相200V電源」の表の「適用モータ容量(kW)」欄（形名の欄が「FR-E720-□K (SC)(NF)(NC)(-NE)(-TM)」で、注記 *10・*11 に FLリモート通信対応品は NF、CC-Link通信対応品は NC が付くとある。https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l06050/l06050t.pdf）。電源電圧も同じ表。定格電流・定格容量は、標準仕様の FR-E700 と同じく登録していない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.856",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf#page=3",
+        "page": "p.3（PDF 3）",
+        "section": "４．置き換え時の注意事項 (1)制御回路端子",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.856",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf#page=3",
+        "page": "p.3〜4（PDF 3〜4）",
+        "section": "４．置き換え時の注意事項 (2)パラメータ変更内容",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE720_2p2KNC",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E720-2.2KNC",
+    "series": "FREQROL-E700-NC",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRE820_2p2KNC",
+    "note": "生産終了は 2026年12月末日受注受付分まで（2026年9月1日から受注生産）、修理・サービス対応は 2033年12月末日受付分まで（三菱電機「セールスとサービス No.856」2026年3月発行）。CC-Link 通信機能内蔵品。資料の表では、代替の FR-E800-NC との外形寸法（W・H・D）の差異は無い。24V 外部電源入力とセーフティストップは置換え後も使える。出力端子の名称が Y0 から RUN に変わる。MRS 入力選択（Pr.17）の「4」と、リセット選択（Pr.75）の「2・3・16・17」は使えないので設定し直す（同 p.3）。",
+    "specs": {
+      "ratedPowerKW": 2.2,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ」（2026年3月発行）「３．後継機種」の表の「現行機種」欄と「後継機種」欄。「１．生産終了機種」の一覧にもこの形名がある。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量はカタログ L(名)06050-T（2019年6月作成）p.10「標準仕様 定格 3相200V電源」の表の「適用モータ容量(kW)」欄（形名の欄が「FR-E720-□K (SC)(NF)(NC)(-NE)(-TM)」で、注記 *10・*11 に FLリモート通信対応品は NF、CC-Link通信対応品は NC が付くとある。https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l06050/l06050t.pdf）。電源電圧も同じ表。定格電流・定格容量は、標準仕様の FR-E700 と同じく登録していない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.856",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf#page=3",
+        "page": "p.3（PDF 3）",
+        "section": "４．置き換え時の注意事項 (1)制御回路端子",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.856",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf#page=3",
+        "page": "p.3〜4（PDF 3〜4）",
+        "section": "４．置き換え時の注意事項 (2)パラメータ変更内容",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE720_3p7KNC",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E720-3.7KNC",
+    "series": "FREQROL-E700-NC",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-3.7kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRE820_3p7KNC",
+    "note": "生産終了は 2026年12月末日受注受付分まで（2026年9月1日から受注生産）、修理・サービス対応は 2033年12月末日受付分まで（三菱電機「セールスとサービス No.856」2026年3月発行）。CC-Link 通信機能内蔵品。資料の表では、代替の FR-E800-NC との外形寸法が変わる（W 170→140 mm）。24V 外部電源入力とセーフティストップは置換え後も使える。出力端子の名称が Y0 から RUN に変わる。MRS 入力選択（Pr.17）の「4」と、リセット選択（Pr.75）の「2・3・16・17」は使えないので設定し直す（同 p.3）。",
+    "specs": {
+      "ratedPowerKW": 3.7,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ」（2026年3月発行）「３．後継機種」の表の「現行機種」欄と「後継機種」欄。「１．生産終了機種」の一覧にもこの形名がある。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量はカタログ L(名)06050-T（2019年6月作成）p.10「標準仕様 定格 3相200V電源」の表の「適用モータ容量(kW)」欄（形名の欄が「FR-E720-□K (SC)(NF)(NC)(-NE)(-TM)」で、注記 *10・*11 に FLリモート通信対応品は NF、CC-Link通信対応品は NC が付くとある。https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l06050/l06050t.pdf）。電源電圧も同じ表。定格電流・定格容量は、標準仕様の FR-E700 と同じく登録していない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.856",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf#page=3",
+        "page": "p.3（PDF 3）",
+        "section": "４．置き換え時の注意事項 (1)制御回路端子",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.856",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf#page=3",
+        "page": "p.3〜4（PDF 3〜4）",
+        "section": "４．置き換え時の注意事項 (2)パラメータ変更内容",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE740_0p4KNC",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E740-0.4KNC",
+    "series": "FREQROL-E700-NC",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRE840_0p4KNC",
+    "note": "生産終了は 2026年12月末日受注受付分まで（2026年9月1日から受注生産）、修理・サービス対応は 2033年12月末日受付分まで（三菱電機「セールスとサービス No.856」2026年3月発行）。CC-Link 通信機能内蔵品。資料の表では、代替の FR-E800-NC との外形寸法が変わる（W 140→108、H 150→128、D 141.5→157 mm）。24V 外部電源入力とセーフティストップは置換え後も使える。出力端子の名称が Y0 から RUN に変わる。MRS 入力選択（Pr.17）の「4」と、リセット選択（Pr.75）の「2・3・16・17」は使えないので設定し直す（同 p.3）。",
+    "specs": {
+      "ratedPowerKW": 0.4,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ」（2026年3月発行）「３．後継機種」の表の「現行機種」欄と「後継機種」欄。「１．生産終了機種」の一覧にもこの形名がある。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量はカタログ L(名)06050-T（2019年6月作成）p.10「標準仕様 定格 3相400V電源」の表の「適用モータ容量(kW)」欄（形名の欄が「FR-E740-□K (SC)(NF)(NC)(-NE)(-TM)」で、注記 *10・*11 に FLリモート通信対応品は NF、CC-Link通信対応品は NC が付くとある。https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l06050/l06050t.pdf）。電源電圧も同じ表。定格電流・定格容量は、標準仕様の FR-E700 と同じく登録していない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.856",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf#page=3",
+        "page": "p.3（PDF 3）",
+        "section": "４．置き換え時の注意事項 (1)制御回路端子",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.856",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf#page=3",
+        "page": "p.3〜4（PDF 3〜4）",
+        "section": "４．置き換え時の注意事項 (2)パラメータ変更内容",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE740_0p75KNC",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E740-0.75KNC",
+    "series": "FREQROL-E700-NC",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRE840_0p75KNC",
+    "note": "生産終了は 2026年12月末日受注受付分まで（2026年9月1日から受注生産）、修理・サービス対応は 2033年12月末日受付分まで（三菱電機「セールスとサービス No.856」2026年3月発行）。CC-Link 通信機能内蔵品。資料の表では、代替の FR-E800-NC との外形寸法が変わる（W 140→108、H 150→128、D 141.5→157 mm）。24V 外部電源入力とセーフティストップは置換え後も使える。出力端子の名称が Y0 から RUN に変わる。MRS 入力選択（Pr.17）の「4」と、リセット選択（Pr.75）の「2・3・16・17」は使えないので設定し直す（同 p.3）。",
+    "specs": {
+      "ratedPowerKW": 0.75,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ」（2026年3月発行）「３．後継機種」の表の「現行機種」欄と「後継機種」欄。「１．生産終了機種」の一覧にもこの形名がある。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量はカタログ L(名)06050-T（2019年6月作成）p.10「標準仕様 定格 3相400V電源」の表の「適用モータ容量(kW)」欄（形名の欄が「FR-E740-□K (SC)(NF)(NC)(-NE)(-TM)」で、注記 *10・*11 に FLリモート通信対応品は NF、CC-Link通信対応品は NC が付くとある。https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l06050/l06050t.pdf）。電源電圧も同じ表。定格電流・定格容量は、標準仕様の FR-E700 と同じく登録していない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.856",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf#page=3",
+        "page": "p.3（PDF 3）",
+        "section": "４．置き換え時の注意事項 (1)制御回路端子",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.856",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf#page=3",
+        "page": "p.3〜4（PDF 3〜4）",
+        "section": "４．置き換え時の注意事項 (2)パラメータ変更内容",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE740_2p2KNC",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E740-2.2KNC",
+    "series": "FREQROL-E700-NC",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRE840_2p2KNC",
+    "note": "生産終了は 2026年12月末日受注受付分まで（2026年9月1日から受注生産）、修理・サービス対応は 2033年12月末日受付分まで（三菱電機「セールスとサービス No.856」2026年3月発行）。CC-Link 通信機能内蔵品。資料の表では、代替の FR-E800-NC との外形寸法（W・H・D）の差異は無い。24V 外部電源入力とセーフティストップは置換え後も使える。出力端子の名称が Y0 から RUN に変わる。MRS 入力選択（Pr.17）の「4」と、リセット選択（Pr.75）の「2・3・16・17」は使えないので設定し直す（同 p.3）。",
+    "specs": {
+      "ratedPowerKW": 2.2,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ」（2026年3月発行）「３．後継機種」の表の「現行機種」欄と「後継機種」欄。「１．生産終了機種」の一覧にもこの形名がある。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量はカタログ L(名)06050-T（2019年6月作成）p.10「標準仕様 定格 3相400V電源」の表の「適用モータ容量(kW)」欄（形名の欄が「FR-E740-□K (SC)(NF)(NC)(-NE)(-TM)」で、注記 *10・*11 に FLリモート通信対応品は NF、CC-Link通信対応品は NC が付くとある。https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l06050/l06050t.pdf）。電源電圧も同じ表。定格電流・定格容量は、標準仕様の FR-E700 と同じく登録していない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.856",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf#page=3",
+        "page": "p.3（PDF 3）",
+        "section": "４．置き換え時の注意事項 (1)制御回路端子",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.856",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf#page=3",
+        "page": "p.3〜4（PDF 3〜4）",
+        "section": "４．置き換え時の注意事項 (2)パラメータ変更内容",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRE740_3p7KNC",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-E740-3.7KNC",
+    "series": "FREQROL-E700-NC",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-3.7kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRE840_3p7KNC",
+    "note": "生産終了は 2026年12月末日受注受付分まで（2026年9月1日から受注生産）、修理・サービス対応は 2033年12月末日受付分まで（三菱電機「セールスとサービス No.856」2026年3月発行）。CC-Link 通信機能内蔵品。資料の表では、代替の FR-E800-NC との外形寸法（W・H・D）の差異は無い。24V 外部電源入力とセーフティストップは置換え後も使える。出力端子の名称が Y0 から RUN に変わる。MRS 入力選択（Pr.17）の「4」と、リセット選択（Pr.75）の「2・3・16・17」は使えないので設定し直す（同 p.3）。",
+    "specs": {
+      "ratedPowerKW": 3.7,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf",
+        "srcNote": "三菱電機「セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ」（2026年3月発行）「３．後継機種」の表の「現行機種」欄と「後継機種」欄。「１．生産終了機種」の一覧にもこの形名がある。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量はカタログ L(名)06050-T（2019年6月作成）p.10「標準仕様 定格 3相400V電源」の表の「適用モータ容量(kW)」欄（形名の欄が「FR-E740-□K (SC)(NF)(NC)(-NE)(-TM)」で、注記 *10・*11 に FLリモート通信対応品は NF、CC-Link通信対応品は NC が付くとある。https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/inv/l06050/l06050t.pdf）。電源電圧も同じ表。定格電流・定格容量は、標準仕様の FR-E700 と同じく登録していない。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.856",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf#page=3",
+        "page": "p.3（PDF 3）",
+        "section": "４．置き換え時の注意事項 (1)制御回路端子",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "セールスとサービス No.856 汎用インバータ FR-E700-NC 生産終了のお知らせ",
+        "docNo": "セールスとサービス No.856",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/sales/inv/856/sales856.pdf#page=3",
+        "page": "p.3〜4（PDF 3〜4）",
+        "section": "４．置き換え時の注意事項 (2)パラメータ変更内容",
+        "checkedAt": "2026-12-21"
       }
     ]
   },
@@ -51679,6 +53645,960 @@
         "page": "p.11〜16（PDF 11〜16）",
         "section": "３．パラメータ（対応パラメータ一覧表）",
         "checkedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF520J_0p4K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F520J-0.4K",
+    "series": "FREQROL-F500J",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRD720_0p4K",
+    "note": "受注生産への移行は 2011年10月末日、生産中止は 2012年4月末日受注受付分まで、修理・サービス対応は 2019年4月末日受付分まで（三菱電機「セールスとサービス No.350」2011年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。定格電流は F500J 2.5A、D700 2.5Aで同じ（同 p.16）。端子 AU は無く、RL に割り付けて使う。制御回路端子はスプリングクランプ式に変わり、棒状端子の長さも変わる（同 p.8・p.10）。パラメータ番号・設定値が違う箇所がある（同 p.11〜15）。フィルタパック FR-BFP を流用するときは、出力電流を F500J の定格電流以内にする（同 p.16）。代替の FR-D700 も生産終了の予定（2027年1月）で、生産終了品の表の F500J の代替シリーズは FREQROL-D800。FR-D700 の後継も合わせて見る。No.350 の後継機種は FR-F700PJ シリーズだが、FR-F700PJ も同じ時期に生産終了の予定。",
+    "specs": {
+      "ratedPowerKW": 0.4,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf",
+        "srcNote": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料 BCN-C21002-107C p.2「１．寸法」の置換え対応表の「既設インバータ」欄と「置換えインバータ」欄。形名から FR-D800 への対応が載った資料は見つかっていない。生産中止は三菱電機「セールスとサービス No.350」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/350/sales350.pdf）の「４．受注生産移行・生産中止機種一覧」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-F500J」の行は、生産終了 2012年4月、修理・部品供給の対応 2019年4月、代替シリーズ FREQROL-D800、リニューアル資料 －。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は置換え資料 BCN-C21002-107C p.16「FR-F500J、FR-D700 定格電流値」の表の「容量」欄（FR-F520J の 0.4K、定格電流 2.5A）。定格電流は specs に入れず note に書いた（代替の FR-D700 が定格電流を持たないため）。電源電圧は同 p.2 の「電源電圧」欄。定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=11",
+        "page": "p.11〜15（PDF 11〜15）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF520J_0p75K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F520J-0.75K",
+    "series": "FREQROL-F500J",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRD720_0p75K",
+    "note": "受注生産への移行は 2011年10月末日、生産中止は 2012年4月末日受注受付分まで、修理・サービス対応は 2019年4月末日受付分まで（三菱電機「セールスとサービス No.350」2011年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。定格電流は F500J 4.1A、D700 4.2Aで代替のほうが大きい（同 p.16）。端子 AU は無く、RL に割り付けて使う。制御回路端子はスプリングクランプ式に変わり、棒状端子の長さも変わる（同 p.8・p.10）。パラメータ番号・設定値が違う箇所がある（同 p.11〜15）。フィルタパック FR-BFP を流用するときは、出力電流を F500J の定格電流以内にする（同 p.16）。代替の FR-D700 も生産終了の予定（2027年1月）で、生産終了品の表の F500J の代替シリーズは FREQROL-D800。FR-D700 の後継も合わせて見る。No.350 の後継機種は FR-F700PJ シリーズだが、FR-F700PJ も同じ時期に生産終了の予定。",
+    "specs": {
+      "ratedPowerKW": 0.75,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf",
+        "srcNote": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料 BCN-C21002-107C p.2「１．寸法」の置換え対応表の「既設インバータ」欄と「置換えインバータ」欄。形名から FR-D800 への対応が載った資料は見つかっていない。生産中止は三菱電機「セールスとサービス No.350」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/350/sales350.pdf）の「４．受注生産移行・生産中止機種一覧」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-F500J」の行は、生産終了 2012年4月、修理・部品供給の対応 2019年4月、代替シリーズ FREQROL-D800、リニューアル資料 －。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は置換え資料 BCN-C21002-107C p.16「FR-F500J、FR-D700 定格電流値」の表の「容量」欄（FR-F520J の 0.75K、定格電流 4.1A）。定格電流は specs に入れず note に書いた（代替の FR-D700 が定格電流を持たないため）。電源電圧は同 p.2 の「電源電圧」欄。定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=11",
+        "page": "p.11〜15（PDF 11〜15）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF520J_1p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F520J-1.5K",
+    "series": "FREQROL-F500J",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRD720_1p5K",
+    "note": "受注生産への移行は 2011年10月末日、生産中止は 2012年4月末日受注受付分まで、修理・サービス対応は 2019年4月末日受付分まで（三菱電機「セールスとサービス No.350」2011年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。定格電流は F500J 7.0A、D700 7.0Aで同じ（同 p.16）。端子 AU は無く、RL に割り付けて使う。制御回路端子はスプリングクランプ式に変わり、棒状端子の長さも変わる（同 p.8・p.10）。パラメータ番号・設定値が違う箇所がある（同 p.11〜15）。フィルタパック FR-BFP を流用するときは、出力電流を F500J の定格電流以内にする（同 p.16）。代替の FR-D700 も生産終了の予定（2027年1月）で、生産終了品の表の F500J の代替シリーズは FREQROL-D800。FR-D700 の後継も合わせて見る。No.350 の後継機種は FR-F700PJ シリーズだが、FR-F700PJ も同じ時期に生産終了の予定。",
+    "specs": {
+      "ratedPowerKW": 1.5,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf",
+        "srcNote": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料 BCN-C21002-107C p.2「１．寸法」の置換え対応表の「既設インバータ」欄と「置換えインバータ」欄。形名から FR-D800 への対応が載った資料は見つかっていない。生産中止は三菱電機「セールスとサービス No.350」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/350/sales350.pdf）の「４．受注生産移行・生産中止機種一覧」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-F500J」の行は、生産終了 2012年4月、修理・部品供給の対応 2019年4月、代替シリーズ FREQROL-D800、リニューアル資料 －。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は置換え資料 BCN-C21002-107C p.16「FR-F500J、FR-D700 定格電流値」の表の「容量」欄（FR-F520J の 1.5K、定格電流 7.0A）。定格電流は specs に入れず note に書いた（代替の FR-D700 が定格電流を持たないため）。電源電圧は同 p.2 の「電源電圧」欄。定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=11",
+        "page": "p.11〜15（PDF 11〜15）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF520J_2p2K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F520J-2.2K",
+    "series": "FREQROL-F500J",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRD720_2p2K",
+    "note": "受注生産への移行は 2011年10月末日、生産中止は 2012年4月末日受注受付分まで、修理・サービス対応は 2019年4月末日受付分まで（三菱電機「セールスとサービス No.350」2011年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。定格電流は F500J 10.0A、D700 10.0Aで同じ（同 p.16）。端子 AU は無く、RL に割り付けて使う。制御回路端子はスプリングクランプ式に変わり、棒状端子の長さも変わる（同 p.8・p.10）。パラメータ番号・設定値が違う箇所がある（同 p.11〜15）。フィルタパック FR-BFP を流用するときは、出力電流を F500J の定格電流以内にする（同 p.16）。代替の FR-D700 も生産終了の予定（2027年1月）で、生産終了品の表の F500J の代替シリーズは FREQROL-D800。FR-D700 の後継も合わせて見る。No.350 の後継機種は FR-F700PJ シリーズだが、FR-F700PJ も同じ時期に生産終了の予定。",
+    "specs": {
+      "ratedPowerKW": 2.2,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf",
+        "srcNote": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料 BCN-C21002-107C p.2「１．寸法」の置換え対応表の「既設インバータ」欄と「置換えインバータ」欄。形名から FR-D800 への対応が載った資料は見つかっていない。生産中止は三菱電機「セールスとサービス No.350」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/350/sales350.pdf）の「４．受注生産移行・生産中止機種一覧」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-F500J」の行は、生産終了 2012年4月、修理・部品供給の対応 2019年4月、代替シリーズ FREQROL-D800、リニューアル資料 －。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は置換え資料 BCN-C21002-107C p.16「FR-F500J、FR-D700 定格電流値」の表の「容量」欄（FR-F520J の 2.2K、定格電流 10.0A）。定格電流は specs に入れず note に書いた（代替の FR-D700 が定格電流を持たないため）。電源電圧は同 p.2 の「電源電圧」欄。定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=11",
+        "page": "p.11〜15（PDF 11〜15）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF520J_3p7K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F520J-3.7K",
+    "series": "FREQROL-F500J",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-3.7kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRD720_3p7K",
+    "note": "受注生産への移行は 2011年10月末日、生産中止は 2012年4月末日受注受付分まで、修理・サービス対応は 2019年4月末日受付分まで（三菱電機「セールスとサービス No.350」2011年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。定格電流は F500J 16.5A、D700 16.5Aで同じ（同 p.16）。端子 AU は無く、RL に割り付けて使う。制御回路端子はスプリングクランプ式に変わり、棒状端子の長さも変わる（同 p.8・p.10）。パラメータ番号・設定値が違う箇所がある（同 p.11〜15）。フィルタパック FR-BFP を流用するときは、出力電流を F500J の定格電流以内にする（同 p.16）。代替の FR-D700 も生産終了の予定（2027年1月）で、生産終了品の表の F500J の代替シリーズは FREQROL-D800。FR-D700 の後継も合わせて見る。No.350 の後継機種は FR-F700PJ シリーズだが、FR-F700PJ も同じ時期に生産終了の予定。",
+    "specs": {
+      "ratedPowerKW": 3.7,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf",
+        "srcNote": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料 BCN-C21002-107C p.2「１．寸法」の置換え対応表の「既設インバータ」欄と「置換えインバータ」欄。形名から FR-D800 への対応が載った資料は見つかっていない。生産中止は三菱電機「セールスとサービス No.350」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/350/sales350.pdf）の「４．受注生産移行・生産中止機種一覧」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-F500J」の行は、生産終了 2012年4月、修理・部品供給の対応 2019年4月、代替シリーズ FREQROL-D800、リニューアル資料 －。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は置換え資料 BCN-C21002-107C p.16「FR-F500J、FR-D700 定格電流値」の表の「容量」欄（FR-F520J の 3.7K、定格電流 16.5A）。定格電流は specs に入れず note に書いた（代替の FR-D700 が定格電流を持たないため）。電源電圧は同 p.2 の「電源電圧」欄。定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=11",
+        "page": "p.11〜15（PDF 11〜15）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF520J_5p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F520J-5.5K",
+    "series": "FREQROL-F500J",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-5.5kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRD720_5p5K",
+    "note": "受注生産への移行は 2011年10月末日、生産中止は 2012年4月末日受注受付分まで、修理・サービス対応は 2019年4月末日受付分まで（三菱電機「セールスとサービス No.350」2011年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。定格電流は F500J 23.8A、D700 23.8Aで同じ（同 p.16）。端子 AU は無く、RL に割り付けて使う。制御回路端子はスプリングクランプ式に変わり、棒状端子の長さも変わる（同 p.8・p.10）。パラメータ番号・設定値が違う箇所がある（同 p.11〜15）。フィルタパック FR-BFP を流用するときは、出力電流を F500J の定格電流以内にする（同 p.16）。代替の FR-D700 も生産終了の予定（2027年1月）で、生産終了品の表の F500J の代替シリーズは FREQROL-D800。FR-D700 の後継も合わせて見る。No.350 の後継機種は FR-F700PJ シリーズだが、FR-F700PJ も同じ時期に生産終了の予定。",
+    "specs": {
+      "ratedPowerKW": 5.5,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf",
+        "srcNote": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料 BCN-C21002-107C p.2「１．寸法」の置換え対応表の「既設インバータ」欄と「置換えインバータ」欄。形名から FR-D800 への対応が載った資料は見つかっていない。生産中止は三菱電機「セールスとサービス No.350」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/350/sales350.pdf）の「４．受注生産移行・生産中止機種一覧」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-F500J」の行は、生産終了 2012年4月、修理・部品供給の対応 2019年4月、代替シリーズ FREQROL-D800、リニューアル資料 －。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は置換え資料 BCN-C21002-107C p.16「FR-F500J、FR-D700 定格電流値」の表の「容量」欄（FR-F520J の 5.5K、定格電流 23.8A）。定格電流は specs に入れず note に書いた（代替の FR-D700 が定格電流を持たないため）。電源電圧は同 p.2 の「電源電圧」欄。定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=11",
+        "page": "p.11〜15（PDF 11〜15）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF520J_7p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F520J-7.5K",
+    "series": "FREQROL-F500J",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-7.5kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRD720_7p5K",
+    "note": "受注生産への移行は 2011年10月末日、生産中止は 2012年4月末日受注受付分まで、修理・サービス対応は 2019年4月末日受付分まで（三菱電機「セールスとサービス No.350」2011年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。定格電流は F500J 31.8A、D700 31.8Aで同じ（同 p.16）。端子 AU は無く、RL に割り付けて使う。制御回路端子はスプリングクランプ式に変わり、棒状端子の長さも変わる（同 p.8・p.10）。パラメータ番号・設定値が違う箇所がある（同 p.11〜15）。フィルタパック FR-BFP を流用するときは、出力電流を F500J の定格電流以内にする（同 p.16）。代替の FR-D700 も生産終了の予定（2027年1月）で、生産終了品の表の F500J の代替シリーズは FREQROL-D800。FR-D700 の後継も合わせて見る。No.350 の後継機種は FR-F700PJ シリーズだが、FR-F700PJ も同じ時期に生産終了の予定。",
+    "specs": {
+      "ratedPowerKW": 7.5,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf",
+        "srcNote": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料 BCN-C21002-107C p.2「１．寸法」の置換え対応表の「既設インバータ」欄と「置換えインバータ」欄。形名から FR-D800 への対応が載った資料は見つかっていない。生産中止は三菱電機「セールスとサービス No.350」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/350/sales350.pdf）の「４．受注生産移行・生産中止機種一覧」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-F500J」の行は、生産終了 2012年4月、修理・部品供給の対応 2019年4月、代替シリーズ FREQROL-D800、リニューアル資料 －。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は置換え資料 BCN-C21002-107C p.16「FR-F500J、FR-D700 定格電流値」の表の「容量」欄（FR-F520J の 7.5K、定格電流 31.8A）。定格電流は specs に入れず note に書いた（代替の FR-D700 が定格電流を持たないため）。電源電圧は同 p.2 の「電源電圧」欄。定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=11",
+        "page": "p.11〜15（PDF 11〜15）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF520J_11K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F520J-11K",
+    "series": "FREQROL-F500J",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-11kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRD720_11K",
+    "note": "受注生産への移行は 2011年10月末日、生産中止は 2012年4月末日受注受付分まで、修理・サービス対応は 2019年4月末日受付分まで（三菱電機「セールスとサービス No.350」2011年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。定格電流は F500J 45.0A、D700 45.0Aで同じ（同 p.16）。端子 AU は無く、RL に割り付けて使う。制御回路端子はスプリングクランプ式に変わり、棒状端子の長さも変わる（同 p.8・p.10）。パラメータ番号・設定値が違う箇所がある（同 p.11〜15）。フィルタパック FR-BFP を流用するときは、出力電流を F500J の定格電流以内にする（同 p.16）。代替の FR-D700 も生産終了の予定（2027年1月）で、生産終了品の表の F500J の代替シリーズは FREQROL-D800。FR-D700 の後継も合わせて見る。No.350 の後継機種は FR-F700PJ シリーズだが、FR-F700PJ も同じ時期に生産終了の予定。",
+    "specs": {
+      "ratedPowerKW": 11,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf",
+        "srcNote": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料 BCN-C21002-107C p.2「１．寸法」の置換え対応表の「既設インバータ」欄と「置換えインバータ」欄。形名から FR-D800 への対応が載った資料は見つかっていない。生産中止は三菱電機「セールスとサービス No.350」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/350/sales350.pdf）の「４．受注生産移行・生産中止機種一覧」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-F500J」の行は、生産終了 2012年4月、修理・部品供給の対応 2019年4月、代替シリーズ FREQROL-D800、リニューアル資料 －。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は置換え資料 BCN-C21002-107C p.16「FR-F500J、FR-D700 定格電流値」の表の「容量」欄（FR-F520J の 11K、定格電流 45.0A）。定格電流は specs に入れず note に書いた（代替の FR-D700 が定格電流を持たないため）。電源電圧は同 p.2 の「電源電圧」欄。定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=11",
+        "page": "p.11〜15（PDF 11〜15）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF520J_15K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F520J-15K",
+    "series": "FREQROL-F500J",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-15kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRD720_15K",
+    "note": "受注生産への移行は 2011年10月末日、生産中止は 2012年4月末日受注受付分まで、修理・サービス対応は 2019年4月末日受付分まで（三菱電機「セールスとサービス No.350」2011年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。定格電流は F500J 58.0A、D700 58.0Aで同じ（同 p.16）。端子 AU は無く、RL に割り付けて使う。制御回路端子はスプリングクランプ式に変わり、棒状端子の長さも変わる（同 p.8・p.10）。パラメータ番号・設定値が違う箇所がある（同 p.11〜15）。フィルタパック FR-BFP を流用するときは、出力電流を F500J の定格電流以内にする（同 p.16）。代替の FR-D700 も生産終了の予定（2027年1月）で、生産終了品の表の F500J の代替シリーズは FREQROL-D800。FR-D700 の後継も合わせて見る。No.350 の後継機種は FR-F700PJ シリーズだが、FR-F700PJ も同じ時期に生産終了の予定。",
+    "specs": {
+      "ratedPowerKW": 15,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf",
+        "srcNote": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料 BCN-C21002-107C p.2「１．寸法」の置換え対応表の「既設インバータ」欄と「置換えインバータ」欄。形名から FR-D800 への対応が載った資料は見つかっていない。生産中止は三菱電機「セールスとサービス No.350」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/350/sales350.pdf）の「４．受注生産移行・生産中止機種一覧」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-F500J」の行は、生産終了 2012年4月、修理・部品供給の対応 2019年4月、代替シリーズ FREQROL-D800、リニューアル資料 －。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は置換え資料 BCN-C21002-107C p.16「FR-F500J、FR-D700 定格電流値」の表の「容量」欄（FR-F520J の 15K、定格電流 58.0A）。定格電流は specs に入れず note に書いた（代替の FR-D700 が定格電流を持たないため）。電源電圧は同 p.2 の「電源電圧」欄。定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=11",
+        "page": "p.11〜15（PDF 11〜15）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF540J_0p4K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F540J-0.4K",
+    "series": "FREQROL-F500J",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.4kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRD740_0p4K",
+    "note": "受注生産への移行は 2011年10月末日、生産中止は 2012年4月末日受注受付分まで、修理・サービス対応は 2019年4月末日受付分まで（三菱電機「セールスとサービス No.350」2011年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。定格電流は F500J 1.1A、D700 1.2Aで代替のほうが大きい（同 p.16）。端子 AU は無く、RL に割り付けて使う。制御回路端子はスプリングクランプ式に変わり、棒状端子の長さも変わる（同 p.8・p.10）。パラメータ番号・設定値が違う箇所がある（同 p.11〜15）。フィルタパック FR-BFP を流用するときは、出力電流を F500J の定格電流以内にする（同 p.16）。代替の FR-D700 も生産終了の予定（2027年1月）で、生産終了品の表の F500J の代替シリーズは FREQROL-D800。FR-D700 の後継も合わせて見る。No.350 の後継機種は FR-F700PJ シリーズだが、FR-F700PJ も同じ時期に生産終了の予定。",
+    "specs": {
+      "ratedPowerKW": 0.4,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf",
+        "srcNote": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料 BCN-C21002-107C p.2「１．寸法」の置換え対応表の「既設インバータ」欄と「置換えインバータ」欄。形名から FR-D800 への対応が載った資料は見つかっていない。生産中止は三菱電機「セールスとサービス No.350」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/350/sales350.pdf）の「４．受注生産移行・生産中止機種一覧」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-F500J」の行は、生産終了 2012年4月、修理・部品供給の対応 2019年4月、代替シリーズ FREQROL-D800、リニューアル資料 －。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は置換え資料 BCN-C21002-107C p.16「FR-F500J、FR-D700 定格電流値」の表の「容量」欄（FR-F540J の 0.4K、定格電流 1.1A）。定格電流は specs に入れず note に書いた（代替の FR-D700 が定格電流を持たないため）。電源電圧は同 p.2 の「電源電圧」欄。定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=11",
+        "page": "p.11〜15（PDF 11〜15）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF540J_0p75K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F540J-0.75K",
+    "series": "FREQROL-F500J",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRD740_0p75K",
+    "note": "受注生産への移行は 2011年10月末日、生産中止は 2012年4月末日受注受付分まで、修理・サービス対応は 2019年4月末日受付分まで（三菱電機「セールスとサービス No.350」2011年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。定格電流は F500J 2.1A、D700 2.2Aで代替のほうが大きい（同 p.16）。端子 AU は無く、RL に割り付けて使う。制御回路端子はスプリングクランプ式に変わり、棒状端子の長さも変わる（同 p.8・p.10）。パラメータ番号・設定値が違う箇所がある（同 p.11〜15）。フィルタパック FR-BFP を流用するときは、出力電流を F500J の定格電流以内にする（同 p.16）。代替の FR-D700 も生産終了の予定（2027年1月）で、生産終了品の表の F500J の代替シリーズは FREQROL-D800。FR-D700 の後継も合わせて見る。No.350 の後継機種は FR-F700PJ シリーズだが、FR-F700PJ も同じ時期に生産終了の予定。",
+    "specs": {
+      "ratedPowerKW": 0.75,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf",
+        "srcNote": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料 BCN-C21002-107C p.2「１．寸法」の置換え対応表の「既設インバータ」欄と「置換えインバータ」欄。形名から FR-D800 への対応が載った資料は見つかっていない。生産中止は三菱電機「セールスとサービス No.350」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/350/sales350.pdf）の「４．受注生産移行・生産中止機種一覧」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-F500J」の行は、生産終了 2012年4月、修理・部品供給の対応 2019年4月、代替シリーズ FREQROL-D800、リニューアル資料 －。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は置換え資料 BCN-C21002-107C p.16「FR-F500J、FR-D700 定格電流値」の表の「容量」欄（FR-F540J の 0.75K、定格電流 2.1A）。定格電流は specs に入れず note に書いた（代替の FR-D700 が定格電流を持たないため）。電源電圧は同 p.2 の「電源電圧」欄。定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=11",
+        "page": "p.11〜15（PDF 11〜15）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF540J_1p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F540J-1.5K",
+    "series": "FREQROL-F500J",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRD740_1p5K",
+    "note": "受注生産への移行は 2011年10月末日、生産中止は 2012年4月末日受注受付分まで、修理・サービス対応は 2019年4月末日受付分まで（三菱電機「セールスとサービス No.350」2011年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。定格電流は F500J 3.7A、D700 3.6Aで代替のほうが小さいので、負荷の電流に足りるか確かめる（同 p.16）。端子 AU は無く、RL に割り付けて使う。制御回路端子はスプリングクランプ式に変わり、棒状端子の長さも変わる（同 p.8・p.10）。パラメータ番号・設定値が違う箇所がある（同 p.11〜15）。フィルタパック FR-BFP を流用するときは、出力電流を F500J の定格電流以内にする（同 p.16）。代替の FR-D700 も生産終了の予定（2027年1月）で、生産終了品の表の F500J の代替シリーズは FREQROL-D800。FR-D700 の後継も合わせて見る。No.350 の後継機種は FR-F700PJ シリーズだが、FR-F700PJ も同じ時期に生産終了の予定。",
+    "specs": {
+      "ratedPowerKW": 1.5,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf",
+        "srcNote": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料 BCN-C21002-107C p.2「１．寸法」の置換え対応表の「既設インバータ」欄と「置換えインバータ」欄。形名から FR-D800 への対応が載った資料は見つかっていない。生産中止は三菱電機「セールスとサービス No.350」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/350/sales350.pdf）の「４．受注生産移行・生産中止機種一覧」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-F500J」の行は、生産終了 2012年4月、修理・部品供給の対応 2019年4月、代替シリーズ FREQROL-D800、リニューアル資料 －。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は置換え資料 BCN-C21002-107C p.16「FR-F500J、FR-D700 定格電流値」の表の「容量」欄（FR-F540J の 1.5K、定格電流 3.7A）。定格電流は specs に入れず note に書いた（代替の FR-D700 が定格電流を持たないため）。電源電圧は同 p.2 の「電源電圧」欄。定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=11",
+        "page": "p.11〜15（PDF 11〜15）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF540J_2p2K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F540J-2.2K",
+    "series": "FREQROL-F500J",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRD740_2p2K",
+    "note": "受注生産への移行は 2011年10月末日、生産中止は 2012年4月末日受注受付分まで、修理・サービス対応は 2019年4月末日受付分まで（三菱電機「セールスとサービス No.350」2011年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。定格電流は F500J 4.8A、D700 5.0Aで代替のほうが大きい（同 p.16）。端子 AU は無く、RL に割り付けて使う。制御回路端子はスプリングクランプ式に変わり、棒状端子の長さも変わる（同 p.8・p.10）。パラメータ番号・設定値が違う箇所がある（同 p.11〜15）。フィルタパック FR-BFP を流用するときは、出力電流を F500J の定格電流以内にする（同 p.16）。代替の FR-D700 も生産終了の予定（2027年1月）で、生産終了品の表の F500J の代替シリーズは FREQROL-D800。FR-D700 の後継も合わせて見る。No.350 の後継機種は FR-F700PJ シリーズだが、FR-F700PJ も同じ時期に生産終了の予定。",
+    "specs": {
+      "ratedPowerKW": 2.2,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf",
+        "srcNote": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料 BCN-C21002-107C p.2「１．寸法」の置換え対応表の「既設インバータ」欄と「置換えインバータ」欄。形名から FR-D800 への対応が載った資料は見つかっていない。生産中止は三菱電機「セールスとサービス No.350」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/350/sales350.pdf）の「４．受注生産移行・生産中止機種一覧」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-F500J」の行は、生産終了 2012年4月、修理・部品供給の対応 2019年4月、代替シリーズ FREQROL-D800、リニューアル資料 －。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は置換え資料 BCN-C21002-107C p.16「FR-F500J、FR-D700 定格電流値」の表の「容量」欄（FR-F540J の 2.2K、定格電流 4.8A）。定格電流は specs に入れず note に書いた（代替の FR-D700 が定格電流を持たないため）。電源電圧は同 p.2 の「電源電圧」欄。定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=11",
+        "page": "p.11〜15（PDF 11〜15）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF540J_3p7K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F540J-3.7K",
+    "series": "FREQROL-F500J",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-3.7kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRD740_3p7K",
+    "note": "受注生産への移行は 2011年10月末日、生産中止は 2012年4月末日受注受付分まで、修理・サービス対応は 2019年4月末日受付分まで（三菱電機「セールスとサービス No.350」2011年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。定格電流は F500J 8.1A、D700 8.0Aで代替のほうが小さいので、負荷の電流に足りるか確かめる（同 p.16）。端子 AU は無く、RL に割り付けて使う。制御回路端子はスプリングクランプ式に変わり、棒状端子の長さも変わる（同 p.8・p.10）。パラメータ番号・設定値が違う箇所がある（同 p.11〜15）。フィルタパック FR-BFP を流用するときは、出力電流を F500J の定格電流以内にする（同 p.16）。代替の FR-D700 も生産終了の予定（2027年1月）で、生産終了品の表の F500J の代替シリーズは FREQROL-D800。FR-D700 の後継も合わせて見る。No.350 の後継機種は FR-F700PJ シリーズだが、FR-F700PJ も同じ時期に生産終了の予定。",
+    "specs": {
+      "ratedPowerKW": 3.7,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf",
+        "srcNote": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料 BCN-C21002-107C p.2「１．寸法」の置換え対応表の「既設インバータ」欄と「置換えインバータ」欄。形名から FR-D800 への対応が載った資料は見つかっていない。生産中止は三菱電機「セールスとサービス No.350」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/350/sales350.pdf）の「４．受注生産移行・生産中止機種一覧」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-F500J」の行は、生産終了 2012年4月、修理・部品供給の対応 2019年4月、代替シリーズ FREQROL-D800、リニューアル資料 －。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は置換え資料 BCN-C21002-107C p.16「FR-F500J、FR-D700 定格電流値」の表の「容量」欄（FR-F540J の 3.7K、定格電流 8.1A）。定格電流は specs に入れず note に書いた（代替の FR-D700 が定格電流を持たないため）。電源電圧は同 p.2 の「電源電圧」欄。定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=11",
+        "page": "p.11〜15（PDF 11〜15）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF540J_5p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F540J-5.5K",
+    "series": "FREQROL-F500J",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-5.5kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRD740_5p5K",
+    "note": "受注生産への移行は 2011年10月末日、生産中止は 2012年4月末日受注受付分まで、修理・サービス対応は 2019年4月末日受付分まで（三菱電機「セールスとサービス No.350」2011年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。定格電流は F500J 12.0A、D700 12.0Aで同じ（同 p.16）。端子 AU は無く、RL に割り付けて使う。制御回路端子はスプリングクランプ式に変わり、棒状端子の長さも変わる（同 p.8・p.10）。パラメータ番号・設定値が違う箇所がある（同 p.11〜15）。フィルタパック FR-BFP を流用するときは、出力電流を F500J の定格電流以内にする（同 p.16）。代替の FR-D700 も生産終了の予定（2027年1月）で、生産終了品の表の F500J の代替シリーズは FREQROL-D800。FR-D700 の後継も合わせて見る。No.350 の後継機種は FR-F700PJ シリーズだが、FR-F700PJ も同じ時期に生産終了の予定。",
+    "specs": {
+      "ratedPowerKW": 5.5,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf",
+        "srcNote": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料 BCN-C21002-107C p.2「１．寸法」の置換え対応表の「既設インバータ」欄と「置換えインバータ」欄。形名から FR-D800 への対応が載った資料は見つかっていない。生産中止は三菱電機「セールスとサービス No.350」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/350/sales350.pdf）の「４．受注生産移行・生産中止機種一覧」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-F500J」の行は、生産終了 2012年4月、修理・部品供給の対応 2019年4月、代替シリーズ FREQROL-D800、リニューアル資料 －。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は置換え資料 BCN-C21002-107C p.16「FR-F500J、FR-D700 定格電流値」の表の「容量」欄（FR-F540J の 5.5K、定格電流 12.0A）。定格電流は specs に入れず note に書いた（代替の FR-D700 が定格電流を持たないため）。電源電圧は同 p.2 の「電源電圧」欄。定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=11",
+        "page": "p.11〜15（PDF 11〜15）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF540J_7p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F540J-7.5K",
+    "series": "FREQROL-F500J",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-7.5kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRD740_7p5K",
+    "note": "受注生産への移行は 2011年10月末日、生産中止は 2012年4月末日受注受付分まで、修理・サービス対応は 2019年4月末日受付分まで（三菱電機「セールスとサービス No.350」2011年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。定格電流は F500J 16.3A、D700 16.0Aで代替のほうが小さいので、負荷の電流に足りるか確かめる（同 p.16）。端子 AU は無く、RL に割り付けて使う。制御回路端子はスプリングクランプ式に変わり、棒状端子の長さも変わる（同 p.8・p.10）。パラメータ番号・設定値が違う箇所がある（同 p.11〜15）。フィルタパック FR-BFP を流用するときは、出力電流を F500J の定格電流以内にする（同 p.16）。代替の FR-D700 も生産終了の予定（2027年1月）で、生産終了品の表の F500J の代替シリーズは FREQROL-D800。FR-D700 の後継も合わせて見る。No.350 の後継機種は FR-F700PJ シリーズだが、FR-F700PJ も同じ時期に生産終了の予定。",
+    "specs": {
+      "ratedPowerKW": 7.5,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf",
+        "srcNote": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料 BCN-C21002-107C p.2「１．寸法」の置換え対応表の「既設インバータ」欄と「置換えインバータ」欄。形名から FR-D800 への対応が載った資料は見つかっていない。生産中止は三菱電機「セールスとサービス No.350」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/350/sales350.pdf）の「４．受注生産移行・生産中止機種一覧」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-F500J」の行は、生産終了 2012年4月、修理・部品供給の対応 2019年4月、代替シリーズ FREQROL-D800、リニューアル資料 －。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は置換え資料 BCN-C21002-107C p.16「FR-F500J、FR-D700 定格電流値」の表の「容量」欄（FR-F540J の 7.5K、定格電流 16.3A）。定格電流は specs に入れず note に書いた（代替の FR-D700 が定格電流を持たないため）。電源電圧は同 p.2 の「電源電圧」欄。定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=11",
+        "page": "p.11〜15（PDF 11〜15）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF540J_11K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F540J-11K",
+    "series": "FREQROL-F500J",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-11kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRD740_11K",
+    "note": "受注生産への移行は 2011年10月末日、生産中止は 2012年4月末日受注受付分まで、修理・サービス対応は 2019年4月末日受付分まで（三菱電機「セールスとサービス No.350」2011年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。定格電流は F500J 23.0A、D700 23.0Aで同じ（同 p.16）。端子 AU は無く、RL に割り付けて使う。制御回路端子はスプリングクランプ式に変わり、棒状端子の長さも変わる（同 p.8・p.10）。パラメータ番号・設定値が違う箇所がある（同 p.11〜15）。フィルタパック FR-BFP を流用するときは、出力電流を F500J の定格電流以内にする（同 p.16）。代替の FR-D700 も生産終了の予定（2027年1月）で、生産終了品の表の F500J の代替シリーズは FREQROL-D800。FR-D700 の後継も合わせて見る。No.350 の後継機種は FR-F700PJ シリーズだが、FR-F700PJ も同じ時期に生産終了の予定。",
+    "specs": {
+      "ratedPowerKW": 11,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf",
+        "srcNote": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料 BCN-C21002-107C p.2「１．寸法」の置換え対応表の「既設インバータ」欄と「置換えインバータ」欄。形名から FR-D800 への対応が載った資料は見つかっていない。生産中止は三菱電機「セールスとサービス No.350」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/350/sales350.pdf）の「４．受注生産移行・生産中止機種一覧」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-F500J」の行は、生産終了 2012年4月、修理・部品供給の対応 2019年4月、代替シリーズ FREQROL-D800、リニューアル資料 －。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は置換え資料 BCN-C21002-107C p.16「FR-F500J、FR-D700 定格電流値」の表の「容量」欄（FR-F540J の 11K、定格電流 23.0A）。定格電流は specs に入れず note に書いた（代替の FR-D700 が定格電流を持たないため）。電源電圧は同 p.2 の「電源電圧」欄。定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=11",
+        "page": "p.11〜15（PDF 11〜15）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRF540J_15K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-F540J-15K",
+    "series": "FREQROL-F500J",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-15kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRD740_15K",
+    "note": "受注生産への移行は 2011年10月末日、生産中止は 2012年4月末日受注受付分まで、修理・サービス対応は 2019年4月末日受付分まで（三菱電機「セールスとサービス No.350」2011年4月発行）。置換え資料の取付け寸法の欄は「同一寸法」。定格電流は F500J 29.5A、D700 29.5Aで同じ（同 p.16）。端子 AU は無く、RL に割り付けて使う。制御回路端子はスプリングクランプ式に変わり、棒状端子の長さも変わる（同 p.8・p.10）。パラメータ番号・設定値が違う箇所がある（同 p.11〜15）。フィルタパック FR-BFP を流用するときは、出力電流を F500J の定格電流以内にする（同 p.16）。代替の FR-D700 も生産終了の予定（2027年1月）で、生産終了品の表の F500J の代替シリーズは FREQROL-D800。FR-D700 の後継も合わせて見る。No.350 の後継機種は FR-F700PJ シリーズだが、FR-F700PJ も同じ時期に生産終了の予定。",
+    "specs": {
+      "ratedPowerKW": 15,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf",
+        "srcNote": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料 BCN-C21002-107C p.2「１．寸法」の置換え対応表の「既設インバータ」欄と「置換えインバータ」欄。形名から FR-D800 への対応が載った資料は見つかっていない。生産中止は三菱電機「セールスとサービス No.350」（https://www.mitsubishielectric.co.jp/fa/document/sales/inv/350/sales350.pdf）の「４．受注生産移行・生産中止機種一覧」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-F500J」の行は、生産終了 2012年4月、修理・部品供給の対応 2019年4月、代替シリーズ FREQROL-D800、リニューアル資料 －。",
+        "checkedAt": "2026-12-21"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は置換え資料 BCN-C21002-107C p.16「FR-F500J、FR-D700 定格電流値」の表の「容量」欄（FR-F540J の 15K、定格電流 29.5A）。定格電流は specs に入れず note に書いた（代替の FR-D700 が定格電流を持たないため）。電源電圧は同 p.2 の「電源電圧」欄。定格容量は資料に無いため未登録。",
+        "checkedAt": "2026-12-21"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=8",
+        "page": "p.8（PDF 8）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-F500J シリーズから FREQROL-D700 シリーズへの置換え資料",
+        "docNo": "BCN-C21002-107C",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-107j/bcn-c21002-107c.pdf#page=11",
+        "page": "p.11〜15（PDF 11〜15）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-21"
       }
     ]
   },

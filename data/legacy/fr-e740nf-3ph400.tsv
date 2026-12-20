@@ -1,0 +1,10 @@
+model	series	phaseIn	voltageIn	phaseOut	voltageOut	motorKW	ratedCurrentA	capacityKVA	successors	srcModel	srcSpec	note
+FR-E740-0.4KNF	FR-E700-NF	3	400			0.4			FR-A840-0.4K	セールスとサービス No.853	L(名)06050-T p.10	置換えに FR-A8NF が必要
+FR-E740-0.75KNF	FR-E700-NF	3	400			0.75			FR-A840-0.75K	セールスとサービス No.853	L(名)06050-T p.10	置換えに FR-A8NF が必要
+FR-E740-1.5KNF	FR-E700-NF	3	400			1.5			FR-A840-1.5K	セールスとサービス No.853	L(名)06050-T p.10	置換えに FR-A8NF が必要
+FR-E740-2.2KNF	FR-E700-NF	3	400			2.2			FR-A840-2.2K	セールスとサービス No.853	L(名)06050-T p.10	置換えに FR-A8NF が必要
+FR-E740-3.7KNF	FR-E700-NF	3	400			3.7			FR-A840-3.7K	セールスとサービス No.853	L(名)06050-T p.10	置換えに FR-A8NF が必要
+FR-E740-5.5KNF	FR-E700-NF	3	400			5.5			FR-A840-5.5K	セールスとサービス No.853	L(名)06050-T p.10	置換えに FR-A8NF が必要
+FR-E740-7.5KNF	FR-E700-NF	3	400			7.5			FR-A840-7.5K	セールスとサービス No.853	L(名)06050-T p.10	置換えに FR-A8NF が必要
+FR-E740-11KNF	FR-E700-NF	3	400			11			FR-A840-11K	セールスとサービス No.853	L(名)06050-T p.10	置換えに FR-A8NF が必要
+FR-E740-15KNF	FR-E700-NF	3	400			15			FR-A840-15K	セールスとサービス No.853	L(名)06050-T p.10	置換えに FR-A8NF が必要
