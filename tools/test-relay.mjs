@@ -387,7 +387,7 @@ check('5件がそろっている（以下の検査の前提）', !!(SH_4A && SH_
     return !d || d.model !== model || d.maker !== 'パナソニック' || d.discontinued !== true || 'successorId' in d
       || 'sockets' in s || 'mountHolePatterns' in s
       || !k || k.a || k.b || k.c !== Number(model[2]) || s.coilVoltage !== wantCoil || ('coilPolarity' in s) !== polar
-      || s.contactRating?.length < 1 || !d.note.includes('受注終了：2018年9月末') || !d.note.includes('代替商品・代替品番は「なし」')
+      || (!Array.isArray(s.contactRating) || s.contactRating.length < 1) || !d.note.includes('受注終了：2018年9月末') || !d.note.includes('代替商品・代替品番は「なし」')
       || ['model', 'specs'].some((e) => d.evidence?.[e]?.state !== 'verified'
         || !/^https:\/\/(mediap\.industry\.panasonic\.eu|industry\.panasonic\.com)\//.test(d.evidence[e].srcUrl));
   });
