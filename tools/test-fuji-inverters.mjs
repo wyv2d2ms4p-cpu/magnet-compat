@@ -55,9 +55,9 @@ const current = fuji.filter((d) => !d.discontinued);
 /** 系列ごとの行数。表の書き写しから行が黙って抜けると、両向きの照合は data も一緒に減ったときに通る */
 const SERIES_ROWS = {
   'FVR-C9S': [T.FUJI_C, 10], 'FVR-C11S': [T.FUJI_C, 17], 'FRENIC-Mini C1': [T.FUJI_C, 51],
-  ...(T.FUJI_MULTI.length ? { 'FRENIC-Multi': [T.FUJI_MULTI, 100] } : {}),
-  ...(T.FUJI_G.length ? { 'FRENIC5000G9S': [T.FUJI_G, 40], 'FRENIC5000G11S': [T.FUJI_G, 46], 'FRENIC-MEGA G1': [T.FUJI_G, 44] } : {}),
-  ...(T.FUJI_P.length ? { 'FRENIC5000P9S': [T.FUJI_P, 31], 'FRENIC5000P11S': [T.FUJI_P, 37], 'FRENIC-Eco': [T.FUJI_P, 45] } : {}),
+  'FRENIC-Multi': [T.FUJI_MULTI, 100],
+  'FRENIC5000G9S': [T.FUJI_G, 40], 'FRENIC5000G11S': [T.FUJI_G, 46], 'FRENIC-MEGA G1': [T.FUJI_G, 44],
+  'FRENIC5000P9S': [T.FUJI_P, 31], 'FRENIC5000P11S': [T.FUJI_P, 37], 'FRENIC-Eco': [T.FUJI_P, 45],
 };
 /** 形名の容量と電圧の間の記号 → 系列 */
 const MARK = { C9S: 'FVR-C9S', C11S: 'FVR-C11S', C1S: 'FRENIC-Mini C1', C1E: 'FRENIC-Mini C1', E1S: 'FRENIC-Multi', E1E: 'FRENIC-Multi',
@@ -66,6 +66,12 @@ const MARK = { C9S: 'FVR-C9S', C11S: 'FVR-C11S', C1S: 'FRENIC-Mini C1', C1E: 'FR
 const seriesOf = (m) => MARK[/^F(?:RN|VR)[\d.]+?([A-Z]\d+[A-Z])-/.exec(m)?.[1]];
 
 console.log(`富士電機のインバータ ${fuji.length} 件（生産終了 ${discontinued.length}・発売中 ${current.length}）を検査\n`);
+
+/** 表が空だと、その表を回す検査は1件も見ずに通る。どの表も1件以上あることを先に固定する */
+const TABLES = Object.entries(T).filter(([, v]) => Array.isArray(v));
+check(`表の書き写し ${TABLES.length} 本がどれも空でない`, [
+  ...(TABLES.length === 12 ? [] : [`表が ${TABLES.length} 本（期待 12 本）`]),
+  ...TABLES.filter(([, v]) => v.length === 0).map(([k]) => `${k}: 0件`)]);
 
 check(`置き換え形式一覧の旧形 ${olds.length} 件と data の富士電機の生産終了品が両向きで一致し、系列ごとの行数も表どおり（${Object.entries(SERIES_ROWS).map(([s, [, c]]) => `${s} ${c}`).join('・')}）`,
   [...diff(discontinued.map((d) => d.model), olds, 'data'),
@@ -163,28 +169,50 @@ check('富士電機の生産終了品は、どの型式の候補にも出ない�
   ...all.flatMap((m) => cands.get(m.id).filter((c) => dead.has(c.id)).map((c) => `${m.model} ← ${c.model}`)),
   ...(current.some((m) => cands.get(m.id).some((c) => c.maker === '富士電機')) ? [] : ['発売中の富士電機どうしの候補が1件も出ない'])]);
 
-if (T.FUJI_P.length) {
-  const HND = new Map(T.FUJI_HND.map(([m, kw]) => [m, Number(kw)]));
-  const light = T.FUJI_P.map((r) => r[0]);
-  /**
-   * ファン・ポンプ用の旧形（P9S・P11S・Eco）は過負荷 110〜120% の定格なので「軽負荷」（追記12・29）。
-   * 代替の G2S は HND 仕様に切り替えて使い、形式の数字は旧形より小さい。容量不足ではないことを、HND 仕様の表で検算する。
-   */
-  check(`負荷区分「軽負荷」は P9S・P11S・Eco の ${light.length} 件と、HND 仕様しか無い G2P ${G2P.length} 件だけが持ち、G2P は定格出力電流・定格容量を持たない`, [
-    ...diff(fuji.filter((d) => d.specs.loadClass === '軽負荷').map((d) => d.model), [...light, ...G2P.map((r) => r[0])], '軽負荷'),
-    ...fuji.filter((d) => 'loadClass' in d.specs && d.specs.loadClass !== '軽負荷').map((d) => `${d.model}: ${d.specs.loadClass}`),
-    ...G2P.filter(([m, kw]) => { const s = get(m)?.specs; return s?.ratedPowerKW !== kw || 'ratedCurrentA' in s || 'ratedCapacityKVA' in s; }).map(([m]) => `${m}: 値が表と違う`)]);
-  const smaller = T.FUJI_P.filter(([from, to]) => kwOf(to) < kwOf(from));
-  check(`代替の形式の数字が旧形より小さい ${smaller.length} 件は、HND 仕様の標準適用モータが旧形の容量以上で、note が HND 仕様への切り替え（F80）と容量不足でないことを言う`, [
-    ...(smaller.length > 0 ? [] : ['対象が0件']),
-    ...smaller.filter(([from, to]) => {
-      const note = get(from)?.note ?? '';
-      return !(HND.get(to) >= kwOf(from)) || !note.includes('HND 仕様') || !note.includes('F80') || !note.includes('容量不足ではない')
-        || !note.includes(`HND 仕様の標準適用モータは ${HND.get(to)}kW`);
-    }).map((r) => `${r[0]} → ${r[1]}`),
-    ...T.FUJI_P.filter(([from, to]) => kwOf(to) >= kwOf(from) && get(from)?.note.includes('容量不足ではない')).map(([m]) => `${m}: 数字が小さくないのに書いている`)]);
-}
-check(`${T.FUJI_P.length ? 'P9S・P11S・Eco 以外の' : ''}旧形の代替は、形式の数字が旧形の容量以上`,
+const HND = new Map(T.FUJI_HND.map(([m, kw, a]) => [m, { kw: Number(kw), a: Number(a) }]));
+const light = T.FUJI_P.map((r) => r[0]);
+/**
+ * ファン・ポンプ用の旧形（P9S・P11S・Eco）は過負荷 110〜120% の定格なので「軽負荷」（追記12・29）。
+ * 代替の G2S は HND 仕様に切り替えて使い、形式の数字は旧形より小さい。
+ */
+check(`負荷区分「軽負荷」は P9S・P11S・Eco の ${light.length} 件と、HND 仕様しか無い G2P ${G2P.length} 件だけが持ち、G2P は定格出力電流・定格容量を持たない`, [
+  ...diff(fuji.filter((d) => d.specs.loadClass === '軽負荷').map((d) => d.model), [...light, ...G2P.map((r) => r[0])], '軽負荷'),
+  ...fuji.filter((d) => 'loadClass' in d.specs && d.specs.loadClass !== '軽負荷').map((d) => `${d.model}: ${d.specs.loadClass}`),
+  ...G2P.filter(([m, kw]) => { const s = get(m)?.specs; return s?.ratedPowerKW !== kw || 'ratedCurrentA' in s || 'ratedCapacityKVA' in s; }).map(([m]) => `${m}: 値が表と違う`)]);
+const smaller = T.FUJI_P.filter(([from, to]) => kwOf(to) < kwOf(from));
+const domestic = new Map(amps);
+const overseas = new Map(T.FUJI_OLD_AMPS_OVERSEAS.map(([m, a]) => [m, Number(a)]));
+/**
+ * 標準適用モータが足りていても、定格電流は旧形を下回ることがある（モータの極数・効率で電流が変わる）。
+ * note の文は、旧形の定格電流が国内の形名で分かる・海外向けの資料だけにある・分からない、のどれかと、大小で決まる。
+ * 「容量不足ではない」と言い切ってよいのは、国内の形名の電流が分かり、後継がそれ以上の行だけ。
+ */
+const ampText = (from, to) => {
+  const z = HND.get(to).a;
+  if (domestic.has(from)) {
+    const y = domestic.get(from);
+    return z >= y ? `定格電流も後継 ${z}A が旧形 ${y}A 以上なので、容量不足ではない。` : `ただし定格電流は旧形 ${y}A に対し後継 ${z}A なので、モータの電流を確かめる。`;
+  }
+  if (overseas.has(from)) {
+    const y = overseas.get(from);
+    return z >= y ? `定格電流は、海外向けの公式資料の旧形 ${y}A に対し後継 ${z}A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。`
+      : `ただし定格電流は、海外向けの公式資料の旧形 ${y}A に対し後継 ${z}A なので、モータの電流を確かめる。`;
+  }
+  return '旧形の定格電流は資料で確かめていないので、モータの定格電流と比べる。';
+};
+const kinds = { 国内: smaller.filter(([m]) => domestic.has(m)), 海外: smaller.filter(([m]) => !domestic.has(m) && overseas.has(m)), 不明: smaller.filter(([m]) => !domestic.has(m) && !overseas.has(m)) };
+check(`代替の形式の数字が旧形より小さい ${smaller.length} 件は、HND 仕様の標準適用モータが旧形の容量以上で、note が HND 仕様への切り替え（F80）と定格電流の比べた結果（国内の形名の値と ${kinds.国内.length} 件・海外向けの資料の値と ${kinds.海外.length} 件・旧形の値が不明 ${kinds.不明.length} 件）を表どおりに言う`, [
+  ...Object.entries(kinds).filter(([, v]) => v.length === 0).map(([k]) => `${k}: 対象が0件`),
+  ...smaller.filter(([from, to]) => {
+    const note = get(from)?.note ?? '';
+    const h = HND.get(to);
+    return !h || !(h.kw >= kwOf(from)) || !note.includes('F80') || !note.includes(`HND 仕様の標準適用モータは ${h.kw}kW。${ampText(from, to)}`);
+  }).map((r) => `${r[0]} → ${r[1]}`)]);
+const assured = new Set(kinds.国内.filter(([from, to]) => HND.get(to).a >= domestic.get(from)).map((r) => r[0]));
+check(`「容量不足ではない」と言い切るのは、国内の形名の定格電流が分かり後継がそれ以上の ${assured.size} 件だけ`, [
+  ...(assured.size > 0 ? [] : ['対象が0件']),
+  ...fuji.filter((d) => /容量不足ではない/.test(d.note) !== assured.has(d.model)).map((d) => d.model)]);
+check('P9S・P11S・Eco 以外の旧形の代替は、形式の数字が旧形の容量以上',
   T.FUJI_OLD.filter((r) => !T.FUJI_P.includes(r) && kwOf(r[1]) < kwOf(r[0])).map((r) => `${r[0]} → ${r[1]}`));
 
 check('出典は富士電機の公式サイト（日本・欧州）だけで、形名と後継の根拠は置き換え形式一覧のページを指す', fuji.flatMap((d) => {

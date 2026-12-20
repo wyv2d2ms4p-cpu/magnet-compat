@@ -22635,7 +22635,7 @@
     "compatKey": "INV-7.5kW-200V",
     "discontinued": true,
     "successorId": "INV_FRN5p5G2S_2J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 5.5kW でも、HND 仕様の標準適用モータは 7.5kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 29A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 5.5kW でも、HND 仕様の標準適用モータは 7.5kW。定格電流も後継 31.8A が旧形 29A 以上なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 29A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
     "specs": {
       "ratedPowerKW": 7.5,
       "voltage": "3相200V",
@@ -22655,7 +22655,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G9S/P9S の英文取扱説明書 p.54（PDF 56）「12-1 Standard specifications」の「Nominal applied motor」と一致する。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G9S/P9S の英文取扱説明書 p.54（PDF 56）「12-1 Standard specifications」の「Nominal applied motor」と一致する。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_01.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -22670,7 +22670,7 @@
     "compatKey": "INV-11kW-200V",
     "discontinued": true,
     "successorId": "INV_FRN7p5G2S_2J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 7.5kW でも、HND 仕様の標準適用モータは 11kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 42A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 7.5kW でも、HND 仕様の標準適用モータは 11kW。定格電流も後継 46.2A が旧形 42A 以上なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 42A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
     "specs": {
       "ratedPowerKW": 11,
       "voltage": "3相200V",
@@ -22690,7 +22690,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G9S/P9S の英文取扱説明書 p.54（PDF 56）「12-1 Standard specifications」の「Nominal applied motor」と一致する。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G9S/P9S の英文取扱説明書 p.54（PDF 56）「12-1 Standard specifications」の「Nominal applied motor」と一致する。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_01.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -22709,7 +22709,7 @@
       "partType": "取付互換アタッチメント",
       "partModel": "MA-F1-15"
     },
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 11kW でも、HND 仕様の標準適用モータは 15kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無い。公式の表では、ほかの機種用の取付互換アタッチメントを流用できる。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 55A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 11kW でも、HND 仕様の標準適用モータは 15kW。定格電流も後継 59.4A が旧形 55A 以上なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無い。公式の表では、ほかの機種用の取付互換アタッチメントを流用できる。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 55A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
     "specs": {
       "ratedPowerKW": 15,
       "voltage": "3相200V",
@@ -22729,7 +22729,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G9S/P9S の英文取扱説明書 p.54（PDF 56）「12-1 Standard specifications」の「Nominal applied motor」と一致する。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G9S/P9S の英文取扱説明書 p.54（PDF 56）「12-1 Standard specifications」の「Nominal applied motor」と一致する。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_01.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -22744,7 +22744,7 @@
     "compatKey": "INV-18.5kW-200V",
     "discontinued": true,
     "successorId": "INV_FRN15G2S_2J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 15kW でも、HND 仕様の標準適用モータは 18.5kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 67A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 15kW でも、HND 仕様の標準適用モータは 18.5kW。定格電流も後継 74.8A が旧形 67A 以上なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 67A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
     "specs": {
       "ratedPowerKW": 18.5,
       "voltage": "3相200V",
@@ -22764,7 +22764,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G9S/P9S の英文取扱説明書 p.54（PDF 56）「12-1 Standard specifications」の「Nominal applied motor」と一致する。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G9S/P9S の英文取扱説明書 p.54（PDF 56）「12-1 Standard specifications」の「Nominal applied motor」と一致する。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_01.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -22779,7 +22779,7 @@
     "compatKey": "INV-22kW-200V",
     "discontinued": true,
     "successorId": "INV_FRN18p5G2S_2J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 18.5kW でも、HND 仕様の標準適用モータは 22kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 78A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 18.5kW でも、HND 仕様の標準適用モータは 22kW。定格電流も後継 88A が旧形 78A 以上なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 78A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
     "specs": {
       "ratedPowerKW": 22,
       "voltage": "3相200V",
@@ -22799,7 +22799,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G9S/P9S の英文取扱説明書 p.54（PDF 56）「12-1 Standard specifications」の「Nominal applied motor」と一致する。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G9S/P9S の英文取扱説明書 p.54（PDF 56）「12-1 Standard specifications」の「Nominal applied motor」と一致する。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_01.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -22818,7 +22818,7 @@
       "partType": "取付互換アタッチメント",
       "partModel": "MA-F1-30"
     },
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 22kW でも、HND 仕様の標準適用モータは 30kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無い。公式の表では、ほかの機種用の取付互換アタッチメントを流用できる。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 22kW でも、HND 仕様の標準適用モータは 30kW。旧形の定格電流は資料で確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無い。公式の表では、ほかの機種用の取付互換アタッチメントを流用できる。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 30,
       "voltage": "3相200V",
@@ -22837,7 +22837,7 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_01.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -22852,7 +22852,7 @@
     "compatKey": "INV-37kW-200V",
     "discontinued": true,
     "successorId": "INV_FRN30G2S_2J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 30kW でも、HND 仕様の標準適用モータは 37kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 30kW でも、HND 仕様の標準適用モータは 37kW。旧形の定格電流は資料で確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 37,
       "voltage": "3相200V",
@@ -22871,7 +22871,7 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_01.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -22886,7 +22886,7 @@
     "compatKey": "INV-45kW-200V",
     "discontinued": true,
     "successorId": "INV_FRN37G2S_2J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 37kW でも、HND 仕様の標準適用モータは 45kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無い。売られているアタッチメントは無く、自分で製作する（公式の置き換えページの注）。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 37kW でも、HND 仕様の標準適用モータは 45kW。旧形の定格電流は資料で確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無い。売られているアタッチメントは無く、自分で製作する（公式の置き換えページの注）。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 45,
       "voltage": "3相200V",
@@ -22905,7 +22905,7 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_01.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -22920,7 +22920,7 @@
     "compatKey": "INV-55kW-200V",
     "discontinued": true,
     "successorId": "INV_FRN45G2S_2J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 45kW でも、HND 仕様の標準適用モータは 55kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無い。売られているアタッチメントは無く、公式の置き換えページにある図面をもとに自分で用意する。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 45kW でも、HND 仕様の標準適用モータは 55kW。旧形の定格電流は資料で確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無い。売られているアタッチメントは無く、公式の置き換えページにある図面をもとに自分で用意する。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 55,
       "voltage": "3相200V",
@@ -22939,7 +22939,7 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_01.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -22954,7 +22954,7 @@
     "compatKey": "INV-75kW-200V",
     "discontinued": true,
     "successorId": "INV_FRN55G2S_2J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 55kW でも、HND 仕様の標準適用モータは 75kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無い。売られているアタッチメントは無く、自分で製作する（公式の置き換えページの注）。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 55kW でも、HND 仕様の標準適用モータは 75kW。旧形の定格電流は資料で確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無い。売られているアタッチメントは無く、自分で製作する（公式の置き換えページの注）。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 75,
       "voltage": "3相200V",
@@ -22973,7 +22973,7 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_01.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -22988,7 +22988,7 @@
     "compatKey": "INV-90kW-200V",
     "discontinued": true,
     "successorId": "INV_FRN75G2S_2J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 75kW でも、HND 仕様の標準適用モータは 90kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無い。売られているアタッチメントは無く、自分で製作する（公式の置き換えページの注）。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 75kW でも、HND 仕様の標準適用モータは 90kW。旧形の定格電流は資料で確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無い。売られているアタッチメントは無く、自分で製作する（公式の置き換えページの注）。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 90,
       "voltage": "3相200V",
@@ -23007,7 +23007,7 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_01.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -23022,7 +23022,7 @@
     "compatKey": "INV-110kW-200V",
     "discontinued": true,
     "successorId": "INV_FRN90G2S_2J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 90kW でも、HND 仕様の標準適用モータは 110kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無い。売られているアタッチメントは無く、自分で製作する（公式の置き換えページの注）。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 90kW でも、HND 仕様の標準適用モータは 110kW。旧形の定格電流は資料で確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無い。売られているアタッチメントは無く、自分で製作する（公式の置き換えページの注）。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 110,
       "voltage": "3相200V",
@@ -23041,7 +23041,7 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_01.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -23090,7 +23090,7 @@
     "compatKey": "INV-7.5kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN5p5G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 5.5kW でも、HND 仕様の標準適用モータは 7.5kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 16.5A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 5.5kW でも、HND 仕様の標準適用モータは 7.5kW。定格電流も後継 17.5A が旧形 16.5A 以上なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 16.5A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
     "specs": {
       "ratedPowerKW": 7.5,
       "voltage": "3相400V",
@@ -23110,7 +23110,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G9S/P9S の英文取扱説明書 p.54（PDF 56）「12-1 Standard specifications」の「Nominal applied motor」と一致する。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G9S/P9S の英文取扱説明書 p.54（PDF 56）「12-1 Standard specifications」の「Nominal applied motor」と一致する。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -23125,7 +23125,7 @@
     "compatKey": "INV-11kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN7p5G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 7.5kW でも、HND 仕様の標準適用モータは 11kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 23A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 7.5kW でも、HND 仕様の標準適用モータは 11kW。定格電流も後継 23A が旧形 23A 以上なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 23A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
     "specs": {
       "ratedPowerKW": 11,
       "voltage": "3相400V",
@@ -23145,7 +23145,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G9S/P9S の英文取扱説明書 p.54（PDF 56）「12-1 Standard specifications」の「Nominal applied motor」と一致する。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G9S/P9S の英文取扱説明書 p.54（PDF 56）「12-1 Standard specifications」の「Nominal applied motor」と一致する。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -23164,7 +23164,7 @@
       "partType": "取付互換アタッチメント",
       "partModel": "MA-F1-15"
     },
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 11kW でも、HND 仕様の標準適用モータは 15kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無い。公式の表では、ほかの機種用の取付互換アタッチメントを流用できる。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 30A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 11kW でも、HND 仕様の標準適用モータは 15kW。定格電流も後継 35A が旧形 30A 以上なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無い。公式の表では、ほかの機種用の取付互換アタッチメントを流用できる。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 30A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
     "specs": {
       "ratedPowerKW": 15,
       "voltage": "3相400V",
@@ -23184,7 +23184,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G9S/P9S の英文取扱説明書 p.54（PDF 56）「12-1 Standard specifications」の「Nominal applied motor」と一致する。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G9S/P9S の英文取扱説明書 p.54（PDF 56）「12-1 Standard specifications」の「Nominal applied motor」と一致する。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -23199,7 +23199,7 @@
     "compatKey": "INV-18.5kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN15G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 15kW でも、HND 仕様の標準適用モータは 18.5kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 37A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 15kW でも、HND 仕様の標準適用モータは 18.5kW。定格電流も後継 41A が旧形 37A 以上なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 37A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
     "specs": {
       "ratedPowerKW": 18.5,
       "voltage": "3相400V",
@@ -23219,7 +23219,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G9S/P9S の英文取扱説明書 p.54（PDF 56）「12-1 Standard specifications」の「Nominal applied motor」と一致する。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G9S/P9S の英文取扱説明書 p.54（PDF 56）「12-1 Standard specifications」の「Nominal applied motor」と一致する。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -23234,7 +23234,7 @@
     "compatKey": "INV-22kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN18p5G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 18.5kW でも、HND 仕様の標準適用モータは 22kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 44A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 18.5kW でも、HND 仕様の標準適用モータは 22kW。定格電流も後継 45A が旧形 44A 以上なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。定格出力電流は 44A（海外向けの公式マニュアル）。候補を比べる値には使っていない。",
     "specs": {
       "ratedPowerKW": 22,
       "voltage": "3相400V",
@@ -23254,7 +23254,7 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G9S/P9S の英文取扱説明書 p.54（PDF 56）「12-1 Standard specifications」の「Nominal applied motor」と一致する。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G9S/P9S の英文取扱説明書 p.54（PDF 56）「12-1 Standard specifications」の「Nominal applied motor」と一致する。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流は note にだけ書いた。比べる値に持たせると、生産終了品が発売中の型式の候補に割り込むため（三菱 FR-V500 と同じ扱い）。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -23273,7 +23273,7 @@
       "partType": "取付互換アタッチメント",
       "partModel": "MA-F1-30"
     },
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 22kW でも、HND 仕様の標準適用モータは 30kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無い。公式の表では、ほかの機種用の取付互換アタッチメントを流用できる。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 22kW でも、HND 仕様の標準適用モータは 30kW。旧形の定格電流は資料で確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無い。公式の表では、ほかの機種用の取付互換アタッチメントを流用できる。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 30,
       "voltage": "3相400V",
@@ -23292,7 +23292,7 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -23307,7 +23307,7 @@
     "compatKey": "INV-37kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN30G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 30kW でも、HND 仕様の標準適用モータは 37kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 30kW でも、HND 仕様の標準適用モータは 37kW。旧形の定格電流は資料で確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 37,
       "voltage": "3相400V",
@@ -23326,7 +23326,7 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -23341,7 +23341,7 @@
     "compatKey": "INV-45kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN37G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 37kW でも、HND 仕様の標準適用モータは 45kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無い。売られているアタッチメントは無く、自分で製作する（公式の置き換えページの注）。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 37kW でも、HND 仕様の標準適用モータは 45kW。旧形の定格電流は資料で確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無い。売られているアタッチメントは無く、自分で製作する（公式の置き換えページの注）。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 45,
       "voltage": "3相400V",
@@ -23360,7 +23360,7 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -23375,7 +23375,7 @@
     "compatKey": "INV-55kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN45G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 45kW でも、HND 仕様の標準適用モータは 55kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無い。売られているアタッチメントは無く、自分で製作する（公式の置き換えページの注）。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 45kW でも、HND 仕様の標準適用モータは 55kW。旧形の定格電流は資料で確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無い。売られているアタッチメントは無く、自分で製作する（公式の置き換えページの注）。タッチパネルとオプションカードは流用できない。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 55,
       "voltage": "3相400V",
@@ -23394,7 +23394,7 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -23409,7 +23409,7 @@
     "compatKey": "INV-75kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN55G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 55kW でも、HND 仕様の標準適用モータは 75kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 55kW でも、HND 仕様の標準適用モータは 75kW。旧形の定格電流は資料で確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 75,
       "voltage": "3相400V",
@@ -23428,7 +23428,7 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -23443,7 +23443,7 @@
     "compatKey": "INV-90kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN75G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 75kW でも、HND 仕様の標準適用モータは 110kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無い。売られているアタッチメントは無く、自分で製作する（公式の置き換えページの注）。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 75kW でも、HND 仕様の標準適用モータは 110kW。旧形の定格電流は資料で確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無い。売られているアタッチメントは無く、自分で製作する（公式の置き換えページの注）。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 90,
       "voltage": "3相400V",
@@ -23462,7 +23462,7 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -23477,7 +23477,7 @@
     "compatKey": "INV-110kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN90G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 90kW でも、HND 仕様の標準適用モータは 132kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 90kW でも、HND 仕様の標準適用モータは 132kW。旧形の定格電流は資料で確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 110,
       "voltage": "3相400V",
@@ -23496,7 +23496,7 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -23511,7 +23511,7 @@
     "compatKey": "INV-132kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN110G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 110kW でも、HND 仕様の標準適用モータは 160kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 110kW でも、HND 仕様の標準適用モータは 160kW。旧形の定格電流は資料で確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 132,
       "voltage": "3相400V",
@@ -23530,7 +23530,7 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -23545,7 +23545,7 @@
     "compatKey": "INV-160kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN132G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 132kW でも、HND 仕様の標準適用モータは 200kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 132kW でも、HND 仕様の標準適用モータは 200kW。旧形の定格電流は資料で確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 160,
       "voltage": "3相400V",
@@ -23564,7 +23564,7 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -23579,7 +23579,7 @@
     "compatKey": "INV-200kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN160G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 160kW でも、HND 仕様の標準適用モータは 220kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 160kW でも、HND 仕様の標準適用モータは 220kW。旧形の定格電流は資料で確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 200,
       "voltage": "3相400V",
@@ -23598,7 +23598,7 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -23613,7 +23613,7 @@
     "compatKey": "INV-220kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN200G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 200kW でも、HND 仕様の標準適用モータは 280kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無い。売られているアタッチメントは無く、自分で製作する（公式の置き換えページの注）。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 200kW でも、HND 仕様の標準適用モータは 280kW。旧形の定格電流は資料で確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無い。売られているアタッチメントは無く、自分で製作する（公式の置き換えページの注）。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 220,
       "voltage": "3相400V",
@@ -23632,7 +23632,7 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -23647,7 +23647,7 @@
     "compatKey": "INV-280kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN220G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 220kW でも、HND 仕様の標準適用モータは 315kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無い。売られているアタッチメントは無く、自分で製作する（公式の置き換えページの注）。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 220kW でも、HND 仕様の標準適用モータは 315kW。旧形の定格電流は資料で確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無い。売られているアタッチメントは無く、自分で製作する（公式の置き換えページの注）。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2000年5月、修理・補用部品の供給は 2007年5月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 280,
       "voltage": "3相400V",
@@ -23666,7 +23666,7 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文取扱説明書 p.54（PDF 56）の P9S シリーズの過負荷 120%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g9s/g9s_p9s_manual_english.pdf。載っているのは 7.5〜22kW）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -23716,7 +23716,7 @@
     "compatKey": "INV-7.5kW-200V",
     "discontinued": true,
     "successorId": "INV_FRN5p5G2S_2J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 5.5kW でも、HND 仕様の標準適用モータは 7.5kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 5.5kW でも、HND 仕様の標準適用モータは 7.5kW。定格電流は、海外向けの公式資料の旧形 29A に対し後継 31.8A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 7.5,
       "voltage": "3相200V",
@@ -23736,7 +23736,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.3（PDF 10）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.3（PDF 10）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_01.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -23751,7 +23751,7 @@
     "compatKey": "INV-11kW-200V",
     "discontinued": true,
     "successorId": "INV_FRN7p5G2S_2J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 7.5kW でも、HND 仕様の標準適用モータは 11kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 7.5kW でも、HND 仕様の標準適用モータは 11kW。定格電流は、海外向けの公式資料の旧形 42A に対し後継 46.2A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 11,
       "voltage": "3相200V",
@@ -23771,7 +23771,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.3（PDF 10）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.3（PDF 10）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_01.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -23790,7 +23790,7 @@
       "partType": "取付互換アタッチメント",
       "partModel": "MA-F1-15"
     },
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 11kW でも、HND 仕様の標準適用モータは 15kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無く、取付互換アタッチメントが要る。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 11kW でも、HND 仕様の標準適用モータは 15kW。定格電流は、海外向けの公式資料の旧形 55A に対し後継 59.4A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無く、取付互換アタッチメントが要る。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 15,
       "voltage": "3相200V",
@@ -23810,7 +23810,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.3（PDF 10）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.3（PDF 10）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_01.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -23825,7 +23825,7 @@
     "compatKey": "INV-18.5kW-200V",
     "discontinued": true,
     "successorId": "INV_FRN15G2S_2J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 15kW でも、HND 仕様の標準適用モータは 18.5kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 15kW でも、HND 仕様の標準適用モータは 18.5kW。定格電流は、海外向けの公式資料の旧形 67A に対し後継 74.8A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 18.5,
       "voltage": "3相200V",
@@ -23845,7 +23845,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.3（PDF 10）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.3（PDF 10）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_01.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -23860,7 +23860,7 @@
     "compatKey": "INV-22kW-200V",
     "discontinued": true,
     "successorId": "INV_FRN18p5G2S_2J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 18.5kW でも、HND 仕様の標準適用モータは 22kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 18.5kW でも、HND 仕様の標準適用モータは 22kW。定格電流は、海外向けの公式資料の旧形 78A に対し後継 88A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 22,
       "voltage": "3相200V",
@@ -23880,7 +23880,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.3（PDF 10）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.3（PDF 10）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_01.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -23899,7 +23899,7 @@
       "partType": "取付互換アタッチメント",
       "partModel": "MA-F1-30"
     },
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 22kW でも、HND 仕様の標準適用モータは 30kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無く、取付互換アタッチメントが要る。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 22kW でも、HND 仕様の標準適用モータは 30kW。定格電流は、海外向けの公式資料の旧形 115A に対し後継 115A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無く、取付互換アタッチメントが要る。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 30,
       "voltage": "3相200V",
@@ -23919,7 +23919,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.3（PDF 10）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.3（PDF 10）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_01.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -23934,7 +23934,7 @@
     "compatKey": "INV-37kW-200V",
     "discontinued": true,
     "successorId": "INV_FRN30G2S_2J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 30kW でも、HND 仕様の標準適用モータは 37kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 30kW でも、HND 仕様の標準適用モータは 37kW。定格電流は、海外向けの公式資料の旧形 145A に対し後継 146A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 37,
       "voltage": "3相200V",
@@ -23954,7 +23954,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.3（PDF 10）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.3（PDF 10）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_01.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -23969,7 +23969,7 @@
     "compatKey": "INV-45kW-200V",
     "discontinued": true,
     "successorId": "INV_FRN37G2S_2J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 37kW でも、HND 仕様の標準適用モータは 45kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 37kW でも、HND 仕様の標準適用モータは 45kW。定格電流は、海外向けの公式資料の旧形 180A に対し後継 180A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 45,
       "voltage": "3相200V",
@@ -23989,7 +23989,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.3（PDF 10）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.3（PDF 10）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_01.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -24004,7 +24004,7 @@
     "compatKey": "INV-55kW-200V",
     "discontinued": true,
     "successorId": "INV_FRN45G2S_2J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 45kW でも、HND 仕様の標準適用モータは 55kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 45kW でも、HND 仕様の標準適用モータは 55kW。定格電流は、海外向けの公式資料の旧形 215A に対し後継 215A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 55,
       "voltage": "3相200V",
@@ -24024,7 +24024,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.3（PDF 10）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.3（PDF 10）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_01.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -24039,7 +24039,7 @@
     "compatKey": "INV-75kW-200V",
     "discontinued": true,
     "successorId": "INV_FRN55G2S_2J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 55kW でも、HND 仕様の標準適用モータは 75kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 55kW でも、HND 仕様の標準適用モータは 75kW。定格電流は、海外向けの公式資料の旧形 283A に対し後継 288A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 75,
       "voltage": "3相200V",
@@ -24059,7 +24059,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.3（PDF 10）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.3（PDF 10）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_01.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -24074,7 +24074,7 @@
     "compatKey": "INV-90kW-200V",
     "discontinued": true,
     "successorId": "INV_FRN75G2S_2J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 75kW でも、HND 仕様の標準適用モータは 90kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 75kW でも、HND 仕様の標準適用モータは 90kW。定格電流は、海外向けの公式資料の旧形 346A に対し後継 346A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 90,
       "voltage": "3相200V",
@@ -24094,7 +24094,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.3（PDF 10）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.3（PDF 10）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_01.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -24109,7 +24109,7 @@
     "compatKey": "INV-110kW-200V",
     "discontinued": true,
     "successorId": "INV_FRN90G2S_2J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 90kW でも、HND 仕様の標準適用モータは 110kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 90kW でも、HND 仕様の標準適用モータは 110kW。定格電流は、海外向けの公式資料の旧形 415A に対し後継 432A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 110,
       "voltage": "3相200V",
@@ -24129,7 +24129,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.3（PDF 10）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.3（PDF 10）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_01.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -24179,7 +24179,7 @@
     "compatKey": "INV-7.5kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN5p5G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 5.5kW でも、HND 仕様の標準適用モータは 7.5kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 5.5kW でも、HND 仕様の標準適用モータは 7.5kW。定格電流は、海外向けの公式資料の旧形 16.5A に対し後継 17.5A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 7.5,
       "voltage": "3相400V",
@@ -24199,7 +24199,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -24214,7 +24214,7 @@
     "compatKey": "INV-11kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN7p5G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 7.5kW でも、HND 仕様の標準適用モータは 11kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 7.5kW でも、HND 仕様の標準適用モータは 11kW。定格電流は、海外向けの公式資料の旧形 23A に対し後継 23A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 11,
       "voltage": "3相400V",
@@ -24234,7 +24234,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -24253,7 +24253,7 @@
       "partType": "取付互換アタッチメント",
       "partModel": "MA-F1-15"
     },
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 11kW でも、HND 仕様の標準適用モータは 15kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無く、取付互換アタッチメントが要る。既設の盤面への追加加工が要る（同じ表の注）。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 11kW でも、HND 仕様の標準適用モータは 15kW。定格電流は、海外向けの公式資料の旧形 30A に対し後継 35A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無く、取付互換アタッチメントが要る。既設の盤面への追加加工が要る（同じ表の注）。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 15,
       "voltage": "3相400V",
@@ -24273,7 +24273,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -24288,7 +24288,7 @@
     "compatKey": "INV-18.5kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN15G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 15kW でも、HND 仕様の標準適用モータは 18.5kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 15kW でも、HND 仕様の標準適用モータは 18.5kW。定格電流は、海外向けの公式資料の旧形 37A に対し後継 41A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 18.5,
       "voltage": "3相400V",
@@ -24308,7 +24308,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -24323,7 +24323,7 @@
     "compatKey": "INV-22kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN18p5G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 18.5kW でも、HND 仕様の標準適用モータは 22kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 18.5kW でも、HND 仕様の標準適用モータは 22kW。定格電流は、海外向けの公式資料の旧形 44A に対し後継 45A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 22,
       "voltage": "3相400V",
@@ -24343,7 +24343,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -24362,7 +24362,7 @@
       "partType": "取付互換アタッチメント",
       "partModel": "MA-F1-30"
     },
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 22kW でも、HND 仕様の標準適用モータは 30kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無く、取付互換アタッチメントが要る。既設の盤面への追加加工が要る（同じ表の注）。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 22kW でも、HND 仕様の標準適用モータは 30kW。定格電流は、海外向けの公式資料の旧形 60A に対し後継 60A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無く、取付互換アタッチメントが要る。既設の盤面への追加加工が要る（同じ表の注）。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 30,
       "voltage": "3相400V",
@@ -24382,7 +24382,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -24397,7 +24397,7 @@
     "compatKey": "INV-37kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN30G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 30kW でも、HND 仕様の標準適用モータは 37kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 30kW でも、HND 仕様の標準適用モータは 37kW。定格電流は、海外向けの公式資料の旧形 75A に対し後継 75A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 37,
       "voltage": "3相400V",
@@ -24417,7 +24417,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -24432,7 +24432,7 @@
     "compatKey": "INV-45kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN37G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 37kW でも、HND 仕様の標準適用モータは 45kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無い。売られているアタッチメントは無く、公式の置き換えページにある図面をもとに自分で用意する。既設の盤面への追加加工が要る（同じ表の注）。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 37kW でも、HND 仕様の標準適用モータは 45kW。定格電流は、海外向けの公式資料の旧形 91A に対し後継 91A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無い。売られているアタッチメントは無く、公式の置き換えページにある図面をもとに自分で用意する。既設の盤面への追加加工が要る（同じ表の注）。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 45,
       "voltage": "3相400V",
@@ -24452,7 +24452,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -24467,7 +24467,7 @@
     "compatKey": "INV-55kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN45G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 45kW でも、HND 仕様の標準適用モータは 55kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無い。売られているアタッチメントは無く、公式の置き換えページにある図面をもとに自分で用意する。既設の盤面への追加加工が要る（同じ表の注）。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 45kW でも、HND 仕様の標準適用モータは 55kW。定格電流は、海外向けの公式資料の旧形 112A に対し後継 112A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。取付けの互換性は無い。売られているアタッチメントは無く、公式の置き換えページにある図面をもとに自分で用意する。既設の盤面への追加加工が要る（同じ表の注）。タッチパネルとオプションカードは流用できない。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 55,
       "voltage": "3相400V",
@@ -24487,7 +24487,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -24502,7 +24502,7 @@
     "compatKey": "INV-75kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN55G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 55kW でも、HND 仕様の標準適用モータは 75kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 55kW でも、HND 仕様の標準適用モータは 75kW。定格電流は、海外向けの公式資料の旧形 150A に対し後継 150A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 75,
       "voltage": "3相400V",
@@ -24522,7 +24522,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -24537,7 +24537,7 @@
     "compatKey": "INV-90kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN75G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 75kW でも、HND 仕様の標準適用モータは 110kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 75kW でも、HND 仕様の標準適用モータは 110kW。定格電流は、海外向けの公式資料の旧形 176A に対し後継 217A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 90,
       "voltage": "3相400V",
@@ -24557,7 +24557,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -24572,7 +24572,7 @@
     "compatKey": "INV-110kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN90G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 90kW でも、HND 仕様の標準適用モータは 132kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 90kW でも、HND 仕様の標準適用モータは 132kW。定格電流は、海外向けの公式資料の旧形 210A に対し後継 261A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 110,
       "voltage": "3相400V",
@@ -24592,7 +24592,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -24607,7 +24607,7 @@
     "compatKey": "INV-132kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN110G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 110kW でも、HND 仕様の標準適用モータは 160kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 110kW でも、HND 仕様の標準適用モータは 160kW。定格電流は、海外向けの公式資料の旧形 253A に対し後継 290A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 132,
       "voltage": "3相400V",
@@ -24627,7 +24627,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -24642,7 +24642,7 @@
     "compatKey": "INV-160kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN132G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 132kW でも、HND 仕様の標準適用モータは 200kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 132kW でも、HND 仕様の標準適用モータは 200kW。定格電流は、海外向けの公式資料の旧形 304A に対し後継 361A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 160,
       "voltage": "3相400V",
@@ -24662,7 +24662,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -24677,7 +24677,7 @@
     "compatKey": "INV-200kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN160G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 160kW でも、HND 仕様の標準適用モータは 220kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 160kW でも、HND 仕様の標準適用モータは 220kW。定格電流は、海外向けの公式資料の旧形 377A に対し後継 415A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 200,
       "voltage": "3相400V",
@@ -24697,7 +24697,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -24712,7 +24712,7 @@
     "compatKey": "INV-220kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN200G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 200kW でも、HND 仕様の標準適用モータは 280kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 200kW でも、HND 仕様の標準適用モータは 280kW。定格電流は、海外向けの公式資料の旧形 415A に対し後継 547A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 220,
       "voltage": "3相400V",
@@ -24732,7 +24732,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -24747,7 +24747,7 @@
     "compatKey": "INV-280kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN220G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 220kW でも、HND 仕様の標準適用モータは 315kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 220kW でも、HND 仕様の標準適用モータは 315kW。定格電流は、海外向けの公式資料の旧形 520A に対し後継 610A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 280,
       "voltage": "3相400V",
@@ -24767,7 +24767,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -24782,7 +24782,7 @@
     "compatKey": "INV-355kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN280G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 280kW でも、HND 仕様の標準適用モータは 355kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 280kW でも、HND 仕様の標準適用モータは 355kW。定格電流は、海外向けの公式資料の旧形 650A に対し後継 650A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 355,
       "voltage": "3相400V",
@@ -24802,7 +24802,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -24817,7 +24817,7 @@
     "compatKey": "INV-400kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN315G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 315kW でも、HND 仕様の標準適用モータは 400kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 315kW でも、HND 仕様の標準適用モータは 400kW。定格電流は、海外向けの公式資料の旧形 740A に対し後継 740A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 400,
       "voltage": "3相400V",
@@ -24837,7 +24837,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -24852,7 +24852,7 @@
     "compatKey": "INV-450kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN355G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 355kW でも、HND 仕様の標準適用モータは 500kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 355kW でも、HND 仕様の標準適用モータは 500kW。定格電流は、海外向けの公式資料の旧形 840A に対し後継 960A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 450,
       "voltage": "3相400V",
@@ -24872,7 +24872,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -24887,7 +24887,7 @@
     "compatKey": "INV-500kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN400G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 400kW でも、HND 仕様の標準適用モータは 560kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 400kW でも、HND 仕様の標準適用モータは 560kW。定格電流は、海外向けの公式資料の旧形 960A に対し後継 1040A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 500,
       "voltage": "3相400V",
@@ -24907,7 +24907,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC5000G11S/P11S の英文技術資料 1章 1.1.4（PDF 11）の「Nominal applied motor」（形名の末尾が JE の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -24922,7 +24922,7 @@
     "compatKey": "INV-630kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN500G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 500kW でも、HND 仕様の標準適用モータは 630kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 500kW でも、HND 仕様の標準適用モータは 630kW。旧形の定格電流は資料で確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 630,
       "voltage": "3相400V",
@@ -24941,7 +24941,7 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -24956,7 +24956,7 @@
     "compatKey": "INV-710kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN630G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 630kW でも、HND 仕様の標準適用モータは 710kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 630kW でも、HND 仕様の標準適用モータは 710kW。旧形の定格電流は資料で確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2010年3月、修理・補用部品の供給は 2017年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 710,
       "voltage": "3相400V",
@@ -24975,7 +24975,7 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、英文技術資料 1章 1.1.3・1.1.4（PDF 10・11）の「for variable torque load」と過負荷 110%・1分（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-g11s/g11s_technical_information_english.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -25515,7 +25515,7 @@
     "compatKey": "INV-90kW-200V",
     "discontinued": true,
     "successorId": "INV_FRN75G2S_2J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 75kW でも、HND 仕様の標準適用モータは 90kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2024年3月、修理・補用部品の供給は 2031年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 75kW でも、HND 仕様の標準適用モータは 90kW。定格電流は、海外向けの公式資料の旧形 322A に対し後継 346A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2024年3月、修理・補用部品の供給は 2031年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 90,
       "voltage": "3相200V",
@@ -25535,7 +25535,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Eco の英文取扱説明書 p.8-1（PDF 202）の「Nominal applied motor」（形名の末尾が A・K・E の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、富士電機 FRENIC-Eco の英文取扱説明書の p.8-1〜8-3（PDF 202〜204）の過負荷 120%・1分と、表紙の「Designed for Fan and Pump Applications」（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Eco の英文取扱説明書 p.8-1（PDF 202）の「Nominal applied motor」（形名の末尾が A・K・E の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、富士電機 FRENIC-Eco の英文取扱説明書の p.8-1〜8-3（PDF 202〜204）の過負荷 120%・1分と、表紙の「Designed for Fan and Pump Applications」（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_01.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -25550,7 +25550,7 @@
     "compatKey": "INV-110kW-200V",
     "discontinued": true,
     "successorId": "INV_FRN90G2S_2J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 90kW でも、HND 仕様の標準適用モータは 110kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2024年3月、修理・補用部品の供給は 2031年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 90kW でも、HND 仕様の標準適用モータは 110kW。定格電流は、海外向けの公式資料の旧形 390A に対し後継 432A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2024年3月、修理・補用部品の供給は 2031年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 110,
       "voltage": "3相200V",
@@ -25570,7 +25570,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Eco の英文取扱説明書 p.8-1（PDF 202）の「Nominal applied motor」（形名の末尾が A・K・E の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、富士電機 FRENIC-Eco の英文取扱説明書の p.8-1〜8-3（PDF 202〜204）の過負荷 120%・1分と、表紙の「Designed for Fan and Pump Applications」（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Eco の英文取扱説明書 p.8-1（PDF 202）の「Nominal applied motor」（形名の末尾が A・K・E の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、富士電機 FRENIC-Eco の英文取扱説明書の p.8-1〜8-3（PDF 202〜204）の過負荷 120%・1分と、表紙の「Designed for Fan and Pump Applications」（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_01.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -26110,7 +26110,7 @@
     "compatKey": "INV-90kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN75G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 75kW でも、HND 仕様の標準適用モータは 110kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。対応するのは ROM 番号 0500 以降の品（置換え表の注）。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2024年3月、修理・補用部品の供給は 2031年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 75kW でも、HND 仕様の標準適用モータは 110kW。定格電流は、海外向けの公式資料の旧形 168A に対し後継 217A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。対応するのは ROM 番号 0500 以降の品（置換え表の注）。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2024年3月、修理・補用部品の供給は 2031年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 90,
       "voltage": "3相400V",
@@ -26130,7 +26130,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Eco の英文取扱説明書 p.8-3（PDF 204）の「Nominal applied motor」（形名の末尾が A・K・E の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、富士電機 FRENIC-Eco の英文取扱説明書の p.8-1〜8-3（PDF 202〜204）の過負荷 120%・1分と、表紙の「Designed for Fan and Pump Applications」（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Eco の英文取扱説明書 p.8-3（PDF 204）の「Nominal applied motor」（形名の末尾が A・K・E の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、富士電機 FRENIC-Eco の英文取扱説明書の p.8-1〜8-3（PDF 202〜204）の過負荷 120%・1分と、表紙の「Designed for Fan and Pump Applications」（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -26145,7 +26145,7 @@
     "compatKey": "INV-110kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN75G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 75kW でも、HND 仕様の標準適用モータは 110kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。対応するのは ROM 番号 0500 以降の品（置換え表の注）。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2024年3月、修理・補用部品の供給は 2031年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 75kW でも、HND 仕様の標準適用モータは 110kW。定格電流は、海外向けの公式資料の旧形 203A に対し後継 217A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。対応するのは ROM 番号 0500 以降の品（置換え表の注）。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2024年3月、修理・補用部品の供給は 2031年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 110,
       "voltage": "3相400V",
@@ -26165,7 +26165,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Eco の英文取扱説明書 p.8-3（PDF 204）の「Nominal applied motor」（形名の末尾が A・K・E の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、富士電機 FRENIC-Eco の英文取扱説明書の p.8-1〜8-3（PDF 202〜204）の過負荷 120%・1分と、表紙の「Designed for Fan and Pump Applications」（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Eco の英文取扱説明書 p.8-3（PDF 204）の「Nominal applied motor」（形名の末尾が A・K・E の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、富士電機 FRENIC-Eco の英文取扱説明書の p.8-1〜8-3（PDF 202〜204）の過負荷 120%・1分と、表紙の「Designed for Fan and Pump Applications」（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -26180,7 +26180,7 @@
     "compatKey": "INV-132kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN90G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 90kW でも、HND 仕様の標準適用モータは 132kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。対応するのは ROM 番号 0500 以降の品（置換え表の注）。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2024年3月、修理・補用部品の供給は 2031年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 90kW でも、HND 仕様の標準適用モータは 132kW。定格電流は、海外向けの公式資料の旧形 240A に対し後継 261A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。対応するのは ROM 番号 0500 以降の品（置換え表の注）。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2024年3月、修理・補用部品の供給は 2031年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 132,
       "voltage": "3相400V",
@@ -26200,7 +26200,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Eco の英文取扱説明書 p.8-3（PDF 204）の「Nominal applied motor」（形名の末尾が A・K・E の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、富士電機 FRENIC-Eco の英文取扱説明書の p.8-1〜8-3（PDF 202〜204）の過負荷 120%・1分と、表紙の「Designed for Fan and Pump Applications」（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Eco の英文取扱説明書 p.8-3（PDF 204）の「Nominal applied motor」（形名の末尾が A・K・E の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、富士電機 FRENIC-Eco の英文取扱説明書の p.8-1〜8-3（PDF 202〜204）の過負荷 120%・1分と、表紙の「Designed for Fan and Pump Applications」（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -26215,7 +26215,7 @@
     "compatKey": "INV-160kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN110G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 110kW でも、HND 仕様の標準適用モータは 160kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。対応するのは ROM 番号 0500 以降の品（置換え表の注）。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2024年3月、修理・補用部品の供給は 2031年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 110kW でも、HND 仕様の標準適用モータは 160kW。定格電流は、海外向けの公式資料の旧形 290A に対し後継 290A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。対応するのは ROM 番号 0500 以降の品（置換え表の注）。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2024年3月、修理・補用部品の供給は 2031年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 160,
       "voltage": "3相400V",
@@ -26235,7 +26235,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Eco の英文取扱説明書 p.8-3（PDF 204）の「Nominal applied motor」（形名の末尾が A・K・E の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、富士電機 FRENIC-Eco の英文取扱説明書の p.8-1〜8-3（PDF 202〜204）の過負荷 120%・1分と、表紙の「Designed for Fan and Pump Applications」（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Eco の英文取扱説明書 p.8-3（PDF 204）の「Nominal applied motor」（形名の末尾が A・K・E の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、富士電機 FRENIC-Eco の英文取扱説明書の p.8-1〜8-3（PDF 202〜204）の過負荷 120%・1分と、表紙の「Designed for Fan and Pump Applications」（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -26250,7 +26250,7 @@
     "compatKey": "INV-200kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN132G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 132kW でも、HND 仕様の標準適用モータは 200kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。対応するのは ROM 番号 0500 以降の品（置換え表の注）。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2024年3月、修理・補用部品の供給は 2031年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 132kW でも、HND 仕様の標準適用モータは 200kW。定格電流は、海外向けの公式資料の旧形 360A に対し後継 361A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。対応するのは ROM 番号 0500 以降の品（置換え表の注）。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2024年3月、修理・補用部品の供給は 2031年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 200,
       "voltage": "3相400V",
@@ -26270,7 +26270,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Eco の英文取扱説明書 p.8-3（PDF 204）の「Nominal applied motor」（形名の末尾が A・K・E の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、富士電機 FRENIC-Eco の英文取扱説明書の p.8-1〜8-3（PDF 202〜204）の過負荷 120%・1分と、表紙の「Designed for Fan and Pump Applications」（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Eco の英文取扱説明書 p.8-3（PDF 204）の「Nominal applied motor」（形名の末尾が A・K・E の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、富士電機 FRENIC-Eco の英文取扱説明書の p.8-1〜8-3（PDF 202〜204）の過負荷 120%・1分と、表紙の「Designed for Fan and Pump Applications」（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -26285,7 +26285,7 @@
     "compatKey": "INV-220kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN160G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 160kW でも、HND 仕様の標準適用モータは 220kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。対応するのは ROM 番号 0500 以降の品（置換え表の注）。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2024年3月、修理・補用部品の供給は 2031年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 160kW でも、HND 仕様の標準適用モータは 220kW。定格電流は、海外向けの公式資料の旧形 415A に対し後継 415A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。対応するのは ROM 番号 0500 以降の品（置換え表の注）。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2024年3月、修理・補用部品の供給は 2031年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 220,
       "voltage": "3相400V",
@@ -26305,7 +26305,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Eco の英文取扱説明書 p.8-3（PDF 204）の「Nominal applied motor」（形名の末尾が A・K・E の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、富士電機 FRENIC-Eco の英文取扱説明書の p.8-1〜8-3（PDF 202〜204）の過負荷 120%・1分と、表紙の「Designed for Fan and Pump Applications」（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Eco の英文取扱説明書 p.8-3（PDF 204）の「Nominal applied motor」（形名の末尾が A・K・E の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、富士電機 FRENIC-Eco の英文取扱説明書の p.8-1〜8-3（PDF 202〜204）の過負荷 120%・1分と、表紙の「Designed for Fan and Pump Applications」（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -26320,7 +26320,7 @@
     "compatKey": "INV-280kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN200G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 200kW でも、HND 仕様の標準適用モータは 280kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。対応するのは ROM 番号 0500 以降の品（置換え表の注）。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2024年3月、修理・補用部品の供給は 2031年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 200kW でも、HND 仕様の標準適用モータは 280kW。定格電流は、海外向けの公式資料の旧形 520A に対し後継 547A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。対応するのは ROM 番号 0500 以降の品（置換え表の注）。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2024年3月、修理・補用部品の供給は 2031年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 280,
       "voltage": "3相400V",
@@ -26340,7 +26340,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Eco の英文取扱説明書 p.8-3（PDF 204）の「Nominal applied motor」（形名の末尾が A・K・E の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、富士電機 FRENIC-Eco の英文取扱説明書の p.8-1〜8-3（PDF 202〜204）の過負荷 120%・1分と、表紙の「Designed for Fan and Pump Applications」（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Eco の英文取扱説明書 p.8-3（PDF 204）の「Nominal applied motor」（形名の末尾が A・K・E の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、富士電機 FRENIC-Eco の英文取扱説明書の p.8-1〜8-3（PDF 202〜204）の過負荷 120%・1分と、表紙の「Designed for Fan and Pump Applications」（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -26355,7 +26355,7 @@
     "compatKey": "INV-315kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN220G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 220kW でも、HND 仕様の標準適用モータは 315kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。対応するのは ROM 番号 0500 以降の品（置換え表の注）。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2024年3月、修理・補用部品の供給は 2031年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 220kW でも、HND 仕様の標準適用モータは 315kW。定格電流は、海外向けの公式資料の旧形 585A に対し後継 610A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。対応するのは ROM 番号 0500 以降の品（置換え表の注）。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2024年3月、修理・補用部品の供給は 2031年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 315,
       "voltage": "3相400V",
@@ -26375,7 +26375,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Eco の英文取扱説明書 p.8-3（PDF 204）の「Nominal applied motor」（形名の末尾が A・K・E の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、富士電機 FRENIC-Eco の英文取扱説明書の p.8-1〜8-3（PDF 202〜204）の過負荷 120%・1分と、表紙の「Designed for Fan and Pump Applications」（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Eco の英文取扱説明書 p.8-3（PDF 204）の「Nominal applied motor」（形名の末尾が A・K・E の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、富士電機 FRENIC-Eco の英文取扱説明書の p.8-1〜8-3（PDF 202〜204）の過負荷 120%・1分と、表紙の「Designed for Fan and Pump Applications」（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -26390,7 +26390,7 @@
     "compatKey": "INV-355kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN280G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 280kW でも、HND 仕様の標準適用モータは 355kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。対応するのは ROM 番号 0500 以降の品（置換え表の注）。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2024年3月、修理・補用部品の供給は 2031年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 280kW でも、HND 仕様の標準適用モータは 355kW。定格電流は、海外向けの公式資料の旧形 650A に対し後継 650A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。対応するのは ROM 番号 0500 以降の品（置換え表の注）。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2024年3月、修理・補用部品の供給は 2031年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 355,
       "voltage": "3相400V",
@@ -26410,7 +26410,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Eco の英文取扱説明書 p.8-3（PDF 204）の「Nominal applied motor」（形名の末尾が A・K・E の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、富士電機 FRENIC-Eco の英文取扱説明書の p.8-1〜8-3（PDF 202〜204）の過負荷 120%・1分と、表紙の「Designed for Fan and Pump Applications」（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Eco の英文取扱説明書 p.8-3（PDF 204）の「Nominal applied motor」（形名の末尾が A・K・E の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、富士電機 FRENIC-Eco の英文取扱説明書の p.8-1〜8-3（PDF 202〜204）の過負荷 120%・1分と、表紙の「Designed for Fan and Pump Applications」（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -26425,7 +26425,7 @@
     "compatKey": "INV-400kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN315G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 315kW でも、HND 仕様の標準適用モータは 400kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。対応するのは ROM 番号 0500 以降の品（置換え表の注）。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2024年3月、修理・補用部品の供給は 2031年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 315kW でも、HND 仕様の標準適用モータは 400kW。定格電流は、海外向けの公式資料の旧形 740A に対し後継 740A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。対応するのは ROM 番号 0500 以降の品（置換え表の注）。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2024年3月、修理・補用部品の供給は 2031年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 400,
       "voltage": "3相400V",
@@ -26445,7 +26445,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Eco の英文取扱説明書 p.8-3（PDF 204）の「Nominal applied motor」（形名の末尾が A・K・E の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、富士電機 FRENIC-Eco の英文取扱説明書の p.8-1〜8-3（PDF 202〜204）の過負荷 120%・1分と、表紙の「Designed for Fan and Pump Applications」（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Eco の英文取扱説明書 p.8-3（PDF 204）の「Nominal applied motor」（形名の末尾が A・K・E の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、富士電機 FRENIC-Eco の英文取扱説明書の p.8-1〜8-3（PDF 202〜204）の過負荷 120%・1分と、表紙の「Designed for Fan and Pump Applications」（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -26460,7 +26460,7 @@
     "compatKey": "INV-450kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN355G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 355kW でも、HND 仕様の標準適用モータは 500kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。対応するのは ROM 番号 0500 以降の品（置換え表の注）。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2024年3月、修理・補用部品の供給は 2031年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 355kW でも、HND 仕様の標準適用モータは 500kW。定格電流は、海外向けの公式資料の旧形 840A に対し後継 960A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。対応するのは ROM 番号 0500 以降の品（置換え表の注）。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2024年3月、修理・補用部品の供給は 2031年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 450,
       "voltage": "3相400V",
@@ -26480,7 +26480,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Eco の英文取扱説明書 p.8-3（PDF 204）の「Nominal applied motor」（形名の末尾が A・K・E の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、富士電機 FRENIC-Eco の英文取扱説明書の p.8-1〜8-3（PDF 202〜204）の過負荷 120%・1分と、表紙の「Designed for Fan and Pump Applications」（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Eco の英文取扱説明書 p.8-3（PDF 204）の「Nominal applied motor」（形名の末尾が A・K・E の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、富士電機 FRENIC-Eco の英文取扱説明書の p.8-1〜8-3（PDF 202〜204）の過負荷 120%・1分と、表紙の「Designed for Fan and Pump Applications」（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -26495,7 +26495,7 @@
     "compatKey": "INV-500kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN355G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 355kW でも、HND 仕様の標準適用モータは 500kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。対応するのは ROM 番号 0500 以降の品（置換え表の注）。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2024年3月、修理・補用部品の供給は 2031年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 355kW でも、HND 仕様の標準適用モータは 500kW。定格電流は、海外向けの公式資料の旧形 960A に対し後継 960A。国内の形名の旧形の値は確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。対応するのは ROM 番号 0500 以降の品（置換え表の注）。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2024年3月、修理・補用部品の供給は 2031年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 500,
       "voltage": "3相400V",
@@ -26515,7 +26515,7 @@
       "specs": {
         "state": "unverified",
         "srcUrl": "https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Eco の英文取扱説明書 p.8-3（PDF 204）の「Nominal applied motor」（形名の末尾が A・K・E の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、富士電機 FRENIC-Eco の英文取扱説明書の p.8-1〜8-3（PDF 202〜204）の過負荷 120%・1分と、表紙の「Designed for Fan and Pump Applications」（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。富士電機 FRENIC-Eco の英文取扱説明書 p.8-3（PDF 204）の「Nominal applied motor」（形名の末尾が A・K・E の海外向けの表）にも同じ容量がある。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、富士電機 FRENIC-Eco の英文取扱説明書の p.8-1〜8-3（PDF 202〜204）の過負荷 120%・1分と、表紙の「Designed for Fan and Pump Applications」（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の旧形の定格電流は、上の海外向けの表の値。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
@@ -26530,7 +26530,7 @@
     "compatKey": "INV-560kW-400V",
     "discontinued": true,
     "successorId": "INV_FRN400G2S_4J",
-    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 400kW でも、HND 仕様の標準適用モータは 560kW なので、容量不足ではない。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。対応するのは ROM 番号 0500 以降の品（置換え表の注）。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2024年3月、修理・補用部品の供給は 2031年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
+    "note": "後継は HND 仕様（一般負荷向け。過負荷 120%-1min）に切り替えて使う。形式の数字は 400kW でも、HND 仕様の標準適用モータは 560kW。旧形の定格電流は資料で確かめていないので、モータの定格電流と比べる。機能コード F80 を 1（HND 仕様）に、P02 を使うモータの容量に合わせ、H03 でモータ定数を初期化する。対応するのは ROM 番号 0500 以降の品（置換え表の注）。公式の表の取り付け互換性は「有り」。タッチパネルとオプションカードは流用できない。後継に直流リアクトルは付属せず、別に購入する。生産終了は 2024年3月、修理・補用部品の供給は 2031年3月まで（富士電機の新旧機種対応表。シリーズの時期）。",
     "specs": {
       "ratedPowerKW": 560,
       "voltage": "3相400V",
@@ -26549,7 +26549,7 @@
       },
       "specs": {
         "state": "unverified",
-        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、富士電機 FRENIC-Eco の英文取扱説明書の p.8-1〜8-3（PDF 202〜204）の過負荷 120%・1分と、表紙の「Designed for Fan and Pump Applications」（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。",
+        "srcNote": "容量は形名の容量の数字から（D120 追記29）。海外向けの公式マニュアルとの突き合わせはできていない。電源電圧は置き換え形式一覧の見出し（相数と電圧の系列）。負荷区分は、富士電機 FRENIC-Eco の英文取扱説明書の p.8-1〜8-3（PDF 202〜204）の過負荷 120%・1分と、表紙の「Designed for Fan and Pump Applications」（https://www.fujielectric-europe.com/fileadmin/02_Products/01_Drives_and_Automation/01_07_discontinued_products/frn-fr1/F1_InstructionManual_EN.pdf）から。置き換えページも HND 仕様（ファン・ポンプなどの一定速運転向け）への置き換えとしている。定格出力電流・定格容量は、国内の形名に当てはまる公式の値が無いため未登録。note の後継の標準適用モータと定格電流は、https://www.fujielectric.co.jp/products/drive_ctrl_equipment/inverter/product_series/frenic-megag2_specification_02.html の HND 仕様の表。",
         "checkedAt": "2026-12-20"
       }
     }
