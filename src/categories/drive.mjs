@@ -77,6 +77,28 @@ function supplyPhase(d) {
   return /単相/.test(d.specs?.voltage || '') ? 1 : 3;
 }
 
+/**
+ * 今の機種と一致する項目の数（0〜3。D120 追記36）。候補の並びだけに使い、候補に出すかどうかには使わない。
+ *   1. 適用モータ容量が同じ
+ *   2. 定格出力電流が今の機種より小さくない
+ *   3. 同じメーカー（定格の決め方・制御端子・パラメータの番号が共通で、「別メーカーのインバータ」の注意が要らない）
+ *
+ * どちらかに値の無い項目は数えない。無いことを「一致」とみなすと、確かめていない型式ほど前に出る。
+ * 電流を「同じ」でなく「小さくない」で見るのは、同じ容量でも機種ごとに電流が少しずつ違い（200V 級 5.5kW で
+ * FR-E800 24A・FRENIC-Ace E3 25A など）、足りるかどうかは小さい側だけが問題になるため。
+ *
+ * メーカーだけを先に見ないのは、容量の足りない同じメーカーの品が、容量も電流も足りる他社の品より前に出るため
+ * （FR-D840-2.2K-050 なら、1.5kW・4A の三菱の品が 2.2kW・6A の富士の品より前に来る）。
+ */
+export function inverterMatchCount(a, m) {
+  const has = (k) => typeof a.specs?.[k] === 'number' && typeof m.specs?.[k] === 'number';
+  return [
+    has('ratedPowerKW') && a.specs.ratedPowerKW === m.specs.ratedPowerKW,
+    has('ratedCurrentA') && a.specs.ratedCurrentA >= m.specs.ratedCurrentA,
+    !!a.maker && a.maker === m.maker,
+  ].filter(Boolean).length;
+}
+
 registerCategory({
   id: 'inverter',
   label: 'インバータ',
@@ -114,6 +136,7 @@ registerCategory({
     const diff = (k) => (typeof a.specs?.[k] === 'number' && typeof m.specs?.[k] === 'number'
       ? Math.abs(a.specs[k] - m.specs[k]) : null);
     return {
+      matchCount: inverterMatchCount(a, m),
       currentDiff: diff('ratedCurrentA'),
       powerDiff: invComparedQuantity(a, m) === 'ratedPowerKW' ? diff('ratedPowerKW') : null,
     };
@@ -165,6 +188,9 @@ registerCategory({
   rank(a, b) {
     return (
       preferTrue(a.isSuccessor, b.isSuccessor) ||
+      // 一致する項目の多い順（D120 追記36）。電流の差を先に見ると、電流が近いだけの他社品が先頭に来る
+      // （FR-D840-2.2K-050 の先頭が、1つ小さい 1.5kW の富士の品だった）。数が同じなら今までどおり電流の差から見る
+      b.matchCount - a.matchCount ||
       ascending(a.currentDiff, b.currentDiff) ||
       ascending(a.powerDiff, b.powerDiff) ||
       preferTrue(a.sameMaker, b.sameMaker) ||

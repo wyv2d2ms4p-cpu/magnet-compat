@@ -39,7 +39,7 @@ import { loadDevices, devicesOf, store } from '../src/core/store.mjs';
 import { getCategory, primarySpec, distinguishingSpec } from '../src/core/registry.mjs';
 import { computeCompatibles, withinWindow } from '../src/core/compat.mjs';
 import { num, normLoose } from '../src/core/util.mjs';
-import { servoSupplyPhases } from '../src/categories/drive.mjs';
+import { inverterMatchCount, servoSupplyPhases } from '../src/categories/drive.mjs';
 import '../src/categories/sensors.mjs';
 import { comparedQuantity } from '../src/categories/contactor.mjs';
 import '../src/categories/thermal.mjs';
@@ -1971,6 +1971,58 @@ const otherSensors = ['ultrasonic', 'special'].flatMap(sensorLists);
 const otherMixed = otherSensors.filter(bothGroups);
 check(`超音波センサ・特殊には、発売中と生産終了の候補が両方並ぶ基準機が無い（候補の出る基準機 ${otherSensors.filter(({ list }) => list.length).length} 台。追記35 の対象外なので、並びが変わる型式が出たら依頼者に確かめる）`,
   otherSensors.some(({ list }) => list.length > 0) && otherMixed.length === 0, otherMixed.map(({ m }) => m.model).join(' '));
+
+/* ---- 20. インバータの候補の並び：一致する項目の多い順（D120 追記36） ---- */
+
+/**
+ * 項目の数は、並びに使う関数を呼ばずにここで数え直す。同じ関数で数えると、数え方を間違えても並びと一致してしまう。
+ */
+loadDevices(inverters);
+const invKw = (d) => d.specs.ratedPowerKW ?? null;
+const invAmp = (d) => d.specs.ratedCurrentA ?? null;
+const bothHave = (x, y) => x !== null && y !== null;
+const invPoints = (m, c) => (bothHave(invKw(c), invKw(m)) && invKw(c) === invKw(m) ? 1 : 0)
+  + (bothHave(invAmp(c), invAmp(m)) && invAmp(c) >= invAmp(m) ? 1 : 0) + (c.maker === m.maker ? 1 : 0);
+const ampGap = (m, c) => (bothHave(invAmp(c), invAmp(m)) ? Math.abs(invAmp(c) - invAmp(m)) : Infinity);
+const invLists = devicesOf('inverter').map((m) => ({ m, list: computeCompatibles(m, cat).filter((c) => c.id !== m.successorId) }))
+  .filter(({ list }) => list.length > 1);
+const orderBroken = invLists.filter(({ m, list }) => list.some((c, i) => {
+  if (i === 0) return false;
+  const p = list[i - 1];
+  const d = invPoints(m, p) - invPoints(m, c);
+  return d < 0 || (d === 0 && ampGap(m, p) > ampGap(m, c));
+}));
+const splitLists = invLists.filter(({ m, list }) => new Set(list.map((c) => invPoints(m, c))).size > 1);
+check(`インバータの後継以外の候補は、一致する項目（容量が同じ・電流が小さくない・同じメーカー）の多い順で、同数なら電流の差が小さい順（項目の数が割れる基準機 ${splitLists.length} 台。0台なら NG。D120 追記36）`,
+  splitLists.length > 0 && orderBroken.length === 0, `${orderBroken.length} 台: ${orderBroken.slice(0, 3).map(({ m }) => m.model).join(' ')}`);
+
+/**
+ * メーカーだけを先に見ていないこと。「そろう他社品」は、容量が同じで、電流が今の機種以上と分かっている他社の型式。
+ * それより前に容量か電流の小さい型式が来てよいのは、容量が同じ・同じメーカーで、項目の数が同じ組だけ
+ * （今の機種より電流が少し小さい同じ容量の品。電流の差の小さい順で決まり、カードには「基準より小さい」が付く）。
+ * `temptations` は、メーカーを先に見る並びに変えると落ちる基準機の数。0台なら、この検査は何も守っていない。
+ */
+const isFull = (m, c) => c.maker !== m.maker && bothHave(invKw(c), invKw(m)) && invKw(c) === invKw(m) && bothHave(invAmp(c), invAmp(m)) && invAmp(c) >= invAmp(m);
+const lowKw = (m, c) => bothHave(invKw(c), invKw(m)) && invKw(c) < invKw(m);
+const lowAmp = (m, c) => bothHave(invAmp(c), invAmp(m)) && invAmp(c) < invAmp(m);
+const aheadOfFull = invLists.flatMap(({ m, list }) => {
+  const last = list.reduce((at, c, i) => (isFull(m, c) ? i : at), -1);
+  return list.slice(0, Math.max(last, 0)).filter((c) => lowKw(m, c) || lowAmp(m, c)).map((c) => ({ m, c }));
+});
+const aheadBad = aheadOfFull.filter(({ m, c }) => lowKw(m, c) || c.maker !== m.maker || invKw(c) !== invKw(m));
+const temptations = invLists.filter(({ m, list }) => list.some((c) => isFull(m, c)) && list.some((c) => c.maker === m.maker && lowKw(m, c)));
+check(`容量の小さい品と、電流の小さい他社品は、容量が同じで電流の足りる他社品より前に来ない（両方が候補にある基準機 ${temptations.length} 台。0台なら NG。前に来るのは同じメーカー・同じ容量で電流だけ小さい品 ${aheadOfFull.length} 組。D120 追記36）`,
+  temptations.length > 0 && aheadBad.length === 0, aheadBad.slice(0, 3).map(({ m, c }) => `${m.model} に ${c.model}`).join(' / '));
+
+/** 電流が近いだけの他社品が先頭だった例。値の無い項目を「一致」と数えないことは、値を抜いた写しで見る。 */
+const topOf = (model) => invLists.find(({ m }) => m.model === model)?.list[0]?.model;
+const INV_TOPS = [['FR-D840-2.2K-050', 'FR-E840-2.2K-1'], ['FR-E820-15K-1', 'FR-A820-15K'], ['FRN15G2S-2J', 'FRN15C2S-2J']];
+const invBase = get('FR-E820-15K-1');
+const noValues = { ...get('FRN15C2S-2J'), specs: { voltClass: 200 } };
+check(`先頭の候補が同じメーカーの品になる（${INV_TOPS.map((p) => p.join(' → ')).join('・')}）。値の無い項目は一致に数えない（D120 追記36）`,
+  INV_TOPS.every(([from, to]) => topOf(from) === to)
+    && inverterMatchCount(noValues, invBase) === 0 && inverterMatchCount(invBase, noValues) === 0 && inverterMatchCount(get('FRN15C2S-2J'), invBase) === 2,
+  INV_TOPS.map(([from]) => `${from} → ${topOf(from)}`).join(' / '));
 
 console.log('');
 if (failures.length) {
