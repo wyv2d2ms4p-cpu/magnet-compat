@@ -41,6 +41,7 @@ import { computeCompatibles, withinWindow } from '../src/core/compat.mjs';
 import { num, normLoose } from '../src/core/util.mjs';
 import { servoSupplyPhases } from '../src/categories/drive.mjs';
 import { comparedQuantity } from '../src/categories/contactor.mjs';
+import '../src/categories/thermal.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -1047,13 +1048,16 @@ check('上の検査の「電流で比べた組」SC-N6 → SC-N5 は、実際に
  * 並び順（D106）。容量で比べた組の差を、無い電流を 0 で補って作ると、SC-6N の候補が
  * 「候補の電流が小さい順」に並び、カードの「適用モータ容量で比べた」と食い違う（PR #97 のレビューで見つけた）。
  * 容量で比べた候補は容量の差の小さい順、電流で比べた候補がある基準機ではその後ろに並ぶ。
+ * 差の順を見るのは、発売中どうし・生産終了どうしの中（D120 追記28 で、発売中が先に並ぶ。区切りそのものは 18 が見る）。
+ * 片方が1件以下だと順を見ないまま通るので、どちらも2件以上あることまで見る。
  */
 const cCandDevs = (model) => computeCompatibles(cByModel.get(model), ccat);
 const sc6n = cCandDevs('SC-6N');
-const sc6nKwDiffs = sc6n.map((c) => Math.abs(c.specs.ratedPowerKW - cByModel.get('SC-6N').specs.ratedPowerKW));
-check('SC-6N（電流なし・30kW）の候補は2件以上あり、適用モータ容量の差が小さい順に並ぶ（D106）',
-  sc6n.length >= 2 && sc6nKwDiffs.every((d, i) => i === 0 || sc6nKwDiffs[i - 1] <= d),
-  sc6n.map((c) => `${c.model}(${c.specs.ratedPowerKW}kW)`).join(' '));
+const sc6nGroups = [false, true].map((ended) => sc6n.filter((c) => !!c.discontinued === ended)
+  .map((c) => Math.abs(c.specs.ratedPowerKW - cByModel.get('SC-6N').specs.ratedPowerKW)));
+check('SC-6N（電流なし・30kW）の候補は、発売中・生産終了のどちらも2件以上あり、それぞれの中で適用モータ容量の差が小さい順に並ぶ（D106・D120 追記28）',
+  sc6nGroups.every((diffs) => diffs.length >= 2 && diffs.every((d, i) => i === 0 || diffs[i - 1] <= d)),
+  sc6n.map((c) => `${c.model}(${c.specs.ratedPowerKW}kW${c.discontinued ? '・生産終了' : ''})`).join(' '));
 const scn6 = cCands('SC-N6');
 check('SC-N6（電流あり）の候補では、容量で比べた SC-6N が電流で比べた候補すべての後ろに並ぶ（D106）',
   scn6.length >= 2 && scn6.indexOf('SC-6N') === scn6.length - 1, scn6.join(' '));
@@ -1910,6 +1914,26 @@ const thermalDerivedBad = MIT_THERMAL_DERIVED.filter(([from, to]) => {
 }).map((p) => p.join('→'));
 check(`三菱の派生形名のサーマル ${MIT_THERMAL_DERIVED.length} 件は生産終了で後継は表の代替。保護方式（KP・KF は 2E、ほかは 1E）は後継でも同じで、速動特性・飽和リアクトル付・HZ は整定範囲を仕様欄に持たない（D120 追記19）`,
   MIT_THERMAL_DERIVED.length > 0 && thermalDerivedBad.length === 0, thermalDerivedBad.join(' / '));
+
+/* ---- 18. 電磁接触器・電磁開閉器・サーマルの候補の並びの区切り（D120 追記28） ---- */
+
+/**
+ * 並びの区切り（後継 → 発売中 → 生産終了）を、3カテゴリの全部の基準機で見る（13 のサーボの検査と同じ）。
+ * この区切りが消えると、新規に買えない型式が、電流や整定範囲が近いというだけで買える型式より前に並ぶ。
+ * カテゴリごとに分けて見るのは、サーマルだけ rank が別の関数なので、まとめて数えると片方の区切りが
+ * 消えたことも、片方の対象が0台になったことも、もう片方の件数に隠れるため。
+ * サーマルは上の検査の件数を変えないよう保管庫に載せていないので（15）、最後のここで載せる。
+ */
+loadDevices([...magnets, ...thermals]);
+for (const id of ['contactor', 'starter', 'thermal']) {
+  const cat = getCategory(id);
+  const groupOf = (m, c) => (m.successorId === c.id ? 0 : c.discontinued ? 2 : 1);
+  const lists = devicesOf(id).map((m) => ({ m, list: computeCompatibles(m, cat) }));
+  const mixed = lists.filter(({ m, list }) => [1, 2].every((g) => list.some((c) => groupOf(m, c) === g)));
+  const bad = lists.filter(({ m, list }) => list.some((c, i) => i > 0 && groupOf(m, list[i - 1]) > groupOf(m, c)));
+  check(`${cat.label}の候補は、どの基準機でも 後継 → 発売中 → 生産終了 の順（両方が並ぶ基準機 ${mixed.length} 台。0台なら NG。D120 追記28）`,
+    mixed.length > 0 && bad.length === 0, `${bad.length} 台: ${bad.slice(0, 3).map(({ m }) => m.model).join(' ')}`);
+}
 
 console.log('');
 if (failures.length) {
