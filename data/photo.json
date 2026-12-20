@@ -16020,5 +16020,3613 @@
         "checkedAt": "2026-12-20"
       }
     }
+  },
+  {
+    "id": "OPTEX-Z3T2500N",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z3T-2500N",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-透過",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "透過型。検出距離は 25m。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コード式（2m）。取付金具は別売。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 25000,
+      "voltage": "DC10-30V",
+      "outputSpec": "NPN NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "透過形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/models/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/specification/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z3T2500P",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z3T-2500P",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-透過",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "透過型。検出距離は 25m。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コード式（2m）。取付金具は別売。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 25000,
+      "voltage": "DC10-30V",
+      "outputSpec": "PNP NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "透過形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/models/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/specification/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z3T2500CN4",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z3T-2500CN4",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-透過",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "透過型。検出距離は 25m。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コネクタ式（M8・4ピン）で、ケーブルは別売。コネクタの出っ張り 10.3mm は寸法に含まない。取付金具は別売。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 25000,
+      "voltage": "DC10-30V",
+      "outputSpec": "NPN NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "透過形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/models/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/specification/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z3T2500CP4",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z3T-2500CP4",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-透過",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "透過型。検出距離は 25m。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コネクタ式（M8・4ピン）で、ケーブルは別売。コネクタの出っ張り 10.3mm は寸法に含まない。取付金具は別売。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 25000,
+      "voltage": "DC10-30V",
+      "outputSpec": "PNP NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "透過形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/models/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/specification/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z3R400N",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z3R-400N",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-回帰反射",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "回帰反射型。検出距離は 0.01〜4m（反射ミラー V-61 使用時）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コード式（2m）。取付金具と反射ミラーは別売。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 4000,
+      "voltage": "DC10-30V",
+      "outputSpec": "NPN NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "回帰反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/models/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/specification/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z3R400P",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z3R-400P",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-回帰反射",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "回帰反射型。検出距離は 0.01〜4m（反射ミラー V-61 使用時）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コード式（2m）。取付金具と反射ミラーは別売。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 4000,
+      "voltage": "DC10-30V",
+      "outputSpec": "PNP NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "回帰反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/models/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/specification/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z3R400CN4",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z3R-400CN4",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-回帰反射",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "回帰反射型。検出距離は 0.01〜4m（反射ミラー V-61 使用時）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コネクタ式（M8・4ピン）で、ケーブルは別売。コネクタの出っ張り 10.3mm は寸法に含まない。取付金具と反射ミラーは別売。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 4000,
+      "voltage": "DC10-30V",
+      "outputSpec": "NPN NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "回帰反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/models/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/specification/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z3R400CP4",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z3R-400CP4",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-回帰反射",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "回帰反射型。検出距離は 0.01〜4m（反射ミラー V-61 使用時）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コネクタ式（M8・4ピン）で、ケーブルは別売。コネクタの出っ張り 10.3mm は寸法に含まない。取付金具と反射ミラーは別売。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 4000,
+      "voltage": "DC10-30V",
+      "outputSpec": "PNP NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "回帰反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/models/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/specification/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z3D100N",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z3D-100N",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-拡散",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "拡散反射型。検出距離は 0〜1m（白紙 200×200mm）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コード式（2m）。取付金具は別売。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 1000,
+      "voltage": "DC10-30V",
+      "outputSpec": "NPN NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "拡散反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/models/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/specification/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z3D100P",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z3D-100P",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-拡散",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "拡散反射型。検出距離は 0〜1m（白紙 200×200mm）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コード式（2m）。取付金具は別売。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 1000,
+      "voltage": "DC10-30V",
+      "outputSpec": "PNP NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "拡散反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/models/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/specification/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z3D100CN4",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z3D-100CN4",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-拡散",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "拡散反射型。検出距離は 0〜1m（白紙 200×200mm）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コネクタ式（M8・4ピン）で、ケーブルは別売。コネクタの出っ張り 10.3mm は寸法に含まない。取付金具は別売。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 1000,
+      "voltage": "DC10-30V",
+      "outputSpec": "NPN NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "拡散反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/models/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/specification/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z3D100CP4",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z3D-100CP4",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-拡散",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "拡散反射型。検出距離は 0〜1m（白紙 200×200mm）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コネクタ式（M8・4ピン）で、ケーブルは別売。コネクタの出っ張り 10.3mm は寸法に含まない。取付金具は別売。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 1000,
+      "voltage": "DC10-30V",
+      "outputSpec": "PNP NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "拡散反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/models/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/specification/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z3DL09N",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z3D-L09N",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-限定反射",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "限定反射型。検出距離は 10〜90mm（白紙 100×100mm）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コード式（2m）。取付金具は別売。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 90,
+      "voltage": "DC10-30V",
+      "outputSpec": "NPN NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "限定反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/models/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/specification/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z3DL09P",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z3D-L09P",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-限定反射",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "限定反射型。検出距離は 10〜90mm（白紙 100×100mm）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コード式（2m）。取付金具は別売。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 90,
+      "voltage": "DC10-30V",
+      "outputSpec": "PNP NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "限定反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/models/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/specification/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z3DL09CN4",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z3D-L09CN4",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-限定反射",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "限定反射型。検出距離は 10〜90mm（白紙 100×100mm）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コネクタ式（M8・4ピン）で、ケーブルは別売。コネクタの出っ張り 10.3mm は寸法に含まない。取付金具は別売。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 90,
+      "voltage": "DC10-30V",
+      "outputSpec": "NPN NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "限定反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/models/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/specification/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z3DL09CP4",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z3D-L09CP4",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-限定反射",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "限定反射型。検出距離は 10〜90mm（白紙 100×100mm）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コネクタ式（M8・4ピン）で、ケーブルは別売。コネクタの出っ張り 10.3mm は寸法に含まない。取付金具は別売。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 90,
+      "voltage": "DC10-30V",
+      "outputSpec": "PNP NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "限定反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/models/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/specification/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z3RQ200N",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z3R-Q200N",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-回帰反射",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "透明体検出センサ。検出距離は 0.01〜2m（反射ミラー使用時）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コード式（2m）。取付金具と反射ミラーは別売。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 2000,
+      "voltage": "DC10-30V",
+      "outputSpec": "NPN NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "回帰反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3r-q/models/",
+        "srcNote": "オプテックス・エフエー「Z3R-Qシリーズ」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3r-q/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z3R-Qシリーズ」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3r-q/specification/",
+        "srcNote": "オプテックス・エフエー「Z3R-Qシリーズ」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z3RQ200P",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z3R-Q200P",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-回帰反射",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "透明体検出センサ。検出距離は 0.01〜2m（反射ミラー使用時）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コード式（2m）。取付金具と反射ミラーは別売。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 2000,
+      "voltage": "DC10-30V",
+      "outputSpec": "PNP NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "回帰反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3r-q/models/",
+        "srcNote": "オプテックス・エフエー「Z3R-Qシリーズ」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。PNP は「型式の後ろのNがPに変わります」の注記による。仕様の表は NPN の形名の欄で、制御出力は「NPN/PNPタイプ」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3r-q/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z3R-Qシリーズ」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3r-q/specification/",
+        "srcNote": "オプテックス・エフエー「Z3R-Qシリーズ」のページの「仕様」の表（2026-12-20 に読んだ）。PNP は「型式の後ろのNがPに変わります」の注記による。仕様の表は NPN の形名の欄で、制御出力は「NPN/PNPタイプ」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z3RQ200CN4",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z3R-Q200CN4",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-回帰反射",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "透明体検出センサ。検出距離は 0.01〜2m（反射ミラー使用時）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コネクタ式（M8・4ピン）で、ケーブルは別売。コネクタの出っ張り 10.3mm は寸法に含まない。取付金具と反射ミラーは別売。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 2000,
+      "voltage": "DC10-30V",
+      "outputSpec": "NPN NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "回帰反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3r-q/models/",
+        "srcNote": "オプテックス・エフエー「Z3R-Qシリーズ」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3r-q/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z3R-Qシリーズ」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3r-q/specification/",
+        "srcNote": "オプテックス・エフエー「Z3R-Qシリーズ」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z3RQ200CP4",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z3R-Q200CP4",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-回帰反射",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "透明体検出センサ。検出距離は 0.01〜2m（反射ミラー使用時）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コネクタ式（M8・4ピン）で、ケーブルは別売。コネクタの出っ張り 10.3mm は寸法に含まない。取付金具と反射ミラーは別売。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 2000,
+      "voltage": "DC10-30V",
+      "outputSpec": "PNP NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "回帰反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3r-q/models/",
+        "srcNote": "オプテックス・エフエー「Z3R-Qシリーズ」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。PNP は「型式の後ろのNがPに変わります」の注記による。仕様の表は NPN の形名の欄で、制御出力は「NPN/PNPタイプ」。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3r-q/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z3R-Qシリーズ」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3r-q/specification/",
+        "srcNote": "オプテックス・エフエー「Z3R-Qシリーズ」のページの「仕様」の表（2026-12-20 に読んだ）。PNP は「型式の後ろのNがPに変わります」の注記による。仕様の表は NPN の形名の欄で、制御出力は「NPN/PNPタイプ」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z3DW20N",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z3D-W20N",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-拡散",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "広角反射型。検出距離は 1〜200mm（白紙 300×300mm）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コード式（2m）。取付金具は別売。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 200,
+      "voltage": "DC10-30V",
+      "outputSpec": "NPN NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "拡散反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/models/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/specification/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z3DW20P",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z3D-W20P",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-拡散",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "広角反射型。検出距離は 1〜200mm（白紙 300×300mm）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コード式（2m）。取付金具は別売。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 200,
+      "voltage": "DC10-30V",
+      "outputSpec": "PNP NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "拡散反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/models/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/specification/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z3DW20CN4",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z3D-W20CN4",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-拡散",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "広角反射型。検出距離は 1〜200mm（白紙 300×300mm）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コネクタ式（M8・4ピン）で、ケーブルは別売。コネクタの出っ張り 10.3mm は寸法に含まない。取付金具は別売。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 200,
+      "voltage": "DC10-30V",
+      "outputSpec": "NPN NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "拡散反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/models/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/specification/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z3DW20CP4",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z3D-W20CP4",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-拡散",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "広角反射型。検出距離は 1〜200mm（白紙 300×300mm）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コネクタ式（M8・4ピン）で、ケーブルは別売。コネクタの出っ張り 10.3mm は寸法に含まない。取付金具は別売。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 200,
+      "voltage": "DC10-30V",
+      "outputSpec": "PNP NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "拡散反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/models/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z3/specification/",
+        "srcNote": "オプテックス・エフエー「Z3シリーズ」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z2T2000N",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z2T-2000N",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-透過",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "透過型。検出距離は 25m。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コード式（2m）。取付金具が付属する。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 25000,
+      "voltage": "DC10-30V",
+      "outputSpec": "NPN NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "透過形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/models/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/specification/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z2T2000P",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z2T-2000P",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-透過",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "透過型。検出距離は 25m。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コード式（2m）。取付金具が付属する。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 25000,
+      "voltage": "DC10-30V",
+      "outputSpec": "PNP NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "透過形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/models/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/specification/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z2T2000CN4",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z2T-2000CN4",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-透過",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "透過型。検出距離は 25m。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コネクタ式（M8・4ピン）で、ケーブルは別売。コネクタの出っ張り 10.3mm は寸法に含まない。取付金具が付属する。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 25000,
+      "voltage": "DC10-30V",
+      "outputSpec": "NPN NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "透過形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/models/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/specification/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z2T2000CP4",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z2T-2000CP4",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-透過",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "透過型。検出距離は 25m。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コネクタ式（M8・4ピン）で、ケーブルは別売。コネクタの出っ張り 10.3mm は寸法に含まない。取付金具が付属する。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 25000,
+      "voltage": "DC10-30V",
+      "outputSpec": "PNP NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "透過形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/models/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/specification/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z2R400N",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z2R-400N",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-回帰反射",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "回帰反射型。検出距離は 0.01〜4.4m（反射ミラー V-61 使用時）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コード式（2m）。取付金具と反射ミラー V-61 が付属する。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 4400,
+      "voltage": "DC10-30V",
+      "outputSpec": "NPN NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "回帰反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/models/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/specification/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z2R400P",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z2R-400P",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-回帰反射",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "回帰反射型。検出距離は 0.01〜4.4m（反射ミラー V-61 使用時）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コード式（2m）。取付金具と反射ミラー V-61 が付属する。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 4400,
+      "voltage": "DC10-30V",
+      "outputSpec": "PNP NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "回帰反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/models/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/specification/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z2R400CN4",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z2R-400CN4",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-回帰反射",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "回帰反射型。検出距離は 0.01〜4.4m（反射ミラー V-61 使用時）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コネクタ式（M8・4ピン）で、ケーブルは別売。コネクタの出っ張り 10.3mm は寸法に含まない。取付金具と反射ミラー V-61 が付属する。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 4400,
+      "voltage": "DC10-30V",
+      "outputSpec": "NPN NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "回帰反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/models/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/specification/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z2R400CP4",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z2R-400CP4",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-回帰反射",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "回帰反射型。検出距離は 0.01〜4.4m（反射ミラー V-61 使用時）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コネクタ式（M8・4ピン）で、ケーブルは別売。コネクタの出っ張り 10.3mm は寸法に含まない。取付金具と反射ミラー V-61 が付属する。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 4400,
+      "voltage": "DC10-30V",
+      "outputSpec": "PNP NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "回帰反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/models/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/specification/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z2D80N",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z2D-80N",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-拡散",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "拡散反射型。検出距離は 0〜1m（白紙 100×100mm）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コード式（2m）。取付金具が付属する。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 1000,
+      "voltage": "DC10-30V",
+      "outputSpec": "NPN NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "拡散反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/models/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/specification/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z2D80P",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z2D-80P",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-拡散",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "拡散反射型。検出距離は 0〜1m（白紙 100×100mm）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コード式（2m）。取付金具が付属する。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 1000,
+      "voltage": "DC10-30V",
+      "outputSpec": "PNP NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "拡散反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/models/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/specification/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z2D80CN4",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z2D-80CN4",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-拡散",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "拡散反射型。検出距離は 0〜1m（白紙 100×100mm）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コネクタ式（M8・4ピン）で、ケーブルは別売。コネクタの出っ張り 10.3mm は寸法に含まない。取付金具が付属する。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 1000,
+      "voltage": "DC10-30V",
+      "outputSpec": "NPN NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "拡散反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/models/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/specification/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z2D80CP4",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z2D-80CP4",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-拡散",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "拡散反射型。検出距離は 0〜1m（白紙 100×100mm）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コネクタ式（M8・4ピン）で、ケーブルは別売。コネクタの出っ張り 10.3mm は寸法に含まない。取付金具が付属する。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 1000,
+      "voltage": "DC10-30V",
+      "outputSpec": "PNP NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "拡散反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/models/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z2/specification/",
+        "srcNote": "オプテックス・エフエー「Z-ecoシリーズ（Z2）」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z4B10N",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z4B-10N",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-BGS",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "BGS（距離設定型）。検出距離は 5〜100mm（距離を設定できる範囲は 20〜100mm。白紙 100×100mm）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コード式（2m）。IO-Link 対応。IO-Link で使うときの電源は DC18〜30V。取付金具は別売。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 100,
+      "voltage": "DC10-30V",
+      "outputSpec": "NPN NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "距離設定形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z4b/models/",
+        "srcNote": "オプテックス・エフエー「Z4Bシリーズ」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z4b/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z4Bシリーズ」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z4b/specification/",
+        "srcNote": "オプテックス・エフエー「Z4Bシリーズ」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z4B10CN4",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z4B-10CN4",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-BGS",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "BGS（距離設定型）。検出距離は 5〜100mm（距離を設定できる範囲は 20〜100mm。白紙 100×100mm）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コネクタ式（M8・4ピン）で、ケーブルは別売。コネクタの出っ張り 10.3mm は寸法に含まない。IO-Link 対応。IO-Link で使うときの電源は DC18〜30V。取付金具は別売。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 100,
+      "voltage": "DC10-30V",
+      "outputSpec": "NPN NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "距離設定形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z4b/models/",
+        "srcNote": "オプテックス・エフエー「Z4Bシリーズ」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z4b/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z4Bシリーズ」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z4b/specification/",
+        "srcNote": "オプテックス・エフエー「Z4Bシリーズ」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z4B10P",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z4B-10P",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-BGS",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "BGS（距離設定型）。検出距離は 5〜100mm（距離を設定できる範囲は 20〜100mm。白紙 100×100mm）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コード式（2m）。IO-Link 対応。IO-Link で使うときの電源は DC18〜30V。取付金具は別売。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 100,
+      "voltage": "DC10-30V",
+      "outputSpec": "PNP NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "距離設定形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z4b/models/",
+        "srcNote": "オプテックス・エフエー「Z4Bシリーズ」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z4b/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z4Bシリーズ」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z4b/specification/",
+        "srcNote": "オプテックス・エフエー「Z4Bシリーズ」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z4B10CP4",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z4B-10CP4",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-BGS",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "BGS（距離設定型）。検出距離は 5〜100mm（距離を設定できる範囲は 20〜100mm。白紙 100×100mm）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コネクタ式（M8・4ピン）で、ケーブルは別売。コネクタの出っ張り 10.3mm は寸法に含まない。IO-Link 対応。IO-Link で使うときの電源は DC18〜30V。取付金具は別売。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 100,
+      "voltage": "DC10-30V",
+      "outputSpec": "PNP NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "距離設定形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z4b/models/",
+        "srcNote": "オプテックス・エフエー「Z4Bシリーズ」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z4b/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z4Bシリーズ」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z4b/specification/",
+        "srcNote": "オプテックス・エフエー「Z4Bシリーズ」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z4B30N",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z4B-30N",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-BGS",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "BGS（距離設定型）。検出距離は 10〜300mm（距離を設定できる範囲は 50〜300mm。白紙 100×100mm）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コード式（2m）。IO-Link 対応。IO-Link で使うときの電源は DC18〜30V。取付金具は別売。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 300,
+      "voltage": "DC10-30V",
+      "outputSpec": "NPN NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "距離設定形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z4b/models/",
+        "srcNote": "オプテックス・エフエー「Z4Bシリーズ」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z4b/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z4Bシリーズ」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z4b/specification/",
+        "srcNote": "オプテックス・エフエー「Z4Bシリーズ」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z4B30P",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z4B-30P",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-BGS",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "BGS（距離設定型）。検出距離は 10〜300mm（距離を設定できる範囲は 50〜300mm。白紙 100×100mm）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コード式（2m）。IO-Link 対応。IO-Link で使うときの電源は DC18〜30V。取付金具は別売。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 300,
+      "voltage": "DC10-30V",
+      "outputSpec": "PNP NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "距離設定形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z4b/models/",
+        "srcNote": "オプテックス・エフエー「Z4Bシリーズ」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z4b/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z4Bシリーズ」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z4b/specification/",
+        "srcNote": "オプテックス・エフエー「Z4Bシリーズ」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z4B30CN4",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z4B-30CN4",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-BGS",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "BGS（距離設定型）。検出距離は 10〜300mm（距離を設定できる範囲は 50〜300mm。白紙 100×100mm）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コネクタ式（M8・4ピン）で、ケーブルは別売。コネクタの出っ張り 10.3mm は寸法に含まない。IO-Link 対応。IO-Link で使うときの電源は DC18〜30V。取付金具は別売。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 300,
+      "voltage": "DC10-30V",
+      "outputSpec": "NPN NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "距離設定形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z4b/models/",
+        "srcNote": "オプテックス・エフエー「Z4Bシリーズ」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z4b/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z4Bシリーズ」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z4b/specification/",
+        "srcNote": "オプテックス・エフエー「Z4Bシリーズ」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-Z4B30CP4",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "Z4B-30CP4",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "PH-BGS",
+    "dims": {
+      "w": 11,
+      "h": 31,
+      "d": 20
+    },
+    "mounting": "ブラケット取付",
+    "note": "BGS（距離設定型）。検出距離は 10〜300mm（距離を設定できる範囲は 50〜300mm。白紙 100×100mm）。出力の動作（ライトON／ダークON）はスイッチで選ぶ。コネクタ式（M8・4ピン）で、ケーブルは別売。コネクタの出っ張り 10.3mm は寸法に含まない。IO-Link 対応。IO-Link で使うときの電源は DC18〜30V。取付金具は別売。取付穴は 2-M3・ピッチ 25.4mm。",
+    "specs": {
+      "sensingDistanceMM": 300,
+      "voltage": "DC10-30V",
+      "outputSpec": "PNP NO/NC(3線式)",
+      "tempMaxC": 55,
+      "compatGroup": "PH小型アンプ",
+      "detectMethod": "距離設定形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z4b/models/",
+        "srcNote": "オプテックス・エフエー「Z4Bシリーズ」のページの「ラインアップ」の表と、生産終了品の代替表に載っている形名（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z4b/dimensions/",
+        "srcNote": "オプテックス・エフエー「Z4Bシリーズ」のページの「外形寸法図」の本体の図（幅 11・高さ 31・奥行 20、取付穴 2-M3 ピッチ 25.4mm、ケーブル 3芯）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z4b/specification/",
+        "srcNote": "オプテックス・エフエー「Z4Bシリーズ」のページの「仕様」の表（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-ZT1200N",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "ZT-1200N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z3T2500N",
+    "note": "生産終了品（2016年3月末で販売終了）。メーカーの代替表の代替機種は Z3T-2500N。検出距離は 12m。代替は取付金具が別売。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 12000,
+      "outputSpec": "NPN",
+      "detectMethod": "透過形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index62-02.html",
+        "srcNote": "オプテックス・エフエー「Zシリーズ代替表」の行「ZT-1200N → Z3T-2500N」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z/models/",
+        "srcNote": "オプテックス・エフエー「Zシリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-ZT1200P",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "ZT-1200P",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z3T2500P",
+    "note": "生産終了品（2016年3月末で販売終了）。メーカーの代替表の代替機種は Z3T-2500P。検出距離は 12m。代替は取付金具が別売。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 12000,
+      "outputSpec": "PNP",
+      "detectMethod": "透過形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index62-02.html",
+        "srcNote": "オプテックス・エフエー「Zシリーズ代替表」の行「ZT-1200P → Z3T-2500P」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z/models/",
+        "srcNote": "オプテックス・エフエー「Zシリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-ZT1200CN",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "ZT-1200CN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z3T2500CN4",
+    "note": "生産終了品（2016年3月末で販売終了）。メーカーの代替表の代替機種は Z3T-2500CN4。検出距離は 12m。代替は取付金具が別売。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 12000,
+      "outputSpec": "NPN",
+      "detectMethod": "透過形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index62-02.html",
+        "srcNote": "オプテックス・エフエー「Zシリーズ代替表」の行「ZT-1200CN → Z3T-2500CN4」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z/models/",
+        "srcNote": "オプテックス・エフエー「Zシリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-ZT1200CP",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "ZT-1200CP",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z3T2500CP4",
+    "note": "生産終了品（2016年3月末で販売終了）。メーカーの代替表の代替機種は Z3T-2500CP4。検出距離は 12m。代替は取付金具が別売。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 12000,
+      "outputSpec": "PNP",
+      "detectMethod": "透過形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index62-02.html",
+        "srcNote": "オプテックス・エフエー「Zシリーズ代替表」の行「ZT-1200CP → Z3T-2500CP4」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z/models/",
+        "srcNote": "オプテックス・エフエー「Zシリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-ZR350N",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "ZR-350N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z3R400N",
+    "note": "生産終了品（2016年3月末で販売終了）。メーカーの代替表の代替機種は Z3R-400N。検出距離は 0〜3.5m。代替は取付金具と反射ミラーが別売。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 3500,
+      "outputSpec": "NPN",
+      "detectMethod": "回帰反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index62-02.html",
+        "srcNote": "オプテックス・エフエー「Zシリーズ代替表」の行「ZR-350N → Z3R-400N」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z/models/",
+        "srcNote": "オプテックス・エフエー「Zシリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-ZR350P",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "ZR-350P",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z3R400P",
+    "note": "生産終了品（2016年3月末で販売終了）。メーカーの代替表の代替機種は Z3R-400P。検出距離は 0〜3.5m。代替は取付金具と反射ミラーが別売。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 3500,
+      "outputSpec": "PNP",
+      "detectMethod": "回帰反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index62-02.html",
+        "srcNote": "オプテックス・エフエー「Zシリーズ代替表」の行「ZR-350P → Z3R-400P」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z/models/",
+        "srcNote": "オプテックス・エフエー「Zシリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-ZR350CN",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "ZR-350CN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z3R400CN4",
+    "note": "生産終了品（2016年3月末で販売終了）。メーカーの代替表の代替機種は Z3R-400CN4。検出距離は 0〜3.5m。代替は取付金具と反射ミラーが別売。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 3500,
+      "outputSpec": "NPN",
+      "detectMethod": "回帰反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index62-02.html",
+        "srcNote": "オプテックス・エフエー「Zシリーズ代替表」の行「ZR-350CN → Z3R-400CN4」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z/models/",
+        "srcNote": "オプテックス・エフエー「Zシリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-ZR350CP",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "ZR-350CP",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z3R400CP4",
+    "note": "生産終了品（2016年3月末で販売終了）。メーカーの代替表の代替機種は Z3R-400CP4。検出距離は 0〜3.5m。代替は取付金具と反射ミラーが別売。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 3500,
+      "outputSpec": "PNP",
+      "detectMethod": "回帰反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index62-02.html",
+        "srcNote": "オプテックス・エフエー「Zシリーズ代替表」の行「ZR-350CP → Z3R-400CP4」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z/models/",
+        "srcNote": "オプテックス・エフエー「Zシリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-ZD70N",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "ZD-70N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z3D100N",
+    "note": "生産終了品（2016年3月末で販売終了）。メーカーの代替表の代替機種は Z3D-100N。検出距離は 700mm。代替は取付金具が別売。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 700,
+      "outputSpec": "NPN",
+      "detectMethod": "拡散反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index62-02.html",
+        "srcNote": "オプテックス・エフエー「Zシリーズ代替表」の行「ZD-70N → Z3D-100N」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z/models/",
+        "srcNote": "オプテックス・エフエー「Zシリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-ZD70P",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "ZD-70P",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z3D100P",
+    "note": "生産終了品（2016年3月末で販売終了）。メーカーの代替表の代替機種は Z3D-100P。検出距離は 700mm。代替は取付金具が別売。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 700,
+      "outputSpec": "PNP",
+      "detectMethod": "拡散反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index62-02.html",
+        "srcNote": "オプテックス・エフエー「Zシリーズ代替表」の行「ZD-70P → Z3D-100P」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z/models/",
+        "srcNote": "オプテックス・エフエー「Zシリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-ZD70CN",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "ZD-70CN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z3D100CN4",
+    "note": "生産終了品（2016年3月末で販売終了）。メーカーの代替表の代替機種は Z3D-100CN4。検出距離は 700mm。代替は取付金具が別売。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 700,
+      "outputSpec": "NPN",
+      "detectMethod": "拡散反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index62-02.html",
+        "srcNote": "オプテックス・エフエー「Zシリーズ代替表」の行「ZD-70CN → Z3D-100CN4」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z/models/",
+        "srcNote": "オプテックス・エフエー「Zシリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-ZD70CP",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "ZD-70CP",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z3D100CP4",
+    "note": "生産終了品（2016年3月末で販売終了）。メーカーの代替表の代替機種は Z3D-100CP4。検出距離は 700mm。代替は取付金具が別売。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 700,
+      "outputSpec": "PNP",
+      "detectMethod": "拡散反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index62-02.html",
+        "srcNote": "オプテックス・エフエー「Zシリーズ代替表」の行「ZD-70CP → Z3D-100CP4」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z/models/",
+        "srcNote": "オプテックス・エフエー「Zシリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-ZDL09N",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "ZD-L09N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z3DL09N",
+    "note": "生産終了品（2016年3月末で販売終了）。メーカーの代替表の代替機種は Z3D-L09N。検出距離は 10〜90mm。代替は取付金具が別売。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 90,
+      "outputSpec": "NPN",
+      "detectMethod": "限定反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index62-02.html",
+        "srcNote": "オプテックス・エフエー「Zシリーズ代替表」の行「ZD-L09N → Z3D-L09N」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z/models/",
+        "srcNote": "オプテックス・エフエー「Zシリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-ZDL09P",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "ZD-L09P",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z3DL09P",
+    "note": "生産終了品（2016年3月末で販売終了）。メーカーの代替表の代替機種は Z3D-L09P。検出距離は 10〜90mm。代替は取付金具が別売。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 90,
+      "outputSpec": "PNP",
+      "detectMethod": "限定反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index62-02.html",
+        "srcNote": "オプテックス・エフエー「Zシリーズ代替表」の行「ZD-L09P → Z3D-L09P」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z/models/",
+        "srcNote": "オプテックス・エフエー「Zシリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-ZDL09CN",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "ZD-L09CN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z3DL09CN4",
+    "note": "生産終了品（2016年3月末で販売終了）。メーカーの代替表の代替機種は Z3D-L09CN4。検出距離は 10〜90mm。代替は取付金具が別売。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 90,
+      "outputSpec": "NPN",
+      "detectMethod": "限定反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index62-02.html",
+        "srcNote": "オプテックス・エフエー「Zシリーズ代替表」の行「ZD-L09CN → Z3D-L09CN4」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z/models/",
+        "srcNote": "オプテックス・エフエー「Zシリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-ZDL09CP",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "ZD-L09CP",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z3DL09CP4",
+    "note": "生産終了品（2016年3月末で販売終了）。メーカーの代替表の代替機種は Z3D-L09CP4。検出距離は 10〜90mm。代替は取付金具が別売。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 90,
+      "outputSpec": "PNP",
+      "detectMethod": "限定反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index62-02.html",
+        "srcNote": "オプテックス・エフエー「Zシリーズ代替表」の行「ZD-L09CP → Z3D-L09CP4」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z/models/",
+        "srcNote": "オプテックス・エフエー「Zシリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-ZRQ200N",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "ZR-Q200N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z3RQ200N",
+    "note": "生産終了品（2016年3月末で販売終了）。メーカーの代替表の代替機種は Z3R-Q200N。透明体検出形で、検出距離は 0〜2m。代替は取付金具と反射ミラーが別売。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 2000,
+      "outputSpec": "NPN",
+      "detectMethod": "回帰反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index62-02.html",
+        "srcNote": "オプテックス・エフエー「Zシリーズ代替表」の行「ZR-Q200N → Z3R-Q200N」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/zr-q/models/",
+        "srcNote": "オプテックス・エフエー「ZR-Qシリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。検出方式は、表の「反射ミラーV-61使用時」と代替表の「V-61」の注記から回帰反射形とした。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-ZRQ200P",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "ZR-Q200P",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z3RQ200P",
+    "note": "生産終了品（2016年3月末で販売終了）。メーカーの代替表の代替機種は Z3R-Q200P。透明体検出形で、検出距離は 0〜2m。代替は取付金具と反射ミラーが別売。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 2000,
+      "outputSpec": "PNP",
+      "detectMethod": "回帰反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index62-02.html",
+        "srcNote": "オプテックス・エフエー「Zシリーズ代替表」の行「ZR-Q200P → Z3R-Q200P」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/zr-q/models/",
+        "srcNote": "オプテックス・エフエー「ZR-Qシリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。PNP は「型式の後のNがPに変わります」の注記による。検出方式は、表の「反射ミラーV-61使用時」と代替表の「V-61」の注記から回帰反射形とした。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-ZRQ200CN",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "ZR-Q200CN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z3RQ200CN4",
+    "note": "生産終了品（2016年3月末で販売終了）。メーカーの代替表の代替機種は Z3R-Q200CN4。透明体検出形で、検出距離は 0〜2m。代替は取付金具と反射ミラーが別売。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 2000,
+      "outputSpec": "NPN",
+      "detectMethod": "回帰反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index62-02.html",
+        "srcNote": "オプテックス・エフエー「Zシリーズ代替表」の行「ZR-Q200CN → Z3R-Q200CN4」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/zr-q/models/",
+        "srcNote": "オプテックス・エフエー「ZR-Qシリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。検出方式は、表の「反射ミラーV-61使用時」と代替表の「V-61」の注記から回帰反射形とした。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-ZRQ200CP",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "ZR-Q200CP",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z3RQ200CP4",
+    "note": "生産終了品（2016年3月末で販売終了）。メーカーの代替表の代替機種は Z3R-Q200CP4。透明体検出形で、検出距離は 0〜2m。代替は取付金具と反射ミラーが別売。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 2000,
+      "outputSpec": "PNP",
+      "detectMethod": "回帰反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index62-02.html",
+        "srcNote": "オプテックス・エフエー「Zシリーズ代替表」の行「ZR-Q200CP → Z3R-Q200CP4」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/zr-q/models/",
+        "srcNote": "オプテックス・エフエー「ZR-Qシリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。PNP は「型式の後のNがPに変わります」の注記による。検出方式は、表の「反射ミラーV-61使用時」と代替表の「V-61」の注記から回帰反射形とした。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-ZDW20N",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "ZD-W20N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z3DW20N",
+    "note": "生産終了品（2016年3月末で販売終了）。メーカーの代替表の代替機種は Z3D-W20N。広角反射形で、検出距離は 1〜200mm。代替は取付金具が別売。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 200,
+      "outputSpec": "NPN",
+      "detectMethod": "拡散反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index62-02.html",
+        "srcNote": "オプテックス・エフエー「Zシリーズ代替表」の行「ZD-W20N → Z3D-W20N」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z/models/",
+        "srcNote": "オプテックス・エフエー「Zシリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。表の語は「広角反射」。代替の Z3D-W20 の英語の仕様ページでは拡散反射形（Wide angle diffuse reflective）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-ZDW20P",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "ZD-W20P",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z3DW20P",
+    "note": "生産終了品（2016年3月末で販売終了）。メーカーの代替表の代替機種は Z3D-W20P。広角反射形で、検出距離は 1〜200mm。代替は取付金具が別売。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 200,
+      "outputSpec": "PNP",
+      "detectMethod": "拡散反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index62-02.html",
+        "srcNote": "オプテックス・エフエー「Zシリーズ代替表」の行「ZD-W20P → Z3D-W20P」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z/models/",
+        "srcNote": "オプテックス・エフエー「Zシリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。表の語は「広角反射」。代替の Z3D-W20 の英語の仕様ページでは拡散反射形（Wide angle diffuse reflective）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-ZDW20CN",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "ZD-W20CN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z3DW20CN4",
+    "note": "生産終了品（2016年3月末で販売終了）。メーカーの代替表の代替機種は Z3D-W20CN4。広角反射形で、検出距離は 1〜200mm。代替は取付金具が別売。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 200,
+      "outputSpec": "NPN",
+      "detectMethod": "拡散反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index62-02.html",
+        "srcNote": "オプテックス・エフエー「Zシリーズ代替表」の行「ZD-W20CN → Z3D-W20CN4」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z/models/",
+        "srcNote": "オプテックス・エフエー「Zシリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。表の語は「広角反射」。代替の Z3D-W20 の英語の仕様ページでは拡散反射形（Wide angle diffuse reflective）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-ZDW20CP",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "ZD-W20CP",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z3DW20CP4",
+    "note": "生産終了品（2016年3月末で販売終了）。メーカーの代替表の代替機種は Z3D-W20CP4。広角反射形で、検出距離は 1〜200mm。代替は取付金具が別売。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 200,
+      "outputSpec": "PNP",
+      "detectMethod": "拡散反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index62-02.html",
+        "srcNote": "オプテックス・エフエー「Zシリーズ代替表」の行「ZD-W20CP → Z3D-W20CP4」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/z/models/",
+        "srcNote": "オプテックス・エフエー「Zシリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。表の語は「広角反射」。代替の Z3D-W20 の英語の仕様ページでは拡散反射形（Wide angle diffuse reflective）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-S2T1200N",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "S2T-1200N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z2T2000N",
+    "note": "生産終了品（2019年9月末で販売終了）。メーカーの推奨代替機種は Z2T-2000N。検出距離は 12m。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 12000,
+      "outputSpec": "NPN",
+      "detectMethod": "透過形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index121.html",
+        "srcNote": "オプテックス・エフエー光電センサ「S2シリーズ」生産終了のご案内の「推奨代替機種」の表の行「S2T-1200N → Z2T-2000N」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/s2/models/",
+        "srcNote": "オプテックス・エフエー「S2シリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-S2T1200P",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "S2T-1200P",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z2T2000P",
+    "note": "生産終了品（2019年9月末で販売終了）。メーカーの推奨代替機種は Z2T-2000P。検出距離は 12m。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 12000,
+      "outputSpec": "PNP",
+      "detectMethod": "透過形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index121.html",
+        "srcNote": "オプテックス・エフエー光電センサ「S2シリーズ」生産終了のご案内の「推奨代替機種」の表の行「S2T-1200P → Z2T-2000P」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/s2/models/",
+        "srcNote": "オプテックス・エフエー「S2シリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。PNP は「型式の後のNがPに変わります」の注記による。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-S2T1200CN",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "S2T-1200CN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z2T2000CN4",
+    "note": "生産終了品（2019年9月末で販売終了）。メーカーの推奨代替機種は Z2T-2000CN4。検出距離は 12m。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 12000,
+      "outputSpec": "NPN",
+      "detectMethod": "透過形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index121.html",
+        "srcNote": "オプテックス・エフエー光電センサ「S2シリーズ」生産終了のご案内の「推奨代替機種」の表の行「S2T-1200CN → Z2T-2000CN4」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/s2/models/",
+        "srcNote": "オプテックス・エフエー「S2シリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-S2T1200CP",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "S2T-1200CP",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z2T2000CP4",
+    "note": "生産終了品（2019年9月末で販売終了）。メーカーの推奨代替機種は Z2T-2000CP4。検出距離は 12m。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 12000,
+      "outputSpec": "PNP",
+      "detectMethod": "透過形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index121.html",
+        "srcNote": "オプテックス・エフエー光電センサ「S2シリーズ」生産終了のご案内の「推奨代替機種」の表の行「S2T-1200CP → Z2T-2000CP4」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/s2/models/",
+        "srcNote": "オプテックス・エフエー「S2シリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。PNP は「型式の後のNがPに変わります」の注記による。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-S2T1200ND",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "S2T-1200N/D",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z2T2000N",
+    "note": "生産終了品（2019年9月末で販売終了）。メーカーの推奨代替機種は Z2T-2000N。末尾の「/D」が何の違いかは資料に書かれていない。旧形の仕様・寸法は公式のページに無いので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index121.html",
+        "srcNote": "オプテックス・エフエー光電センサ「S2シリーズ」生産終了のご案内の「推奨代替機種」の表の行「S2T-1200N/D → Z2T-2000N」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-S2T1200PD",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "S2T-1200P/D",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z2T2000P",
+    "note": "生産終了品（2019年9月末で販売終了）。メーカーの推奨代替機種は Z2T-2000P。末尾の「/D」が何の違いかは資料に書かれていない。旧形の仕様・寸法は公式のページに無いので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index121.html",
+        "srcNote": "オプテックス・エフエー光電センサ「S2シリーズ」生産終了のご案内の「推奨代替機種」の表の行「S2T-1200P/D → Z2T-2000P」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-S2T1200NIR",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "S2T-1200NIR",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "生産終了品（2019年9月末で販売終了）。メーカーの推奨代替機種は Z2T-2000NIR。この形の仕様が公式のページで確かめられないので、後継の表示は付けていない。旧形の仕様・寸法は公式のページに無いので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index121.html",
+        "srcNote": "オプテックス・エフエー光電センサ「S2シリーズ」生産終了のご案内の「推奨代替機種」の表の行「S2T-1200NIR → Z2T-2000NIR」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-S2R350N",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "S2R-350N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z2R400N",
+    "note": "生産終了品（2019年9月末で販売終了）。メーカーの推奨代替機種は Z2R-400N。検出距離は 0.01〜3.5m。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 3500,
+      "outputSpec": "NPN",
+      "detectMethod": "回帰反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index121.html",
+        "srcNote": "オプテックス・エフエー光電センサ「S2シリーズ」生産終了のご案内の「推奨代替機種」の表の行「S2R-350N → Z2R-400N」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/s2/models/",
+        "srcNote": "オプテックス・エフエー「S2シリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-S2R350P",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "S2R-350P",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z2R400P",
+    "note": "生産終了品（2019年9月末で販売終了）。メーカーの推奨代替機種は Z2R-400P。検出距離は 0.01〜3.5m。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 3500,
+      "outputSpec": "PNP",
+      "detectMethod": "回帰反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index121.html",
+        "srcNote": "オプテックス・エフエー光電センサ「S2シリーズ」生産終了のご案内の「推奨代替機種」の表の行「S2R-350P → Z2R-400P」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/s2/models/",
+        "srcNote": "オプテックス・エフエー「S2シリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。PNP は「型式の後のNがPに変わります」の注記による。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-S2R350CN",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "S2R-350CN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z2R400CN4",
+    "note": "生産終了品（2019年9月末で販売終了）。メーカーの推奨代替機種は Z2R-400CN4。検出距離は 0.01〜3.5m。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 3500,
+      "outputSpec": "NPN",
+      "detectMethod": "回帰反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index121.html",
+        "srcNote": "オプテックス・エフエー光電センサ「S2シリーズ」生産終了のご案内の「推奨代替機種」の表の行「S2R-350CN → Z2R-400CN4」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/s2/models/",
+        "srcNote": "オプテックス・エフエー「S2シリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-S2R350CP",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "S2R-350CP",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z2R400CP4",
+    "note": "生産終了品（2019年9月末で販売終了）。メーカーの推奨代替機種は Z2R-400CP4。検出距離は 0.01〜3.5m。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 3500,
+      "outputSpec": "PNP",
+      "detectMethod": "回帰反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index121.html",
+        "srcNote": "オプテックス・エフエー光電センサ「S2シリーズ」生産終了のご案内の「推奨代替機種」の表の行「S2R-350CP → Z2R-400CP4」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/s2/models/",
+        "srcNote": "オプテックス・エフエー「S2シリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。PNP は「型式の後のNがPに変わります」の注記による。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-S2R350ND",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "S2R-350N/D",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z2R400N",
+    "note": "生産終了品（2019年9月末で販売終了）。メーカーの推奨代替機種は Z2R-400N。末尾の「/D」が何の違いかは資料に書かれていない。旧形の仕様・寸法は公式のページに無いので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index121.html",
+        "srcNote": "オプテックス・エフエー光電センサ「S2シリーズ」生産終了のご案内の「推奨代替機種」の表の行「S2R-350N/D → Z2R-400N」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-S2R350PD",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "S2R-350P/D",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z2R400P",
+    "note": "生産終了品（2019年9月末で販売終了）。メーカーの推奨代替機種は Z2R-400P。末尾の「/D」が何の違いかは資料に書かれていない。旧形の仕様・寸法は公式のページに無いので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index121.html",
+        "srcNote": "オプテックス・エフエー光電センサ「S2シリーズ」生産終了のご案内の「推奨代替機種」の表の行「S2R-350P/D → Z2R-400P」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-S2D80N",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "S2D-80N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z2D80N",
+    "note": "生産終了品（2019年9月末で販売終了）。メーカーの推奨代替機種は Z2D-80N。検出距離は 0〜800mm。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 800,
+      "outputSpec": "NPN",
+      "detectMethod": "拡散反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index121.html",
+        "srcNote": "オプテックス・エフエー光電センサ「S2シリーズ」生産終了のご案内の「推奨代替機種」の表の行「S2D-80N → Z2D-80N」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/s2/models/",
+        "srcNote": "オプテックス・エフエー「S2シリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-S2D80P",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "S2D-80P",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z2D80P",
+    "note": "生産終了品（2019年9月末で販売終了）。メーカーの推奨代替機種は Z2D-80P。検出距離は 0〜800mm。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 800,
+      "outputSpec": "PNP",
+      "detectMethod": "拡散反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index121.html",
+        "srcNote": "オプテックス・エフエー光電センサ「S2シリーズ」生産終了のご案内の「推奨代替機種」の表の行「S2D-80P → Z2D-80P」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/s2/models/",
+        "srcNote": "オプテックス・エフエー「S2シリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。PNP は「型式の後のNがPに変わります」の注記による。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-S2D80CN",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "S2D-80CN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z2D80CN4",
+    "note": "生産終了品（2019年9月末で販売終了）。メーカーの推奨代替機種は Z2D-80CN4。検出距離は 0〜800mm。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 800,
+      "outputSpec": "NPN",
+      "detectMethod": "拡散反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index121.html",
+        "srcNote": "オプテックス・エフエー光電センサ「S2シリーズ」生産終了のご案内の「推奨代替機種」の表の行「S2D-80CN → Z2D-80CN4」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/s2/models/",
+        "srcNote": "オプテックス・エフエー「S2シリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-S2D80CP",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "S2D-80CP",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z2D80CP4",
+    "note": "生産終了品（2019年9月末で販売終了）。メーカーの推奨代替機種は Z2D-80CP4。検出距離は 0〜800mm。旧形の電源電圧・配線・寸法・取付穴は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "sensingDistanceMM": 800,
+      "outputSpec": "PNP",
+      "detectMethod": "拡散反射形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index121.html",
+        "srcNote": "オプテックス・エフエー光電センサ「S2シリーズ」生産終了のご案内の「推奨代替機種」の表の行「S2D-80CP → Z2D-80CP4」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/s2/models/",
+        "srcNote": "オプテックス・エフエー「S2シリーズ」のページの「ラインアップ」の表の検出方式・検出距離・出力の種類（2026-12-20 に読んだ）。PNP は「型式の後のNがPに変わります」の注記による。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-S2D80NIR",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "S2D-80NIR",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "生産終了品（2019年9月末で販売終了）。メーカーの推奨代替機種は Z2D-80N-F04。この形の仕様が公式のページで確かめられないので、後継の表示は付けていない。旧形の仕様・寸法は公式のページに無いので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index121.html",
+        "srcNote": "オプテックス・エフエー光電センサ「S2シリーズ」生産終了のご案内の「推奨代替機種」の表の行「S2D-80NIR → Z2D-80N-F04」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-S2D80CNIR",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "S2D-80CNIR",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "生産終了品（2019年9月末で販売終了）。メーカーの推奨代替機種の欄は「無し（Z2D-80N-F04）」。代替が「無し」なので、後継の表示は付けていない。旧形の仕様・寸法は公式のページに無いので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index121.html",
+        "srcNote": "オプテックス・エフエー光電センサ「S2シリーズ」生産終了のご案内の「推奨代替機種」の表の行「S2D-80CNIR → 無し（Z2D-80N-F04）」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-S2D80PIR",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "S2D-80PIR",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "生産終了品（2019年9月末で販売終了）。メーカーの推奨代替機種は Z2D-80P-F05。この形の仕様が公式のページで確かめられないので、後継の表示は付けていない。旧形の仕様・寸法は公式のページに無いので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index121.html",
+        "srcNote": "オプテックス・エフエー光電センサ「S2シリーズ」生産終了のご案内の「推奨代替機種」の表の行「S2D-80PIR → Z2D-80P-F05」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-S2D80CPIR",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "S2D-80CPIR",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "生産終了品（2019年9月末で販売終了）。メーカーの推奨代替機種の欄は「無し（Z2D-80P-F05）」。代替が「無し」なので、後継の表示は付けていない。旧形の仕様・寸法は公式のページに無いので持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index121.html",
+        "srcNote": "オプテックス・エフエー光電センサ「S2シリーズ」生産終了のご案内の「推奨代替機種」の表の行「S2D-80CPIR → 無し（Z2D-80P-F05）」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-BGS10N",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "BGS-10N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z4B10N",
+    "dims": {
+      "w": 15,
+      "h": 42,
+      "d": 32
+    },
+    "mounting": "ブラケット取付",
+    "note": "生産終了品（最終出荷の受付は2022年12月末まで、販売は在庫が無くなり次第終了）。メーカーの推奨代替機種は Z4B-10N。検出距離は 0〜100mm（白紙）。代替とは外形と取付穴の位置が違う（旧形は幅 15・高さ 42・奥行 32mm、代替は幅 11・高さ 31・奥行 20mm。取付穴のピッチはどちらも 25.4mm）。ライトON／ダークON は、旧形は白線（コネクタは2番ピン）のつなぎ方、代替は本体のスイッチで選ぶ。",
+    "specs": {
+      "sensingDistanceMM": 100,
+      "voltage": "DC10-30V",
+      "outputSpec": "NPN NO/NC(4芯)",
+      "tempMaxC": 55,
+      "detectMethod": "距離設定形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index172220221.html",
+        "srcNote": "オプテックス・エフエー光電センサ「BGSシリーズ」生産終了のご案内の「推奨代替機種」の表の行「BGS-10N → Z4B-10N」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/bgs/dimensions/",
+        "srcNote": "オプテックス・エフエー「BGSシリーズ」のページの「外形寸法図」の本体の図（幅 15・高さ 42・奥行 32、取付穴 2-φ3.2 ピッチ 25.4mm）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/bgs/specification/",
+        "srcNote": "オプテックス・エフエー「BGSシリーズ」のページの「仕様」の表。検出距離は白紙の値。線の数と色は同じシリーズの「外形寸法図」「回路図」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-BGS10CN",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "BGS-10CN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z4B10CN4",
+    "dims": {
+      "w": 15,
+      "h": 42,
+      "d": 32
+    },
+    "mounting": "ブラケット取付",
+    "note": "生産終了品（最終出荷の受付は2022年12月末まで、販売は在庫が無くなり次第終了）。メーカーの推奨代替機種は Z4B-10CN4。検出距離は 0〜100mm（白紙）。代替とは外形と取付穴の位置が違う（旧形は幅 15・高さ 42・奥行 32mm、代替は幅 11・高さ 31・奥行 20mm。取付穴のピッチはどちらも 25.4mm）。ライトON／ダークON は、旧形は白線（コネクタは2番ピン）のつなぎ方、代替は本体のスイッチで選ぶ。",
+    "specs": {
+      "sensingDistanceMM": 100,
+      "voltage": "DC10-30V",
+      "outputSpec": "NPN NO/NC(4芯)",
+      "tempMaxC": 55,
+      "detectMethod": "距離設定形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index172220221.html",
+        "srcNote": "オプテックス・エフエー光電センサ「BGSシリーズ」生産終了のご案内の「推奨代替機種」の表の行「BGS-10CN → Z4B-10CN4」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/bgs/dimensions/",
+        "srcNote": "オプテックス・エフエー「BGSシリーズ」のページの「外形寸法図」の本体の図（幅 15・高さ 42・奥行 32、取付穴 2-φ3.2 ピッチ 25.4mm）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/bgs/specification/",
+        "srcNote": "オプテックス・エフエー「BGSシリーズ」のページの「仕様」の表。検出距離は白紙の値。線の数と色は同じシリーズの「外形寸法図」「回路図」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-BGS10P",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "BGS-10P",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z4B10P",
+    "dims": {
+      "w": 15,
+      "h": 42,
+      "d": 32
+    },
+    "mounting": "ブラケット取付",
+    "note": "生産終了品（最終出荷の受付は2022年12月末まで、販売は在庫が無くなり次第終了）。メーカーの推奨代替機種は Z4B-10P。検出距離は 0〜100mm（白紙）。代替とは外形と取付穴の位置が違う（旧形は幅 15・高さ 42・奥行 32mm、代替は幅 11・高さ 31・奥行 20mm。取付穴のピッチはどちらも 25.4mm）。ライトON／ダークON は、旧形は白線（コネクタは2番ピン）のつなぎ方、代替は本体のスイッチで選ぶ。",
+    "specs": {
+      "sensingDistanceMM": 100,
+      "voltage": "DC10-30V",
+      "outputSpec": "PNP NO/NC(4芯)",
+      "tempMaxC": 55,
+      "detectMethod": "距離設定形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index172220221.html",
+        "srcNote": "オプテックス・エフエー光電センサ「BGSシリーズ」生産終了のご案内の「推奨代替機種」の表の行「BGS-10P → Z4B-10P」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/bgs/dimensions/",
+        "srcNote": "オプテックス・エフエー「BGSシリーズ」のページの「外形寸法図」の本体の図（幅 15・高さ 42・奥行 32、取付穴 2-φ3.2 ピッチ 25.4mm）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/bgs/specification/",
+        "srcNote": "オプテックス・エフエー「BGSシリーズ」のページの「仕様」の表。検出距離は白紙の値。線の数と色は同じシリーズの「外形寸法図」「回路図」（2026-12-20 に読んだ）。PNP は「型式の後のNがPに変わります」の注記による。回路図に PNP 出力タイプがある。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-BGS10CP",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "BGS-10CP",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z4B10CP4",
+    "dims": {
+      "w": 15,
+      "h": 42,
+      "d": 32
+    },
+    "mounting": "ブラケット取付",
+    "note": "生産終了品（最終出荷の受付は2022年12月末まで、販売は在庫が無くなり次第終了）。メーカーの推奨代替機種は Z4B-10CP4。検出距離は 0〜100mm（白紙）。代替とは外形と取付穴の位置が違う（旧形は幅 15・高さ 42・奥行 32mm、代替は幅 11・高さ 31・奥行 20mm。取付穴のピッチはどちらも 25.4mm）。ライトON／ダークON は、旧形は白線（コネクタは2番ピン）のつなぎ方、代替は本体のスイッチで選ぶ。",
+    "specs": {
+      "sensingDistanceMM": 100,
+      "voltage": "DC10-30V",
+      "outputSpec": "PNP NO/NC(4芯)",
+      "tempMaxC": 55,
+      "detectMethod": "距離設定形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index172220221.html",
+        "srcNote": "オプテックス・エフエー光電センサ「BGSシリーズ」生産終了のご案内の「推奨代替機種」の表の行「BGS-10CP → Z4B-10CP4」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/bgs/dimensions/",
+        "srcNote": "オプテックス・エフエー「BGSシリーズ」のページの「外形寸法図」の本体の図（幅 15・高さ 42・奥行 32、取付穴 2-φ3.2 ピッチ 25.4mm）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/bgs/specification/",
+        "srcNote": "オプテックス・エフエー「BGSシリーズ」のページの「仕様」の表。検出距離は白紙の値。線の数と色は同じシリーズの「外形寸法図」「回路図」（2026-12-20 に読んだ）。PNP は「型式の後のNがPに変わります」の注記による。回路図に PNP 出力タイプがある。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-BGS20N",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "BGS-20N",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z4B30N",
+    "dims": {
+      "w": 15,
+      "h": 42,
+      "d": 32
+    },
+    "mounting": "ブラケット取付",
+    "note": "生産終了品（最終出荷の受付は2022年12月末まで、販売は在庫が無くなり次第終了）。メーカーの推奨代替機種は Z4B-30N。検出距離は 0〜180mm（白紙）。代替とは外形と取付穴の位置が違う（旧形は幅 15・高さ 42・奥行 32mm、代替は幅 11・高さ 31・奥行 20mm。取付穴のピッチはどちらも 25.4mm）。ライトON／ダークON は、旧形は白線（コネクタは2番ピン）のつなぎ方、代替は本体のスイッチで選ぶ。代替の Z4B-30N は検出距離が 300mm と長い。",
+    "specs": {
+      "sensingDistanceMM": 180,
+      "voltage": "DC10-30V",
+      "outputSpec": "NPN NO/NC(4芯)",
+      "tempMaxC": 55,
+      "detectMethod": "距離設定形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index172220221.html",
+        "srcNote": "オプテックス・エフエー光電センサ「BGSシリーズ」生産終了のご案内の「推奨代替機種」の表の行「BGS-20N → Z4B-30N」（2026-12-20 に読んだ）。同社の BGS-20N の製品ページ（https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/bgs/bgs-20n/）にも「推奨代替製品 Z4B-30N」とある。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/bgs/dimensions/",
+        "srcNote": "オプテックス・エフエー「BGSシリーズ」のページの「外形寸法図」の本体の図（幅 15・高さ 42・奥行 32、取付穴 2-φ3.2 ピッチ 25.4mm）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/bgs/specification/",
+        "srcNote": "オプテックス・エフエー「BGSシリーズ」のページの「仕様」の表。検出距離は白紙の値。線の数と色は同じシリーズの「外形寸法図」「回路図」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-BGS30P",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "BGS-30P",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z4B30P",
+    "dims": {
+      "w": 15,
+      "h": 42,
+      "d": 32
+    },
+    "mounting": "ブラケット取付",
+    "note": "生産終了品（最終出荷の受付は2022年12月末まで、販売は在庫が無くなり次第終了）。メーカーの推奨代替機種は Z4B-30P。検出距離は 0〜300mm（白紙）。代替とは外形と取付穴の位置が違う（旧形は幅 15・高さ 42・奥行 32mm、代替は幅 11・高さ 31・奥行 20mm。取付穴のピッチはどちらも 25.4mm）。ライトON／ダークON は、旧形は白線（コネクタは2番ピン）のつなぎ方、代替は本体のスイッチで選ぶ。",
+    "specs": {
+      "sensingDistanceMM": 300,
+      "voltage": "DC10-30V",
+      "outputSpec": "PNP NO/NC(4芯)",
+      "tempMaxC": 55,
+      "detectMethod": "距離設定形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index172220221.html",
+        "srcNote": "オプテックス・エフエー光電センサ「BGSシリーズ」生産終了のご案内の「推奨代替機種」の表の行「BGS-30P → Z4B-30P」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/bgs/dimensions/",
+        "srcNote": "オプテックス・エフエー「BGSシリーズ」のページの「外形寸法図」の本体の図（幅 15・高さ 42・奥行 32、取付穴 2-φ3.2 ピッチ 25.4mm）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/bgs/specification/",
+        "srcNote": "オプテックス・エフエー「BGSシリーズ」のページの「仕様」の表。検出距離は白紙の値。線の数と色は同じシリーズの「外形寸法図」「回路図」（2026-12-20 に読んだ）。PNP は「型式の後のNがPに変わります」の注記による。回路図に PNP 出力タイプがある。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-BGS30CN",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "BGS-30CN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z4B30CN4",
+    "dims": {
+      "w": 15,
+      "h": 42,
+      "d": 32
+    },
+    "mounting": "ブラケット取付",
+    "note": "生産終了品（最終出荷の受付は2022年12月末まで、販売は在庫が無くなり次第終了）。メーカーの推奨代替機種は Z4B-30CN4。検出距離は 0〜300mm（白紙）。代替とは外形と取付穴の位置が違う（旧形は幅 15・高さ 42・奥行 32mm、代替は幅 11・高さ 31・奥行 20mm。取付穴のピッチはどちらも 25.4mm）。ライトON／ダークON は、旧形は白線（コネクタは2番ピン）のつなぎ方、代替は本体のスイッチで選ぶ。",
+    "specs": {
+      "sensingDistanceMM": 300,
+      "voltage": "DC10-30V",
+      "outputSpec": "NPN NO/NC(4芯)",
+      "tempMaxC": 55,
+      "detectMethod": "距離設定形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index172220221.html",
+        "srcNote": "オプテックス・エフエー光電センサ「BGSシリーズ」生産終了のご案内の「推奨代替機種」の表の行「BGS-30CN → Z4B-30CN4」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/bgs/dimensions/",
+        "srcNote": "オプテックス・エフエー「BGSシリーズ」のページの「外形寸法図」の本体の図（幅 15・高さ 42・奥行 32、取付穴 2-φ3.2 ピッチ 25.4mm）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/bgs/specification/",
+        "srcNote": "オプテックス・エフエー「BGSシリーズ」のページの「仕様」の表。検出距離は白紙の値。線の数と色は同じシリーズの「外形寸法図」「回路図」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-BGS30CP",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "BGS-30CP",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-Z4B30CP4",
+    "dims": {
+      "w": 15,
+      "h": 42,
+      "d": 32
+    },
+    "mounting": "ブラケット取付",
+    "note": "生産終了品（最終出荷の受付は2022年12月末まで、販売は在庫が無くなり次第終了）。メーカーの推奨代替機種は Z4B-30CP4。検出距離は 0〜300mm（白紙）。代替とは外形と取付穴の位置が違う（旧形は幅 15・高さ 42・奥行 32mm、代替は幅 11・高さ 31・奥行 20mm。取付穴のピッチはどちらも 25.4mm）。ライトON／ダークON は、旧形は白線（コネクタは2番ピン）のつなぎ方、代替は本体のスイッチで選ぶ。",
+    "specs": {
+      "sensingDistanceMM": 300,
+      "voltage": "DC10-30V",
+      "outputSpec": "PNP NO/NC(4芯)",
+      "tempMaxC": 55,
+      "detectMethod": "距離設定形"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index172220221.html",
+        "srcNote": "オプテックス・エフエー光電センサ「BGSシリーズ」生産終了のご案内の「推奨代替機種」の表の行「BGS-30CP → Z4B-30CP4」（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/bgs/dimensions/",
+        "srcNote": "オプテックス・エフエー「BGSシリーズ」のページの「外形寸法図」の本体の図（幅 15・高さ 42・奥行 32、取付穴 2-φ3.2 ピッチ 25.4mm）。単位 mm（2026-12-20 に読んだ）。",
+        "checkedAt": "2026-12-20"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/photoelectric-sensors/built-in-amplifier-photoelectric-sensors/bgs/specification/",
+        "srcNote": "オプテックス・エフエー「BGSシリーズ」のページの「仕様」の表。検出距離は白紙の値。線の数と色は同じシリーズの「外形寸法図」「回路図」（2026-12-20 に読んだ）。PNP は「型式の後のNがPに変わります」の注記による。回路図に PNP 出力タイプがある。",
+        "checkedAt": "2026-12-20"
+      }
+    }
   }
 ]
