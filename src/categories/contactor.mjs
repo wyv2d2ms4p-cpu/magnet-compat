@@ -76,9 +76,14 @@ function baseEnrich(a, m) {
   };
 }
 
+/** 電磁接触器と電磁開閉器の候補の並び順。使うのはこの2カテゴリだけ。 */
 function baseRank(a, b) {
   return (
     preferTrue(a.isSuccessor, b.isSuccessor) ||
+    // 発売中を生産終了より先に（D120 追記28。サーボの追記25 と同じ）。生産終了品は電流が同じでも新規には
+    // 買えないので、電流・容量の近さより前に見る。隠さずに後ろへ回すのは、現場に在庫や取り外し品が
+    // 残っていることがあるため。印の無い型式は発売中の側に並ぶ
+    preferTrue(!a.discontinued, !b.discontinued) ||
     ascending(a.currentDiff, b.currentDiff) ||
     ascending(a.powerDiff, b.powerDiff) ||
     preferTrue(a.mountingMatch, b.mountingMatch) ||
