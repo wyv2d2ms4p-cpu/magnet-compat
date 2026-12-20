@@ -1511,12 +1511,11 @@ const FUJI_SC_ALTERNATIVES = {
     TR-12NH@160-450→TR-N12H TR-14NH@240-600→TR-N14H`,
 };
 /**
- * 表の値と違う値を持っている登録済みの型式と、その値（定格電流・適用モータ容量か、整定範囲の下・上）。
+ * 表の値と違う値を持っている登録済みの型式と、その値（定格電流・適用モータ容量）。
  * 値を見ずに飛ばすと、黙って別の値に変わっても気づけないので、今の値と一致することまで見る。
  * SC-2SN・SC-6N は銘板の値（D105。2SN は IEC の 52A、6N は電流の表記なし）。
- * TR-N2 は移行元の値（54A は C25030a の 4〜42A と違う。直すかは依頼者の判断待ち）。
  */
-const FUJI_SC_OTHER_VALUES = { 'SC-2SN': [52, 11], 'SC-6N': [undefined, 30], 'TR-N2': [4, 54] };
+const FUJI_SC_OTHER_VALUES = { 'SC-2SN': [52, 11], 'SC-6N': [undefined, 30] };
 const fujiScRows = Object.values(FUJI_SC_ALTERNATIVES).flatMap((s) => s.trim().split(/\s+/)).map((s) => {
   const m = s.match(/^([^@!→]+)(?:@([\d.]+)[/-]([\d.]+)|(!))?→(.+)$/);
   if (!m) throw new Error(`FUJI_SC_ALTERNATIVES: 読めない書き方「${s}」`);
