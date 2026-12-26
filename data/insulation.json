@@ -12848,6 +12848,37 @@
     }
   },
   {
+    "id": "ISO_MTT_MS3817",
+    "category": "insulation",
+    "maker": "エムティティ",
+    "model": "MS3817",
+    "series": "MS3800シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：開平演算機能付2線式伝送器入力モジュール（エムティティの製品ページの表記）。MS3717 はメーカーの推奨品で、専用ソケットに替える。19インチ多連ベース取付の代替は表に無い。最終受注 2024年3月29日、最終出荷 2024年9月30日。",
+    "specs": {
+      "altSeries": "MS3717"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://mtt.co.jp/wp/wp-content/uploads/MS3800series_eol2.pdf",
+        "srcNote": "エムティティ「絶縁信号変換器 MS3800 シリーズ 販売終了のお知らせ」（MTT-230601、2023年6月1日）p.3 付表「販売終了機種／代替機種対応表」の行「MS3817」。機種の記号だけで、入力・出力・電源のコードは付いていない。同じ案内の p.1 に「多連ベース取付タイプ 絶縁1出力信号変換器」とある。品名は、案内では p.1 も付表も「開閉演算機能付き2線式伝送器入力モジュール」だが、製品ページ（https://mtt.co.jp/?s=MS3817）の品名は「開平演算機能付2線式伝送器入力モジュール」で、説明文も「開平演算処理を行い」なので、製品ページの品名を採った。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://mtt.co.jp/wp/wp-content/uploads/MS3800series_eol2.pdf",
+        "srcNote": "エムティティ「絶縁信号変換器 MS3800 シリーズ 販売終了のお知らせ」（MTT-230601、2023年6月1日）p.3 付表「販売終了機種／代替機種対応表」の行「MS3817」。代替の記号は表の表記のまま（推奨品を先に、複数は「 / 」で区切った）。最終受注・最終出荷の期日は同じ案内の「終了スケジュール」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
     "id": "ISO_MTT_MS3820",
     "category": "insulation",
     "maker": "エムティティ",
@@ -13831,6 +13862,35 @@
         "state": "verified",
         "srcUrl": "https://mtt.co.jp/wp/wp-content/uploads/MTT-220913.pdf",
         "srcNote": "エムティティ「絶縁信号変換器 MS2300 シリーズおよび MS4000 シリーズ 販売終了のお知らせ」（MTT-220913、2022年9月13日）p.4 付表「販売終了機種／代替機種対応表」の行「MS2311」。代替の記号は表の表記のまま（推奨品を先に、複数は「 / 」で区切った）。最終受注・最終出荷の期日は同じ案内の「終了スケジュール」。",
+        "checkedAt": "2026-12-20"
+      }
+    }
+  },
+  {
+    "id": "ISO_MTT_MS2311A",
+    "category": "insulation",
+    "maker": "エムティティ",
+    "model": "MS2311A",
+    "series": "MS2300シリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：スローパルス分周器（エムティティの製品ページの表記）。代替機種の案内は無い。MS2311（末尾の A なし）とは別の機種で、MS2311 の代替の MS3711 は、この機種の代替としては案内されていない。最終受注 2023年3月31日、最終出荷 2023年9月29日。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://mtt.co.jp/wp/wp-content/uploads/MTT-220913.pdf",
+        "srcNote": "エムティティ「絶縁信号変換器 MS2300 シリーズおよび MS4000 シリーズ 販売終了のお知らせ」（MTT-220913、2022年9月13日）p.4 付表「販売終了機種／代替機種対応表」の行「MS2311A」。機種の記号だけで、入力・出力・電源のコードは付いていない。品名は同じ案内の中で食い違い、p.1 の一覧は「スローパルス分周器」、p.4 の付表は「スルーパルス分周器」。製品ページ（https://mtt.co.jp/?s=MS2311A）の品名が「スローパルス分周器」なので、こちらを採った。",
+        "checkedAt": "2026-12-20"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://mtt.co.jp/wp/wp-content/uploads/MTT-220913.pdf",
+        "srcNote": "エムティティ「絶縁信号変換器 MS2300 シリーズおよび MS4000 シリーズ 販売終了のお知らせ」（MTT-220913、2022年9月13日）p.4 付表「販売終了機種／代替機種対応表」の行「MS2311A」。代替機種の欄は「－」。製品ページ（https://mtt.co.jp/?s=MS2311A）にも「後継機種：なし」とある。最終受注・最終出荷の期日は同じ案内による。",
         "checkedAt": "2026-12-20"
       }
     }
