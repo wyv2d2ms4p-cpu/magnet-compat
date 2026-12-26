@@ -701,6 +701,9 @@ export const MIGRATED_VALUE_FIXES = (() => {
     ...range('MIT-THT18KP', 'THERMAL_TH-T18KP_4158', [0.12, 15], [0.1, 18]),
     ...range('MIT-THT25', 'THERMAL_TH-T25_4160', [0.24, 22], [0.2, 26]),
     ...range('MIT-THT25KP', 'THERMAL_TH-T25KP_4162', [0.24, 22], [0.2, 26]),
+    // 富士電機 TR-N2。生産終了のお知らせ（Rep No.C25030a）の添付資料4（PDF p.10）のヒートエレメント定格は 4-6〜32-42A。
+    // 移行元の 54A は表に無い値で、範囲の重なりが広く出て、TH-N120（34〜100A）などの候補に並んでいた。下限の 4 は表と同じなので宣言しない
+    { id: 'FUJI-TRN2', key: 'rangeMax', from: 54, to: 42, srcUrl: 'https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C25030a.pdf', decision: 'D120 追記37' },
     ...panasonic('PANA-GX8M', 'proximity/gx', [
       ['ratedA', 1.5, 1],
       ['voltage', 'DC12-24V', 'DC10-30V'],

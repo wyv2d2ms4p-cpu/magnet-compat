@@ -1,5 +1,5 @@
 /**
- * オプテックス・エフエーの生産終了品（光電センサ Z・S2・BGS シリーズ）と、その代替（Z3・Z2・Z4B）の検査。
+ * オプテックス・エフエーの生産終了品（光電センサ Z・S2・BGS シリーズ、ファイバアンプ JRF・BIF）と、その代替（Z3・Z2・Z4B、D4RF・D4IF）の検査。
  *
  * 公式の代替表と仕様の表をここに書き写し、data と両向きで突き合わせる。data から作らないのは、`successorId` の書き換え・
  * 表に無い形の追加・値のずれを食い違いとして落とすため（`tools/test-takex-hokuyo-sensors.mjs` と同じ考え）。
@@ -56,7 +56,20 @@ const PAIRS = {
     BGS-10N→Z4B-10N   BGS-10CN→Z4B-10CN4   BGS-10P→Z4B-10P     BGS-10CP→Z4B-10CP4
     BGS-20N→Z4B-30N   BGS-30P→Z4B-30P      BGS-30CN→Z4B-30CN4  BGS-30CP→Z4B-30CP4`,
 };
-const pairs = Object.values(PAIRS).flatMap((t) => t.trim().split(/\s+/).map((p) => p.split('→')));
+const photoPairs = Object.values(PAIRS).flatMap((t) => t.trim().split(/\s+/).map((p) => p.split('→')));
+
+/**
+ * ファイバアンプ JRF・BIF の、型式ごとの製品ページの「推奨代替製品」の書き写し（2026-12-26 に読んだ）。
+ * 公式のページが型式ごとに今の代替（D4RF・D4IF）を名指ししている行だけ。JRF・BIF → D3RF・D3IF → D4RF・D4IF と
+ * 2段の表をつないで作った対応は入れない（つなぎ目の型式の選び方を公式が示していないため）。
+ * 型式のページが無い JRF-NC・PNP 品（N を P に替えた形名）は、形名の規則から作らないので、ここに無い。
+ */
+const FIBER_PAIRS = [
+  ['JRF-N', 'D4RF-T'],     // .../fiber-optic-sensors/jrf/jrf-n/
+  ['BIF-WN', 'D4IF-T'],    // .../fiber-optic-sensors/brf/bif-wn/
+  ['BIF-CWN', 'D4IF-TC4'], // .../fiber-optic-sensors/brf/bif-cwn/
+];
+const pairs = [...photoPairs, ...FIBER_PAIRS];
 /** 代替が「無し」か、代替の仕様が公式のページで確かめられない行。後継を付けない。 */
 const NO_SUCCESSOR = ['S2T-1200NIR', 'S2D-80NIR', 'S2D-80CNIR', 'S2D-80PIR', 'S2D-80CPIR'];
 
@@ -86,16 +99,20 @@ const find = (model) => optex.find((d) => d.model === model);
 const candidates = (m) => computeCompatibles(m, getCategory(m.category));
 const polarity = (model) => ({ N: 'NPN', P: 'PNP' })[/\dC?([NP])4?$/.exec(model)?.[1]];
 const rowOf = (rows, model) => rows.find(([head]) => model.startsWith(head) && /^C?[NP]4?$/.test(model.slice(head.length)));
-const olds = pairs.map(([from]) => from);
-const news = [...new Set(pairs.filter(([from]) => !NO_SUCCESSOR.includes(from)).map(([, to]) => to))];
+const fiberOlds = FIBER_PAIRS.map(([from]) => from);
+const fiberNews = FIBER_PAIRS.map(([, to]) => to);
+const olds = photoPairs.map(([from]) => from);
+const news = [...new Set(photoPairs.filter(([from]) => !NO_SUCCESSOR.includes(from)).map(([, to]) => to))];
+const allOlds = [...olds, ...fiberOlds];
 
-console.log('オプテックス・エフエーの生産終了品（光電センサ Z・S2・BGS）と代替の検査\n');
+console.log('オプテックス・エフエーの生産終了品（光電センサ Z・S2・BGS、ファイバアンプ JRF・BIF）と代替の検査\n');
 
 {
-  const want = [...olds, ...news].sort();
+  const want = [...olds, ...news, ...fiberOlds, ...fiberNews].sort();
   const got = optex.map((d) => d.model).sort();
-  check(`登録は、代替表の生産終了品 ${olds.length} 件と代替 ${news.length} 件だけで、過不足が無い`,
-    olds.length === 53 && news.length === 44 && JSON.stringify(got) === JSON.stringify(want),
+  check(`登録は、代替表の生産終了品 ${olds.length} 件と代替 ${news.length} 件、ファイバアンプの生産終了品 ${fiberOlds.length} 件と代替 ${fiberNews.length} 件だけで、過不足が無い`,
+    olds.length === 53 && news.length === 44 && fiberOlds.length === 3 && new Set(fiberNews).size === 3
+      && JSON.stringify(got) === JSON.stringify(want),
     [...got.filter((m) => !want.includes(m)), ...want.filter((m) => !got.includes(m))].join('・'));
   const other = everything.filter((d) => /オプテックス|optex/i.test(d.maker ?? '') && (d.maker !== MAKER || d.category !== 'photo'));
   check(`メーカー名は「${MAKER}」の1通りで書かれている`, optex.length > 0 && other.length === 0, other.map((d) => `${d.maker} ${d.model}`).join('・'));
@@ -108,10 +125,10 @@ console.log('オプテックス・エフエーの生産終了品（光電セン�
     return !r || r.discontinued !== true || r.successorId !== successor
       || !r.note.includes(to) || !r.evidence.model.srcNote.includes(`「${from} → ${to}」`);
   });
-  check(`代替表の対応 ${pairs.length} 本（後継の表示 ${pairs.length - NO_SUCCESSOR.length}・代替は note だけ ${NO_SUCCESSOR.length}）が data と一致する`,
+  check(`代替表・製品ページの対応 ${pairs.length} 本（後継の表示 ${pairs.length - NO_SUCCESSOR.length}・代替は note だけ ${NO_SUCCESSOR.length}）が data と一致する`,
     pairs.length > 0 && bad.length === 0, bad.map(([f]) => f).join('・'));
-  const marked = optex.filter((d) => d.discontinued || d.successorId).map((d) => d.model).filter((m) => !olds.includes(m));
-  check('生産終了・後継の印は、代替表の生産終了品だけが持つ', marked.length === 0, marked.join('・'));
+  const marked = optex.filter((d) => d.discontinued || d.successorId).map((d) => d.model).filter((m) => !allOlds.includes(m));
+  check('生産終了・後継の印は、代替表・製品ページの生産終了品だけが持つ', marked.length === 0, marked.join('・'));
 }
 
 const diff = (model, want) => {
@@ -159,15 +176,40 @@ const diff = (model, want) => {
 }
 
 {
+  // ファイバアンプは検出距離がファイバユニットで決まり、光電センサの互換系列・検出方式に当てはまらない。
+  // 比べ方が決まるまで、互換系列を持たせず、後継の経路だけで出す
+  const bad = fiberNews.flatMap((m) => {
+    const r = find(m);
+    if (!r) return [`${m}: 未登録`];
+    return [...diff(m, { outputSpec: 'NPN/PNP NO/NC(4芯)', tempMaxC: 55 }),
+      ...(r.compatKey || r.dims || r.discontinued ? [`${m}: 互換系列・寸法・生産終了の印のどれかを持つ`] : [])];
+  });
+  check(`ファイバアンプの代替 ${fiberNews.length} 件は、仕様の表の出力（NPN／PNP 切替・4芯）と使用周囲温度だけを持ち、互換系列・検出距離・電源電圧（資料どうしで食い違う）・寸法を持たない`,
+    fiberNews.length > 0 && bad.length === 0, bad.join('・'));
+  const badOld = FIBER_PAIRS.flatMap(([m]) => [
+    ...diff(m, m === 'JRF-N' ? { outputSpec: 'NPN' } : {}),
+    ...(find(m)?.compatKey || find(m)?.dims ? [`${m}: 互換系列か寸法を持つ`] : []),
+  ]);
+  check('ファイバアンプの生産終了品は、ラインアップの表に行のある JRF-N の出力の極性だけを持ち、BIF の2件は値を持たない',
+    badOld.length === 0, badOld.join('・'));
+  const fiberIds = new Set(fiberNews.map((m) => find(m)?.id));
+  const shown = devicesOf('photo').flatMap((m) => candidates(m).filter((x) => fiberIds.has(x.id))
+    .filter((x) => x.id !== m.successorId).map((x) => `${m.model} → ${x.model}`));
+  const own = fiberNews.flatMap((m) => (find(m) ? candidates(find(m)) : []).map((x) => `${m} → ${x.model}`));
+  check('ファイバアンプの代替は、メーカー指定の後継としてだけ候補に出て、自分の候補も持たない（光電センサと比べない）',
+    shown.length === 0 && own.length === 0, [...shown, ...own].slice(0, 5).join('・'));
+}
+
+{
   const wrong = pairs.filter(([from, to]) => {
     const r = find(from);
     return !r || JSON.stringify(candidates(r).map((c) => c.model)) !== JSON.stringify(NO_SUCCESSOR.includes(from) ? [] : [to]);
   });
   check('生産終了品の候補は、代替表の代替だけ（出力の極性・線の数で代替が落ちていない）', wrong.length === 0, wrong.map(([f]) => f).join('・'));
-  const ids = new Set(olds.map((m) => find(m)?.id));
+  const ids = new Set(allOlds.map((m) => find(m)?.id));
   const all = devicesOf('photo');
   const leaks = all.flatMap((m) => candidates(m).filter((x) => ids.has(x.id)).map((x) => `${m.model} ← ${x.model}`));
-  check(`生産終了品 ${olds.length} 件は、どの型式の候補にも出ない`, all.length > olds.length && leaks.length === 0, leaks.slice(0, 5).join('・'));
+  check(`生産終了品 ${allOlds.length} 件は、どの型式の候補にも出ない`, all.length > allOlds.length && leaks.length === 0, leaks.slice(0, 5).join('・'));
   // NPN と PNP を取り違えると PLC の入力が動かない。候補0件で空のまま通るのも防ぐ
   const crossed = news.flatMap((m) => {
     const r = find(m);
