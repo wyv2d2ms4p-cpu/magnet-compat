@@ -1,0 +1,5 @@
+model	series	phaseIn	voltageIn	phaseOut	voltageOut	motorKW	ratedCurrentA	capacityKVA	successors	srcModel	srcSpec	note
+FR-E740-0.4KNC	FR-E700-NC	3	400			0.4			FR-E840-0.4KNC	セールスとサービス No.856	L(名)06050-T p.10	
+FR-E740-0.75KNC	FR-E700-NC	3	400			0.75			FR-E840-0.75KNC	セールスとサービス No.856	L(名)06050-T p.10	
+FR-E740-2.2KNC	FR-E700-NC	3	400			2.2			FR-E840-2.2KNC	セールスとサービス No.856	L(名)06050-T p.10	
+FR-E740-3.7KNC	FR-E700-NC	3	400			3.7			FR-E840-3.7KNC	セールスとサービス No.856	L(名)06050-T p.10	
