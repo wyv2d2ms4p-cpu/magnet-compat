@@ -388,17 +388,22 @@ function ambiguousPanel() {
   const total = Math.max(S.ambiguousTotal, S.ambiguous.length);
   const cut = total > S.ambiguous.length
     ? `<div class="amber">${total} 件中 ${S.ambiguous.length} 件を表示。型式をもう少し入力してください。</div>` : '';
-  // シリーズ名だけの一致は「同じ綴りの型式」ではない（型式名は違う）ので、事実どおりに言い分ける
-  // 英字が1文字多い型式（D120 追記34）は、ハイフン・小数点を落としても入力と同じ綴りにならないので、
-  // それを並べた一覧で「同じ綴りに読める」とは言わない
+  // 見出しは、並べた型式と入力の合い方を事実どおりに言う。
+  // - シリーズ名だけの一致は「同じ綴りの型式」ではない（型式名は違う）
+  // - 英字が1文字多い型式（D120 追記34）は、ハイフン・小数点を落としても入力と同じ綴りにならない
+  // - 一部一致だけの一覧（same も decimal も無い）は、ハイフン・小数点を落としても入力と同じ綴りにならない。
+  //   「同じ綴りに読める」と言うと、下の「綴りが合う型式は無い」と食い違って読める
   const lead = S.ambiguousBy === 'series'
     ? `型式名には一致せず、シリーズ名に入力を含む型式が ${total} 件あります。`
     : kinds.includes('extra')
       ? `入力に近い綴りの型式が ${total} 件あります。`
-      : `入力と同じ綴りに読める型式が ${total} 件あります。`;
+      : !kinds.includes('same') && !kinds.includes('decimal')
+        ? `入力を型式名に含む型式が ${total} 件あります。`
+        : `入力と同じ綴りに読める型式が ${total} 件あります。`;
   // 入力と綴りの合う型式が一覧に無いときは、そのことと、どう違う型式を並べたかを言う（D120 追記34）。
   // 1件だけの一覧で理由を言わないと、なぜ②へ進まなかったのかが分からず、行をそのまま押してしまう
-  const differ = byModel && !kinds.includes('same') ? differNote(kinds) : '';
+  const differ = byModel && !kinds.includes('same')
+    ? differNote(kinds, S.ambiguous.some((d) => d.modelScope === 'series')) : '';
   return `<div class="warn"><div>⚠ ${lead}
       ${differ}${spread}取り違えを防ぐため、目的の型式を選んでください。</div>${cut}</div>
     <div class="rows">${rows}</div>`;
@@ -407,13 +412,20 @@ function ambiguousPanel() {
 /**
  * 入力と綴りの合う型式が無い一覧の断り書き（D120 追記34）。並べた型式の合い方を、一覧に有るものだけ名指しする。
  * 一覧に無い合い方まで言うと、例えば「小数点の位置が違う型式」を探して一覧を読み直させることになる。
+ *
+ * シリーズ単位のレコード（`SGDM / SGDH / SGDP / SGDJ / SGDD` など）が並ぶときは「登録にありません」と言わない。
+ * 入力の SGDM はそのシリーズの記載に含まれていて、打った型式が登録から漏れているわけではない。
+ * 確定させない理由は、シリーズ単位の記載が型式を1つに決めないことのほうなので、それを言う。
  */
-function differNote(kinds) {
+function differNote(kinds, hasSeriesScope) {
   const parts = [];
   if (kinds.some((k) => k === 'decimal' || k === 'partialDecimal')) parts.push('入力と小数点の位置が違う型式');
   if (kinds.includes('extra')) parts.push('入力より英字が1文字多い型式');
   if (kinds.includes('partial')) parts.push('入力を型式名の一部に含む型式');
-  return `<b class="amber">入力と綴り（小数点の位置まで）が合う型式は登録にありません。
+  const head = hasSeriesScope
+    ? '入力と綴り（小数点の位置まで）が同じ型式名は一覧にありません。シリーズ単位の記載は型式を1つに決めないので、確定させずに選ばせます。'
+    : '入力と綴り（小数点の位置まで）が合う型式は登録にありません。';
+  return `<b class="amber">${head}
     並べたのは${parts.join('・')}です。</b>`;
 }
 

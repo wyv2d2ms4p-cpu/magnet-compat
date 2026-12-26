@@ -358,7 +358,8 @@ const cutRows = (await page.$$('.gsearch .rows [data-act="pick"]')).length;
 const cutText = (await gsearchText()).replace(/\s+/g, ' ');
 check(`21件以上一致する短い入力「${CUT_Q}」（data で数えて ${cutTotal} 件）で、一覧は20行に切り、「${cutTotal} 件中 20 件を表示。型式をもう少し入力してください」と総数を言う`,
   cutTotal > 20 && cutRows === 20 && cutText.includes(`${cutTotal} 件中 20 件を表示。型式をもう少し入力してください`)
-    && cutText.includes(`同じ綴りに読める型式が ${cutTotal} 件あります`),
+    // 「WVP」は一部一致だけの一覧なので、見出しは「入力を型式名に含む型式」（D120 追記34。「同じ綴りに読める」と言わない）
+    && cutText.includes(`入力を型式名に含む型式が ${cutTotal} 件あります`) && !cutText.includes('同じ綴りに読める'),
   `一覧 ${cutRows}行 / 文: ${cutText.slice(0, 120)}`);
 /**
  * 上限以下の側は「N300」で見る。「T100」は三菱の派生形名（D120 追記19）を登録して 37 件に、次に使った「N220」は
@@ -3476,6 +3477,51 @@ check(`一部一致が1件だけの「${PART_Q}」（data で数えて ${partHit
     && (await page.$('.model.big')) === null && partRows.length === 1 && partRows[0].model === partHits[0].model
     && (await gsearchText()).includes('入力と綴り（小数点の位置まで）が合う型式は登録にありません'),
   partRows.map((r) => `${r.model}［${r.why}］`).join(' | ') || '一覧が無い');
+
+// 一覧の並びは、綴りが入力と合う → 小数点の位置違い → 英字が1文字多い の順（kindRank）。some では並びの崩れを見逃すので、
+// 行の位置で確かめる。3種類が1つの一覧にそろう入力は無い（綴りの合う型式があると英字1文字多い型式は足さない）ので、2つの入力で見る
+const v520Dec = v520.findIndex((r) => r.why === '入力と小数点の位置が違う');
+const v520Ext = v520.findIndex((r) => r.why === '入力より英字が1文字多い');
+const v520LastDec = v520.map((r) => r.why).lastIndexOf('入力と小数点の位置が違う');
+check('「FR-V520-75K」の一覧で、小数点の位置が違う行がすべて、英字が1文字多い行より前に並ぶ',
+  v520Dec >= 0 && v520Ext >= 0 && v520LastDec < v520Ext
+    && v520.slice(v520Ext).every((r) => r.why === '入力より英字が1文字多い'),
+  v520.map((r) => `${r.model}［${r.why}］`).join(' | ') || '一覧が無い');
+
+// 綴りの合う型式があるときは、英字が1文字多い型式を足さない（FR-E820S-1.5K-1 は登録にあるが出さない）。並びは 綴りが合う → 小数点違い
+const E820_Q = 'FR-E820-1.5K-1';
+await gotoCategory('contactor');
+await search(E820_Q);
+const e820 = await whyRows();
+const e820Pre = ['FR-E820-1.5K-1', 'FR-E820-15K-1', 'FR-E820S-1.5K-1'].every((m) => smokeModels.has(m));
+check(`綴りの合う型式がある「${E820_Q}」では、英字が1文字多い FR-E820S-1.5K-1（登録あり）を一覧に足さず、綴りの合う行が先頭で、その後に小数点の位置が違う FR-E820-15K-1 が並ぶ`,
+  e820Pre && e820.length === 2 && e820[0].model === E820_Q && e820[0].why === ''
+    && e820[1].model === 'FR-E820-15K-1' && e820[1].why === '入力と小数点の位置が違う'
+    && !e820.some((r) => r.why === '入力より英字が1文字多い') && !(await gsearchText()).includes('登録にありません'),
+  `前提 ${e820Pre} / ${e820.map((r) => `${r.model}［${r.why}］`).join(' | ') || '一覧が無い'}`);
+
+// 一部一致で小数点の位置も違う1件（「FR-V520-75」→ FR-V520-7.5K）は、その旨を行に添え、見出しは「入力を型式名に含む型式」
+const PDEC_Q = 'FR-V520-75';
+const pdecHits = allConfirmed.filter((d) => smokeNormLoose(d.model).includes(smokeNormLoose(PDEC_Q)));
+await gotoCategory('contactor');
+await search(PDEC_Q);
+const pdec = await whyRows();
+const pdecText = (await gsearchText()).replace(/\s+/g, ' ');
+check(`「${PDEC_Q}」（data で数えて一部一致 ${pdecHits.length} 件）は FR-V520-7.5K の②を開かず、行に「入力を一部に含み、小数点の位置が違う」を添え、見出しは「入力を型式名に含む型式が 1 件」`,
+  pdecHits.length === 1 && pdecHits[0].model === 'FR-V520-7.5K' && (await page.$('.model.big')) === null
+    && pdec.length === 1 && pdec[0].model === 'FR-V520-7.5K' && pdec[0].why === '入力を一部に含み、小数点の位置が違う'
+    && pdecText.includes('入力を型式名に含む型式が 1 件あります') && !pdecText.includes('同じ綴りに読める'),
+  `${pdec.map((r) => `${r.model}［${r.why}］`).join(' | ') || '一覧が無い'} / ${pdecText.slice(0, 160)}`);
+
+// シリーズ単位のレコードへの一部一致（「SGDM」）は、入力が登録に無いかのように「登録にありません」と言わない
+await gotoCategory('contactor');
+await search('SGDM');
+await whyRows();
+const sgdmText = (await gsearchText()).replace(/\s+/g, ' ');
+check('「SGDM」（シリーズ単位のレコードへの一部一致の1件）の一覧で、「登録にありません」と言わず、シリーズ単位の記載は型式を1つに決めないので確定させないと言う',
+  (await page.$('.model.big')) === null && !sgdmText.includes('登録にありません')
+    && sgdmText.includes('シリーズ単位の記載は型式を1つに決めない') && sgdmText.includes('入力を型式名に含む型式が 1 件あります'),
+  sgdmText.slice(0, 200));
 
 // 綴りが小数点まで合う型式は、今までどおり②へ直行する（小数点の位置違いの相手が無い型式で見る）
 const sameJumps = [];
