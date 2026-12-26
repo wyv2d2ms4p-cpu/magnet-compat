@@ -151,6 +151,7 @@ export const FUJI_MULTI = rows(`
   FRN0.2E1S-2J12 FRN0.2E3S-2J 無し MA-E2-0.75
   FRN0.4E1S-2J12 FRN0.4E3S-2J 無し MA-E2-0.75
   FRN0.75E1S-2J12 FRN0.75E3S-2J 無し MA-E2-0.75
+  FRN1.5E1S-2J12 FRN1.5E3S-2J 無し MA-E2-3.7
   FRN2.2E1S-2J12 FRN2.2E3S-2J 無し MA-E2-3.7
   FRN3.7E1S-2J12 FRN3.7E3S-2J 無し MA-E2-3.7
   FRN5.5E1S-2J12 FRN5.5E3S-2J 有り 不要
@@ -175,6 +176,7 @@ export const FUJI_MULTI = rows(`
   FRN0.2E1S-2JSF1 FRN0.2E3S-2J 無し MA-E2-0.75
   FRN0.4E1S-2JSF1 FRN0.4E3S-2J 無し MA-E2-0.75
   FRN0.75E1S-2JSF1 FRN0.75E3S-2J 無し MA-E2-0.75
+  FRN1.5E1S-2JSF1 FRN1.5E3S-2J 無し MA-E2-3.7
   FRN2.2E1S-2JSF1 FRN2.2E3S-2J 無し MA-E2-3.7
   FRN3.7E1S-2JSF1 FRN3.7E3S-2J 無し MA-E2-3.7
   FRN5.5E1S-2JSF1 FRN5.5E3S-2J 有り 不要
@@ -314,6 +316,7 @@ export const FUJI_G = rows(`
   FRN15G1S-4 FRN15G2S-4J 有り 不要
   FRN18.5G1S-4 FRN18.5G2S-4J 有り 不要
   FRN22G1S-4 FRN22G2S-4J 有り 不要
+  FRN30G1S-4 FRN30G2S-4J 有り 不要
   FRN37G1S-4 FRN37G2S-4J 有り 不要
   FRN45G1S-4 FRN45G2S-4J 有り 不要
   FRN55G1S-4 FRN55G2S-4J 有り 不要
@@ -465,13 +468,25 @@ export const FUJI_HELD = [
   ['FRN2.2C1J-2J', '互換機なし', '代替の形式が書かれていない'],
   ['FRN3.7C1J-2J', '互換機なし', '代替の形式が書かれていない'],
   ['FRN0.1C1S-2J12', 'FRN3.7C1S-4J12', '置換えインバータの欄の形式が、代替（C2）ではなく、旧形（C1）の 400V・3.7kW の RS-485 通信対応形になっている'],
-  ['FRN1.5E1S-2J12', 'FRN1.5E3S-2J', '小数点を落とすと同じ綴りになる 15kW の行が登録できない。片方だけ登録すると 15kW と打ったときに黙って 1.5kW へ進む'],
   ['FRN15E1S-2J12', 'FRN15E3E-2J', 'この行だけ EMCフィルタ内蔵タイプの形式で、外形図のリンク先はベーシックタイプ FRN15E3S-2J と同じ。どちらが代替か決められない'],
-  ['FRN1.5E1S-2JSF1', 'FRN1.5E3S-2J', '小数点を落とすと同じ綴りになる 15kW の行が登録できない。片方だけ登録すると 15kW と打ったときに黙って 1.5kW へ進む'],
   ['FRN15E1S-2JSF1', 'FRN15E3E-2J', 'この行だけ EMCフィルタ内蔵タイプの形式で、外形図のリンク先はベーシックタイプ FRN15E3S-2J と同じ。どちらが代替か決められない'],
-  ['FFRN30G1S-4', 'FRN30G2S-4', '旧形の形式の頭が FFRN になっている。G1 の生産終了品ページ frenic-megag1.html の形式一覧にあるのは FRN30G1S-4（代替 FRN30G2S-4J）で、誤記とみられる'],
   ['FRN315P11S-4', '-', '代替の形式が書かれていない'],
 ];
+
+/**
+ * 置き換え形式一覧の旧形の綴りが誤記で、同じ富士電機の生産終了品ページの綴りで登録した行 { 登録した綴り: 一覧の綴り }（D120 追記37）。
+ * 一覧の行「FFRN30G1S-4｜FRN30G2S-4｜有り｜不要」は、G1 の生産終了品ページ frenic-megag1.html の形式一覧では「FRN30G1S-4｜2023年9月｜FRN30G2S-4J」。
+ * FUJI_G には登録した綴りで書き写し、一覧の綴りはここに残す。検査は、一覧の綴りを note が言い、その綴りで登録していないことを見る
+ * （誤記の綴りを打った人に、なぜ見つからないかが分かるように）。
+ */
+export const FUJI_MISSPELT = { 'FRN30G1S-4': 'FFRN30G1S-4' };
+
+/**
+ * 小数点を落とすと、登録していない行（FUJI_HELD）と同じ綴りになるが、D120 追記34 で登録した行 { 登録した型式: 同じ綴りになる保留の型式 }。
+ * 以前は、15kW の行を打つと 1.5kW の画面が確認なしで開くため保留していた。追記34 で、小数点の位置が入力と違う型式は確定させずに
+ * 一覧で選ばせる決まりになったので登録した。名指しにするのは、ほかの組が黙って増えるのを、今までどおり検査で止めるため。
+ */
+export const FUJI_DECIMAL_TWINS = { 'FRN1.5E1S-2J12': 'FRN15E1S-2J12', 'FRN1.5E1S-2JSF1': 'FRN15E1S-2JSF1' };
 
 /** 代替の定格 [形式, 標準適用モータ kW, 定格電流 A, 定格容量 kVA, 主電源]。Ace（E3）・MEGA（G2）は HHD 仕様の表、Mini（C2）は（ ）の外の値。
  * 2026-12-13 に写真から登録した G2 の2件（FRN0.75G2S-4J・FRN7.5G2S-4J）も含む */

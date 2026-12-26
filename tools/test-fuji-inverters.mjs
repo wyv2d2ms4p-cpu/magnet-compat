@@ -55,8 +55,8 @@ const current = fuji.filter((d) => !d.discontinued);
 /** 系列ごとの行数。表の書き写しから行が黙って抜けると、両向きの照合は data も一緒に減ったときに通る */
 const SERIES_ROWS = {
   'FVR-C9S': [T.FUJI_C, 10], 'FVR-C11S': [T.FUJI_C, 17], 'FRENIC-Mini C1': [T.FUJI_C, 51],
-  'FRENIC-Multi': [T.FUJI_MULTI, 100],
-  'FRENIC5000G9S': [T.FUJI_G, 40], 'FRENIC5000G11S': [T.FUJI_G, 46], 'FRENIC-MEGA G1': [T.FUJI_G, 44],
+  'FRENIC-Multi': [T.FUJI_MULTI, 102],
+  'FRENIC5000G9S': [T.FUJI_G, 40], 'FRENIC5000G11S': [T.FUJI_G, 46], 'FRENIC-MEGA G1': [T.FUJI_G, 45],
   'FRENIC5000P9S': [T.FUJI_P, 31], 'FRENIC5000P11S': [T.FUJI_P, 37], 'FRENIC-Eco': [T.FUJI_P, 45],
 };
 /** 形名の容量と電圧の間の記号 → 系列 */
@@ -103,12 +103,28 @@ check(`富士電機 ${fuji.length} 件の適用モータ容量は形名の容量
   ...fuji.filter((d) => !(kwOf(d.model) > 0) || d.specs.ratedPowerKW !== kwOf(d.model)).map((d) => `${d.model}: ${d.specs.ratedPowerKW}kW`),
   ...discontinued.filter((d) => !d.evidence.specs.srcNote?.includes('容量は形名の容量の数字から')).map((d) => `${d.model}: 由来の記載が無い`)]);
 
-/** 小数点を落とすと同じ綴りになる行の片方だけを登録すると、もう片方を打ったときに容量が10倍違う型式へ黙って進む */
+/**
+ * 小数点を落とすと同じ綴りになる行の片方だけを登録すると、もう片方を打ったときに容量が10倍違う型式へ黙って進む。
+ * D120 追記34 で、小数点の位置が入力と違う型式は確定させずに一覧で選ばせる決まりになり、FUJI_DECIMAL_TWINS の2件はそれで登録した。
+ * 名指しの2件だけを外し、名指しした組が本当に「保留の行と同じ綴り」であることも見る（宣言だけが残って、何も外していないのに通るのを防ぐ）。
+ */
 const heldByLoose = new Map(T.FUJI_HELD.map(([m]) => [normLoose(m), m]));
-check(`登録していない ${T.FUJI_HELD.length} 行は data に無く、小数点を落とすと同じ綴りになる型式も登録していない。同じ綴りになる代替 ${T.FUJI_SIBLINGS.length} 件は両方そろっている`, [
+const twins = Object.entries(T.FUJI_DECIMAL_TWINS);
+check(`登録していない ${T.FUJI_HELD.length} 行は data に無く、小数点を落とすと同じ綴りになる型式も、追記34 で登録した ${twins.length} 件（${twins.map(([m]) => m).join('・')}）のほかは登録していない。同じ綴りになる代替 ${T.FUJI_SIBLINGS.length} 件は両方そろっている`, [
   ...T.FUJI_HELD.filter(([m, , why]) => !why || all.some((d) => d.model === m) || olds.includes(m)).map(([m]) => `${m}: 登録があるか、理由が無い`),
-  ...all.filter((d) => heldByLoose.has(normLoose(d.model))).map((d) => `${d.model}: 登録していない ${heldByLoose.get(normLoose(d.model))} と同じ綴りになる`),
+  ...all.filter((d) => heldByLoose.has(normLoose(d.model)) && T.FUJI_DECIMAL_TWINS[d.model] !== heldByLoose.get(normLoose(d.model)))
+    .map((d) => `${d.model}: 登録していない ${heldByLoose.get(normLoose(d.model))} と同じ綴りになる`),
+  ...twins.filter(([m, held]) => !olds.includes(m) || !get(m) || heldByLoose.get(normLoose(m)) !== held || m === held || !get(m).note.includes(`小数点の位置だけが違う ${held}`))
+    .map(([m, held]) => `${m}: 表に無い・登録が無い・${held} と同じ綴りにならない、または note が ${held} を案内しない`),
   ...T.FUJI_SIBLINGS.filter((m) => all.filter((d) => normLoose(d.model) === normLoose(m)).length !== 2).map((m) => `${m}: 組になる型式がそろっていない`)]);
+
+/** 置き換え形式一覧の綴りが誤記の行（D120 追記37）。誤記の綴りでは登録せず、note と出典が一覧の綴りと、登録の根拠にした生産終了品ページを言う */
+const misspelt = Object.entries(T.FUJI_MISSPELT);
+check(`置き換え形式一覧の綴りが誤記の ${misspelt.length} 件（${misspelt.map(([m, s]) => `${s} → ${m}`).join('・')}）は、生産終了品ページの綴りで登録し、誤記の綴りの登録は無く、note と出典が一覧の綴りを言う`, [
+  ...(misspelt.length ? [] : ['対象が0件']),
+  ...misspelt.filter(([m, s]) => !olds.includes(m) || !get(m) || all.some((d) => d.model === s) || T.FUJI_HELD.some((r) => r[0] === s)
+    || !get(m).note.includes(`「${s}」`) || !get(m).evidence.model.srcNote.includes(s) || !get(m).evidence.model.srcNote.includes('frenic-megag1.html'))
+    .map(([m, s]) => `${m}: 表・data・note・出典のどれかが ${s} の扱いと合わない`)]);
 
 /**
  * 定格容量は √3×220V（400V 級は 440V）×定格電流（仕様ページの注2）。1列ずれて読むと隣の容量の値になる。
