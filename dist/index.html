@@ -91,6 +91,8 @@ header .sub{color:var(--sub);font-size:12px;}
 .row-cat{color:var(--amber);font-weight:600;}
 /* シリーズ名で一致した行の添え書き（D118 追記）。長いシリーズ名でも折り返して枠に収める */
 .row-series{color:var(--blue);font-size:11px;overflow-wrap:anywhere;}
+/* 入力と綴りが合わない行の添え書き（D120 追記34）。容量の取り違えにつながる差なので注意の色にする */
+.row-why{color:var(--amber);font-size:11px;overflow-wrap:anywhere;}
 #sug:not(:empty){display:flex;flex-direction:column;gap:4px;margin-top:8px;}
 
 .card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px;margin-bottom:10px;}
@@ -278,6 +280,21 @@ function normLoose(s) {
 
 function normExact(s) {
   return (s || '').replace(/[\s\-]/g, '').toLowerCase();
+}
+
+/**
+ * 検索で型式を「確定してよいか」を決める綴り（D120 追記34）。normExact に、O と 0 の同一視だけを足す。
+ *
+ * 1件しか当たらなくても、この綴りが入力と合わなければ②へ直行させない。以前は1件なら確定していたので、
+ * `FR-V520-75K` を打つと loose で同じ綴りになる `FR-V520-7.5K`（10倍違う容量）の②が確認なしで開いた。
+ * 相手の 75K が未登録だと「1件だけ」になるので、件数では取り違えを止められない。
+ *
+ * normExact そのものに O と 0 を足さないのは、「入力と完全一致」バッジの意味（上の JSDoc）を変えないため。
+ * ここで O と 0 を同じとみなすのは、銘板の読み違い（MS3749-A-O25 を 025 と打つ）で②へ直行できていた
+ * 入力を、一覧に落とさないため。O と 0 は同じ1文字を指していて容量の違いにならないが、小数点は容量を変える。
+ */
+function normSpelling(s) {
+  return normExact(s).replace(/o/g, '0');
 }
 
 /** 外形寸法の差（マンハッタン距離, mm）。どちらか欠けていれば null。 */
@@ -1687,8 +1704,8 @@ const S = {
   ambiguous: [],
   // 曖昧一致の切り捨て前の件数。一覧は上限 AMBIGUOUS_MAX 件で切るので、切ったことと本当の件数を言うために持つ
   ambiguousTotal: 0,
-  // 曖昧一致の一覧が型式名の一致か、シリーズ名の一致か（D118 追記）。行の添え書きと、
-  // 1件でも②へ進まない扱いを決める。'model' | 'series'
+  // 曖昧一致の一覧が型式名の一致か、シリーズ名の一致か（D118 追記）。行の添え書き（シリーズ名か、
+  // 綴りの違い〔D120 追記34〕か）と並び順を決める。'model' | 'series'
   ambiguousBy: 'model',
   browse: false,
 };
@@ -1772,33 +1789,98 @@ function categoryOrder(d) {
   return allCategories().findIndex((c) => c.id === d.category);
 }
 
+/**
+ * 英字が1文字だけ多い綴りか（D120 追記34）。s と t は normSpelling 済み。
+ *
+ * `FR-V520-75K` の 75K は L なしでは未登録で、登録は `FR-V520L-75K` だけ（D120 追記31）。loose でも
+ * 一部一致でも当たらないので、以前はこの入力で 7.5K の②が黙って開き、L 付きの 75K は画面に出なかった。
+ * 数字や小数点が1つ多いものは数えない。数字が1つ増えると容量が変わる（7.5K と 75K）ので「近い型式」と言えない。
+ */
+function oneExtraLetter(s, t) {
+  if (s.length !== t.length + 1) return false;
+  let i = 0;
+  while (i < t.length && s[i] === t[i]) i++;
+  return /[a-z]/.test(s[i]) && s.slice(i + 1) === t.slice(i);
+}
+
+/** 入力より英字が1文字だけ多い型式（D120 追記34）。入力と綴りの合う型式が無いときだけ呼ぶ */
+function lookupExtraLetter(query) {
+  const q = normSpelling(query);
+  if (!q) return [];
+  return searchPool().filter((d) => oneExtraLetter(normSpelling(d.model), q));
+}
+
+/**
+ * 一覧の行が、入力とどう合っているか（D120 追記34）。並び順と行の添え書きに使う。
+ * - same … 小数点まで含めて綴りが合う（O と 0 は同じとみなす）
+ * - decimal … loose では同じ綴りで、小数点の位置だけが違う（loose と normSpelling の差は小数点だけ）
+ * - partialDecimal … 入力を一部に含むが、小数点の位置が違う（`FR-V520-75` と `FR-V520-7.5K`）
+ * - partial … 入力を型式名の一部にそのまま含む
+ * - extra … 英字が1文字だけ多い
+ */
+function matchKind(d) {
+  const q = normSpelling(S.q);
+  const m = normSpelling(d.model);
+  if (m === q) return 'same';
+  if (normLoose(d.model) === normLoose(S.q)) return 'decimal';
+  if (normLoose(d.model).includes(normLoose(S.q))) return m.includes(q) ? 'partial' : 'partialDecimal';
+  if (oneExtraLetter(m, q)) return 'extra';
+  return 'partial';
+}
+
+/** 行の添え書き。綴りが入力と違う理由を行ごとに言う。添え書きの無い種類は空文字 */
+const KIND_NOTE = {
+  decimal: '入力と小数点の位置が違う',
+  partialDecimal: '入力を一部に含み、小数点の位置が違う',
+  extra: '入力より英字が1文字多い',
+};
+
+/**
+ * 一覧の並び。入力と完全一致 → O と 0 の違いだけ → 小数点の位置違い → 一部一致 → 英字が1文字多い。
+ * 打った綴りに近い順にして、打った人の意図に近い型式を上に置く。並びを決めるだけで、どれも確定はさせない。
+ */
+function kindRank(d) {
+  if (isExactInput(d)) return 0;
+  return { same: 1, decimal: 2, partialDecimal: 3, partial: 3, extra: 4 }[matchKind(d)];
+}
+
 function doSearch() {
   const byModel = lookup(S.q);
-  // 型式名で0件のときに限ってシリーズ名で探す（lookupSeries の JSDoc）
-  const bySeries = byModel.length ? [] : lookupSeries(S.q);
-  const hits = byModel.length ? byModel : bySeries;
+  const same = byModel.filter(isSameSpelling);
   S.ambiguous = [];
   S.ambiguousTotal = 0;
-  S.ambiguousBy = byModel.length ? 'model' : 'series';
   S.notFound = false;
-  // シリーズ名だけの一致は1件でも②へ進まず一覧で選ばせる。同じシリーズには容量違いが並び、
-  // 今1件でも登録が増えれば別の型式になる。シリーズ名は型式を決めない（D118 追記）
-  if (hits.length === 1 && S.ambiguousBy === 'model') {
-    // 1件ならそのカテゴリへ切り替えて②へ（切り替えは select が行う）
-    select(hits[0].id);
+  // ②へ直行するのは、型式名の一致が1件で、その綴りが小数点まで入力と合うときだけ（D120 追記34）。
+  // 件数だけで決めると、FR-V520-75K で FR-V520-7.5K の②が確認なしで開く（相手の 75K が L なしで未登録のため1件になる）。
+  // 一部一致の1件も綴りは合わないので一覧に出す。小数点を省いた入力（I21031 → I-210.31）も同じで、
+  // 打った人が I-210.31 のつもりか、未登録の別の型式のつもりかをアプリは知らない
+  if (byModel.length === 1 && same.length === 1) {
+    // そのカテゴリへ切り替えて②へ（切り替えは select が行う）
+    select(byModel[0].id);
     return;
   }
-  if (hits.length > 1 || (hits.length === 1 && S.ambiguousBy === 'series')) {
+  // 入力と綴りの合う型式が無いときは、英字が1文字だけ多い型式も一覧に足す（FR-V520-75K → FR-V520L-75K）。
+  // 綴りの合う型式があるときに足さないのは、打った綴りどおりの型式が登録にあるのに、別の型式を並べて迷わせないため
+  const extra = same.length ? [] : lookupExtraLetter(S.q).filter((d) => !byModel.includes(d));
+  const byModelAll = [...byModel, ...extra];
+  // 型式名で0件のときに限ってシリーズ名で探す（lookupSeries の JSDoc）。英字が1文字多い型式は型式名の一致として数える
+  const bySeries = byModelAll.length ? [] : lookupSeries(S.q);
+  const hits = byModelAll.length ? byModelAll : bySeries;
+  S.ambiguousBy = byModelAll.length ? 'model' : 'series';
+  // ここに来た一致は、件数が1件でも②へ進まず一覧で選ばせる。シリーズ名だけの一致も同じで、同じシリーズには
+  // 容量違いが並び、今1件でも登録が増えれば別の型式になる。シリーズ名は型式を決めない（D118 追記）
+  if (hits.length) {
     // loose では同じ綴りになる型式が複数ある。取り違えを防ぐため選ばせる。
     // normExact が入力と一致する候補は先頭に出すが、それでも確定はさせない。
     // 小数点を省いた入力（FRE82015K1）は 1.5K ではなく 15K と exact 一致するため、
     // 一致を根拠に確定させると「黙って10倍の機種を掴む」経路が復活する。
-    // 完全一致の中（と外）はカテゴリの並び順にまとめる（D118 の決定）。同じカテゴリの行が
+    // 同じ合い方の中はカテゴリの並び順にまとめる（D118 の決定）。同じカテゴリの行が
     // 隣り合うので、行頭のカテゴリ名と合わせて、どのカテゴリの型式かを取り違えにくい。
     // sort は安定なので、同じカテゴリの中は今までどおり登録順のまま。
+    // シリーズ名の一致は綴りの合い方を比べる意味が無い（型式名は入力を含まない）ので、カテゴリの並びだけにする
+    const rank = (d) => (S.ambiguousBy === 'model' ? kindRank(d) : 0);
     S.ambiguous = [...hits]
-      .sort((a, b) => (Number(isExactInput(b)) - Number(isExactInput(a)))
-        || (categoryOrder(a) - categoryOrder(b)))
+      .sort((a, b) => (rank(a) - rank(b)) || (categoryOrder(a) - categoryOrder(b)))
       .slice(0, AMBIGUOUS_MAX);
     S.ambiguousTotal = hits.length;
     render();
@@ -1810,9 +1892,14 @@ function doSearch() {
   render();
 }
 
-/** 入力の綴りと（小数点まで含めて）完全に一致するか */
+/** 入力の綴りと（小数点まで含めて）完全に一致するか。「入力と完全一致」バッジに使う */
 function isExactInput(d) {
   return normExact(d.model) === normExact(S.q);
+}
+
+/** 入力の綴りと（小数点まで含めて。O と 0 は同じとみなす）合うか。②へ直行してよいかに使う（normSpelling の JSDoc） */
+function isSameSpelling(d) {
+  return normSpelling(d.model) === normSpelling(S.q);
 }
 
 /**
@@ -1942,9 +2029,11 @@ function deviceRow(d, act, opts = {}) {
   // 書かないと、入力した綴りを含まない型式がなぜ並んでいるのか分からず、型式名の一致と読まれる。
   // `.badge`（折り返さない）にしないのは、シリーズ名が長いと狭い画面で行の枠からはみ出すため
   const series = opts.series ? `<span class="row-series">シリーズ名で一致（${esc(d.series || '')}）</span>` : '';
+  // 綴りが入力と違う理由（D120 追記34）。小数点の位置違いは容量が10倍違うことがあるので、件数の文だけでなく行ごとに言う
+  const why = opts.why ? `<span class="row-why">${esc(opts.why)}</span>` : '';
   return `<button class="row" data-act="${act}" data-v="${esc(d.id)}">
     <span class="row-main">${cat}<span class="mono">${esc(d.model)}</span> ${exact}${statusBadges(d)}</span>
-    ${series}<span class="row-sub">${esc(d.maker)} ・ ${sub}</span>
+    ${series}${why}<span class="row-sub">${esc(d.maker)} ・ ${sub}</span>
   </button>`;
 }
 
@@ -1972,22 +2061,56 @@ function ambiguousPanel() {
   // 役に立たないので出さない。一部だけが一致するときに絞り込みの手がかりになる
   const exactCount = S.ambiguous.filter(isExactInput).length;
   const marksExact = exactCount > 0 && exactCount < S.ambiguous.length;
+  const byModel = S.ambiguousBy === 'model';
+  const kinds = byModel ? S.ambiguous.map(matchKind) : [];
   const rows = S.ambiguous
-    .map((d) => deviceRow(d, 'pick', { spec: specOf.get(d.category), exact: marksExact && isExactInput(d), cat: true,
-      series: S.ambiguousBy === 'series' }))
+    .map((d, i) => deviceRow(d, 'pick', { spec: specOf.get(d.category), exact: marksExact && isExactInput(d), cat: true,
+      series: !byModel, why: byModel ? KIND_NOTE[kinds[i]] : '' }))
     .join('');
   const spread = [...groups].map(([id, ds]) => spreadNote(specOf.get(id), ds)).join('');
   // 件数の文は切り捨て前の総数を言う。表示した件数を言うと、21件以上でも「20 件あります」になる
   const total = Math.max(S.ambiguousTotal, S.ambiguous.length);
   const cut = total > S.ambiguous.length
     ? `<div class="amber">${total} 件中 ${S.ambiguous.length} 件を表示。型式をもう少し入力してください。</div>` : '';
-  // シリーズ名だけの一致は「同じ綴りの型式」ではない（型式名は違う）ので、事実どおりに言い分ける
+  // 見出しは、並べた型式と入力の合い方を事実どおりに言う。
+  // - シリーズ名だけの一致は「同じ綴りの型式」ではない（型式名は違う）
+  // - 英字が1文字多い型式（D120 追記34）は、ハイフン・小数点を落としても入力と同じ綴りにならない
+  // - 一部一致だけの一覧（same も decimal も無い）は、ハイフン・小数点を落としても入力と同じ綴りにならない。
+  //   「同じ綴りに読める」と言うと、下の「綴りが合う型式は無い」と食い違って読める
   const lead = S.ambiguousBy === 'series'
     ? `型式名には一致せず、シリーズ名に入力を含む型式が ${total} 件あります。`
-    : `入力と同じ綴りに読める型式が ${total} 件あります。`;
+    : kinds.includes('extra')
+      ? `入力に近い綴りの型式が ${total} 件あります。`
+      : !kinds.includes('same') && !kinds.includes('decimal')
+        ? `入力を型式名に含む型式が ${total} 件あります。`
+        : `入力と同じ綴りに読める型式が ${total} 件あります。`;
+  // 入力と綴りの合う型式が一覧に無いときは、そのことと、どう違う型式を並べたかを言う（D120 追記34）。
+  // 1件だけの一覧で理由を言わないと、なぜ②へ進まなかったのかが分からず、行をそのまま押してしまう
+  const differ = byModel && !kinds.includes('same')
+    ? differNote(kinds, S.ambiguous.some((d) => d.modelScope === 'series')) : '';
   return `<div class="warn"><div>⚠ ${lead}
-      ${spread}取り違えを防ぐため、目的の型式を選んでください。</div>${cut}</div>
+      ${differ}${spread}取り違えを防ぐため、目的の型式を選んでください。</div>${cut}</div>
     <div class="rows">${rows}</div>`;
+}
+
+/**
+ * 入力と綴りの合う型式が無い一覧の断り書き（D120 追記34）。並べた型式の合い方を、一覧に有るものだけ名指しする。
+ * 一覧に無い合い方まで言うと、例えば「小数点の位置が違う型式」を探して一覧を読み直させることになる。
+ *
+ * シリーズ単位のレコード（`SGDM / SGDH / SGDP / SGDJ / SGDD` など）が並ぶときは「登録にありません」と言わない。
+ * 入力の SGDM はそのシリーズの記載に含まれていて、打った型式が登録から漏れているわけではない。
+ * 確定させない理由は、シリーズ単位の記載が型式を1つに決めないことのほうなので、それを言う。
+ */
+function differNote(kinds, hasSeriesScope) {
+  const parts = [];
+  if (kinds.some((k) => k === 'decimal' || k === 'partialDecimal')) parts.push('入力と小数点の位置が違う型式');
+  if (kinds.includes('extra')) parts.push('入力より英字が1文字多い型式');
+  if (kinds.includes('partial')) parts.push('入力を型式名の一部に含む型式');
+  const head = hasSeriesScope
+    ? '入力と綴り（小数点の位置まで）が同じ型式名は一覧にありません。シリーズ単位の記載は型式を1つに決めないので、確定させずに選ばせます。'
+    : '入力と綴り（小数点の位置まで）が合う型式は登録にありません。';
+  return `<b class="amber">${head}
+    並べたのは${parts.join('・')}です。</b>`;
 }
 
 /** 識別スペックの開きが大きいときに、何倍違うのかを名指しする */
