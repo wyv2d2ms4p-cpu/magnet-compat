@@ -163,6 +163,11 @@ export function sensorEnrich(a, m) {
 export function sensorRank(a, b) {
   return (
     preferTrue(a.isSuccessor, b.isSuccessor) ||
+    // 発売中を生産終了より先に（D120 追記35。サーボの追記25・接触器の追記28 と同じ）。生産終了品は検出距離が
+    // 同じでも新規には買えないので、検出方式・接点形式・距離の近さより前に見る。隠さずに後ろへ回すのは、現場に
+    // 在庫や取り外し品が残っていることがあるため。前に出た発売中の型式の方式や接点が違うことは、カードの印が言う。
+    // 印の無い型式は発売中の側に並ぶ
+    preferTrue(!a.discontinued, !b.discontinued) ||
     preferTrue(a.methodMatch, b.methodMatch) ||
     preferTrue(a.threadMatch, b.threadMatch) ||
     preferTrue(a.contactMatch, b.contactMatch) ||
