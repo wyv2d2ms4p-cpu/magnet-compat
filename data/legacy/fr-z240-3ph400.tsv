@@ -1,5 +1,8 @@
 model	series	phaseIn	voltageIn	phaseOut	voltageOut	motorKW	ratedCurrentA	capacityKVA	successors	srcModel	srcSpec	note
 FR-Z240-2.2K	FR-Z200	3	400			2.2			FR-A840-2.2K	BCN-C21002-193	形名の容量記号	置換えに FR-AAT02 が必要
 FR-Z240-3.7K	FR-Z200	3	400			3.7			FR-A840-3.7K	BCN-C21002-193	形名の容量記号	置換えに FR-AAT02 が必要
+FR-Z240-7.5K	FR-Z200	3	400			7.5			FR-A840-7.5K	BCN-C21002-193	形名の容量記号	置換えに FR-AAT02 が必要
+FR-Z240-15K	FR-Z200	3	400			15			FR-A840-15K	BCN-C21002-193	形名の容量記号	置換えに FR-AAT04 が必要
 FR-Z240-22K	FR-Z200	3	400			22			FR-A840-22K	BCN-C21002-193	形名の容量記号	置換えに FR-AAT04 が必要
 FR-Z240-37K	FR-Z200	3	400			37			FR-A840-37K	BCN-C21002-193	形名の容量記号	置換えに FR-AAT06 が必要
+FR-Z240-55K	FR-Z200	3	400			55			FR-A840-55K	BCN-C21002-193	形名の容量記号	置換えに FR-AAT08 が必要

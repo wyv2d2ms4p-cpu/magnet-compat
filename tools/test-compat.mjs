@@ -126,7 +126,7 @@ const nameplateOnly = current.filter((d) => NAMEPLATE_ONLY.includes(d.model));
 const rated = current.filter((d) => !NAMEPLATE_ONLY.includes(d.model) && !f800.includes(d) && !g2p.includes(d) && !e800nc.includes(d));
 
 check(`現行品の内訳が FR-E800 40件・FR-D800 30件・FR-A800 41件・FR-F800 41件・FR-E800-NC 10件・写真の FRENIC-MEGA G2 2件・富士電機の表の代替 ${FUJI_ADDED.current}件・VF5100H 2件・VS-616G5 1件・銘板の容量だけの2件で、FR-F800・FR-E800-NC・FRENIC-MEGA G2P と銘板の容量だけの型式を除く全件が定格出力電流と定格容量を持つ`,
-  all.length === 714 + FUJI_ADDED.old + FUJI_ADDED.current && current.length === 169 + FUJI_ADDED.current && f800.length === 41 && e800nc.length === 10 && e800.length === 40 && d800.length === 30 && a800.length === 41 && ['FRN0.75G2S-4J', 'FRN7.5G2S-4J'].every((m) => byModel.has(m)) && vf5100h.length === 2 && vs616g5.length === 1
+  all.length === 741 + FUJI_ADDED.old + FUJI_ADDED.current && current.length === 169 + FUJI_ADDED.current && f800.length === 41 && e800nc.length === 10 && e800.length === 40 && d800.length === 30 && a800.length === 41 && ['FRN0.75G2S-4J', 'FRN7.5G2S-4J'].every((m) => byModel.has(m)) && vf5100h.length === 2 && vs616g5.length === 1
   && nameplateOnly.length === 2
   && rated.length === 116 + FUJI_ADDED.current - FUJI_G2P.length && g2p.length === FUJI_G2P.length && rated.every((d) => hasSpec(d, 'ratedCurrentA') && hasSpec(d, 'ratedCapacityKVA')),
   `全 ${all.length} / 現行 ${current.length} / E800 ${e800.length} / D800 ${d800.length} / A800 ${a800.length} / F800 ${f800.length} / E800-NC ${e800nc.length} / G2 ${g2.length} / VF5100H ${vf5100h.length} / VS-616G5 ${vs616g5.length} / 銘板の容量だけ ${nameplateOnly.length} / 欠け `
@@ -177,12 +177,13 @@ check('CIMR-G5A4015 の note にアタッチメントの手配コード EZZ08677
 /**
  * 旧機種は置換え資料からしか起こせない。FR-E700 の30件は資料（BCN-C21002-214C）に容量の欄があり、
  * FR-A044-0.4K（BCN-C21002-225）は欄が無い（D107）。FR-D700 の30件・FR-A700 の41件・FR-F700PJ の36件も置換え資料に容量の欄は無いが、
- * 容量を形名の容量記号から取ると依頼者が決めた（D120 追記5）。FR-A500・FR-E500・FR-S500 の101件、FR-F700・FR-F700P の82件も同じ扱い（同 追記11）。FR-A200E の30件・FR-Z200 の18件も同じ（同 追記30）。
+ * 容量を形名の容量記号から取ると依頼者が決めた（D120 追記5）。FR-A500・FR-E500・FR-S500 の101件、FR-F700・FR-F700P の82件も同じ扱い（同 追記11）。FR-A200E の30件・FR-Z200 の21件も同じ（同 追記30）。
  * どれも定格出力電流・定格容量は資料に無い。決定に入っていない FR-A024/A044・FR-Z024・FR-U100 は容量を持たないままで、
  * 容量入りの compatKey が付くと、持たないはずの容量が別の口から入るので、キーごと無いことも見る。
  * FR-F500(L) も決定に入っていないが、置換え資料 BCN-C21002-173D p.38 の表に「容量」の欄があるので、その値を持つ。
  * FR-F500J も同じで、置換え資料 BCN-C21002-107C p.16 の定格電流値の表の「容量」欄の値だけを持つ。FR-E700-NF・-NC はカタログ L(名)06050-T p.10 の「適用モータ容量」欄の値だけを持つ。
  * 同じ表の定格電流は note にだけ書く（代替の FR-F800 が定格出力電流を持たず、片側だけ持つと比べる量が食い違う）。
+ * FR-V200E も同じで、置換え資料 BCN-C21002-117B p.3 の「定格電流値比較表」の「容量」欄の値だけを持つ（代替の FR-A700 が1ランク上の容量で、FR-V500 と同じ形）。
  * FR-V500(L) も同じで、置換え資料 BCN-C21002-165H p.4 の「定格電流値比較表」の「容量」欄の値だけを持つ。こちらは代替の FR-A800 が定格出力電流を持つので、
  * 持たせると窓の判定に入り、後継でない型式が旧機種の候補に混ざり、現行品の候補に生産終了品が割り込む。
  */
@@ -190,15 +191,16 @@ const e700 = legacy.filter((d) => d.series === 'FREQROL-E700');
 const noKwSource = legacy.filter((d) => ['FREQROL-A024', 'FREQROL-Z024', 'FREQROL-U100'].includes(d.series));
 const f500 = legacy.filter((d) => ['FREQROL-F500', 'FREQROL-F500L'].includes(d.series));
 const v500 = legacy.filter((d) => ['FREQROL-V500', 'FREQROL-V500L'].includes(d.series));
+const v200e = legacy.filter((d) => d.series === 'FREQROL-V200E');
 const f500j = legacy.filter((d) => d.series === 'FREQROL-F500J');
 const e700net = legacy.filter((d) => ['FREQROL-E700-NF', 'FREQROL-E700-NC'].includes(d.series));
 const inv500 = legacy.filter((d) => ['FREQROL-A500', 'FREQROL-A500L', 'FREQROL-E500', 'FREQROL-S500', 'FREQROL-S500E'].includes(d.series));
 const kwFromName = [...legacy.filter((d) => ['FREQROL-D700', 'FREQROL-A700', 'FREQROL-F700PJ', 'FREQROL-F700', 'FREQROL-F700P', 'FREQROL-A200E', 'FREQROL-Z200'].includes(d.series)), ...inv500];
-check(`旧機種 ${545 + FUJI_ADDED.old}件（三菱電機 545・富士電機 ${FUJI_ADDED.old}）は定格出力電流・定格容量をキーごと持たない。適用モータ容量は富士電機の全件と FR-E700 30件・FR-D700 30件・FR-A700 41件・FR-F700PJ 36件・FR-A500(L) 39件・FR-E500 20件・FR-S500(E) 42件・FR-F700 41件・FR-F700P 41件・FR-F500(L) 39件・FR-F500J 18件・FR-E700-NF 18件・FR-E700-NC 10件・FR-V500(L) 34件・FR-A200E 30件・FR-Z200 18件が持ち、FR-A024/A044 12件・FR-Z024 7件・FR-U100 39件は compatKey とも持たない（D107・D120 追記5・11・29・30）`,
-  legacy.length === 545 + FUJI_ADDED.old && fujiOld.length === FUJI_ADDED.old && e700.length === 30 && noKwSource.length === 58 && f500.length === 39 && f500j.length === 18 && e700net.length === 28 && v500.length === 34 && inv500.length === 101 && kwFromName.length === 338
+check(`旧機種 ${572 + FUJI_ADDED.old}件（三菱電機 572・富士電機 ${FUJI_ADDED.old}）は定格出力電流・定格容量をキーごと持たない。適用モータ容量は富士電機の全件と FR-E700 30件・FR-D700 30件・FR-A700 41件・FR-F700PJ 36件・FR-A500(L) 39件・FR-E500 20件・FR-S500(E) 42件・FR-F700 41件・FR-F700P 41件・FR-F500(L) 39件・FR-F500J 18件・FR-E700-NF 18件・FR-E700-NC 10件・FR-V200E 24件・FR-V500(L) 34件・FR-A200E 30件・FR-Z200 21件が持ち、FR-A024/A044 12件・FR-Z024 7件・FR-U100 39件は compatKey とも持たない（D107・D120 追記5・11・29・30）`,
+  legacy.length === 572 + FUJI_ADDED.old && fujiOld.length === FUJI_ADDED.old && e700.length === 30 && noKwSource.length === 58 && f500.length === 39 && f500j.length === 18 && e700net.length === 28 && v200e.length === 24 && v500.length === 34 && inv500.length === 101 && kwFromName.length === 341
   && legacy.every((d) => !('ratedCurrentA' in (d.specs ?? {})) && !('ratedCapacityKVA' in (d.specs ?? {})))
-  && [...e700, ...kwFromName, ...f500, ...f500j, ...e700net, ...v500, ...fujiOld].every((d) => hasSpec(d, 'ratedPowerKW')) && noKwSource.every((d) => !('ratedPowerKW' in d.specs) && !('compatKey' in d)),
-  `旧機種 ${legacy.length} / E700 ${e700.length} / A024・Z024・U100 ${noKwSource.length} / F500 ${f500.length} / F500J ${f500j.length} / E700-NF・-NC ${e700net.length} / V500 ${v500.length} / 500系 ${inv500.length} / 形名から ${kwFromName.length} / 違反 `
+  && [...e700, ...kwFromName, ...f500, ...f500j, ...e700net, ...v200e, ...v500, ...fujiOld].every((d) => hasSpec(d, 'ratedPowerKW')) && noKwSource.every((d) => !('ratedPowerKW' in d.specs) && !('compatKey' in d)),
+  `旧機種 ${legacy.length} / E700 ${e700.length} / A024・Z024・U100 ${noKwSource.length} / F500 ${f500.length} / F500J ${f500j.length} / E700-NF・-NC ${e700net.length} / V200E ${v200e.length} / V500 ${v500.length} / 500系 ${inv500.length} / 形名から ${kwFromName.length} / 違反 `
   + legacy.filter((d) => 'ratedCurrentA' in (d.specs ?? {}) || 'ratedCapacityKVA' in (d.specs ?? {})
     || noKwSource.includes(d) === hasSpec(d, 'ratedPowerKW') || (noKwSource.includes(d) && 'compatKey' in d))
     .map((d) => `${d.model}:${JSON.stringify(d.specs)}`).join(' '));
@@ -345,8 +347,10 @@ const legacyWrong = legacy.filter((d) => {
   const cs = computeCompatibles(d, cat);
   return cs.length !== 1 || cs[0].id !== d.successorId;
 });
-check(`旧機種 ${499 + FUJI_ADDED.old}件の候補は登録した後継品ちょうど1件`,
-  legacyWrong.length === 0,
+/** 件数は名前に直書きせず data から数える（直書きは登録を足すたびに古くなり、名前が実際に見た件数と食い違う）。0件で通らないよう legacy が空なら落とす */
+const legacyByMaker = [...new Set(legacy.map((d) => d.maker))].map((mk) => `${mk} ${legacy.filter((d) => d.maker === mk).length}`).join('・');
+check(`旧機種 ${legacy.length}件（${legacyByMaker}）の候補は登録した後継品ちょうど1件`,
+  legacy.length > 0 && legacyWrong.length === 0,
   legacyWrong.slice(0, 3).map((d) => `${d.model}: ${candidates(d.model).join(',') || '(0件)'}`).join(' / '));
 
 check('FR-E720-3.7K の候補は FR-E820-3.7K-1 の1件だけ',
@@ -792,6 +796,7 @@ for (const [doc, { series, count, rows }] of Object.entries(OLD_TO_NEW)) {
  * 登録は No.471 の綴り（D120 追記31）なので、`listed` に No.471 の綴りを別に書き写し、L の無い形名が入ってこないことも見る。
  * FR-Z200 の置換えが2形名の6行は、旧形と同じ容量の側を後継にする（追記1・30）。小さい側を選ぶと能力の足りない機種を案内する。
  * 表にあっても登録していない行は、`held` に理由と一緒に書く。書き写しから外すと、登録漏れなのか、わざと登録していないのかが分からなくなる。
+ * FR-Z240-7.5K・15K・55K は、小数点違いの相手が表に無いため保留していたが、D120 追記34（小数点の位置が入力と違う型式は確定させずに一覧で選ばせる）で登録した。
  */
 const TO_A800 = {
   'FREQROL-V500': { doc: 'BCN-C21002-165H', count: 34, listed: {
@@ -823,11 +828,7 @@ const TO_A800 = {
     ['FR-A240E-18.5K', 'FR-A840-18.5K', 'FR-A5AT04'], ['FR-A240E-22K', 'FR-A840-22K', 'FR-A5AT04'], ['FR-A240E-30K', 'FR-A840-30K'],
     ['FR-A240E-37K', 'FR-A840-37K'], ['FR-A240E-45K', 'FR-A840-45K'], ['FR-A240E-55K', 'FR-A840-55K', 'FR-A5AT05'],
   ] },
-  'FREQROL-Z200': { doc: 'BCN-C21002-193', count: 21, twoNames: 6, held: {
-    'FR-Z240-7.5K': '「FR-Z240-75K」と打つと 7.5kW の画面が確認なしで開く（75K は表に無く、並べて選ばせられない）',
-    'FR-Z240-15K': '「FR-Z240-1.5K」と打つと 15kW の画面が確認なしで開く（1.5K は表に無く、並べて選ばせられない）',
-    'FR-Z240-55K': '「FR-Z240-5.5K」と打つと 55kW の画面が確認なしで開く（5.5K は表に無く、並べて選ばせられない）',
-  }, rows: [
+  'FREQROL-Z200': { doc: 'BCN-C21002-193', count: 21, twoNames: 6, rows: [
     ['FR-Z220-0.4K', 'FR-A820-0.4K', 'FR-AAT01'], ['FR-Z220-0.75K', 'FR-A820-0.75K', 'FR-AAT01'], ['FR-Z220-1.5K', 'FR-A820-1.5K', 'FR-AAT01'],
     ['FR-Z220-2.2K', 'FR-A820-2.2K', 'FR-AAT01'], ['FR-Z220-3.7K', 'FR-A820-3.7K', 'FR-AAT01'], ['FR-Z220-5.5K', 'FR-A820-5.5K', 'FR-AAT02'],
     ['FR-Z220-7.5K', 'FR-A820-7.5K', 'FR-AAT02'], ['FR-Z220-11K', 'FR-A820-11K', 'FR-AAT24'], ['FR-Z220-15K', 'FR-A820-15K', 'FR-AAT03'],
@@ -877,8 +878,11 @@ for (const [series, { doc, count, listed = {}, held = {}, twoNames = 0, rows }] 
    * 組の相手が登録されていない型式は、相手を打つと10倍違う容量の画面が確認なしで開く。名指しの一覧では次に足した行を見落とすので、
    * 登録した型式から計算する。相手は、形名の容量を10倍・10分の1にした値が KW_LINE（置換え資料に並ぶ容量）にあるもの。
    * 綴りは検索と同じ normLoose で比べる（0.75K と 7.5K は 075 と 75 で、同じ綴りにならない）。
-   * 75K は KW_LINE に無いので、7.5K はここでは見ない。FR-Z240-7.5K は宣言だけで保留している。
+   * 75K は KW_LINE に無いので、7.5K はここでは見ない。
+   * FR-Z240-15K・55K は相手（1.5K・5.5K）が表に無いが、D120 追記34 で登録した（小数点の位置が入力と違う型式は確定させずに一覧で選ばせる）。
+   * この2件は名指しで許し、ほかに相手の無い型式が増えたら今までどおり落とす。
    */
+  const LONE_BY_34 = 'FR-Z240-15K（FR-Z240-1.5K が無い） FR-Z240-55K（FR-Z240-5.5K が無い）';
   const KW_LINE = [0.4, 0.75, 1.5, 2.2, 3.7, 5.5, 7.5, 11, 15, 18.5, 22, 30, 37, 45, 55];
   const lone = (models) => models.flatMap((m) => {
     const [, head, kw] = /^(.+-)([\d.]+)K$/.exec(m) ?? [];
@@ -888,10 +892,11 @@ for (const [series, { doc, count, listed = {}, held = {}, twoNames = 0, rows }] 
   });
   const { 'FREQROL-A200E': a200e, 'FREQROL-Z200': z200 } = TO_A800;
   const have = all.filter((d) => ['FREQROL-A200E', 'FREQROL-Z200'].includes(d.series)).map((d) => d.model);
-  // 保留を外した表全体にかけると、宣言した2件がちょうど出ること。計算が何も拾わなくなって通るのを防ぐ
+  // 表全体にかけても、名指しの2件がちょうど出ること。計算が何も拾わなくなって通るのを防ぐ
   const inTable = lone([...a200e.rows, ...z200.rows].map((r) => r[0]));
-  check('三菱 FR-A200E・FR-Z200（164C・193）から登録した型式に、容量を10倍・10分の1にした相手（0.4〜55K の容量の並び）が未登録で同じ綴りに読めるものが無い。表全体では保留の FR-Z240-15K・55K だけが当たる',
-    have.length === 48 && lone(have).length === 0 && inTable.join(' ') === 'FR-Z240-15K（FR-Z240-1.5K が無い） FR-Z240-55K（FR-Z240-5.5K が無い）',
+  check('三菱 FR-A200E・FR-Z200（164C・193）から登録した型式に、容量を10倍・10分の1にした相手（0.4〜55K の容量の並び）が未登録で同じ綴りに読めるものは、追記34 で登録した FR-Z240-15K・55K だけ',
+    have.length === 51 && lone(have).join(' ') === LONE_BY_34 && inTable.join(' ') === LONE_BY_34
+    && ['FR-Z240-15K', 'FR-Z240-55K'].every((m) => byModel.get(m)?.note.includes(`小数点の位置だけが違う FR-Z240-${m === 'FR-Z240-15K' ? '1.5' : '5.5'}K は置換え資料の表に無い`)),
     `登録 ${have.length} / 未登録の相手 ${lone(have).join(' ') || 'なし'} / 表全体 ${inTable.join(' ') || 'なし'}`);
 }
 
@@ -989,6 +994,49 @@ for (const [series, { doc, count, part, held, rows }] of Object.entries(E700_NET
     ...e800nc.filter((d) => computeCompatibles(d, cat).length).map((d) => `${d.model} に候補が出る`)];
   check('三菱 FR-E800-NC 10 件は No.856 の後継機種の欄と両向きで一致し、容量・定格を specs に持たず（容量は note）、FR-E700-NC の後継としてだけ候補に出る',
     succ.length === 10 && e800nc.length === 10 && bad.length === 0, bad.slice(0, 5).join(' / '));
+}
+
+/* ---- 3i. 三菱 FR-V200E → FR-A700（D120 順番表36） ---- */
+
+/**
+ * 置換え資料 BCN-C21002-117B の書き写し [旧形, 置換え, 取付け寸法の欄, V200 の定格電流, 同じ容量の FR-A700 の定格電流, 置換えの定格電流]。
+ * 2列と取付け寸法の欄は p.2「１．寸法」【インバータ単体の場合】、電流は p.3「定格電流値比較表」（行の名前は V220・V240）。
+ * 置換えは1ランク上の容量で、FR-V500 と同じ形。同じ容量の FR-A700 では電流が足りないことを、表の値で確かめる。
+ * 代替の FR-A700 も生産終了（後継は FR-A800）で、FR-F500J・FR-U100 と同じ2段になる。V200E から FR-A800 への形名の対応表は
+ * 生産終了品の表のリニューアル資料の欄が「－」で、載っている対応をそのまま持ち、その先は note で案内する。
+ * 取付け寸法の欄が形名のときは replacementNote、「寸法同一」「取付け寸法は同一、外形寸法は異なる。」のときは持たない。
+ */
+const V200E_TABLE = [
+  ['FR-V220E-1.5K', 'FR-A720-2.2K', 'FR-A5AT02', '9', '8', '11'], ['FR-V220E-2.2K', 'FR-A720-3.7K', 'FR-A5AT02', '13', '11', '17.5'],
+  ['FR-V220E-3.7K', 'FR-A720-5.5K', 'FR-A5AT03', '20', '17.5', '24'], ['FR-V220E-5.5K', 'FR-A720-7.5K', 'FR-A5AT03', '27.7', '24', '33'],
+  ['FR-V220E-7.5K', 'FR-A720-11K', '寸法同一', '36.3', '33', '46'], ['FR-V220E-11K', 'FR-A720-15K', '寸法同一', '52.7', '46', '61'],
+  ['FR-V220E-15K', 'FR-A720-18.5K', 'FR-A5AT04', '71.0', '61', '76'], ['FR-V220E-18.5K', 'FR-A720-22K', 'FR-A5AT04', '87.0', '76', '90'],
+  ['FR-V220E-22K', 'FR-A720-30K', '取付け寸法は同一、外形寸法は異なる。', '103.5', '90', '115'], ['FR-V220E-30K', 'FR-A720-37K', '取付け寸法は同一、外形寸法は異なる。', '126.5', '115', '145'],
+  ['FR-V220E-37K', 'FR-A720-45K', '取付け寸法は同一、外形寸法は異なる。', '166.8', '145', '175'], ['FR-V220E-45K', 'FR-A720-55K', '取付け寸法は同一、外形寸法は異なる。', '192', '175', '215'],
+  ['FR-V240E-1.5K', 'FR-A740-2.2K', 'FR-A5AT02', '4.5', '4', '6'], ['FR-V240E-2.2K', 'FR-A740-3.7K', 'FR-A5AT02', '6.5', '6', '9'],
+  ['FR-V240E-3.7K', 'FR-A740-5.5K', 'FR-A5AT03', '10', '9', '12'], ['FR-V240E-5.5K', 'FR-A740-7.5K', 'FR-A5AT03', '13.9', '12', '17'],
+  ['FR-V240E-7.5K', 'FR-A740-11K', 'FR-AAT24', '18.2', '17', '23'], ['FR-V240E-11K', 'FR-A740-15K', 'FR-AAT24', '26.4', '23', '31'],
+  ['FR-V240E-15K', 'FR-A740-18.5K', 'FR-A5AT04', '35.5', '31', '38'], ['FR-V240E-18.5K', 'FR-A740-22K', 'FR-A5AT04', '43.5', '38', '44'],
+  ['FR-V240E-22K', 'FR-A740-30K', '取付け寸法は同一、外形寸法は異なる。', '51.8', '44', '57'], ['FR-V240E-30K', 'FR-A740-37K', '取付け寸法は同一、外形寸法は異なる。', '63.3', '57', '71'],
+  ['FR-V240E-37K', 'FR-A740-45K', '取付け寸法は同一、外形寸法は異なる。', '83.5', '71', '86'], ['FR-V240E-45K', 'FR-A740-55K', 'FR-A5AT05', '97.5', '86', '110'],
+];
+{
+  const kwOfName = (m) => Number(/-([\d.]+)K$/.exec(m)?.[1]);
+  const bad = [...replacedBad(V200E_TABLE), ...seriesDiff('FREQROL-V200E', V200E_TABLE.map((r) => r[0])),
+    ...V200E_TABLE.filter(([from, to, fit, a, same, b]) => {
+      const d = byModel.get(from);
+      const next = store.byId.get(byModel.get(to)?.successorId);
+      const part = /^FR-A?A5?AT\d+$/.test(fit) ? fit : undefined;
+      return !(d && d.replacementNote?.partModel === part && (part ? d.note.includes('取付互換アタッチメントを使うとしている（アタッチメントの形名は FR-A700 に付けるときのもの）') : d.note.includes(`取付け寸法の欄は「${fit}」`))
+        // 表の容量の欄は旧形の形名の容量記号と同じ並び。後継は1ランク上で、同じ容量の FR-A700 では電流が足りない（表の値で確かめる）
+        && d.specs.ratedPowerKW === kwOfName(from) && kwOfName(to) > kwOfName(from) && Number(same) < Number(a) && Number(b) >= Number(a)
+        && d.note.includes(`定格電流が V200 は ${a}A、同じ容量の FR-A700 は ${same}A で足りないため、資料が ${to}（${b}A）を指定している`)
+        && d.evidence.specs.srcNote.includes('BCN-C21002-117B p.3「定格電流値比較表」の「容量」欄')
+        && d.note.includes('代替の FR-A700 も生産終了') && d.note.includes('FREQROL-A800+FR-A8AP')
+        && byModel.get(to).discontinued === true && next?.series === 'FREQROL-A800' && !next.discontinued);
+    }).map(([from]) => `${from}: 取付け・容量・定格電流の note・その先の後継の案内のどれかが表と合わない`)];
+  check('三菱 FR-V200E の置換え表（BCN-C21002-117B）24 機種とデータが両向きで一致し、取付互換アタッチメントも表どおりで、容量と note の定格電流は同 p.3 の表どおり（後継は1ランク上で、同じ容量の FR-A700 では電流が足りない）。代替の FR-A700 も生産終了であることとその先の FR-A800 を note が言い、FR-A700 の後継は発売中の FR-A800',
+    V200E_TABLE.length === 24 && new Set(V200E_TABLE.map((r) => r[0])).size === 24 && V200E_TABLE.filter((r) => /^FR-A?A5?AT/.test(r[2])).length === 15 && bad.length === 0, bad.slice(0, 5).join(' / '));
 }
 
 /**
