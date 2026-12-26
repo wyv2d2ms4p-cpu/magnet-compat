@@ -346,8 +346,10 @@ const legacyWrong = legacy.filter((d) => {
   const cs = computeCompatibles(d, cat);
   return cs.length !== 1 || cs[0].id !== d.successorId;
 });
-check(`旧機種 ${499 + FUJI_ADDED.old}件の候補は登録した後継品ちょうど1件`,
-  legacyWrong.length === 0,
+/** 件数は名前に直書きせず data から数える（直書きは登録を足すたびに古くなり、名前が実際に見た件数と食い違う）。0件で通らないよう legacy が空なら落とす */
+const legacyByMaker = [...new Set(legacy.map((d) => d.maker))].map((mk) => `${mk} ${legacy.filter((d) => d.maker === mk).length}`).join('・');
+check(`旧機種 ${legacy.length}件（${legacyByMaker}）の候補は登録した後継品ちょうど1件`,
+  legacy.length > 0 && legacyWrong.length === 0,
   legacyWrong.slice(0, 3).map((d) => `${d.model}: ${candidates(d.model).join(',') || '(0件)'}`).join(' / '));
 
 check('FR-E720-3.7K の候補は FR-E820-3.7K-1 の1件だけ',
