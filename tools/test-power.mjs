@@ -3,7 +3,7 @@
  *
  * 設計は `docs/design-photo-batch-2026-12-13.md` 8章（D111）。守っていること：
  * - 登録した型式は、8-1 の3型式（生産の状態も後継も持たない）と、オムロンの推奨代替品の資料の旧形・代替、IDEC の PS5R と代替の PS5R-V、
- *   コーセルの生産中止品 PBA・PAA・R・PLA（15F・30F・50F）だけ（多くても少なくても落ちる）
+ *   コーセルの生産中止品 PBA・PAA・R・PLA（15F・30F・50F）、富士電機 CY1（代替機種の無い生産終了品）だけ（多くても少なくても落ちる）
  * - 後継は候補の条件を問わず先頭に出て、入力電圧・出力電流・外形・端子の違いがカードの確認項目に出る（D120 追記14）
  * - 種類（DC 電源・冗長モジュール）が違う組は、どの段にも出ない
  * - DC 電源：出力電圧（公称）が同じ／入力の種類と範囲が基準機を含む／定格出力電流が同じか大きい、の組だけが出る。
@@ -201,21 +201,43 @@ const COSEL_OLD_LIST = COSEL_OLD_TABLE.flatMap((line) => {
     return { model: `${family}-${v}`, family, series, size, rec: rec === '-' ? [] : rec.split('・'), v, a, ...input };
   });
 });
+/*
+ * 富士電機テクニカ CY1 シリーズのカタログ（HS 010c。2010-9発行）pp.4〜8 の表の書き写し。`系列 | 出力電圧の記号:定格出力電流`。
+ * 生産終了の根拠は生産終了機器一覧[電源機器]の「スイッチングパワーサプライ」の表（時期 2011-9、代替機種「-」）。
+ * データから作ると、電流の写し間違いや型式の抜けがあっても通るため、別に持つ。
+ * CY130（p.9）は可変範囲の読み取りが食い違い、形式も CR 付きの4つだけなので登録しない。
+ * カバー付（末尾 C）は電気的な仕様が同じで見分ける値が無いので登録しない（依頼者に確かめる）。
+ */
+const FUJI_CY1_TABLE = `
+CY103 | 05:6 12:2.5 15:2 24:1.3 48:0.6
+CY105 | 05:10 12:4.3 15:3.5 24:2.2 48:1.1
+CY107 | 05:15 12:6.3 15:5 24:3.2 48:1.6
+CY110 | 05:20 12:8.5 15:7 24:4.5 48:2.1
+CY115 | 05:30 12:13 15:10 24:6.5 48:3.3`.trim().split('\n');
+const FUJI_CY1_LIST = FUJI_CY1_TABLE.flatMap((line) => {
+  const [family, row] = line.split(' | ');
+  return row.split(' ').map((x) => {
+    const [code, a] = x.split(':');
+    return { model: `${family}-${code}`, family, v: Number(code), a: Number(a) };
+  });
+});
 const IDEC_NEW = [...new Set(IDEC_PAIRS.map((p) => p.to))];
-const TOTAL = EXPECTED.length + OMRON_OLD.length + OMRON_NEW.length + IDEC_PAIRS.length + IDEC_NEW.length + COSEL_LIST.length + COSEL_OLD_LIST.length;
+const TOTAL = EXPECTED.length + OMRON_OLD.length + OMRON_NEW.length + IDEC_PAIRS.length + IDEC_NEW.length + COSEL_LIST.length + COSEL_OLD_LIST.length + FUJI_CY1_LIST.length;
 const idec = all.filter((d) => d.maker === 'IDEC');
 const cosel = all.filter((d) => d.maker === 'コーセル');
 const phoenix = all.filter((d) => EXPECTED.some(([id]) => id === d.id));
 const omron = all.filter((d) => d.maker === 'オムロン');
+const fuji = all.filter((d) => d.maker === '富士電機');
 const byModel = new Map(all.map((d) => [d.model, d]));
 const sameSet = (list, models) => JSON.stringify(list.map((d) => d.model).sort()) === JSON.stringify([...models].sort());
 {
   const got = phoenix.map((d) => [d.id, d.model]).sort((x, y) => x[0].localeCompare(y[0]));
   const gotOmron = omron.map((d) => d.model).sort();
   const want = [...OMRON_OLD, ...OMRON_NEW].sort();
-  check(`登録は 8-1 の3型式（id と型式の綴り）と、オムロンの資料の表の旧形 ${OMRON_OLD.length}・代替 ${OMRON_NEW.length}、IDEC の表の旧形 ${IDEC_PAIRS.length}・代替 ${IDEC_NEW.length}、コーセル PBA ${COSEL_LIST.length}・PAA と R と PLA ${COSEL_OLD_LIST.length} 型式だけ（登録 ${all.length} 件）`,
+  check(`登録は 8-1 の3型式（id と型式の綴り）と、オムロンの資料の表の旧形 ${OMRON_OLD.length}・代替 ${OMRON_NEW.length}、IDEC の表の旧形 ${IDEC_PAIRS.length}・代替 ${IDEC_NEW.length}、コーセル PBA ${COSEL_LIST.length}・PAA と R と PLA ${COSEL_OLD_LIST.length}、富士電機 CY1 ${FUJI_CY1_LIST.length} 型式だけ（登録 ${all.length} 件）`,
     all.length === TOTAL && JSON.stringify(got) === JSON.stringify(EXPECTED) && JSON.stringify(gotOmron) === JSON.stringify(want)
-      && sameSet(idec, [...IDEC_PAIRS.map((p) => p.from), ...IDEC_NEW]) && sameSet(cosel, [...COSEL_LIST, ...COSEL_OLD_LIST].map((x) => x.model)),
+      && sameSet(idec, [...IDEC_PAIRS.map((p) => p.from), ...IDEC_NEW]) && sameSet(cosel, [...COSEL_LIST, ...COSEL_OLD_LIST].map((x) => x.model))
+      && sameSet(fuji, FUJI_CY1_LIST.map((x) => x.model)),
     [...gotOmron.filter((m) => !want.includes(m)).map((m) => `表に無い ${m}`), ...want.filter((m) => !gotOmron.includes(m)).map((m) => `登録に無い ${m}`), JSON.stringify(got)].join('・'));
   const flagged = phoenix.filter((d) => 'discontinued' in d || 'successorId' in d);
   check(`8-1 の ${phoenix.length} 型式は生産の状態（discontinued）と後継（successorId）をキーごと持たない（D111）`,
@@ -299,6 +321,26 @@ const sameSet = (list, models) => JSON.stringify(list.map((d) => d.model).sort()
   }
   check(`コーセル PAA・R・PLA の ${COSEL_OLD_LIST.length} 型式は生産終了で、電圧・電流・入力の範囲（定格どおり出せる範囲）・外形・中止日・切替の推奨品が資料と一致し、後継は持たない`,
     ['PAA:36', 'R:40', 'PLA:12'].every((x) => { const [k, n] = x.split(':'); return COSEL_OLD_LIST.filter((y) => y.series === k).length === Number(n); }) && bad.length === 0, bad.slice(0, 8).join('・'));
+}
+{
+  /*
+   * 富士電機 CY1 は代替機種の無い生産終了品。入力の相数がカタログに無いので（IDEC と同じ扱い）入力を比べる値に持たず、
+   * そのためどの型式の候補にも出ない。入力を持たせると、相数を推測で埋めたことになる。
+   */
+  const bad = [];
+  for (const { model, family, v, a } of FUJI_CY1_LIST) {
+    const d = byModel.get(model);
+    if (!d) { bad.push(`${model}: 登録に無い`); continue; }
+    if (d.discontinued !== true || 'successorId' in d || d.series !== 'CY1') bad.push(`${model}: 生産の状態・後継・系列`);
+    if (d.specs.outputVoltageV !== v || d.specs.ratedOutputCurrentA !== a) bad.push(`${model}: 電圧・電流`);
+    if (d.specs.parallelConnection !== false || d.specs.seriesConnection !== true) bad.push(`${model}: 並列・直列`);
+    if ('inputRanges' in d.specs || !/相数を書いた欄が無い/.test(d.note) || !/AC85〜264V/.test(d.note)) bad.push(`${model}: 入力の扱い`);
+    if (!d.note.startsWith('生産終了（2011年9月。') || !/代替機種の欄は「-」/.test(d.note)) bad.push(`${model}: 生産終了の時期・代替`);
+    if (!new RegExp(`p\\.${4 + ['CY103', 'CY105', 'CY107', 'CY110', 'CY115'].indexOf(family)} の ${family}`).test(d.evidence.model.srcNote)) bad.push(`${model}: 出典のページ`);
+  }
+  const listed = fuji.filter((d) => ['successor', 'exact', 'classMatch', 'rework'].some((k) => all.some((m) => m.id !== d.id && computeTiers(m, cat, {})[k].some((c) => c.id === d.id))));
+  check(`富士電機 CY1 の ${FUJI_CY1_LIST.length} 型式は生産終了で、電圧・電流・直列と並列がカタログの表と一致し、後継も入力の範囲も持たず、ほかの型式の候補に出ない`,
+    FUJI_CY1_LIST.length === 25 && bad.length === 0 && listed.length === 0, [...bad.slice(0, 8), ...listed.map((d) => `候補に出る ${d.model}`)].join('・'));
 }
 {
   const kinds = all.map((d) => `${d.model}:${powerKindOf(d)}`);
