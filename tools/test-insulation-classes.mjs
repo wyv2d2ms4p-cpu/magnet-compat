@@ -938,7 +938,7 @@ check(`${AC_MODEL} は「${AC_CLASS}」を使う唯一の型式で、基準に�
  * 行そのものは信号を持たないので、コアの除外が無くても gate で落ちる。除外が効いていることは、候補を持つ型式を
  * 写してシリーズ単位にした仮のレコードで見る（写しのままなら候補に出て、シリーズ単位にすると消える）。
  */
-const SERIES_COUNTS = { 富士電機: 217, 'エムジー（旧エム・システム技研）': 32, エムティティ: 109, 横河電機: 119 };
+const SERIES_COUNTS = { 富士電機: 217, 'エムジー（旧エム・システム技研）': 32, エムティティ: 111, 横河電機: 119 };
 const seriesRows = all.filter((d) => d.modelScope === 'series');
 const seriesByMaker = {};
 for (const d of seriesRows) seriesByMaker[d.maker] = (seriesByMaker[d.maker] ?? 0) + 1;
@@ -1103,7 +1103,6 @@ const MTT_SKIPPED = {
   '電源・ラック・ケーブルなどの付属品': ['MS2300-TB', 'MS4000-TB', 'PS2300', 'PS4000', 'CB4000', 'MP2300', 'MP4000', 'RC3800', 'BP3800', 'CB3800', 'RC3200'],
   '品名から変換器と分からない（信号セレクタ・フィルタ・熱電対起電力発生器・カレントシンカ）': ['MS3327', 'MS2319', 'MS4026', 'MS4027', 'MS3826', 'MS3827'],
   '同じ案内の中で記号が違う（p.2 は MS3510、付表は MS3510-02）': ['MS3510-02'],
-  '品名に誤記とみられる字がある（「スルーパルス分周器」「開閉演算機能付き」）': ['MS2311A', 'MS3817'],
 };
 /**
  * 列は 旧形 | 代替（ページの順） | 販売終了日 | ページの場所。
@@ -1302,6 +1301,21 @@ for (const [maker, skippedBy] of [['エムティティ', MTT_SKIPPED], ['横河�
   check(`${maker}の機種の記号だけの行は、資料の表の ${printed.length} 記号から登録しない ${skipped.length} 記号を除いた ${wanted.length} 件と、代替・期日・出典まで両向きで一致する`,
     wanted.length > 0 && rows.length === wanted.length && problems.length === 0, problems.slice(0, 10).join(' / '));
 }
+/**
+ * 案内の品名に誤記とみられる字がある2機種（D120 追記37）。品名は製品ページの綴りを採り、案内の綴りは出典にだけ残す。
+ * 注意書きに案内の綴りが戻ると、「開閉演算」「スルーパルス」という別の機能の機種に読める。
+ */
+const MTT_PAGE_NAMES = [
+  ['MS2311A', 'スローパルス分周器', 'スルーパルス分周器'],
+  ['MS3817', '開平演算機能付2線式伝送器入力モジュール', '開閉演算機能付き2線式伝送器入力モジュール'],
+];
+const badPageNames = MTT_PAGE_NAMES.filter(([model, page, notice]) => {
+  const d = seriesRows.find((x) => x.maker === 'エムティティ' && x.model === model);
+  return !(d?.note.startsWith(`品名：${page}（エムティティの製品ページの表記）`) && !d.note.includes(notice)
+    && [`「${page}」`, `「${notice}」`, `https://mtt.co.jp/?s=${model}`].every((x) => d.evidence.model.srcNote.includes(x)));
+}).map(([model]) => model);
+check(`エムティティ ${MTT_PAGE_NAMES.map(([m]) => m).join('・')} の品名は製品ページの綴りで、案内の綴りとの食い違いを出典に書く`,
+  badPageNames.length === 0, badPageNames.join('・'));
 const wb2 = seriesRows.filter((d) => d.maker === '横河電機' && d.model.startsWith('WB2'));
 check('横河電機 WB2A・WB2V は、製品ページの題が「WB2A, WB2」であることと、記号を確かめた一般仕様書・リプレースガイドを出典に書く',
   wb2.length === 2 && wb2.every((d) => ['「WB2A, WB2 CT', 'GS77J09B02-01.pdf', YOKOGAWA_GUIDE].every((x) => d.evidence.model.srcNote.includes(x))),

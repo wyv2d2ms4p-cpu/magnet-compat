@@ -17580,5 +17580,930 @@
         "checkedAt": "2026-12-20"
       }
     }
+  },
+  {
+    "id": "PWR_FUJI_CY103_12",
+    "category": "power",
+    "maker": "富士電機",
+    "model": "CY103-12",
+    "series": "CY1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "note": "生産終了（2011年9月。富士電機テクニカの生産終了機器一覧[電源機器]の「スイッチングパワーサプライ」の表）。同じ表の代替機種の欄は「-」で、メーカーの案内する代替品は無い。入力電圧の範囲は AC85〜264V（47〜63Hz）。カタログに交流の相数を書いた欄が無いので、比べる値には入れていない（ほかの電源の候補には出ない）。直流入力の記載は無い。並列運転はできない（直列運転は可能）。標準以外の向きに取り付けるときとカバー付のときは、使える周囲温度が変わる（カタログ p.15 の出力デレーティングの図）。カバー付の形式（末尾 C。CY103-12C）は電気的な仕様の欄が同じだが、登録していない。取付は本体の取付穴へのねじ止めで、取付金具（平板・L アングル）は別売。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 12,
+      "ratedOutputCurrentA": 2.5,
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.4 の CY103（30W）の仕様の表に形式が1つずつ載っているもの（カバー無品の欄）。生産終了は https://www.fujielectric.co.jp/technica/discontinued/products03.html の「スイッチングパワーサプライ」の表の CY103 の行（時期 2011-9、代替機種「-」）。",
+        "checkedAt": "2026-12-26"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） pp.10〜12 の外形図は、PDF の文字の読み取りでは幅・高さ・奥行きの対応が分からないので、外形は登録していない。",
+        "checkedAt": "2026-12-26"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.4 の仕様の表の出力電圧・出力電流、直列運転「可能」・並列運転「不可」。入力電圧「AC85〜264V（47〜63Hz）」は相数の記載が無いので比べる値に入れず note に書いた。出力電力は、PDF の文字の読み取りで欄の値がそろって読めない型式があったので、全型式で登録していない。出力電圧の可変範囲は、表の注記（±10%）と読み取れた数値の欄（過電圧保護の値とみられるもの）が食い違って読めたので登録していない。PDF は WebFetch の文字の抜き出しで読んだ（画像では確かめていない）。",
+        "checkedAt": "2026-12-26"
+      }
+    }
+  },
+  {
+    "id": "PWR_FUJI_CY103_15",
+    "category": "power",
+    "maker": "富士電機",
+    "model": "CY103-15",
+    "series": "CY1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "note": "生産終了（2011年9月。富士電機テクニカの生産終了機器一覧[電源機器]の「スイッチングパワーサプライ」の表）。同じ表の代替機種の欄は「-」で、メーカーの案内する代替品は無い。入力電圧の範囲は AC85〜264V（47〜63Hz）。カタログに交流の相数を書いた欄が無いので、比べる値には入れていない（ほかの電源の候補には出ない）。直流入力の記載は無い。並列運転はできない（直列運転は可能）。標準以外の向きに取り付けるときとカバー付のときは、使える周囲温度が変わる（カタログ p.15 の出力デレーティングの図）。カバー付の形式（末尾 C。CY103-15C）は電気的な仕様の欄が同じだが、登録していない。取付は本体の取付穴へのねじ止めで、取付金具（平板・L アングル）は別売。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 15,
+      "ratedOutputCurrentA": 2,
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.4 の CY103（30W）の仕様の表に形式が1つずつ載っているもの（カバー無品の欄）。生産終了は https://www.fujielectric.co.jp/technica/discontinued/products03.html の「スイッチングパワーサプライ」の表の CY103 の行（時期 2011-9、代替機種「-」）。",
+        "checkedAt": "2026-12-26"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） pp.10〜12 の外形図は、PDF の文字の読み取りでは幅・高さ・奥行きの対応が分からないので、外形は登録していない。",
+        "checkedAt": "2026-12-26"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.4 の仕様の表の出力電圧・出力電流、直列運転「可能」・並列運転「不可」。入力電圧「AC85〜264V（47〜63Hz）」は相数の記載が無いので比べる値に入れず note に書いた。出力電力は、PDF の文字の読み取りで欄の値がそろって読めない型式があったので、全型式で登録していない。出力電圧の可変範囲は、表の注記（±10%）と読み取れた数値の欄（過電圧保護の値とみられるもの）が食い違って読めたので登録していない。PDF は WebFetch の文字の抜き出しで読んだ（画像では確かめていない）。",
+        "checkedAt": "2026-12-26"
+      }
+    }
+  },
+  {
+    "id": "PWR_FUJI_CY103_24",
+    "category": "power",
+    "maker": "富士電機",
+    "model": "CY103-24",
+    "series": "CY1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "note": "生産終了（2011年9月。富士電機テクニカの生産終了機器一覧[電源機器]の「スイッチングパワーサプライ」の表）。同じ表の代替機種の欄は「-」で、メーカーの案内する代替品は無い。入力電圧の範囲は AC85〜264V（47〜63Hz）。カタログに交流の相数を書いた欄が無いので、比べる値には入れていない（ほかの電源の候補には出ない）。直流入力の記載は無い。並列運転はできない（直列運転は可能）。標準以外の向きに取り付けるときとカバー付のときは、使える周囲温度が変わる（カタログ p.15 の出力デレーティングの図）。カバー付の形式（末尾 C。CY103-24C）は電気的な仕様の欄が同じだが、登録していない。取付は本体の取付穴へのねじ止めで、取付金具（平板・L アングル）は別売。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 24,
+      "ratedOutputCurrentA": 1.3,
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.4 の CY103（30W）の仕様の表に形式が1つずつ載っているもの（カバー無品の欄）。生産終了は https://www.fujielectric.co.jp/technica/discontinued/products03.html の「スイッチングパワーサプライ」の表の CY103 の行（時期 2011-9、代替機種「-」）。",
+        "checkedAt": "2026-12-26"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） pp.10〜12 の外形図は、PDF の文字の読み取りでは幅・高さ・奥行きの対応が分からないので、外形は登録していない。",
+        "checkedAt": "2026-12-26"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.4 の仕様の表の出力電圧・出力電流、直列運転「可能」・並列運転「不可」。入力電圧「AC85〜264V（47〜63Hz）」は相数の記載が無いので比べる値に入れず note に書いた。出力電力は、PDF の文字の読み取りで欄の値がそろって読めない型式があったので、全型式で登録していない。出力電圧の可変範囲は、表の注記（±10%）と読み取れた数値の欄（過電圧保護の値とみられるもの）が食い違って読めたので登録していない。PDF は WebFetch の文字の抜き出しで読んだ（画像では確かめていない）。",
+        "checkedAt": "2026-12-26"
+      }
+    }
+  },
+  {
+    "id": "PWR_FUJI_CY103_48",
+    "category": "power",
+    "maker": "富士電機",
+    "model": "CY103-48",
+    "series": "CY1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "note": "生産終了（2011年9月。富士電機テクニカの生産終了機器一覧[電源機器]の「スイッチングパワーサプライ」の表）。同じ表の代替機種の欄は「-」で、メーカーの案内する代替品は無い。入力電圧の範囲は AC85〜264V（47〜63Hz）。カタログに交流の相数を書いた欄が無いので、比べる値には入れていない（ほかの電源の候補には出ない）。直流入力の記載は無い。並列運転はできない（直列運転は可能）。標準以外の向きに取り付けるときとカバー付のときは、使える周囲温度が変わる（カタログ p.15 の出力デレーティングの図）。カバー付の形式（末尾 C。CY103-48C）は電気的な仕様の欄が同じだが、登録していない。取付は本体の取付穴へのねじ止めで、取付金具（平板・L アングル）は別売。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 48,
+      "ratedOutputCurrentA": 0.6,
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.4 の CY103（30W）の仕様の表に形式が1つずつ載っているもの（カバー無品の欄）。生産終了は https://www.fujielectric.co.jp/technica/discontinued/products03.html の「スイッチングパワーサプライ」の表の CY103 の行（時期 2011-9、代替機種「-」）。",
+        "checkedAt": "2026-12-26"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） pp.10〜12 の外形図は、PDF の文字の読み取りでは幅・高さ・奥行きの対応が分からないので、外形は登録していない。",
+        "checkedAt": "2026-12-26"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.4 の仕様の表の出力電圧・出力電流、直列運転「可能」・並列運転「不可」。入力電圧「AC85〜264V（47〜63Hz）」は相数の記載が無いので比べる値に入れず note に書いた。出力電力は、PDF の文字の読み取りで欄の値がそろって読めない型式があったので、全型式で登録していない。出力電圧の可変範囲は、表の注記（±10%）と読み取れた数値の欄（過電圧保護の値とみられるもの）が食い違って読めたので登録していない。PDF は WebFetch の文字の抜き出しで読んだ（画像では確かめていない）。",
+        "checkedAt": "2026-12-26"
+      }
+    }
+  },
+  {
+    "id": "PWR_FUJI_CY103_05",
+    "category": "power",
+    "maker": "富士電機",
+    "model": "CY103-05",
+    "series": "CY1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "note": "生産終了（2011年9月。富士電機テクニカの生産終了機器一覧[電源機器]の「スイッチングパワーサプライ」の表）。同じ表の代替機種の欄は「-」で、メーカーの案内する代替品は無い。入力電圧の範囲は AC85〜264V（47〜63Hz）。カタログに交流の相数を書いた欄が無いので、比べる値には入れていない（ほかの電源の候補には出ない）。直流入力の記載は無い。並列運転はできない（直列運転は可能）。標準以外の向きに取り付けるときとカバー付のときは、使える周囲温度が変わる（カタログ p.15 の出力デレーティングの図）。カバー付の形式（末尾 C。CY103-05C）は電気的な仕様の欄が同じだが、登録していない。取付は本体の取付穴へのねじ止めで、取付金具（平板・L アングル）は別売。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 5,
+      "ratedOutputCurrentA": 6,
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.4 の CY103（30W）の仕様の表に形式が1つずつ載っているもの（カバー無品の欄）。生産終了は https://www.fujielectric.co.jp/technica/discontinued/products03.html の「スイッチングパワーサプライ」の表の CY103 の行（時期 2011-9、代替機種「-」）。",
+        "checkedAt": "2026-12-26"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） pp.10〜12 の外形図は、PDF の文字の読み取りでは幅・高さ・奥行きの対応が分からないので、外形は登録していない。",
+        "checkedAt": "2026-12-26"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.4 の仕様の表の出力電圧・出力電流、直列運転「可能」・並列運転「不可」。入力電圧「AC85〜264V（47〜63Hz）」は相数の記載が無いので比べる値に入れず note に書いた。出力電力は、PDF の文字の読み取りで欄の値がそろって読めない型式があったので、全型式で登録していない。出力電圧の可変範囲は、表の注記（±10%）と読み取れた数値の欄（過電圧保護の値とみられるもの）が食い違って読めたので登録していない。PDF は WebFetch の文字の抜き出しで読んだ（画像では確かめていない）。",
+        "checkedAt": "2026-12-26"
+      }
+    }
+  },
+  {
+    "id": "PWR_FUJI_CY105_12",
+    "category": "power",
+    "maker": "富士電機",
+    "model": "CY105-12",
+    "series": "CY1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "note": "生産終了（2011年9月。富士電機テクニカの生産終了機器一覧[電源機器]の「スイッチングパワーサプライ」の表）。同じ表の代替機種の欄は「-」で、メーカーの案内する代替品は無い。入力電圧の範囲は AC85〜264V（47〜63Hz）。カタログに交流の相数を書いた欄が無いので、比べる値には入れていない（ほかの電源の候補には出ない）。直流入力の記載は無い。並列運転はできない（直列運転は可能）。標準以外の向きに取り付けるときとカバー付のときは、使える周囲温度が変わる（カタログ p.15 の出力デレーティングの図）。カバー付の形式（末尾 C。CY105-12C）は電気的な仕様の欄が同じだが、登録していない。取付は本体の取付穴へのねじ止めで、取付金具（平板・L アングル）は別売。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 12,
+      "ratedOutputCurrentA": 4.3,
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.5 の CY105（50W）の仕様の表に形式が1つずつ載っているもの（カバー無品の欄）。生産終了は https://www.fujielectric.co.jp/technica/discontinued/products03.html の「スイッチングパワーサプライ」の表の CY105 の行（時期 2011-9、代替機種「-」）。",
+        "checkedAt": "2026-12-26"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） pp.10〜12 の外形図は、PDF の文字の読み取りでは幅・高さ・奥行きの対応が分からないので、外形は登録していない。",
+        "checkedAt": "2026-12-26"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.5 の仕様の表の出力電圧・出力電流、直列運転「可能」・並列運転「不可」。入力電圧「AC85〜264V（47〜63Hz）」は相数の記載が無いので比べる値に入れず note に書いた。出力電力は、PDF の文字の読み取りで欄の値がそろって読めない型式があったので、全型式で登録していない。出力電圧の可変範囲は、表の注記（±10%）と読み取れた数値の欄（過電圧保護の値とみられるもの）が食い違って読めたので登録していない。PDF は WebFetch の文字の抜き出しで読んだ（画像では確かめていない）。",
+        "checkedAt": "2026-12-26"
+      }
+    }
+  },
+  {
+    "id": "PWR_FUJI_CY105_15",
+    "category": "power",
+    "maker": "富士電機",
+    "model": "CY105-15",
+    "series": "CY1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "note": "生産終了（2011年9月。富士電機テクニカの生産終了機器一覧[電源機器]の「スイッチングパワーサプライ」の表）。同じ表の代替機種の欄は「-」で、メーカーの案内する代替品は無い。入力電圧の範囲は AC85〜264V（47〜63Hz）。カタログに交流の相数を書いた欄が無いので、比べる値には入れていない（ほかの電源の候補には出ない）。直流入力の記載は無い。並列運転はできない（直列運転は可能）。標準以外の向きに取り付けるときとカバー付のときは、使える周囲温度が変わる（カタログ p.15 の出力デレーティングの図）。カバー付の形式（末尾 C。CY105-15C）は電気的な仕様の欄が同じだが、登録していない。取付は本体の取付穴へのねじ止めで、取付金具（平板・L アングル）は別売。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 15,
+      "ratedOutputCurrentA": 3.5,
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.5 の CY105（50W）の仕様の表に形式が1つずつ載っているもの（カバー無品の欄）。生産終了は https://www.fujielectric.co.jp/technica/discontinued/products03.html の「スイッチングパワーサプライ」の表の CY105 の行（時期 2011-9、代替機種「-」）。",
+        "checkedAt": "2026-12-26"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） pp.10〜12 の外形図は、PDF の文字の読み取りでは幅・高さ・奥行きの対応が分からないので、外形は登録していない。",
+        "checkedAt": "2026-12-26"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.5 の仕様の表の出力電圧・出力電流、直列運転「可能」・並列運転「不可」。入力電圧「AC85〜264V（47〜63Hz）」は相数の記載が無いので比べる値に入れず note に書いた。出力電力は、PDF の文字の読み取りで欄の値がそろって読めない型式があったので、全型式で登録していない。出力電圧の可変範囲は、表の注記（±10%）と読み取れた数値の欄（過電圧保護の値とみられるもの）が食い違って読めたので登録していない。PDF は WebFetch の文字の抜き出しで読んだ（画像では確かめていない）。",
+        "checkedAt": "2026-12-26"
+      }
+    }
+  },
+  {
+    "id": "PWR_FUJI_CY105_24",
+    "category": "power",
+    "maker": "富士電機",
+    "model": "CY105-24",
+    "series": "CY1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "note": "生産終了（2011年9月。富士電機テクニカの生産終了機器一覧[電源機器]の「スイッチングパワーサプライ」の表）。同じ表の代替機種の欄は「-」で、メーカーの案内する代替品は無い。入力電圧の範囲は AC85〜264V（47〜63Hz）。カタログに交流の相数を書いた欄が無いので、比べる値には入れていない（ほかの電源の候補には出ない）。直流入力の記載は無い。並列運転はできない（直列運転は可能）。標準以外の向きに取り付けるときとカバー付のときは、使える周囲温度が変わる（カタログ p.15 の出力デレーティングの図）。カバー付の形式（末尾 C。CY105-24C）は電気的な仕様の欄が同じだが、登録していない。取付は本体の取付穴へのねじ止めで、取付金具（平板・L アングル）は別売。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 24,
+      "ratedOutputCurrentA": 2.2,
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.5 の CY105（50W）の仕様の表に形式が1つずつ載っているもの（カバー無品の欄）。生産終了は https://www.fujielectric.co.jp/technica/discontinued/products03.html の「スイッチングパワーサプライ」の表の CY105 の行（時期 2011-9、代替機種「-」）。",
+        "checkedAt": "2026-12-26"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） pp.10〜12 の外形図は、PDF の文字の読み取りでは幅・高さ・奥行きの対応が分からないので、外形は登録していない。",
+        "checkedAt": "2026-12-26"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.5 の仕様の表の出力電圧・出力電流、直列運転「可能」・並列運転「不可」。入力電圧「AC85〜264V（47〜63Hz）」は相数の記載が無いので比べる値に入れず note に書いた。出力電力は、PDF の文字の読み取りで欄の値がそろって読めない型式があったので、全型式で登録していない。出力電圧の可変範囲は、表の注記（±10%）と読み取れた数値の欄（過電圧保護の値とみられるもの）が食い違って読めたので登録していない。PDF は WebFetch の文字の抜き出しで読んだ（画像では確かめていない）。",
+        "checkedAt": "2026-12-26"
+      }
+    }
+  },
+  {
+    "id": "PWR_FUJI_CY105_48",
+    "category": "power",
+    "maker": "富士電機",
+    "model": "CY105-48",
+    "series": "CY1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "note": "生産終了（2011年9月。富士電機テクニカの生産終了機器一覧[電源機器]の「スイッチングパワーサプライ」の表）。同じ表の代替機種の欄は「-」で、メーカーの案内する代替品は無い。入力電圧の範囲は AC85〜264V（47〜63Hz）。カタログに交流の相数を書いた欄が無いので、比べる値には入れていない（ほかの電源の候補には出ない）。直流入力の記載は無い。並列運転はできない（直列運転は可能）。標準以外の向きに取り付けるときとカバー付のときは、使える周囲温度が変わる（カタログ p.15 の出力デレーティングの図）。カバー付の形式（末尾 C。CY105-48C）は電気的な仕様の欄が同じだが、登録していない。取付は本体の取付穴へのねじ止めで、取付金具（平板・L アングル）は別売。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 48,
+      "ratedOutputCurrentA": 1.1,
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.5 の CY105（50W）の仕様の表に形式が1つずつ載っているもの（カバー無品の欄）。生産終了は https://www.fujielectric.co.jp/technica/discontinued/products03.html の「スイッチングパワーサプライ」の表の CY105 の行（時期 2011-9、代替機種「-」）。",
+        "checkedAt": "2026-12-26"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） pp.10〜12 の外形図は、PDF の文字の読み取りでは幅・高さ・奥行きの対応が分からないので、外形は登録していない。",
+        "checkedAt": "2026-12-26"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.5 の仕様の表の出力電圧・出力電流、直列運転「可能」・並列運転「不可」。入力電圧「AC85〜264V（47〜63Hz）」は相数の記載が無いので比べる値に入れず note に書いた。出力電力は、PDF の文字の読み取りで欄の値がそろって読めない型式があったので、全型式で登録していない。出力電圧の可変範囲は、表の注記（±10%）と読み取れた数値の欄（過電圧保護の値とみられるもの）が食い違って読めたので登録していない。PDF は WebFetch の文字の抜き出しで読んだ（画像では確かめていない）。",
+        "checkedAt": "2026-12-26"
+      }
+    }
+  },
+  {
+    "id": "PWR_FUJI_CY105_05",
+    "category": "power",
+    "maker": "富士電機",
+    "model": "CY105-05",
+    "series": "CY1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "note": "生産終了（2011年9月。富士電機テクニカの生産終了機器一覧[電源機器]の「スイッチングパワーサプライ」の表）。同じ表の代替機種の欄は「-」で、メーカーの案内する代替品は無い。入力電圧の範囲は AC85〜264V（47〜63Hz）。カタログに交流の相数を書いた欄が無いので、比べる値には入れていない（ほかの電源の候補には出ない）。直流入力の記載は無い。並列運転はできない（直列運転は可能）。標準以外の向きに取り付けるときとカバー付のときは、使える周囲温度が変わる（カタログ p.15 の出力デレーティングの図）。カバー付の形式（末尾 C。CY105-05C）は電気的な仕様の欄が同じだが、登録していない。取付は本体の取付穴へのねじ止めで、取付金具（平板・L アングル）は別売。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 5,
+      "ratedOutputCurrentA": 10,
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.5 の CY105（50W）の仕様の表に形式が1つずつ載っているもの（カバー無品の欄）。生産終了は https://www.fujielectric.co.jp/technica/discontinued/products03.html の「スイッチングパワーサプライ」の表の CY105 の行（時期 2011-9、代替機種「-」）。",
+        "checkedAt": "2026-12-26"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） pp.10〜12 の外形図は、PDF の文字の読み取りでは幅・高さ・奥行きの対応が分からないので、外形は登録していない。",
+        "checkedAt": "2026-12-26"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.5 の仕様の表の出力電圧・出力電流、直列運転「可能」・並列運転「不可」。入力電圧「AC85〜264V（47〜63Hz）」は相数の記載が無いので比べる値に入れず note に書いた。出力電力は、PDF の文字の読み取りで欄の値がそろって読めない型式があったので、全型式で登録していない。出力電圧の可変範囲は、表の注記（±10%）と読み取れた数値の欄（過電圧保護の値とみられるもの）が食い違って読めたので登録していない。PDF は WebFetch の文字の抜き出しで読んだ（画像では確かめていない）。",
+        "checkedAt": "2026-12-26"
+      }
+    }
+  },
+  {
+    "id": "PWR_FUJI_CY107_12",
+    "category": "power",
+    "maker": "富士電機",
+    "model": "CY107-12",
+    "series": "CY1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "note": "生産終了（2011年9月。富士電機テクニカの生産終了機器一覧[電源機器]の「スイッチングパワーサプライ」の表）。同じ表の代替機種の欄は「-」で、メーカーの案内する代替品は無い。入力電圧の範囲は AC85〜264V（47〜63Hz）。カタログに交流の相数を書いた欄が無いので、比べる値には入れていない（ほかの電源の候補には出ない）。直流入力の記載は無い。並列運転はできない（直列運転は可能）。標準以外の向きに取り付けるときとカバー付のときは、使える周囲温度が変わる（カタログ p.15 の出力デレーティングの図）。カバー付の形式（末尾 C。CY107-12C）は電気的な仕様の欄が同じだが、登録していない。取付は本体の取付穴へのねじ止めで、取付金具（平板・L アングル）は別売。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 12,
+      "ratedOutputCurrentA": 6.3,
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.6 の CY107（75W）の仕様の表に形式が1つずつ載っているもの（カバー無品の欄）。生産終了は https://www.fujielectric.co.jp/technica/discontinued/products03.html の「スイッチングパワーサプライ」の表の CY107 の行（時期 2011-9、代替機種「-」）。",
+        "checkedAt": "2026-12-26"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） pp.10〜12 の外形図は、PDF の文字の読み取りでは幅・高さ・奥行きの対応が分からないので、外形は登録していない。",
+        "checkedAt": "2026-12-26"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.6 の仕様の表の出力電圧・出力電流、直列運転「可能」・並列運転「不可」。入力電圧「AC85〜264V（47〜63Hz）」は相数の記載が無いので比べる値に入れず note に書いた。出力電力は、PDF の文字の読み取りで欄の値がそろって読めない型式があったので、全型式で登録していない。出力電圧の可変範囲は、表の注記（±10%）と読み取れた数値の欄（過電圧保護の値とみられるもの）が食い違って読めたので登録していない。PDF は WebFetch の文字の抜き出しで読んだ（画像では確かめていない）。",
+        "checkedAt": "2026-12-26"
+      }
+    }
+  },
+  {
+    "id": "PWR_FUJI_CY107_15",
+    "category": "power",
+    "maker": "富士電機",
+    "model": "CY107-15",
+    "series": "CY1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "note": "生産終了（2011年9月。富士電機テクニカの生産終了機器一覧[電源機器]の「スイッチングパワーサプライ」の表）。同じ表の代替機種の欄は「-」で、メーカーの案内する代替品は無い。入力電圧の範囲は AC85〜264V（47〜63Hz）。カタログに交流の相数を書いた欄が無いので、比べる値には入れていない（ほかの電源の候補には出ない）。直流入力の記載は無い。並列運転はできない（直列運転は可能）。標準以外の向きに取り付けるときとカバー付のときは、使える周囲温度が変わる（カタログ p.15 の出力デレーティングの図）。カバー付の形式（末尾 C。CY107-15C）は電気的な仕様の欄が同じだが、登録していない。取付は本体の取付穴へのねじ止めで、取付金具（平板・L アングル）は別売。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 15,
+      "ratedOutputCurrentA": 5,
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.6 の CY107（75W）の仕様の表に形式が1つずつ載っているもの（カバー無品の欄）。生産終了は https://www.fujielectric.co.jp/technica/discontinued/products03.html の「スイッチングパワーサプライ」の表の CY107 の行（時期 2011-9、代替機種「-」）。",
+        "checkedAt": "2026-12-26"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） pp.10〜12 の外形図は、PDF の文字の読み取りでは幅・高さ・奥行きの対応が分からないので、外形は登録していない。",
+        "checkedAt": "2026-12-26"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.6 の仕様の表の出力電圧・出力電流、直列運転「可能」・並列運転「不可」。入力電圧「AC85〜264V（47〜63Hz）」は相数の記載が無いので比べる値に入れず note に書いた。出力電力は、PDF の文字の読み取りで欄の値がそろって読めない型式があったので、全型式で登録していない。出力電圧の可変範囲は、表の注記（±10%）と読み取れた数値の欄（過電圧保護の値とみられるもの）が食い違って読めたので登録していない。PDF は WebFetch の文字の抜き出しで読んだ（画像では確かめていない）。",
+        "checkedAt": "2026-12-26"
+      }
+    }
+  },
+  {
+    "id": "PWR_FUJI_CY107_24",
+    "category": "power",
+    "maker": "富士電機",
+    "model": "CY107-24",
+    "series": "CY1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "note": "生産終了（2011年9月。富士電機テクニカの生産終了機器一覧[電源機器]の「スイッチングパワーサプライ」の表）。同じ表の代替機種の欄は「-」で、メーカーの案内する代替品は無い。入力電圧の範囲は AC85〜264V（47〜63Hz）。カタログに交流の相数を書いた欄が無いので、比べる値には入れていない（ほかの電源の候補には出ない）。直流入力の記載は無い。並列運転はできない（直列運転は可能）。標準以外の向きに取り付けるときとカバー付のときは、使える周囲温度が変わる（カタログ p.15 の出力デレーティングの図）。カバー付の形式（末尾 C。CY107-24C）は電気的な仕様の欄が同じだが、登録していない。取付は本体の取付穴へのねじ止めで、取付金具（平板・L アングル）は別売。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 24,
+      "ratedOutputCurrentA": 3.2,
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.6 の CY107（75W）の仕様の表に形式が1つずつ載っているもの（カバー無品の欄）。生産終了は https://www.fujielectric.co.jp/technica/discontinued/products03.html の「スイッチングパワーサプライ」の表の CY107 の行（時期 2011-9、代替機種「-」）。",
+        "checkedAt": "2026-12-26"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） pp.10〜12 の外形図は、PDF の文字の読み取りでは幅・高さ・奥行きの対応が分からないので、外形は登録していない。",
+        "checkedAt": "2026-12-26"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.6 の仕様の表の出力電圧・出力電流、直列運転「可能」・並列運転「不可」。入力電圧「AC85〜264V（47〜63Hz）」は相数の記載が無いので比べる値に入れず note に書いた。出力電力は、PDF の文字の読み取りで欄の値がそろって読めない型式があったので、全型式で登録していない。出力電圧の可変範囲は、表の注記（±10%）と読み取れた数値の欄（過電圧保護の値とみられるもの）が食い違って読めたので登録していない。PDF は WebFetch の文字の抜き出しで読んだ（画像では確かめていない）。",
+        "checkedAt": "2026-12-26"
+      }
+    }
+  },
+  {
+    "id": "PWR_FUJI_CY107_48",
+    "category": "power",
+    "maker": "富士電機",
+    "model": "CY107-48",
+    "series": "CY1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "note": "生産終了（2011年9月。富士電機テクニカの生産終了機器一覧[電源機器]の「スイッチングパワーサプライ」の表）。同じ表の代替機種の欄は「-」で、メーカーの案内する代替品は無い。入力電圧の範囲は AC85〜264V（47〜63Hz）。カタログに交流の相数を書いた欄が無いので、比べる値には入れていない（ほかの電源の候補には出ない）。直流入力の記載は無い。並列運転はできない（直列運転は可能）。標準以外の向きに取り付けるときとカバー付のときは、使える周囲温度が変わる（カタログ p.15 の出力デレーティングの図）。カバー付の形式（末尾 C。CY107-48C）は電気的な仕様の欄が同じだが、登録していない。取付は本体の取付穴へのねじ止めで、取付金具（平板・L アングル）は別売。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 48,
+      "ratedOutputCurrentA": 1.6,
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.6 の CY107（75W）の仕様の表に形式が1つずつ載っているもの（カバー無品の欄）。生産終了は https://www.fujielectric.co.jp/technica/discontinued/products03.html の「スイッチングパワーサプライ」の表の CY107 の行（時期 2011-9、代替機種「-」）。",
+        "checkedAt": "2026-12-26"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） pp.10〜12 の外形図は、PDF の文字の読み取りでは幅・高さ・奥行きの対応が分からないので、外形は登録していない。",
+        "checkedAt": "2026-12-26"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.6 の仕様の表の出力電圧・出力電流、直列運転「可能」・並列運転「不可」。入力電圧「AC85〜264V（47〜63Hz）」は相数の記載が無いので比べる値に入れず note に書いた。出力電力は、PDF の文字の読み取りで欄の値がそろって読めない型式があったので、全型式で登録していない。出力電圧の可変範囲は、表の注記（±10%）と読み取れた数値の欄（過電圧保護の値とみられるもの）が食い違って読めたので登録していない。PDF は WebFetch の文字の抜き出しで読んだ（画像では確かめていない）。",
+        "checkedAt": "2026-12-26"
+      }
+    }
+  },
+  {
+    "id": "PWR_FUJI_CY107_05",
+    "category": "power",
+    "maker": "富士電機",
+    "model": "CY107-05",
+    "series": "CY1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "note": "生産終了（2011年9月。富士電機テクニカの生産終了機器一覧[電源機器]の「スイッチングパワーサプライ」の表）。同じ表の代替機種の欄は「-」で、メーカーの案内する代替品は無い。入力電圧の範囲は AC85〜264V（47〜63Hz）。カタログに交流の相数を書いた欄が無いので、比べる値には入れていない（ほかの電源の候補には出ない）。直流入力の記載は無い。並列運転はできない（直列運転は可能）。標準以外の向きに取り付けるときとカバー付のときは、使える周囲温度が変わる（カタログ p.15 の出力デレーティングの図）。カバー付の形式（末尾 C。CY107-05C）は電気的な仕様の欄が同じだが、登録していない。取付は本体の取付穴へのねじ止めで、取付金具（平板・L アングル）は別売。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 5,
+      "ratedOutputCurrentA": 15,
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.6 の CY107（75W）の仕様の表に形式が1つずつ載っているもの（カバー無品の欄）。生産終了は https://www.fujielectric.co.jp/technica/discontinued/products03.html の「スイッチングパワーサプライ」の表の CY107 の行（時期 2011-9、代替機種「-」）。",
+        "checkedAt": "2026-12-26"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） pp.10〜12 の外形図は、PDF の文字の読み取りでは幅・高さ・奥行きの対応が分からないので、外形は登録していない。",
+        "checkedAt": "2026-12-26"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.6 の仕様の表の出力電圧・出力電流、直列運転「可能」・並列運転「不可」。入力電圧「AC85〜264V（47〜63Hz）」は相数の記載が無いので比べる値に入れず note に書いた。出力電力は、PDF の文字の読み取りで欄の値がそろって読めない型式があったので、全型式で登録していない。出力電圧の可変範囲は、表の注記（±10%）と読み取れた数値の欄（過電圧保護の値とみられるもの）が食い違って読めたので登録していない。PDF は WebFetch の文字の抜き出しで読んだ（画像では確かめていない）。",
+        "checkedAt": "2026-12-26"
+      }
+    }
+  },
+  {
+    "id": "PWR_FUJI_CY110_12",
+    "category": "power",
+    "maker": "富士電機",
+    "model": "CY110-12",
+    "series": "CY1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "note": "生産終了（2011年9月。富士電機テクニカの生産終了機器一覧[電源機器]の「スイッチングパワーサプライ」の表）。同じ表の代替機種の欄は「-」で、メーカーの案内する代替品は無い。入力電圧の範囲は AC85〜264V（47〜63Hz）。カタログに交流の相数を書いた欄が無いので、比べる値には入れていない（ほかの電源の候補には出ない）。直流入力の記載は無い。並列運転はできない（直列運転は可能）。標準以外の向きに取り付けるときとカバー付のときは、使える周囲温度が変わる（カタログ p.15 の出力デレーティングの図）。カバー付の形式（末尾 C。CY110-12C）は電気的な仕様の欄が同じだが、登録していない。取付は本体の取付穴へのねじ止めで、取付金具（平板・L アングル）は別売。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 12,
+      "ratedOutputCurrentA": 8.5,
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.7 の CY110（100W）の仕様の表に形式が1つずつ載っているもの（カバー無品の欄）。生産終了は https://www.fujielectric.co.jp/technica/discontinued/products03.html の「スイッチングパワーサプライ」の表の CY110 の行（時期 2011-9、代替機種「-」）。",
+        "checkedAt": "2026-12-26"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） pp.10〜12 の外形図は、PDF の文字の読み取りでは幅・高さ・奥行きの対応が分からないので、外形は登録していない。",
+        "checkedAt": "2026-12-26"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.7 の仕様の表の出力電圧・出力電流、直列運転「可能」・並列運転「不可」。入力電圧「AC85〜264V（47〜63Hz）」は相数の記載が無いので比べる値に入れず note に書いた。出力電力は、PDF の文字の読み取りで欄の値がそろって読めない型式があったので、全型式で登録していない。出力電圧の可変範囲は、表の注記（±10%）と読み取れた数値の欄（過電圧保護の値とみられるもの）が食い違って読めたので登録していない。PDF は WebFetch の文字の抜き出しで読んだ（画像では確かめていない）。",
+        "checkedAt": "2026-12-26"
+      }
+    }
+  },
+  {
+    "id": "PWR_FUJI_CY110_15",
+    "category": "power",
+    "maker": "富士電機",
+    "model": "CY110-15",
+    "series": "CY1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "note": "生産終了（2011年9月。富士電機テクニカの生産終了機器一覧[電源機器]の「スイッチングパワーサプライ」の表）。同じ表の代替機種の欄は「-」で、メーカーの案内する代替品は無い。入力電圧の範囲は AC85〜264V（47〜63Hz）。カタログに交流の相数を書いた欄が無いので、比べる値には入れていない（ほかの電源の候補には出ない）。直流入力の記載は無い。並列運転はできない（直列運転は可能）。標準以外の向きに取り付けるときとカバー付のときは、使える周囲温度が変わる（カタログ p.15 の出力デレーティングの図）。カバー付の形式（末尾 C。CY110-15C）は電気的な仕様の欄が同じだが、登録していない。取付は本体の取付穴へのねじ止めで、取付金具（平板・L アングル）は別売。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 15,
+      "ratedOutputCurrentA": 7,
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.7 の CY110（100W）の仕様の表に形式が1つずつ載っているもの（カバー無品の欄）。生産終了は https://www.fujielectric.co.jp/technica/discontinued/products03.html の「スイッチングパワーサプライ」の表の CY110 の行（時期 2011-9、代替機種「-」）。",
+        "checkedAt": "2026-12-26"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） pp.10〜12 の外形図は、PDF の文字の読み取りでは幅・高さ・奥行きの対応が分からないので、外形は登録していない。",
+        "checkedAt": "2026-12-26"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.7 の仕様の表の出力電圧・出力電流、直列運転「可能」・並列運転「不可」。入力電圧「AC85〜264V（47〜63Hz）」は相数の記載が無いので比べる値に入れず note に書いた。出力電力は、PDF の文字の読み取りで欄の値がそろって読めない型式があったので、全型式で登録していない。出力電圧の可変範囲は、表の注記（±10%）と読み取れた数値の欄（過電圧保護の値とみられるもの）が食い違って読めたので登録していない。PDF は WebFetch の文字の抜き出しで読んだ（画像では確かめていない）。",
+        "checkedAt": "2026-12-26"
+      }
+    }
+  },
+  {
+    "id": "PWR_FUJI_CY110_24",
+    "category": "power",
+    "maker": "富士電機",
+    "model": "CY110-24",
+    "series": "CY1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "note": "生産終了（2011年9月。富士電機テクニカの生産終了機器一覧[電源機器]の「スイッチングパワーサプライ」の表）。同じ表の代替機種の欄は「-」で、メーカーの案内する代替品は無い。入力電圧の範囲は AC85〜264V（47〜63Hz）。カタログに交流の相数を書いた欄が無いので、比べる値には入れていない（ほかの電源の候補には出ない）。直流入力の記載は無い。並列運転はできない（直列運転は可能）。標準以外の向きに取り付けるときとカバー付のときは、使える周囲温度が変わる（カタログ p.15 の出力デレーティングの図）。カバー付の形式（末尾 C。CY110-24C）は電気的な仕様の欄が同じだが、登録していない。取付は本体の取付穴へのねじ止めで、取付金具（平板・L アングル）は別売。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 24,
+      "ratedOutputCurrentA": 4.5,
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.7 の CY110（100W）の仕様の表に形式が1つずつ載っているもの（カバー無品の欄）。生産終了は https://www.fujielectric.co.jp/technica/discontinued/products03.html の「スイッチングパワーサプライ」の表の CY110 の行（時期 2011-9、代替機種「-」）。",
+        "checkedAt": "2026-12-26"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） pp.10〜12 の外形図は、PDF の文字の読み取りでは幅・高さ・奥行きの対応が分からないので、外形は登録していない。",
+        "checkedAt": "2026-12-26"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.7 の仕様の表の出力電圧・出力電流、直列運転「可能」・並列運転「不可」。入力電圧「AC85〜264V（47〜63Hz）」は相数の記載が無いので比べる値に入れず note に書いた。出力電力は、PDF の文字の読み取りで欄の値がそろって読めない型式があったので、全型式で登録していない。出力電圧の可変範囲は、表の注記（±10%）と読み取れた数値の欄（過電圧保護の値とみられるもの）が食い違って読めたので登録していない。PDF は WebFetch の文字の抜き出しで読んだ（画像では確かめていない）。",
+        "checkedAt": "2026-12-26"
+      }
+    }
+  },
+  {
+    "id": "PWR_FUJI_CY110_48",
+    "category": "power",
+    "maker": "富士電機",
+    "model": "CY110-48",
+    "series": "CY1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "note": "生産終了（2011年9月。富士電機テクニカの生産終了機器一覧[電源機器]の「スイッチングパワーサプライ」の表）。同じ表の代替機種の欄は「-」で、メーカーの案内する代替品は無い。入力電圧の範囲は AC85〜264V（47〜63Hz）。カタログに交流の相数を書いた欄が無いので、比べる値には入れていない（ほかの電源の候補には出ない）。直流入力の記載は無い。並列運転はできない（直列運転は可能）。標準以外の向きに取り付けるときとカバー付のときは、使える周囲温度が変わる（カタログ p.15 の出力デレーティングの図）。カバー付の形式（末尾 C。CY110-48C）は電気的な仕様の欄が同じだが、登録していない。取付は本体の取付穴へのねじ止めで、取付金具（平板・L アングル）は別売。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 48,
+      "ratedOutputCurrentA": 2.1,
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.7 の CY110（100W）の仕様の表に形式が1つずつ載っているもの（カバー無品の欄）。生産終了は https://www.fujielectric.co.jp/technica/discontinued/products03.html の「スイッチングパワーサプライ」の表の CY110 の行（時期 2011-9、代替機種「-」）。",
+        "checkedAt": "2026-12-26"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） pp.10〜12 の外形図は、PDF の文字の読み取りでは幅・高さ・奥行きの対応が分からないので、外形は登録していない。",
+        "checkedAt": "2026-12-26"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.7 の仕様の表の出力電圧・出力電流、直列運転「可能」・並列運転「不可」。入力電圧「AC85〜264V（47〜63Hz）」は相数の記載が無いので比べる値に入れず note に書いた。出力電力は、PDF の文字の読み取りで欄の値がそろって読めない型式があったので、全型式で登録していない。出力電圧の可変範囲は、表の注記（±10%）と読み取れた数値の欄（過電圧保護の値とみられるもの）が食い違って読めたので登録していない。PDF は WebFetch の文字の抜き出しで読んだ（画像では確かめていない）。",
+        "checkedAt": "2026-12-26"
+      }
+    }
+  },
+  {
+    "id": "PWR_FUJI_CY110_05",
+    "category": "power",
+    "maker": "富士電機",
+    "model": "CY110-05",
+    "series": "CY1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "note": "生産終了（2011年9月。富士電機テクニカの生産終了機器一覧[電源機器]の「スイッチングパワーサプライ」の表）。同じ表の代替機種の欄は「-」で、メーカーの案内する代替品は無い。入力電圧の範囲は AC85〜264V（47〜63Hz）。カタログに交流の相数を書いた欄が無いので、比べる値には入れていない（ほかの電源の候補には出ない）。直流入力の記載は無い。並列運転はできない（直列運転は可能）。標準以外の向きに取り付けるときとカバー付のときは、使える周囲温度が変わる（カタログ p.15 の出力デレーティングの図）。カバー付の形式（末尾 C。CY110-05C）は電気的な仕様の欄が同じだが、登録していない。取付は本体の取付穴へのねじ止めで、取付金具（平板・L アングル）は別売。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 5,
+      "ratedOutputCurrentA": 20,
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.7 の CY110（100W）の仕様の表に形式が1つずつ載っているもの（カバー無品の欄）。生産終了は https://www.fujielectric.co.jp/technica/discontinued/products03.html の「スイッチングパワーサプライ」の表の CY110 の行（時期 2011-9、代替機種「-」）。",
+        "checkedAt": "2026-12-26"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） pp.10〜12 の外形図は、PDF の文字の読み取りでは幅・高さ・奥行きの対応が分からないので、外形は登録していない。",
+        "checkedAt": "2026-12-26"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.7 の仕様の表の出力電圧・出力電流、直列運転「可能」・並列運転「不可」。入力電圧「AC85〜264V（47〜63Hz）」は相数の記載が無いので比べる値に入れず note に書いた。出力電力は、PDF の文字の読み取りで欄の値がそろって読めない型式があったので、全型式で登録していない。出力電圧の可変範囲は、表の注記（±10%）と読み取れた数値の欄（過電圧保護の値とみられるもの）が食い違って読めたので登録していない。PDF は WebFetch の文字の抜き出しで読んだ（画像では確かめていない）。",
+        "checkedAt": "2026-12-26"
+      }
+    }
+  },
+  {
+    "id": "PWR_FUJI_CY115_12",
+    "category": "power",
+    "maker": "富士電機",
+    "model": "CY115-12",
+    "series": "CY1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "note": "生産終了（2011年9月。富士電機テクニカの生産終了機器一覧[電源機器]の「スイッチングパワーサプライ」の表）。同じ表の代替機種の欄は「-」で、メーカーの案内する代替品は無い。入力電圧の範囲は AC85〜264V（47〜63Hz）。カタログに交流の相数を書いた欄が無いので、比べる値には入れていない（ほかの電源の候補には出ない）。直流入力の記載は無い。並列運転はできない（直列運転は可能）。標準以外の向きに取り付けるときとカバー付のときは、使える周囲温度が変わる（カタログ p.15 の出力デレーティングの図）。カバー付の形式（末尾 C。CY115-12C）は電気的な仕様の欄が同じだが、登録していない。取付は本体の取付穴へのねじ止めで、取付金具（平板・L アングル）は別売。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 12,
+      "ratedOutputCurrentA": 13,
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.8 の CY115（150W）の仕様の表に形式が1つずつ載っているもの（カバー無品の欄）。生産終了は https://www.fujielectric.co.jp/technica/discontinued/products03.html の「スイッチングパワーサプライ」の表の CY115 の行（時期 2011-9、代替機種「-」）。",
+        "checkedAt": "2026-12-26"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） pp.10〜12 の外形図は、PDF の文字の読み取りでは幅・高さ・奥行きの対応が分からないので、外形は登録していない。",
+        "checkedAt": "2026-12-26"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.8 の仕様の表の出力電圧・出力電流、直列運転「可能」・並列運転「不可」。入力電圧「AC85〜264V（47〜63Hz）」は相数の記載が無いので比べる値に入れず note に書いた。出力電力は、PDF の文字の読み取りで欄の値がそろって読めない型式があったので、全型式で登録していない。出力電圧の可変範囲は、表の注記（±10%）と読み取れた数値の欄（過電圧保護の値とみられるもの）が食い違って読めたので登録していない。PDF は WebFetch の文字の抜き出しで読んだ（画像では確かめていない）。",
+        "checkedAt": "2026-12-26"
+      }
+    }
+  },
+  {
+    "id": "PWR_FUJI_CY115_15",
+    "category": "power",
+    "maker": "富士電機",
+    "model": "CY115-15",
+    "series": "CY1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "note": "生産終了（2011年9月。富士電機テクニカの生産終了機器一覧[電源機器]の「スイッチングパワーサプライ」の表）。同じ表の代替機種の欄は「-」で、メーカーの案内する代替品は無い。入力電圧の範囲は AC85〜264V（47〜63Hz）。カタログに交流の相数を書いた欄が無いので、比べる値には入れていない（ほかの電源の候補には出ない）。直流入力の記載は無い。並列運転はできない（直列運転は可能）。標準以外の向きに取り付けるときとカバー付のときは、使える周囲温度が変わる（カタログ p.15 の出力デレーティングの図）。カバー付の形式（末尾 C。CY115-15C）は電気的な仕様の欄が同じだが、登録していない。取付は本体の取付穴へのねじ止めで、取付金具（平板・L アングル）は別売。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 15,
+      "ratedOutputCurrentA": 10,
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.8 の CY115（150W）の仕様の表に形式が1つずつ載っているもの（カバー無品の欄）。生産終了は https://www.fujielectric.co.jp/technica/discontinued/products03.html の「スイッチングパワーサプライ」の表の CY115 の行（時期 2011-9、代替機種「-」）。",
+        "checkedAt": "2026-12-26"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） pp.10〜12 の外形図は、PDF の文字の読み取りでは幅・高さ・奥行きの対応が分からないので、外形は登録していない。",
+        "checkedAt": "2026-12-26"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.8 の仕様の表の出力電圧・出力電流、直列運転「可能」・並列運転「不可」。入力電圧「AC85〜264V（47〜63Hz）」は相数の記載が無いので比べる値に入れず note に書いた。出力電力は、PDF の文字の読み取りで欄の値がそろって読めない型式があったので、全型式で登録していない。出力電圧の可変範囲は、表の注記（±10%）と読み取れた数値の欄（過電圧保護の値とみられるもの）が食い違って読めたので登録していない。PDF は WebFetch の文字の抜き出しで読んだ（画像では確かめていない）。",
+        "checkedAt": "2026-12-26"
+      }
+    }
+  },
+  {
+    "id": "PWR_FUJI_CY115_24",
+    "category": "power",
+    "maker": "富士電機",
+    "model": "CY115-24",
+    "series": "CY1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "note": "生産終了（2011年9月。富士電機テクニカの生産終了機器一覧[電源機器]の「スイッチングパワーサプライ」の表）。同じ表の代替機種の欄は「-」で、メーカーの案内する代替品は無い。入力電圧の範囲は AC85〜264V（47〜63Hz）。カタログに交流の相数を書いた欄が無いので、比べる値には入れていない（ほかの電源の候補には出ない）。直流入力の記載は無い。並列運転はできない（直列運転は可能）。標準以外の向きに取り付けるときとカバー付のときは、使える周囲温度が変わる（カタログ p.15 の出力デレーティングの図）。カバー付の形式（末尾 C。CY115-24C）は電気的な仕様の欄が同じだが、登録していない。取付は本体の取付穴へのねじ止めで、取付金具（平板・L アングル）は別売。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 24,
+      "ratedOutputCurrentA": 6.5,
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.8 の CY115（150W）の仕様の表に形式が1つずつ載っているもの（カバー無品の欄）。生産終了は https://www.fujielectric.co.jp/technica/discontinued/products03.html の「スイッチングパワーサプライ」の表の CY115 の行（時期 2011-9、代替機種「-」）。",
+        "checkedAt": "2026-12-26"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） pp.10〜12 の外形図は、PDF の文字の読み取りでは幅・高さ・奥行きの対応が分からないので、外形は登録していない。",
+        "checkedAt": "2026-12-26"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.8 の仕様の表の出力電圧・出力電流、直列運転「可能」・並列運転「不可」。入力電圧「AC85〜264V（47〜63Hz）」は相数の記載が無いので比べる値に入れず note に書いた。出力電力は、PDF の文字の読み取りで欄の値がそろって読めない型式があったので、全型式で登録していない。出力電圧の可変範囲は、表の注記（±10%）と読み取れた数値の欄（過電圧保護の値とみられるもの）が食い違って読めたので登録していない。PDF は WebFetch の文字の抜き出しで読んだ（画像では確かめていない）。",
+        "checkedAt": "2026-12-26"
+      }
+    }
+  },
+  {
+    "id": "PWR_FUJI_CY115_48",
+    "category": "power",
+    "maker": "富士電機",
+    "model": "CY115-48",
+    "series": "CY1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "note": "生産終了（2011年9月。富士電機テクニカの生産終了機器一覧[電源機器]の「スイッチングパワーサプライ」の表）。同じ表の代替機種の欄は「-」で、メーカーの案内する代替品は無い。入力電圧の範囲は AC85〜264V（47〜63Hz）。カタログに交流の相数を書いた欄が無いので、比べる値には入れていない（ほかの電源の候補には出ない）。直流入力の記載は無い。並列運転はできない（直列運転は可能）。標準以外の向きに取り付けるときとカバー付のときは、使える周囲温度が変わる（カタログ p.15 の出力デレーティングの図）。カバー付の形式（末尾 C。CY115-48C）は電気的な仕様の欄が同じだが、登録していない。取付は本体の取付穴へのねじ止めで、取付金具（平板・L アングル）は別売。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 48,
+      "ratedOutputCurrentA": 3.3,
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.8 の CY115（150W）の仕様の表に形式が1つずつ載っているもの（カバー無品の欄）。生産終了は https://www.fujielectric.co.jp/technica/discontinued/products03.html の「スイッチングパワーサプライ」の表の CY115 の行（時期 2011-9、代替機種「-」）。",
+        "checkedAt": "2026-12-26"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） pp.10〜12 の外形図は、PDF の文字の読み取りでは幅・高さ・奥行きの対応が分からないので、外形は登録していない。",
+        "checkedAt": "2026-12-26"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.8 の仕様の表の出力電圧・出力電流、直列運転「可能」・並列運転「不可」。入力電圧「AC85〜264V（47〜63Hz）」は相数の記載が無いので比べる値に入れず note に書いた。出力電力は、PDF の文字の読み取りで欄の値がそろって読めない型式があったので、全型式で登録していない。出力電圧の可変範囲は、表の注記（±10%）と読み取れた数値の欄（過電圧保護の値とみられるもの）が食い違って読めたので登録していない。PDF は WebFetch の文字の抜き出しで読んだ（画像では確かめていない）。",
+        "checkedAt": "2026-12-26"
+      }
+    }
+  },
+  {
+    "id": "PWR_FUJI_CY115_05",
+    "category": "power",
+    "maker": "富士電機",
+    "model": "CY115-05",
+    "series": "CY1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "mounting": "直接取付",
+    "note": "生産終了（2011年9月。富士電機テクニカの生産終了機器一覧[電源機器]の「スイッチングパワーサプライ」の表）。同じ表の代替機種の欄は「-」で、メーカーの案内する代替品は無い。入力電圧の範囲は AC85〜264V（47〜63Hz）。カタログに交流の相数を書いた欄が無いので、比べる値には入れていない（ほかの電源の候補には出ない）。直流入力の記載は無い。並列運転はできない（直列運転は可能）。標準以外の向きに取り付けるときとカバー付のときは、使える周囲温度が変わる（カタログ p.15 の出力デレーティングの図）。カバー付の形式（末尾 C。CY115-05C）は電気的な仕様の欄が同じだが、登録していない。取付は本体の取付穴へのねじ止めで、取付金具（平板・L アングル）は別売。",
+    "specs": {
+      "powerType": "DC電源",
+      "outputVoltageV": 5,
+      "ratedOutputCurrentA": 30,
+      "parallelConnection": false,
+      "seriesConnection": true
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.8 の CY115（150W）の仕様の表に形式が1つずつ載っているもの（カバー無品の欄）。生産終了は https://www.fujielectric.co.jp/technica/discontinued/products03.html の「スイッチングパワーサプライ」の表の CY115 の行（時期 2011-9、代替機種「-」）。",
+        "checkedAt": "2026-12-26"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） pp.10〜12 の外形図は、PDF の文字の読み取りでは幅・高さ・奥行きの対応が分からないので、外形は登録していない。",
+        "checkedAt": "2026-12-26"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/technica/discontinued/pdf/HS010c.pdf",
+        "srcNote": "富士電機テクニカ「スイッチングパワーサプライ CY1シリーズ（ユニットタイプ）」HS 010c（2010-9発行。全15ページ） p.8 の仕様の表の出力電圧・出力電流、直列運転「可能」・並列運転「不可」。入力電圧「AC85〜264V（47〜63Hz）」は相数の記載が無いので比べる値に入れず note に書いた。出力電力は、PDF の文字の読み取りで欄の値がそろって読めない型式があったので、全型式で登録していない。出力電圧の可変範囲は、表の注記（±10%）と読み取れた数値の欄（過電圧保護の値とみられるもの）が食い違って読めたので登録していない。PDF は WebFetch の文字の抜き出しで読んだ（画像では確かめていない）。",
+        "checkedAt": "2026-12-26"
+      }
+    }
   }
 ]

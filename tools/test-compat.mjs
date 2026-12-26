@@ -39,7 +39,8 @@ import { loadDevices, devicesOf, store } from '../src/core/store.mjs';
 import { getCategory, primarySpec, distinguishingSpec } from '../src/core/registry.mjs';
 import { computeCompatibles, withinWindow } from '../src/core/compat.mjs';
 import { num, normLoose } from '../src/core/util.mjs';
-import { servoSupplyPhases } from '../src/categories/drive.mjs';
+import { inverterMatchCount, servoSupplyPhases } from '../src/categories/drive.mjs';
+import '../src/categories/sensors.mjs';
 import { comparedQuantity } from '../src/categories/contactor.mjs';
 import '../src/categories/thermal.mjs';
 import { FUJI_ADDED, FUJI_G2P, FUJI_P, FUJI_RATINGS } from './fuji-inverter-tables.mjs';
@@ -2095,6 +2096,125 @@ for (const id of ['contactor', 'starter', 'thermal']) {
   check(`${cat.label}の候補は、どの基準機でも 後継 → 発売中 → 生産終了 の順（両方が並ぶ基準機 ${mixed.length} 台。0台なら NG。D120 追記28）`,
     mixed.length > 0 && bad.length === 0, `${bad.length} 台: ${bad.slice(0, 3).map(({ m }) => m.model).join(' ')}`);
 }
+
+/* ---- 19. 光電・近接センサの候補の並びの区切り（D120 追記35） ---- */
+
+/**
+ * 18 と同じ区切りを、フォトスイッチと近接スイッチで分けて見る（まとめると片方の対象が0台になっても気づけない）。
+ * `sensorRank` は超音波・特殊とも共有している。その2カテゴリは依頼に入っていないので、今は発売中と生産終了が
+ * 並ぶ基準機が1台も無く、並びが変わらないことも固定する。該当の基準機が出来たら NG になるので、そのとき
+ * 同じ決まりを当ててよいかを依頼者に確かめる。
+ */
+loadDevices(['photo', 'proximity', 'ultrasonic', 'special'].flatMap((id) => JSON.parse(readFileSync(join(ROOT, 'data', `${id}.json`), 'utf8'))));
+const sensorGroup = (m, c) => (m.successorId === c.id ? 0 : c.discontinued ? 2 : 1);
+const sensorLists = (id) => devicesOf(id).map((m) => ({ m, list: computeCompatibles(m, getCategory(id)) }));
+const bothGroups = ({ m, list }) => [1, 2].every((g) => list.some((c) => sensorGroup(m, c) === g));
+for (const id of ['photo', 'proximity']) {
+  const lists = sensorLists(id);
+  const mixed = lists.filter(bothGroups);
+  const bad = lists.filter(({ m, list }) => list.some((c, i) => i > 0 && sensorGroup(m, list[i - 1]) > sensorGroup(m, c)));
+  check(`${getCategory(id).label}の候補は、どの基準機でも 後継 → 発売中 → 生産終了 の順（両方が並ぶ基準機 ${mixed.length} 台。0台なら NG。D120 追記35）`,
+    mixed.length > 0 && bad.length === 0, `${bad.length} 台: ${bad.slice(0, 3).map(({ m }) => m.model).join(' ')}`);
+}
+const otherSensors = ['ultrasonic', 'special'].flatMap(sensorLists);
+const otherMixed = otherSensors.filter(bothGroups);
+check(`超音波センサ・特殊には、発売中と生産終了の候補が両方並ぶ基準機が無い（候補の出る基準機 ${otherSensors.filter(({ list }) => list.length).length} 台。追記35 の対象外なので、並びが変わる型式が出たら依頼者に確かめる）`,
+  otherSensors.some(({ list }) => list.length > 0) && otherMixed.length === 0, otherMixed.map(({ m }) => m.model).join(' '));
+
+/* ---- 20. インバータの候補の並び：一致する項目の多い順（D120 追記36） ---- */
+
+/**
+ * 項目の数は、並びに使う関数を呼ばずにここで数え直す。同じ関数で数えると、数え方を間違えても並びと一致してしまう。
+ */
+loadDevices(inverters);
+const invKw = (d) => d.specs.ratedPowerKW ?? null;
+const invAmp = (d) => d.specs.ratedCurrentA ?? null;
+const bothHave = (x, y) => x !== null && y !== null;
+const invPoints = (m, c) => (bothHave(invKw(c), invKw(m)) && invKw(c) === invKw(m) ? 1 : 0)
+  + (bothHave(invAmp(c), invAmp(m)) && invAmp(c) >= invAmp(m) ? 1 : 0) + (c.maker === m.maker ? 1 : 0);
+const ampGap = (m, c) => (bothHave(invAmp(c), invAmp(m)) ? Math.abs(invAmp(c) - invAmp(m)) : Infinity);
+const invLists = devicesOf('inverter').map((m) => ({ m, list: computeCompatibles(m, cat).filter((c) => c.id !== m.successorId) }))
+  .filter(({ list }) => list.length > 1);
+const orderBroken = invLists.filter(({ m, list }) => list.some((c, i) => {
+  if (i === 0) return false;
+  const p = list[i - 1];
+  const d = invPoints(m, p) - invPoints(m, c);
+  return d < 0 || (d === 0 && ampGap(m, p) > ampGap(m, c));
+}));
+const splitLists = invLists.filter(({ m, list }) => new Set(list.map((c) => invPoints(m, c))).size > 1);
+check(`インバータの後継以外の候補は、一致する項目（容量が同じ・電流が小さくない・同じメーカー）の多い順で、同数なら電流の差が小さい順（項目の数が割れる基準機 ${splitLists.length} 台。0台なら NG。D120 追記36）`,
+  splitLists.length > 0 && orderBroken.length === 0, `${orderBroken.length} 台: ${orderBroken.slice(0, 3).map(({ m }) => m.model).join(' ')}`);
+
+/**
+ * メーカーだけを先に見ていないこと。「そろう他社品」は、容量が同じで、電流が今の機種以上と分かっている他社の型式。
+ * それより前に容量か電流の小さい型式が来てよいのは、容量が同じ・同じメーカーで、項目の数が同じ組だけ
+ * （今の機種より電流が少し小さい同じ容量の品。電流の差の小さい順で決まり、カードには「基準より小さい」が付く）。
+ * `temptations` は、メーカーを先に見る並びに変えると落ちる基準機の数。0台なら、この検査は何も守っていない。
+ */
+const isFull = (m, c) => c.maker !== m.maker && bothHave(invKw(c), invKw(m)) && invKw(c) === invKw(m) && bothHave(invAmp(c), invAmp(m)) && invAmp(c) >= invAmp(m);
+const lowKw = (m, c) => bothHave(invKw(c), invKw(m)) && invKw(c) < invKw(m);
+const lowAmp = (m, c) => bothHave(invAmp(c), invAmp(m)) && invAmp(c) < invAmp(m);
+const aheadOfFull = invLists.flatMap(({ m, list }) => {
+  const last = list.reduce((at, c, i) => (isFull(m, c) ? i : at), -1);
+  return list.slice(0, Math.max(last, 0)).filter((c) => lowKw(m, c) || lowAmp(m, c)).map((c) => ({ m, c }));
+});
+const aheadBad = aheadOfFull.filter(({ m, c }) => lowKw(m, c) || c.maker !== m.maker || invKw(c) !== invKw(m));
+const temptations = invLists.filter(({ m, list }) => list.some((c) => isFull(m, c)) && list.some((c) => c.maker === m.maker && lowKw(m, c)));
+check(`容量の小さい品と、電流の小さい他社品は、容量が同じで電流の足りる他社品より前に来ない（両方が候補にある基準機 ${temptations.length} 台。0台なら NG。前に来るのは同じメーカー・同じ容量で電流だけ小さい品 ${aheadOfFull.length} 組。D120 追記36）`,
+  temptations.length > 0 && aheadBad.length === 0, aheadBad.slice(0, 3).map(({ m, c }) => `${m.model} に ${c.model}`).join(' / '));
+
+/** 電流が近いだけの他社品が先頭だった例。値の無い項目を「一致」と数えないことは、値を抜いた写しで見る。 */
+const topOf = (model) => invLists.find(({ m }) => m.model === model)?.list[0]?.model;
+const INV_TOPS = [['FR-D840-2.2K-050', 'FR-E840-2.2K-1'], ['FR-E820-15K-1', 'FR-A820-15K'], ['FRN15G2S-2J', 'FRN15C2S-2J']];
+const invBase = get('FR-E820-15K-1');
+const noValues = { ...get('FRN15C2S-2J'), specs: { voltClass: 200 } };
+check(`先頭の候補が同じメーカーの品になる（${INV_TOPS.map((p) => p.join(' → ')).join('・')}）。値の無い項目は一致に数えない（D120 追記36）`,
+  INV_TOPS.every(([from, to]) => topOf(from) === to)
+    && inverterMatchCount(noValues, invBase) === 0 && inverterMatchCount(invBase, noValues) === 0 && inverterMatchCount(get('FRN15C2S-2J'), invBase) === 2,
+  INV_TOPS.map(([from]) => `${from} → ${topOf(from)}`).join(' / '));
+
+/* ---- 21. 別メーカーのカードが言う「比べた量と定格」（D120 追記37） ---- */
+
+/**
+ * 後継を除く全部の別メーカーの組で、カードの文を、両方が持つ値と `note` の定格の記載から確かめる。
+ * 前は、軽負荷の定格の容量だけで比べた FR-F800 と FRENIC-MEGA G2P のカードも「定格出力電流は各社の重負荷側の定格で
+ * 比べています」と言っていた。組の種類ごとに件数を出すのは、種類が丸ごと消えたときに0件で通らないようにするため。
+ */
+const ratingText = (m, c) => cat.detailPanels(m, { ...c, isSuccessor: false }).find((p) => p.title === '別メーカーのインバータ')?.body ?? '';
+/** 文が言う定格の名前 → その型式の note にあるはずの記載。文は固定の表から作るので、資料の記載を写した note と突き合わせる */
+const RATING_IN_NOTE = { ND: /ND ?定格/, HHD: /HHD 仕様/, LD: /軽負荷（LD）定格/, HND: /HND 仕様（過負荷電流定格 120%-1min）だけ/ };
+const RATING_PAIR = { 重負荷: { 三菱電機: 'ND', 富士電機: 'HHD' }, 軽負荷: { 三菱電機: 'LD', 富士電機: 'HND' } };
+const crossPairs = devicesOf('inverter').flatMap((m) => computeCompatibles(m, cat).filter((c) => !c.isSuccessor && c.maker !== m.maker).map((c) => [m, c]));
+const ratingKinds = {};
+const ratingBad = crossPairs.filter(([m, c]) => {
+  const text = ratingText(m, c);
+  const amp = bothHave(invAmp(m), invAmp(c));
+  const light = m.specs.loadClass ?? null;
+  const single = [m, c].some((d) => /定格は1種類だけ/.test(d.note));
+  const plate = [m, c].some((d) => !['三菱電機', '富士電機'].includes(d.maker));
+  const kind = `${light ?? ''}${amp ? '電流' : '容量'}${plate ? '・銘板だけの型式' : ''}${single ? '・定格が1種類だけの型式' : ''}`;
+  ratingKinds[kind] = (ratingKinds[kind] ?? 0) + 1;
+  const what = amp ? '定格出力電流' : '適用モータ容量';
+  const other = amp ? '適用モータ容量' : '定格出力電流';
+  const saysWhat = (text.includes(`${what}は各社の`) || text.includes(`比べているのは${what}です。`))
+    && !text.includes(`${other}は各社の`) && !text.includes(`比べているのは${other}です。`);
+  const saysSide = light ? !text.includes('重負荷側') : !text.includes('軽負荷');
+  const perDevice = [m, c].every((d) => {
+    if (/定格は1種類だけ（過負荷電流定格 150%-1min/.test(d.note)) return text.includes(`${d.series} は定格が1種類だけ（過負荷 150% 1分）`) && !text.includes('HHD');
+    const name = RATING_PAIR[light ?? '重負荷'][d.maker];
+    if (!name) return text.includes(`${d.maker}の値は、どの負荷の定格かを確かめていません。`);
+    return RATING_IN_NOTE[name].test(d.note) && (text.includes(`${d.maker}は ${name}`) || (text.includes(`${d.maker}の値は`) && text.includes(`（${name}）`)));
+  });
+  return !(saysWhat && saysSide && perDevice);
+});
+const RATING_KINDS = ['電流', '軽負荷容量', '電流・銘板だけの型式', '容量・銘板だけの型式', '電流・定格が1種類だけの型式'];
+check(`別メーカーのカードは、実際に比べた量（電流か容量）と両方の型式の定格を、登録の記載どおりに言う（${RATING_KINDS.map((k) => `${k} ${ratingKinds[k] ?? 0}`).join('・')} 組。どれか0組なら NG。D120 追記37）`,
+  RATING_KINDS.every((k) => ratingKinds[k] > 0) && ratingBad.length === 0,
+  `${ratingBad.length} 組: ${ratingBad.slice(0, 3).map(([m, c]) => `${m.model} × ${c.model}「${ratingText(m, c)}」`).join(' / ')}`);
+check('FR-F820-5.5K と FRN5.5G2P-2J のカードは、どちらから引いても同じ文で「適用モータ容量は各社の軽負荷の定格（三菱電機は LD、富士電機は HND）で比べています。」と言う（D120 追記37）',
+  [['FR-F820-5.5K', 'FRN5.5G2P-2J'], ['FRN5.5G2P-2J', 'FR-F820-5.5K']].every(([a, b]) => candidates(a).includes(b)
+    && ratingText(get(a), get(b)).includes('適用モータ容量は各社の軽負荷の定格（三菱電機は LD、富士電機は HND）で比べています。')),
+  ratingText(get('FR-F820-5.5K'), get('FRN5.5G2P-2J')));
 
 console.log('');
 if (failures.length) {
