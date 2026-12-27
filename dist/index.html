@@ -297,6 +297,25 @@ function normSpelling(s) {
   return normExact(s).replace(/o/g, '0');
 }
 
+/**
+ * 検索で「英字が1文字多い型式」を一覧に足す、入力の長さの下限（D120 追記43）。長さは記号（空白・ハイフン・小数点）を
+ * 除いた文字数で、normLoose の長さと同じ。
+ *
+ * 依頼者の回答は「SC を打っても SLC が出ないようにして下さい」。短い入力は1文字足すだけで別の型式の綴りになりやすく、
+ * 「SC」では SLC・SAC・SDC・STC が並んでいた（2026-12-27 の data 6,160件で数えた）。打った人の綴りに近い型式とは言えない。
+ * 下限は「SC」（2文字）で足さず、追記34 の例 `FR-V520-75K`（9文字）では足す範囲で決めた。4 にしたのは、登録の型式から
+ * 英字を1文字抜いた綴りを入力とみなして数えると、英字が1文字多い型式の平均件数が 2文字で 2.00・3文字で 1.57 と多く、
+ * 4文字から 1.22・5文字以上で 1.1 前後に落ち着いたため（同じ data で数えた）。data が増えると数は動くので、
+ * smoke は依頼者の例（「SC」で足さない・「FR-V520-75K」で足す）に加えて、下限ちょうどの値を「S65」（3文字で足さない）と
+ * 「S125」（4文字で足す）で固定している。値を変えるときは依頼者の確認を受け、その2つの検査も直す。
+ */
+const EXTRA_LETTER_MIN_LEN = 4;
+
+/** この入力で「英字が1文字多い型式」を一覧に足してよいか（EXTRA_LETTER_MIN_LEN の JSDoc） */
+function extraLetterAllowed(query) {
+  return normLoose(query).length >= EXTRA_LETTER_MIN_LEN;
+}
+
 /** 外形寸法の差（マンハッタン距離, mm）。どちらか欠けていれば null。 */
 function dimDiff(a, b) {
   if (!a || !b) return null;
@@ -1803,10 +1822,13 @@ function oneExtraLetter(s, t) {
   return /[a-z]/.test(s[i]) && s.slice(i + 1) === t.slice(i);
 }
 
-/** 入力より英字が1文字だけ多い型式（D120 追記34）。入力と綴りの合う型式が無いときだけ呼ぶ */
+/**
+ * 入力より英字が1文字だけ多い型式（D120 追記34）。入力と綴りの合う型式が無いときだけ呼ぶ。
+ * 短い入力では足さない（D120 追記43。「SC」で SLC を出さない。下限の理由は EXTRA_LETTER_MIN_LEN の JSDoc）
+ */
 function lookupExtraLetter(query) {
   const q = normSpelling(query);
-  if (!q) return [];
+  if (!q || !extraLetterAllowed(query)) return [];
   return searchPool().filter((d) => oneExtraLetter(normSpelling(d.model), q));
 }
 
@@ -1860,7 +1882,8 @@ function doSearch() {
     return;
   }
   // 入力と綴りの合う型式が無いときは、英字が1文字だけ多い型式も一覧に足す（FR-V520-75K → FR-V520L-75K）。
-  // 綴りの合う型式があるときに足さないのは、打った綴りどおりの型式が登録にあるのに、別の型式を並べて迷わせないため
+  // 綴りの合う型式があるときに足さないのは、打った綴りどおりの型式が登録にあるのに、別の型式を並べて迷わせないため。
+  // 短い入力（「SC」）でも足さない（D120 追記43。判定は lookupExtraLetter の中）
   const extra = same.length ? [] : lookupExtraLetter(S.q).filter((d) => !byModel.includes(d));
   const byModelAll = [...byModel, ...extra];
   // 型式名で0件のときに限ってシリーズ名で探す（lookupSeries の JSDoc）。英字が1文字多い型式は型式名の一致として数える
