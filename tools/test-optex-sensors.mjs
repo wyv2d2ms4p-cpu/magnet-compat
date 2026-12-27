@@ -1,5 +1,5 @@
 /**
- * オプテックス・エフエーの生産終了品（光電センサ Z・S2・BGS シリーズ、ファイバアンプ JRF・BIF）と、その代替（Z3・Z2・Z4B、D4RF・D4IF）の検査。
+ * オプテックス・エフエーの生産終了品（光電センサ Z・S2・BGS シリーズ、ファイバアンプ JRF・BIF・D3RF・D3IF）と、その代替（Z3・Z2・Z4B、D4RF・D4IF）の検査。
  *
  * 公式の代替表と仕様の表をここに書き写し、data と両向きで突き合わせる。data から作らないのは、`successorId` の書き換え・
  * 表に無い形の追加・値のずれを食い違いとして落とすため（`tools/test-takex-hokuyo-sensors.mjs` と同じ考え）。
@@ -69,7 +69,35 @@ const FIBER_PAIRS = [
   ['BIF-WN', 'D4IF-T'],    // .../fiber-optic-sensors/brf/bif-wn/
   ['BIF-CWN', 'D4IF-TC4'], // .../fiber-optic-sensors/brf/bif-cwn/
 ];
-const pairs = [...photoPairs, ...FIBER_PAIRS];
+/**
+ * 「D3RF シリーズ」「D3IF シリーズ」の生産終了のご案内の「代替提案品」の表の書き写し（2026-12-27 に読んだ。表の順）。
+ * D3RF は Release_D3RF-discontinued.pdf p.2、D3IF は Release_D3IF-discontinued.pdf p.1。
+ * D4 は NPN／PNP を機能内で切り替えるので、NPN 品と PNP 品が同じ代替に寄る。
+ * NPN 品の型式のページの「推奨代替製品」もこの表と同じ（PNP 品の型式のページは無い）。
+ */
+const D3_PAIRS = `
+  D3RF-TDN→D4RF-TD   D3RF-TN→D4RF-T   D3RF-TCN4→D4RF-TC4   D3RF-TDMN→D4RF-TDM   D3RF-TMN→D4RF-TM   D3RF-TMCN4→D4RF-TMC4
+  D3RF-TDSN→D4RF-TDS D3RF-TSN→D4RF-TS D3RF-TSCN4→D4RF-TSC4
+  D3RF-TDP→D4RF-TD   D3RF-TP→D4RF-T   D3RF-TCP4→D4RF-TC4   D3RF-TDMP→D4RF-TDM   D3RF-TMP→D4RF-TM   D3RF-TMCP4→D4RF-TMC4
+  D3RF-TDSP→D4RF-TDS D3RF-TSP→D4RF-TS D3RF-TSCP4→D4RF-TSC4
+  D3IF-TN→D4IF-T     D3IF-TP→D4IF-T   D3IF-TCN4→D4IF-TC4   D3IF-TCP4→D4IF-TC4`.trim().split(/\s+/).map((p) => p.split('→'));
+/**
+ * 「JRFシリーズ」生産終了のご案内（https://www.optex-fa.com/jp/release/index120.html）の推奨代替機種の表の行のうち、
+ * 型式のページが無く、NPN 品の推奨代替製品から読む形（下の PNP_PAIRS）にも当たらない JRF-NC。
+ * 表の代替 D3RF-TCN4 も生産終了品なので、後継の連鎖で D4RF-TC4 に届く（D3_PAIRS）。
+ * 表の「JRF-CP ⇒ D3RF-TCP4」は、同じご案内の生産終了品の一覧の JRF-PC と綴りが合わないので、ここにも PNP_PAIRS にも入れない。
+ */
+const NOTICE_PAIRS = [['JRF-NC', 'D3RF-TCN4']];
+/**
+ * PNP 品（D120 追記49）：[形名, ご案内の表の代替, 対応する NPN 品]。後継は NPN 品と同じ推奨代替製品とする決まりなので、
+ * 後継そのものは書き写さず data の NPN 品から取り、ご案内の表の代替（D3）の行き先と一致することを確かめる。
+ */
+const PNP_PAIRS = [
+  ['JRF-P', 'D3RF-TP', 'JRF-N'],       // index120.html
+  ['BIF-WP', 'D3IF-TP', 'BIF-WN'],     // index133.html
+  ['BIF-CWP', 'D3IF-TCP4', 'BIF-CWN'], // index133.html
+];
+const pairs = [...photoPairs, ...FIBER_PAIRS, ...D3_PAIRS, ...NOTICE_PAIRS];
 /** 代替が「無し」か、代替の仕様が公式のページで確かめられない行。後継を付けない。 */
 const NO_SUCCESSOR = ['S2T-1200NIR', 'S2D-80NIR', 'S2D-80CNIR', 'S2D-80PIR', 'S2D-80CPIR'];
 
@@ -99,19 +127,19 @@ const find = (model) => optex.find((d) => d.model === model);
 const candidates = (m) => computeCompatibles(m, getCategory(m.category));
 const polarity = (model) => ({ N: 'NPN', P: 'PNP' })[/\dC?([NP])4?$/.exec(model)?.[1]];
 const rowOf = (rows, model) => rows.find(([head]) => model.startsWith(head) && /^C?[NP]4?$/.test(model.slice(head.length)));
-const fiberOlds = FIBER_PAIRS.map(([from]) => from);
-const fiberNews = FIBER_PAIRS.map(([, to]) => to);
+const fiberOlds = [...FIBER_PAIRS, ...D3_PAIRS, ...NOTICE_PAIRS, ...PNP_PAIRS].map(([from]) => from);
+const fiberNews = [...new Set([...FIBER_PAIRS, ...D3_PAIRS].map(([, to]) => to))];
 const olds = photoPairs.map(([from]) => from);
 const news = [...new Set(photoPairs.filter(([from]) => !NO_SUCCESSOR.includes(from)).map(([, to]) => to))];
 const allOlds = [...olds, ...fiberOlds];
 
-console.log('オプテックス・エフエーの生産終了品（光電センサ Z・S2・BGS、ファイバアンプ JRF・BIF）と代替の検査\n');
+console.log('オプテックス・エフエーの生産終了品（光電センサ Z・S2・BGS、ファイバアンプ JRF・BIF・D3RF・D3IF）と代替の検査\n');
 
 {
   const want = [...olds, ...news, ...fiberOlds, ...fiberNews].sort();
   const got = optex.map((d) => d.model).sort();
   check(`登録は、代替表の生産終了品 ${olds.length} 件と代替 ${news.length} 件、ファイバアンプの生産終了品 ${fiberOlds.length} 件と代替 ${fiberNews.length} 件だけで、過不足が無い`,
-    olds.length === 53 && news.length === 44 && fiberOlds.length === 3 && new Set(fiberNews).size === 3
+    olds.length === 53 && news.length === 44 && fiberOlds.length === 29 && new Set(fiberOlds).size === 29 && fiberNews.length === 11
       && JSON.stringify(got) === JSON.stringify(want),
     [...got.filter((m) => !want.includes(m)), ...want.filter((m) => !got.includes(m))].join('・'));
   const other = everything.filter((d) => /オプテックス|optex/i.test(d.maker ?? '') && (d.maker !== MAKER || d.category !== 'photo'));
@@ -127,6 +155,17 @@ console.log('オプテックス・エフエーの生産終了品（光電セン�
   });
   check(`代替表・製品ページの対応 ${pairs.length} 本（後継の表示 ${pairs.length - NO_SUCCESSOR.length}・代替は note だけ ${NO_SUCCESSOR.length}）が data と一致する`,
     pairs.length > 0 && bad.length === 0, bad.map(([f]) => f).join('・'));
+  // PNP 品は、ご案内の表の代替（D3）が後継の連鎖で NPN 品と同じ代替に届くことまで確かめる。
+  // 届かなければ「NPN 品と同じ」と読んだ前提が崩れているので落とす
+  const badPnp = PNP_PAIRS.filter(([from, d3, npn]) => {
+    const r = find(from);
+    const want = find(npn)?.successorId;
+    const viaD3 = find(D3_PAIRS.find(([f]) => f === d3)?.[1])?.id;
+    return !r || !want || r.discontinued !== true || r.successorId !== want || viaD3 !== want
+      || !r.note.includes(npn) || !r.note.includes(d3) || !r.evidence.model.srcNote.includes(`「${from} → ${d3}」`);
+  });
+  check(`PNP 品 ${PNP_PAIRS.length} 件の後継は、対応する NPN 品の推奨代替製品と同じで、ご案内の表の代替（D3）の行き先とも一致する`,
+    PNP_PAIRS.length === 3 && badPnp.length === 0, badPnp.map(([f]) => f).join('・'));
   const marked = optex.filter((d) => d.discontinued || d.successorId).map((d) => d.model).filter((m) => !allOlds.includes(m));
   check('生産終了・後継の印は、代替表・製品ページの生産終了品だけが持つ', marked.length === 0, marked.join('・'));
 }
@@ -178,20 +217,38 @@ const diff = (model, want) => {
 {
   // ファイバアンプは検出距離がファイバユニットで決まり、光電センサの互換系列・検出方式に当てはまらない。
   // 比べ方が決まるまで、互換系列を持たせず、後継の経路だけで出す
+  // 仕様の表の書き写し：[芯数, 電源電圧]。電源電圧は仕様の表の値（D120 追記40）。単独型は DC12〜30V、
+  // 連結型（親機 TM・TDM・TMC4、子機 TS・TDS・TSC4）の表は DC12〜24V。生産終了のご案内の比較表の DC12〜24V（単独型も）は採らない。
+  // コネクタ式（C4）は M8 4ピンで、登録済みの D4IF-TC4 と同じく 4芯と書く
+  const FIBER_NEW = {
+    'D4RF-T': ['4芯', 'DC12-30V'], 'D4RF-TC4': ['4芯', 'DC12-30V'], 'D4RF-TD': ['5芯', 'DC12-30V'],
+    'D4IF-T': ['4芯', 'DC12-30V'], 'D4IF-TC4': ['4芯', 'DC12-30V'],
+    'D4RF-TM': ['4芯', 'DC12-24V'], 'D4RF-TMC4': ['4芯', 'DC12-24V'], 'D4RF-TDM': ['5芯', 'DC12-24V'],
+    'D4RF-TS': ['2芯', 'DC12-24V'], 'D4RF-TSC4': ['4芯', 'DC12-24V'], 'D4RF-TDS': ['3芯', 'DC12-24V'],
+  };
   const bad = fiberNews.flatMap((m) => {
     const r = find(m);
     if (!r) return [`${m}: 未登録`];
-    return [...diff(m, { outputSpec: 'NPN/PNP NO/NC(4芯)', tempMaxC: 55 }),
+    if (!FIBER_NEW[m]) return [`${m}: 仕様の表の写しに無い`];
+    const [wires, voltage] = FIBER_NEW[m];
+    return [...diff(m, { outputSpec: `NPN/PNP NO/NC(${wires})`, voltage, tempMaxC: 55 }),
       ...(r.compatKey || r.dims || r.discontinued ? [`${m}: 互換系列・寸法・生産終了の印のどれかを持つ`] : [])];
   });
-  check(`ファイバアンプの代替 ${fiberNews.length} 件は、仕様の表の出力（NPN／PNP 切替・4芯）と使用周囲温度だけを持ち、互換系列・検出距離・電源電圧（資料どうしで食い違う）・寸法を持たない`,
-    fiberNews.length > 0 && bad.length === 0, bad.join('・'));
-  const badOld = FIBER_PAIRS.flatMap(([m]) => [
-    ...diff(m, m === 'JRF-N' ? { outputSpec: 'NPN' } : {}),
+  const unusedNew = Object.keys(FIBER_NEW).filter((m) => !fiberNews.includes(m));
+  check(`ファイバアンプの代替 ${fiberNews.length} 件は、仕様の表の出力（NPN／PNP 切替・芯数）・電源電圧（単独型 DC12〜30V、連結型 DC12〜24V）・使用周囲温度だけを持ち、互換系列・検出距離・寸法を持たない`,
+    fiberNews.length === 11 && bad.length === 0 && unusedNew.length === 0, [...bad, ...unusedNew].join('・'));
+  // D3RF・D3IF は、ご案内の表の出力方式と比較表の電源電圧だけ。JRF はラインアップの表から極性だけ。BIF は値を持たない
+  const oldWant = (m) => {
+    if (/^D3(RF|IF)-/.test(m)) return { outputSpec: { N: 'NPN', P: 'PNP' }[/([NP])4?$/.exec(m)[1]], voltage: 'DC12-24V' };
+    if (m.startsWith('JRF-')) return { outputSpec: m.includes('P') ? 'PNP' : 'NPN' };
+    return {};
+  };
+  const badOld = fiberOlds.flatMap((m) => [
+    ...(find(m) ? diff(m, oldWant(m)) : [`${m}: 未登録`]),
     ...(find(m)?.compatKey || find(m)?.dims ? [`${m}: 互換系列か寸法を持つ`] : []),
   ]);
-  check('ファイバアンプの生産終了品は、ラインアップの表に行のある JRF-N の出力の極性だけを持ち、BIF の2件は値を持たない',
-    badOld.length === 0, badOld.join('・'));
+  check(`ファイバアンプの生産終了品 ${fiberOlds.length} 件は、D3RF・D3IF がご案内の出力方式と電源電圧（DC12〜24V）、JRF が出力の極性だけを持ち、BIF は値を持たない`,
+    fiberOlds.length > 0 && badOld.length === 0, badOld.join('・'));
   const fiberIds = new Set(fiberNews.map((m) => find(m)?.id));
   const shown = devicesOf('photo').flatMap((m) => candidates(m).filter((x) => fiberIds.has(x.id))
     .filter((x) => x.id !== m.successorId).map((x) => `${m.model} → ${x.model}`));
@@ -201,15 +258,18 @@ const diff = (model, want) => {
 }
 
 {
-  const wrong = pairs.filter(([from, to]) => {
+  // PNP 品の候補は、NPN 品の後継と同じ1件だけ
+  const wantCands = [...pairs, ...PNP_PAIRS.map(([from, , npn]) => [from, optex.find((d) => d.id === find(npn)?.successorId)?.model])];
+  const wrong = wantCands.filter(([from, to]) => {
     const r = find(from);
-    return !r || JSON.stringify(candidates(r).map((c) => c.model)) !== JSON.stringify(NO_SUCCESSOR.includes(from) ? [] : [to]);
+    return !r || !to || JSON.stringify(candidates(r).map((c) => c.model)) !== JSON.stringify(NO_SUCCESSOR.includes(from) ? [] : [to]);
   });
   check('生産終了品の候補は、代替表の代替だけ（出力の極性・線の数で代替が落ちていない）', wrong.length === 0, wrong.map(([f]) => f).join('・'));
   const ids = new Set(allOlds.map((m) => find(m)?.id));
   const all = devicesOf('photo');
-  const leaks = all.flatMap((m) => candidates(m).filter((x) => ids.has(x.id)).map((x) => `${m.model} ← ${x.model}`));
-  check(`生産終了品 ${allOlds.length} 件は、どの型式の候補にも出ない`, all.length > allOlds.length && leaks.length === 0, leaks.slice(0, 5).join('・'));
+  // D3RF-TCN4 は JRF-NC の後継（ご案内の表の代替）なので、その経路だけは出てよい
+  const leaks = all.flatMap((m) => candidates(m).filter((x) => ids.has(x.id) && x.id !== m.successorId).map((x) => `${m.model} ← ${x.model}`));
+  check(`生産終了品 ${allOlds.length} 件は、自分を後継に指す型式のほかは、どの型式の候補にも出ない`, all.length > allOlds.length && leaks.length === 0, leaks.slice(0, 5).join('・'));
   // NPN と PNP を取り違えると PLC の入力が動かない。候補0件で空のまま通るのも防ぐ
   const crossed = news.flatMap((m) => {
     const r = find(m);

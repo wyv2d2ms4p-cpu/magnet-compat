@@ -19637,7 +19637,7 @@
     "modelStatus": "catalog-confirmed",
     "discontinued": true,
     "successorId": "OPTEX-D4RFT",
-    "note": "生産終了品（生産終了の日付は公式のページに無い）。メーカーの製品ページの推奨代替製品は D4RF-T。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の電源電圧・配線・寸法は公式のページに無く、代替と合うかは確かめていない。代替は4芯（1出力＋1入力/出力切替）で、NPN／PNP を機能内で切り替える。",
+    "note": "生産終了品（最終出荷台数受付 2019年6月末日・販売終了 2019年9月末日。JRFシリーズの生産終了のご案内 https://www.optex-fa.com/jp/release/index120.html。ご案内の推奨代替は D3 の型式で、ここでは型式のページの推奨代替製品を後継にしている）。メーカーの製品ページの推奨代替製品は D4RF-T。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の電源電圧・配線・寸法は公式のページに無く、代替と合うかは確かめていない。代替は4芯（1出力＋1入力/出力切替）で、NPN／PNP を機能内で切り替える。",
     "specs": {
       "outputSpec": "NPN"
     },
@@ -19667,7 +19667,7 @@
     "modelStatus": "catalog-confirmed",
     "discontinued": true,
     "successorId": "OPTEX-D4IFT",
-    "note": "生産終了品（生産終了の日付は公式のページに無い）。メーカーの製品ページの推奨代替製品は D4IF-T。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。公式のシリーズのページでは生産終了の型式の一覧に名前があるだけで、仕様の表に行が無い。旧形の電源電圧・配線・寸法は公式のページに無く、代替と合うかは確かめていない。代替は4芯（1出力＋1入力/出力切替）で、NPN／PNP を機能内で切り替える。",
+    "note": "生産終了品（最終出荷台数受付 2020年1月末日・販売終了 2020年3月末日。BIFシリーズの生産終了のご案内 https://www.optex-fa.com/jp/release/index133.html。ご案内の推奨代替は D3 の型式で、ここでは型式のページの推奨代替製品を後継にしている）。メーカーの製品ページの推奨代替製品は D4IF-T。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。公式のシリーズのページでは生産終了の型式の一覧に名前があるだけで、仕様の表に行が無い。旧形の電源電圧・配線・寸法は公式のページに無く、代替と合うかは確かめていない。代替は4芯（1出力＋1入力/出力切替）で、NPN／PNP を機能内で切り替える。",
     "specs": {},
     "evidence": {
       "model": {
@@ -19692,7 +19692,7 @@
     "modelStatus": "catalog-confirmed",
     "discontinued": true,
     "successorId": "OPTEX-D4IFTC4",
-    "note": "生産終了品（生産終了の日付は公式のページに無い）。メーカーの製品ページの推奨代替製品は D4IF-TC4。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。公式のシリーズのページでは生産終了の型式の一覧に名前があるだけで、仕様の表に行が無い。旧形の電源電圧・配線・寸法は公式のページに無く、代替と合うかは確かめていない。代替は4芯（1出力＋1入力/出力切替）で、NPN／PNP を機能内で切り替える。",
+    "note": "生産終了品（最終出荷台数受付 2020年1月末日・販売終了 2020年3月末日。BIFシリーズの生産終了のご案内 https://www.optex-fa.com/jp/release/index133.html。ご案内の推奨代替は D3 の型式で、ここでは型式のページの推奨代替製品を後継にしている）。メーカーの製品ページの推奨代替製品は D4IF-TC4。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。公式のシリーズのページでは生産終了の型式の一覧に名前があるだけで、仕様の表に行が無い。旧形の電源電圧・配線・寸法は公式のページに無く、代替と合うかは確かめていない。代替は4芯（1出力＋1入力/出力切替）で、NPN／PNP を機能内で切り替える。",
     "specs": {},
     "evidence": {
       "model": {
@@ -19715,9 +19715,10 @@
     "maker": "オプテックス・エフエー",
     "model": "D4RF-T",
     "modelStatus": "catalog-confirmed",
-    "note": "デジタルファイバアンプ（単独型・IO-Link デバイス）。1出力＋1入力/出力切替タイプ、4芯コード式（2m）。光源は4元素赤色LED（波長660nm）。制御出力は NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える。出力の動作（ライトON／ダークON）も機能内で切り替える。検出距離は組み合わせるファイバユニットで決まるので持たせていない。電源電圧は、仕様の表では DC12〜30V±10%（IO-Link 使用時 DC18〜30V±10%）、D3RF シリーズの生産終了のご案内（2023年8月）の比較表では DC12〜24V±10% と書かれ、公式の資料どうしで食い違うので値を持たせていない。外形寸法は登録していない。取付金具（BEF-WLL180）は付属。互換系列を持たせていないので、ほかの型式の候補には、メーカー指定の後継としてだけ出る。",
+    "note": "デジタルファイバアンプ（単独型・IO-Link デバイス）。1出力＋1入力/出力切替タイプ、4芯コード式（2m）。光源は4元素赤色LED（波長660nm）。制御出力は NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える。出力の動作（ライトON／ダークON）も機能内で切り替える。検出距離は組み合わせるファイバユニットで決まるので持たせていない。電源電圧は仕様の表の DC12〜30V±10%（リップル込み。IO-Link 使用時 DC18〜30V±10%）を採った。D3RF シリーズの生産終了のご案内（2023年8月）の比較表では DC12〜24V±10% と書かれている（依頼者の指定で仕様の表を採る。D120 追記40）。外形寸法は登録していない。取付金具（BEF-WLL180）は付属。互換系列を持たせていないので、ほかの型式の候補には、メーカー指定の後継としてだけ出る。",
     "specs": {
       "outputSpec": "NPN/PNP NO/NC(4芯)",
+      "voltage": "DC12-30V",
       "tempMaxC": 55
     },
     "evidence": {
@@ -19733,8 +19734,8 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d4rf/specification/",
-        "srcNote": "オプテックス・エフエー「D4RF/D4IFシリーズ」のページの「仕様」の表（単独型の列。制御出力・出力モード・接続形態・使用周囲温度 -25〜+55℃）。電源電圧の食い違いは https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf p.3 の比較表と突き合わせた（2026-12-26 に読んだ）。",
-        "checkedAt": "2026-12-26"
+        "srcNote": "オプテックス・エフエー「D4RF/D4IFシリーズ」のページの「仕様」の表（単独型の列。制御出力・出力モード・接続形態・電源電圧 通常時 DC12〜30V±10%・使用周囲温度 -25〜+55℃）。生産終了のご案内 https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf p.3 の比較表の DC12〜24V±10% とは食い違い、仕様の表を採った（2026-12-26 に読み、2026-12-27 に読み直した）。",
+        "checkedAt": "2026-12-27"
       }
     }
   },
@@ -19744,9 +19745,10 @@
     "maker": "オプテックス・エフエー",
     "model": "D4IF-T",
     "modelStatus": "catalog-confirmed",
-    "note": "デジタルファイバアンプ（単独型・IO-Link デバイス）。1出力＋1入力/出力切替タイプ、4芯コード式（2m）。光源は赤外LED（波長1450nm。水成分の検出用）。制御出力は NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える。出力の動作（ライトON／ダークON）も機能内で切り替える。検出距離は組み合わせるファイバユニットで決まるので持たせていない。電源電圧は、仕様の表では DC12〜30V±10%（IO-Link 使用時 DC18〜30V±10%）、D3IF シリーズの生産終了のご案内（2024年6月）の比較表では DC12〜24V±10% と書かれ、公式の資料どうしで食い違うので値を持たせていない。外形寸法は登録していない。取付金具（BEF-WLL180）は付属。互換系列を持たせていないので、ほかの型式の候補には、メーカー指定の後継としてだけ出る。",
+    "note": "デジタルファイバアンプ（単独型・IO-Link デバイス）。1出力＋1入力/出力切替タイプ、4芯コード式（2m）。光源は赤外LED（波長1450nm。水成分の検出用）。制御出力は NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える。出力の動作（ライトON／ダークON）も機能内で切り替える。検出距離は組み合わせるファイバユニットで決まるので持たせていない。電源電圧は仕様の表の DC12〜30V±10%（リップル込み。IO-Link 使用時 DC18〜30V±10%）を採った。D3IF シリーズの生産終了のご案内（2024年6月）の比較表では DC12〜24V±10% と書かれている（依頼者の指定で仕様の表を採る。D120 追記40）。外形寸法は登録していない。取付金具（BEF-WLL180）は付属。互換系列を持たせていないので、ほかの型式の候補には、メーカー指定の後継としてだけ出る。",
     "specs": {
       "outputSpec": "NPN/PNP NO/NC(4芯)",
+      "voltage": "DC12-30V",
       "tempMaxC": 55
     },
     "evidence": {
@@ -19762,8 +19764,8 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d4rf/specification/",
-        "srcNote": "オプテックス・エフエー「D4RF/D4IFシリーズ」のページの「仕様」の表（単独型の列。制御出力・出力モード・接続形態・使用周囲温度 -25〜+55℃）。電源電圧の食い違いは https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3IF-discontinued.pdf p.2 の比較表と突き合わせた（2026-12-26 に読んだ）。",
-        "checkedAt": "2026-12-26"
+        "srcNote": "オプテックス・エフエー「D4RF/D4IFシリーズ」のページの「仕様」の表（単独型の列。制御出力・出力モード・接続形態・電源電圧 通常時 DC12〜30V±10%・使用周囲温度 -25〜+55℃）。生産終了のご案内 https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3IF-discontinued.pdf p.2 の比較表の DC12〜24V±10% とは食い違い、仕様の表を採った（2026-12-26 に読み、2026-12-27 に読み直した）。",
+        "checkedAt": "2026-12-27"
       }
     }
   },
@@ -19773,9 +19775,10 @@
     "maker": "オプテックス・エフエー",
     "model": "D4IF-TC4",
     "modelStatus": "catalog-confirmed",
-    "note": "デジタルファイバアンプ（単独型・IO-Link デバイス）。1出力＋1入力/出力切替タイプ、コネクタ式（M8・4ピン）。光源は赤外LED（波長1450nm。水成分の検出用）。制御出力は NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える。出力の動作（ライトON／ダークON）も機能内で切り替える。検出距離は組み合わせるファイバユニットで決まるので持たせていない。電源電圧は、仕様の表では DC12〜30V±10%（IO-Link 使用時 DC18〜30V±10%）、D3IF シリーズの生産終了のご案内（2024年6月）の比較表では DC12〜24V±10% と書かれ、公式の資料どうしで食い違うので値を持たせていない。外形寸法は登録していない。取付金具（BEF-WLL180）は付属。互換系列を持たせていないので、ほかの型式の候補には、メーカー指定の後継としてだけ出る。",
+    "note": "デジタルファイバアンプ（単独型・IO-Link デバイス）。1出力＋1入力/出力切替タイプ、コネクタ式（M8・4ピン）。光源は赤外LED（波長1450nm。水成分の検出用）。制御出力は NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える。出力の動作（ライトON／ダークON）も機能内で切り替える。検出距離は組み合わせるファイバユニットで決まるので持たせていない。電源電圧は仕様の表の DC12〜30V±10%（リップル込み。IO-Link 使用時 DC18〜30V±10%）を採った。D3IF シリーズの生産終了のご案内（2024年6月）の比較表では DC12〜24V±10% と書かれている（依頼者の指定で仕様の表を採る。D120 追記40）。外形寸法は登録していない。取付金具（BEF-WLL180）は付属。互換系列を持たせていないので、ほかの型式の候補には、メーカー指定の後継としてだけ出る。",
     "specs": {
       "outputSpec": "NPN/PNP NO/NC(4芯)",
+      "voltage": "DC12-30V",
       "tempMaxC": 55
     },
     "evidence": {
@@ -19791,8 +19794,1040 @@
       "specs": {
         "state": "verified",
         "srcUrl": "https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d4rf/specification/",
-        "srcNote": "オプテックス・エフエー「D4RF/D4IFシリーズ」のページの「仕様」の表（単独型の列。制御出力・出力モード・接続形態・使用周囲温度 -25〜+55℃）。電源電圧の食い違いは https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3IF-discontinued.pdf p.2 の比較表と突き合わせた（2026-12-26 に読んだ）。",
-        "checkedAt": "2026-12-26"
+        "srcNote": "オプテックス・エフエー「D4RF/D4IFシリーズ」のページの「仕様」の表（単独型の列。制御出力・出力モード・接続形態・電源電圧 通常時 DC12〜30V±10%・使用周囲温度 -25〜+55℃）。生産終了のご案内 https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3IF-discontinued.pdf p.2 の比較表の DC12〜24V±10% とは食い違い、仕様の表を採った（2026-12-26 に読み、2026-12-27 に読み直した）。",
+        "checkedAt": "2026-12-27"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-D4RFTD",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "D4RF-TD",
+    "modelStatus": "catalog-confirmed",
+    "note": "デジタルファイバアンプ（単独型・IO-Link デバイス）。2出力＋1入力タイプ、5芯コード式（2m）。光源は4元素赤色LED（波長660nm）。制御出力は NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える。出力の動作（ライトON／ダークON）も機能内で切り替える。制御出力の負荷電流は 1出力 100mA・2出力 50mA まで。検出距離は組み合わせるファイバユニットで決まるので持たせていない。電源電圧は仕様の表の DC12〜30V±10%（リップル込み。IO-Link 使用時 DC18〜30V±10%）。D3RF シリーズの生産終了のご案内（2023年8月）p.3 の比較表では DC12〜24V±10% と書かれている（仕様の表を採る。D120 追記40）。外形寸法は登録していない。取付金具は付属。互換系列を持たせていないので、ほかの型式の候補には、メーカー指定の後継としてだけ出る。",
+    "specs": {
+      "outputSpec": "NPN/PNP NO/NC(5芯)",
+      "voltage": "DC12-30V",
+      "tempMaxC": 55
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d4rf/models/",
+        "srcNote": "オプテックス・エフエー「D4RF/D4IFシリーズ」のページの「ラインアップ」の表と、型式ごとのページ（https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d4rf/d4rf-td/）に載っている形名（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d4rf/specification/",
+        "srcNote": "オプテックス・エフエー「D4RF/D4IFシリーズ」のページの「仕様」の表（単独型の表の「単独型（IO-Link デバイス）」の列。制御出力・出力モード・接続形態・電源電圧・使用周囲温度 -25〜+55℃）（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-D4RFTC4",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "D4RF-TC4",
+    "modelStatus": "catalog-confirmed",
+    "note": "デジタルファイバアンプ（単独型・IO-Link デバイス）。1出力＋1入力/出力切替タイプ、コネクタ式（M8・4ピン）。光源は4元素赤色LED（波長660nm）。制御出力は NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える。出力の動作（ライトON／ダークON）も機能内で切り替える。制御出力の負荷電流は 1出力 100mA・2出力 50mA まで。検出距離は組み合わせるファイバユニットで決まるので持たせていない。電源電圧は仕様の表の DC12〜30V±10%（リップル込み。IO-Link 使用時 DC18〜30V±10%）。D3RF シリーズの生産終了のご案内（2023年8月）p.3 の比較表では DC12〜24V±10% と書かれている（仕様の表を採る。D120 追記40）。外形寸法は登録していない。取付金具は付属。互換系列を持たせていないので、ほかの型式の候補には、メーカー指定の後継としてだけ出る。",
+    "specs": {
+      "outputSpec": "NPN/PNP NO/NC(4芯)",
+      "voltage": "DC12-30V",
+      "tempMaxC": 55
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d4rf/models/",
+        "srcNote": "オプテックス・エフエー「D4RF/D4IFシリーズ」のページの「ラインアップ」の表と、型式ごとのページ（https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d4rf/d4rf-tc4/）に載っている形名（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d4rf/specification/",
+        "srcNote": "オプテックス・エフエー「D4RF/D4IFシリーズ」のページの「仕様」の表（単独型の表の「単独型（IO-Link デバイス）」の列。制御出力・出力モード・接続形態・電源電圧・使用周囲温度 -25〜+55℃）（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-D4RFTDM",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "D4RF-TDM",
+    "modelStatus": "catalog-confirmed",
+    "note": "デジタルファイバアンプ（標準連結型の親機）。2出力＋1入力タイプ、5芯コード式（2m）。光源は4元素赤色LED（波長660nm）。制御出力は NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える。出力の動作（ライトON／ダークON）も機能内で切り替える。制御出力の負荷電流は 1出力 100mA・2出力 50mA まで（連結して使うときは 1出力設定 20mA・2出力設定 10mA）。使用周囲温度の上限は連結台数で下がる（3〜5台 50℃、6〜16台 45℃）。連結は最大16台（親機を含む）。検出距離は組み合わせるファイバユニットで決まるので持たせていない。電源電圧は仕様の表（連結型）の DC12〜24V±10%（リップル込み。直接供給か通信ユニットから供給）。連結型の仕様の表に IO-Link の行は無い。外形寸法は登録していない。取付金具は付属。互換系列を持たせていないので、ほかの型式の候補には、メーカー指定の後継としてだけ出る。",
+    "specs": {
+      "outputSpec": "NPN/PNP NO/NC(5芯)",
+      "voltage": "DC12-24V",
+      "tempMaxC": 55
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d4rf/models/",
+        "srcNote": "オプテックス・エフエー「D4RF/D4IFシリーズ」のページの「ラインアップ」の表と、型式ごとのページ（https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d4rf/d4rf-tdm/）に載っている形名（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d4rf/specification/",
+        "srcNote": "オプテックス・エフエー「D4RF/D4IFシリーズ」のページの「仕様」の表（連結型の表の「標準連結型」の親機の列。制御出力・出力モード・接続形態・電源電圧・使用周囲温度 -25〜+55℃）（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-D4RFTM",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "D4RF-TM",
+    "modelStatus": "catalog-confirmed",
+    "note": "デジタルファイバアンプ（標準連結型の親機）。1出力＋1入力/出力切替タイプ、4芯コード式（2m）。光源は4元素赤色LED（波長660nm）。制御出力は NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える。出力の動作（ライトON／ダークON）も機能内で切り替える。制御出力の負荷電流は 1出力 100mA・2出力 50mA まで（連結して使うときは 1出力設定 20mA・2出力設定 10mA）。使用周囲温度の上限は連結台数で下がる（3〜5台 50℃、6〜16台 45℃）。連結は最大16台（親機を含む）。検出距離は組み合わせるファイバユニットで決まるので持たせていない。電源電圧は仕様の表（連結型）の DC12〜24V±10%（リップル込み。直接供給か通信ユニットから供給）。連結型の仕様の表に IO-Link の行は無い。外形寸法は登録していない。取付金具は付属。互換系列を持たせていないので、ほかの型式の候補には、メーカー指定の後継としてだけ出る。",
+    "specs": {
+      "outputSpec": "NPN/PNP NO/NC(4芯)",
+      "voltage": "DC12-24V",
+      "tempMaxC": 55
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d4rf/models/",
+        "srcNote": "オプテックス・エフエー「D4RF/D4IFシリーズ」のページの「ラインアップ」の表と、型式ごとのページ（https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d4rf/d4rf-tm/）に載っている形名（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d4rf/specification/",
+        "srcNote": "オプテックス・エフエー「D4RF/D4IFシリーズ」のページの「仕様」の表（連結型の表の「標準連結型」の親機の列。制御出力・出力モード・接続形態・電源電圧・使用周囲温度 -25〜+55℃）（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-D4RFTMC4",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "D4RF-TMC4",
+    "modelStatus": "catalog-confirmed",
+    "note": "デジタルファイバアンプ（標準連結型の親機）。1出力＋1入力/出力切替タイプ、コネクタ式（M8・4ピン）。光源は4元素赤色LED（波長660nm）。制御出力は NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える。出力の動作（ライトON／ダークON）も機能内で切り替える。制御出力の負荷電流は 1出力 100mA・2出力 50mA まで（連結して使うときは 1出力設定 20mA・2出力設定 10mA）。使用周囲温度の上限は連結台数で下がる（3〜5台 50℃、6〜16台 45℃）。連結は最大16台（親機を含む）。検出距離は組み合わせるファイバユニットで決まるので持たせていない。電源電圧は仕様の表（連結型）の DC12〜24V±10%（リップル込み。直接供給か通信ユニットから供給）。連結型の仕様の表に IO-Link の行は無い。外形寸法は登録していない。取付金具は付属。互換系列を持たせていないので、ほかの型式の候補には、メーカー指定の後継としてだけ出る。",
+    "specs": {
+      "outputSpec": "NPN/PNP NO/NC(4芯)",
+      "voltage": "DC12-24V",
+      "tempMaxC": 55
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d4rf/models/",
+        "srcNote": "オプテックス・エフエー「D4RF/D4IFシリーズ」のページの「ラインアップ」の表と、型式ごとのページ（https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d4rf/d4rf-tmc4/）に載っている形名（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d4rf/specification/",
+        "srcNote": "オプテックス・エフエー「D4RF/D4IFシリーズ」のページの「仕様」の表（連結型の表の「標準連結型」の親機の列。制御出力・出力モード・接続形態・電源電圧・使用周囲温度 -25〜+55℃）（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-D4RFTDS",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "D4RF-TDS",
+    "modelStatus": "catalog-confirmed",
+    "note": "デジタルファイバアンプ（標準連結型の子機）。2出力＋1入力タイプ、3芯コード式（2m）。光源は4元素赤色LED（波長660nm）。制御出力は NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える。出力の動作（ライトON／ダークON）も機能内で切り替える。制御出力の負荷電流は 1出力 100mA・2出力 50mA まで（連結して使うときは 1出力設定 20mA・2出力設定 10mA）。使用周囲温度の上限は連結台数で下がる（3〜5台 50℃、6〜16台 45℃）。連結は最大16台（親機を含む）。検出距離は組み合わせるファイバユニットで決まるので持たせていない。電源電圧は仕様の表（連結型）の DC12〜24V±10%（リップル込み。親機か通信ユニットから供給）。連結型の仕様の表に IO-Link の行は無い。外形寸法は登録していない。取付金具は付属。互換系列を持たせていないので、ほかの型式の候補には、メーカー指定の後継としてだけ出る。",
+    "specs": {
+      "outputSpec": "NPN/PNP NO/NC(3芯)",
+      "voltage": "DC12-24V",
+      "tempMaxC": 55
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d4rf/models/",
+        "srcNote": "オプテックス・エフエー「D4RF/D4IFシリーズ」のページの「ラインアップ」の表と、型式ごとのページ（https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d4rf/d4rf-tds/）に載っている形名（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d4rf/specification/",
+        "srcNote": "オプテックス・エフエー「D4RF/D4IFシリーズ」のページの「仕様」の表（連結型の表の「標準連結型」の子機の列。制御出力・出力モード・接続形態・電源電圧・使用周囲温度 -25〜+55℃）（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-D4RFTS",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "D4RF-TS",
+    "modelStatus": "catalog-confirmed",
+    "note": "デジタルファイバアンプ（標準連結型の子機）。1出力＋1入力/出力切替タイプ、2芯コード式（2m）。光源は4元素赤色LED（波長660nm）。制御出力は NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える。出力の動作（ライトON／ダークON）も機能内で切り替える。制御出力の負荷電流は 1出力 100mA・2出力 50mA まで（連結して使うときは 1出力設定 20mA・2出力設定 10mA）。使用周囲温度の上限は連結台数で下がる（3〜5台 50℃、6〜16台 45℃）。連結は最大16台（親機を含む）。検出距離は組み合わせるファイバユニットで決まるので持たせていない。電源電圧は仕様の表（連結型）の DC12〜24V±10%（リップル込み。親機か通信ユニットから供給）。連結型の仕様の表に IO-Link の行は無い。外形寸法は登録していない。取付金具は付属。互換系列を持たせていないので、ほかの型式の候補には、メーカー指定の後継としてだけ出る。",
+    "specs": {
+      "outputSpec": "NPN/PNP NO/NC(2芯)",
+      "voltage": "DC12-24V",
+      "tempMaxC": 55
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d4rf/models/",
+        "srcNote": "オプテックス・エフエー「D4RF/D4IFシリーズ」のページの「ラインアップ」の表と、型式ごとのページ（https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d4rf/d4rf-ts/）に載っている形名（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d4rf/specification/",
+        "srcNote": "オプテックス・エフエー「D4RF/D4IFシリーズ」のページの「仕様」の表（連結型の表の「標準連結型」の子機の列。制御出力・出力モード・接続形態・電源電圧・使用周囲温度 -25〜+55℃）（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-D4RFTSC4",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "D4RF-TSC4",
+    "modelStatus": "catalog-confirmed",
+    "note": "デジタルファイバアンプ（標準連結型の子機）。1出力＋1入力/出力切替タイプ、コネクタ式（M8・4ピン）。光源は4元素赤色LED（波長660nm）。制御出力は NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える。出力の動作（ライトON／ダークON）も機能内で切り替える。制御出力の負荷電流は 1出力 100mA・2出力 50mA まで（連結して使うときは 1出力設定 20mA・2出力設定 10mA）。使用周囲温度の上限は連結台数で下がる（3〜5台 50℃、6〜16台 45℃）。連結は最大16台（親機を含む）。検出距離は組み合わせるファイバユニットで決まるので持たせていない。電源電圧は仕様の表（連結型）の DC12〜24V±10%（リップル込み。親機か通信ユニットから供給）。連結型の仕様の表に IO-Link の行は無い。外形寸法は登録していない。取付金具は付属。互換系列を持たせていないので、ほかの型式の候補には、メーカー指定の後継としてだけ出る。",
+    "specs": {
+      "outputSpec": "NPN/PNP NO/NC(4芯)",
+      "voltage": "DC12-24V",
+      "tempMaxC": 55
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d4rf/models/",
+        "srcNote": "オプテックス・エフエー「D4RF/D4IFシリーズ」のページの「ラインアップ」の表と、型式ごとのページ（https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d4rf/d4rf-tsc4/）に載っている形名（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d4rf/specification/",
+        "srcNote": "オプテックス・エフエー「D4RF/D4IFシリーズ」のページの「仕様」の表（連結型の表の「標準連結型」の子機の列。制御出力・出力モード・接続形態・電源電圧・使用周囲温度 -25〜+55℃）（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-D3RFTDN",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "D3RF-TDN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-D4RFTD",
+    "note": "生産終了品（最終出荷台数受付 2024年3月末日。D3RF シリーズの生産終了のご案内〔2023年8月〕）。ご案内の代替提案品の表の推奨型式は D4RF-TD。単独型・コード式・2出力、NPN 出力（NPN と PNP は別機種）。光源は4元素赤色LED（波長632nm）。電源電圧はご案内の比較表で DC12〜24V±10%。代替の D4RF-TD はコード式で、NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える（代替の配線の芯数は代替のカードを見る）。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の配線・寸法は登録しておらず、代替と合うかは確かめていない。",
+    "specs": {
+      "outputSpec": "NPN",
+      "voltage": "DC12-24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "オプテックス・エフエー「デジタルファイバセンサ「D3RF シリーズ」生産終了のご案内（2023年8月）」p.1 の「生産終了品」の表と、p.2 の「代替提案品」の表の行（「D3RF-TDN → D4RF-TD」。2026-12-27 に読んだ）。型式のページ（https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d3rf/d3rf-tdn/）の「推奨代替製品」も D4RF-TD。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "同じご案内の p.1 の表の出力方式（NPN）と、p.3 の「代替提案品との仕様 比較表」の生産終了品の列の電源電圧（DC12〜24V±10%）（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-D3RFTN",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "D3RF-TN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-D4RFT",
+    "note": "生産終了品（最終出荷台数受付 2024年3月末日。D3RF シリーズの生産終了のご案内〔2023年8月〕）。ご案内の代替提案品の表の推奨型式は D4RF-T。単独型・コード式・1出力、NPN 出力（NPN と PNP は別機種）。光源は4元素赤色LED（波長632nm）。電源電圧はご案内の比較表で DC12〜24V±10%。代替の D4RF-T はコード式で、NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える（代替の配線の芯数は代替のカードを見る）。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の配線・寸法は登録しておらず、代替と合うかは確かめていない。",
+    "specs": {
+      "outputSpec": "NPN",
+      "voltage": "DC12-24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "オプテックス・エフエー「デジタルファイバセンサ「D3RF シリーズ」生産終了のご案内（2023年8月）」p.1 の「生産終了品」の表と、p.2 の「代替提案品」の表の行（「D3RF-TN → D4RF-T」。2026-12-27 に読んだ）。型式のページ（https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d3rf/d3rf-tn/）の「推奨代替製品」も D4RF-T。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "同じご案内の p.1 の表の出力方式（NPN）と、p.3 の「代替提案品との仕様 比較表」の生産終了品の列の電源電圧（DC12〜24V±10%）（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-D3RFTCN4",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "D3RF-TCN4",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-D4RFTC4",
+    "note": "生産終了品（最終出荷台数受付 2024年3月末日。D3RF シリーズの生産終了のご案内〔2023年8月〕）。ご案内の代替提案品の表の推奨型式は D4RF-TC4。単独型・コネクタ式・1出力、NPN 出力（NPN と PNP は別機種）。光源は4元素赤色LED（波長632nm）。電源電圧はご案内の比較表で DC12〜24V±10%。代替の D4RF-TC4 はコネクタ式（M8・4ピン）で、NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える（代替の配線の芯数は代替のカードを見る）。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の配線・寸法は登録しておらず、代替と合うかは確かめていない。",
+    "specs": {
+      "outputSpec": "NPN",
+      "voltage": "DC12-24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "オプテックス・エフエー「デジタルファイバセンサ「D3RF シリーズ」生産終了のご案内（2023年8月）」p.1 の「生産終了品」の表と、p.2 の「代替提案品」の表の行（「D3RF-TCN4 → D4RF-TC4」。2026-12-27 に読んだ）。型式のページ（https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d3rf/d3rf-tcn4/）の「推奨代替製品」も D4RF-TC4。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "同じご案内の p.1 の表の出力方式（NPN）と、p.3 の「代替提案品との仕様 比較表」の生産終了品の列の電源電圧（DC12〜24V±10%）（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-D3RFTDMN",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "D3RF-TDMN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-D4RFTDM",
+    "note": "生産終了品（最終出荷台数受付 2024年3月末日。D3RF シリーズの生産終了のご案内〔2023年8月〕）。ご案内の代替提案品の表の推奨型式は D4RF-TDM。連結型の親機・コード式・2出力、NPN 出力（NPN と PNP は別機種）。光源は4元素赤色LED（波長632nm）。電源電圧はご案内の比較表で DC12〜24V±10%。代替の D4RF-TDM はコード式で、NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える（代替の配線の芯数は代替のカードを見る）。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の配線・寸法は登録しておらず、代替と合うかは確かめていない。",
+    "specs": {
+      "outputSpec": "NPN",
+      "voltage": "DC12-24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "オプテックス・エフエー「デジタルファイバセンサ「D3RF シリーズ」生産終了のご案内（2023年8月）」p.1 の「生産終了品」の表と、p.2 の「代替提案品」の表の行（「D3RF-TDMN → D4RF-TDM」。2026-12-27 に読んだ）。型式のページ（https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d3rf/d3rf-tdmn/）の「推奨代替製品」も D4RF-TDM。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "同じご案内の p.1 の表の出力方式（NPN）と、p.4 の「代替提案品との仕様 比較表」の生産終了品の列の電源電圧（DC12〜24V±10%）（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-D3RFTMN",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "D3RF-TMN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-D4RFTM",
+    "note": "生産終了品（最終出荷台数受付 2024年3月末日。D3RF シリーズの生産終了のご案内〔2023年8月〕）。ご案内の代替提案品の表の推奨型式は D4RF-TM。連結型の親機・コード式・1出力、NPN 出力（NPN と PNP は別機種）。光源は4元素赤色LED（波長632nm）。電源電圧はご案内の比較表で DC12〜24V±10%。代替の D4RF-TM はコード式で、NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える（代替の配線の芯数は代替のカードを見る）。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の配線・寸法は登録しておらず、代替と合うかは確かめていない。",
+    "specs": {
+      "outputSpec": "NPN",
+      "voltage": "DC12-24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "オプテックス・エフエー「デジタルファイバセンサ「D3RF シリーズ」生産終了のご案内（2023年8月）」p.1 の「生産終了品」の表と、p.2 の「代替提案品」の表の行（「D3RF-TMN → D4RF-TM」。2026-12-27 に読んだ）。型式のページ（https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d3rf/d3rf-tmn/）の「推奨代替製品」も D4RF-TM。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "同じご案内の p.1 の表の出力方式（NPN）と、p.4 の「代替提案品との仕様 比較表」の生産終了品の列の電源電圧（DC12〜24V±10%）（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-D3RFTMCN4",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "D3RF-TMCN4",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-D4RFTMC4",
+    "note": "生産終了品（最終出荷台数受付 2024年3月末日。D3RF シリーズの生産終了のご案内〔2023年8月〕）。ご案内の代替提案品の表の推奨型式は D4RF-TMC4。連結型の親機・コネクタ式・1出力、NPN 出力（NPN と PNP は別機種）。光源は4元素赤色LED（波長632nm）。電源電圧はご案内の比較表で DC12〜24V±10%。代替の D4RF-TMC4 はコネクタ式（M8・4ピン）で、NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える（代替の配線の芯数は代替のカードを見る）。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の配線・寸法は登録しておらず、代替と合うかは確かめていない。",
+    "specs": {
+      "outputSpec": "NPN",
+      "voltage": "DC12-24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "オプテックス・エフエー「デジタルファイバセンサ「D3RF シリーズ」生産終了のご案内（2023年8月）」p.1 の「生産終了品」の表と、p.2 の「代替提案品」の表の行（「D3RF-TMCN4 → D4RF-TMC4」。2026-12-27 に読んだ）。型式のページ（https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d3rf/d3rf-tmcn4/）の「推奨代替製品」も D4RF-TMC4。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "同じご案内の p.1 の表の出力方式（NPN）と、p.4 の「代替提案品との仕様 比較表」の生産終了品の列の電源電圧（DC12〜24V±10%）（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-D3RFTDSN",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "D3RF-TDSN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-D4RFTDS",
+    "note": "生産終了品（最終出荷台数受付 2024年3月末日。D3RF シリーズの生産終了のご案内〔2023年8月〕）。ご案内の代替提案品の表の推奨型式は D4RF-TDS。連結型の子機・コード式・2出力、NPN 出力（NPN と PNP は別機種）。光源は4元素赤色LED（波長632nm）。電源電圧はご案内の比較表で DC12〜24V±10%。代替の D4RF-TDS はコード式で、NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える（代替の配線の芯数は代替のカードを見る）。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の配線・寸法は登録しておらず、代替と合うかは確かめていない。",
+    "specs": {
+      "outputSpec": "NPN",
+      "voltage": "DC12-24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "オプテックス・エフエー「デジタルファイバセンサ「D3RF シリーズ」生産終了のご案内（2023年8月）」p.1 の「生産終了品」の表と、p.2 の「代替提案品」の表の行（「D3RF-TDSN → D4RF-TDS」。2026-12-27 に読んだ）。型式のページ（https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d3rf/d3rf-tdsn/）の「推奨代替製品」も D4RF-TDS。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "同じご案内の p.1 の表の出力方式（NPN）と、p.4 の「代替提案品との仕様 比較表」の生産終了品の列の電源電圧（DC12〜24V±10%）（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-D3RFTSN",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "D3RF-TSN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-D4RFTS",
+    "note": "生産終了品（最終出荷台数受付 2024年3月末日。D3RF シリーズの生産終了のご案内〔2023年8月〕）。ご案内の代替提案品の表の推奨型式は D4RF-TS。連結型の子機・コード式・1出力、NPN 出力（NPN と PNP は別機種）。光源は4元素赤色LED（波長632nm）。電源電圧はご案内の比較表で DC12〜24V±10%。代替の D4RF-TS はコード式で、NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える（代替の配線の芯数は代替のカードを見る）。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の配線・寸法は登録しておらず、代替と合うかは確かめていない。",
+    "specs": {
+      "outputSpec": "NPN",
+      "voltage": "DC12-24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "オプテックス・エフエー「デジタルファイバセンサ「D3RF シリーズ」生産終了のご案内（2023年8月）」p.1 の「生産終了品」の表と、p.2 の「代替提案品」の表の行（「D3RF-TSN → D4RF-TS」。2026-12-27 に読んだ）。型式のページ（https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d3rf/d3rf-tsn/）の「推奨代替製品」も D4RF-TS。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "同じご案内の p.1 の表の出力方式（NPN）と、p.4 の「代替提案品との仕様 比較表」の生産終了品の列の電源電圧（DC12〜24V±10%）（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-D3RFTSCN4",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "D3RF-TSCN4",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-D4RFTSC4",
+    "note": "生産終了品（最終出荷台数受付 2024年3月末日。D3RF シリーズの生産終了のご案内〔2023年8月〕）。ご案内の代替提案品の表の推奨型式は D4RF-TSC4。連結型の子機・コネクタ式・1出力、NPN 出力（NPN と PNP は別機種）。光源は4元素赤色LED（波長632nm）。電源電圧はご案内の比較表で DC12〜24V±10%。代替の D4RF-TSC4 はコネクタ式（M8・4ピン）で、NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える（代替の配線の芯数は代替のカードを見る）。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の配線・寸法は登録しておらず、代替と合うかは確かめていない。",
+    "specs": {
+      "outputSpec": "NPN",
+      "voltage": "DC12-24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "オプテックス・エフエー「デジタルファイバセンサ「D3RF シリーズ」生産終了のご案内（2023年8月）」p.1 の「生産終了品」の表と、p.2 の「代替提案品」の表の行（「D3RF-TSCN4 → D4RF-TSC4」。2026-12-27 に読んだ）。型式のページ（https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d3rf/d3rf-tscn4/）の「推奨代替製品」も D4RF-TSC4。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "同じご案内の p.1 の表の出力方式（NPN）と、p.4 の「代替提案品との仕様 比較表」の生産終了品の列の電源電圧（DC12〜24V±10%）（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-D3RFTDP",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "D3RF-TDP",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-D4RFTD",
+    "note": "生産終了品（最終出荷台数受付 2024年3月末日。D3RF シリーズの生産終了のご案内〔2023年8月〕）。ご案内の代替提案品の表の推奨型式は D4RF-TD。単独型・コード式・2出力、PNP 出力（NPN と PNP は別機種）。光源は4元素赤色LED（波長632nm）。電源電圧はご案内の比較表で DC12〜24V±10%。代替の D4RF-TD はコード式で、NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える（代替の配線の芯数は代替のカードを見る）。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の配線・寸法は登録しておらず、代替と合うかは確かめていない。",
+    "specs": {
+      "outputSpec": "PNP",
+      "voltage": "DC12-24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "オプテックス・エフエー「デジタルファイバセンサ「D3RF シリーズ」生産終了のご案内（2023年8月）」p.1 の「生産終了品」の表と、p.2 の「代替提案品」の表の行（「D3RF-TDP → D4RF-TD」。2026-12-27 に読んだ）。PNP の型式のページは公式のサイトに無い。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "同じご案内の p.1 の表の出力方式（PNP）と、p.3 の「代替提案品との仕様 比較表」の生産終了品の列の電源電圧（DC12〜24V±10%）（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-D3RFTP",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "D3RF-TP",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-D4RFT",
+    "note": "生産終了品（最終出荷台数受付 2024年3月末日。D3RF シリーズの生産終了のご案内〔2023年8月〕）。ご案内の代替提案品の表の推奨型式は D4RF-T。単独型・コード式・1出力、PNP 出力（NPN と PNP は別機種）。光源は4元素赤色LED（波長632nm）。電源電圧はご案内の比較表で DC12〜24V±10%。代替の D4RF-T はコード式で、NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える（代替の配線の芯数は代替のカードを見る）。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の配線・寸法は登録しておらず、代替と合うかは確かめていない。",
+    "specs": {
+      "outputSpec": "PNP",
+      "voltage": "DC12-24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "オプテックス・エフエー「デジタルファイバセンサ「D3RF シリーズ」生産終了のご案内（2023年8月）」p.1 の「生産終了品」の表と、p.2 の「代替提案品」の表の行（「D3RF-TP → D4RF-T」。2026-12-27 に読んだ）。PNP の型式のページは公式のサイトに無い。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "同じご案内の p.1 の表の出力方式（PNP）と、p.3 の「代替提案品との仕様 比較表」の生産終了品の列の電源電圧（DC12〜24V±10%）（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-D3RFTCP4",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "D3RF-TCP4",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-D4RFTC4",
+    "note": "生産終了品（最終出荷台数受付 2024年3月末日。D3RF シリーズの生産終了のご案内〔2023年8月〕）。ご案内の代替提案品の表の推奨型式は D4RF-TC4。単独型・コネクタ式・1出力、PNP 出力（NPN と PNP は別機種）。光源は4元素赤色LED（波長632nm）。電源電圧はご案内の比較表で DC12〜24V±10%。代替の D4RF-TC4 はコネクタ式（M8・4ピン）で、NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える（代替の配線の芯数は代替のカードを見る）。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の配線・寸法は登録しておらず、代替と合うかは確かめていない。",
+    "specs": {
+      "outputSpec": "PNP",
+      "voltage": "DC12-24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "オプテックス・エフエー「デジタルファイバセンサ「D3RF シリーズ」生産終了のご案内（2023年8月）」p.1 の「生産終了品」の表と、p.2 の「代替提案品」の表の行（「D3RF-TCP4 → D4RF-TC4」。2026-12-27 に読んだ）。PNP の型式のページは公式のサイトに無い。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "同じご案内の p.1 の表の出力方式（PNP）と、p.3 の「代替提案品との仕様 比較表」の生産終了品の列の電源電圧（DC12〜24V±10%）（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-D3RFTDMP",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "D3RF-TDMP",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-D4RFTDM",
+    "note": "生産終了品（最終出荷台数受付 2024年3月末日。D3RF シリーズの生産終了のご案内〔2023年8月〕）。ご案内の代替提案品の表の推奨型式は D4RF-TDM。連結型の親機・コード式・2出力、PNP 出力（NPN と PNP は別機種）。光源は4元素赤色LED（波長632nm）。電源電圧はご案内の比較表で DC12〜24V±10%。代替の D4RF-TDM はコード式で、NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える（代替の配線の芯数は代替のカードを見る）。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の配線・寸法は登録しておらず、代替と合うかは確かめていない。",
+    "specs": {
+      "outputSpec": "PNP",
+      "voltage": "DC12-24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "オプテックス・エフエー「デジタルファイバセンサ「D3RF シリーズ」生産終了のご案内（2023年8月）」p.1 の「生産終了品」の表と、p.2 の「代替提案品」の表の行（「D3RF-TDMP → D4RF-TDM」。2026-12-27 に読んだ）。PNP の型式のページは公式のサイトに無い。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "同じご案内の p.1 の表の出力方式（PNP）と、p.4 の「代替提案品との仕様 比較表」の生産終了品の列の電源電圧（DC12〜24V±10%）（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-D3RFTMP",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "D3RF-TMP",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-D4RFTM",
+    "note": "生産終了品（最終出荷台数受付 2024年3月末日。D3RF シリーズの生産終了のご案内〔2023年8月〕）。ご案内の代替提案品の表の推奨型式は D4RF-TM。連結型の親機・コード式・1出力、PNP 出力（NPN と PNP は別機種）。光源は4元素赤色LED（波長632nm）。電源電圧はご案内の比較表で DC12〜24V±10%。代替の D4RF-TM はコード式で、NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える（代替の配線の芯数は代替のカードを見る）。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の配線・寸法は登録しておらず、代替と合うかは確かめていない。",
+    "specs": {
+      "outputSpec": "PNP",
+      "voltage": "DC12-24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "オプテックス・エフエー「デジタルファイバセンサ「D3RF シリーズ」生産終了のご案内（2023年8月）」p.1 の「生産終了品」の表と、p.2 の「代替提案品」の表の行（「D3RF-TMP → D4RF-TM」。2026-12-27 に読んだ）。PNP の型式のページは公式のサイトに無い。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "同じご案内の p.1 の表の出力方式（PNP）と、p.4 の「代替提案品との仕様 比較表」の生産終了品の列の電源電圧（DC12〜24V±10%）（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-D3RFTMCP4",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "D3RF-TMCP4",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-D4RFTMC4",
+    "note": "生産終了品（最終出荷台数受付 2024年3月末日。D3RF シリーズの生産終了のご案内〔2023年8月〕）。ご案内の代替提案品の表の推奨型式は D4RF-TMC4。連結型の親機・コネクタ式・1出力、PNP 出力（NPN と PNP は別機種）。光源は4元素赤色LED（波長632nm）。電源電圧はご案内の比較表で DC12〜24V±10%。代替の D4RF-TMC4 はコネクタ式（M8・4ピン）で、NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える（代替の配線の芯数は代替のカードを見る）。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の配線・寸法は登録しておらず、代替と合うかは確かめていない。",
+    "specs": {
+      "outputSpec": "PNP",
+      "voltage": "DC12-24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "オプテックス・エフエー「デジタルファイバセンサ「D3RF シリーズ」生産終了のご案内（2023年8月）」p.1 の「生産終了品」の表と、p.2 の「代替提案品」の表の行（「D3RF-TMCP4 → D4RF-TMC4」。2026-12-27 に読んだ）。PNP の型式のページは公式のサイトに無い。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "同じご案内の p.1 の表の出力方式（PNP）と、p.4 の「代替提案品との仕様 比較表」の生産終了品の列の電源電圧（DC12〜24V±10%）（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-D3RFTDSP",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "D3RF-TDSP",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-D4RFTDS",
+    "note": "生産終了品（最終出荷台数受付 2024年3月末日。D3RF シリーズの生産終了のご案内〔2023年8月〕）。ご案内の代替提案品の表の推奨型式は D4RF-TDS。連結型の子機・コード式・2出力、PNP 出力（NPN と PNP は別機種）。光源は4元素赤色LED（波長632nm）。電源電圧はご案内の比較表で DC12〜24V±10%。代替の D4RF-TDS はコード式で、NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える（代替の配線の芯数は代替のカードを見る）。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の配線・寸法は登録しておらず、代替と合うかは確かめていない。",
+    "specs": {
+      "outputSpec": "PNP",
+      "voltage": "DC12-24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "オプテックス・エフエー「デジタルファイバセンサ「D3RF シリーズ」生産終了のご案内（2023年8月）」p.1 の「生産終了品」の表と、p.2 の「代替提案品」の表の行（「D3RF-TDSP → D4RF-TDS」。2026-12-27 に読んだ）。PNP の型式のページは公式のサイトに無い。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "同じご案内の p.1 の表の出力方式（PNP）と、p.4 の「代替提案品との仕様 比較表」の生産終了品の列の電源電圧（DC12〜24V±10%）（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-D3RFTSP",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "D3RF-TSP",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-D4RFTS",
+    "note": "生産終了品（最終出荷台数受付 2024年3月末日。D3RF シリーズの生産終了のご案内〔2023年8月〕）。ご案内の代替提案品の表の推奨型式は D4RF-TS。連結型の子機・コード式・1出力、PNP 出力（NPN と PNP は別機種）。光源は4元素赤色LED（波長632nm）。電源電圧はご案内の比較表で DC12〜24V±10%。代替の D4RF-TS はコード式で、NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える（代替の配線の芯数は代替のカードを見る）。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の配線・寸法は登録しておらず、代替と合うかは確かめていない。",
+    "specs": {
+      "outputSpec": "PNP",
+      "voltage": "DC12-24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "オプテックス・エフエー「デジタルファイバセンサ「D3RF シリーズ」生産終了のご案内（2023年8月）」p.1 の「生産終了品」の表と、p.2 の「代替提案品」の表の行（「D3RF-TSP → D4RF-TS」。2026-12-27 に読んだ）。PNP の型式のページは公式のサイトに無い。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "同じご案内の p.1 の表の出力方式（PNP）と、p.4 の「代替提案品との仕様 比較表」の生産終了品の列の電源電圧（DC12〜24V±10%）（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-D3RFTSCP4",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "D3RF-TSCP4",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-D4RFTSC4",
+    "note": "生産終了品（最終出荷台数受付 2024年3月末日。D3RF シリーズの生産終了のご案内〔2023年8月〕）。ご案内の代替提案品の表の推奨型式は D4RF-TSC4。連結型の子機・コネクタ式・1出力、PNP 出力（NPN と PNP は別機種）。光源は4元素赤色LED（波長632nm）。電源電圧はご案内の比較表で DC12〜24V±10%。代替の D4RF-TSC4 はコネクタ式（M8・4ピン）で、NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える（代替の配線の芯数は代替のカードを見る）。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の配線・寸法は登録しておらず、代替と合うかは確かめていない。",
+    "specs": {
+      "outputSpec": "PNP",
+      "voltage": "DC12-24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "オプテックス・エフエー「デジタルファイバセンサ「D3RF シリーズ」生産終了のご案内（2023年8月）」p.1 の「生産終了品」の表と、p.2 の「代替提案品」の表の行（「D3RF-TSCP4 → D4RF-TSC4」。2026-12-27 に読んだ）。PNP の型式のページは公式のサイトに無い。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3RF-discontinued.pdf",
+        "srcNote": "同じご案内の p.1 の表の出力方式（PNP）と、p.4 の「代替提案品との仕様 比較表」の生産終了品の列の電源電圧（DC12〜24V±10%）（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-D3IFTN",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "D3IF-TN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-D4IFT",
+    "note": "生産終了品（最終出荷台数受付 2025年3月末日。D3IF シリーズの生産終了のご案内〔2024年6月〕）。ご案内の代替提案品の表の推奨型式は D4IF-T。単独型・コード式・1出力、NPN 出力（NPN と PNP は別機種）。光源は赤外LED（波長1450nm。水検出専用）。電源電圧はご案内の比較表で DC12〜24V±10%。代替の D4IF-T はコード式で、NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える（代替の配線の芯数は代替のカードを見る）。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の配線・寸法は登録しておらず、代替と合うかは確かめていない。",
+    "specs": {
+      "outputSpec": "NPN",
+      "voltage": "DC12-24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3IF-discontinued.pdf",
+        "srcNote": "オプテックス・エフエー「デジタルファイバセンサ「D3IF シリーズ」生産終了のご案内（2024年6月）」p.1 の「生産終了品」の表と、p.1 の「代替提案品」の表の行（「D3IF-TN → D4IF-T」。2026-12-27 に読んだ）。型式のページ（https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d3rf/d3if-tn/）の「推奨代替製品」も D4IF-T。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3IF-discontinued.pdf",
+        "srcNote": "同じご案内の p.1 の表の出力方式（NPN）と、p.2 の「代替提案品との仕様 比較表」の生産終了品の列の電源電圧（DC12〜24V±10%）（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-D3IFTCN4",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "D3IF-TCN4",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-D4IFTC4",
+    "note": "生産終了品（最終出荷台数受付 2025年3月末日。D3IF シリーズの生産終了のご案内〔2024年6月〕）。ご案内の代替提案品の表の推奨型式は D4IF-TC4。単独型・コネクタ式・1出力、NPN 出力（NPN と PNP は別機種）。光源は赤外LED（波長1450nm。水検出専用）。電源電圧はご案内の比較表で DC12〜24V±10%。代替の D4IF-TC4 はコネクタ式（M8・4ピン）で、NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える（代替の配線の芯数は代替のカードを見る）。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の配線・寸法は登録しておらず、代替と合うかは確かめていない。",
+    "specs": {
+      "outputSpec": "NPN",
+      "voltage": "DC12-24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3IF-discontinued.pdf",
+        "srcNote": "オプテックス・エフエー「デジタルファイバセンサ「D3IF シリーズ」生産終了のご案内（2024年6月）」p.1 の「生産終了品」の表と、p.1 の「代替提案品」の表の行（「D3IF-TCN4 → D4IF-TC4」。2026-12-27 に読んだ）。型式のページ（https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/d3rf/d3if-tcn4/）の「推奨代替製品」も D4IF-TC4。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3IF-discontinued.pdf",
+        "srcNote": "同じご案内の p.1 の表の出力方式（NPN）と、p.2 の「代替提案品との仕様 比較表」の生産終了品の列の電源電圧（DC12〜24V±10%）（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-D3IFTP",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "D3IF-TP",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-D4IFT",
+    "note": "生産終了品（最終出荷台数受付 2025年3月末日。D3IF シリーズの生産終了のご案内〔2024年6月〕）。ご案内の代替提案品の表の推奨型式は D4IF-T。単独型・コード式・1出力、PNP 出力（NPN と PNP は別機種）。光源は赤外LED（波長1450nm。水検出専用）。電源電圧はご案内の比較表で DC12〜24V±10%。代替の D4IF-T はコード式で、NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える（代替の配線の芯数は代替のカードを見る）。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の配線・寸法は登録しておらず、代替と合うかは確かめていない。",
+    "specs": {
+      "outputSpec": "PNP",
+      "voltage": "DC12-24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3IF-discontinued.pdf",
+        "srcNote": "オプテックス・エフエー「デジタルファイバセンサ「D3IF シリーズ」生産終了のご案内（2024年6月）」p.1 の「生産終了品」の表と、p.1 の「代替提案品」の表の行（「D3IF-TP → D4IF-T」。2026-12-27 に読んだ）。PNP の型式のページは公式のサイトに無い。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3IF-discontinued.pdf",
+        "srcNote": "同じご案内の p.1 の表の出力方式（PNP）と、p.2 の「代替提案品との仕様 比較表」の生産終了品の列の電源電圧（DC12〜24V±10%）（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-D3IFTCP4",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "D3IF-TCP4",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-D4IFTC4",
+    "note": "生産終了品（最終出荷台数受付 2025年3月末日。D3IF シリーズの生産終了のご案内〔2024年6月〕）。ご案内の代替提案品の表の推奨型式は D4IF-TC4。単独型・コネクタ式・1出力、PNP 出力（NPN と PNP は別機種）。光源は赤外LED（波長1450nm。水検出専用）。電源電圧はご案内の比較表で DC12〜24V±10%。代替の D4IF-TC4 はコネクタ式（M8・4ピン）で、NPN／PNP のオープンコレクタかプッシュプルを機能内で切り替える（代替の配線の芯数は代替のカードを見る）。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の配線・寸法は登録しておらず、代替と合うかは確かめていない。",
+    "specs": {
+      "outputSpec": "PNP",
+      "voltage": "DC12-24V"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3IF-discontinued.pdf",
+        "srcNote": "オプテックス・エフエー「デジタルファイバセンサ「D3IF シリーズ」生産終了のご案内（2024年6月）」p.1 の「生産終了品」の表と、p.1 の「代替提案品」の表の行（「D3IF-TCP4 → D4IF-TC4」。2026-12-27 に読んだ）。PNP の型式のページは公式のサイトに無い。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/global/files/jp/release/pdf/Release_D3IF-discontinued.pdf",
+        "srcNote": "同じご案内の p.1 の表の出力方式（PNP）と、p.2 の「代替提案品との仕様 比較表」の生産終了品の列の電源電圧（DC12〜24V±10%）（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-JRFNC",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "JRF-NC",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-D3RFTCN4",
+    "note": "生産終了品（最終出荷台数受付 2019年6月末日・販売終了 2019年9月末日。JRFシリーズの生産終了のご案内）。ご案内の推奨代替機種は D3RF-TCN4（それも生産終了品で、D3RF の生産終了のご案内の推奨型式は D4RF-TC4。後継の欄にその順で出る）。JRF-NC の型式のページは公式のサイトに無い。コネクタ式（ラインアップの表）、NPN 出力。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の電源電圧・配線・寸法は公式のページに無く、代替と合うかは確かめていない。",
+    "specs": {
+      "outputSpec": "NPN"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index120.html",
+        "srcNote": "オプテックス・エフエー「ファイバセンサ「JRFシリーズ」生産終了のご案内」（ページの日付は 2018年1月、同じページの PDF https://www.optex-fa.com/global/files/jp/release/pdf/release_JRF.pdf の日付は 2019年1月と食い違う）の「1．生産終了品」の一覧と「3．推奨代替機種について」の表の行（「JRF-NC → D3RF-TCN4」。2026-12-27 に読んだ）。型式のページ（https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/jrf/jrf-nc/）は無い（2026-12-27 に確かめた）。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/jrf/models/",
+        "srcNote": "オプテックス・エフエー「JRFシリーズ」のページの「ラインアップ」の表（JRF-NC はコネクタ式・ボリウム式）と、表の下の「PNP出力タイプは、型式の後ろのNがPに変わります」から、出力の極性だけ（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-JRFP",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "JRF-P",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-D4RFT",
+    "note": "生産終了品（最終出荷台数受付 2019年6月末日・販売終了 2019年9月末日。JRFシリーズの生産終了のご案内）。後継は、対応する NPN 品 JRF-N の型式のページの推奨代替製品と同じ D4RF-T とした（そう読んだ。D120 追記49）。ご案内の推奨代替機種は D3RF-TP（それも生産終了品で、D3RF の生産終了のご案内の推奨型式は D4RF-T）で、行き先は同じ。JRF-P の型式のページは公式のサイトに無く、形名はご案内の一覧と、ラインアップの表の注記「PNP出力タイプは、型式の後ろのNがPに変わります。例）JRF-N→JRF-P」から読んだ。コード式、PNP 出力。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の電源電圧・配線・寸法は公式のページに無く、代替と合うかは確かめていない。代替は4芯（1出力＋1入力/出力切替）で、NPN／PNP を機能内で切り替える。",
+    "specs": {
+      "outputSpec": "PNP"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index120.html",
+        "srcNote": "オプテックス・エフエー「ファイバセンサ「JRFシリーズ」生産終了のご案内」（ページの日付は 2018年1月、同じページの PDF https://www.optex-fa.com/global/files/jp/release/pdf/release_JRF.pdf の日付は 2019年1月と食い違う）の「1．生産終了品」の一覧と「3．推奨代替機種について」の表の行（「JRF-P → D3RF-TP」）。JRFシリーズのラインアップの表の注記（https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/jrf/models/）にも形名の例がある。後継の D4RF-T は、NPN 品 JRF-N の型式のページ（https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/jrf/jrf-n/）の推奨代替製品（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/jrf/models/",
+        "srcNote": "オプテックス・エフエー「JRFシリーズ」のページの「ラインアップ」の表の注記「PNP出力タイプは、型式の後ろのNがPに変わります。例）JRF-N→JRF-P」から、出力の極性だけ（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-BIFWP",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "BIF-WP",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-D4IFT",
+    "note": "生産終了品（最終出荷台数受付 2020年1月末日・販売終了 2020年3月末日。BIFシリーズの生産終了のご案内）。後継は、対応する NPN 品 BIF-WN の型式のページの推奨代替製品と同じ D4IF-T とした（そう読んだ。D120 追記49）。ご案内の後継品は D3IF-TP（それも生産終了品で、D3IF の生産終了のご案内の推奨型式は D4IF-T）で、行き先は同じ。BIF-WP の型式のページは公式のサイトに無く、形名はご案内の一覧から取った（BRF/BGFシリーズのラインアップの表には BIF の行が無い）。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の電源電圧・配線・寸法は公式のページに無く、代替と合うかは確かめていない。代替は4芯コード式（1出力＋1入力/出力切替）で、NPN／PNP を機能内で切り替える。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index133.html",
+        "srcNote": "オプテックス・エフエー「水検出用光電センサ「BIFシリーズ」生産終了のご案内」（2019年12月。PDF https://www.optex-fa.com/global/files/jp/release/pdf/release_bif.pdf も同じ）の「1. 生産終了品及び後継品」の表の行（「BIF-WP → D3IF-TP」）。後継の D4IF-T は、NPN 品 BIF-WN の型式のページ（https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/brf/bif-wn/）の推奨代替製品（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "OPTEX-BIFCWP",
+    "category": "photo",
+    "maker": "オプテックス・エフエー",
+    "model": "BIF-CWP",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "OPTEX-D4IFTC4",
+    "note": "生産終了品（最終出荷台数受付 2020年1月末日・販売終了 2020年3月末日。BIFシリーズの生産終了のご案内）。後継は、対応する NPN 品 BIF-CWN の型式のページの推奨代替製品と同じ D4IF-TC4 とした（そう読んだ。D120 追記49）。ご案内の後継品は D3IF-TCP4（それも生産終了品で、D3IF の生産終了のご案内の推奨型式は D4IF-TC4）で、行き先は同じ。BIF-CWP の型式のページは公式のサイトに無く、形名はご案内の一覧から取った（BRF/BGFシリーズのラインアップの表には BIF の行が無い）。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の電源電圧・配線・寸法は公式のページに無く、代替と合うかは確かめていない。代替はコネクタ式（M8・4ピン）（1出力＋1入力/出力切替）で、NPN／PNP を機能内で切り替える。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.optex-fa.com/jp/release/index133.html",
+        "srcNote": "オプテックス・エフエー「水検出用光電センサ「BIFシリーズ」生産終了のご案内」（2019年12月。PDF https://www.optex-fa.com/global/files/jp/release/pdf/release_bif.pdf も同じ）の「1. 生産終了品及び後継品」の表の行（「BIF-CWP → D3IF-TCP4」）。後継の D4IF-TC4 は、NPN 品 BIF-CWN の型式のページ（https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/brf/bif-cwn/）の推奨代替製品（2026-12-27 に読んだ）。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
       }
     }
   }
