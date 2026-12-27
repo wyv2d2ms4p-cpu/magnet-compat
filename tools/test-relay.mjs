@@ -365,6 +365,10 @@ check('5件がそろっている（以下の検査の前提）', !!(SH_4A && SH_
    * - 生産中止の時期（1997年3月末日）と補用部品の年限は 960701 p.1 の値を note に書く。
    */
   const PDF = 'https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/960701/960701.pdf';
+  // 形名は、直後に英数字が続かないところまで照合する。includes の部分一致では「SR-N4」が「SR-N4CX」にも当たり、
+  // CX の行と CX でない行の形名を取り違えても通ってしまう
+  const esc = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const hasModel = (text, lead, model) => new RegExp(`${esc(lead)}${esc(model)}(?![A-Z0-9])`).test(text ?? '');
   const bad = MIT_SRK.filter((x) => {
     const r = byId.get(mitId(x.from));
     if (!r) return true;
@@ -372,12 +376,12 @@ check('5件がそろっている（以下の検査の前提）', !!(SH_4A && SH_
     const end = chain.at(-1);
     return r.model !== x.from || r.maker !== '三菱電機' || r.discontinued !== true || r.modelScope !== 'series'
       || byId.get(r.successorId)?.model !== (x.t ?? x.n)
-      || !r.note.includes(`代替機種は SR-N シリーズの ${x.n}`)
-      || (x.t ? !r.note.includes(`推奨代替品は ${x.t}`) : !r.note.includes('旧機種情報の電磁継電器の表には端子カバー付（CX）の行が無い'))
+      || !hasModel(r.note, '代替機種は SR-N シリーズの ', x.n)
+      || (x.t ? !hasModel(r.note, '推奨代替品は ', x.t) : !r.note.includes('旧機種情報の電磁継電器の表には端子カバー付（CX）の行が無い'))
       || !end || 'discontinued' in end || !/^SR[LD]*-T/.test(end.model)
       || Object.keys(r.specs ?? {}).length !== 0 || r.evidence?.specs?.state !== 'unverified' || r.evidence?.dims?.state !== 'unverified'
       || r.evidence?.model?.state !== 'verified' || r.evidence.model.srcUrl !== PDF
-      || !r.evidence.model.srcNote.includes('生産中止機種 SR-K シリーズ') || !r.evidence.model.srcNote.includes(x.from)
+      || !r.evidence.model.srcNote.includes('生産中止機種 SR-K シリーズ') || !hasModel(r.evidence.model.srcNote, x.from.endsWith('CX') ? '端子カバー付 ' : 'SR-K シリーズ ', x.from)
       || !r.note.includes('1997年3月末日で生産中止') || !r.note.includes('2004年3月まで供給') || !r.note.includes('2002年3月まで供給');
   });
   check(`三菱 SR-K の ${MIT_SRK.length} 件（セールスとサービス 960701 p.3）は生産終了・シリーズ単位で、後継は旧機種情報の推奨代替品 ${MIT_SRK.filter((x) => x.t).length} 件・960701 の SR-N ${MIT_SRK.filter((x) => !x.t).length} 件、note に 960701 の代替機種と 1997年3月末日の生産中止・補用部品の年限があり、後継の連鎖は発売中の SR-T で終わり、仕様を持たない`,
