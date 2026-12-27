@@ -20758,8 +20758,8 @@
     "model": "JRF-P",
     "modelStatus": "catalog-confirmed",
     "discontinued": true,
-    "successorId": "OPTEX-D4RFT",
-    "note": "生産終了品（最終出荷台数受付 2019年6月末日・販売終了 2019年9月末日。JRFシリーズの生産終了のご案内）。後継は、対応する NPN 品 JRF-N の型式のページの推奨代替製品と同じ D4RF-T とした（そう読んだ。D120 追記49）。ご案内の推奨代替機種は D3RF-TP（それも生産終了品で、D3RF の生産終了のご案内の推奨型式は D4RF-T）で、行き先は同じ。JRF-P の型式のページは公式のサイトに無く、形名はご案内の一覧と、ラインアップの表の注記「PNP出力タイプは、型式の後ろのNがPに変わります。例）JRF-N→JRF-P」から読んだ。コード式、PNP 出力。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の電源電圧・配線・寸法は公式のページに無く、代替と合うかは確かめていない。代替は4芯（1出力＋1入力/出力切替）で、NPN／PNP を機能内で切り替える。",
+    "successorId": "OPTEX-D3RFTP",
+    "note": "生産終了品（最終出荷台数受付 2019年6月末日・販売終了 2019年9月末日。JRFシリーズの生産終了のご案内）。後継はご案内の表の推奨代替機種どおり D3RF-TP（それも生産終了品で、D3RF の生産終了のご案内の推奨型式は D4RF-T。後継の欄にその順で出る）。対応する NPN 品 JRF-N の型式のページの推奨代替製品も D4RF-T で、行き先は同じ。JRF-P の型式のページは公式のサイトに無く、形名はご案内の一覧と、ラインアップの表の注記「PNP出力タイプは、型式の後ろのNがPに変わります。例）JRF-N→JRF-P」から読んだ。コード式、PNP 出力。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の電源電圧・配線・寸法は公式のページに無く、代替と合うかは確かめていない。その先の代替 D4RF-T は4芯（1出力＋1入力/出力切替）で、NPN／PNP を機能内で切り替える。",
     "specs": {
       "outputSpec": "PNP"
     },
@@ -20767,7 +20767,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://www.optex-fa.com/jp/release/index120.html",
-        "srcNote": "オプテックス・エフエー「ファイバセンサ「JRFシリーズ」生産終了のご案内」（ページの日付は 2018年1月、同じページの PDF https://www.optex-fa.com/global/files/jp/release/pdf/release_JRF.pdf の日付は 2019年1月と食い違う）の「1．生産終了品」の一覧と「3．推奨代替機種について」の表の行（「JRF-P → D3RF-TP」）。JRFシリーズのラインアップの表の注記（https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/jrf/models/）にも形名の例がある。後継の D4RF-T は、NPN 品 JRF-N の型式のページ（https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/jrf/jrf-n/）の推奨代替製品（2026-12-27 に読んだ）。",
+        "srcNote": "オプテックス・エフエー「ファイバセンサ「JRFシリーズ」生産終了のご案内」（ページの日付は 2018年1月、同じページの PDF https://www.optex-fa.com/global/files/jp/release/pdf/release_JRF.pdf の日付は 2019年1月と食い違う）の「1．生産終了品」の一覧と「3．推奨代替機種について」の表の行（「JRF-P → D3RF-TP」）。JRFシリーズのラインアップの表の注記（https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/jrf/models/）にも形名の例がある。NPN 品 JRF-N の型式のページ（https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/jrf/jrf-n/）の推奨代替製品 D4RF-T が、後継の連鎖の行き先と同じことも確かめた（2026-12-27 に読んだ）。",
         "checkedAt": "2026-12-27"
       },
       "dims": {
@@ -20788,14 +20788,14 @@
     "model": "BIF-WP",
     "modelStatus": "catalog-confirmed",
     "discontinued": true,
-    "successorId": "OPTEX-D4IFT",
-    "note": "生産終了品（最終出荷台数受付 2020年1月末日・販売終了 2020年3月末日。BIFシリーズの生産終了のご案内）。後継は、対応する NPN 品 BIF-WN の型式のページの推奨代替製品と同じ D4IF-T とした（そう読んだ。D120 追記49）。ご案内の後継品は D3IF-TP（それも生産終了品で、D3IF の生産終了のご案内の推奨型式は D4IF-T）で、行き先は同じ。BIF-WP の型式のページは公式のサイトに無く、形名はご案内の一覧から取った（BRF/BGFシリーズのラインアップの表には BIF の行が無い）。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の電源電圧・配線・寸法は公式のページに無く、代替と合うかは確かめていない。代替は4芯コード式（1出力＋1入力/出力切替）で、NPN／PNP を機能内で切り替える。",
+    "successorId": "OPTEX-D3IFTP",
+    "note": "生産終了品（最終出荷台数受付 2020年1月末日・販売終了 2020年3月末日。BIFシリーズの生産終了のご案内）。後継はご案内の表の後継品どおり D3IF-TP（それも生産終了品で、D3IF の生産終了のご案内の推奨型式は D4IF-T。後継の欄にその順で出る）。対応する NPN 品 BIF-WN の型式のページの推奨代替製品も D4IF-T で、行き先は同じ。BIF-WP の型式のページは公式のサイトに無く、形名はご案内の一覧から取った（BRF/BGFシリーズのラインアップの表には BIF の行が無い）。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の電源電圧・配線・寸法は公式のページに無く、代替と合うかは確かめていない。その先の代替 D4IF-T は4芯コード式（1出力＋1入力/出力切替）で、NPN／PNP を機能内で切り替える。",
     "specs": {},
     "evidence": {
       "model": {
         "state": "verified",
         "srcUrl": "https://www.optex-fa.com/jp/release/index133.html",
-        "srcNote": "オプテックス・エフエー「水検出用光電センサ「BIFシリーズ」生産終了のご案内」（2019年12月。PDF https://www.optex-fa.com/global/files/jp/release/pdf/release_bif.pdf も同じ）の「1. 生産終了品及び後継品」の表の行（「BIF-WP → D3IF-TP」）。後継の D4IF-T は、NPN 品 BIF-WN の型式のページ（https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/brf/bif-wn/）の推奨代替製品（2026-12-27 に読んだ）。",
+        "srcNote": "オプテックス・エフエー「水検出用光電センサ「BIFシリーズ」生産終了のご案内」（2019年12月。PDF https://www.optex-fa.com/global/files/jp/release/pdf/release_bif.pdf も同じ）の「1. 生産終了品及び後継品」の表の行（「BIF-WP → D3IF-TP」）。NPN 品 BIF-WN の型式のページ（https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/brf/bif-wn/）の推奨代替製品 D4IF-T が、後継の連鎖の行き先と同じことも確かめた（2026-12-27 に読んだ）。",
         "checkedAt": "2026-12-27"
       },
       "dims": {
@@ -20813,14 +20813,14 @@
     "model": "BIF-CWP",
     "modelStatus": "catalog-confirmed",
     "discontinued": true,
-    "successorId": "OPTEX-D4IFTC4",
-    "note": "生産終了品（最終出荷台数受付 2020年1月末日・販売終了 2020年3月末日。BIFシリーズの生産終了のご案内）。後継は、対応する NPN 品 BIF-CWN の型式のページの推奨代替製品と同じ D4IF-TC4 とした（そう読んだ。D120 追記49）。ご案内の後継品は D3IF-TCP4（それも生産終了品で、D3IF の生産終了のご案内の推奨型式は D4IF-TC4）で、行き先は同じ。BIF-CWP の型式のページは公式のサイトに無く、形名はご案内の一覧から取った（BRF/BGFシリーズのラインアップの表には BIF の行が無い）。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の電源電圧・配線・寸法は公式のページに無く、代替と合うかは確かめていない。代替はコネクタ式（M8・4ピン）（1出力＋1入力/出力切替）で、NPN／PNP を機能内で切り替える。",
+    "successorId": "OPTEX-D3IFTCP4",
+    "note": "生産終了品（最終出荷台数受付 2020年1月末日・販売終了 2020年3月末日。BIFシリーズの生産終了のご案内）。後継はご案内の表の後継品どおり D3IF-TCP4（それも生産終了品で、D3IF の生産終了のご案内の推奨型式は D4IF-TC4。後継の欄にその順で出る）。対応する NPN 品 BIF-CWN の型式のページの推奨代替製品も D4IF-TC4 で、行き先は同じ。BIF-CWP の型式のページは公式のサイトに無く、形名はご案内の一覧から取った（BRF/BGFシリーズのラインアップの表には BIF の行が無い）。ファイバアンプなので検出距離は組み合わせるファイバユニットで決まり、持たせていない。旧形の電源電圧・配線・寸法は公式のページに無く、代替と合うかは確かめていない。その先の代替 D4IF-TC4 はコネクタ式（M8・4ピン）（1出力＋1入力/出力切替）で、NPN／PNP を機能内で切り替える。",
     "specs": {},
     "evidence": {
       "model": {
         "state": "verified",
         "srcUrl": "https://www.optex-fa.com/jp/release/index133.html",
-        "srcNote": "オプテックス・エフエー「水検出用光電センサ「BIFシリーズ」生産終了のご案内」（2019年12月。PDF https://www.optex-fa.com/global/files/jp/release/pdf/release_bif.pdf も同じ）の「1. 生産終了品及び後継品」の表の行（「BIF-CWP → D3IF-TCP4」）。後継の D4IF-TC4 は、NPN 品 BIF-CWN の型式のページ（https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/brf/bif-cwn/）の推奨代替製品（2026-12-27 に読んだ）。",
+        "srcNote": "オプテックス・エフエー「水検出用光電センサ「BIFシリーズ」生産終了のご案内」（2019年12月。PDF https://www.optex-fa.com/global/files/jp/release/pdf/release_bif.pdf も同じ）の「1. 生産終了品及び後継品」の表の行（「BIF-CWP → D3IF-TCP4」）。NPN 品 BIF-CWN の型式のページ（https://www.optex-fa.com/jp/products/fiber-optic-sensors/fiber-optic-sensors/brf/bif-cwn/）の推奨代替製品 D4IF-TC4 が、後継の連鎖の行き先と同じことも確かめた（2026-12-27 に読んだ）。",
         "checkedAt": "2026-12-27"
       },
       "dims": {

@@ -82,21 +82,21 @@ const D3_PAIRS = `
   D3RF-TDSP→D4RF-TDS D3RF-TSP→D4RF-TS D3RF-TSCP4→D4RF-TSC4
   D3IF-TN→D4IF-T     D3IF-TP→D4IF-T   D3IF-TCN4→D4IF-TC4   D3IF-TCP4→D4IF-TC4`.trim().split(/\s+/).map((p) => p.split('→'));
 /**
- * 「JRFシリーズ」生産終了のご案内（https://www.optex-fa.com/jp/release/index120.html）の推奨代替機種の表の行のうち、
- * 型式のページが無く、NPN 品の推奨代替製品から読む形（下の PNP_PAIRS）にも当たらない JRF-NC。
- * 表の代替 D3RF-TCN4 も生産終了品なので、後継の連鎖で D4RF-TC4 に届く（D3_PAIRS）。
- * 表の「JRF-CP ⇒ D3RF-TCP4」は、同じご案内の生産終了品の一覧の JRF-PC と綴りが合わないので、ここにも PNP_PAIRS にも入れない。
+ * 「JRFシリーズ」「BIFシリーズ」の生産終了のご案内（https://www.optex-fa.com/jp/release/index120.html・index133.html）の
+ * 推奨代替機種・後継品の表の行のうち、型式のページが無い型式。D120 の決まりどおり表の代替（D3）を後継にする。
+ * D3 も生産終了品なので、後継の連鎖で D4 に届く（D3_PAIRS）。JRF・BIF → D3 → D4 の2つの表をつないで D4 を直接の後継に
+ * するのは依頼者の了承待ちなので、ここではつながない。
+ * 表の「JRF-CP ⇒ D3RF-TCP4」は、同じご案内の生産終了品の一覧の JRF-PC と綴りが合わないので入れない。
  */
-const NOTICE_PAIRS = [['JRF-NC', 'D3RF-TCN4']];
-/**
- * PNP 品（D120 追記49）：[形名, ご案内の表の代替, 対応する NPN 品]。後継は NPN 品と同じ推奨代替製品とする決まりなので、
- * 後継そのものは書き写さず data の NPN 品から取り、ご案内の表の代替（D3）の行き先と一致することを確かめる。
- */
-const PNP_PAIRS = [
-  ['JRF-P', 'D3RF-TP', 'JRF-N'],       // index120.html
-  ['BIF-WP', 'D3IF-TP', 'BIF-WN'],     // index133.html
-  ['BIF-CWP', 'D3IF-TCP4', 'BIF-CWN'], // index133.html
+const NOTICE_PAIRS = [
+  ['JRF-NC', 'D3RF-TCN4'], ['JRF-P', 'D3RF-TP'],              // index120.html
+  ['BIF-WP', 'D3IF-TP'], ['BIF-CWP', 'D3IF-TCP4'],            // index133.html
 ];
+/**
+ * PNP 品（D120 追記49）：[形名, 対応する NPN 品]。追記49 は「後継は NPN 品と同じ推奨代替製品」なので、
+ * 表の代替（D3）からの連鎖の行き先が、NPN 品の型式のページの推奨代替製品（D4）と一致することを確かめる。
+ */
+const PNP_PAIRS = [['JRF-P', 'JRF-N'], ['BIF-WP', 'BIF-WN'], ['BIF-CWP', 'BIF-CWN']];
 const pairs = [...photoPairs, ...FIBER_PAIRS, ...D3_PAIRS, ...NOTICE_PAIRS];
 /** 代替が「無し」か、代替の仕様が公式のページで確かめられない行。後継を付けない。 */
 const NO_SUCCESSOR = ['S2T-1200NIR', 'S2D-80NIR', 'S2D-80CNIR', 'S2D-80PIR', 'S2D-80CPIR'];
@@ -127,7 +127,7 @@ const find = (model) => optex.find((d) => d.model === model);
 const candidates = (m) => computeCompatibles(m, getCategory(m.category));
 const polarity = (model) => ({ N: 'NPN', P: 'PNP' })[/\dC?([NP])4?$/.exec(model)?.[1]];
 const rowOf = (rows, model) => rows.find(([head]) => model.startsWith(head) && /^C?[NP]4?$/.test(model.slice(head.length)));
-const fiberOlds = [...FIBER_PAIRS, ...D3_PAIRS, ...NOTICE_PAIRS, ...PNP_PAIRS].map(([from]) => from);
+const fiberOlds = [...FIBER_PAIRS, ...D3_PAIRS, ...NOTICE_PAIRS].map(([from]) => from);
 const fiberNews = [...new Set([...FIBER_PAIRS, ...D3_PAIRS].map(([, to]) => to))];
 const olds = photoPairs.map(([from]) => from);
 const news = [...new Set(photoPairs.filter(([from]) => !NO_SUCCESSOR.includes(from)).map(([, to]) => to))];
@@ -155,16 +155,15 @@ console.log('オプテックス・エフエーの生産終了品（光電セン�
   });
   check(`代替表・製品ページの対応 ${pairs.length} 本（後継の表示 ${pairs.length - NO_SUCCESSOR.length}・代替は note だけ ${NO_SUCCESSOR.length}）が data と一致する`,
     pairs.length > 0 && bad.length === 0, bad.map(([f]) => f).join('・'));
-  // PNP 品は、ご案内の表の代替（D3）が後継の連鎖で NPN 品と同じ代替に届くことまで確かめる。
-  // 届かなければ「NPN 品と同じ」と読んだ前提が崩れているので落とす
-  const badPnp = PNP_PAIRS.filter(([from, d3, npn]) => {
+  // PNP 品は、表の代替（D3）からの連鎖の行き先が NPN 品の推奨代替製品と同じことまで確かめる。
+  // 食い違えば「NPN 品と同じ」（追記49）とご案内の表の片方が崩れているので落とす
+  const chainEnd = (r) => { let cur = r; const seen = new Set(); while (cur?.successorId && !seen.has(cur.id)) { seen.add(cur.id); cur = optex.find((d) => d.id === cur.successorId); } return cur?.id; };
+  const badPnp = PNP_PAIRS.filter(([from, npn]) => {
     const r = find(from);
     const want = find(npn)?.successorId;
-    const viaD3 = find(D3_PAIRS.find(([f]) => f === d3)?.[1])?.id;
-    return !r || !want || r.discontinued !== true || r.successorId !== want || viaD3 !== want
-      || !r.note.includes(npn) || !r.note.includes(d3) || !r.evidence.model.srcNote.includes(`「${from} → ${d3}」`);
+    return !r || !want || chainEnd(r) !== want || !r.note.includes(npn);
   });
-  check(`PNP 品 ${PNP_PAIRS.length} 件の後継は、対応する NPN 品の推奨代替製品と同じで、ご案内の表の代替（D3）の行き先とも一致する`,
+  check(`PNP 品 ${PNP_PAIRS.length} 件の後継の連鎖（表の D3 → D4）の行き先が、対応する NPN 品の推奨代替製品と一致する`,
     PNP_PAIRS.length === 3 && badPnp.length === 0, badPnp.map(([f]) => f).join('・'));
   const marked = optex.filter((d) => d.discontinued || d.successorId).map((d) => d.model).filter((m) => !allOlds.includes(m));
   check('生産終了・後継の印は、代替表・製品ページの生産終了品だけが持つ', marked.length === 0, marked.join('・'));
@@ -258,16 +257,14 @@ const diff = (model, want) => {
 }
 
 {
-  // PNP 品の候補は、NPN 品の後継と同じ1件だけ
-  const wantCands = [...pairs, ...PNP_PAIRS.map(([from, , npn]) => [from, optex.find((d) => d.id === find(npn)?.successorId)?.model])];
-  const wrong = wantCands.filter(([from, to]) => {
+  const wrong = pairs.filter(([from, to]) => {
     const r = find(from);
-    return !r || !to || JSON.stringify(candidates(r).map((c) => c.model)) !== JSON.stringify(NO_SUCCESSOR.includes(from) ? [] : [to]);
+    return !r || JSON.stringify(candidates(r).map((c) => c.model)) !== JSON.stringify(NO_SUCCESSOR.includes(from) ? [] : [to]);
   });
   check('生産終了品の候補は、代替表の代替だけ（出力の極性・線の数で代替が落ちていない）', wrong.length === 0, wrong.map(([f]) => f).join('・'));
   const ids = new Set(allOlds.map((m) => find(m)?.id));
   const all = devicesOf('photo');
-  // D3RF-TCN4 は JRF-NC の後継（ご案内の表の代替）なので、その経路だけは出てよい
+  // D3 は JRF・BIF の後継（ご案内の表の代替）なので、その経路だけは出てよい
   const leaks = all.flatMap((m) => candidates(m).filter((x) => ids.has(x.id) && x.id !== m.successorId).map((x) => `${m.model} ← ${x.model}`));
   check(`生産終了品 ${allOlds.length} 件は、自分を後継に指す型式のほかは、どの型式の候補にも出ない`, all.length > allOlds.length && leaks.length === 0, leaks.slice(0, 5).join('・'));
   // NPN と PNP を取り違えると PLC の入力が動かない。候補0件で空のまま通るのも防ぐ
