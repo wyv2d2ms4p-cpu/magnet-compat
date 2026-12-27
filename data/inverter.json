@@ -60729,5 +60729,3165 @@
         "checkedAt": "2026-12-20"
       }
     ]
+  },
+  {
+    "id": "INV_FRA120_0p75K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A120-0.75K",
+    "series": "FREQROL-A100",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRF720_0p75K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT01"
+    },
+    "note": "生産終了は 1996年4月、修理・部品供給の対応は 2003年4月（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の「FREQROL-A100」の行。この行のセールスとサービスの欄は「－」で、日まで書いた資料は確かめていない）。FR-A100E（形名に E の付く機種）とは生産終了の時期が違う。置換え資料の表の綴りは「FR-A120(E)-0.75K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-APB・APC・APD・APE を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-APC は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100 の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。",
+    "specs": {
+      "ratedPowerKW": 0.75,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A120(E)-0.75K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。E の付かない形名が1件ずつ載る公式の一覧は確かめていない。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100」の行は、生産終了 1996年4月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-F800、セールスとサービス －、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.14「端子サイズ」の見出し（主回路端子：200V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA120_1p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A120-1.5K",
+    "series": "FREQROL-A100",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRF720_1p5K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT02"
+    },
+    "note": "生産終了は 1996年4月、修理・部品供給の対応は 2003年4月（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の「FREQROL-A100」の行。この行のセールスとサービスの欄は「－」で、日まで書いた資料は確かめていない）。FR-A100E（形名に E の付く機種）とは生産終了の時期が違う。置換え資料の表の綴りは「FR-A120(E)-1.5K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-APB・APC・APD・APE を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-APC は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100 の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。",
+    "specs": {
+      "ratedPowerKW": 1.5,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A120(E)-1.5K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。E の付かない形名が1件ずつ載る公式の一覧は確かめていない。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100」の行は、生産終了 1996年4月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-F800、セールスとサービス －、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.14「端子サイズ」の見出し（主回路端子：200V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA120_2p2K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A120-2.2K",
+    "series": "FREQROL-A100",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRF720_2p2K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT02"
+    },
+    "note": "生産終了は 1996年4月、修理・部品供給の対応は 2003年4月（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の「FREQROL-A100」の行。この行のセールスとサービスの欄は「－」で、日まで書いた資料は確かめていない）。FR-A100E（形名に E の付く機種）とは生産終了の時期が違う。置換え資料の表の綴りは「FR-A120(E)-2.2K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-APB・APC・APD・APE を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-APC は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100 の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。",
+    "specs": {
+      "ratedPowerKW": 2.2,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A120(E)-2.2K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。E の付かない形名が1件ずつ載る公式の一覧は確かめていない。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100」の行は、生産終了 1996年4月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-F800、セールスとサービス －、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.14「端子サイズ」の見出し（主回路端子：200V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA120_3p7K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A120-3.7K",
+    "series": "FREQROL-A100",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-3.7kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRF720_3p7K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT02"
+    },
+    "note": "生産終了は 1996年4月、修理・部品供給の対応は 2003年4月（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の「FREQROL-A100」の行。この行のセールスとサービスの欄は「－」で、日まで書いた資料は確かめていない）。FR-A100E（形名に E の付く機種）とは生産終了の時期が違う。置換え資料の表の綴りは「FR-A120(E)-3.7K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-APB・APC・APD・APE を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-APC は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100 の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。",
+    "specs": {
+      "ratedPowerKW": 3.7,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A120(E)-3.7K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。E の付かない形名が1件ずつ載る公式の一覧は確かめていない。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100」の行は、生産終了 1996年4月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-F800、セールスとサービス －、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.14「端子サイズ」の見出し（主回路端子：200V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA120_5p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A120-5.5K",
+    "series": "FREQROL-A100",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-5.5kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRF720_5p5K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT03"
+    },
+    "note": "生産終了は 1996年4月、修理・部品供給の対応は 2003年4月（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の「FREQROL-A100」の行。この行のセールスとサービスの欄は「－」で、日まで書いた資料は確かめていない）。FR-A100E（形名に E の付く機種）とは生産終了の時期が違う。置換え資料の表の綴りは「FR-A120(E)-5.5K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-APB・APC・APD・APE を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-APC は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100 の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。",
+    "specs": {
+      "ratedPowerKW": 5.5,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A120(E)-5.5K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。E の付かない形名が1件ずつ載る公式の一覧は確かめていない。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100」の行は、生産終了 1996年4月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-F800、セールスとサービス －、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.14「端子サイズ」の見出し（主回路端子：200V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA120_7p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A120-7.5K",
+    "series": "FREQROL-A100",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-7.5kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRF720_7p5K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT03"
+    },
+    "note": "生産終了は 1996年4月、修理・部品供給の対応は 2003年4月（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の「FREQROL-A100」の行。この行のセールスとサービスの欄は「－」で、日まで書いた資料は確かめていない）。FR-A100E（形名に E の付く機種）とは生産終了の時期が違う。置換え資料の表の綴りは「FR-A120(E)-7.5K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-APB・APC・APD・APE を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-APC は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100 の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。",
+    "specs": {
+      "ratedPowerKW": 7.5,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A120(E)-7.5K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。E の付かない形名が1件ずつ載る公式の一覧は確かめていない。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100」の行は、生産終了 1996年4月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-F800、セールスとサービス －、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.14「端子サイズ」の見出し（主回路端子：200V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA120_11K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A120-11K",
+    "series": "FREQROL-A100",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-11kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRF720_11K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT03"
+    },
+    "note": "生産終了は 1996年4月、修理・部品供給の対応は 2003年4月（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の「FREQROL-A100」の行。この行のセールスとサービスの欄は「－」で、日まで書いた資料は確かめていない）。FR-A100E（形名に E の付く機種）とは生産終了の時期が違う。置換え資料の表の綴りは「FR-A120(E)-11K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-APB・APC・APD・APE を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-APC は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100 の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。",
+    "specs": {
+      "ratedPowerKW": 11,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A120(E)-11K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。E の付かない形名が1件ずつ載る公式の一覧は確かめていない。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100」の行は、生産終了 1996年4月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-F800、セールスとサービス －、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.14「端子サイズ」の見出し（主回路端子：200V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA120_15K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A120-15K",
+    "series": "FREQROL-A100",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-15kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRF720_15K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-AAT24"
+    },
+    "note": "生産終了は 1996年4月、修理・部品供給の対応は 2003年4月（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の「FREQROL-A100」の行。この行のセールスとサービスの欄は「－」で、日まで書いた資料は確かめていない）。FR-A100E（形名に E の付く機種）とは生産終了の時期が違う。置換え資料の表の綴りは「FR-A120(E)-15K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-APB・APC・APD・APE を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-APC は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100 の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。",
+    "specs": {
+      "ratedPowerKW": 15,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A120(E)-15K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。E の付かない形名が1件ずつ載る公式の一覧は確かめていない。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100」の行は、生産終了 1996年4月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-F800、セールスとサービス －、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.14「端子サイズ」の見出し（主回路端子：200V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA120_18p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A120-18.5K",
+    "series": "FREQROL-A100",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-18.5kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRF720_18p5K",
+    "note": "生産終了は 1996年4月、修理・部品供給の対応は 2003年4月（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の「FREQROL-A100」の行。この行のセールスとサービスの欄は「－」で、日まで書いた資料は確かめていない）。FR-A100E（形名に E の付く機種）とは生産終了の時期が違う。置換え資料の表の綴りは「FR-A120(E)-18.5K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。置換え資料の取付け寸法の欄は「同一寸法」（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-APB・APC・APD・APE を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-APC は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100 の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。",
+    "specs": {
+      "ratedPowerKW": 18.5,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A120(E)-18.5K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。E の付かない形名が1件ずつ載る公式の一覧は確かめていない。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100」の行は、生産終了 1996年4月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-F800、セールスとサービス －、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.14「端子サイズ」の見出し（主回路端子：200V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA120_22K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A120-22K",
+    "series": "FREQROL-A100",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-22kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRF720_22K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT04"
+    },
+    "note": "生産終了は 1996年4月、修理・部品供給の対応は 2003年4月（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の「FREQROL-A100」の行。この行のセールスとサービスの欄は「－」で、日まで書いた資料は確かめていない）。FR-A100E（形名に E の付く機種）とは生産終了の時期が違う。置換え資料の表の綴りは「FR-A120(E)-22K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-APB・APC・APD・APE を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-APC は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100 の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。",
+    "specs": {
+      "ratedPowerKW": 22,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A120(E)-22K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。E の付かない形名が1件ずつ載る公式の一覧は確かめていない。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100」の行は、生産終了 1996年4月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-F800、セールスとサービス －、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.14「端子サイズ」の見出し（主回路端子：200V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA120_30K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A120-30K",
+    "series": "FREQROL-A100",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-30kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRF720_30K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT04"
+    },
+    "note": "生産終了は 1996年4月、修理・部品供給の対応は 2003年4月（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の「FREQROL-A100」の行。この行のセールスとサービスの欄は「－」で、日まで書いた資料は確かめていない）。FR-A100E（形名に E の付く機種）とは生産終了の時期が違う。置換え資料の表の綴りは「FR-A120(E)-30K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-APB・APC・APD・APE を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-APC は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100 の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。",
+    "specs": {
+      "ratedPowerKW": 30,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A120(E)-30K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。E の付かない形名が1件ずつ載る公式の一覧は確かめていない。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100」の行は、生産終了 1996年4月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-F800、セールスとサービス －、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.14「端子サイズ」の見出し（主回路端子：200V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA120_37K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A120-37K",
+    "series": "FREQROL-A100",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-37kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRF720_37K",
+    "note": "生産終了は 1996年4月、修理・部品供給の対応は 2003年4月（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の「FREQROL-A100」の行。この行のセールスとサービスの欄は「－」で、日まで書いた資料は確かめていない）。FR-A100E（形名に E の付く機種）とは生産終了の時期が違う。置換え資料の表の綴りは「FR-A120(E)-37K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。置換え資料の取付け寸法の欄は「同一寸法」（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-APB・APC・APD・APE を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-APC は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100 の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。",
+    "specs": {
+      "ratedPowerKW": 37,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A120(E)-37K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。E の付かない形名が1件ずつ載る公式の一覧は確かめていない。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100」の行は、生産終了 1996年4月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-F800、セールスとサービス －、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.14「端子サイズ」の見出し（主回路端子：200V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA120_45K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A120-45K",
+    "series": "FREQROL-A100",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-45kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRF720_45K",
+    "note": "生産終了は 1996年4月、修理・部品供給の対応は 2003年4月（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の「FREQROL-A100」の行。この行のセールスとサービスの欄は「－」で、日まで書いた資料は確かめていない）。FR-A100E（形名に E の付く機種）とは生産終了の時期が違う。置換え資料の表の綴りは「FR-A120(E)-45K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。置換え資料の取付け寸法の欄は「同一寸法」（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-APB・APC・APD・APE を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-APC は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100 の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。",
+    "specs": {
+      "ratedPowerKW": 45,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A120(E)-45K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。E の付かない形名が1件ずつ載る公式の一覧は確かめていない。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100」の行は、生産終了 1996年4月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-F800、セールスとサービス －、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.14「端子サイズ」の見出し（主回路端子：200V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA120_55K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A120-55K",
+    "series": "FREQROL-A100",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-55kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRF720_55K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT05"
+    },
+    "note": "生産終了は 1996年4月、修理・部品供給の対応は 2003年4月（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の「FREQROL-A100」の行。この行のセールスとサービスの欄は「－」で、日まで書いた資料は確かめていない）。FR-A100E（形名に E の付く機種）とは生産終了の時期が違う。置換え資料の表の綴りは「FR-A120(E)-55K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-APB・APC・APD・APE を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-APC は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100 の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。",
+    "specs": {
+      "ratedPowerKW": 55,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A120(E)-55K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。E の付かない形名が1件ずつ載る公式の一覧は確かめていない。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100」の行は、生産終了 1996年4月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-F800、セールスとサービス －、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.14「端子サイズ」の見出し（主回路端子：200V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA140_0p75K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A140-0.75K",
+    "series": "FREQROL-A100",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRF740_0p75K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT02"
+    },
+    "note": "生産終了は 1996年4月、修理・部品供給の対応は 2003年4月（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の「FREQROL-A100」の行。この行のセールスとサービスの欄は「－」で、日まで書いた資料は確かめていない）。FR-A100E（形名に E の付く機種）とは生産終了の時期が違う。置換え資料の表の綴りは「FR-A140(E)-0.75K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-APB・APC・APD・APE を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-APC は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100 の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。",
+    "specs": {
+      "ratedPowerKW": 0.75,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A140(E)-0.75K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。E の付かない形名が1件ずつ載る公式の一覧は確かめていない。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100」の行は、生産終了 1996年4月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-F800、セールスとサービス －、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.15「端子サイズ」の見出し（主回路端子：400V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA140_1p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A140-1.5K",
+    "series": "FREQROL-A100",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRF740_1p5K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT02"
+    },
+    "note": "生産終了は 1996年4月、修理・部品供給の対応は 2003年4月（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の「FREQROL-A100」の行。この行のセールスとサービスの欄は「－」で、日まで書いた資料は確かめていない）。FR-A100E（形名に E の付く機種）とは生産終了の時期が違う。置換え資料の表の綴りは「FR-A140(E)-1.5K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-APB・APC・APD・APE を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-APC は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100 の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。",
+    "specs": {
+      "ratedPowerKW": 1.5,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A140(E)-1.5K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。E の付かない形名が1件ずつ載る公式の一覧は確かめていない。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100」の行は、生産終了 1996年4月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-F800、セールスとサービス －、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.15「端子サイズ」の見出し（主回路端子：400V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA140_2p2K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A140-2.2K",
+    "series": "FREQROL-A100",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRF740_2p2K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT02"
+    },
+    "note": "生産終了は 1996年4月、修理・部品供給の対応は 2003年4月（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の「FREQROL-A100」の行。この行のセールスとサービスの欄は「－」で、日まで書いた資料は確かめていない）。FR-A100E（形名に E の付く機種）とは生産終了の時期が違う。置換え資料の表の綴りは「FR-A140(E)-2.2K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-APB・APC・APD・APE を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-APC は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100 の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。",
+    "specs": {
+      "ratedPowerKW": 2.2,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A140(E)-2.2K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。E の付かない形名が1件ずつ載る公式の一覧は確かめていない。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100」の行は、生産終了 1996年4月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-F800、セールスとサービス －、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.15「端子サイズ」の見出し（主回路端子：400V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA140_3p7K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A140-3.7K",
+    "series": "FREQROL-A100",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-3.7kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRF740_3p7K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT02"
+    },
+    "note": "生産終了は 1996年4月、修理・部品供給の対応は 2003年4月（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の「FREQROL-A100」の行。この行のセールスとサービスの欄は「－」で、日まで書いた資料は確かめていない）。FR-A100E（形名に E の付く機種）とは生産終了の時期が違う。置換え資料の表の綴りは「FR-A140(E)-3.7K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-APB・APC・APD・APE を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-APC は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100 の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。",
+    "specs": {
+      "ratedPowerKW": 3.7,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A140(E)-3.7K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。E の付かない形名が1件ずつ載る公式の一覧は確かめていない。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100」の行は、生産終了 1996年4月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-F800、セールスとサービス －、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.15「端子サイズ」の見出し（主回路端子：400V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA140_5p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A140-5.5K",
+    "series": "FREQROL-A100",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-5.5kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRF740_5p5K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT03"
+    },
+    "note": "生産終了は 1996年4月、修理・部品供給の対応は 2003年4月（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の「FREQROL-A100」の行。この行のセールスとサービスの欄は「－」で、日まで書いた資料は確かめていない）。FR-A100E（形名に E の付く機種）とは生産終了の時期が違う。置換え資料の表の綴りは「FR-A140(E)-5.5K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-APB・APC・APD・APE を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-APC は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100 の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。",
+    "specs": {
+      "ratedPowerKW": 5.5,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A140(E)-5.5K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。E の付かない形名が1件ずつ載る公式の一覧は確かめていない。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100」の行は、生産終了 1996年4月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-F800、セールスとサービス －、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.15「端子サイズ」の見出し（主回路端子：400V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA140_7p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A140-7.5K",
+    "series": "FREQROL-A100",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-7.5kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRF740_7p5K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT03"
+    },
+    "note": "生産終了は 1996年4月、修理・部品供給の対応は 2003年4月（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の「FREQROL-A100」の行。この行のセールスとサービスの欄は「－」で、日まで書いた資料は確かめていない）。FR-A100E（形名に E の付く機種）とは生産終了の時期が違う。置換え資料の表の綴りは「FR-A140(E)-7.5K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-APB・APC・APD・APE を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-APC は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100 の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。",
+    "specs": {
+      "ratedPowerKW": 7.5,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A140(E)-7.5K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。E の付かない形名が1件ずつ載る公式の一覧は確かめていない。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100」の行は、生産終了 1996年4月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-F800、セールスとサービス －、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.15「端子サイズ」の見出し（主回路端子：400V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA140_11K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A140-11K",
+    "series": "FREQROL-A100",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-11kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRF740_11K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT03"
+    },
+    "note": "生産終了は 1996年4月、修理・部品供給の対応は 2003年4月（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の「FREQROL-A100」の行。この行のセールスとサービスの欄は「－」で、日まで書いた資料は確かめていない）。FR-A100E（形名に E の付く機種）とは生産終了の時期が違う。置換え資料の表の綴りは「FR-A140(E)-11K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-APB・APC・APD・APE を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-APC は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100 の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。",
+    "specs": {
+      "ratedPowerKW": 11,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A140(E)-11K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。E の付かない形名が1件ずつ載る公式の一覧は確かめていない。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100」の行は、生産終了 1996年4月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-F800、セールスとサービス －、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.15「端子サイズ」の見出し（主回路端子：400V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA140_15K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A140-15K",
+    "series": "FREQROL-A100",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-15kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRF740_15K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-AAT24"
+    },
+    "note": "生産終了は 1996年4月、修理・部品供給の対応は 2003年4月（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の「FREQROL-A100」の行。この行のセールスとサービスの欄は「－」で、日まで書いた資料は確かめていない）。FR-A100E（形名に E の付く機種）とは生産終了の時期が違う。置換え資料の表の綴りは「FR-A140(E)-15K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-APB・APC・APD・APE を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-APC は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100 の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。",
+    "specs": {
+      "ratedPowerKW": 15,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A140(E)-15K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。E の付かない形名が1件ずつ載る公式の一覧は確かめていない。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100」の行は、生産終了 1996年4月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-F800、セールスとサービス －、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.15「端子サイズ」の見出し（主回路端子：400V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA140_18p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A140-18.5K",
+    "series": "FREQROL-A100",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-18.5kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRF740_18p5K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-AAT24"
+    },
+    "note": "生産終了は 1996年4月、修理・部品供給の対応は 2003年4月（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の「FREQROL-A100」の行。この行のセールスとサービスの欄は「－」で、日まで書いた資料は確かめていない）。FR-A100E（形名に E の付く機種）とは生産終了の時期が違う。置換え資料の表の綴りは「FR-A140(E)-18.5K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-APB・APC・APD・APE を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-APC は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100 の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。",
+    "specs": {
+      "ratedPowerKW": 18.5,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A140(E)-18.5K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。E の付かない形名が1件ずつ載る公式の一覧は確かめていない。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100」の行は、生産終了 1996年4月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-F800、セールスとサービス －、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.15「端子サイズ」の見出し（主回路端子：400V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA140_22K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A140-22K",
+    "series": "FREQROL-A100",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-22kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRF740_22K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT04"
+    },
+    "note": "生産終了は 1996年4月、修理・部品供給の対応は 2003年4月（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の「FREQROL-A100」の行。この行のセールスとサービスの欄は「－」で、日まで書いた資料は確かめていない）。FR-A100E（形名に E の付く機種）とは生産終了の時期が違う。置換え資料の表の綴りは「FR-A140(E)-22K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-APB・APC・APD・APE を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-APC は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100 の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。",
+    "specs": {
+      "ratedPowerKW": 22,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A140(E)-22K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。E の付かない形名が1件ずつ載る公式の一覧は確かめていない。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100」の行は、生産終了 1996年4月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-F800、セールスとサービス －、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.15「端子サイズ」の見出し（主回路端子：400V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA140_30K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A140-30K",
+    "series": "FREQROL-A100",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-30kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRF740_30K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-AAT27"
+    },
+    "note": "生産終了は 1996年4月、修理・部品供給の対応は 2003年4月（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の「FREQROL-A100」の行。この行のセールスとサービスの欄は「－」で、日まで書いた資料は確かめていない）。FR-A100E（形名に E の付く機種）とは生産終了の時期が違う。置換え資料の表の綴りは「FR-A140(E)-30K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-APB・APC・APD・APE を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-APC は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100 の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。",
+    "specs": {
+      "ratedPowerKW": 30,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A140(E)-30K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。E の付かない形名が1件ずつ載る公式の一覧は確かめていない。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100」の行は、生産終了 1996年4月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-F800、セールスとサービス －、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.15「端子サイズ」の見出し（主回路端子：400V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA140_37K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A140-37K",
+    "series": "FREQROL-A100",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-37kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRF740_37K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-AAT23"
+    },
+    "note": "生産終了は 1996年4月、修理・部品供給の対応は 2003年4月（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の「FREQROL-A100」の行。この行のセールスとサービスの欄は「－」で、日まで書いた資料は確かめていない）。FR-A100E（形名に E の付く機種）とは生産終了の時期が違う。置換え資料の表の綴りは「FR-A140(E)-37K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-APB・APC・APD・APE を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-APC は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100 の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。",
+    "specs": {
+      "ratedPowerKW": 37,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A140(E)-37K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。E の付かない形名が1件ずつ載る公式の一覧は確かめていない。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100」の行は、生産終了 1996年4月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-F800、セールスとサービス －、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.15「端子サイズ」の見出し（主回路端子：400V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA140_45K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A140-45K",
+    "series": "FREQROL-A100",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-45kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRF740_45K",
+    "note": "生産終了は 1996年4月、修理・部品供給の対応は 2003年4月（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の「FREQROL-A100」の行。この行のセールスとサービスの欄は「－」で、日まで書いた資料は確かめていない）。FR-A100E（形名に E の付く機種）とは生産終了の時期が違う。置換え資料の表の綴りは「FR-A140(E)-45K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。置換え資料の取付け寸法の欄は「同一寸法」（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-APB・APC・APD・APE を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-APC は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100 の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。",
+    "specs": {
+      "ratedPowerKW": 45,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A140(E)-45K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。E の付かない形名が1件ずつ載る公式の一覧は確かめていない。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100」の行は、生産終了 1996年4月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-F800、セールスとサービス －、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.15「端子サイズ」の見出し（主回路端子：400V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA140_55K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A140-55K",
+    "series": "FREQROL-A100",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-55kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRF740_55K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT05"
+    },
+    "note": "生産終了は 1996年4月、修理・部品供給の対応は 2003年4月（三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」の「FREQROL-A100」の行。この行のセールスとサービスの欄は「－」で、日まで書いた資料は確かめていない）。FR-A100E（形名に E の付く機種）とは生産終了の時期が違う。置換え資料の表の綴りは「FR-A140(E)-55K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-APB・APC・APD・APE を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-APC は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100 の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。",
+    "specs": {
+      "ratedPowerKW": 55,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A140(E)-55K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。E の付かない形名が1件ずつ載る公式の一覧は確かめていない。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100」の行は、生産終了 1996年4月、修理・部品供給の対応 2003年4月、代替シリーズ FREQROL-F800、セールスとサービス －、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.15「端子サイズ」の見出し（主回路端子：400V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA120E_0p75K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A120E-0.75K",
+    "series": "FREQROL-A100E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRF720_0p75K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT01"
+    },
+    "note": "標準仕込中止は 2000年3月末日、生産中止は 2000年9月末日、修理・部品供給は 2007年9月末日受付分まで（三菱電機「セールスとサービス No.148」1999年10月発行）。置換え資料の表の綴りは「FR-A120(E)-0.75K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-EPB・EPC・EPD・EPE・EPG・EPH を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-EPC とパルス列入力機能 FR-EPH は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100E の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。No.148 の後継機種は FR-F500 シリーズだが、FR-F500 も生産終了。",
+    "specs": {
+      "ratedPowerKW": 0.75,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A120(E)-0.75K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。生産中止は三菱電機「セールスとサービス No.148 汎用インバータ FR-A100E シリーズ 標準仕込中止及び生産中止のお知らせ」（1999年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/148/sales148.pdf）の「標準仕込中止及び生産中止の当該機種詳細形名一覧表」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100E」の行は、生産終了 2000年9月、修理・部品供給の対応 2007年9月、代替シリーズ FREQROL-F800、セールスとサービス sales148、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.14「端子サイズ」の見出し（主回路端子：200V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA120E_1p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A120E-1.5K",
+    "series": "FREQROL-A100E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRF720_1p5K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT02"
+    },
+    "note": "標準仕込中止は 2000年3月末日、生産中止は 2000年9月末日、修理・部品供給は 2007年9月末日受付分まで（三菱電機「セールスとサービス No.148」1999年10月発行）。置換え資料の表の綴りは「FR-A120(E)-1.5K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-EPB・EPC・EPD・EPE・EPG・EPH を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-EPC とパルス列入力機能 FR-EPH は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100E の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。No.148 の後継機種は FR-F500 シリーズだが、FR-F500 も生産終了。",
+    "specs": {
+      "ratedPowerKW": 1.5,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A120(E)-1.5K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。生産中止は三菱電機「セールスとサービス No.148 汎用インバータ FR-A100E シリーズ 標準仕込中止及び生産中止のお知らせ」（1999年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/148/sales148.pdf）の「標準仕込中止及び生産中止の当該機種詳細形名一覧表」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100E」の行は、生産終了 2000年9月、修理・部品供給の対応 2007年9月、代替シリーズ FREQROL-F800、セールスとサービス sales148、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.14「端子サイズ」の見出し（主回路端子：200V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA120E_2p2K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A120E-2.2K",
+    "series": "FREQROL-A100E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRF720_2p2K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT02"
+    },
+    "note": "標準仕込中止は 2000年3月末日、生産中止は 2000年9月末日、修理・部品供給は 2007年9月末日受付分まで（三菱電機「セールスとサービス No.148」1999年10月発行）。置換え資料の表の綴りは「FR-A120(E)-2.2K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-EPB・EPC・EPD・EPE・EPG・EPH を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-EPC とパルス列入力機能 FR-EPH は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100E の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。No.148 の後継機種は FR-F500 シリーズだが、FR-F500 も生産終了。",
+    "specs": {
+      "ratedPowerKW": 2.2,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A120(E)-2.2K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。生産中止は三菱電機「セールスとサービス No.148 汎用インバータ FR-A100E シリーズ 標準仕込中止及び生産中止のお知らせ」（1999年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/148/sales148.pdf）の「標準仕込中止及び生産中止の当該機種詳細形名一覧表」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100E」の行は、生産終了 2000年9月、修理・部品供給の対応 2007年9月、代替シリーズ FREQROL-F800、セールスとサービス sales148、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.14「端子サイズ」の見出し（主回路端子：200V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA120E_3p7K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A120E-3.7K",
+    "series": "FREQROL-A100E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-3.7kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRF720_3p7K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT02"
+    },
+    "note": "標準仕込中止は 2000年3月末日、生産中止は 2000年9月末日、修理・部品供給は 2007年9月末日受付分まで（三菱電機「セールスとサービス No.148」1999年10月発行）。置換え資料の表の綴りは「FR-A120(E)-3.7K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-EPB・EPC・EPD・EPE・EPG・EPH を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-EPC とパルス列入力機能 FR-EPH は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100E の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。No.148 の後継機種は FR-F500 シリーズだが、FR-F500 も生産終了。",
+    "specs": {
+      "ratedPowerKW": 3.7,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A120(E)-3.7K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。生産中止は三菱電機「セールスとサービス No.148 汎用インバータ FR-A100E シリーズ 標準仕込中止及び生産中止のお知らせ」（1999年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/148/sales148.pdf）の「標準仕込中止及び生産中止の当該機種詳細形名一覧表」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100E」の行は、生産終了 2000年9月、修理・部品供給の対応 2007年9月、代替シリーズ FREQROL-F800、セールスとサービス sales148、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.14「端子サイズ」の見出し（主回路端子：200V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA120E_5p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A120E-5.5K",
+    "series": "FREQROL-A100E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-5.5kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRF720_5p5K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT03"
+    },
+    "note": "標準仕込中止は 2000年3月末日、生産中止は 2000年9月末日、修理・部品供給は 2007年9月末日受付分まで（三菱電機「セールスとサービス No.148」1999年10月発行）。置換え資料の表の綴りは「FR-A120(E)-5.5K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-EPB・EPC・EPD・EPE・EPG・EPH を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-EPC とパルス列入力機能 FR-EPH は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100E の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。No.148 の後継機種は FR-F500 シリーズだが、FR-F500 も生産終了。",
+    "specs": {
+      "ratedPowerKW": 5.5,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A120(E)-5.5K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。生産中止は三菱電機「セールスとサービス No.148 汎用インバータ FR-A100E シリーズ 標準仕込中止及び生産中止のお知らせ」（1999年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/148/sales148.pdf）の「標準仕込中止及び生産中止の当該機種詳細形名一覧表」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100E」の行は、生産終了 2000年9月、修理・部品供給の対応 2007年9月、代替シリーズ FREQROL-F800、セールスとサービス sales148、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.14「端子サイズ」の見出し（主回路端子：200V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA120E_7p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A120E-7.5K",
+    "series": "FREQROL-A100E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-7.5kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRF720_7p5K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT03"
+    },
+    "note": "標準仕込中止は 2000年3月末日、生産中止は 2000年9月末日、修理・部品供給は 2007年9月末日受付分まで（三菱電機「セールスとサービス No.148」1999年10月発行）。置換え資料の表の綴りは「FR-A120(E)-7.5K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-EPB・EPC・EPD・EPE・EPG・EPH を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-EPC とパルス列入力機能 FR-EPH は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100E の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。No.148 の後継機種は FR-F500 シリーズだが、FR-F500 も生産終了。",
+    "specs": {
+      "ratedPowerKW": 7.5,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A120(E)-7.5K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。生産中止は三菱電機「セールスとサービス No.148 汎用インバータ FR-A100E シリーズ 標準仕込中止及び生産中止のお知らせ」（1999年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/148/sales148.pdf）の「標準仕込中止及び生産中止の当該機種詳細形名一覧表」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100E」の行は、生産終了 2000年9月、修理・部品供給の対応 2007年9月、代替シリーズ FREQROL-F800、セールスとサービス sales148、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.14「端子サイズ」の見出し（主回路端子：200V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA120E_11K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A120E-11K",
+    "series": "FREQROL-A100E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-11kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRF720_11K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT03"
+    },
+    "note": "標準仕込中止は 2000年3月末日、生産中止は 2000年9月末日、修理・部品供給は 2007年9月末日受付分まで（三菱電機「セールスとサービス No.148」1999年10月発行）。置換え資料の表の綴りは「FR-A120(E)-11K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-EPB・EPC・EPD・EPE・EPG・EPH を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-EPC とパルス列入力機能 FR-EPH は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100E の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。No.148 の後継機種は FR-F500 シリーズだが、FR-F500 も生産終了。",
+    "specs": {
+      "ratedPowerKW": 11,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A120(E)-11K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。生産中止は三菱電機「セールスとサービス No.148 汎用インバータ FR-A100E シリーズ 標準仕込中止及び生産中止のお知らせ」（1999年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/148/sales148.pdf）の「標準仕込中止及び生産中止の当該機種詳細形名一覧表」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100E」の行は、生産終了 2000年9月、修理・部品供給の対応 2007年9月、代替シリーズ FREQROL-F800、セールスとサービス sales148、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.14「端子サイズ」の見出し（主回路端子：200V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA120E_15K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A120E-15K",
+    "series": "FREQROL-A100E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-15kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRF720_15K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-AAT24"
+    },
+    "note": "標準仕込中止は 2000年3月末日、生産中止は 2000年9月末日、修理・部品供給は 2007年9月末日受付分まで（三菱電機「セールスとサービス No.148」1999年10月発行）。置換え資料の表の綴りは「FR-A120(E)-15K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-EPB・EPC・EPD・EPE・EPG・EPH を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-EPC とパルス列入力機能 FR-EPH は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100E の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。No.148 の後継機種は FR-F500 シリーズだが、FR-F500 も生産終了。",
+    "specs": {
+      "ratedPowerKW": 15,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A120(E)-15K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。生産中止は三菱電機「セールスとサービス No.148 汎用インバータ FR-A100E シリーズ 標準仕込中止及び生産中止のお知らせ」（1999年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/148/sales148.pdf）の「標準仕込中止及び生産中止の当該機種詳細形名一覧表」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100E」の行は、生産終了 2000年9月、修理・部品供給の対応 2007年9月、代替シリーズ FREQROL-F800、セールスとサービス sales148、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.14「端子サイズ」の見出し（主回路端子：200V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA120E_18p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A120E-18.5K",
+    "series": "FREQROL-A100E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-18.5kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRF720_18p5K",
+    "note": "標準仕込中止は 2000年3月末日、生産中止は 2000年9月末日、修理・部品供給は 2007年9月末日受付分まで（三菱電機「セールスとサービス No.148」1999年10月発行）。置換え資料の表の綴りは「FR-A120(E)-18.5K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。置換え資料の取付け寸法の欄は「同一寸法」（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-EPB・EPC・EPD・EPE・EPG・EPH を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-EPC とパルス列入力機能 FR-EPH は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100E の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。No.148 の後継機種は FR-F500 シリーズだが、FR-F500 も生産終了。",
+    "specs": {
+      "ratedPowerKW": 18.5,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A120(E)-18.5K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。生産中止は三菱電機「セールスとサービス No.148 汎用インバータ FR-A100E シリーズ 標準仕込中止及び生産中止のお知らせ」（1999年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/148/sales148.pdf）の「標準仕込中止及び生産中止の当該機種詳細形名一覧表」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100E」の行は、生産終了 2000年9月、修理・部品供給の対応 2007年9月、代替シリーズ FREQROL-F800、セールスとサービス sales148、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.14「端子サイズ」の見出し（主回路端子：200V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA120E_22K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A120E-22K",
+    "series": "FREQROL-A100E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-22kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRF720_22K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT04"
+    },
+    "note": "標準仕込中止は 2000年3月末日、生産中止は 2000年9月末日、修理・部品供給は 2007年9月末日受付分まで（三菱電機「セールスとサービス No.148」1999年10月発行）。置換え資料の表の綴りは「FR-A120(E)-22K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-EPB・EPC・EPD・EPE・EPG・EPH を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-EPC とパルス列入力機能 FR-EPH は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100E の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。No.148 の後継機種は FR-F500 シリーズだが、FR-F500 も生産終了。",
+    "specs": {
+      "ratedPowerKW": 22,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A120(E)-22K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。生産中止は三菱電機「セールスとサービス No.148 汎用インバータ FR-A100E シリーズ 標準仕込中止及び生産中止のお知らせ」（1999年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/148/sales148.pdf）の「標準仕込中止及び生産中止の当該機種詳細形名一覧表」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100E」の行は、生産終了 2000年9月、修理・部品供給の対応 2007年9月、代替シリーズ FREQROL-F800、セールスとサービス sales148、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.14「端子サイズ」の見出し（主回路端子：200V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA120E_30K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A120E-30K",
+    "series": "FREQROL-A100E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-30kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRF720_30K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT04"
+    },
+    "note": "標準仕込中止は 2000年3月末日、生産中止は 2000年9月末日、修理・部品供給は 2007年9月末日受付分まで（三菱電機「セールスとサービス No.148」1999年10月発行）。置換え資料の表の綴りは「FR-A120(E)-30K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-EPB・EPC・EPD・EPE・EPG・EPH を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-EPC とパルス列入力機能 FR-EPH は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100E の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。No.148 の後継機種は FR-F500 シリーズだが、FR-F500 も生産終了。",
+    "specs": {
+      "ratedPowerKW": 30,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A120(E)-30K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。生産中止は三菱電機「セールスとサービス No.148 汎用インバータ FR-A100E シリーズ 標準仕込中止及び生産中止のお知らせ」（1999年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/148/sales148.pdf）の「標準仕込中止及び生産中止の当該機種詳細形名一覧表」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100E」の行は、生産終了 2000年9月、修理・部品供給の対応 2007年9月、代替シリーズ FREQROL-F800、セールスとサービス sales148、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.14「端子サイズ」の見出し（主回路端子：200V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA120E_37K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A120E-37K",
+    "series": "FREQROL-A100E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-37kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRF720_37K",
+    "note": "標準仕込中止は 2000年3月末日、生産中止は 2000年9月末日、修理・部品供給は 2007年9月末日受付分まで（三菱電機「セールスとサービス No.148」1999年10月発行）。置換え資料の表の綴りは「FR-A120(E)-37K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。置換え資料の取付け寸法の欄は「同一寸法」（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-EPB・EPC・EPD・EPE・EPG・EPH を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-EPC とパルス列入力機能 FR-EPH は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100E の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。No.148 の後継機種は FR-F500 シリーズだが、FR-F500 も生産終了。",
+    "specs": {
+      "ratedPowerKW": 37,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A120(E)-37K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。生産中止は三菱電機「セールスとサービス No.148 汎用インバータ FR-A100E シリーズ 標準仕込中止及び生産中止のお知らせ」（1999年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/148/sales148.pdf）の「標準仕込中止及び生産中止の当該機種詳細形名一覧表」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100E」の行は、生産終了 2000年9月、修理・部品供給の対応 2007年9月、代替シリーズ FREQROL-F800、セールスとサービス sales148、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.14「端子サイズ」の見出し（主回路端子：200V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA120E_45K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A120E-45K",
+    "series": "FREQROL-A100E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-45kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRF720_45K",
+    "note": "標準仕込中止は 2000年3月末日、生産中止は 2000年9月末日、修理・部品供給は 2007年9月末日受付分まで（三菱電機「セールスとサービス No.148」1999年10月発行）。置換え資料の表の綴りは「FR-A120(E)-45K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。置換え資料の取付け寸法の欄は「同一寸法」（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-EPB・EPC・EPD・EPE・EPG・EPH を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-EPC とパルス列入力機能 FR-EPH は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100E の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。No.148 の後継機種は FR-F500 シリーズだが、FR-F500 も生産終了。",
+    "specs": {
+      "ratedPowerKW": 45,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A120(E)-45K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。生産中止は三菱電機「セールスとサービス No.148 汎用インバータ FR-A100E シリーズ 標準仕込中止及び生産中止のお知らせ」（1999年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/148/sales148.pdf）の「標準仕込中止及び生産中止の当該機種詳細形名一覧表」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100E」の行は、生産終了 2000年9月、修理・部品供給の対応 2007年9月、代替シリーズ FREQROL-F800、セールスとサービス sales148、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.14「端子サイズ」の見出し（主回路端子：200V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA120E_55K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A120E-55K",
+    "series": "FREQROL-A100E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-55kW-200V",
+    "discontinued": true,
+    "successorId": "INV_FRF720_55K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT05"
+    },
+    "note": "標準仕込中止は 2000年3月末日、生産中止は 2000年9月末日、修理・部品供給は 2007年9月末日受付分まで（三菱電機「セールスとサービス No.148」1999年10月発行）。置換え資料の表の綴りは「FR-A120(E)-55K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-EPB・EPC・EPD・EPE・EPG・EPH を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-EPC とパルス列入力機能 FR-EPH は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100E の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。No.148 の後継機種は FR-F500 シリーズだが、FR-F500 も生産終了。",
+    "specs": {
+      "ratedPowerKW": 55,
+      "voltage": "3相200V",
+      "voltClass": 200
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A120(E)-55K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。生産中止は三菱電機「セールスとサービス No.148 汎用インバータ FR-A100E シリーズ 標準仕込中止及び生産中止のお知らせ」（1999年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/148/sales148.pdf）の「標準仕込中止及び生産中止の当該機種詳細形名一覧表」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100E」の行は、生産終了 2000年9月、修理・部品供給の対応 2007年9月、代替シリーズ FREQROL-F800、セールスとサービス sales148、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.14「端子サイズ」の見出し（主回路端子：200V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA140E_0p75K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A140E-0.75K",
+    "series": "FREQROL-A100E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-0.75kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRF740_0p75K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT02"
+    },
+    "note": "標準仕込中止は 2000年3月末日、生産中止は 2000年9月末日、修理・部品供給は 2007年9月末日受付分まで（三菱電機「セールスとサービス No.148」1999年10月発行）。置換え資料の表の綴りは「FR-A140(E)-0.75K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-EPB・EPC・EPD・EPE・EPG・EPH を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-EPC とパルス列入力機能 FR-EPH は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100E の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。No.148 の後継機種は FR-F500 シリーズだが、FR-F500 も生産終了。",
+    "specs": {
+      "ratedPowerKW": 0.75,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A140(E)-0.75K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。生産中止は三菱電機「セールスとサービス No.148 汎用インバータ FR-A100E シリーズ 標準仕込中止及び生産中止のお知らせ」（1999年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/148/sales148.pdf）の「標準仕込中止及び生産中止の当該機種詳細形名一覧表」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100E」の行は、生産終了 2000年9月、修理・部品供給の対応 2007年9月、代替シリーズ FREQROL-F800、セールスとサービス sales148、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.15「端子サイズ」の見出し（主回路端子：400V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA140E_1p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A140E-1.5K",
+    "series": "FREQROL-A100E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-1.5kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRF740_1p5K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT02"
+    },
+    "note": "標準仕込中止は 2000年3月末日、生産中止は 2000年9月末日、修理・部品供給は 2007年9月末日受付分まで（三菱電機「セールスとサービス No.148」1999年10月発行）。置換え資料の表の綴りは「FR-A140(E)-1.5K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-EPB・EPC・EPD・EPE・EPG・EPH を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-EPC とパルス列入力機能 FR-EPH は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100E の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。No.148 の後継機種は FR-F500 シリーズだが、FR-F500 も生産終了。",
+    "specs": {
+      "ratedPowerKW": 1.5,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A140(E)-1.5K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。生産中止は三菱電機「セールスとサービス No.148 汎用インバータ FR-A100E シリーズ 標準仕込中止及び生産中止のお知らせ」（1999年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/148/sales148.pdf）の「標準仕込中止及び生産中止の当該機種詳細形名一覧表」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100E」の行は、生産終了 2000年9月、修理・部品供給の対応 2007年9月、代替シリーズ FREQROL-F800、セールスとサービス sales148、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.15「端子サイズ」の見出し（主回路端子：400V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA140E_2p2K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A140E-2.2K",
+    "series": "FREQROL-A100E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-2.2kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRF740_2p2K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT02"
+    },
+    "note": "標準仕込中止は 2000年3月末日、生産中止は 2000年9月末日、修理・部品供給は 2007年9月末日受付分まで（三菱電機「セールスとサービス No.148」1999年10月発行）。置換え資料の表の綴りは「FR-A140(E)-2.2K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-EPB・EPC・EPD・EPE・EPG・EPH を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-EPC とパルス列入力機能 FR-EPH は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100E の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。No.148 の後継機種は FR-F500 シリーズだが、FR-F500 も生産終了。",
+    "specs": {
+      "ratedPowerKW": 2.2,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A140(E)-2.2K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。生産中止は三菱電機「セールスとサービス No.148 汎用インバータ FR-A100E シリーズ 標準仕込中止及び生産中止のお知らせ」（1999年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/148/sales148.pdf）の「標準仕込中止及び生産中止の当該機種詳細形名一覧表」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100E」の行は、生産終了 2000年9月、修理・部品供給の対応 2007年9月、代替シリーズ FREQROL-F800、セールスとサービス sales148、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.15「端子サイズ」の見出し（主回路端子：400V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA140E_3p7K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A140E-3.7K",
+    "series": "FREQROL-A100E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-3.7kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRF740_3p7K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT02"
+    },
+    "note": "標準仕込中止は 2000年3月末日、生産中止は 2000年9月末日、修理・部品供給は 2007年9月末日受付分まで（三菱電機「セールスとサービス No.148」1999年10月発行）。置換え資料の表の綴りは「FR-A140(E)-3.7K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-EPB・EPC・EPD・EPE・EPG・EPH を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-EPC とパルス列入力機能 FR-EPH は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100E の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。No.148 の後継機種は FR-F500 シリーズだが、FR-F500 も生産終了。",
+    "specs": {
+      "ratedPowerKW": 3.7,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A140(E)-3.7K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。生産中止は三菱電機「セールスとサービス No.148 汎用インバータ FR-A100E シリーズ 標準仕込中止及び生産中止のお知らせ」（1999年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/148/sales148.pdf）の「標準仕込中止及び生産中止の当該機種詳細形名一覧表」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100E」の行は、生産終了 2000年9月、修理・部品供給の対応 2007年9月、代替シリーズ FREQROL-F800、セールスとサービス sales148、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.15「端子サイズ」の見出し（主回路端子：400V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA140E_5p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A140E-5.5K",
+    "series": "FREQROL-A100E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-5.5kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRF740_5p5K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT03"
+    },
+    "note": "標準仕込中止は 2000年3月末日、生産中止は 2000年9月末日、修理・部品供給は 2007年9月末日受付分まで（三菱電機「セールスとサービス No.148」1999年10月発行）。置換え資料の表の綴りは「FR-A140(E)-5.5K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-EPB・EPC・EPD・EPE・EPG・EPH を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-EPC とパルス列入力機能 FR-EPH は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100E の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。No.148 の後継機種は FR-F500 シリーズだが、FR-F500 も生産終了。",
+    "specs": {
+      "ratedPowerKW": 5.5,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A140(E)-5.5K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。生産中止は三菱電機「セールスとサービス No.148 汎用インバータ FR-A100E シリーズ 標準仕込中止及び生産中止のお知らせ」（1999年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/148/sales148.pdf）の「標準仕込中止及び生産中止の当該機種詳細形名一覧表」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100E」の行は、生産終了 2000年9月、修理・部品供給の対応 2007年9月、代替シリーズ FREQROL-F800、セールスとサービス sales148、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.15「端子サイズ」の見出し（主回路端子：400V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA140E_7p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A140E-7.5K",
+    "series": "FREQROL-A100E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-7.5kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRF740_7p5K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT03"
+    },
+    "note": "標準仕込中止は 2000年3月末日、生産中止は 2000年9月末日、修理・部品供給は 2007年9月末日受付分まで（三菱電機「セールスとサービス No.148」1999年10月発行）。置換え資料の表の綴りは「FR-A140(E)-7.5K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-EPB・EPC・EPD・EPE・EPG・EPH を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-EPC とパルス列入力機能 FR-EPH は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100E の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。No.148 の後継機種は FR-F500 シリーズだが、FR-F500 も生産終了。",
+    "specs": {
+      "ratedPowerKW": 7.5,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A140(E)-7.5K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。生産中止は三菱電機「セールスとサービス No.148 汎用インバータ FR-A100E シリーズ 標準仕込中止及び生産中止のお知らせ」（1999年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/148/sales148.pdf）の「標準仕込中止及び生産中止の当該機種詳細形名一覧表」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100E」の行は、生産終了 2000年9月、修理・部品供給の対応 2007年9月、代替シリーズ FREQROL-F800、セールスとサービス sales148、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.15「端子サイズ」の見出し（主回路端子：400V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA140E_11K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A140E-11K",
+    "series": "FREQROL-A100E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-11kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRF740_11K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT03"
+    },
+    "note": "標準仕込中止は 2000年3月末日、生産中止は 2000年9月末日、修理・部品供給は 2007年9月末日受付分まで（三菱電機「セールスとサービス No.148」1999年10月発行）。置換え資料の表の綴りは「FR-A140(E)-11K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-EPB・EPC・EPD・EPE・EPG・EPH を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-EPC とパルス列入力機能 FR-EPH は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100E の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。No.148 の後継機種は FR-F500 シリーズだが、FR-F500 も生産終了。",
+    "specs": {
+      "ratedPowerKW": 11,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A140(E)-11K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。生産中止は三菱電機「セールスとサービス No.148 汎用インバータ FR-A100E シリーズ 標準仕込中止及び生産中止のお知らせ」（1999年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/148/sales148.pdf）の「標準仕込中止及び生産中止の当該機種詳細形名一覧表」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100E」の行は、生産終了 2000年9月、修理・部品供給の対応 2007年9月、代替シリーズ FREQROL-F800、セールスとサービス sales148、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.15「端子サイズ」の見出し（主回路端子：400V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA140E_15K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A140E-15K",
+    "series": "FREQROL-A100E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-15kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRF740_15K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-AAT24"
+    },
+    "note": "標準仕込中止は 2000年3月末日、生産中止は 2000年9月末日、修理・部品供給は 2007年9月末日受付分まで（三菱電機「セールスとサービス No.148」1999年10月発行）。置換え資料の表の綴りは「FR-A140(E)-15K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-EPB・EPC・EPD・EPE・EPG・EPH を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-EPC とパルス列入力機能 FR-EPH は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100E の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。No.148 の後継機種は FR-F500 シリーズだが、FR-F500 も生産終了。",
+    "specs": {
+      "ratedPowerKW": 15,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A140(E)-15K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。生産中止は三菱電機「セールスとサービス No.148 汎用インバータ FR-A100E シリーズ 標準仕込中止及び生産中止のお知らせ」（1999年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/148/sales148.pdf）の「標準仕込中止及び生産中止の当該機種詳細形名一覧表」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100E」の行は、生産終了 2000年9月、修理・部品供給の対応 2007年9月、代替シリーズ FREQROL-F800、セールスとサービス sales148、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.15「端子サイズ」の見出し（主回路端子：400V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA140E_18p5K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A140E-18.5K",
+    "series": "FREQROL-A100E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-18.5kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRF740_18p5K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-AAT24"
+    },
+    "note": "標準仕込中止は 2000年3月末日、生産中止は 2000年9月末日、修理・部品供給は 2007年9月末日受付分まで（三菱電機「セールスとサービス No.148」1999年10月発行）。置換え資料の表の綴りは「FR-A140(E)-18.5K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-EPB・EPC・EPD・EPE・EPG・EPH を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-EPC とパルス列入力機能 FR-EPH は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100E の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。No.148 の後継機種は FR-F500 シリーズだが、FR-F500 も生産終了。",
+    "specs": {
+      "ratedPowerKW": 18.5,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A140(E)-18.5K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。生産中止は三菱電機「セールスとサービス No.148 汎用インバータ FR-A100E シリーズ 標準仕込中止及び生産中止のお知らせ」（1999年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/148/sales148.pdf）の「標準仕込中止及び生産中止の当該機種詳細形名一覧表」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100E」の行は、生産終了 2000年9月、修理・部品供給の対応 2007年9月、代替シリーズ FREQROL-F800、セールスとサービス sales148、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.15「端子サイズ」の見出し（主回路端子：400V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA140E_22K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A140E-22K",
+    "series": "FREQROL-A100E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-22kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRF740_22K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT04"
+    },
+    "note": "標準仕込中止は 2000年3月末日、生産中止は 2000年9月末日、修理・部品供給は 2007年9月末日受付分まで（三菱電機「セールスとサービス No.148」1999年10月発行）。置換え資料の表の綴りは「FR-A140(E)-22K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-EPB・EPC・EPD・EPE・EPG・EPH を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-EPC とパルス列入力機能 FR-EPH は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100E の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。No.148 の後継機種は FR-F500 シリーズだが、FR-F500 も生産終了。",
+    "specs": {
+      "ratedPowerKW": 22,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A140(E)-22K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。生産中止は三菱電機「セールスとサービス No.148 汎用インバータ FR-A100E シリーズ 標準仕込中止及び生産中止のお知らせ」（1999年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/148/sales148.pdf）の「標準仕込中止及び生産中止の当該機種詳細形名一覧表」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100E」の行は、生産終了 2000年9月、修理・部品供給の対応 2007年9月、代替シリーズ FREQROL-F800、セールスとサービス sales148、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.15「端子サイズ」の見出し（主回路端子：400V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA140E_30K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A140E-30K",
+    "series": "FREQROL-A100E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-30kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRF740_30K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-AAT27"
+    },
+    "note": "標準仕込中止は 2000年3月末日、生産中止は 2000年9月末日、修理・部品供給は 2007年9月末日受付分まで（三菱電機「セールスとサービス No.148」1999年10月発行）。置換え資料の表の綴りは「FR-A140(E)-30K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-EPB・EPC・EPD・EPE・EPG・EPH を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-EPC とパルス列入力機能 FR-EPH は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100E の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。No.148 の後継機種は FR-F500 シリーズだが、FR-F500 も生産終了。",
+    "specs": {
+      "ratedPowerKW": 30,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A140(E)-30K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。生産中止は三菱電機「セールスとサービス No.148 汎用インバータ FR-A100E シリーズ 標準仕込中止及び生産中止のお知らせ」（1999年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/148/sales148.pdf）の「標準仕込中止及び生産中止の当該機種詳細形名一覧表」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100E」の行は、生産終了 2000年9月、修理・部品供給の対応 2007年9月、代替シリーズ FREQROL-F800、セールスとサービス sales148、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.15「端子サイズ」の見出し（主回路端子：400V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA140E_37K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A140E-37K",
+    "series": "FREQROL-A100E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-37kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRF740_37K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-AAT23"
+    },
+    "note": "標準仕込中止は 2000年3月末日、生産中止は 2000年9月末日、修理・部品供給は 2007年9月末日受付分まで（三菱電機「セールスとサービス No.148」1999年10月発行）。置換え資料の表の綴りは「FR-A140(E)-37K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-EPB・EPC・EPD・EPE・EPG・EPH を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-EPC とパルス列入力機能 FR-EPH は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100E の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。No.148 の後継機種は FR-F500 シリーズだが、FR-F500 も生産終了。",
+    "specs": {
+      "ratedPowerKW": 37,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A140(E)-37K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。生産中止は三菱電機「セールスとサービス No.148 汎用インバータ FR-A100E シリーズ 標準仕込中止及び生産中止のお知らせ」（1999年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/148/sales148.pdf）の「標準仕込中止及び生産中止の当該機種詳細形名一覧表」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100E」の行は、生産終了 2000年9月、修理・部品供給の対応 2007年9月、代替シリーズ FREQROL-F800、セールスとサービス sales148、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.15「端子サイズ」の見出し（主回路端子：400V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA140E_45K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A140E-45K",
+    "series": "FREQROL-A100E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-45kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRF740_45K",
+    "note": "標準仕込中止は 2000年3月末日、生産中止は 2000年9月末日、修理・部品供給は 2007年9月末日受付分まで（三菱電機「セールスとサービス No.148」1999年10月発行）。置換え資料の表の綴りは「FR-A140(E)-45K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。置換え資料の取付け寸法の欄は「同一寸法」（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-EPB・EPC・EPD・EPE・EPG・EPH を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-EPC とパルス列入力機能 FR-EPH は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100E の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。No.148 の後継機種は FR-F500 シリーズだが、FR-F500 も生産終了。",
+    "specs": {
+      "ratedPowerKW": 45,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A140(E)-45K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。生産中止は三菱電機「セールスとサービス No.148 汎用インバータ FR-A100E シリーズ 標準仕込中止及び生産中止のお知らせ」（1999年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/148/sales148.pdf）の「標準仕込中止及び生産中止の当該機種詳細形名一覧表」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100E」の行は、生産終了 2000年9月、修理・部品供給の対応 2007年9月、代替シリーズ FREQROL-F800、セールスとサービス sales148、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.15「端子サイズ」の見出し（主回路端子：400V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "INV_FRA140E_55K",
+    "category": "inverter",
+    "maker": "三菱電機",
+    "model": "FR-A140E-55K",
+    "series": "FREQROL-A100E",
+    "modelStatus": "catalog-confirmed",
+    "compatKey": "INV-55kW-400V",
+    "discontinued": true,
+    "successorId": "INV_FRF740_55K",
+    "replacementNote": {
+      "partType": "取付互換アタッチメント",
+      "partModel": "FR-A5AT05"
+    },
+    "note": "標準仕込中止は 2000年3月末日、生産中止は 2000年9月末日、修理・部品供給は 2007年9月末日受付分まで（三菱電機「セールスとサービス No.148」1999年10月発行）。置換え資料の表の綴りは「FR-A140(E)-55K」で、E の付く形名と付かない形名の両方を指すと読んで登録した（依頼者の決定。D120 追記48）。取付け寸法が違い、資料は取付け穴を空け直すか、取付互換アタッチメントを使うとしている（置換え資料 p.2）。冷却フィン外出しアタッチメントを使っているときは、パネルカット寸法が違う容量があるので、同 p.3 の表で確かめる。端子名称は基本的に同じなので、名称に合わせて配線する。異常出力の A・B・C は A1・B1・C1 に、JOG/OH は JOG になる（同 p.13）。制御回路端子台の配列に互換性が無く、位置も違う（A100(E) は正面から見て左側、F700 は下部。同 p.16）。パラメータは番号がほぼ同じだが、設定値の違うものがあるので、資料に従って設定し直す（同 p.17〜21）。内蔵オプション FR-EPB・EPC・EPD・EPE・EPG・EPH を使っているときは、同 p.22 の表で置換え先を確かめる（シーケンサリンク機能 FR-EPC とパルス列入力機能 FR-EPH は、F700 の欄が「－」）。代替の FR-F700 も生産終了（2011年8月末日受注受付分まで。「セールスとサービス No.325B」）で、生産終了品の表の FREQROL-A100E の代替シリーズは FREQROL-F800。FR-F700 の後継も合わせて見る。No.148 の後継機種は FR-F500 シリーズだが、FR-F500 も生産終了。",
+    "specs": {
+      "ratedPowerKW": 55,
+      "voltage": "3相400V",
+      "voltClass": 400
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf",
+        "srcNote": "FREQROL-A100(E)シリーズから FREQROL-F700 シリーズへの置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の表の「既設インバータ」欄と「置換えインバータ」欄。表の綴りは「FR-A140(E)-55K」で、E の付く形名と付かない形名の両方として登録した（依頼者の決定。D120 追記48）。生産中止は三菱電機「セールスとサービス No.148 汎用インバータ FR-A100E シリーズ 標準仕込中止及び生産中止のお知らせ」（1999年10月発行 https://www.mitsubishielectric.co.jp/fa/document/sales/inv/148/sales148.pdf）の「標準仕込中止及び生産中止の当該機種詳細形名一覧表」にこの形名がある。三菱電機 FA「インバータ FREQROL 生産終了品（代替機種）」（https://www.mitsubishielectric.co.jp/fa/products/drv/inv/ex/renew/close/index.html）の「FREQROL-A100E」の行は、生産終了 2000年9月、修理・部品供給の対応 2007年9月、代替シリーズ FREQROL-F800、セールスとサービス sales148、リニューアル資料 －。",
+        "checkedAt": "2026-12-27"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "容量は形名の容量記号から（依頼者の決定。D120 追記38）。電源電圧は置換え資料 BCN-C21002-125 p.15「端子サイズ」の見出し（主回路端子：400V クラス）と、p.13 の電源端子 R,S,T（3相）。定格出力電流・定格容量は置換え資料に無いため未登録。",
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "docLinks": [
+      {
+        "kind": "wiring",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=13",
+        "page": "p.13（PDF 13）",
+        "section": "２．結線（端子名称の表）",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "kind": "parameter",
+        "title": "FREQROL-A100(E)シリーズからFREQROL-F700シリーズへの置換え資料",
+        "docNo": "BCN-C21002-125",
+        "url": "https://www.mitsubishielectric.co.jp/fa/document/techlib/inv/bcn-c21002-125j/bcn-c21002-125.pdf#page=17",
+        "page": "p.17〜21（PDF 17〜21）",
+        "section": "３．パラメータ（対応パラメータ一覧表）",
+        "checkedAt": "2026-12-27"
+      }
+    ]
   }
 ]
