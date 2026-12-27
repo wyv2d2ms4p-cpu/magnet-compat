@@ -125,7 +125,7 @@ model: opus
 | カテゴリ | 主なスペックキー |
 |---|---|
 | contactor / starter | `ratedCurrentA` `ratedPowerKW` `coil` `aux` `widthMM` |
-| thermal | `protect` `mountsOn` `setRangeA:{min,max}` `aux` |
+| thermal | `protect` `mountsOn` `setRangeA:{min,max}` `aux` `tripClass`（資料に書かれたクラスの数字の文字列。D122） |
 | proximity / photo / ultrasonic | `sensingDistanceMM` `threadSize` `voltage` `outputSpec` `cableColors` `compatGroup` `detectMethod` `tempMaxC` |
 | special | 上記＋`lightGuideLengthMM`（導光路品のみ） |
 | inverter | `ratedCurrentA` `ratedPowerKW` `voltage` `voltClass` `brand` `controlTerminals` `parameters` |

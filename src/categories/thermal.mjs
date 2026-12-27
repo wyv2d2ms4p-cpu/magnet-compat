@@ -17,10 +17,19 @@ function protectDiff(a, m) {
   return { level: 'diff', text: `${pm}→${pa}` };
 }
 
-/** 取付先の接触器が共通かどうか。共通でなければ接触器ごと交換になる。 */
+/**
+ * 取付先の接触器が共通かどうか。共通でなければ接触器ごと交換になる。
+ *
+ * どちらかが取付先（`mountsOn`）を持たないときは、共通かどうかを言わない（`unknown`）。
+ * 登録が無いのは「取付先が違う」ではない。シュナイダー TeSys D の旧形と代替は資料で新旧とも「D09-D32用」なのに、
+ * 取付先を型式で登録していないだけで「同一メーカーだが取付可能な接触器が異なる」と出ていた（レビューの指摘）。
+ * 並び（`fitOrder`）は変えない。表示だけを直す指摘なので、登録の無い組は今までと同じく、同じメーカーなら `warn`、
+ * 別メーカーなら `ng` の位置に置く（変えると、既存の基準機 93台で候補の順が動く。2026-12-27 に数えた）。
+ */
 function fitLevel(a, m) {
   const am = a.specs?.mountsOn || [];
   const mm = m.specs?.mountsOn || [];
+  if (!am.length || !mm.length) return { level: 'unknown', text: '取付先の接触器の登録がないので、取付できる接触器を確かめる', shared: [] };
   const shared = am.filter((x) => mm.includes(x));
   if (shared.length) return { level: 'ok', text: `共通取付: ${shared.slice(0, 3).join(' / ')}`, shared };
   if (a.maker === m.maker) return { level: 'warn', text: '同一メーカーだが取付可能な接触器が異なる', shared: [] };
@@ -65,6 +74,8 @@ export function tripClassDiff(a, m) {
 
 const PROTECT_ORDER = { same: 0, up: 1, diff: 2, down: 3 };
 const FIT_ORDER = { ok: 0, warn: 1, ng: 2 };
+/** 取付先の登録が無い組（`unknown`）は、表示を直す前の並びのまま、同じメーカーなら warn・別メーカーなら ng の位置 */
+const fitOrder = (c) => FIT_ORDER[c.fitLevel.level === 'unknown' ? (c.sameMaker ? 'warn' : 'ng') : c.fitLevel.level];
 
 registerCategory({
   id: 'thermal',
@@ -112,7 +123,7 @@ registerCategory({
       // 発売中どうし・生産終了どうしの中では、今までどおり保護方式が先に効く。印の無い型式は発売中の側に並ぶ
       preferTrue(!a.discontinued, !b.discontinued) ||
       PROTECT_ORDER[a.protectDiff.level] - PROTECT_ORDER[b.protectDiff.level] ||
-      FIT_ORDER[a.fitLevel.level] - FIT_ORDER[b.fitLevel.level] ||
+      fitOrder(a) - fitOrder(b) ||
       b.overlap - a.overlap ||
       preferTrue(a.mountingMatch, b.mountingMatch) ||
       evidenceRank(a) - evidenceRank(b) ||
