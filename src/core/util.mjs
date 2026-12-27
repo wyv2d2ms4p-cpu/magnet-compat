@@ -67,6 +67,24 @@ export function normSpelling(s) {
   return normExact(s).replace(/o/g, '0');
 }
 
+/**
+ * 検索で「英字が1文字多い型式」を一覧に足す、入力の長さの下限（D120 追記43）。長さは記号（空白・ハイフン・小数点）を
+ * 除いた文字数で、normLoose の長さと同じ。
+ *
+ * 依頼者の回答は「SC を打っても SLC が出ないようにして下さい」。短い入力は1文字足すだけで別の型式の綴りになりやすく、
+ * 「SC」では SLC・SAC・SDC・STC が並んでいた（2026-12-27 の data 6,160件で数えた）。打った人の綴りに近い型式とは言えない。
+ * 下限は「SC」（2文字）で足さず、追記34 の例 `FR-V520-75K`（9文字）では足す範囲で決めた。4 にしたのは、登録の型式から
+ * 英字を1文字抜いた綴りを入力とみなして数えると、英字が1文字多い型式の平均件数が 2文字で 2.00・3文字で 1.57 と多く、
+ * 4文字から 1.22・5文字以上で 1.1 前後に落ち着いたため（同じ data で数えた）。data が増えると数は動くので、
+ * 値を変えるときは検査（smoke の「SC」「FR-V520-75K」の2つ）が両方の側を見ている。
+ */
+export const EXTRA_LETTER_MIN_LEN = 4;
+
+/** この入力で「英字が1文字多い型式」を一覧に足してよいか（EXTRA_LETTER_MIN_LEN の JSDoc） */
+export function extraLetterAllowed(query) {
+  return normLoose(query).length >= EXTRA_LETTER_MIN_LEN;
+}
+
 /** 外形寸法の差（マンハッタン距離, mm）。どちらか欠けていれば null。 */
 export function dimDiff(a, b) {
   if (!a || !b) return null;

@@ -329,7 +329,7 @@ check('入力が変わると、前の曖昧一致の一覧と「見つかりま�
  * 件数を直書きすると、data が増えたときに検査だけが古い数を期待する。入力が上限以下しか
  * 当たらなくなったら、切る経路を見ていないので NG にする（0件・少件数で通る検査にしない）。
  */
-const { normLoose: smokeNormLoose, normSpelling: smokeNormSpelling } = await import(pathToFileURL(join(ROOT, 'src', 'core', 'util.mjs')).href);
+const { normLoose: smokeNormLoose, normSpelling: smokeNormSpelling, EXTRA_LETTER_MIN_LEN: SMOKE_EXTRA_MIN } = await import(pathToFileURL(join(ROOT, 'src', 'core', 'util.mjs')).href);
 const { readFileSync: readAllData, readdirSync: listDataDir } = await import('node:fs');
 const allConfirmed = listDataDir(join(ROOT, 'data')).filter((f) => f.endsWith('.json'))
   .flatMap((f) => JSON.parse(readAllData(join(ROOT, 'data', f), 'utf8')))
@@ -340,8 +340,9 @@ function expectedHits(q) {
   const hits = exact.length ? exact : allConfirmed.filter((d) => smokeNormLoose(d.model).includes(k));
   // 小数点まで綴りの合う型式が無いときは、英字が1文字だけ多い型式も一覧に足す（D120 追記34）。
   // アプリの oneExtraLetter とは別に、「1文字の英字を除くと入力と同じ綴り」を素直に書いて数える
+  // 短い入力では足さない（D120 追記43）。下限の値はアプリと同じ定数を使う（検査に直書きすると二重管理になる）
   const s = smokeNormSpelling(q);
-  if (hits.some((d) => smokeNormSpelling(d.model) === s)) return hits.length;
+  if (hits.some((d) => smokeNormSpelling(d.model) === s) || k.length < SMOKE_EXTRA_MIN) return hits.length;
   const extra = allConfirmed.filter((d) => {
     const m = smokeNormSpelling(d.model);
     return !hits.includes(d) && m.length === s.length + 1
@@ -3512,6 +3513,35 @@ check(`綴りの合う型式がある「${E820_Q}」では、英字が1文字多
     && e820[1].model === 'FR-E820-15K-1' && e820[1].why === '入力と小数点の位置が違う'
     && !e820.some((r) => r.why === '入力より英字が1文字多い') && !(await gsearchText()).includes('登録にありません'),
   `前提 ${e820Pre} / ${e820.map((r) => `${r.model}［${r.why}］`).join(' | ') || '一覧が無い'}`);
+
+/*
+ * 短い入力では英字が1文字多い型式を足さない（D120 追記43。依頼者「SC を打っても SLC が出ないようにして下さい」）。
+ * 下限の両側を1つずつ見る。足さない側は「SC」（記号を除いて2文字）、足す側は追記34 の例「FR-V520-75K」（9文字）。
+ *
+ * 「SC」は一部一致が20件を超えて一覧が切られるので、行に SLC が無いことだけでは、足したうえで切られた場合と
+ * 見分けられない。件数の文の総数が一部一致だけの数（data で数える。英字1文字多いを含めない）と合うことも見る。
+ * 前提（SLC が登録にあり、SC から英字1文字多い綴りで、SC と綴りの合う型式が無い）は data で確かめ、崩れたら NG にする。
+ * 前提が崩れると、この入力では足さない理由が長さ以外になり、下限を見ていない検査になる。
+ */
+const SHORT_Q = 'SC';
+const shortSpell = smokeNormSpelling(SHORT_Q);
+const shortPartial = allConfirmed.filter((d) => smokeNormLoose(d.model).includes(smokeNormLoose(SHORT_Q)));
+const shortPre = smokeModels.has('SLC') && smokeNormSpelling('SLC').replace('l', '') === shortSpell
+  && !allConfirmed.some((d) => smokeNormSpelling(d.model) === shortSpell) && shortPartial.length > 0
+  && !shortPartial.some((d) => d.model === 'SLC');
+await gotoCategory('contactor');
+await search(SHORT_Q);
+const shortRows = await whyRows();
+const shortText = (await gsearchText()).replace(/\s+/g, ' ');
+check(`記号を除いて2文字の「${SHORT_Q}」では、英字が1文字多い SLC（登録あり）を一覧に足さない（件数の文は一部一致だけの ${shortPartial.length} 件で、「入力より英字が1文字多い」の行も見出しも出さない）`,
+  shortPre && !shortRows.some((r) => r.model === 'SLC' || r.why === '入力より英字が1文字多い')
+    && shortText.includes(`入力を型式名に含む型式が ${shortPartial.length} 件あります`)
+    && !shortText.includes('入力より英字が1文字多い型式'),
+  `前提 ${shortPre} / 一覧 ${shortRows.length}行 / 文: ${shortText.slice(0, 160)}`);
+// 足す側。上の「FR-V520-75K」の検査と同じ一覧を、下限の側から名前で言う（下限を上げすぎて 9文字で足さなくなると落ちる）
+check(`記号を除いて${smokeNormLoose('FR-V520-75K').length}文字の「FR-V520-75K」では、英字が1文字多い FR-V520L-75K を一覧に足す（短い入力で足さない下限より長い）`,
+  v520Pre && v520.some((r) => r.model === 'FR-V520L-75K' && r.why === '入力より英字が1文字多い'),
+  v520.map((r) => `${r.model}［${r.why}］`).join(' | ') || '一覧が無い');
 
 // 一部一致で小数点の位置も違う1件（「FR-V520-75」→ FR-V520-7.5K）は、その旨を行に添え、見出しは「入力を型式名に含む型式」
 const PDEC_Q = 'FR-V520-75';
