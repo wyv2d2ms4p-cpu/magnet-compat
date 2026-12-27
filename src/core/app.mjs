@@ -1,5 +1,5 @@
 /** 状態・画面遷移・イベント。 */
-import { esc, normLoose, normExact, normSpelling, num, mountingOptions, successorChain } from './util.mjs';
+import { esc, normLoose, normExact, normSpelling, extraLetterAllowed, num, mountingOptions, successorChain } from './util.mjs';
 import { store, devicesOf, makersOf } from './store.mjs';
 import { allCategories, getCategory, primarySpec, distinguishingSpec, formatSpec, formatSpecValue } from './registry.mjs';
 import { computeCompatibles } from './compat.mjs';
@@ -119,10 +119,13 @@ function oneExtraLetter(s, t) {
   return /[a-z]/.test(s[i]) && s.slice(i + 1) === t.slice(i);
 }
 
-/** 入力より英字が1文字だけ多い型式（D120 追記34）。入力と綴りの合う型式が無いときだけ呼ぶ */
+/**
+ * 入力より英字が1文字だけ多い型式（D120 追記34）。入力と綴りの合う型式が無いときだけ呼ぶ。
+ * 短い入力では足さない（D120 追記43。「SC」で SLC を出さない。下限の理由は EXTRA_LETTER_MIN_LEN の JSDoc）
+ */
 function lookupExtraLetter(query) {
   const q = normSpelling(query);
-  if (!q) return [];
+  if (!q || !extraLetterAllowed(query)) return [];
   return searchPool().filter((d) => oneExtraLetter(normSpelling(d.model), q));
 }
 
@@ -176,7 +179,8 @@ function doSearch() {
     return;
   }
   // 入力と綴りの合う型式が無いときは、英字が1文字だけ多い型式も一覧に足す（FR-V520-75K → FR-V520L-75K）。
-  // 綴りの合う型式があるときに足さないのは、打った綴りどおりの型式が登録にあるのに、別の型式を並べて迷わせないため
+  // 綴りの合う型式があるときに足さないのは、打った綴りどおりの型式が登録にあるのに、別の型式を並べて迷わせないため。
+  // 短い入力（「SC」）でも足さない（D120 追記43。判定は lookupExtraLetter の中）
   const extra = same.length ? [] : lookupExtraLetter(S.q).filter((d) => !byModel.includes(d));
   const byModelAll = [...byModel, ...extra];
   // 型式名で0件のときに限ってシリーズ名で探す（lookupSeries の JSDoc）。英字が1文字多い型式は型式名の一致として数える

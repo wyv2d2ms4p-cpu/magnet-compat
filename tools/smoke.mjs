@@ -329,7 +329,7 @@ check('入力が変わると、前の曖昧一致の一覧と「見つかりま�
  * 件数を直書きすると、data が増えたときに検査だけが古い数を期待する。入力が上限以下しか
  * 当たらなくなったら、切る経路を見ていないので NG にする（0件・少件数で通る検査にしない）。
  */
-const { normLoose: smokeNormLoose, normSpelling: smokeNormSpelling } = await import(pathToFileURL(join(ROOT, 'src', 'core', 'util.mjs')).href);
+const { normLoose: smokeNormLoose, normSpelling: smokeNormSpelling, EXTRA_LETTER_MIN_LEN: SMOKE_EXTRA_MIN } = await import(pathToFileURL(join(ROOT, 'src', 'core', 'util.mjs')).href);
 const { readFileSync: readAllData, readdirSync: listDataDir } = await import('node:fs');
 const allConfirmed = listDataDir(join(ROOT, 'data')).filter((f) => f.endsWith('.json'))
   .flatMap((f) => JSON.parse(readAllData(join(ROOT, 'data', f), 'utf8')))
@@ -340,8 +340,9 @@ function expectedHits(q) {
   const hits = exact.length ? exact : allConfirmed.filter((d) => smokeNormLoose(d.model).includes(k));
   // 小数点まで綴りの合う型式が無いときは、英字が1文字だけ多い型式も一覧に足す（D120 追記34）。
   // アプリの oneExtraLetter とは別に、「1文字の英字を除くと入力と同じ綴り」を素直に書いて数える
+  // 短い入力では足さない（D120 追記43）。下限の値はアプリと同じ定数を使う（検査に直書きすると二重管理になる）
   const s = smokeNormSpelling(q);
-  if (hits.some((d) => smokeNormSpelling(d.model) === s)) return hits.length;
+  if (hits.some((d) => smokeNormSpelling(d.model) === s) || k.length < SMOKE_EXTRA_MIN) return hits.length;
   const extra = allConfirmed.filter((d) => {
     const m = smokeNormSpelling(d.model);
     return !hits.includes(d) && m.length === s.length + 1
@@ -2218,9 +2219,10 @@ const invCount = await page.$eval('[data-act="cat"][data-v="inverter"] .cnt', (e
 // 旧機種 FR-V500(L) が34件（同 165H）、FR-A200E が30件（同 164C）、FR-Z200 が18件（同 193）
 // 旧機種 FR-F500J が18件（同 107C）、FR-E700-NF が18件（セールスとサービス No.853）、FR-E700-NC とその後継 FR-E800-NC が10件ずつ（同 No.856）
 // 旧機種 FR-V200E が24件（同 117B）、FR-Z200 の保留を解いた3件（同 193。D120 追記34）
+// 旧機種 FR-A100・FR-A100E が28件ずつ（同 125 の表の括弧書き「FR-A120(E)」を2形名に読む。D120 追記48）
 // 富士電機の旧形と代替（置き換え形式一覧・仕様ページ。D120 追記29）の数は、表の書き写しから取る
 const { FUJI_ADDED, FUJI_OLD, FUJI_RATINGS, FUJI_G2P } = await import('./fuji-inverter-tables.mjs');
-const INV_TOTAL = 741 + FUJI_ADDED.old + FUJI_ADDED.current;
+const INV_TOTAL = 797 + FUJI_ADDED.old + FUJI_ADDED.current;
 check(`インバータが実在確認済み${INV_TOTAL}件で表示される`, invCount === INV_TOTAL, `実際 ${invCount}件`);
 check('インバータで「データが未登録」と出ない', !(await page.textContent('#app')).includes('実在確認済みのデータが未登録'));
 
@@ -2276,16 +2278,17 @@ const INV_OLDER_RE = /^FR-(F5[24]0-(\d\.\d+|[1-5]\d(\.5)?)K|F5[24]0L-(7\d|9\d|\d
  * FR-Z240 は置換え資料に載る容量が飛び飛びなので、容量を1つずつ書く。7.5K・15K・55K は小数点違いの相手（75K・1.5K・5.5K）が表に無く、
  * 以前は保留していたが、D120 追記34（小数点の位置が入力と違う型式は確定させずに一覧で選ばせる）で登録した。
  * FR-V200E（BCN-C21002-117B）は 1.5K〜45K の12容量ずつで、E は容量記号の前に付く。
+ * FR-A100(E)（BCN-C21002-125）は 0.75K〜55K の14容量ずつで、表の「FR-A120(E)」を E の無い形名と付く形名の両方に読む（D120 追記48）。
  */
-const invVAZ = invModels.filter((m) => /^FR-(V5|V2|A2|Z2)/.test(m));
-const INV_VAZ_RE = /^FR-(V5[24]0-(1\.5|2\.2|3\.7|5\.5|7\.5|11|15|18\.5|22|30|37|45|55)K|V520L-75K|V540L-(75|90|110|132|160|200|250)K|A2[24]0E-(0\.4|0\.75|1\.5|2\.2|3\.7|5\.5|7\.5|11|15|18\.5|22|30|37|45|55)K|Z220-(0\.4|0\.75|1\.5|2\.2|3\.7|5\.5|7\.5|11|15|22|30|37|45|55)K|Z240-(2\.2|3\.7|7\.5|15|22|37|55)K|V2[24]0E-(1\.5|2\.2|3\.7|5\.5|7\.5|11|15|18\.5|22|30|37|45)K)$/;
+const invVAZ = invModels.filter((m) => /^FR-(V5|V2|A2|Z2|A1)/.test(m));
+const INV_VAZ_RE = /^FR-(V5[24]0-(1\.5|2\.2|3\.7|5\.5|7\.5|11|15|18\.5|22|30|37|45|55)K|V520L-75K|V540L-(75|90|110|132|160|200|250)K|A2[24]0E-(0\.4|0\.75|1\.5|2\.2|3\.7|5\.5|7\.5|11|15|18\.5|22|30|37|45|55)K|Z220-(0\.4|0\.75|1\.5|2\.2|3\.7|5\.5|7\.5|11|15|22|30|37|45|55)K|Z240-(2\.2|3\.7|7\.5|15|22|37|55)K|V2[24]0E-(1\.5|2\.2|3\.7|5\.5|7\.5|11|15|18\.5|22|30|37|45)K|A1[24]0E?-(0\.75|1\.5|2\.2|3\.7|5\.5|7\.5|11|15|18\.5|22|30|37|45|55)K)$/;
 /** 富士電機は形名を1件ずつ表の書き写しと突き合わせる。写真から登録した G2 の2件は写真の8件の側で数える */
 const fujiTable = [...FUJI_OLD, ...FUJI_RATINGS, ...FUJI_G2P].map((r) => r[0]).filter((m) => !PHOTO_INVERTERS.includes(m));
 const fujiModels = invModels.filter((m) => fujiTable.includes(m));
 const otherInv = invModels.filter((m) => !fujiTable.includes(m) && !/^FR-E[578]/.test(m) && !/^FR-[AD][78]/.test(m) && !/^FR-(F[78]|S5|A5)/.test(m) && !invOlder.includes(m) && !invVAZ.includes(m) && !f500jModels.includes(m));
-check('公式形名で登録されている（FR-E800 は末尾 -1 まで／FR-D800 は末尾の3桁の定格電流コードまで／FR-E700・D700・A700・A800 は容量記号まで／FR-F700PJ は容量記号とフィルタパック付の F まで／FR-A500(L)・E500・S500(E)・F700(P)・F800・F500(L)・F500J・A024・Z024・V200E・V500(L)・A200E・Z200 は容量記号まで／FR-E700-NF・-NC、FR-E800-NC は通信の記号まで／FR-U100 は機能・保護構造の記号まで／写真の8件は銘板どおり／富士電機は置き換え形式一覧・仕様ページの綴りどおり）',
+check('公式形名で登録されている（FR-E800 は末尾 -1 まで／FR-D800 は末尾の3桁の定格電流コードまで／FR-E700・D700・A700・A800 は容量記号まで／FR-F700PJ は容量記号とフィルタパック付の F まで／FR-A500(L)・E500・S500(E)・F700(P)・F800・F500(L)・F500J・A024・Z024・V200E・V500(L)・A100(E)・A200E・Z200 は容量記号まで／FR-E700-NF・-NC、FR-E800-NC は通信の記号まで／FR-U100 は機能・保護構造の記号まで／写真の8件は銘板どおり／富士電機は置き換え形式一覧・仕様ページの綴りどおり）',
   invModels.length === INV_TOTAL && fujiModels.length === fujiTable.length && new Set(fujiTable).size === FUJI_ADDED.old + FUJI_ADDED.current
-  && invVAZ.length === 109 && invVAZ.every((m) => INV_VAZ_RE.test(m))
+  && invVAZ.length === 165 && invVAZ.every((m) => INV_VAZ_RE.test(m))
   && netModels.length === 38 && netModels.every((m) => INV_NET_RE.test(m))
   && f500jModels.length === 18 && f500jModels.every((m) => /^FR-F5[24]0J-(0\.4|0\.75|1\.5|2\.2|3\.7|5\.5|7\.5|11|15)K$/.test(m))
   && invOlder.length === 96 && invOlder.every((m) => INV_OLDER_RE.test(m))
@@ -2337,8 +2340,8 @@ check('FR-F500(L)・FR-A024/A044・FR-Z024・FR-U100 の電圧クラス別の機
   [[/^FR-F520-/, 14], [/^FR-F520L-/, 3], [/^FR-F540-/, 14], [/^FR-F540L-/, 8], [/^FR-A024-/, 7], [/^FR-A044-/, 5], [/^FR-Z024-/, 7],
     [/^FR-U120-/, 25], [/^FR-U120S-/, 8], [/^FR-U110W-/, 6]].every(([re, n]) => invByClass(re) === n),
   invOlder.join(' '));
-check('FR-V200E・FR-V500(L)・FR-A200E・FR-Z200 の電圧クラス別の機種数が、置換え資料の表と一致する（FR-Z240 の保留3件は D120 追記34 で登録した）',
-  [[/^FR-V220E-/, 12], [/^FR-V240E-/, 12], [/^FR-V520-/, 13], [/^FR-V520L-/, 1], [/^FR-V540-/, 13], [/^FR-V540L-/, 7], [/^FR-A220E-/, 15], [/^FR-A240E-/, 15], [/^FR-Z220-/, 14], [/^FR-Z240-/, 7]].every(([re, n]) => invByClass(re) === n),
+check('FR-V200E・FR-V500(L)・FR-A100(E)・FR-A200E・FR-Z200 の電圧クラス別の機種数が、置換え資料の表と一致する（FR-Z240 の保留3件は D120 追記34 で登録した。FR-A100(E) は表の1行を E の有無の2形名に読む。追記48）',
+  [[/^FR-A120-/, 14], [/^FR-A120E-/, 14], [/^FR-A140-/, 14], [/^FR-A140E-/, 14], [/^FR-V220E-/, 12], [/^FR-V240E-/, 12], [/^FR-V520-/, 13], [/^FR-V520L-/, 1], [/^FR-V540-/, 13], [/^FR-V540L-/, 7], [/^FR-A220E-/, 15], [/^FR-A240E-/, 15], [/^FR-Z220-/, 14], [/^FR-Z240-/, 7]].every(([re, n]) => invByClass(re) === n),
   invVAZ.join(' '));
 check('FR-F500J・FR-E700-NF・FR-E700-NC・FR-E800-NC の電圧クラス別の機種数が、資料の表から保留を除いた数と一致する',
   [[/^FR-F520J-/, 9], [/^FR-F540J-/, 9], [/^FR-E720-.*KNF$/, 9], [/^FR-E740-.*KNF$/, 9], [/^FR-E720-.*KNC$/, 6], [/^FR-E740-.*KNC$/, 4],
@@ -3513,6 +3516,69 @@ check(`綴りの合う型式がある「${E820_Q}」では、英字が1文字多
     && !e820.some((r) => r.why === '入力より英字が1文字多い') && !(await gsearchText()).includes('登録にありません'),
   `前提 ${e820Pre} / ${e820.map((r) => `${r.model}［${r.why}］`).join(' | ') || '一覧が無い'}`);
 
+/*
+ * 短い入力では英字が1文字多い型式を足さない（D120 追記43。依頼者「SC を打っても SLC が出ないようにして下さい」）。
+ * 下限の両側を1つずつ見る。足さない側は「SC」（記号を除いて2文字）、足す側は追記34 の例「FR-V520-75K」（9文字）。
+ *
+ * 「SC」は一部一致が20件を超えて一覧が切られるので、行に SLC が無いことだけでは、足したうえで切られた場合と
+ * 見分けられない。件数の文の総数が一部一致だけの数（data で数える。英字1文字多いを含めない）と合うことも見る。
+ * 前提（SLC が登録にあり、SC から英字1文字多い綴りで、SC と綴りの合う型式が無い）は data で確かめ、崩れたら NG にする。
+ * 前提が崩れると、この入力では足さない理由が長さ以外になり、下限を見ていない検査になる。
+ */
+const SHORT_Q = 'SC';
+const shortSpell = smokeNormSpelling(SHORT_Q);
+const shortPartial = allConfirmed.filter((d) => smokeNormLoose(d.model).includes(smokeNormLoose(SHORT_Q)));
+const shortPre = smokeModels.has('SLC') && smokeNormSpelling('SLC').replace('l', '') === shortSpell
+  && !allConfirmed.some((d) => smokeNormSpelling(d.model) === shortSpell) && shortPartial.length > 0
+  && !shortPartial.some((d) => d.model === 'SLC');
+await gotoCategory('contactor');
+await search(SHORT_Q);
+const shortRows = await whyRows();
+const shortText = (await gsearchText()).replace(/\s+/g, ' ');
+check(`記号を除いて2文字の「${SHORT_Q}」では、英字が1文字多い SLC（登録あり）を一覧に足さない（件数の文は一部一致だけの ${shortPartial.length} 件で、「入力より英字が1文字多い」の行も見出しも出さない）`,
+  shortPre && !shortRows.some((r) => r.model === 'SLC' || r.why === '入力より英字が1文字多い')
+    && shortText.includes(`入力を型式名に含む型式が ${shortPartial.length} 件あります`)
+    && !shortText.includes('入力より英字が1文字多い型式'),
+  `前提 ${shortPre} / 一覧 ${shortRows.length}行 / 文: ${shortText.slice(0, 160)}`);
+// 足す側。上の「FR-V520-75K」の検査と同じ一覧を、下限の側から名前で言う（下限を上げすぎて 9文字で足さなくなると落ちる）
+check(`記号を除いて${smokeNormLoose('FR-V520-75K').length}文字の「FR-V520-75K」では、英字が1文字多い FR-V520L-75K を一覧に足す（短い入力で足さない下限より長い）`,
+  v520Pre && v520.some((r) => r.model === 'FR-V520L-75K' && r.why === '入力より英字が1文字多い'),
+  v520.map((r) => `${r.model}［${r.why}］`).join(' | ') || '一覧が無い');
+
+/*
+ * 下限そのもの（4）を固定する。上の2つは 2文字と9文字なので、下限を 3〜9 のどれに変えても通る。
+ * 3文字の「S65」は足さず、4文字の「S125」は足すことを見る。値を変えるなら、依頼者の確認を受けてここを直す。
+ *
+ * どちらも、英字が1文字多い型式が登録にあり（S-N65 など・S-N125）、入力と綴りの合う型式が無く、一部一致が
+ * 足す型式の他に無い入力を選んだ。一部一致が多いと一覧が20行で切られ、足したかどうかが行に出ないため。
+ * 前提は data で数え、崩れたら NG にする（足さない理由が長さ以外になると、下限を見ていない検査になる）。
+ * 足す型式の数え方は expectedHits と同じく「英字を1文字除くと入力と同じ綴り」を素直に書く（アプリの関数を使わない）。
+ */
+function extraLetterModels(q) {
+  const s = smokeNormSpelling(q);
+  return allConfirmed.filter((d) => {
+    const m = smokeNormSpelling(d.model);
+    return m.length === s.length + 1 && [...m].some((c, i) => /[a-z]/.test(c) && m.slice(0, i) + m.slice(i + 1) === s);
+  }).map((d) => d.model);
+}
+for (const [q, len, shouldAdd] of [['S65', 3, false], ['S125', 4, true]]) {
+  const extras = extraLetterModels(q);
+  const partial = allConfirmed.filter((d) => smokeNormLoose(d.model).includes(smokeNormLoose(q)) && !extras.includes(d.model));
+  const pre = smokeNormLoose(q).length === len && extras.length > 0 && partial.length === 0
+    && !allConfirmed.some((d) => smokeNormSpelling(d.model) === smokeNormSpelling(q));
+  await gotoCategory('contactor');
+  await search(q);
+  const rows = await whyRows();
+  const added = rows.filter((r) => extras.includes(r.model) && r.why === '入力より英字が1文字多い');
+  check(shouldAdd
+    ? `記号を除いて${len}文字の「${q}」（下限ちょうど）では、英字が1文字多い ${extras.join('・')}（登録あり）を一覧に足し、②へは直行しない`
+    : `記号を除いて${len}文字の「${q}」（下限より1文字短い）では、英字が1文字多い ${extras.join('・')}（登録あり）を一覧に足さない`,
+  pre && (shouldAdd
+    ? added.length === extras.length && rows.length === extras.length && (await page.$('.model.big')) === null
+    : !rows.some((r) => extras.includes(r.model) || r.why === '入力より英字が1文字多い')),
+  `前提 ${pre}（足す型式 ${extras.join(',') || '無し'}・一部一致 ${partial.length}件） / ${rows.map((r) => `${r.model}［${r.why}］`).join(' | ') || '一覧が無い'}`);
+}
+
 // 一部一致で小数点の位置も違う1件（「FR-V520-75」→ FR-V520-7.5K）は、その旨を行に添え、見出しは「入力を型式名に含む型式」
 const PDEC_Q = 'FR-V520-75';
 const pdecHits = allConfirmed.filter((d) => smokeNormLoose(d.model).includes(smokeNormLoose(PDEC_Q)));
@@ -4222,6 +4288,8 @@ check('寸法未確認なら外形図を描かず理由を明示する', noSvg &
     { model: 'FR-E740-1.5KNF', docNo: 'セールスとサービス No.853' },
     { model: 'FR-E720-2.2KNC', docNo: 'セールスとサービス No.856' },
     { model: 'FR-V220E-1.5K', docNo: 'BCN-C21002-117B' },
+    { model: 'FR-A120-1.5K', docNo: 'BCN-C21002-125' },
+    { model: 'FR-A140E-15K', docNo: 'BCN-C21002-125' },
     { model: 'FR-V520-1.5K', docNo: 'BCN-C21002-165H' },
     { model: 'FR-A220E-7.5K', docNo: 'BCN-C21002-164C' },
     { model: 'FR-Z220-7.5K', docNo: 'BCN-C21002-193' },
