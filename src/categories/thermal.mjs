@@ -1,4 +1,4 @@
-/** サーマルリレー。整定電流の調整範囲の重なりで候補を絞る。 */
+/** サーマルリレー。整定電流の調整範囲の重なりで候補を絞り、トリップクラスが両方にあって違う組は外す（D122）。 */
 import { registerCategory } from '../core/registry.mjs';
 import { rangeOverlap, preferTrue, ascending } from '../core/compat.mjs';
 import { evidenceRank } from '../core/evidence.mjs';
@@ -27,6 +27,42 @@ function fitLevel(a, m) {
   return { level: 'ng', text: '取付穴が異なるため接触器も交換が必要', shared: [] };
 }
 
+/**
+ * 登録してよいトリップクラスの綴り（設計 D122・`docs/design-common-alternates.md` 11-2）。
+ *
+ * 閉じた一覧にするのは、`"クラス20"`・`"Class20"`・数値の `20` のような書式違いが、比べるときに黙って
+ * 「別のクラス」になり、候補が消えるのを防ぐため（`verify-data` がこの一覧で NG にする）。
+ * 一覧は依頼者の決定（D120 追記47）が例に挙げた 10・20・30 から始めた。規格の区分を記憶で書き写さず、
+ * ほかのクラスが書かれた資料で登録するときに、その資料を出典として足す。
+ */
+export const TRIP_CLASSES = ['10', '20', '30'];
+
+/**
+ * トリップクラスの比べ方（D120 追記47・設計 D122 11-3）。
+ *
+ * - `differ` … 両方にあって違う。`gate` が候補から外す
+ * - `same`   … 両方にあって同じ
+ * - `unknown`… 片方だけが持つ。公式の値が無いのに「同じ」とみなさないので、カードで「クラスを確かめる」と言う
+ * - `none`   … 両方に無い。クラスの情報がどちらにも無く、クラスを登録する前と同じ前提で比べているので、
+ *              画面を変えない（既存のサーマルどうしの組がこれ。注意を出すと今の全部の候補のカードが変わる）
+ *
+ * 大小は比べない。クラスの数字の大小を「良い・悪い」と読ませないため。
+ */
+export function tripClassDiff(a, m) {
+  const ca = a.specs?.tripClass;
+  const cm = m.specs?.tripClass;
+  if (ca == null && cm == null) return { level: 'none' };
+  if (ca == null || cm == null) {
+    const side = (v) => (v == null ? 'トリップクラスの登録がありません' : `クラス${v}`);
+    return {
+      level: 'unknown',
+      text: `基準は${side(cm)}、候補は${side(ca)}。登録が無いので同じクラスとはみなしていません。銘板・カタログでクラスを確かめる。`,
+    };
+  }
+  if (ca === cm) return { level: 'same', text: `クラス${ca} 同一` };
+  return { level: 'differ', text: `クラス${cm}→クラス${ca}` };
+}
+
 const PROTECT_ORDER = { same: 0, up: 1, diff: 2, down: 3 };
 const FIT_ORDER = { ok: 0, warn: 1, ng: 2 };
 
@@ -52,6 +88,9 @@ registerCategory({
    */
   primaryStanding: () => null,
   gate(a, m) {
+    // クラスの違う組は、後継の素通しより先に外す（D120 追記47 に後継の例外が無いため。設計 D122 11-4）。
+    // 後継の型式名は②の注意書きと「後継品」の欄が successorId から出すので、ここで外しても消えない
+    if (tripClassDiff(a, m).level === 'differ') return false;
     if (a.id === m.successorId) return true;
     // 保護方式が違っても候補には出す（バッジで明示し、順位で落とす）
     return rangeOverlap(a.specs?.setRangeA, m.specs?.setRangeA) >= OVERLAP_THRESHOLD;
@@ -61,6 +100,7 @@ registerCategory({
       overlap: rangeOverlap(a.specs?.setRangeA, m.specs?.setRangeA),
       protectDiff: protectDiff(a, m),
       fitLevel: fitLevel(a, m),
+      tripClassDiff: tripClassDiff(a, m),
     };
   },
   rank(a, b) {
@@ -86,6 +126,8 @@ registerCategory({
       { label: '保護方式', value: d.specs?.protect === '2E' ? '2E（過負荷＋欠相）' : d.specs?.protect === '1E' ? '1E（過負荷）' : '―' },
       { label: '取付可能な接触器', value: (d.specs?.mountsOn || []).join(' / ') || '―' },
       { label: '単独取付アダプタ', value: d.specs?.standalone || '―' },
+      // 値を持つ型式だけに出す。持たない既存の型式の確認画面を変えないため（設計 D122 11-2）
+      ...(d.specs?.tripClass ? [{ label: 'トリップクラス', value: `クラス${d.specs.tripClass}` }] : []),
     ];
   },
   detailPanels(m, c) {
@@ -103,6 +145,11 @@ registerCategory({
         title: '取付適合',
         body: c.fitLevel.text,
       });
+    }
+    // 並び順（rank）はクラスを見ない。同じクラスの候補を分からない候補より先に並べるかは決まっていない（設計 D122 11-6 の3）
+    const tc = c.tripClassDiff;
+    if (tc && (tc.level === 'same' || tc.level === 'unknown')) {
+      panels.push({ tone: tc.level === 'same' ? 'ok' : 'warn', title: 'トリップクラス', body: tc.text });
     }
     return panels;
   },
