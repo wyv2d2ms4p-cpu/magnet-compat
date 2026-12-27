@@ -37,12 +37,12 @@ import { fileURLToPath } from 'node:url';
 
 import { loadDevices, devicesOf, store } from '../src/core/store.mjs';
 import { getCategory, primarySpec, distinguishingSpec } from '../src/core/registry.mjs';
-import { computeCompatibles, withinWindow } from '../src/core/compat.mjs';
+import { computeCompatibles, withinWindow, rangeOverlap, isSeriesScope } from '../src/core/compat.mjs';
 import { num, normLoose } from '../src/core/util.mjs';
 import { inverterMatchCount, servoSupplyPhases } from '../src/categories/drive.mjs';
 import '../src/categories/sensors.mjs';
 import { comparedQuantity } from '../src/categories/contactor.mjs';
-import '../src/categories/thermal.mjs';
+import { OVERLAP_THRESHOLD } from '../src/categories/thermal.mjs';
 import { FUJI_ADDED, FUJI_G2P, FUJI_P, FUJI_RATINGS } from './fuji-inverter-tables.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -126,7 +126,7 @@ const nameplateOnly = current.filter((d) => NAMEPLATE_ONLY.includes(d.model));
 const rated = current.filter((d) => !NAMEPLATE_ONLY.includes(d.model) && !f800.includes(d) && !g2p.includes(d) && !e800nc.includes(d));
 
 check(`現行品の内訳が FR-E800 40件・FR-D800 30件・FR-A800 41件・FR-F800 41件・FR-E800-NC 10件・写真の FRENIC-MEGA G2 2件・富士電機の表の代替 ${FUJI_ADDED.current}件・VF5100H 2件・VS-616G5 1件・銘板の容量だけの2件で、FR-F800・FR-E800-NC・FRENIC-MEGA G2P と銘板の容量だけの型式を除く全件が定格出力電流と定格容量を持つ`,
-  all.length === 741 + FUJI_ADDED.old + FUJI_ADDED.current && current.length === 169 + FUJI_ADDED.current && f800.length === 41 && e800nc.length === 10 && e800.length === 40 && d800.length === 30 && a800.length === 41 && ['FRN0.75G2S-4J', 'FRN7.5G2S-4J'].every((m) => byModel.has(m)) && vf5100h.length === 2 && vs616g5.length === 1
+  all.length === 797 + FUJI_ADDED.old + FUJI_ADDED.current && current.length === 169 + FUJI_ADDED.current && f800.length === 41 && e800nc.length === 10 && e800.length === 40 && d800.length === 30 && a800.length === 41 && ['FRN0.75G2S-4J', 'FRN7.5G2S-4J'].every((m) => byModel.has(m)) && vf5100h.length === 2 && vs616g5.length === 1
   && nameplateOnly.length === 2
   && rated.length === 116 + FUJI_ADDED.current - FUJI_G2P.length && g2p.length === FUJI_G2P.length && rated.every((d) => hasSpec(d, 'ratedCurrentA') && hasSpec(d, 'ratedCapacityKVA')),
   `全 ${all.length} / 現行 ${current.length} / E800 ${e800.length} / D800 ${d800.length} / A800 ${a800.length} / F800 ${f800.length} / E800-NC ${e800nc.length} / G2 ${g2.length} / VF5100H ${vf5100h.length} / VS-616G5 ${vs616g5.length} / 銘板の容量だけ ${nameplateOnly.length} / 欠け `
@@ -177,7 +177,7 @@ check('CIMR-G5A4015 の note にアタッチメントの手配コード EZZ08677
 /**
  * 旧機種は置換え資料からしか起こせない。FR-E700 の30件は資料（BCN-C21002-214C）に容量の欄があり、
  * FR-A044-0.4K（BCN-C21002-225）は欄が無い（D107）。FR-D700 の30件・FR-A700 の41件・FR-F700PJ の36件も置換え資料に容量の欄は無いが、
- * 容量を形名の容量記号から取ると依頼者が決めた（D120 追記5）。FR-A500・FR-E500・FR-S500 の101件、FR-F700・FR-F700P の82件も同じ扱い（同 追記11）。FR-A200E の30件・FR-Z200 の21件も同じ（同 追記30）。
+ * 容量を形名の容量記号から取ると依頼者が決めた（D120 追記5）。FR-A500・FR-E500・FR-S500 の101件、FR-F700・FR-F700P の82件も同じ扱い（同 追記11）。FR-A200E の30件・FR-Z200 の21件も同じ（同 追記30）。FR-A100 の28件・FR-A100E の28件も同じ（同 追記38・48）。
  * どれも定格出力電流・定格容量は資料に無い。決定に入っていない FR-A024/A044・FR-Z024・FR-U100 は容量を持たないままで、
  * 容量入りの compatKey が付くと、持たないはずの容量が別の口から入るので、キーごと無いことも見る。
  * FR-F500(L) も決定に入っていないが、置換え資料 BCN-C21002-173D p.38 の表に「容量」の欄があるので、その値を持つ。
@@ -195,9 +195,9 @@ const v200e = legacy.filter((d) => d.series === 'FREQROL-V200E');
 const f500j = legacy.filter((d) => d.series === 'FREQROL-F500J');
 const e700net = legacy.filter((d) => ['FREQROL-E700-NF', 'FREQROL-E700-NC'].includes(d.series));
 const inv500 = legacy.filter((d) => ['FREQROL-A500', 'FREQROL-A500L', 'FREQROL-E500', 'FREQROL-S500', 'FREQROL-S500E'].includes(d.series));
-const kwFromName = [...legacy.filter((d) => ['FREQROL-D700', 'FREQROL-A700', 'FREQROL-F700PJ', 'FREQROL-F700', 'FREQROL-F700P', 'FREQROL-A200E', 'FREQROL-Z200'].includes(d.series)), ...inv500];
-check(`旧機種 ${572 + FUJI_ADDED.old}件（三菱電機 572・富士電機 ${FUJI_ADDED.old}）は定格出力電流・定格容量をキーごと持たない。適用モータ容量は富士電機の全件と FR-E700 30件・FR-D700 30件・FR-A700 41件・FR-F700PJ 36件・FR-A500(L) 39件・FR-E500 20件・FR-S500(E) 42件・FR-F700 41件・FR-F700P 41件・FR-F500(L) 39件・FR-F500J 18件・FR-E700-NF 18件・FR-E700-NC 10件・FR-V200E 24件・FR-V500(L) 34件・FR-A200E 30件・FR-Z200 21件が持ち、FR-A024/A044 12件・FR-Z024 7件・FR-U100 39件は compatKey とも持たない（D107・D120 追記5・11・29・30）`,
-  legacy.length === 572 + FUJI_ADDED.old && fujiOld.length === FUJI_ADDED.old && e700.length === 30 && noKwSource.length === 58 && f500.length === 39 && f500j.length === 18 && e700net.length === 28 && v200e.length === 24 && v500.length === 34 && inv500.length === 101 && kwFromName.length === 341
+const kwFromName = [...legacy.filter((d) => ['FREQROL-D700', 'FREQROL-A700', 'FREQROL-F700PJ', 'FREQROL-F700', 'FREQROL-F700P', 'FREQROL-A200E', 'FREQROL-Z200', 'FREQROL-A100', 'FREQROL-A100E'].includes(d.series)), ...inv500];
+check(`旧機種 ${628 + FUJI_ADDED.old}件（三菱電機 628・富士電機 ${FUJI_ADDED.old}）は定格出力電流・定格容量をキーごと持たない。適用モータ容量は富士電機の全件と FR-E700 30件・FR-D700 30件・FR-A700 41件・FR-F700PJ 36件・FR-A500(L) 39件・FR-E500 20件・FR-S500(E) 42件・FR-F700 41件・FR-F700P 41件・FR-F500(L) 39件・FR-F500J 18件・FR-E700-NF 18件・FR-E700-NC 10件・FR-V200E 24件・FR-V500(L) 34件・FR-A200E 30件・FR-Z200 21件・FR-A100 28件・FR-A100E 28件が持ち、FR-A024/A044 12件・FR-Z024 7件・FR-U100 39件は compatKey とも持たない（D107・D120 追記5・11・29・30・38・48）`,
+  legacy.length === 628 + FUJI_ADDED.old && fujiOld.length === FUJI_ADDED.old && e700.length === 30 && noKwSource.length === 58 && f500.length === 39 && f500j.length === 18 && e700net.length === 28 && v200e.length === 24 && v500.length === 34 && inv500.length === 101 && kwFromName.length === 397
   && legacy.every((d) => !('ratedCurrentA' in (d.specs ?? {})) && !('ratedCapacityKVA' in (d.specs ?? {})))
   && [...e700, ...kwFromName, ...f500, ...f500j, ...e700net, ...v200e, ...v500, ...fujiOld].every((d) => hasSpec(d, 'ratedPowerKW')) && noKwSource.every((d) => !('ratedPowerKW' in d.specs) && !('compatKey' in d)),
   `旧機種 ${legacy.length} / E700 ${e700.length} / A024・Z024・U100 ${noKwSource.length} / F500 ${f500.length} / F500J ${f500j.length} / E700-NF・-NC ${e700net.length} / V200E ${v200e.length} / V500 ${v500.length} / 500系 ${inv500.length} / 形名から ${kwFromName.length} / 違反 `
@@ -1037,6 +1037,71 @@ const V200E_TABLE = [
     }).map(([from]) => `${from}: 取付け・容量・定格電流の note・その先の後継の案内のどれかが表と合わない`)];
   check('三菱 FR-V200E の置換え表（BCN-C21002-117B）24 機種とデータが両向きで一致し、取付互換アタッチメントも表どおりで、容量と note の定格電流は同 p.3 の表どおり（後継は1ランク上で、同じ容量の FR-A700 では電流が足りない）。代替の FR-A700 も生産終了であることとその先の FR-A800 を note が言い、FR-A700 の後継は発売中の FR-A800',
     V200E_TABLE.length === 24 && new Set(V200E_TABLE.map((r) => r[0])).size === 24 && V200E_TABLE.filter((r) => /^FR-A?A5?AT/.test(r[2])).length === 15 && bad.length === 0, bad.slice(0, 5).join(' / '));
+}
+
+/* ---- 3j. 三菱 FR-A100(E) → FR-F700（D120 順番表36・追記38・48） ---- */
+
+/**
+ * 置換え資料 BCN-C21002-125 p.2「１．寸法」【インバータ単体の場合】の書き写し [既設（表の綴り）, 置換え, 取付け寸法・取付け互換アタッチメントの欄]。
+ * 表の「FR-A120(E)-0.75K」は、E の無い FR-A100 と E の付く FR-A100E の2形名として両方登録した（依頼者の決定。追記48）。
+ * 書き写しは表の綴りのまま持ち、2形名への展開はここでする。展開した側だけを書き写すと、片方の系列を落としても表と食い違わない。
+ * 容量は形名の容量記号から（追記38）。FR-A100 と FR-A100E は生産終了の時期が違う（生産終了品の表の別の行。A100E は「セールスとサービス No.148」）ので、
+ * note の時期が系列ごとに分かれていて、取り違えていないことを見る。
+ * 代替の FR-F700 も生産終了（後継は FR-F800）で、FR-V200E・FR-F500J と同じ2段になる。
+ */
+const A100_TABLE = [
+  ['FR-A120(E)-0.75K', 'FR-F720-0.75K', 'FR-A5AT01'], ['FR-A120(E)-1.5K', 'FR-F720-1.5K', 'FR-A5AT02'], ['FR-A120(E)-2.2K', 'FR-F720-2.2K', 'FR-A5AT02'],
+  ['FR-A120(E)-3.7K', 'FR-F720-3.7K', 'FR-A5AT02'], ['FR-A120(E)-5.5K', 'FR-F720-5.5K', 'FR-A5AT03'], ['FR-A120(E)-7.5K', 'FR-F720-7.5K', 'FR-A5AT03'],
+  ['FR-A120(E)-11K', 'FR-F720-11K', 'FR-A5AT03'], ['FR-A120(E)-15K', 'FR-F720-15K', 'FR-AAT24'], ['FR-A120(E)-18.5K', 'FR-F720-18.5K', '同一寸法'],
+  ['FR-A120(E)-22K', 'FR-F720-22K', 'FR-A5AT04'], ['FR-A120(E)-30K', 'FR-F720-30K', 'FR-A5AT04'], ['FR-A120(E)-37K', 'FR-F720-37K', '同一寸法'],
+  ['FR-A120(E)-45K', 'FR-F720-45K', '同一寸法'], ['FR-A120(E)-55K', 'FR-F720-55K', 'FR-A5AT05'],
+  ['FR-A140(E)-0.75K', 'FR-F740-0.75K', 'FR-A5AT02'], ['FR-A140(E)-1.5K', 'FR-F740-1.5K', 'FR-A5AT02'], ['FR-A140(E)-2.2K', 'FR-F740-2.2K', 'FR-A5AT02'],
+  ['FR-A140(E)-3.7K', 'FR-F740-3.7K', 'FR-A5AT02'], ['FR-A140(E)-5.5K', 'FR-F740-5.5K', 'FR-A5AT03'], ['FR-A140(E)-7.5K', 'FR-F740-7.5K', 'FR-A5AT03'],
+  ['FR-A140(E)-11K', 'FR-F740-11K', 'FR-A5AT03'], ['FR-A140(E)-15K', 'FR-F740-15K', 'FR-AAT24'], ['FR-A140(E)-18.5K', 'FR-F740-18.5K', 'FR-AAT24'],
+  ['FR-A140(E)-22K', 'FR-F740-22K', 'FR-A5AT04'], ['FR-A140(E)-30K', 'FR-F740-30K', 'FR-AAT27'], ['FR-A140(E)-37K', 'FR-F740-37K', 'FR-AAT23'],
+  ['FR-A140(E)-45K', 'FR-F740-45K', '同一寸法'], ['FR-A140(E)-55K', 'FR-F740-55K', 'FR-A5AT05'],
+];
+{
+  /** 系列ごとの生産終了の時期の書き方。相手の系列の時期が紛れ込んでいないことも見る */
+  const WHEN = {
+    'FREQROL-A100': { e: '', says: '生産終了は 1996年4月、修理・部品供給の対応は 2003年4月', row: '「FREQROL-A100」の行' },
+    'FREQROL-A100E': { e: 'E', says: '生産中止は 2000年9月末日、修理・部品供給は 2007年9月末日受付分まで（三菱電機「セールスとサービス No.148」', row: '「FREQROL-A100E」の行' },
+  };
+  const kwOfName = (m) => Number(/-([\d.]+)K$/.exec(m)?.[1]);
+  const bad = [];
+  for (const [series, { e, says, row }] of Object.entries(WHEN)) {
+    const other = Object.entries(WHEN).find(([s]) => s !== series)[1];
+    const table = A100_TABLE.map(([tbl, to, fit]) => [tbl.replace('(E)', e), to, fit, tbl]);
+    bad.push(...replacedBad(table), ...seriesDiff(series, table.map((r) => r[0])),
+      ...table.filter(([from, to, fit, tbl]) => {
+        const d = byModel.get(from);
+        const next = store.byId.get(byModel.get(to)?.successorId);
+        const part = /^FR-A?A5?AT\d+$/.test(fit) ? fit : undefined;
+        return !(d && d.replacementNote?.partModel === part
+          && (part ? d.note.includes('取付互換アタッチメントを使うとしている') : d.note.includes(`取付け寸法の欄は「${fit}」`))
+          && d.specs.ratedPowerKW === kwOfName(from) && kwOfName(to) === kwOfName(from)
+          && d.evidence.specs.srcNote.includes('容量は形名の容量記号から')
+          && d.note.includes(`表の綴りは「${tbl}」`) && d.evidence.model.srcNote.includes(`表の綴りは「${tbl}」`) && d.evidence.model.srcNote.includes(row)
+          && d.note.includes(says) && !d.note.includes(other.says)
+          && d.note.includes('代替の FR-F700 も生産終了') && d.note.includes(`${series} の代替シリーズは FREQROL-F800`)
+          && byModel.get(to).discontinued === true && next?.series === 'FREQROL-F800' && !next.discontinued);
+      }).map(([from]) => `${from}: 取付け・容量・表の綴り・生産終了の時期・その先の後継の案内のどれかが表と合わない`));
+  }
+  check('三菱 FR-A100(E) の置換え表（BCN-C21002-125 p.2）28 行を FR-A100・FR-A100E の2形名ずつ（56機種）に読んだものとデータが両向きで一致し、旧形の候補は表の代替ちょうど1件で、取付互換アタッチメントも表どおり、容量は形名の容量記号どおり。生産終了の時期は系列ごとに別の行の値で、代替の FR-F700 も生産終了であることとその先の FR-F800 を note が言い、FR-F700 の後継は発売中の FR-F800（D120 追記38・48）',
+    A100_TABLE.length === 28 && new Set(A100_TABLE.map((r) => r[0])).size === 28 && A100_TABLE.filter((r) => /^FR-A?A5?AT/.test(r[2])).length === 24 && bad.length === 0, bad.slice(0, 5).join(' / '));
+
+  /**
+   * 小数点を落とすと同じ綴りになる組（1.5K と 15K など）は、系列・電圧ごとに4組。表には両方の容量があるので、片方だけの登録が無く、
+   * 容量で見分けられることを見る（追記34 の一覧で、打った人がどちらかを選べるように）。0.75K と 7.5K は normLoose で 075 と 75 になり、組にならない。
+   */
+  const pairs = ['FR-A120', 'FR-A120E', 'FR-A140', 'FR-A140E'].flatMap((p) => [[1.5, 15], [2.2, 22], [3.7, 37], [5.5, 55]].map(([s, l]) => [p, s, l]));
+  const pairBad = pairs.filter(([p, s, l]) => {
+    const g = [byModel.get(`${p}-${s}K`), byModel.get(`${p}-${l}K`)];
+    return !(g.every(Boolean) && normLoose(g[0].model) === normLoose(g[1].model) && distinguishingSpec(cat, g)?.key === 'ratedPowerKW'
+      && g[0].specs.ratedPowerKW === s && g[1].specs.ratedPowerKW === l && g[0].successorId !== g[1].successorId);
+  });
+  check('三菱 FR-A100(E) で小数点を落とすと同じ綴りになる16組（1.5K と 15K など）は両方が登録され、適用モータ容量で見分けられ、後継も別の機種',
+    pairs.length === 16 && pairBad.length === 0, pairBad.map((b) => b.join(' ')).join(' / '));
 }
 
 /**
@@ -2215,6 +2280,94 @@ check('FR-F820-5.5K と FRN5.5G2P-2J のカードは、どちらから引いて�
   [['FR-F820-5.5K', 'FRN5.5G2P-2J'], ['FRN5.5G2P-2J', 'FR-F820-5.5K']].every(([a, b]) => candidates(a).includes(b)
     && ratingText(get(a), get(b)).includes('適用モータ容量は各社の軽負荷の定格（三菱電機は LD、富士電機は HND）で比べています。')),
   ratingText(get('FR-F820-5.5K'), get('FRN5.5G2P-2J')));
+
+/* ---- 22. サーマルのトリップクラス（D120 追記47・設計 D122） ---- */
+
+/**
+ * クラスが両方にあって違う組を外す分岐は、順番表43 の実データ（旧形・代替ともクラス20）では通らないので、
+ * 仮想の組で固定する（設計 8-1「実データで0件になる分岐は仮想の組で固定する」）。整定範囲を同じにし、
+ * 後継にもしておくのは、外れた理由がクラスだけであることを確かめるため（範囲や後継で外れても PASS しないように）。
+ */
+const tcBase = { category: 'thermal', maker: '仮想', modelStatus: 'catalog-confirmed', evidence: {} };
+const tcDev = (id, tripClass, successorId) => ({ ...tcBase, id, model: id, ...(successorId ? { successorId } : {}),
+  specs: { protect: '2E', setRangeA: { min: 4, max: 6 }, ...(tripClass ? { tripClass } : {}) } });
+const tcDevs = [tcDev('TC-20', '20', 'TC-10'), tcDev('TC-10', '10'), tcDev('TC-20B', '20'), tcDev('TC-NONE'), tcDev('TC-NONE2')];
+loadDevices(tcDevs);
+const tcCat = getCategory('thermal');
+const tcDevOf = (id) => tcDevs.find((d) => d.id === id);
+const tcCand = (from, to) => computeCompatibles(tcDevOf(from), tcCat).find((c) => c.id === to);
+const tcPanel = (from, to) => {
+  const c = tcCand(from, to);
+  return c ? tcCat.detailPanels(tcDevOf(from), c).find((p) => p.title === 'トリップクラス') ?? null : undefined;
+};
+check('トリップクラスが両方にあって違うサーマルの組は、整定範囲が同じで後継に指定されていても、どちらの向きでも候補に出ない（仮想の組 クラス20 ⇔ クラス10。D120 追記47）',
+  tcCand('TC-20', 'TC-10') === undefined && tcCand('TC-10', 'TC-20') === undefined
+    && tcCat.gate(tcDevOf('TC-10'), tcDevOf('TC-20B')) === false && tcCat.gate(tcDevOf('TC-20B'), tcDevOf('TC-20')) === true);
+check('トリップクラスが両方にあって同じサーマルの組は候補に出て、「トリップクラス」の枠が「クラス20 同一」と言う（D122）',
+  tcPanel('TC-20', 'TC-20B')?.body === 'クラス20 同一' && tcPanel('TC-20', 'TC-20B')?.tone === 'ok', JSON.stringify(tcPanel('TC-20', 'TC-20B')));
+const tcOneSide = [['TC-20', 'TC-NONE', '基準はクラス20、候補はトリップクラスの登録がありません。'], ['TC-NONE', 'TC-20', '基準はトリップクラスの登録がありません、候補はクラス20。']];
+check('トリップクラスを片方だけが持つサーマルの組は、どちらの向きでも候補に出て、橙の枠が持つ側のクラスを言い「クラスを確かめる」と言う（同じクラスとみなさない。D120 追記47）',
+  tcOneSide.every(([a, b, head]) => { const p = tcPanel(a, b); return p?.tone === 'warn' && p.body.startsWith(head) && p.body.includes('クラスを確かめる'); }),
+  tcOneSide.map(([a, b]) => JSON.stringify(tcPanel(a, b))).join(' / '));
+check('トリップクラスを両方とも持たないサーマルの組は候補に出て、「トリップクラス」の枠を出さない（クラスを登録する前の画面のまま。D122 11-3）',
+  tcPanel('TC-NONE', 'TC-NONE2') === null, JSON.stringify(tcPanel('TC-NONE', 'TC-NONE2')));
+
+/**
+ * 実データ：クラスを持たない既存のサーマルどうしの組が、クラスを入れる前と変わらないこと。
+ * クラスを見ない gate（今の gate からクラスの判定だけを除いたもの）を、ここで書き直して比べる。
+ * 同じ関数を呼ぶと、クラスの判定が持たない組まで外しても一致してしまう。
+ */
+loadDevices(thermals);
+const tcReal = devicesOf('thermal');
+// 重なり率の計算そのもの（rangeOverlap）は借りる。確かめたいのは gate の中のクラスの判定で、重なり率ではないため
+const rangeOnlyGate = (a, m) => !isSeriesScope(a) && a.id !== m.id
+  && (a.id === m.successorId || rangeOverlap(a.specs?.setRangeA, m.specs?.setRangeA) >= OVERLAP_THRESHOLD);
+const hasClass = (d) => d.specs?.tripClass != null;
+const noClass = tcReal.filter((d) => !hasClass(d) && !isSeriesScope(d));
+let tcPairsKept = 0;
+const tcPairsBad = [];
+for (const m of noClass) {
+  const got = new Set(computeCompatibles(m, tcCat).filter((c) => !hasClass(c)).map((c) => c.id));
+  const want = noClass.filter((a) => rangeOnlyGate(a, m)).map((a) => a.id);
+  tcPairsKept += want.length;
+  if (got.size !== want.length || want.some((id) => !got.has(id))) tcPairsBad.push(m.model);
+}
+check(`トリップクラスを持たないサーマル ${noClass.length} 件どうしの候補の組 ${tcPairsKept} 組は、クラスを見ない比べ方（整定範囲の重なり率 ${OVERLAP_THRESHOLD} 以上か後継）で選ぶ組と全部一致する（D122 11-5）`,
+  noClass.length > 0 && tcPairsKept > 0 && tcPairsBad.length === 0, tcPairsBad.slice(0, 5).join(' '));
+const tcExcluded = tcReal.flatMap((m) => tcReal.filter((a) => rangeOnlyGate(a, m) && !tcCat.gate(a, m)).map((a) => [m, a]));
+/**
+ * 実データで外れる組は今は0組と決め打ちで見る（順番表43 は旧形・代替ともクラス20 で、ほかにクラスを持つ型式が無い）。
+ * 「外れた組はすべて正しい」と書くと0組で黙って通るので、件数そのものを固定する。外す分岐は上の仮想の組が見る。
+ * クラスの違う型式を登録して外れる組が出たら、この検査が落ちるので、消えた組を数えて報告し、期待を直す。
+ */
+check(`サーマルの実データでクラスを理由に候補から外れる組は 0 組（クラスを持つ ${tcReal.filter(hasClass).length} 件はすべてクラス20。外れたのは ${tcExcluded.length} 組）`,
+  tcReal.some(hasClass) && tcReal.filter(hasClass).every((d) => d.specs.tripClass === '20') && tcExcluded.length === 0,
+  tcExcluded.slice(0, 5).map(([m, a]) => `${m.model}→${a.model}`).join(' '));
+const tcMixed = tcReal.flatMap((m) => computeCompatibles(m, tcCat).filter((c) => hasClass(m) !== hasClass(c)).map((c) => [m, c]));
+check(`サーマルの実データで、クラスを片方だけが持つ候補の組 ${tcMixed.length} 組のカードは、すべて「クラスを確かめる」の枠を出す（0組なら NG。D120 追記47）`,
+  tcMixed.length > 0 && tcMixed.every(([m, c]) => tcCat.detailPanels(m, c).some((p) => p.title === 'トリップクラス' && p.body.includes('クラスを確かめる'))),
+  `${tcMixed.length} 組`);
+
+/**
+ * 取付先の接触器（`mountsOn`）がどちらかに無い組は、「取付先が違う」と言わずに「確かめる」と言う（レビューの指摘。2026-12-27）。
+ * 直す前は、登録が無いだけの組が「同一メーカーだが取付可能な接触器が異なる」「接触器も交換が必要」と出ていた
+ * （シュナイダーの LRD1508 → LRD08L は、資料で新旧とも「D09-D32用」）。既存どうしの組で表示が変わったのは 3,655組
+ * （同一メーカーの文から 1,205組・接触器も交換の文から 2,450組。直す前後の全組を数えた）で、件数を固定する。
+ * 並びは直す前のまま（同じメーカーは warn、別メーカーは ng の位置）なので、既存の並びを見る検査（18）は変わらない。
+ */
+const fitPairs = tcReal.flatMap((m) => computeCompatibles(m, tcCat).map((c) => [m, c]));
+const noMount = (d) => !(d.specs?.mountsOn || []).length;
+const fitBad = fitPairs.filter(([m, c]) => (c.fitLevel.level === 'unknown') !== (noMount(m) || noMount(c)));
+const fitUnknownOld = fitPairs.filter(([m, c]) => c.fitLevel.level === 'unknown' && !hasClass(m) && !hasClass(c)).length;
+const lrdFit = fitPairs.find(([m, c]) => m.model === 'LRD1508' && c.model === 'LRD08L')?.[1];
+const lrdPanel = lrdFit && tcCat.detailPanels(fitPairs.find(([m, c]) => c === lrdFit)[0], lrdFit).find((p) => p.title === '取付適合');
+check(`サーマルの取付適合は、どちらかが取付先の接触器を持たない組だけ「取付先の接触器の登録がないので、取付できる接触器を確かめる」と言う（全 ${fitPairs.length} 組。クラスを持たない既存どうしで該当するのは 3655 組。LRD1508 → LRD08L も同じ文）`,
+  fitBad.length === 0 && fitUnknownOld === 3655 && lrdPanel?.body === '取付先の接触器の登録がないので、取付できる接触器を確かめる' && lrdPanel.tone === 'warn',
+  `食い違い ${fitBad.length} 組 / 既存どうし ${fitUnknownOld} 組 / ${JSON.stringify(lrdPanel)}`);
+
+const tcSummaryRow = (model) => tcCat.summary(tcReal.find((d) => d.model === model)).find((r) => r.label === 'トリップクラス');
+check('確認画面のスペック欄の「トリップクラス」は、クラスを持つ型式だけに出る（LRD1508 は「クラス20」、クラスを持たない TH-T18 には行が無い。D122 11-2）',
+  tcSummaryRow('LRD1508')?.value === 'クラス20' && tcSummaryRow('TH-T18') === undefined, JSON.stringify([tcSummaryRow('LRD1508'), tcSummaryRow('TH-T18')]));
 
 console.log('');
 if (failures.length) {

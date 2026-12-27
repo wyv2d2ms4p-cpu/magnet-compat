@@ -6567,5 +6567,2049 @@
         "checkedAt": "2026-12-20"
       }
     }
+  },
+  {
+    "id": "SCHN-LRD08L",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LRD08L",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 2.5,
+        "max": 4
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の代替品の欄の行「LRD08L 2.5-4 D09-D32用」（電線直接接続品・サーマルリレー（欠相保護付））。生産中止品 LRD1508 の代替品。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（2.5-4）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 2E は、同表の製品名称「サーマルリレー（欠相保護付）」から。トリップクラス 20 は、同資料 添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の代替品の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護付）、電線直接接続品。出典は富士電機機器制御の資料（Rep No C17004 添付資料①）で、LRD1508 の代替品として載る。値は同資料の表と動作特性カーブから取った（シュナイダーの資料では確かめていない）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LRD10L",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LRD10L",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 4,
+        "max": 6
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の代替品の欄の行「LRD10L 4-6 D09-D32用」（電線直接接続品・サーマルリレー（欠相保護付））。生産中止品 LRD1510 の代替品。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（4-6）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 2E は、同表の製品名称「サーマルリレー（欠相保護付）」から。トリップクラス 20 は、同資料 添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の代替品の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護付）、電線直接接続品。出典は富士電機機器制御の資料（Rep No C17004 添付資料①）で、LRD1510 の代替品として載る。値は同資料の表と動作特性カーブから取った（シュナイダーの資料では確かめていない）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LRD12L",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LRD12L",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 5.5,
+        "max": 8
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の代替品の欄の行「LRD12L 5.5-8 D09-D32用」（電線直接接続品・サーマルリレー（欠相保護付））。生産中止品 LRD1512 の代替品。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（5.5-8）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 2E は、同表の製品名称「サーマルリレー（欠相保護付）」から。トリップクラス 20 は、同資料 添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の代替品の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護付）、電線直接接続品。出典は富士電機機器制御の資料（Rep No C17004 添付資料①）で、LRD1512 の代替品として載る。値は同資料の表と動作特性カーブから取った（シュナイダーの資料では確かめていない）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LRD14L",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LRD14L",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 7,
+        "max": 10
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の代替品の欄の行「LRD14L 7-10 D09-D32用」（電線直接接続品・サーマルリレー（欠相保護付））。生産中止品 LRD1514 の代替品。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（7-10）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 2E は、同表の製品名称「サーマルリレー（欠相保護付）」から。トリップクラス 20 は、同資料 添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の代替品の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護付）、電線直接接続品。出典は富士電機機器制御の資料（Rep No C17004 添付資料①）で、LRD1514 の代替品として載る。値は同資料の表と動作特性カーブから取った（シュナイダーの資料では確かめていない）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LRD16L",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LRD16L",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 9,
+        "max": 13
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の代替品の欄の行「LRD16L 9-13 D12-D32用」（電線直接接続品・サーマルリレー（欠相保護付））。生産中止品 LRD1516 の代替品。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（9-13）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 2E は、同表の製品名称「サーマルリレー（欠相保護付）」から。トリップクラス 20 は、同資料 添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の代替品の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護付）、電線直接接続品。出典は富士電機機器制御の資料（Rep No C17004 添付資料①）で、LRD1516 の代替品として載る。値は同資料の表と動作特性カーブから取った（シュナイダーの資料では確かめていない）。適用接触器は資料の表記で「D12-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LRD21L",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LRD21L",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 12,
+        "max": 18
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の代替品の欄の行「LRD21L 12-18 D18-D32用」（電線直接接続品・サーマルリレー（欠相保護付））。生産中止品 LRD1521 の代替品。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（12-18）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 2E は、同表の製品名称「サーマルリレー（欠相保護付）」から。トリップクラス 20 は、同資料 添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の代替品の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護付）、電線直接接続品。出典は富士電機機器制御の資料（Rep No C17004 添付資料①）で、LRD1521 の代替品として載る。値は同資料の表と動作特性カーブから取った（シュナイダーの資料では確かめていない）。適用接触器は資料の表記で「D18-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LRD32L",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LRD32L",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 23,
+        "max": 32
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の代替品の欄の行「LRD32L 23-32 D25-D32用」（電線直接接続品・サーマルリレー（欠相保護付））。生産中止品 LRD1530・LRD1532 の代替品。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（23-32）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 2E は、同表の製品名称「サーマルリレー（欠相保護付）」から。トリップクラス 20 は、同資料 添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の代替品の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護付）、電線直接接続品。出典は富士電機機器制御の資料（Rep No C17004 添付資料①）で、LRD1530・LRD1532 の代替品として載る。値は同資料の表と動作特性カーブから取った（シュナイダーの資料では確かめていない）。適用接触器は資料の表記で「D25-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LRD1508",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LRD1508",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LRD08L",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 2.5,
+        "max": 4
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "生産中止と代替：富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の行「LRD1508 2.5-4 D09-D32用 → LRD08L 2.5-4 D09-D32用」（電線直接接続品・サーマルリレー（欠相保護付））。表紙の形式欄は「サーマルリレ－形式：LRD15□□□、LRD3D15□□□A1」（資料の綴りのまま）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（2.5-4）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 2E は、同表の製品名称「サーマルリレー（欠相保護付）」から。トリップクラス 20 は、同資料の表紙（PDF p.1）の製品名「遅動形（クラス20）サーマルリレー及びその付属品」と、添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の現行品（生産中止品）の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No C17004（2017年10月10日）で生産中止：生産中止時期は即日、ラストオーダ対応は実施しない（既に生産中止）、補用品は無い。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護付）、電線直接接続品で、出典は富士の資料。代替品は LRD08L（同資料 添付資料① 1/2 の行）。資料は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LRD1510",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LRD1510",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LRD10L",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 4,
+        "max": 6
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "生産中止と代替：富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の行「LRD1510 4-6 D09-D32用 → LRD10L 4-6 D09-D32用」（電線直接接続品・サーマルリレー（欠相保護付））。表紙の形式欄は「サーマルリレ－形式：LRD15□□□、LRD3D15□□□A1」（資料の綴りのまま）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（4-6）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 2E は、同表の製品名称「サーマルリレー（欠相保護付）」から。トリップクラス 20 は、同資料の表紙（PDF p.1）の製品名「遅動形（クラス20）サーマルリレー及びその付属品」と、添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の現行品（生産中止品）の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No C17004（2017年10月10日）で生産中止：生産中止時期は即日、ラストオーダ対応は実施しない（既に生産中止）、補用品は無い。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護付）、電線直接接続品で、出典は富士の資料。代替品は LRD10L（同資料 添付資料① 1/2 の行）。資料は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LRD1512",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LRD1512",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LRD12L",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 5.5,
+        "max": 8
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "生産中止と代替：富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の行「LRD1512 5.5-8 D09-D32用 → LRD12L 5.5-8 D09-D32用」（電線直接接続品・サーマルリレー（欠相保護付））。表紙の形式欄は「サーマルリレ－形式：LRD15□□□、LRD3D15□□□A1」（資料の綴りのまま）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（5.5-8）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 2E は、同表の製品名称「サーマルリレー（欠相保護付）」から。トリップクラス 20 は、同資料の表紙（PDF p.1）の製品名「遅動形（クラス20）サーマルリレー及びその付属品」と、添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の現行品（生産中止品）の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No C17004（2017年10月10日）で生産中止：生産中止時期は即日、ラストオーダ対応は実施しない（既に生産中止）、補用品は無い。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護付）、電線直接接続品で、出典は富士の資料。代替品は LRD12L（同資料 添付資料① 1/2 の行）。資料は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LRD1514",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LRD1514",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LRD14L",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 7,
+        "max": 10
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "生産中止と代替：富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の行「LRD1514 7-10 D09-D32用 → LRD14L 7-10 D09-D32用」（電線直接接続品・サーマルリレー（欠相保護付））。表紙の形式欄は「サーマルリレ－形式：LRD15□□□、LRD3D15□□□A1」（資料の綴りのまま）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（7-10）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 2E は、同表の製品名称「サーマルリレー（欠相保護付）」から。トリップクラス 20 は、同資料の表紙（PDF p.1）の製品名「遅動形（クラス20）サーマルリレー及びその付属品」と、添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の現行品（生産中止品）の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No C17004（2017年10月10日）で生産中止：生産中止時期は即日、ラストオーダ対応は実施しない（既に生産中止）、補用品は無い。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護付）、電線直接接続品で、出典は富士の資料。代替品は LRD14L（同資料 添付資料① 1/2 の行）。資料は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LRD1516",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LRD1516",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LRD16L",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 9,
+        "max": 13
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "生産中止と代替：富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の行「LRD1516 9-13 D12-D32用 → LRD16L 9-13 D12-D32用」（電線直接接続品・サーマルリレー（欠相保護付））。表紙の形式欄は「サーマルリレ－形式：LRD15□□□、LRD3D15□□□A1」（資料の綴りのまま）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（9-13）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 2E は、同表の製品名称「サーマルリレー（欠相保護付）」から。トリップクラス 20 は、同資料の表紙（PDF p.1）の製品名「遅動形（クラス20）サーマルリレー及びその付属品」と、添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の現行品（生産中止品）の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No C17004（2017年10月10日）で生産中止：生産中止時期は即日、ラストオーダ対応は実施しない（既に生産中止）、補用品は無い。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護付）、電線直接接続品で、出典は富士の資料。代替品は LRD16L（同資料 添付資料① 1/2 の行）。資料は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。適用接触器は資料の表記で「D12-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LRD1521",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LRD1521",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LRD21L",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 12,
+        "max": 18
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "生産中止と代替：富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の行「LRD1521 12-18 D18-D32用 → LRD21L 12-18 D18-D32用」（電線直接接続品・サーマルリレー（欠相保護付））。表紙の形式欄は「サーマルリレ－形式：LRD15□□□、LRD3D15□□□A1」（資料の綴りのまま）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（12-18）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 2E は、同表の製品名称「サーマルリレー（欠相保護付）」から。トリップクラス 20 は、同資料の表紙（PDF p.1）の製品名「遅動形（クラス20）サーマルリレー及びその付属品」と、添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の現行品（生産中止品）の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No C17004（2017年10月10日）で生産中止：生産中止時期は即日、ラストオーダ対応は実施しない（既に生産中止）、補用品は無い。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護付）、電線直接接続品で、出典は富士の資料。代替品は LRD21L（同資料 添付資料① 1/2 の行）。資料は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。適用接触器は資料の表記で「D18-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LRD1530",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LRD1530",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LRD32L",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 23,
+        "max": 28
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "生産中止と代替：富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の行「LRD1530 23-28 D25, D32用 → LRD32L 23-32 D25-D32用」（電線直接接続品・サーマルリレー（欠相保護付））。表紙の形式欄は「サーマルリレ－形式：LRD15□□□、LRD3D15□□□A1」（資料の綴りのまま）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（23-28）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 2E は、同表の製品名称「サーマルリレー（欠相保護付）」から。トリップクラス 20 は、同資料の表紙（PDF p.1）の製品名「遅動形（クラス20）サーマルリレー及びその付属品」と、添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の現行品（生産中止品）の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No C17004（2017年10月10日）で生産中止：生産中止時期は即日、ラストオーダ対応は実施しない（既に生産中止）、補用品は無い。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護付）、電線直接接続品で、出典は富士の資料。代替品は LRD32L（同資料 添付資料① 1/2 の行）。整定範囲は 23-28A から 23-32A に変わる。資料は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。適用接触器は資料の表記で「D25, D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LRD1532",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LRD1532",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LRD32L",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 25,
+        "max": 32
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "生産中止と代替：富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の行「LRD1532 25-32 D25, D32用 → LRD32L 23-32 D25-D32用」（電線直接接続品・サーマルリレー（欠相保護付））。表紙の形式欄は「サーマルリレ－形式：LRD15□□□、LRD3D15□□□A1」（資料の綴りのまま）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（25-32）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 2E は、同表の製品名称「サーマルリレー（欠相保護付）」から。トリップクラス 20 は、同資料の表紙（PDF p.1）の製品名「遅動形（クラス20）サーマルリレー及びその付属品」と、添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の現行品（生産中止品）の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No C17004（2017年10月10日）で生産中止：生産中止時期は即日、ラストオーダ対応は実施しない（既に生産中止）、補用品は無い。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護付）、電線直接接続品で、出典は富士の資料。代替品は LRD32L（同資料 添付資料① 1/2 の行）。整定範囲は 25-32A から 23-32A に変わる。資料は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。適用接触器は資料の表記で「D25, D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR3D08L",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR3D08L",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 2.5,
+        "max": 4
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の代替品の欄の行「LR3D08L 2.5-4 D09-D32用」（電線直接接続品・サーマルリレー（欠相保護なし））。生産中止品 LR3D1508A1 の代替品。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（2.5-4）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 1E（過負荷）は、同表の製品名称「サーマルリレー（欠相保護なし）」から。トリップクラス 20 は、同資料 添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の代替品の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、電線直接接続品。出典は富士電機機器制御の資料（Rep No C17004 添付資料①）で、LR3D1508A1 の代替品として載る。値は同資料の表と動作特性カーブから取った（シュナイダーの資料では確かめていない）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR3D10L",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR3D10L",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 4,
+        "max": 6
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の代替品の欄の行「LR3D10L 4-6 D09-D32用」（電線直接接続品・サーマルリレー（欠相保護なし））。生産中止品 LR3D1510A1 の代替品。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（4-6）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 1E（過負荷）は、同表の製品名称「サーマルリレー（欠相保護なし）」から。トリップクラス 20 は、同資料 添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の代替品の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、電線直接接続品。出典は富士電機機器制御の資料（Rep No C17004 添付資料①）で、LR3D1510A1 の代替品として載る。値は同資料の表と動作特性カーブから取った（シュナイダーの資料では確かめていない）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR3D12L",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR3D12L",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 5.5,
+        "max": 8
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の代替品の欄の行「LR3D12L 5.5-8 D09-D32用」（電線直接接続品・サーマルリレー（欠相保護なし））。生産中止品 LR3D1512A1 の代替品。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（5.5-8）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 1E（過負荷）は、同表の製品名称「サーマルリレー（欠相保護なし）」から。トリップクラス 20 は、同資料 添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の代替品の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、電線直接接続品。出典は富士電機機器制御の資料（Rep No C17004 添付資料①）で、LR3D1512A1 の代替品として載る。値は同資料の表と動作特性カーブから取った（シュナイダーの資料では確かめていない）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR3D14L",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR3D14L",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 7,
+        "max": 10
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の代替品の欄の行「LR3D14L 7-10 D09-D32用」（電線直接接続品・サーマルリレー（欠相保護なし））。生産中止品 LR3D1514A1 の代替品。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（7-10）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 1E（過負荷）は、同表の製品名称「サーマルリレー（欠相保護なし）」から。トリップクラス 20 は、同資料 添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の代替品の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、電線直接接続品。出典は富士電機機器制御の資料（Rep No C17004 添付資料①）で、LR3D1514A1 の代替品として載る。値は同資料の表と動作特性カーブから取った（シュナイダーの資料では確かめていない）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR3D16L",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR3D16L",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 9,
+        "max": 13
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の代替品の欄の行「LR3D16L 9-13 D12-D32用」（電線直接接続品・サーマルリレー（欠相保護なし））。生産中止品 LR3D1516A1 の代替品。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（9-13）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 1E（過負荷）は、同表の製品名称「サーマルリレー（欠相保護なし）」から。トリップクラス 20 は、同資料 添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の代替品の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、電線直接接続品。出典は富士電機機器制御の資料（Rep No C17004 添付資料①）で、LR3D1516A1 の代替品として載る。値は同資料の表と動作特性カーブから取った（シュナイダーの資料では確かめていない）。適用接触器は資料の表記で「D12-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR3D21L",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR3D21L",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 12,
+        "max": 18
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の代替品の欄の行「LR3D21L 12-18 D18-D32用」（電線直接接続品・サーマルリレー（欠相保護なし））。生産中止品 LR3D1521A1 の代替品。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（12-18）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 1E（過負荷）は、同表の製品名称「サーマルリレー（欠相保護なし）」から。トリップクラス 20 は、同資料 添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の代替品の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、電線直接接続品。出典は富士電機機器制御の資料（Rep No C17004 添付資料①）で、LR3D1521A1 の代替品として載る。値は同資料の表と動作特性カーブから取った（シュナイダーの資料では確かめていない）。適用接触器は資料の表記で「D18-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR3D32L",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR3D32L",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 23,
+        "max": 32
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の代替品の欄の行「LR3D32L 23-32 D25-D32用」（電線直接接続品・サーマルリレー（欠相保護なし））。生産中止品 LR3D1530A1・LR3D1532A1 の代替品。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（23-32）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 1E（過負荷）は、同表の製品名称「サーマルリレー（欠相保護なし）」から。トリップクラス 20 は、同資料 添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の代替品の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、電線直接接続品。出典は富士電機機器制御の資料（Rep No C17004 添付資料①）で、LR3D1530A1・LR3D1532A1 の代替品として載る。値は同資料の表と動作特性カーブから取った（シュナイダーの資料では確かめていない）。適用接触器は資料の表記で「D25-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR3D1508A1",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR3D1508A1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LR3D08L",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 2.5,
+        "max": 4
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "生産中止と代替：富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の行「LR3D1508A1 2.5-4 D09-D32用 → LR3D08L 2.5-4 D09-D32用」（電線直接接続品・サーマルリレー（欠相保護なし））。表紙の形式欄は「サーマルリレ－形式：LRD15□□□、LRD3D15□□□A1」（資料の綴りのまま）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（2.5-4）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 1E（過負荷）は、同表の製品名称「サーマルリレー（欠相保護なし）」から。トリップクラス 20 は、同資料の表紙（PDF p.1）の製品名「遅動形（クラス20）サーマルリレー及びその付属品」と、添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の現行品（生産中止品）の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No C17004（2017年10月10日）で生産中止：生産中止時期は即日、ラストオーダ対応は実施しない（既に生産中止）、補用品は無い。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、電線直接接続品で、出典は富士の資料。代替品は LR3D08L（同資料 添付資料① 1/2 の行）。資料は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR3D1510A1",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR3D1510A1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LR3D10L",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 4,
+        "max": 6
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "生産中止と代替：富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の行「LR3D1510A1 4-6 D09-D32用 → LR3D10L 4-6 D09-D32用」（電線直接接続品・サーマルリレー（欠相保護なし））。表紙の形式欄は「サーマルリレ－形式：LRD15□□□、LRD3D15□□□A1」（資料の綴りのまま）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（4-6）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 1E（過負荷）は、同表の製品名称「サーマルリレー（欠相保護なし）」から。トリップクラス 20 は、同資料の表紙（PDF p.1）の製品名「遅動形（クラス20）サーマルリレー及びその付属品」と、添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の現行品（生産中止品）の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No C17004（2017年10月10日）で生産中止：生産中止時期は即日、ラストオーダ対応は実施しない（既に生産中止）、補用品は無い。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、電線直接接続品で、出典は富士の資料。代替品は LR3D10L（同資料 添付資料① 1/2 の行）。資料は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR3D1512A1",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR3D1512A1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LR3D12L",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 5.5,
+        "max": 8
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "生産中止と代替：富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の行「LR3D1512A1 5.5-8 D09-D32用 → LR3D12L 5.5-8 D09-D32用」（電線直接接続品・サーマルリレー（欠相保護なし））。表紙の形式欄は「サーマルリレ－形式：LRD15□□□、LRD3D15□□□A1」（資料の綴りのまま）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（5.5-8）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 1E（過負荷）は、同表の製品名称「サーマルリレー（欠相保護なし）」から。トリップクラス 20 は、同資料の表紙（PDF p.1）の製品名「遅動形（クラス20）サーマルリレー及びその付属品」と、添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の現行品（生産中止品）の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No C17004（2017年10月10日）で生産中止：生産中止時期は即日、ラストオーダ対応は実施しない（既に生産中止）、補用品は無い。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、電線直接接続品で、出典は富士の資料。代替品は LR3D12L（同資料 添付資料① 1/2 の行）。資料は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR3D1514A1",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR3D1514A1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LR3D14L",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 7,
+        "max": 10
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "生産中止と代替：富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の行「LR3D1514A1 7-10 D09-D32用 → LR3D14L 7-10 D09-D32用」（電線直接接続品・サーマルリレー（欠相保護なし））。表紙の形式欄は「サーマルリレ－形式：LRD15□□□、LRD3D15□□□A1」（資料の綴りのまま）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（7-10）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 1E（過負荷）は、同表の製品名称「サーマルリレー（欠相保護なし）」から。トリップクラス 20 は、同資料の表紙（PDF p.1）の製品名「遅動形（クラス20）サーマルリレー及びその付属品」と、添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の現行品（生産中止品）の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No C17004（2017年10月10日）で生産中止：生産中止時期は即日、ラストオーダ対応は実施しない（既に生産中止）、補用品は無い。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、電線直接接続品で、出典は富士の資料。代替品は LR3D14L（同資料 添付資料① 1/2 の行）。資料は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR3D1516A1",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR3D1516A1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LR3D16L",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 9,
+        "max": 13
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "生産中止と代替：富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の行「LR3D1516A1 9-13 D12-D32用 → LR3D16L 9-13 D12-D32用」（電線直接接続品・サーマルリレー（欠相保護なし））。表紙の形式欄は「サーマルリレ－形式：LRD15□□□、LRD3D15□□□A1」（資料の綴りのまま）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（9-13）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 1E（過負荷）は、同表の製品名称「サーマルリレー（欠相保護なし）」から。トリップクラス 20 は、同資料の表紙（PDF p.1）の製品名「遅動形（クラス20）サーマルリレー及びその付属品」と、添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の現行品（生産中止品）の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No C17004（2017年10月10日）で生産中止：生産中止時期は即日、ラストオーダ対応は実施しない（既に生産中止）、補用品は無い。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、電線直接接続品で、出典は富士の資料。代替品は LR3D16L（同資料 添付資料① 1/2 の行）。資料は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。適用接触器は資料の表記で「D12-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR3D1521A1",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR3D1521A1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LR3D21L",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 12,
+        "max": 18
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "生産中止と代替：富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の行「LR3D1521A1 12-18 D18-D32用 → LR3D21L 12-18 D18-D32用」（電線直接接続品・サーマルリレー（欠相保護なし））。表紙の形式欄は「サーマルリレ－形式：LRD15□□□、LRD3D15□□□A1」（資料の綴りのまま）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（12-18）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 1E（過負荷）は、同表の製品名称「サーマルリレー（欠相保護なし）」から。トリップクラス 20 は、同資料の表紙（PDF p.1）の製品名「遅動形（クラス20）サーマルリレー及びその付属品」と、添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の現行品（生産中止品）の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No C17004（2017年10月10日）で生産中止：生産中止時期は即日、ラストオーダ対応は実施しない（既に生産中止）、補用品は無い。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、電線直接接続品で、出典は富士の資料。代替品は LR3D21L（同資料 添付資料① 1/2 の行）。資料は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。適用接触器は資料の表記で「D18-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR3D1530A1",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR3D1530A1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LR3D32L",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 23,
+        "max": 28
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "生産中止と代替：富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の行「LR3D1530A1 23-28 D25, D32用 → LR3D32L 23-32 D25-D32用」（電線直接接続品・サーマルリレー（欠相保護なし））。表紙の形式欄は「サーマルリレ－形式：LRD15□□□、LRD3D15□□□A1」（資料の綴りのまま）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（23-28）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 1E（過負荷）は、同表の製品名称「サーマルリレー（欠相保護なし）」から。トリップクラス 20 は、同資料の表紙（PDF p.1）の製品名「遅動形（クラス20）サーマルリレー及びその付属品」と、添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の現行品（生産中止品）の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No C17004（2017年10月10日）で生産中止：生産中止時期は即日、ラストオーダ対応は実施しない（既に生産中止）、補用品は無い。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、電線直接接続品で、出典は富士の資料。代替品は LR3D32L（同資料 添付資料① 1/2 の行）。整定範囲は 23-28A から 23-32A に変わる。資料は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。適用接触器は資料の表記で「D25, D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR3D1532A1",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR3D1532A1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LR3D32L",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 25,
+        "max": 32
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "生産中止と代替：富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の行「LR3D1532A1 25-32 D25, D32用 → LR3D32L 23-32 D25-D32用」（電線直接接続品・サーマルリレー（欠相保護なし））。表紙の形式欄は「サーマルリレ－形式：LRD15□□□、LRD3D15□□□A1」（資料の綴りのまま）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（25-32）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 1E（過負荷）は、同表の製品名称「サーマルリレー（欠相保護なし）」から。トリップクラス 20 は、同資料の表紙（PDF p.1）の製品名「遅動形（クラス20）サーマルリレー及びその付属品」と、添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の現行品（生産中止品）の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No C17004（2017年10月10日）で生産中止：生産中止時期は即日、ラストオーダ対応は実施しない（既に生産中止）、補用品は無い。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、電線直接接続品で、出典は富士の資料。代替品は LR3D32L（同資料 添付資料① 1/2 の行）。整定範囲は 25-32A から 23-32A に変わる。資料は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。適用接触器は資料の表記で「D25, D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LRD08L6",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LRD08L6",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 2.5,
+        "max": 4
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の代替品の欄の行「LRD08L6 2.5-4 D09-D32用」（丸型圧着端子対応品・サーマルリレー（欠相保護付））。生産中止品 LRD15086 の代替品。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（2.5-4）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 2E は、同表の製品名称「サーマルリレー（欠相保護付）」から。トリップクラス 20 は、同資料 添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の代替品の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護付）、丸型圧着端子対応品。出典は富士電機機器制御の資料（Rep No C17004 添付資料①）で、LRD15086 の代替品として載る。値は同資料の表と動作特性カーブから取った（シュナイダーの資料では確かめていない）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LRD10L6",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LRD10L6",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 4,
+        "max": 6
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の代替品の欄の行「LRD10L6 4-6 D09-D32用」（丸型圧着端子対応品・サーマルリレー（欠相保護付））。生産中止品 LRD15106 の代替品。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（4-6）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 2E は、同表の製品名称「サーマルリレー（欠相保護付）」から。トリップクラス 20 は、同資料 添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の代替品の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護付）、丸型圧着端子対応品。出典は富士電機機器制御の資料（Rep No C17004 添付資料①）で、LRD15106 の代替品として載る。値は同資料の表と動作特性カーブから取った（シュナイダーの資料では確かめていない）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LRD12L6",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LRD12L6",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 5.5,
+        "max": 8
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の代替品の欄の行「LRD12L6 5.5-8 D09-D32用」（丸型圧着端子対応品・サーマルリレー（欠相保護付））。生産中止品 LRD15126 の代替品。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（5.5-8）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 2E は、同表の製品名称「サーマルリレー（欠相保護付）」から。トリップクラス 20 は、同資料 添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の代替品の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護付）、丸型圧着端子対応品。出典は富士電機機器制御の資料（Rep No C17004 添付資料①）で、LRD15126 の代替品として載る。値は同資料の表と動作特性カーブから取った（シュナイダーの資料では確かめていない）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LRD14L6",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LRD14L6",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 7,
+        "max": 10
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の代替品の欄の行「LRD14L6 7-10 D09-D32用」（丸型圧着端子対応品・サーマルリレー（欠相保護付））。生産中止品 LRD15146 の代替品。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（7-10）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 2E は、同表の製品名称「サーマルリレー（欠相保護付）」から。トリップクラス 20 は、同資料 添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の代替品の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護付）、丸型圧着端子対応品。出典は富士電機機器制御の資料（Rep No C17004 添付資料①）で、LRD15146 の代替品として載る。値は同資料の表と動作特性カーブから取った（シュナイダーの資料では確かめていない）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LRD16L6",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LRD16L6",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 9,
+        "max": 13
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の代替品の欄の行「LRD16L6 9-13 D12-D32用」（丸型圧着端子対応品・サーマルリレー（欠相保護付））。生産中止品 LRD15166 の代替品。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（9-13）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 2E は、同表の製品名称「サーマルリレー（欠相保護付）」から。トリップクラス 20 は、同資料 添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の代替品の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護付）、丸型圧着端子対応品。出典は富士電機機器制御の資料（Rep No C17004 添付資料①）で、LRD15166 の代替品として載る。値は同資料の表と動作特性カーブから取った（シュナイダーの資料では確かめていない）。適用接触器は資料の表記で「D12-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LRD21L6",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LRD21L6",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 12,
+        "max": 18
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の代替品の欄の行「LRD21L6 12-18 D18-D32用」（丸型圧着端子対応品・サーマルリレー（欠相保護付））。生産中止品 LRD15216 の代替品。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（12-18）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 2E は、同表の製品名称「サーマルリレー（欠相保護付）」から。トリップクラス 20 は、同資料 添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の代替品の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護付）、丸型圧着端子対応品。出典は富士電機機器制御の資料（Rep No C17004 添付資料①）で、LRD15216 の代替品として載る。値は同資料の表と動作特性カーブから取った（シュナイダーの資料では確かめていない）。適用接触器は資料の表記で「D18-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LRD32L6",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LRD32L6",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 23,
+        "max": 32
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の代替品の欄の行「LRD32L6 23-32 D25-D32用」（丸型圧着端子対応品・サーマルリレー（欠相保護付））。生産中止品 LRD15306・LRD15326 の代替品。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（23-32）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 2E は、同表の製品名称「サーマルリレー（欠相保護付）」から。トリップクラス 20 は、同資料 添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の代替品の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護付）、丸型圧着端子対応品。出典は富士電機機器制御の資料（Rep No C17004 添付資料①）で、LRD15306・LRD15326 の代替品として載る。値は同資料の表と動作特性カーブから取った（シュナイダーの資料では確かめていない）。適用接触器は資料の表記で「D25-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LRD15086",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LRD15086",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LRD08L6",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 2.5,
+        "max": 4
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "生産中止と代替：富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の行「LRD15086 2.5-4 D09-D32用 → LRD08L6 2.5-4 D09-D32用」（丸型圧着端子対応品・サーマルリレー（欠相保護付））。表紙の形式欄は「サーマルリレ－形式：LRD15□□□、LRD3D15□□□A1」（資料の綴りのまま）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（2.5-4）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 2E は、同表の製品名称「サーマルリレー（欠相保護付）」から。トリップクラス 20 は、同資料の表紙（PDF p.1）の製品名「遅動形（クラス20）サーマルリレー及びその付属品」と、添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の現行品（生産中止品）の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No C17004（2017年10月10日）で生産中止：生産中止時期は即日、ラストオーダ対応は実施しない（既に生産中止）、補用品は無い。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護付）、丸型圧着端子対応品で、出典は富士の資料。代替品は LRD08L6（同資料 添付資料① 1/2 の行）。資料は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LRD15106",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LRD15106",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LRD10L6",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 4,
+        "max": 6
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "生産中止と代替：富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の行「LRD15106 4-6 D09-D32用 → LRD10L6 4-6 D09-D32用」（丸型圧着端子対応品・サーマルリレー（欠相保護付））。表紙の形式欄は「サーマルリレ－形式：LRD15□□□、LRD3D15□□□A1」（資料の綴りのまま）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（4-6）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 2E は、同表の製品名称「サーマルリレー（欠相保護付）」から。トリップクラス 20 は、同資料の表紙（PDF p.1）の製品名「遅動形（クラス20）サーマルリレー及びその付属品」と、添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の現行品（生産中止品）の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No C17004（2017年10月10日）で生産中止：生産中止時期は即日、ラストオーダ対応は実施しない（既に生産中止）、補用品は無い。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護付）、丸型圧着端子対応品で、出典は富士の資料。代替品は LRD10L6（同資料 添付資料① 1/2 の行）。資料は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LRD15126",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LRD15126",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LRD12L6",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 5.5,
+        "max": 8
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "生産中止と代替：富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の行「LRD15126 5.5-8 D09-D32用 → LRD12L6 5.5-8 D09-D32用」（丸型圧着端子対応品・サーマルリレー（欠相保護付））。表紙の形式欄は「サーマルリレ－形式：LRD15□□□、LRD3D15□□□A1」（資料の綴りのまま）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（5.5-8）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 2E は、同表の製品名称「サーマルリレー（欠相保護付）」から。トリップクラス 20 は、同資料の表紙（PDF p.1）の製品名「遅動形（クラス20）サーマルリレー及びその付属品」と、添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の現行品（生産中止品）の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No C17004（2017年10月10日）で生産中止：生産中止時期は即日、ラストオーダ対応は実施しない（既に生産中止）、補用品は無い。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護付）、丸型圧着端子対応品で、出典は富士の資料。代替品は LRD12L6（同資料 添付資料① 1/2 の行）。資料は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LRD15146",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LRD15146",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LRD14L6",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 7,
+        "max": 10
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "生産中止と代替：富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の行「LRD15146 7-10 D09-D32用 → LRD14L6 7-10 D09-D32用」（丸型圧着端子対応品・サーマルリレー（欠相保護付））。表紙の形式欄は「サーマルリレ－形式：LRD15□□□、LRD3D15□□□A1」（資料の綴りのまま）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（7-10）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 2E は、同表の製品名称「サーマルリレー（欠相保護付）」から。トリップクラス 20 は、同資料の表紙（PDF p.1）の製品名「遅動形（クラス20）サーマルリレー及びその付属品」と、添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の現行品（生産中止品）の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No C17004（2017年10月10日）で生産中止：生産中止時期は即日、ラストオーダ対応は実施しない（既に生産中止）、補用品は無い。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護付）、丸型圧着端子対応品で、出典は富士の資料。代替品は LRD14L6（同資料 添付資料① 1/2 の行）。資料は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LRD15166",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LRD15166",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LRD16L6",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 9,
+        "max": 13
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "生産中止と代替：富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の行「LRD15166 9-13 D12-D32用 → LRD16L6 9-13 D12-D32用」（丸型圧着端子対応品・サーマルリレー（欠相保護付））。表紙の形式欄は「サーマルリレ－形式：LRD15□□□、LRD3D15□□□A1」（資料の綴りのまま）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（9-13）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 2E は、同表の製品名称「サーマルリレー（欠相保護付）」から。トリップクラス 20 は、同資料の表紙（PDF p.1）の製品名「遅動形（クラス20）サーマルリレー及びその付属品」と、添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の現行品（生産中止品）の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No C17004（2017年10月10日）で生産中止：生産中止時期は即日、ラストオーダ対応は実施しない（既に生産中止）、補用品は無い。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護付）、丸型圧着端子対応品で、出典は富士の資料。代替品は LRD16L6（同資料 添付資料① 1/2 の行）。資料は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。適用接触器は資料の表記で「D12-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LRD15216",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LRD15216",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LRD21L6",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 12,
+        "max": 18
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "生産中止と代替：富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の行「LRD15216 12-18 D18-D32用 → LRD21L6 12-18 D18-D32用」（丸型圧着端子対応品・サーマルリレー（欠相保護付））。表紙の形式欄は「サーマルリレ－形式：LRD15□□□、LRD3D15□□□A1」（資料の綴りのまま）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（12-18）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 2E は、同表の製品名称「サーマルリレー（欠相保護付）」から。トリップクラス 20 は、同資料の表紙（PDF p.1）の製品名「遅動形（クラス20）サーマルリレー及びその付属品」と、添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の現行品（生産中止品）の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No C17004（2017年10月10日）で生産中止：生産中止時期は即日、ラストオーダ対応は実施しない（既に生産中止）、補用品は無い。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護付）、丸型圧着端子対応品で、出典は富士の資料。代替品は LRD21L6（同資料 添付資料① 1/2 の行）。資料は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。適用接触器は資料の表記で「D18-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LRD15306",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LRD15306",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LRD32L6",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 23,
+        "max": 28
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "生産中止と代替：富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の行「LRD15306 23-28 D25, D32用 → LRD32L6 23-32 D25-D32用」（丸型圧着端子対応品・サーマルリレー（欠相保護付））。表紙の形式欄は「サーマルリレ－形式：LRD15□□□、LRD3D15□□□A1」（資料の綴りのまま）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（23-28）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 2E は、同表の製品名称「サーマルリレー（欠相保護付）」から。トリップクラス 20 は、同資料の表紙（PDF p.1）の製品名「遅動形（クラス20）サーマルリレー及びその付属品」と、添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の現行品（生産中止品）の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No C17004（2017年10月10日）で生産中止：生産中止時期は即日、ラストオーダ対応は実施しない（既に生産中止）、補用品は無い。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護付）、丸型圧着端子対応品で、出典は富士の資料。代替品は LRD32L6（同資料 添付資料① 1/2 の行）。整定範囲は 23-28A から 23-32A に変わる。資料は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。適用接触器は資料の表記で「D25, D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LRD15326",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LRD15326",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LRD32L6",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 25,
+        "max": 32
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "生産中止と代替：富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の行「LRD15326 25-32 D25, D32用 → LRD32L6 23-32 D25-D32用」（丸型圧着端子対応品・サーマルリレー（欠相保護付））。表紙の形式欄は「サーマルリレ－形式：LRD15□□□、LRD3D15□□□A1」（資料の綴りのまま）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（25-32）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 2E は、同表の製品名称「サーマルリレー（欠相保護付）」から。トリップクラス 20 は、同資料の表紙（PDF p.1）の製品名「遅動形（クラス20）サーマルリレー及びその付属品」と、添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の現行品（生産中止品）の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No C17004（2017年10月10日）で生産中止：生産中止時期は即日、ラストオーダ対応は実施しない（既に生産中止）、補用品は無い。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護付）、丸型圧着端子対応品で、出典は富士の資料。代替品は LRD32L6（同資料 添付資料① 1/2 の行）。整定範囲は 25-32A から 23-32A に変わる。資料は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。適用接触器は資料の表記で「D25, D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR3D08L6",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR3D08L6",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 2.5,
+        "max": 4
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の代替品の欄の行「LR3D08L6 2.5-4 D09-D32用」（丸型圧着端子対応品・サーマルリレー（欠相保護なし））。生産中止品 LR3D15086A1 の代替品。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（2.5-4）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 1E（過負荷）は、同表の製品名称「サーマルリレー（欠相保護なし）」から。トリップクラス 20 は、同資料 添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の代替品の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、丸型圧着端子対応品。出典は富士電機機器制御の資料（Rep No C17004 添付資料①）で、LR3D15086A1 の代替品として載る。値は同資料の表と動作特性カーブから取った（シュナイダーの資料では確かめていない）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR3D10L6",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR3D10L6",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 4,
+        "max": 6
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の代替品の欄の行「LR3D10L6 4-6 D09-D32用」（丸型圧着端子対応品・サーマルリレー（欠相保護なし））。生産中止品 LR3D15106A1 の代替品。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（4-6）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 1E（過負荷）は、同表の製品名称「サーマルリレー（欠相保護なし）」から。トリップクラス 20 は、同資料 添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の代替品の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、丸型圧着端子対応品。出典は富士電機機器制御の資料（Rep No C17004 添付資料①）で、LR3D15106A1 の代替品として載る。値は同資料の表と動作特性カーブから取った（シュナイダーの資料では確かめていない）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR3D12L6",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR3D12L6",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 5.5,
+        "max": 8
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の代替品の欄の行「LR3D12L6 5.5-8 D09-D32用」（丸型圧着端子対応品・サーマルリレー（欠相保護なし））。生産中止品 LR3D15126A1 の代替品。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（5.5-8）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 1E（過負荷）は、同表の製品名称「サーマルリレー（欠相保護なし）」から。トリップクラス 20 は、同資料 添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の代替品の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、丸型圧着端子対応品。出典は富士電機機器制御の資料（Rep No C17004 添付資料①）で、LR3D15126A1 の代替品として載る。値は同資料の表と動作特性カーブから取った（シュナイダーの資料では確かめていない）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR3D14L6",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR3D14L6",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 7,
+        "max": 10
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の代替品の欄の行「LR3D14L6 7-10 D09-D32用」（丸型圧着端子対応品・サーマルリレー（欠相保護なし））。生産中止品 LR3D15146A1 の代替品。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（7-10）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 1E（過負荷）は、同表の製品名称「サーマルリレー（欠相保護なし）」から。トリップクラス 20 は、同資料 添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の代替品の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、丸型圧着端子対応品。出典は富士電機機器制御の資料（Rep No C17004 添付資料①）で、LR3D15146A1 の代替品として載る。値は同資料の表と動作特性カーブから取った（シュナイダーの資料では確かめていない）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR3D16L6",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR3D16L6",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 9,
+        "max": 13
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の代替品の欄の行「LR3D16L6 9-13 D12-D32用」（丸型圧着端子対応品・サーマルリレー（欠相保護なし））。生産中止品 LR3D15166A1 の代替品。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（9-13）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 1E（過負荷）は、同表の製品名称「サーマルリレー（欠相保護なし）」から。トリップクラス 20 は、同資料 添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の代替品の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、丸型圧着端子対応品。出典は富士電機機器制御の資料（Rep No C17004 添付資料①）で、LR3D15166A1 の代替品として載る。値は同資料の表と動作特性カーブから取った（シュナイダーの資料では確かめていない）。適用接触器は資料の表記で「D12-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR3D21L6",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR3D21L6",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 12,
+        "max": 18
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の代替品の欄の行「LR3D21L6 12-18 D18-D32用」（丸型圧着端子対応品・サーマルリレー（欠相保護なし））。生産中止品 LR3D15216A1 の代替品。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（12-18）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 1E（過負荷）は、同表の製品名称「サーマルリレー（欠相保護なし）」から。トリップクラス 20 は、同資料 添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の代替品の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、丸型圧着端子対応品。出典は富士電機機器制御の資料（Rep No C17004 添付資料①）で、LR3D15216A1 の代替品として載る。値は同資料の表と動作特性カーブから取った（シュナイダーの資料では確かめていない）。適用接触器は資料の表記で「D18-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR3D32L6",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR3D32L6",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 23,
+        "max": 32
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の代替品の欄の行「LR3D32L6 23-32 D25-D32用」（丸型圧着端子対応品・サーマルリレー（欠相保護なし））。生産中止品 LR3D15306A1・LR3D15326A1 の代替品。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（23-32）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 1E（過負荷）は、同表の製品名称「サーマルリレー（欠相保護なし）」から。トリップクラス 20 は、同資料 添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の代替品の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、丸型圧着端子対応品。出典は富士電機機器制御の資料（Rep No C17004 添付資料①）で、LR3D15306A1・LR3D15326A1 の代替品として載る。値は同資料の表と動作特性カーブから取った（シュナイダーの資料では確かめていない）。適用接触器は資料の表記で「D25-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR3D15086A1",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR3D15086A1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LR3D08L6",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 2.5,
+        "max": 4
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "生産中止と代替：富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の行「LR3D15086A1 2.5-4 D09-D32用 → LR3D08L6 2.5-4 D09-D32用」（丸型圧着端子対応品・サーマルリレー（欠相保護なし））。表紙の形式欄は「サーマルリレ－形式：LRD15□□□、LRD3D15□□□A1」（資料の綴りのまま）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（2.5-4）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 1E（過負荷）は、同表の製品名称「サーマルリレー（欠相保護なし）」から。トリップクラス 20 は、同資料の表紙（PDF p.1）の製品名「遅動形（クラス20）サーマルリレー及びその付属品」と、添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の現行品（生産中止品）の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No C17004（2017年10月10日）で生産中止：生産中止時期は即日、ラストオーダ対応は実施しない（既に生産中止）、補用品は無い。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、丸型圧着端子対応品で、出典は富士の資料。代替品は LR3D08L6（同資料 添付資料① 1/2 の行）。資料は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR3D15106A1",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR3D15106A1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LR3D10L6",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 4,
+        "max": 6
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "生産中止と代替：富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の行「LR3D15106A1 4-6 D09-D32用 → LR3D10L6 4-6 D09-D32用」（丸型圧着端子対応品・サーマルリレー（欠相保護なし））。表紙の形式欄は「サーマルリレ－形式：LRD15□□□、LRD3D15□□□A1」（資料の綴りのまま）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（4-6）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 1E（過負荷）は、同表の製品名称「サーマルリレー（欠相保護なし）」から。トリップクラス 20 は、同資料の表紙（PDF p.1）の製品名「遅動形（クラス20）サーマルリレー及びその付属品」と、添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の現行品（生産中止品）の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No C17004（2017年10月10日）で生産中止：生産中止時期は即日、ラストオーダ対応は実施しない（既に生産中止）、補用品は無い。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、丸型圧着端子対応品で、出典は富士の資料。代替品は LR3D10L6（同資料 添付資料① 1/2 の行）。資料は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR3D15126A1",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR3D15126A1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LR3D12L6",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 5.5,
+        "max": 8
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "生産中止と代替：富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の行「LR3D15126A1 5.5-8 D09-D32用 → LR3D12L6 5.5-8 D09-D32用」（丸型圧着端子対応品・サーマルリレー（欠相保護なし））。表紙の形式欄は「サーマルリレ－形式：LRD15□□□、LRD3D15□□□A1」（資料の綴りのまま）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（5.5-8）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 1E（過負荷）は、同表の製品名称「サーマルリレー（欠相保護なし）」から。トリップクラス 20 は、同資料の表紙（PDF p.1）の製品名「遅動形（クラス20）サーマルリレー及びその付属品」と、添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の現行品（生産中止品）の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No C17004（2017年10月10日）で生産中止：生産中止時期は即日、ラストオーダ対応は実施しない（既に生産中止）、補用品は無い。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、丸型圧着端子対応品で、出典は富士の資料。代替品は LR3D12L6（同資料 添付資料① 1/2 の行）。資料は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR3D15146A1",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR3D15146A1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LR3D14L6",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 7,
+        "max": 10
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "生産中止と代替：富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の行「LR3D15146A1 7-10 D09-D32用 → LR3D14L6 7-10 D09-D32用」（丸型圧着端子対応品・サーマルリレー（欠相保護なし））。表紙の形式欄は「サーマルリレ－形式：LRD15□□□、LRD3D15□□□A1」（資料の綴りのまま）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（7-10）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 1E（過負荷）は、同表の製品名称「サーマルリレー（欠相保護なし）」から。トリップクラス 20 は、同資料の表紙（PDF p.1）の製品名「遅動形（クラス20）サーマルリレー及びその付属品」と、添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の現行品（生産中止品）の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No C17004（2017年10月10日）で生産中止：生産中止時期は即日、ラストオーダ対応は実施しない（既に生産中止）、補用品は無い。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、丸型圧着端子対応品で、出典は富士の資料。代替品は LR3D14L6（同資料 添付資料① 1/2 の行）。資料は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR3D15166A1",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR3D15166A1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LR3D16L6",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 9,
+        "max": 13
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "生産中止と代替：富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の行「LR3D15166A1 9-13 D12-D32用 → LR3D16L6 9-13 D12-D32用」（丸型圧着端子対応品・サーマルリレー（欠相保護なし））。表紙の形式欄は「サーマルリレ－形式：LRD15□□□、LRD3D15□□□A1」（資料の綴りのまま）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（9-13）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 1E（過負荷）は、同表の製品名称「サーマルリレー（欠相保護なし）」から。トリップクラス 20 は、同資料の表紙（PDF p.1）の製品名「遅動形（クラス20）サーマルリレー及びその付属品」と、添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の現行品（生産中止品）の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No C17004（2017年10月10日）で生産中止：生産中止時期は即日、ラストオーダ対応は実施しない（既に生産中止）、補用品は無い。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、丸型圧着端子対応品で、出典は富士の資料。代替品は LR3D16L6（同資料 添付資料① 1/2 の行）。資料は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。適用接触器は資料の表記で「D12-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR3D15216A1",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR3D15216A1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LR3D21L6",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 12,
+        "max": 18
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "生産中止と代替：富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の行「LR3D15216A1 12-18 D18-D32用 → LR3D21L6 12-18 D18-D32用」（丸型圧着端子対応品・サーマルリレー（欠相保護なし））。表紙の形式欄は「サーマルリレ－形式：LRD15□□□、LRD3D15□□□A1」（資料の綴りのまま）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（12-18）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 1E（過負荷）は、同表の製品名称「サーマルリレー（欠相保護なし）」から。トリップクラス 20 は、同資料の表紙（PDF p.1）の製品名「遅動形（クラス20）サーマルリレー及びその付属品」と、添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の現行品（生産中止品）の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No C17004（2017年10月10日）で生産中止：生産中止時期は即日、ラストオーダ対応は実施しない（既に生産中止）、補用品は無い。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、丸型圧着端子対応品で、出典は富士の資料。代替品は LR3D21L6（同資料 添付資料① 1/2 の行）。資料は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。適用接触器は資料の表記で「D18-D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR3D15306A1",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR3D15306A1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LR3D32L6",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 23,
+        "max": 28
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "生産中止と代替：富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の行「LR3D15306A1 23-28 D25, D32用 → LR3D32L6 23-32 D25-D32用」（丸型圧着端子対応品・サーマルリレー（欠相保護なし））。表紙の形式欄は「サーマルリレ－形式：LRD15□□□、LRD3D15□□□A1」（資料の綴りのまま）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（23-28）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 1E（過負荷）は、同表の製品名称「サーマルリレー（欠相保護なし）」から。トリップクラス 20 は、同資料の表紙（PDF p.1）の製品名「遅動形（クラス20）サーマルリレー及びその付属品」と、添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の現行品（生産中止品）の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No C17004（2017年10月10日）で生産中止：生産中止時期は即日、ラストオーダ対応は実施しない（既に生産中止）、補用品は無い。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、丸型圧着端子対応品で、出典は富士の資料。代替品は LR3D32L6（同資料 添付資料① 1/2 の行）。整定範囲は 23-28A から 23-32A に変わる。資料は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。適用接触器は資料の表記で「D25, D32用」（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR3D15326A1",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR3D15326A1",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LR3D32L6",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 25,
+        "max": 32
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "生産中止と代替：富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の行「LR3D15326A1 25-32 D25, D32用 → LR3D32L6 23-32 D25-D32用」（丸型圧着端子対応品・サーマルリレー（欠相保護なし））。表紙の形式欄は「サーマルリレ－形式：LRD15□□□、LRD3D15□□□A1」（資料の綴りのまま）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
+        "checkedAt": "2026-12-27",
+        "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（25-32）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 1E（過負荷）は、同表の製品名称「サーマルリレー（欠相保護なし）」から。トリップクラス 20 は、同資料の表紙（PDF p.1）の製品名「遅動形（クラス20）サーマルリレー及びその付属品」と、添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の現行品（生産中止品）の動作特性カーブの見出し「Class 20」。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No C17004（2017年10月10日）で生産中止：生産中止時期は即日、ラストオーダ対応は実施しない（既に生産中止）、補用品は無い。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、丸型圧着端子対応品で、出典は富士の資料。代替品は LR3D32L6（同資料 添付資料① 1/2 の行）。整定範囲は 25-32A から 23-32A に変わる。資料は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。適用接触器は資料の表記で「D25, D32用」（取付先の接触器は登録していない）。"
   }
 ]

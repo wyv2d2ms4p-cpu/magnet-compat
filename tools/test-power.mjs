@@ -3,7 +3,7 @@
  *
  * 設計は `docs/design-photo-batch-2026-12-13.md` 8章（D111）。守っていること：
  * - 登録した型式は、8-1 の3型式（生産の状態も後継も持たない）と、オムロンの推奨代替品の資料の旧形・代替、IDEC の PS5R と代替の PS5R-V、
- *   コーセルの生産中止品 PBA・PAA・R・PLA（15F・30F・50F）、富士電機 CY1（代替機種の無い生産終了品）だけ（多くても少なくても落ちる）
+ *   コーセルの生産中止品 PBA・PAA・R・PLA（15F・30F・50F）・P・K・RR、富士電機 CY1（代替機種の無い生産終了品。カバー無品とカバー付品）だけ（多くても少なくても落ちる）
  * - 後継は候補の条件を問わず先頭に出て、入力電圧・出力電流・外形・端子の違いがカードの確認項目に出る（D120 追記14）
  * - 種類（DC 電源・冗長モジュール）が違う組は、どの段にも出ない
  * - DC 電源：出力電圧（公称）が同じ／入力の種類と範囲が基準機を含む／定格出力電流が同じか大きい、の組だけが出る。
@@ -206,7 +206,8 @@ const COSEL_OLD_LIST = COSEL_OLD_TABLE.flatMap((line) => {
  * 生産終了の根拠は生産終了機器一覧[電源機器]の「スイッチングパワーサプライ」の表（時期 2011-9、代替機種「-」）。
  * データから作ると、電流の写し間違いや型式の抜けがあっても通るため、別に持つ。
  * CY130（p.9）は可変範囲の読み取りが食い違い、形式も CR 付きの4つだけなので登録しない。
- * カバー付（末尾 C）は電気的な仕様が同じで見分ける値が無いので登録しない（依頼者に確かめる）。
+ * カバー付（末尾 C）は同じ表の「カバー付品」の行に1つずつ載っているので、カバー無品と同じ値で登録する（D120 追記50）。
+ * 表は1つで形式の行だけが分かれているので、書き写しも1つにして両方を作る。別に書くと、片方だけ直したときに食い違いが検査を通る。
  */
 const FUJI_CY1_TABLE = `
 CY103 | 05:6 12:2.5 15:2 24:1.3 48:0.6
@@ -218,11 +219,59 @@ const FUJI_CY1_LIST = FUJI_CY1_TABLE.flatMap((line) => {
   const [family, row] = line.split(' | ');
   return row.split(' ').map((x) => {
     const [code, a] = x.split(':');
-    return { model: `${family}-${code}`, family, v: Number(code), a: Number(a) };
+    return ['', 'C'].map((cover) => ({ model: `${family}-${code}${cover}`, base: `${family}-${code}`, cover: cover === 'C', family, v: Number(code), a: Number(a) }));
+  }).flat();
+});
+/*
+ * コーセル P・K・RR のカタログ（SFJ_P.pdf。May 20, 2010、SFJ_K.pdf・SFJ_RR.pdf。September 03, 2015）の表の書き写し（D120 追記51）。
+ * `モデル カタログのページ 幅x高さx奥行き 切替の推奨品 入力 | 出力電圧:定格電流`。外形は K・RR の表の欄（P の表には欄が無く、外形図だけなので持たない）。
+ * K・RR のカタログと取扱説明はスキャンの画像なので、ページを画像にして読んだ。推奨品はモデルごとの製品ページの「切替（類似）推奨品」（PT1500 のページには欄が無い）。
+ * RR の表は「R15-5/RR15-5」のように R と並べて書く。★の付く R だけの列（3V・9V・18V）は RR に無いので作らない。
+ * 入力の記号：FULL＝AC85〜264（1相）と DC110〜370、SW＝AC85〜132 と AC170〜264（端子切換）と DC220〜370（200V 側だけ）、
+ * AUTO＝AC85〜132 と AC170〜264（自動切換。DC の記載なし）、3PH＝三相 AC170〜264、K10＝AC85〜132 と DC90〜170、K＝AC85〜132 と DC110〜170。
+ */
+const COSEL_PKR_TABLE = `
+P15 1 - PDA15F FULL | 5:3 9:1.7 12:1.3 15:1 18:0.9 24:0.7 30:0.5 48:0.35
+P30 3 - PDA30F FULL | 5:6 9:3.4 12:2.5 15:2 18:1.7 24:1.3 30:1 48:0.63
+P50 5 - PDA50F SW | 5:10 9:5.5 12:4.2 15:3.4 18:2.8 24:2.1 30:1.7 48:1
+P100 7 - PDA100F SW | 5:20 9:11.2 12:8.5 15:7 18:5.6 24:4.5 30:3.3 48:2.1
+P150 9 - PDA150F SW | 5:30 9:16.7 12:13 15:10 18:8.4 24:6.5 30:5 48:3.3
+P300 11 - PCA300F・PDA300F AUTO | 5:60 12:27 15:22 18:17 24:14 30:10 48:6.5
+P600 13 - PCA600F・PDA600F AUTO | 5:120 12:53 15:43 18:34 24:27 30:20 48:13
+P1500 15 - PCA1500F SW | 5:300 12:125 15:100 18:84 24:65
+PT1500 17 - - 3PH | 5:300 24:65
+K10A 1 27x74x68 PDA15F・PJA15F K10 | 5:2 12:0.9 15:0.7 24:0.5
+K15A 3 35x97x99.5 PDA15F・PJA15F K | 5:3 12:1.3 15:1 24:0.7
+K25A 5 35x97x124.5 PDA30F・PJA30F K | 5:5 12:2.1 15:1.7 24:1.1
+K50A 7 37x97x161 PDA50F・PJA50F K | 5:10 12:4.2 15:3.4 24:2.1
+K100A 9 50x93x168.5 PDA100F・PJA100F K | 5:20 12:8.5 15:7 24:4.5
+K150A 11 65x93x179 PDA150F・PJA150F K | 5:30 12:13 15:10 24:6.5
+RR15 1 30x69x84 PDA15F・PJA15F K | 5:3 12:1.3 15:1 24:0.7
+RR25 3 31x69x104 PDA30F・PJA30F K | 5:5 12:2.1 15:1.7 24:1.1
+RR50 5 33x85x119 PDA50F・PJA50F K | 5:10 12:4.2 15:3.4 24:2.2
+RR100 7 34.5x93x160 PDA100F・PJA100F K | 5:20 12:8.5 15:7 24:4.5
+RR150 9 44.5x93x175 PDA150F・PJA150F K | 5:30 12:13 15:10 24:6.5`.trim().split('\n');
+/** 入力の記号を、交流は [下限, 上限, 相数] の並び、直流は [下限, 上限] にする */
+const COSEL_PKR_INPUT = {
+  FULL: { ac: [[85, 264, 1]], dc: [110, 370] },
+  SW: { ac: [[85, 132, 1], [170, 264, 1]], dc: [220, 370] },
+  AUTO: { ac: [[85, 132, 1], [170, 264, 1]] },
+  '3PH': { ac: [[170, 264, 3]] },
+  K10: { ac: [[85, 132, 1]], dc: [90, 170] },
+  K: { ac: [[85, 132, 1]], dc: [110, 170] },
+};
+const COSEL_PKR_DATE = { P: '2011年11月30日', K: '2005年5月31日', RR: '2005年5月31日' };
+const COSEL_PKR_LIST = COSEL_PKR_TABLE.flatMap((line) => {
+  const [head, row] = line.split(' | ');
+  const [family, page, size, rec, input] = head.split(' ');
+  const series = /^(RR|K|P)/.exec(family)[1];
+  return row.split(' ').map((x) => {
+    const [v, a] = x.split(':').map(Number);
+    return { model: `${family}-${v}`, family, series, page: Number(page), size: size === '-' ? null : size, rec: rec === '-' ? [] : rec.split('・'), v, a, ...COSEL_PKR_INPUT[input] };
   });
 });
 const IDEC_NEW = [...new Set(IDEC_PAIRS.map((p) => p.to))];
-const TOTAL = EXPECTED.length + OMRON_OLD.length + OMRON_NEW.length + IDEC_PAIRS.length + IDEC_NEW.length + COSEL_LIST.length + COSEL_OLD_LIST.length + FUJI_CY1_LIST.length;
+const TOTAL = EXPECTED.length + OMRON_OLD.length + OMRON_NEW.length + IDEC_PAIRS.length + IDEC_NEW.length + COSEL_LIST.length + COSEL_OLD_LIST.length + COSEL_PKR_LIST.length + FUJI_CY1_LIST.length;
 const idec = all.filter((d) => d.maker === 'IDEC');
 const cosel = all.filter((d) => d.maker === 'コーセル');
 const phoenix = all.filter((d) => EXPECTED.some(([id]) => id === d.id));
@@ -234,9 +283,9 @@ const sameSet = (list, models) => JSON.stringify(list.map((d) => d.model).sort()
   const got = phoenix.map((d) => [d.id, d.model]).sort((x, y) => x[0].localeCompare(y[0]));
   const gotOmron = omron.map((d) => d.model).sort();
   const want = [...OMRON_OLD, ...OMRON_NEW].sort();
-  check(`登録は 8-1 の3型式（id と型式の綴り）と、オムロンの資料の表の旧形 ${OMRON_OLD.length}・代替 ${OMRON_NEW.length}、IDEC の表の旧形 ${IDEC_PAIRS.length}・代替 ${IDEC_NEW.length}、コーセル PBA ${COSEL_LIST.length}・PAA と R と PLA ${COSEL_OLD_LIST.length}、富士電機 CY1 ${FUJI_CY1_LIST.length} 型式だけ（登録 ${all.length} 件）`,
+  check(`登録は 8-1 の3型式（id と型式の綴り）と、オムロンの資料の表の旧形 ${OMRON_OLD.length}・代替 ${OMRON_NEW.length}、IDEC の表の旧形 ${IDEC_PAIRS.length}・代替 ${IDEC_NEW.length}、コーセル PBA ${COSEL_LIST.length}・PAA と R と PLA ${COSEL_OLD_LIST.length}・P と K と RR ${COSEL_PKR_LIST.length}、富士電機 CY1 ${FUJI_CY1_LIST.length} 型式だけ（登録 ${all.length} 件）`,
     all.length === TOTAL && JSON.stringify(got) === JSON.stringify(EXPECTED) && JSON.stringify(gotOmron) === JSON.stringify(want)
-      && sameSet(idec, [...IDEC_PAIRS.map((p) => p.from), ...IDEC_NEW]) && sameSet(cosel, [...COSEL_LIST, ...COSEL_OLD_LIST].map((x) => x.model))
+      && sameSet(idec, [...IDEC_PAIRS.map((p) => p.from), ...IDEC_NEW]) && sameSet(cosel, [...COSEL_LIST, ...COSEL_OLD_LIST, ...COSEL_PKR_LIST].map((x) => x.model))
       && sameSet(fuji, FUJI_CY1_LIST.map((x) => x.model)),
     [...gotOmron.filter((m) => !want.includes(m)).map((m) => `表に無い ${m}`), ...want.filter((m) => !gotOmron.includes(m)).map((m) => `登録に無い ${m}`), JSON.stringify(got)].join('・'));
   const flagged = phoenix.filter((d) => 'discontinued' in d || 'successorId' in d);
@@ -324,23 +373,72 @@ const sameSet = (list, models) => JSON.stringify(list.map((d) => d.model).sort()
 }
 {
   /*
+   * コーセル P・K・RR（D120 追記51）。値は表の書き写しと照らす。最大出力電力は表の欄の値で、どの型式も定格電圧×定格電流と同じなので、それで照らす。
+   * 調整範囲は表のとおり ±10%（P1500 は −20〜＋10%、PT1500 は電圧ごとの欄 4.00〜5.50・19.20〜26.40）。
+   * 並列運転は P300・P600・P1500・PT1500 だけができる（取扱説明の表）。K・RR の取扱説明はダイオードを入れた配線を「並列運転が可能」と書くが、
+   * 各電源の電流を定格以下に抑える使い方で、カタログと取扱説明の表は「並列 ×」なので、できないとして持つ。
+   */
+  const bad = [];
+  const ng = (ok, text) => { if (!ok) bad.push(text); };
+  const near = (x, y) => Math.abs(x - y) < 1e-9;
+  for (const { model, family, series, page, size, rec, v, a, ac, dc } of COSEL_PKR_LIST) {
+    const d = byModel.get(model);
+    if (!d) { bad.push(`${model}: 登録に無い`); continue; }
+    ng(d.discontinued === true && !('successorId' in d) && d.series === series, `${model}: 生産の状態・後継・系列`);
+    const inputs = d.specs.inputRanges.map((r) => [r.kind, r.phases ?? '', r.minV, r.maxV].join()).join('/');
+    const want = [...ac.map(([lo, hi, ph]) => `交流,${ph},${lo},${hi}`), ...(dc ? [`直流,,${dc.join()}`] : [])].join('/');
+    ng(inputs === want, `${model}: 入力 ${inputs}`);
+    ng(d.specs.outputVoltageV === v && d.specs.ratedOutputCurrentA === a && near(d.specs.outputPowerW, v * a), `${model}: 電圧・電流・電力`);
+    ng(size === null ? !('dims' in d) && d.evidence.dims.state === 'unverified' : [d.dims?.w, d.dims?.h, d.dims?.d].join('x') === size, `${model}: 外形`);
+    const adj = family === 'PT1500' ? { 5: [4, 5.5], 24: [19.2, 26.4] }[v] : family === 'P1500' ? [v * 0.8, v * 1.1] : [v * 0.9, v * 1.1];
+    const { min, max } = d.specs.outputVoltageAdjustV;
+    ng(near(min, adj[0]) && near(max, adj[1]), `${model}: 調整範囲`);
+    ng(d.specs.parallelConnection === ['P300', 'P600', 'P1500', 'PT1500'].includes(family) && d.specs.seriesConnection === true, `${model}: 並列・直列`);
+    ng(d.note.startsWith(`生産中止（${COSEL_PKR_DATE[series]}。`), `${model}: 中止の日付`);
+    const named = [...new Set(d.note.match(/P[A-Z]A\d+F/g) || [])].sort().join();
+    ng(named === [...rec].sort().join() && (rec.length > 0) === /形名ごとの対応は書いていない/.test(d.note), `${model}: 切替の推奨品 ${named}`);
+    // 端子切換の機種は、今の盤でどちらに切り換えてあるかを確かめる注意が要る（両方の範囲を持つので、AC100V の盤の候補にも出る）
+    ng(/入力電圧切換端子/.test(d.note) === (dc?.[0] === 220), `${model}: 端子切換の注意`);
+    ng(new RegExp(`p\\.${page}（ページの番号 `).test(d.evidence.model.srcNote) && d.evidence.model.srcUrl === `https://www.cosel.com/product/powersupply/${series}/${family}`, `${model}: 出典のページ`);
+    // 値の出典はカタログの PDF。製品ページの URL や別の系列のカタログを指していると、検算の行き先を誤る
+    const pdf = `https://www.cosel.com/tool/tag/pdf/SFJ_${series}.pdf`;
+    ng(d.evidence.specs.state === 'verified' && d.evidence.specs.srcUrl === pdf && new RegExp(`p\\.${page}（ページの番号 `).test(d.evidence.specs.srcNote), `${model}: 値の出典`);
+    ng(size === null || (d.evidence.dims.state === 'verified' && d.evidence.dims.srcUrl === pdf), `${model}: 外形の出典`);
+    // ユニット形をねじで取り付ける機種。取付の値が違うと、取付の確認項目が別の比べ方になる
+    ng(d.mounting === '直接取付', `${model}: 取付`);
+  }
+  check(`コーセル P・K・RR の ${COSEL_PKR_LIST.length} 型式は生産終了で、電圧・電流・最大出力電力・入力の範囲（端子切換は両方の範囲）・外形・調整範囲・直列と並列・中止日・切替の推奨品が資料と一致し、後継は持たない`,
+    ['P:61', 'K:24', 'RR:20'].every((x) => { const [k, c] = x.split(':'); return COSEL_PKR_LIST.filter((y) => y.series === k).length === Number(c); }) && bad.length === 0, bad.slice(0, 8).join('・'));
+}
+{
+  /*
    * 富士電機 CY1 は代替機種の無い生産終了品。入力の相数がカタログに無いので（IDEC と同じ扱い）入力を比べる値に持たず、
    * そのためどの型式の候補にも出ない。入力を持たせると、相数を推測で埋めたことになる。
    */
   const bad = [];
-  for (const { model, family, v, a } of FUJI_CY1_LIST) {
+  for (const { model, base, cover, family, v, a } of FUJI_CY1_LIST) {
     const d = byModel.get(model);
     if (!d) { bad.push(`${model}: 登録に無い`); continue; }
     if (d.discontinued !== true || 'successorId' in d || d.series !== 'CY1') bad.push(`${model}: 生産の状態・後継・系列`);
     if (d.specs.outputVoltageV !== v || d.specs.ratedOutputCurrentA !== a) bad.push(`${model}: 電圧・電流`);
     if (d.specs.parallelConnection !== false || d.specs.seriesConnection !== true) bad.push(`${model}: 並列・直列`);
     if ('inputRanges' in d.specs || !/相数を書いた欄が無い/.test(d.note) || !/AC85〜264V/.test(d.note)) bad.push(`${model}: 入力の扱い`);
-    if (!d.note.startsWith('生産終了（2011年9月。') || !/代替機種の欄は「-」/.test(d.note)) bad.push(`${model}: 生産終了の時期・代替`);
-    if (!new RegExp(`p\\.${4 + ['CY103', 'CY105', 'CY107', 'CY110', 'CY115'].indexOf(family)} の ${family}`).test(d.evidence.model.srcNote)) bad.push(`${model}: 出典のページ`);
+    if (!/生産終了（2011年9月。/.test(d.note) || !/代替機種の欄は「-」/.test(d.note)) bad.push(`${model}: 生産終了の時期・代替`);
+    /*
+     * 曖昧一致の一覧で同じ値の2行（CY103-12 と CY103-12C）が並ぶので、カバーの有無を note の先頭に書く（D120 追記50）。
+     * 先頭の文が相手の形式を名指ししていることも見る。名指しが食い違うと、選び直す先を誤って案内する。
+     */
+    const head = cover ? `カバー付品（形式の末尾 C。カバー無品は ${base}）。` : `カバー無品（カバー付は末尾 C の ${base}C）。`;
+    if (!d.note.startsWith(head)) bad.push(`${model}: note の先頭`);
+    // 以前の note は「カバー付の形式（末尾 C。…C）は電気的な仕様の欄が同じだが、登録していない」。言い回しが変わっても、
+    // カバー付に触れた同じ文の中で「登録していない・登録しない」と言っていれば、登録したあとの事実と食い違うので落とす。
+    // 括弧の中の「。」（末尾 C。…）で文が切れないよう、括弧書きを除いてから文に分ける
+    if (d.note.replace(/（[^）]*）/g, '').split('。').some((x) => /カバー付/.test(x) && /登録(して|され)(い)?(ない|ません)|登録し(ない|ません|ていない|せず)|登録せず|未登録/.test(x))) bad.push(`${model}: カバー付を登録していないと書いたまま`);
+    if (!new RegExp(`p\\.${4 + ['CY103', 'CY105', 'CY107', 'CY110', 'CY115'].indexOf(family)} の ${family}.*（カバー${cover ? '付' : '無'}品の欄）`).test(d.evidence.model.srcNote)) bad.push(`${model}: 出典のページ`);
   }
   const listed = fuji.filter((d) => ['successor', 'exact', 'classMatch', 'rework'].some((k) => all.some((m) => m.id !== d.id && computeTiers(m, cat, {})[k].some((c) => c.id === d.id))));
-  check(`富士電機 CY1 の ${FUJI_CY1_LIST.length} 型式は生産終了で、電圧・電流・直列と並列がカタログの表と一致し、後継も入力の範囲も持たず、ほかの型式の候補に出ない`,
-    FUJI_CY1_LIST.length === 25 && bad.length === 0 && listed.length === 0, [...bad.slice(0, 8), ...listed.map((d) => `候補に出る ${d.model}`)].join('・'));
+  check(`富士電機 CY1 の ${FUJI_CY1_LIST.length} 型式（カバー無品 ${FUJI_CY1_LIST.filter((x) => !x.cover).length}・カバー付品 ${FUJI_CY1_LIST.filter((x) => x.cover).length}）は生産終了で、電圧・電流・直列と並列がカタログの表と一致し、note の先頭でカバーの有無と相手の形式を言い、後継も入力の範囲も持たず、ほかの型式の候補に出ない`,
+    FUJI_CY1_LIST.length === 50 && FUJI_CY1_LIST.filter((x) => x.cover).length === 25 && bad.length === 0 && listed.length === 0, [...bad.slice(0, 8), ...listed.map((d) => `候補に出る ${d.model}`)].join('・'));
 }
 {
   const kinds = all.map((d) => `${d.model}:${powerKindOf(d)}`);
@@ -398,29 +496,33 @@ const same5V = (m, c) => {
       if (m !== c && m.v === c.v && c.a >= m.a && c1 <= m1 && m2 <= c2) want.add(`${m.model}→${c.model}`);
     }
   }
-  const isOld = (d) => COSEL_OLD_LIST.some((x) => x.model === d.model);
+  const isOld = (d) => [...COSEL_OLD_LIST, ...COSEL_PKR_LIST].some((x) => x.model === d.model);
   const got = edges.classMatch.filter(([m, c]) => (m.maker === 'コーセル' || c.maker === 'コーセル') && !isOld(m) && !isOld(c)).map(([m, c]) => `${m.model}→${c.model}`);
   const diff = [...got.filter((x) => !want.has(x)).map((x) => `余分 ${x}`), ...[...want].filter((x) => !got.includes(x)).map((x) => `足りない ${x}`)];
   check(`コーセル PBA が入る下の段 ${want.size}本は、出力電圧が同じで、入力の範囲（DC も）を含み、定格出力電流が同じか大きい組だけ（入力を持たない IDEC とは組にならない）`,
     big5.length > 0 && got.length === want.size && diff.length === 0, diff.slice(0, 8).join('・'));
 
   /*
-   * PAA・R・PLA が入る組。期待値は表の書き写しと、相手の型式ごとにここへ書いた入力・電流から数える
+   * PAA・R・PLA・P・K・RR が入る組。期待値は表の書き写しと、相手の型式ごとにここへ書いた入力・電流から数える
    * （src の判定関数や data の値を使うと、値の写し間違いも判定の壊れも両方そのまま期待値になる）。
    */
-  const FULL = [85, 264];
+  const FULL = [85, 264, 1];
   const others = [
     { model: 'TRIO-PS/1AC/24DC/ 5', v: 24, a: 5, ac: [FULL] },
     { model: 'TRIO3-PS/1AC/24DC/5', v: 24, a: 5, ac: [FULL], dc: [90, 264] },
     ...['S8FS-G10005C', 'S8FS-G10005CD'].map((model) => ({ model, v: 5, a: 16, ac: [FULL], dc: [120, 130] })),
     ...omron.filter((d) => /^S82J-10005/.test(d.model)).map((d) => {
       const k = /^S82J-10005[A-F]([12]?)D?$/.exec(d.model)[1];
-      return { model: d.model, v: 5, a: 20, ac: k === '1' ? [[85, 132]] : k === '2' ? [[170, 264]] : [[85, 132], [170, 264]], ...(k === '1' ? { dc: [110, 170] } : {}) };
+      return { model: d.model, v: 5, a: 20, ac: k === '1' ? [[85, 132, 1]] : k === '2' ? [[170, 264, 1]] : [[85, 132, 1], [170, 264, 1]], ...(k === '1' ? { dc: [110, 170] } : {}) };
     }),
     ...COSEL_LIST.map((x) => ({ model: x.model, v: x.v, a: x.a, ac: [FULL], dc: dcRange(x.family) })),
   ];
-  const olds = COSEL_OLD_LIST.map((x) => ({ model: x.model, v: x.v, a: x.a, ac: [x.ac], dc: x.dc, old: true }));
-  const inside = (x, y) => y[0] <= x[0] && x[1] <= y[1];
+  const olds = [
+    ...COSEL_OLD_LIST.map((x) => ({ model: x.model, v: x.v, a: x.a, ac: [[...x.ac, 1]], dc: x.dc, old: true })),
+    ...COSEL_PKR_LIST.map((x) => ({ model: x.model, v: x.v, a: x.a, ac: x.ac, dc: x.dc, old: true })),
+  ];
+  // 交流は相数も合わないと含まない（PT1500 の三相は、1相の範囲を含まない）。直流は相数を持たないので3つ目は undefined どうし
+  const inside = (x, y) => y[0] <= x[0] && x[1] <= y[1] && x[2] === y[2];
   const wantOld = new Set();
   for (const m of [...others, ...olds]) {
     for (const c of [...others, ...olds]) {
@@ -430,7 +532,7 @@ const same5V = (m, c) => {
   }
   const gotOld = edges.classMatch.filter(([m, c]) => isOld(m) || isOld(c)).map(([m, c]) => `${m.model}→${c.model}`);
   const diffOld = [...gotOld.filter((x) => !wantOld.has(x)).map((x) => `余分 ${x}`), ...[...wantOld].filter((x) => !gotOld.includes(x)).map((x) => `足りない ${x}`)];
-  check(`コーセル PAA・R・PLA が入る下の段 ${wantOld.size}本は、出力電圧が同じで、入力の範囲（DC も）を含み、定格出力電流が同じか大きい組だけ`,
+  check(`コーセル PAA・R・PLA・P・K・RR が入る下の段 ${wantOld.size}本は、出力電圧が同じで、入力の範囲（DC も）を含み、定格出力電流が同じか大きい組だけ`,
     wantOld.size > 0 && gotOld.length === wantOld.size && diffOld.length === 0, diffOld.slice(0, 8).join('・'));
   /*
    * 並びは登録順なので、コーセルの生産中止品を data の前のほうへ移すと、生産終了と書かれていない型式より先に並ぶ。
