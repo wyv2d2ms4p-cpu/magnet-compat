@@ -37,12 +37,12 @@ import { fileURLToPath } from 'node:url';
 
 import { loadDevices, devicesOf, store } from '../src/core/store.mjs';
 import { getCategory, primarySpec, distinguishingSpec } from '../src/core/registry.mjs';
-import { computeCompatibles, withinWindow } from '../src/core/compat.mjs';
+import { computeCompatibles, withinWindow, rangeOverlap, isSeriesScope } from '../src/core/compat.mjs';
 import { num, normLoose } from '../src/core/util.mjs';
 import { inverterMatchCount, servoSupplyPhases } from '../src/categories/drive.mjs';
 import '../src/categories/sensors.mjs';
 import { comparedQuantity } from '../src/categories/contactor.mjs';
-import '../src/categories/thermal.mjs';
+import { OVERLAP_THRESHOLD } from '../src/categories/thermal.mjs';
 import { FUJI_ADDED, FUJI_G2P, FUJI_P, FUJI_RATINGS } from './fuji-inverter-tables.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -2280,6 +2280,94 @@ check('FR-F820-5.5K と FRN5.5G2P-2J のカードは、どちらから引いて�
   [['FR-F820-5.5K', 'FRN5.5G2P-2J'], ['FRN5.5G2P-2J', 'FR-F820-5.5K']].every(([a, b]) => candidates(a).includes(b)
     && ratingText(get(a), get(b)).includes('適用モータ容量は各社の軽負荷の定格（三菱電機は LD、富士電機は HND）で比べています。')),
   ratingText(get('FR-F820-5.5K'), get('FRN5.5G2P-2J')));
+
+/* ---- 22. サーマルのトリップクラス（D120 追記47・設計 D122） ---- */
+
+/**
+ * クラスが両方にあって違う組を外す分岐は、順番表43 の実データ（旧形・代替ともクラス20）では通らないので、
+ * 仮想の組で固定する（設計 8-1「実データで0件になる分岐は仮想の組で固定する」）。整定範囲を同じにし、
+ * 後継にもしておくのは、外れた理由がクラスだけであることを確かめるため（範囲や後継で外れても PASS しないように）。
+ */
+const tcBase = { category: 'thermal', maker: '仮想', modelStatus: 'catalog-confirmed', evidence: {} };
+const tcDev = (id, tripClass, successorId) => ({ ...tcBase, id, model: id, ...(successorId ? { successorId } : {}),
+  specs: { protect: '2E', setRangeA: { min: 4, max: 6 }, ...(tripClass ? { tripClass } : {}) } });
+const tcDevs = [tcDev('TC-20', '20', 'TC-10'), tcDev('TC-10', '10'), tcDev('TC-20B', '20'), tcDev('TC-NONE'), tcDev('TC-NONE2')];
+loadDevices(tcDevs);
+const tcCat = getCategory('thermal');
+const tcDevOf = (id) => tcDevs.find((d) => d.id === id);
+const tcCand = (from, to) => computeCompatibles(tcDevOf(from), tcCat).find((c) => c.id === to);
+const tcPanel = (from, to) => {
+  const c = tcCand(from, to);
+  return c ? tcCat.detailPanels(tcDevOf(from), c).find((p) => p.title === 'トリップクラス') ?? null : undefined;
+};
+check('トリップクラスが両方にあって違うサーマルの組は、整定範囲が同じで後継に指定されていても、どちらの向きでも候補に出ない（仮想の組 クラス20 ⇔ クラス10。D120 追記47）',
+  tcCand('TC-20', 'TC-10') === undefined && tcCand('TC-10', 'TC-20') === undefined
+    && tcCat.gate(tcDevOf('TC-10'), tcDevOf('TC-20B')) === false && tcCat.gate(tcDevOf('TC-20B'), tcDevOf('TC-20')) === true);
+check('トリップクラスが両方にあって同じサーマルの組は候補に出て、「トリップクラス」の枠が「クラス20 同一」と言う（D122）',
+  tcPanel('TC-20', 'TC-20B')?.body === 'クラス20 同一' && tcPanel('TC-20', 'TC-20B')?.tone === 'ok', JSON.stringify(tcPanel('TC-20', 'TC-20B')));
+const tcOneSide = [['TC-20', 'TC-NONE', '基準はクラス20、候補はトリップクラスの登録がありません。'], ['TC-NONE', 'TC-20', '基準はトリップクラスの登録がありません、候補はクラス20。']];
+check('トリップクラスを片方だけが持つサーマルの組は、どちらの向きでも候補に出て、橙の枠が持つ側のクラスを言い「クラスを確かめる」と言う（同じクラスとみなさない。D120 追記47）',
+  tcOneSide.every(([a, b, head]) => { const p = tcPanel(a, b); return p?.tone === 'warn' && p.body.startsWith(head) && p.body.includes('クラスを確かめる'); }),
+  tcOneSide.map(([a, b]) => JSON.stringify(tcPanel(a, b))).join(' / '));
+check('トリップクラスを両方とも持たないサーマルの組は候補に出て、「トリップクラス」の枠を出さない（クラスを登録する前の画面のまま。D122 11-3）',
+  tcPanel('TC-NONE', 'TC-NONE2') === null, JSON.stringify(tcPanel('TC-NONE', 'TC-NONE2')));
+
+/**
+ * 実データ：クラスを持たない既存のサーマルどうしの組が、クラスを入れる前と変わらないこと。
+ * クラスを見ない gate（今の gate からクラスの判定だけを除いたもの）を、ここで書き直して比べる。
+ * 同じ関数を呼ぶと、クラスの判定が持たない組まで外しても一致してしまう。
+ */
+loadDevices(thermals);
+const tcReal = devicesOf('thermal');
+// 重なり率の計算そのもの（rangeOverlap）は借りる。確かめたいのは gate の中のクラスの判定で、重なり率ではないため
+const rangeOnlyGate = (a, m) => !isSeriesScope(a) && a.id !== m.id
+  && (a.id === m.successorId || rangeOverlap(a.specs?.setRangeA, m.specs?.setRangeA) >= OVERLAP_THRESHOLD);
+const hasClass = (d) => d.specs?.tripClass != null;
+const noClass = tcReal.filter((d) => !hasClass(d) && !isSeriesScope(d));
+let tcPairsKept = 0;
+const tcPairsBad = [];
+for (const m of noClass) {
+  const got = new Set(computeCompatibles(m, tcCat).filter((c) => !hasClass(c)).map((c) => c.id));
+  const want = noClass.filter((a) => rangeOnlyGate(a, m)).map((a) => a.id);
+  tcPairsKept += want.length;
+  if (got.size !== want.length || want.some((id) => !got.has(id))) tcPairsBad.push(m.model);
+}
+check(`トリップクラスを持たないサーマル ${noClass.length} 件どうしの候補の組 ${tcPairsKept} 組は、クラスを見ない比べ方（整定範囲の重なり率 ${OVERLAP_THRESHOLD} 以上か後継）で選ぶ組と全部一致する（D122 11-5）`,
+  noClass.length > 0 && tcPairsKept > 0 && tcPairsBad.length === 0, tcPairsBad.slice(0, 5).join(' '));
+const tcExcluded = tcReal.flatMap((m) => tcReal.filter((a) => rangeOnlyGate(a, m) && !tcCat.gate(a, m)).map((a) => [m, a]));
+/**
+ * 実データで外れる組は今は0組と決め打ちで見る（順番表43 は旧形・代替ともクラス20 で、ほかにクラスを持つ型式が無い）。
+ * 「外れた組はすべて正しい」と書くと0組で黙って通るので、件数そのものを固定する。外す分岐は上の仮想の組が見る。
+ * クラスの違う型式を登録して外れる組が出たら、この検査が落ちるので、消えた組を数えて報告し、期待を直す。
+ */
+check(`サーマルの実データでクラスを理由に候補から外れる組は 0 組（クラスを持つ ${tcReal.filter(hasClass).length} 件はすべてクラス20。外れたのは ${tcExcluded.length} 組）`,
+  tcReal.some(hasClass) && tcReal.filter(hasClass).every((d) => d.specs.tripClass === '20') && tcExcluded.length === 0,
+  tcExcluded.slice(0, 5).map(([m, a]) => `${m.model}→${a.model}`).join(' '));
+const tcMixed = tcReal.flatMap((m) => computeCompatibles(m, tcCat).filter((c) => hasClass(m) !== hasClass(c)).map((c) => [m, c]));
+check(`サーマルの実データで、クラスを片方だけが持つ候補の組 ${tcMixed.length} 組のカードは、すべて「クラスを確かめる」の枠を出す（0組なら NG。D120 追記47）`,
+  tcMixed.length > 0 && tcMixed.every(([m, c]) => tcCat.detailPanels(m, c).some((p) => p.title === 'トリップクラス' && p.body.includes('クラスを確かめる'))),
+  `${tcMixed.length} 組`);
+
+/**
+ * 取付先の接触器（`mountsOn`）がどちらかに無い組は、「取付先が違う」と言わずに「確かめる」と言う（レビューの指摘。2026-12-27）。
+ * 直す前は、登録が無いだけの組が「同一メーカーだが取付可能な接触器が異なる」「接触器も交換が必要」と出ていた
+ * （シュナイダーの LRD1508 → LRD08L は、資料で新旧とも「D09-D32用」）。既存どうしの組で表示が変わったのは 3,655組
+ * （同一メーカーの文から 1,205組・接触器も交換の文から 2,450組。直す前後の全組を数えた）で、件数を固定する。
+ * 並びは直す前のまま（同じメーカーは warn、別メーカーは ng の位置）なので、既存の並びを見る検査（18）は変わらない。
+ */
+const fitPairs = tcReal.flatMap((m) => computeCompatibles(m, tcCat).map((c) => [m, c]));
+const noMount = (d) => !(d.specs?.mountsOn || []).length;
+const fitBad = fitPairs.filter(([m, c]) => (c.fitLevel.level === 'unknown') !== (noMount(m) || noMount(c)));
+const fitUnknownOld = fitPairs.filter(([m, c]) => c.fitLevel.level === 'unknown' && !hasClass(m) && !hasClass(c)).length;
+const lrdFit = fitPairs.find(([m, c]) => m.model === 'LRD1508' && c.model === 'LRD08L')?.[1];
+const lrdPanel = lrdFit && tcCat.detailPanels(fitPairs.find(([m, c]) => c === lrdFit)[0], lrdFit).find((p) => p.title === '取付適合');
+check(`サーマルの取付適合は、どちらかが取付先の接触器を持たない組だけ「取付先の接触器の登録がないので、取付できる接触器を確かめる」と言う（全 ${fitPairs.length} 組。クラスを持たない既存どうしで該当するのは 3655 組。LRD1508 → LRD08L も同じ文）`,
+  fitBad.length === 0 && fitUnknownOld === 3655 && lrdPanel?.body === '取付先の接触器の登録がないので、取付できる接触器を確かめる' && lrdPanel.tone === 'warn',
+  `食い違い ${fitBad.length} 組 / 既存どうし ${fitUnknownOld} 組 / ${JSON.stringify(lrdPanel)}`);
+
+const tcSummaryRow = (model) => tcCat.summary(tcReal.find((d) => d.model === model)).find((r) => r.label === 'トリップクラス');
+check('確認画面のスペック欄の「トリップクラス」は、クラスを持つ型式だけに出る（LRD1508 は「クラス20」、クラスを持たない TH-T18 には行が無い。D122 11-2）',
+  tcSummaryRow('LRD1508')?.value === 'クラス20' && tcSummaryRow('TH-T18') === undefined, JSON.stringify([tcSummaryRow('LRD1508'), tcSummaryRow('TH-T18')]));
 
 console.log('');
 if (failures.length) {

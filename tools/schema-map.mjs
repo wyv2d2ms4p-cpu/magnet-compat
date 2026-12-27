@@ -69,6 +69,14 @@ export const ADDED_SPEC_KEYS = {
   starter: ['enclosure'],
 
   /**
+   * サーマルリレー（D120 追記47・設計 D122。`docs/design-common-alternates.md` 11章）。`tripClass` … トリップクラス。
+   * 資料に書かれたクラスの数字の文字列（`"20"` など）。使ってよい値は `src/categories/thermal.mjs` の `TRIP_CLASSES`。
+   * 資料でクラスを確かめた型式だけが持ち、ほかはキーごと不在（標準形はクラス10 が多いという一般論で埋めない）。
+   * 両方が持って値が違う組は候補に出さず、片方だけが持つ組はカードで「クラスを確かめる」と言う。
+   */
+  thermal: ['tripClass'],
+
+  /**
    * 絶縁変換器（MTT MS3749 系・渡辺電機工業 WVP / WGP 系・エムジー WRPP）。移行元の3アプリには存在しない
    * カテゴリなので、全キーがここの宣言になる。
    *

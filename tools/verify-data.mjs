@@ -17,6 +17,7 @@ import { isSeriesScope } from '../src/core/compat.mjs';
 import { SIGNAL_CLASS_NAMES, SIGNAL_CLASS_ROWS, SIGNAL_FIELD_OF_KEY } from '../src/categories/insulation-signal-classes.mjs';
 import { PHASE_OUTPUT_ASSIGNS, CONTACT_5V_CLASS } from '../src/categories/insulation.mjs';
 import { ENCLOSURES } from '../src/categories/contactor.mjs';
+import { TRIP_CLASSES } from '../src/categories/thermal.mjs';
 import { servoSupplyPhases } from '../src/categories/drive.mjs';
 import {
   TOP_LEVEL, SPEC_MAP, THERMAL_RANGE, SPECIAL_LLK_METHOD, SPECIAL_DISTANCE_KEY,
@@ -1606,6 +1607,79 @@ const enclosed = dataRecords.filter((r) => r.specs && 'enclosure' in r.specs);
 check(`ケース・押しボタンの有無（specs.enclosure）を持つ ${enclosed.length} 件は電磁開閉器で、値は ${ENCLOSURES.join('・')} のどちらか（D120 追記16）`, (fail) => {
   if (!enclosed.length) fail('持つ型式が0件');
   for (const r of enclosed) if (r.category !== 'starter' || !ENCLOSURES.includes(r.specs.enclosure)) fail(`${r.id}: ${r.category} / ${r.specs.enclosure}`);
+});
+
+/**
+ * トリップクラス（設計 D122 11-2・11-5 の1）。比べ方は綴りの一致なので、`"クラス20"` や数値の `20` が混ざると、
+ * 同じクラスどうしが「違う」になって候補から黙って消える。閉じた一覧の外は NG にする。
+ * 出典の URL まで見るのは、クラスを「標準形ならクラス10」のような一般論で埋めると、資料に無い値で候補が消えるため。
+ * 0件で通らないよう、持つ型式が無ければ NG。
+ */
+const tripClassed = dataRecords.filter((r) => r.specs && 'tripClass' in r.specs);
+check(`トリップクラス（specs.tripClass）を持つ ${tripClassed.length} 件はサーマルで、値は ${TRIP_CLASSES.join('・')} の文字列のどれかで、evidence.specs に出典の URL がある（D122）`, (fail) => {
+  if (!tripClassed.length) fail('持つ型式が0件');
+  for (const r of tripClassed) {
+    if (r.category !== 'thermal') fail(`${r.id}: ${r.category} が tripClass を持つ`);
+    if (!TRIP_CLASSES.includes(r.specs.tripClass)) fail(`${r.id}: tripClass ${JSON.stringify(r.specs.tripClass)} は一覧に無い`);
+    if (!/^https:\/\//.test(r.evidence?.specs?.srcUrl ?? '')) fail(`${r.id}: evidence.specs.srcUrl が無い`);
+  }
+});
+
+/**
+ * 富士電機機器制御 Rep No C17004（2017年10月10日）添付資料① 1/2（PDF p.2）「１．廃形形式と代替え形式」の写し
+ * （https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf。2026-12-27 に読んだ。順番表43）。
+ * 書き方は `生産中止品@定格(A)→代替品@定格(A)`。保護方式は表の製品名称（欠相保護付 → 2E、欠相保護なし → 1E）、
+ * クラスは表紙の製品名「遅動形（クラス20）」と 2/2 の動作特性カーブの「Class 20」（現行品・代替品とも）。
+ * maker は「シュナイダー」（D120 追記44。富士の資料が出典であることは evidence と note に書く）。
+ *
+ * 写していない行：
+ * - 定格 17-25 の4行（LRD1522・LR3D1522A1・LRD15226・LR3D15226A1）。表のセルが代替品の LRD22L 系（17-24）と LRD32L 系（23-32）の
+ *   両方の行にまたがっていて、どちらが代替か読めない。そのため、この4行だけの代替になりうる LRD22L・LR3D22L・LRD22L6・LR3D22L6 も
+ *   登録していない（依頼者に確かめる）。
+ * - 単独取付けユニット LAD7B105・LAD7B1056 → LAD7B205（サーマルリレーではない）。
+ */
+const SCHNEIDER_C17004 = {
+  '2E': `
+    LRD1508@2.5-4→LRD08L@2.5-4 LRD1510@4-6→LRD10L@4-6 LRD1512@5.5-8→LRD12L@5.5-8 LRD1514@7-10→LRD14L@7-10
+    LRD1516@9-13→LRD16L@9-13 LRD1521@12-18→LRD21L@12-18 LRD1530@23-28→LRD32L@23-32 LRD1532@25-32→LRD32L@23-32
+    LRD15086@2.5-4→LRD08L6@2.5-4 LRD15106@4-6→LRD10L6@4-6 LRD15126@5.5-8→LRD12L6@5.5-8 LRD15146@7-10→LRD14L6@7-10
+    LRD15166@9-13→LRD16L6@9-13 LRD15216@12-18→LRD21L6@12-18 LRD15306@23-28→LRD32L6@23-32 LRD15326@25-32→LRD32L6@23-32`,
+  '1E': `
+    LR3D1508A1@2.5-4→LR3D08L@2.5-4 LR3D1510A1@4-6→LR3D10L@4-6 LR3D1512A1@5.5-8→LR3D12L@5.5-8 LR3D1514A1@7-10→LR3D14L@7-10
+    LR3D1516A1@9-13→LR3D16L@9-13 LR3D1521A1@12-18→LR3D21L@12-18 LR3D1530A1@23-28→LR3D32L@23-32 LR3D1532A1@25-32→LR3D32L@23-32
+    LR3D15086A1@2.5-4→LR3D08L6@2.5-4 LR3D15106A1@4-6→LR3D10L6@4-6 LR3D15126A1@5.5-8→LR3D12L6@5.5-8 LR3D15146A1@7-10→LR3D14L6@7-10
+    LR3D15166A1@9-13→LR3D16L6@9-13 LR3D15216A1@12-18→LR3D21L6@12-18 LR3D15306A1@23-28→LR3D32L6@23-32 LR3D15326A1@25-32→LR3D32L6@23-32`,
+};
+/** 上の「写していない行」のうちサーマルリレーの型式。登録されていたら、読めなかった対応を誰かが決めたことになるので落とす */
+const SCHNEIDER_C17004_HELD = 'LRD1522 LR3D1522A1 LRD15226 LR3D15226A1 LRD22L LR3D22L LRD22L6 LR3D22L6'.split(' ');
+const c17004Rows = Object.entries(SCHNEIDER_C17004).flatMap(([protect, t]) => t.trim().split(/\s+/).map((x) => {
+  const m = x.match(/^([A-Z0-9]+)@([\d.]+)-([\d.]+)→([A-Z0-9]+)@([\d.]+)-([\d.]+)$/);
+  if (!m) throw new Error(`SCHNEIDER_C17004: 読めない書き方「${x}」`);
+  return { protect, from: m[1], range: [Number(m[2]), Number(m[3])], to: m[4], toRange: [Number(m[5]), Number(m[6])] };
+}));
+const schneiderThermals = dataRecords.filter((r) => r.category === 'thermal' && r.maker === 'シュナイダー');
+const c17004Models = new Set(c17004Rows.flatMap((x) => [x.from, x.to]));
+check(`シュナイダー TeSys D 遅動形サーマル ${c17004Rows.length} 件の生産中止品と代替 ${new Set(c17004Rows.map((x) => x.to)).size} 件は、富士 Rep No C17004 添付資料①の表と後継・整定範囲・保護方式が一致し、クラス 20 を持つ（表に無いシュナイダーのサーマル 0 件。代替の読めない ${SCHNEIDER_C17004_HELD.length} 形名は登録しない。D120 追記44・47）`, (fail) => {
+  const byModel = new Map(schneiderThermals.map((r) => [r.model, r]));
+  const byId = new Map(dataRecords.map((r) => [r.id, r]));
+  const same = (r, range, protect) => r.specs?.setRangeA?.min === range[0] && r.specs?.setRangeA?.max === range[1]
+    && r.specs?.protect === protect && r.specs?.tripClass === '20';
+  for (const r of schneiderThermals) if (!c17004Models.has(r.model)) fail(`${r.id} (${r.model}): 表の写しに無いシュナイダーのサーマル`);
+  for (const m of SCHNEIDER_C17004_HELD) if (byModel.has(m)) fail(`${m}: 代替の読めない行の形名が登録されている`);
+  for (const { protect, from, range, to, toRange } of c17004Rows) {
+    const old = byModel.get(from);
+    const alt = byModel.get(to);
+    if (!old) { fail(`${from}: 登録が無い`); continue; }
+    if (!alt) { fail(`${to}: 代替の登録が無い`); continue; }
+    if (old.discontinued !== true) fail(`${from}: discontinued が無い`);
+    if (byId.get(old.successorId) !== alt) fail(`${from}: 後継 ${old.successorId} … 表は ${to}`);
+    if (alt.discontinued) fail(`${to}: 代替が生産終了になっている`);
+    if (!same(old, range, protect)) fail(`${from}: 仕様欄 ${JSON.stringify(old.specs)} … 表は ${range.join('-')}A・${protect}・クラス20`);
+    if (!same(alt, toRange, protect)) fail(`${to}: 仕様欄 ${JSON.stringify(alt.specs)} … 表は ${toRange.join('-')}A・${protect}・クラス20`);
+    for (const r of [old, alt]) {
+      if (!/C17004/.test(r.evidence?.model?.srcNote ?? '') || !/C17004/.test(r.note ?? '')) fail(`${r.id}: 出典の富士の資料（C17004）が evidence と note に無い`);
+    }
+  }
 });
 
 // ---- 追加: 社内情報の混入 ------------------------------------------------
