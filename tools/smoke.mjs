@@ -3543,6 +3543,40 @@ check(`記号を除いて${smokeNormLoose('FR-V520-75K').length}文字の「FR-V
   v520Pre && v520.some((r) => r.model === 'FR-V520L-75K' && r.why === '入力より英字が1文字多い'),
   v520.map((r) => `${r.model}［${r.why}］`).join(' | ') || '一覧が無い');
 
+/*
+ * 下限そのもの（4）を固定する。上の2つは 2文字と9文字なので、下限を 3〜9 のどれに変えても通る。
+ * 3文字の「S65」は足さず、4文字の「S125」は足すことを見る。値を変えるなら、依頼者の確認を受けてここを直す。
+ *
+ * どちらも、英字が1文字多い型式が登録にあり（S-N65 など・S-N125）、入力と綴りの合う型式が無く、一部一致が
+ * 足す型式の他に無い入力を選んだ。一部一致が多いと一覧が20行で切られ、足したかどうかが行に出ないため。
+ * 前提は data で数え、崩れたら NG にする（足さない理由が長さ以外になると、下限を見ていない検査になる）。
+ * 足す型式の数え方は expectedHits と同じく「英字を1文字除くと入力と同じ綴り」を素直に書く（アプリの関数を使わない）。
+ */
+function extraLetterModels(q) {
+  const s = smokeNormSpelling(q);
+  return allConfirmed.filter((d) => {
+    const m = smokeNormSpelling(d.model);
+    return m.length === s.length + 1 && [...m].some((c, i) => /[a-z]/.test(c) && m.slice(0, i) + m.slice(i + 1) === s);
+  }).map((d) => d.model);
+}
+for (const [q, len, shouldAdd] of [['S65', 3, false], ['S125', 4, true]]) {
+  const extras = extraLetterModels(q);
+  const partial = allConfirmed.filter((d) => smokeNormLoose(d.model).includes(smokeNormLoose(q)) && !extras.includes(d.model));
+  const pre = smokeNormLoose(q).length === len && extras.length > 0 && partial.length === 0
+    && !allConfirmed.some((d) => smokeNormSpelling(d.model) === smokeNormSpelling(q));
+  await gotoCategory('contactor');
+  await search(q);
+  const rows = await whyRows();
+  const added = rows.filter((r) => extras.includes(r.model) && r.why === '入力より英字が1文字多い');
+  check(shouldAdd
+    ? `記号を除いて${len}文字の「${q}」（下限ちょうど）では、英字が1文字多い ${extras.join('・')}（登録あり）を一覧に足し、②へは直行しない`
+    : `記号を除いて${len}文字の「${q}」（下限より1文字短い）では、英字が1文字多い ${extras.join('・')}（登録あり）を一覧に足さない`,
+  pre && (shouldAdd
+    ? added.length === extras.length && rows.length === extras.length && (await page.$('.model.big')) === null
+    : !rows.some((r) => extras.includes(r.model) || r.why === '入力より英字が1文字多い')),
+  `前提 ${pre}（足す型式 ${extras.join(',') || '無し'}・一部一致 ${partial.length}件） / ${rows.map((r) => `${r.model}［${r.why}］`).join(' | ') || '一覧が無い'}`);
+}
+
 // 一部一致で小数点の位置も違う1件（「FR-V520-75」→ FR-V520-7.5K）は、その旨を行に添え、見出しは「入力を型式名に含む型式」
 const PDEC_Q = 'FR-V520-75';
 const pdecHits = allConfirmed.filter((d) => smokeNormLoose(d.model).includes(smokeNormLoose(PDEC_Q)));
