@@ -400,6 +400,12 @@ const sameSet = (list, models) => JSON.stringify(list.map((d) => d.model).sort()
     // 端子切換の機種は、今の盤でどちらに切り換えてあるかを確かめる注意が要る（両方の範囲を持つので、AC100V の盤の候補にも出る）
     ng(/入力電圧切換端子/.test(d.note) === (dc?.[0] === 220), `${model}: 端子切換の注意`);
     ng(new RegExp(`p\\.${page}（ページの番号 `).test(d.evidence.model.srcNote) && d.evidence.model.srcUrl === `https://www.cosel.com/product/powersupply/${series}/${family}`, `${model}: 出典のページ`);
+    // 値の出典はカタログの PDF。製品ページの URL や別の系列のカタログを指していると、検算の行き先を誤る
+    const pdf = `https://www.cosel.com/tool/tag/pdf/SFJ_${series}.pdf`;
+    ng(d.evidence.specs.state === 'verified' && d.evidence.specs.srcUrl === pdf && new RegExp(`p\\.${page}（ページの番号 `).test(d.evidence.specs.srcNote), `${model}: 値の出典`);
+    ng(size === null || (d.evidence.dims.state === 'verified' && d.evidence.dims.srcUrl === pdf), `${model}: 外形の出典`);
+    // ユニット形をねじで取り付ける機種。取付の値が違うと、取付の確認項目が別の比べ方になる
+    ng(d.mounting === '直接取付', `${model}: 取付`);
   }
   check(`コーセル P・K・RR の ${COSEL_PKR_LIST.length} 型式は生産終了で、電圧・電流・最大出力電力・入力の範囲（端子切換は両方の範囲）・外形・調整範囲・直列と並列・中止日・切替の推奨品が資料と一致し、後継は持たない`,
     ['P:61', 'K:24', 'RR:20'].every((x) => { const [k, c] = x.split(':'); return COSEL_PKR_LIST.filter((y) => y.series === k).length === Number(c); }) && bad.length === 0, bad.slice(0, 8).join('・'));
@@ -424,7 +430,10 @@ const sameSet = (list, models) => JSON.stringify(list.map((d) => d.model).sort()
      */
     const head = cover ? `カバー付品（形式の末尾 C。カバー無品は ${base}）。` : `カバー無品（カバー付は末尾 C の ${base}C）。`;
     if (!d.note.startsWith(head)) bad.push(`${model}: note の先頭`);
-    if (/登録していない。取付/.test(d.note)) bad.push(`${model}: カバー付を登録していないと書いたまま`);
+    // 以前の note は「カバー付の形式（末尾 C。…C）は電気的な仕様の欄が同じだが、登録していない」。言い回しが変わっても、
+    // カバー付に触れた同じ文の中で「登録していない・登録しない」と言っていれば、登録したあとの事実と食い違うので落とす。
+    // 括弧の中の「。」（末尾 C。…）で文が切れないよう、括弧書きを除いてから文に分ける
+    if (d.note.replace(/（[^）]*）/g, '').split('。').some((x) => /カバー付/.test(x) && /登録(して|され)(い)?(ない|ません)|登録し(ない|ません|ていない|せず)|登録せず|未登録/.test(x))) bad.push(`${model}: カバー付を登録していないと書いたまま`);
     if (!new RegExp(`p\\.${4 + ['CY103', 'CY105', 'CY107', 'CY110', 'CY115'].indexOf(family)} の ${family}.*（カバー${cover ? '付' : '無'}品の欄）`).test(d.evidence.model.srcNote)) bad.push(`${model}: 出典のページ`);
   }
   const listed = fuji.filter((d) => ['successor', 'exact', 'classMatch', 'rework'].some((k) => all.some((m) => m.id !== d.id && computeTiers(m, cat, {})[k].some((c) => c.id === d.id))));
