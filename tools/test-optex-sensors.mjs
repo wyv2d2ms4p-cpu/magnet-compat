@@ -264,9 +264,13 @@ const diff = (model, want) => {
   check('生産終了品の候補は、代替表の代替だけ（出力の極性・線の数で代替が落ちていない）', wrong.length === 0, wrong.map(([f]) => f).join('・'));
   const ids = new Set(allOlds.map((m) => find(m)?.id));
   const all = devicesOf('photo');
-  // D3 は JRF・BIF の後継（ご案内の表の代替）なので、その経路だけは出てよい
-  const leaks = all.flatMap((m) => candidates(m).filter((x) => ids.has(x.id) && x.id !== m.successorId).map((x) => `${m.model} ← ${x.model}`));
-  check(`生産終了品 ${allOlds.length} 件は、自分を後継に指す型式のほかは、どの型式の候補にも出ない`, all.length > allOlds.length && leaks.length === 0, leaks.slice(0, 5).join('・'));
+  // 例外は、ご案内の表の書き写し（NOTICE_PAIRS）で後継になっている D3 の組だけ。data の successorId を例外の根拠にすると、
+  // 誤って生産終了品を後継に付けた組まで素通りするため、表の写しの側で組を決める
+  const allowed = new Set(NOTICE_PAIRS.map(([from, to]) => `${from}→${to}`));
+  const leaks = all.flatMap((m) => candidates(m).filter((x) => ids.has(x.id) && !allowed.has(`${m.model}→${x.model}`)).map((x) => `${m.model} ← ${x.model}`));
+  const allowedSeen = [...allowed].filter((k) => all.some((m) => candidates(m).some((x) => `${m.model}→${x.model}` === k)));
+  check(`ご案内の表で後継になっている D3 の ${allowed.size} 組を除き、生産終了品 ${allOlds.length} 件は、どの型式の候補にも出ない`, all.length > allOlds.length && leaks.length === 0 && allowedSeen.length === allowed.size,
+    [...leaks.slice(0, 5), ...[...allowed].filter((k) => !allowedSeen.includes(k)).map((k) => `${k}: 例外の組が候補に無い`)].join('・'));
   // NPN と PNP を取り違えると PLC の入力が動かない。候補0件で空のまま通るのも防ぐ
   const crossed = news.flatMap((m) => {
     const r = find(m);
