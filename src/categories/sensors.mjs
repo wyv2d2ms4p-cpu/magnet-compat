@@ -3,7 +3,7 @@ import { registerCategory } from '../core/registry.mjs';
 import { num } from '../core/util.mjs';
 import {
   distanceSpec, distanceStanding, DISTANCE_STANDING_NOTE,
-  sensorGate, sensorEnrich, sensorRank, sensorSummary, sensorEmptyNote, wiringPanel,
+  sensorGate, sensorEnrich, sensorRank, sensorSummary, sensorEmptyNote, wiringPanel, fiberPanels,
 } from './sensor-common.mjs';
 
 /**
@@ -17,7 +17,8 @@ const common = {
   rank: sensorRank,
   summary: sensorSummary,
   emptyNote: sensorEmptyNote,
-  detailPanels: (m, c) => [wiringPanel(m, c)].filter(Boolean),
+  // ファイバアンプどうしの組だけ、仕様の表の値の枠とファイバユニットの枠が足される（設計 D123 12-6）。ほかの組では空
+  detailPanels: (m, c) => [wiringPanel(m, c), ...fiberPanels(m, c)].filter(Boolean),
 };
 
 /**

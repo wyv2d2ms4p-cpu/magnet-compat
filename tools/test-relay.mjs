@@ -6,6 +6,8 @@
  *   写真に無い構成の型式を作っていない。三菱は生産終了品〔代替機種〕の表に1行ずつ載る形名だけ）
  * - 三菱の旧形の後継は、表の代替品と1本ずつ一致する（`MIT_SR_SUCCESSORS`）。その前の SR-K（D120 順番表40）は、
  *   セールスとサービス 960701 と旧機種情報の表の両方と一致する（`MIT_SRK`）
+ * - SR-K10 系は 911201 の代替品 SR-K100 系（発売中）が後継（`MIT_SRK10`。同41）。SR-K の二種耐熱形は 990101 の新形 SR-N の FN が後継（`MIT_FN`。同42）。
+ *   一種耐熱形 SR-80FK は代替 SR-N4FK（極数 8→4・「２台使用」）を後継にせず note に書く
  * - 富士 HH63・HH64 の後継は、富士の資料が挙げる IDEC の形式と1本ずつ一致する（`FUJI_HH_SUCCESSORS`。D120 順番表18）。
  *   富士 RN は代替（オムロン）を後継にせず、資料の代替形名を note に持つ（`FUJI_RN_ALTERNATIVES`）
  * - 富士 RN40 の補助接点付は、補助接点を主接点と別の項目（`aux`）に持ち（`FUJI_RN_AUX_ALTERNATIVES`。D120 追記21）、
@@ -117,6 +119,28 @@ const MIT_SRK = [
 ];
 const MIT_SRK_IDS = MIT_SRK.map((x) => mitId(x.from));
 const MIT_SRK_SUCCESSORS = MIT_SRK.map((x) => `${x.from}→${x.t ?? x.n}`);
+/**
+ * 三菱電機 セールスとサービス 911201「SR-K10，SRL(D)-K10，SRD-100 形 電磁継電器生産中止のお知らせ」p.1「４，代替品」の表の4行
+ * （D120 順番表41。2026-12-28 に読んだ）。旧機種情報の電磁継電器の表の推奨代替品も同じ形名。代替の SR-K100 系は仕様ページで
+ * 発売中なので、代替も登録して後継にした（D120 本文）。表を書き写すのは、後継を付け替えたときに資料との食い違いとして落とすため。
+ */
+const MIT_SRK10 = ['SR-K10→SR-K100', 'SRD-100→SRD-K100', 'SRL-K10→SRL-K100', 'SRLD-K10→SRLD-K100'];
+const srk10Pairs = MIT_SRK10.map((p) => p.split('→'));
+const MIT_SRK10_IDS = srk10Pairs.map(([from]) => mitId(from));
+const MIT_SRK100_IDS = srk10Pairs.map(([, to]) => mitId(to));
+/**
+ * 三菱電機 セールスとサービス 990101「一種耐熱形旧形電磁接触器・電磁継電器 生産中止のお知らせ」p.1「５．」の表の、
+ * 二種耐熱形電磁継電器の4行（D120 順番表42。2026-12-28 に読んだ）。代替の SR-N の二種耐熱形は登録済み（D120 順番表8）。
+ */
+const MIT_FN = ['SR-K4FN→SR-N4FN', 'SR-K8FN→SR-N8FN', 'SRL-K4FN→SRL-N4FN', 'SRLD-K4FN→SRLD-N4FN'];
+const fnPairs = MIT_FN.map((p) => p.split('→'));
+const MIT_FN_IDS = fnPairs.map(([from]) => mitId(from));
+/**
+ * 同じ 990101 p.1「4.2 一種耐熱形電磁継電器」の1行。代替 SR-N4FK は極数が 8→4 で、資料は「不足する場合は2台使用」と書く。
+ * 2台での置き換えを後継にするかは設計に無い判断で、SR-N4FK の今の発売状況も公式で確かめられないので、後継にせず note に書く。
+ * ここに書くのは、確かめないまま後継を足したときに落とすため。
+ */
+const MIT_SR80FK_ID = 'MIT-SR80FK';
 
 /**
  * 富士電機機器制御 Rep No.C22020 p.2「HH63、HH64他社相当製品仕様一覧」（D120 順番表18。2026-12-18 に読んだ）。
@@ -268,8 +292,9 @@ const PANA_PLUGIN = PANA_PLUGIN_TABLES.flatMap((t) => t.poles.flatMap((pole) => 
   ...t, pole, coil, partNo: panaPartNo(t, pole, v, digit), model: `${t.s}${pole}${t.mark}-${v}${t.tail}${t.s === 'HP' && pole === 4 ? '-F' : ''}`,
 })))).filter((x) => x.model !== 'HJ2-L-DC12V'); // 先に PANA_IDS で登録した1件
 const PANA_PLUGIN_IDS = PANA_PLUGIN.map((x) => `PANA-${x.model}`);
-const WANT_IDS = [...FIRST_IDS, ...MIT_OLD_IDS, ...MIT_NEW_IDS, ...HH_IDS, ...IDEC_IDS, ...RN_IDS, ...RN_AUX_IDS, ...HH2_IDS, ...PANA_IDS, ...PANA_PLUGIN_IDS, ...MIT_SRK_IDS];
-check(`登録は ${WANT_IDS.length} 件（D110 の4件・MM2XP-JE・三菱の旧形 ${MIT_OLD_IDS.length} 件・代替 ${MIT_NEW_IDS.length} 件・SR-K ${MIT_SRK_IDS.length} 件・富士 HH63/HH64 ${HH_IDS.length} 件・代替の IDEC RH ${IDEC_IDS.length} 件・富士 RN ${RN_IDS.length} 件・補助接点付 ${RN_AUX_IDS.length} 件・富士 HH22P/HH23P 特殊品 ${HH2_IDS.length} 件・パナソニック HC/HJ ${PANA_IDS.length} 件・HL/HJ/HG/HP ${PANA_PLUGIN_IDS.length} 件）で、id は宣言どおり（登録順）`,
+const WANT_IDS = [...FIRST_IDS, ...MIT_OLD_IDS, ...MIT_NEW_IDS, ...HH_IDS, ...IDEC_IDS, ...RN_IDS, ...RN_AUX_IDS, ...HH2_IDS, ...PANA_IDS, ...PANA_PLUGIN_IDS, ...MIT_SRK_IDS,
+  ...MIT_SRK10_IDS, ...MIT_SRK100_IDS, ...MIT_FN_IDS, MIT_SR80FK_ID];
+check(`登録は ${WANT_IDS.length} 件（D110 の4件・MM2XP-JE・三菱の旧形 ${MIT_OLD_IDS.length} 件・代替 ${MIT_NEW_IDS.length} 件・SR-K ${MIT_SRK_IDS.length} 件・SR-K10 系 ${MIT_SRK10_IDS.length} 件と代替 SR-K100 系 ${MIT_SRK100_IDS.length} 件・SR-K の二種耐熱形 ${MIT_FN_IDS.length} 件・一種耐熱形 SR-80FK 1件・富士 HH63/HH64 ${HH_IDS.length} 件・代替の IDEC RH ${IDEC_IDS.length} 件・富士 RN ${RN_IDS.length} 件・補助接点付 ${RN_AUX_IDS.length} 件・富士 HH22P/HH23P 特殊品 ${HH2_IDS.length} 件・パナソニック HC/HJ ${PANA_IDS.length} 件・HL/HJ/HG/HP ${PANA_PLUGIN_IDS.length} 件）で、id は宣言どおり（登録順）`,
   JSON.stringify(all.map((d) => d.id)) === JSON.stringify(WANT_IDS),
   `宣言に無い: ${all.map((d) => d.id).filter((id) => !WANT_IDS.includes(id)).join('・')} ／ data に無い: ${WANT_IDS.filter((id) => !byId.has(id)).join('・')}`);
 check('5件がそろっている（以下の検査の前提）', !!(SH_4A && SH_2A2B && SCH4XG && MY4ZN && MM2XP));
@@ -309,7 +334,9 @@ check('5件がそろっている（以下の検査の前提）', !!(SH_4A && SH_
   // 三菱の SR 系は、形名だけではコイル電圧と接点の構成が決まらない（仕様ページの接点構成が複数・コイル電圧の記載なし）ので
   // シリーズ単位。SCH4XG と同じく、決まらない値（接点の構成・コイル電圧・取付）を持たせない
   // SR-K（D120 順番表40）も、形名にコイル電圧の記号が無く同じ並びの SR-N がシリーズ単位なので、同じ扱い
-  const wantSeries = [SCH4XG, ...[...MIT_OLD_IDS, ...MIT_NEW_IDS, ...MIT_SRK_IDS].map((id) => byId.get(id))];
+  // SR-K10・SR-K100・SR-K の二種耐熱形・SR-80FK（D120 順番表41・42）も、形名にコイル電圧の記号が無く接点構成が複数なので同じ扱い
+  const wantSeries = [SCH4XG, ...[...MIT_OLD_IDS, ...MIT_NEW_IDS, ...MIT_SRK_IDS,
+    ...MIT_SRK10_IDS, ...MIT_SRK100_IDS, ...MIT_FN_IDS, MIT_SR80FK_ID].map((id) => byId.get(id))];
   const holdsUndetermined = series.filter((d) => ['contacts', 'coilVoltage', 'sockets', 'mountHolePatterns'].some((k) => k in (d.specs ?? {}))
     && d !== SCH4XG);
   check(`シリーズ単位は SCH4XG と三菱の SR 系 ${wantSeries.length - 1} 件だけで、接点の構成・コイル電圧を持たない（注文の記号で選ぶため。D110 7-1）。三菱の分は取付も持たない`,
@@ -326,13 +353,16 @@ check('5件がそろっている（以下の検査の前提）', !!(SH_4A && SH_
    */
   // SR-K（D120 順番表40）は下の別の検査で見る。ここでは、data → 宣言の向きで SR-K の宣言も「宣言」に数えるだけ
   // （SR-K を外すと、SR-K の後継を表に無い対応に付け替えても、どちらの検査にも引っかからなくなる）
-  const mit = all.filter((d) => d.maker === '三菱電機' && !MIT_SRK_IDS.includes(d.id));
+  // 911201・990101 の旧形（D120 順番表41・42）も、仕様の根拠が仕様ページでなく PDF なので下の別の検査で見る。
+  // 代替の SR-K100 系は仕様ページの品なので、ここの「出典は形名ごとの仕様ページ」の対象に入れる
+  const PDF_OLD_IDS = [...MIT_SRK_IDS, ...MIT_SRK10_IDS, ...MIT_FN_IDS, MIT_SR80FK_ID];
+  const mit = all.filter((d) => d.maker === '三菱電機' && !PDF_OLD_IDS.includes(d.id));
   const wrong = mitPairs.filter(([from, to]) => {
     const r = byId.get(mitId(from));
     return !r || r.model !== from || r.discontinued !== true || byId.get(r.successorId)?.model !== to;
   });
   const undeclared = all.filter((d) => d.maker === '三菱電機').filter((d) => d.successorId
-    && ![...MIT_SR_SUCCESSORS, ...MIT_SRK_SUCCESSORS].includes(`${d.model}→${byId.get(d.successorId)?.model}`));
+    && ![...MIT_SR_SUCCESSORS, ...MIT_SRK_SUCCESSORS, ...MIT_SRK10, ...MIT_FN].includes(`${d.model}→${byId.get(d.successorId)?.model}`));
   check(`三菱の旧形 ${MIT_OLD_IDS.length} 件はすべて生産終了で、後継は表の代替品（宣言 ${MIT_SR_SUCCESSORS.length} 本と一致。宣言に無い後継 0 本）`,
     MIT_SR_SUCCESSORS.length > 0 && wrong.length === 0 && undeclared.length === 0,
     `食い違い: ${wrong.map((p) => p.join('→')).join('・')} ／ 宣言に無い: ${undeclared.map((d) => d.model).join('・')}`);
@@ -348,7 +378,7 @@ check('5件がそろっている（以下の検査の前提）', !!(SH_4A && SH_
     || d.evidence?.specs?.state !== 'verified' || !String(d.evidence.specs.srcUrl).startsWith(`${MIT_SITE}faspec/detail.page?kisyu=/lvsw&formNm=`)
     || !String(d.evidence.specs.srcUrl).endsWith('&id=spec') || !d.evidence.specs.srcNote.includes(`${d.model} の仕様ページ`));
   check(`三菱の ${mit.length} 件は、型式と仕様の根拠が verified で、出典は三菱電機 FA のページ（仕様は形名ごとの仕様ページ）`,
-    mit.length === MIT_OLD_IDS.length + MIT_NEW_IDS.length && srcBad.length === 0, srcBad.map((d) => d.model).join('・'));
+    mit.length === MIT_OLD_IDS.length + MIT_NEW_IDS.length + MIT_SRK100_IDS.length && srcBad.length === 0, srcBad.map((d) => d.model).join('・'));
   // 生産終了の日付は表の値を note に書く（D120。専用のキーはまだ無い）
   const noDate = MIT_OLD_IDS.map((id) => byId.get(id)).filter((d) => !/受注終了日 \d{4}\/\d{2}\/\d{2}・生産終了日 \d{4}\/\d{2}\/\d{2}/.test(d?.note ?? ''));
   check(`三菱の旧形 ${MIT_OLD_IDS.length} 件の note に、表の受注終了日・生産終了日がある`, noDate.length === 0, noDate.map((d) => d?.model).join('・'));
@@ -386,6 +416,80 @@ check('5件がそろっている（以下の検査の前提）', !!(SH_4A && SH_
   });
   check(`三菱 SR-K の ${MIT_SRK.length} 件（セールスとサービス 960701 p.3）は生産終了・シリーズ単位で、後継は旧機種情報の推奨代替品 ${MIT_SRK.filter((x) => x.t).length} 件・960701 の SR-N ${MIT_SRK.filter((x) => !x.t).length} 件、note に 960701 の代替機種と 1997年3月末日の生産中止・補用部品の年限があり、後継の連鎖は発売中の SR-T で終わり、仕様を持たない`,
     MIT_SRK.length === 14 && bad.length === 0, bad.map((x) => x.from).join('・'));
+}
+
+{
+  /*
+   * 三菱 SR-K10 系（911201）と SR-K の二種耐熱形・一種耐熱形 SR-80FK（990101）。D120 順番表41・42。
+   * - SR-K10 系の後継は 911201 の代替品で、代替の SR-K100 系は発売中（生産終了・後継の印を持たない）。
+   * - SR-K10 系の接点の定格は 911201 p.2 の旧い級（AC11級など）の表記で、SR-K100 系の仕様ページの今の級（AC-15級など）と
+   *   同じ配列にしない。級の名前の違う表記を同じ定格とみなさないため（比べる値は表記どうし）。
+   * - 二種耐熱形の後継は 990101 の新形（登録済みの SR-N の FN）で、連鎖の終わりは発売中の SR-T の FN。
+   * - SR-80FK は後継を持たず、note に代替の形名 SR-N4FK と「２台使用」の注がある（2台での置き換えは設計に無い判断のため）。
+   * - 生産中止の時期と出典の PDF は資料ごとに見る。二種耐熱形は資料に時期が無いので「読み取れない」と書いてあることを見る
+   *   （時期を推測で埋めたら落ちる）。
+   */
+  const P911 = 'https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/911201/911201.pdf';
+  const P990 = 'https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/990101/990101.pdf';
+  const rating = (d) => JSON.stringify(d?.specs?.contactRating ?? null);
+  const srk10Bad = srk10Pairs.filter(([from, to]) => {
+    const o = byId.get(mitId(from));
+    const s = byId.get(mitId(to));
+    return !o || !s || o.model !== from || s.model !== to || o.maker !== '三菱電機' || s.maker !== '三菱電機'
+      || o.discontinued !== true || o.successorId !== s.id || 'discontinued' in s || 'successorId' in s
+      || o.evidence?.model?.srcUrl !== P911 || o.evidence?.specs?.srcUrl !== P911
+      || o.evidence.model.state !== 'verified' || o.evidence.specs.state !== 'verified'
+      || !o.note.includes('平成4年（1992年）3月で生産中止') || !o.note.includes(`推奨代替品は ${to}`)
+      || !o.specs.contactRating?.some((l) => l.startsWith('AC11級')) || rating(o) === rating(s)
+      || !s.specs.contactRating?.some((l) => l.startsWith('AC-15級')) || !s.note.includes('発売状況 発売中');
+  });
+  check(`三菱 SR-K10 系 ${srk10Pairs.length} 件（セールスとサービス 911201 p.1）は生産終了で、後継は表の代替品 SR-K100 系（発売中・印なし）。旧形の接点の定格は 911201 p.2 の旧い級の表記で、後継の仕様ページの級と同じものとしない`,
+    srk10Pairs.length === 4 && srk10Bad.length === 0, srk10Bad.map(([from]) => from).join('・'));
+
+  /*
+   * 911201 p.2 新旧比較表の操作コイルの欄を、旧形と代替で書き写す（2026-12-28 に PDF のページの画像で読んだ）。
+   * note の「新旧で同じ」「新旧で違う」が表の値と合っていることを見る。値が同じ SR-K10・SRLD-K10 に「違うので確かめる」と
+   * 書いていた誤りがレビューで見つかったため。note から値を読まずに表を書き写すのは、note の値ごと書き違えたときにも落とすため。
+   */
+  const SRK10_COIL = {
+    'SR-K10': { old: '入力 瞬時 50VA・常時 10VA、消費電力 3W', new: '入力 瞬時 50VA・常時 10VA、消費電力 3W' },
+    'SRD-100': { old: '消費電力 14W', new: '消費電力 7W' },
+    'SRL-K10': { old: '入力 投入 60VA・引外し 90VA', new: '入力 投入 100VA・引外し 90VA' },
+    'SRLD-K10': { old: '入力 投入 90VA・引外し 100VA', new: '入力 投入 90VA・引外し 100VA' },
+  };
+  const coilBad = srk10Pairs.filter(([from, to]) => {
+    const c = SRK10_COIL[from];
+    const note = byId.get(mitId(from))?.note ?? '';
+    if (!c) return true;
+    return c.old === c.new
+      ? !note.includes(`操作コイルは旧形・${to} とも ${c.old}（新旧で同じ）`) || note.includes('新旧で違う')
+      : !note.includes(`操作コイルは旧形 ${c.old}・${to} ${c.new}（新旧で違うので、操作回路の容量を確かめる）`) || note.includes('新旧で同じ）');
+  });
+  const sameCount = Object.values(SRK10_COIL).filter((c) => c.old === c.new).length;
+  check(`三菱 SR-K10 系 ${srk10Pairs.length} 件の note の操作コイルの値と「新旧で同じ／違う」は 911201 p.2 の表と合う（同じ ${sameCount} 件・違う ${srk10Pairs.length - sameCount} 件）`,
+    Object.keys(SRK10_COIL).length === srk10Pairs.length && sameCount > 0 && sameCount < srk10Pairs.length && coilBad.length === 0,
+    coilBad.map(([from]) => from).join('・'));
+
+  const fnBad = fnPairs.filter(([from, to]) => {
+    const o = byId.get(mitId(from));
+    if (!o) return true;
+    const end = successorChain(o, byId).at(-1);
+    return o.model !== from || o.discontinued !== true || byId.get(o.successorId)?.model !== to
+      || !end || 'discontinued' in end || !/^SR[LD]*-T\d+FN$/.test(end.model)
+      || o.evidence?.model?.srcUrl !== P990 || o.evidence.model.state !== 'verified'
+      || Object.keys(o.specs ?? {}).length !== 0 || o.evidence?.specs?.state !== 'unverified'
+      || !o.note.includes('生産中止の時期・補用品の扱いはこの資料に書かれておらず、読み取れない');
+  });
+  check(`三菱 SR-K の二種耐熱形 ${fnPairs.length} 件（セールスとサービス 990101 p.1「５．」）は生産終了で、後継は表の新形 SR-N の FN、後継の連鎖は発売中の SR-T の FN で終わり、仕様を持たず、生産中止の時期は「読み取れない」と書く`,
+    fnPairs.length === 4 && fnBad.length === 0, fnBad.map(([from]) => from).join('・'));
+
+  const fk = byId.get(MIT_SR80FK_ID);
+  check('三菱 SR-80FK（990101 p.1 4.2）は生産終了で後継を持たず、note に代替の SR-N4FK・「２台使用」の注・平成11年6月の生産中止があり、SR-N4FK は登録していない',
+    !!fk && fk.model === 'SR-80FK' && fk.discontinued === true && !('successorId' in fk)
+      && fk.note.includes('代替品（新形）は SR-N4FK') && fk.note.includes('SR-N4FK 形を２台使用して対応願います') && fk.note.includes('平成11年（1999年）6月で生産中止')
+      && fk.evidence?.model?.srcUrl === P990 && fk.evidence?.specs?.srcUrl === P990
+      && !all.some((d) => d.model === 'SR-N4FK'),
+    JSON.stringify(fk && { successorId: fk.successorId, discontinued: fk.discontinued }));
 }
 
 {

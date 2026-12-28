@@ -77,6 +77,16 @@ export const ADDED_SPEC_KEYS = {
   thermal: ['tripClass'],
 
   /**
+   * フォトスイッチのうちファイバアンプ（`compatGroup: "ファイバアンプ"`。D120 追記39・設計 D123。`docs/design-common-alternates.md` 12章）。
+   * `lightColor` … 光源の色（`"赤色"`・`"赤外"`）。`lightWavelengthNM` … 光源の波長(nm)。表示だけで、比べる条件にしない（追記39 の言葉は「色」）。
+   * `controlOutputCount` … 制御出力の数（仕様の表の「1出力+1入力/出力切替タイプ」は 1）。
+   * `connectionType` … `"コード式"`・`"コネクタ式"`。`amplifierType` … `"単独型"`・`"連結型の親機"`・`"連結型の子機"`。
+   * 使ってよい綴りは `src/categories/sensor-common.mjs` の `FIBER_*`。公式の表で確かめた型式だけが持ち、ほかはキーごと不在
+   * （同じ系列のほかの型式から流用しない）。値が片方に無い組は、比べる経路では候補にしない。
+   */
+  photo: ['lightColor', 'lightWavelengthNM', 'controlOutputCount', 'connectionType', 'amplifierType'],
+
+  /**
    * 絶縁変換器（MTT MS3749 系・渡辺電機工業 WVP / WGP 系・エムジー WRPP）。移行元の3アプリには存在しない
    * カテゴリなので、全キーがここの宣言になる。
    *
@@ -203,8 +213,8 @@ export const ADDED_SPEC_KEYS = {
    * - `contacts` … 接点の数 `{ a, b, c }`（整数）。3つとも必ず持つ。b 接点が無い型式の `b: 0` は
    *   「該当なし」ではなく「数が 0」という値なので、キーの不在で表さない（README「該当なし」は番兵の話）。
    *   どれかが欠けた・整数でないレコードは `gate` が候補にせず、`tools/test-relay.mjs` が落とす。
-   *   シリーズ単位（SCH4XG、三菱の SR-N 系の旧形と代替 SR-T 系〔D120 順番表8〕、その前の SR-K 系〔同40〕）は接点構成が形名だけでは決まらない
-   *   （注文の記号で選ぶ・仕様ページに複数の構成が並ぶ）ので、キーごと持たない。SR-K 系は仕様の資料が無く、specs そのものが空。
+   *   シリーズ単位（SCH4XG、三菱の SR-N 系の旧形と代替 SR-T 系〔D120 順番表8〕、その前の SR-K 系〔同40〕、SR-K10 系と代替 SR-K100 系・SR-K の耐熱形〔同41・42〕）は接点構成が形名だけでは決まらない
+   *   （注文の記号で選ぶ・仕様ページに複数の構成が並ぶ）ので、キーごと持たない。SR-K 系（SR-K4・K5・K8）と SR-K の二種耐熱形は仕様の資料が無く、specs そのものが空。
    *   銘板の情報だけで登録した MM2XP-JE も、資料で接点構成を確かめられないのでキーごと持たない（D105 と同じ扱い。
    *   取付の形も持たないので候補は0件）。例外はシリーズ単位・MM2XP-JE・取付の値が資料に無い富士 HH22P/HH23P の鉄道車両向け特殊品・取付の値を持たせないパナソニック HC/HJ/HL/HG/HP だけで、`tools/test-relay.mjs` が名指しで確かめる。
    * - `aux` … 補助接点の数 `{ a, b }`（整数。電磁接触器の `aux` と同じ形）。主接点（`contacts`）と定格が違うので足さずに別に持つ
