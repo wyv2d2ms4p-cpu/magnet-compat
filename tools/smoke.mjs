@@ -568,8 +568,8 @@ check('絶縁変換器のカテゴリチップが出る',
   (await page.$('[data-act="cat"][data-v="insulation"]')) !== null, chips.join(','));
 
 const isoCount = await page.$eval('[data-act="cat"][data-v="insulation"] .cnt', (e) => Number(e.textContent));
-check('絶縁変換器が615件で表示される（MTT MS3749 14件 + 渡辺電機工業 WVP-DS/DE/DZ 41件・WVP-FZH 1件・WGP-DS/DE 9件・WGP-FZ 3件・WGP-MS 4件・WGP-FV 2件 + エムジー WRPP 1件・RPPD 5件・M2VS 6件・SV 1件・SVH 1件・KVS 2件・AC 1件 + サムタク SHC 3件 + 東洋計器 DGP 1件・DGP-F 1件 + 機種の記号だけの生産終了の行 富士電機 217件・エムジー 32件・エムティティ 111件・横河電機 119件 + 横河電機 JUXTA Jシリーズの形名 40件）',
-  isoCount === 615, `実際 ${isoCount}件`);
+check('絶縁変換器が629件で表示される（MTT MS3749 14件 + 渡辺電機工業 WVP-DS/DE/DZ 41件・WVP-FZH 1件・WGP-DS/DE 9件・WGP-FZ 3件・WGP-MS 4件・WGP-FV 2件 + エムジー WRPP 1件・RPPD 5件・M2VS 6件・SV 1件・SVH 1件・KVS 2件・AC 1件 + サムタク SHC 3件 + 東洋計器 DGP 1件・DGP-F 1件 + 機種の記号だけの生産終了の行 富士電機 217件・エムジー 32件・エムティティ 111件・横河電機 119件・東洋計器 14件 + 横河電機 JUXTA Jシリーズの形名 40件）',
+  isoCount === 629, `実際 ${isoCount}件`);
 
 /**
  * ②の仕様欄を「ラベル → 値」の組で DOM 順のまま拾う。

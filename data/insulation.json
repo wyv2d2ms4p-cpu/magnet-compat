@@ -18530,6 +18530,412 @@
     }
   },
   {
+    "id": "ISO_TK_AXR",
+    "category": "insulation",
+    "maker": "東洋計器",
+    "model": "AXR",
+    "series": "XRシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：交流電流トランスデューサ（東洋計器の生産中止のご案内の表記）。後継機種は無い（メーカーの案内「後継機種はございません」）。生産中止の時期は、一覧（仕様変更品・生産中止品）の時期の欄が 2025.11、生産中止のご案内（2026年9月7日付）の「生産中止時期」が「即日」で、両者が合わない。どちらが正しいかは資料から読み取れないので、時期の項目（discontinuedAt）は持たせず、両方をここに書いた。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://toyokeiki.co.jp/wp-content/uploads/2025/07/20260907%E3%83%A9%E3%83%83%E3%82%AF%E5%BC%8F%E5%A4%89%E6%8F%9B%E5%99%A8-XR%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-%E7%94%9F%E7%94%A3%E4%B8%AD%E6%AD%A2%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85.pdf",
+        "srcNote": "東洋計器「ラック式変換器 XR シリーズ 生産中止のご案内」（2026年9月7日付、全1ページ）p.1「１．対象製品一覧」の行「AXR ｜ 交流電流トランスデューサ」。機種の記号だけで、入力・出力・電源のコードは付いていない。XR のカタログ・仕様ページは東洋計器のサイトに見当たらない（各種トランスデューサのページ https://toyokeiki.co.jp/product/transducer/ のカタログ一覧と、サイト内検索「XR」の結果「見つかりませんでした」で確かめた）ので、入出力の値は持たない。",
+        "checkedAt": "2026-12-28"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://toyokeiki.co.jp/product/improve/",
+        "srcNote": "東洋計器「仕様変更品・生産中止品」の生産中止品の表の行「ラック式変換器 XRシリーズ」。後継機種の欄は「なし」で、内容の欄は「使用部品の廃止、需要の低下により、生産中止致します。後継機種はございません。」。時期の欄は 2025.11。同じ行からリンクする生産中止のご案内（2026年9月7日付）p.1 は「３．生産中止時期 即日」で、時期の欄と合わない。",
+        "checkedAt": "2026-12-28"
+      }
+    }
+  },
+  {
+    "id": "ISO_TK_CXR",
+    "category": "insulation",
+    "maker": "東洋計器",
+    "model": "CXR",
+    "series": "XRシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：測温抵抗体温度変換器（東洋計器の生産中止のご案内の表記）。後継機種は無い（メーカーの案内「後継機種はございません」）。生産中止の時期は、一覧（仕様変更品・生産中止品）の時期の欄が 2025.11、生産中止のご案内（2026年9月7日付）の「生産中止時期」が「即日」で、両者が合わない。どちらが正しいかは資料から読み取れないので、時期の項目（discontinuedAt）は持たせず、両方をここに書いた。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://toyokeiki.co.jp/wp-content/uploads/2025/07/20260907%E3%83%A9%E3%83%83%E3%82%AF%E5%BC%8F%E5%A4%89%E6%8F%9B%E5%99%A8-XR%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-%E7%94%9F%E7%94%A3%E4%B8%AD%E6%AD%A2%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85.pdf",
+        "srcNote": "東洋計器「ラック式変換器 XR シリーズ 生産中止のご案内」（2026年9月7日付、全1ページ）p.1「１．対象製品一覧」の行「CXR ｜ 測温抵抗体温度変換器」。機種の記号だけで、入力・出力・電源のコードは付いていない。XR のカタログ・仕様ページは東洋計器のサイトに見当たらない（各種トランスデューサのページ https://toyokeiki.co.jp/product/transducer/ のカタログ一覧と、サイト内検索「XR」の結果「見つかりませんでした」で確かめた）ので、入出力の値は持たない。",
+        "checkedAt": "2026-12-28"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://toyokeiki.co.jp/product/improve/",
+        "srcNote": "東洋計器「仕様変更品・生産中止品」の生産中止品の表の行「ラック式変換器 XRシリーズ」。後継機種の欄は「なし」で、内容の欄は「使用部品の廃止、需要の低下により、生産中止致します。後継機種はございません。」。時期の欄は 2025.11。同じ行からリンクする生産中止のご案内（2026年9月7日付）p.1 は「３．生産中止時期 即日」で、時期の欄と合わない。",
+        "checkedAt": "2026-12-28"
+      }
+    }
+  },
+  {
+    "id": "ISO_TK_DXR",
+    "category": "insulation",
+    "maker": "東洋計器",
+    "model": "DXR",
+    "series": "XRシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：アイソレータ（東洋計器の生産中止のご案内の表記）。後継機種は無い（メーカーの案内「後継機種はございません」）。生産中止の時期は、一覧（仕様変更品・生産中止品）の時期の欄が 2025.11、生産中止のご案内（2026年9月7日付）の「生産中止時期」が「即日」で、両者が合わない。どちらが正しいかは資料から読み取れないので、時期の項目（discontinuedAt）は持たせず、両方をここに書いた。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://toyokeiki.co.jp/wp-content/uploads/2025/07/20260907%E3%83%A9%E3%83%83%E3%82%AF%E5%BC%8F%E5%A4%89%E6%8F%9B%E5%99%A8-XR%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-%E7%94%9F%E7%94%A3%E4%B8%AD%E6%AD%A2%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85.pdf",
+        "srcNote": "東洋計器「ラック式変換器 XR シリーズ 生産中止のご案内」（2026年9月7日付、全1ページ）p.1「１．対象製品一覧」の行「DXR ｜ アイソレータ」。機種の記号だけで、入力・出力・電源のコードは付いていない。XR のカタログ・仕様ページは東洋計器のサイトに見当たらない（各種トランスデューサのページ https://toyokeiki.co.jp/product/transducer/ のカタログ一覧と、サイト内検索「XR」の結果「見つかりませんでした」で確かめた）ので、入出力の値は持たない。",
+        "checkedAt": "2026-12-28"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://toyokeiki.co.jp/product/improve/",
+        "srcNote": "東洋計器「仕様変更品・生産中止品」の生産中止品の表の行「ラック式変換器 XRシリーズ」。後継機種の欄は「なし」で、内容の欄は「使用部品の廃止、需要の低下により、生産中止致します。後継機種はございません。」。時期の欄は 2025.11。同じ行からリンクする生産中止のご案内（2026年9月7日付）p.1 は「３．生産中止時期 即日」で、時期の欄と合わない。",
+        "checkedAt": "2026-12-28"
+      }
+    }
+  },
+  {
+    "id": "ISO_TK_DXRO_O",
+    "category": "insulation",
+    "maker": "東洋計器",
+    "model": "DXRO-O",
+    "series": "XRシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：高速アイソレータ（東洋計器の生産中止のご案内の表記）。後継機種は無い（メーカーの案内「後継機種はございません」）。記号はご案内の表の綴りのまま（英字の O）。生産中止の時期は、一覧（仕様変更品・生産中止品）の時期の欄が 2025.11、生産中止のご案内（2026年9月7日付）の「生産中止時期」が「即日」で、両者が合わない。どちらが正しいかは資料から読み取れないので、時期の項目（discontinuedAt）は持たせず、両方をここに書いた。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://toyokeiki.co.jp/wp-content/uploads/2025/07/20260907%E3%83%A9%E3%83%83%E3%82%AF%E5%BC%8F%E5%A4%89%E6%8F%9B%E5%99%A8-XR%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-%E7%94%9F%E7%94%A3%E4%B8%AD%E6%AD%A2%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85.pdf",
+        "srcNote": "東洋計器「ラック式変換器 XR シリーズ 生産中止のご案内」（2026年9月7日付、全1ページ）p.1「１．対象製品一覧」の行「DXRO-O ｜ 高速アイソレータ」。機種の記号だけで、入力・出力・電源のコードは付いていない。XR のカタログ・仕様ページは東洋計器のサイトに見当たらない（各種トランスデューサのページ https://toyokeiki.co.jp/product/transducer/ のカタログ一覧と、サイト内検索「XR」の結果「見つかりませんでした」で確かめた）ので、入出力の値は持たない。",
+        "checkedAt": "2026-12-28"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://toyokeiki.co.jp/product/improve/",
+        "srcNote": "東洋計器「仕様変更品・生産中止品」の生産中止品の表の行「ラック式変換器 XRシリーズ」。後継機種の欄は「なし」で、内容の欄は「使用部品の廃止、需要の低下により、生産中止致します。後継機種はございません。」。時期の欄は 2025.11。同じ行からリンクする生産中止のご案内（2026年9月7日付）p.1 は「３．生産中止時期 即日」で、時期の欄と合わない。",
+        "checkedAt": "2026-12-28"
+      }
+    }
+  },
+  {
+    "id": "ISO_TK_EXR",
+    "category": "insulation",
+    "maker": "東洋計器",
+    "model": "EXR",
+    "series": "XRシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：直流-パルス変換器（東洋計器の生産中止のご案内の表記）。後継機種は無い（メーカーの案内「後継機種はございません」）。生産中止の時期は、一覧（仕様変更品・生産中止品）の時期の欄が 2025.11、生産中止のご案内（2026年9月7日付）の「生産中止時期」が「即日」で、両者が合わない。どちらが正しいかは資料から読み取れないので、時期の項目（discontinuedAt）は持たせず、両方をここに書いた。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://toyokeiki.co.jp/wp-content/uploads/2025/07/20260907%E3%83%A9%E3%83%83%E3%82%AF%E5%BC%8F%E5%A4%89%E6%8F%9B%E5%99%A8-XR%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-%E7%94%9F%E7%94%A3%E4%B8%AD%E6%AD%A2%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85.pdf",
+        "srcNote": "東洋計器「ラック式変換器 XR シリーズ 生産中止のご案内」（2026年9月7日付、全1ページ）p.1「１．対象製品一覧」の行「EXR ｜ 直流-パルス変換器」。機種の記号だけで、入力・出力・電源のコードは付いていない。XR のカタログ・仕様ページは東洋計器のサイトに見当たらない（各種トランスデューサのページ https://toyokeiki.co.jp/product/transducer/ のカタログ一覧と、サイト内検索「XR」の結果「見つかりませんでした」で確かめた）ので、入出力の値は持たない。",
+        "checkedAt": "2026-12-28"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://toyokeiki.co.jp/product/improve/",
+        "srcNote": "東洋計器「仕様変更品・生産中止品」の生産中止品の表の行「ラック式変換器 XRシリーズ」。後継機種の欄は「なし」で、内容の欄は「使用部品の廃止、需要の低下により、生産中止致します。後継機種はございません。」。時期の欄は 2025.11。同じ行からリンクする生産中止のご案内（2026年9月7日付）p.1 は「３．生産中止時期 即日」で、時期の欄と合わない。",
+        "checkedAt": "2026-12-28"
+      }
+    }
+  },
+  {
+    "id": "ISO_TK_JXR",
+    "category": "insulation",
+    "maker": "東洋計器",
+    "model": "JXR",
+    "series": "XRシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：熱電対温度変換器（東洋計器の生産中止のご案内の表記）。後継機種は無い（メーカーの案内「後継機種はございません」）。生産中止の時期は、一覧（仕様変更品・生産中止品）の時期の欄が 2025.11、生産中止のご案内（2026年9月7日付）の「生産中止時期」が「即日」で、両者が合わない。どちらが正しいかは資料から読み取れないので、時期の項目（discontinuedAt）は持たせず、両方をここに書いた。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://toyokeiki.co.jp/wp-content/uploads/2025/07/20260907%E3%83%A9%E3%83%83%E3%82%AF%E5%BC%8F%E5%A4%89%E6%8F%9B%E5%99%A8-XR%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-%E7%94%9F%E7%94%A3%E4%B8%AD%E6%AD%A2%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85.pdf",
+        "srcNote": "東洋計器「ラック式変換器 XR シリーズ 生産中止のご案内」（2026年9月7日付、全1ページ）p.1「１．対象製品一覧」の行「JXR ｜ 熱電対温度変換器」。機種の記号だけで、入力・出力・電源のコードは付いていない。XR のカタログ・仕様ページは東洋計器のサイトに見当たらない（各種トランスデューサのページ https://toyokeiki.co.jp/product/transducer/ のカタログ一覧と、サイト内検索「XR」の結果「見つかりませんでした」で確かめた）ので、入出力の値は持たない。",
+        "checkedAt": "2026-12-28"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://toyokeiki.co.jp/product/improve/",
+        "srcNote": "東洋計器「仕様変更品・生産中止品」の生産中止品の表の行「ラック式変換器 XRシリーズ」。後継機種の欄は「なし」で、内容の欄は「使用部品の廃止、需要の低下により、生産中止致します。後継機種はございません。」。時期の欄は 2025.11。同じ行からリンクする生産中止のご案内（2026年9月7日付）p.1 は「３．生産中止時期 即日」で、時期の欄と合わない。",
+        "checkedAt": "2026-12-28"
+      }
+    }
+  },
+  {
+    "id": "ISO_TK_KXR",
+    "category": "insulation",
+    "maker": "東洋計器",
+    "model": "KXR",
+    "series": "XRシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：ポテンショメータ変換器（東洋計器の生産中止のご案内の表記）。後継機種は無い（メーカーの案内「後継機種はございません」）。生産中止の時期は、一覧（仕様変更品・生産中止品）の時期の欄が 2025.11、生産中止のご案内（2026年9月7日付）の「生産中止時期」が「即日」で、両者が合わない。どちらが正しいかは資料から読み取れないので、時期の項目（discontinuedAt）は持たせず、両方をここに書いた。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://toyokeiki.co.jp/wp-content/uploads/2025/07/20260907%E3%83%A9%E3%83%83%E3%82%AF%E5%BC%8F%E5%A4%89%E6%8F%9B%E5%99%A8-XR%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-%E7%94%9F%E7%94%A3%E4%B8%AD%E6%AD%A2%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85.pdf",
+        "srcNote": "東洋計器「ラック式変換器 XR シリーズ 生産中止のご案内」（2026年9月7日付、全1ページ）p.1「１．対象製品一覧」の行「KXR ｜ ポテンショメータ変換器」。機種の記号だけで、入力・出力・電源のコードは付いていない。XR のカタログ・仕様ページは東洋計器のサイトに見当たらない（各種トランスデューサのページ https://toyokeiki.co.jp/product/transducer/ のカタログ一覧と、サイト内検索「XR」の結果「見つかりませんでした」で確かめた）ので、入出力の値は持たない。",
+        "checkedAt": "2026-12-28"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://toyokeiki.co.jp/product/improve/",
+        "srcNote": "東洋計器「仕様変更品・生産中止品」の生産中止品の表の行「ラック式変換器 XRシリーズ」。後継機種の欄は「なし」で、内容の欄は「使用部品の廃止、需要の低下により、生産中止致します。後継機種はございません。」。時期の欄は 2025.11。同じ行からリンクする生産中止のご案内（2026年9月7日付）p.1 は「３．生産中止時期 即日」で、時期の欄と合わない。",
+        "checkedAt": "2026-12-28"
+      }
+    }
+  },
+  {
+    "id": "ISO_TK_PXR",
+    "category": "insulation",
+    "maker": "東洋計器",
+    "model": "PXR",
+    "series": "XRシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：ディストリビュータ（東洋計器の生産中止のご案内の表記）。後継機種は無い（メーカーの案内「後継機種はございません」）。生産中止の時期は、一覧（仕様変更品・生産中止品）の時期の欄が 2025.11、生産中止のご案内（2026年9月7日付）の「生産中止時期」が「即日」で、両者が合わない。どちらが正しいかは資料から読み取れないので、時期の項目（discontinuedAt）は持たせず、両方をここに書いた。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://toyokeiki.co.jp/wp-content/uploads/2025/07/20260907%E3%83%A9%E3%83%83%E3%82%AF%E5%BC%8F%E5%A4%89%E6%8F%9B%E5%99%A8-XR%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-%E7%94%9F%E7%94%A3%E4%B8%AD%E6%AD%A2%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85.pdf",
+        "srcNote": "東洋計器「ラック式変換器 XR シリーズ 生産中止のご案内」（2026年9月7日付、全1ページ）p.1「１．対象製品一覧」の行「PXR ｜ ディストリビュータ」。機種の記号だけで、入力・出力・電源のコードは付いていない。XR のカタログ・仕様ページは東洋計器のサイトに見当たらない（各種トランスデューサのページ https://toyokeiki.co.jp/product/transducer/ のカタログ一覧と、サイト内検索「XR」の結果「見つかりませんでした」で確かめた）ので、入出力の値は持たない。",
+        "checkedAt": "2026-12-28"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://toyokeiki.co.jp/product/improve/",
+        "srcNote": "東洋計器「仕様変更品・生産中止品」の生産中止品の表の行「ラック式変換器 XRシリーズ」。後継機種の欄は「なし」で、内容の欄は「使用部品の廃止、需要の低下により、生産中止致します。後継機種はございません。」。時期の欄は 2025.11。同じ行からリンクする生産中止のご案内（2026年9月7日付）p.1 は「３．生産中止時期 即日」で、時期の欄と合わない。",
+        "checkedAt": "2026-12-28"
+      }
+    }
+  },
+  {
+    "id": "ISO_TK_TXR",
+    "category": "insulation",
+    "maker": "東洋計器",
+    "model": "TXR",
+    "series": "XRシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：回転数変換器（東洋計器の生産中止のご案内の表記）。後継機種は無い（メーカーの案内「後継機種はございません」）。生産中止の時期は、一覧（仕様変更品・生産中止品）の時期の欄が 2025.11、生産中止のご案内（2026年9月7日付）の「生産中止時期」が「即日」で、両者が合わない。どちらが正しいかは資料から読み取れないので、時期の項目（discontinuedAt）は持たせず、両方をここに書いた。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://toyokeiki.co.jp/wp-content/uploads/2025/07/20260907%E3%83%A9%E3%83%83%E3%82%AF%E5%BC%8F%E5%A4%89%E6%8F%9B%E5%99%A8-XR%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-%E7%94%9F%E7%94%A3%E4%B8%AD%E6%AD%A2%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85.pdf",
+        "srcNote": "東洋計器「ラック式変換器 XR シリーズ 生産中止のご案内」（2026年9月7日付、全1ページ）p.1「１．対象製品一覧」の行「TXR ｜ 回転数変換器」。機種の記号だけで、入力・出力・電源のコードは付いていない。XR のカタログ・仕様ページは東洋計器のサイトに見当たらない（各種トランスデューサのページ https://toyokeiki.co.jp/product/transducer/ のカタログ一覧と、サイト内検索「XR」の結果「見つかりませんでした」で確かめた）ので、入出力の値は持たない。",
+        "checkedAt": "2026-12-28"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://toyokeiki.co.jp/product/improve/",
+        "srcNote": "東洋計器「仕様変更品・生産中止品」の生産中止品の表の行「ラック式変換器 XRシリーズ」。後継機種の欄は「なし」で、内容の欄は「使用部品の廃止、需要の低下により、生産中止致します。後継機種はございません。」。時期の欄は 2025.11。同じ行からリンクする生産中止のご案内（2026年9月7日付）p.1 は「３．生産中止時期 即日」で、時期の欄と合わない。",
+        "checkedAt": "2026-12-28"
+      }
+    }
+  },
+  {
+    "id": "ISO_TK_UXR",
+    "category": "insulation",
+    "maker": "東洋計器",
+    "model": "UXR",
+    "series": "XRシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：減算器（東洋計器の生産中止のご案内の表記）。後継機種は無い（メーカーの案内「後継機種はございません」）。生産中止の時期は、一覧（仕様変更品・生産中止品）の時期の欄が 2025.11、生産中止のご案内（2026年9月7日付）の「生産中止時期」が「即日」で、両者が合わない。どちらが正しいかは資料から読み取れないので、時期の項目（discontinuedAt）は持たせず、両方をここに書いた。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://toyokeiki.co.jp/wp-content/uploads/2025/07/20260907%E3%83%A9%E3%83%83%E3%82%AF%E5%BC%8F%E5%A4%89%E6%8F%9B%E5%99%A8-XR%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-%E7%94%9F%E7%94%A3%E4%B8%AD%E6%AD%A2%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85.pdf",
+        "srcNote": "東洋計器「ラック式変換器 XR シリーズ 生産中止のご案内」（2026年9月7日付、全1ページ）p.1「１．対象製品一覧」の行「UXR ｜ 減算器」。機種の記号だけで、入力・出力・電源のコードは付いていない。XR のカタログ・仕様ページは東洋計器のサイトに見当たらない（各種トランスデューサのページ https://toyokeiki.co.jp/product/transducer/ のカタログ一覧と、サイト内検索「XR」の結果「見つかりませんでした」で確かめた）ので、入出力の値は持たない。",
+        "checkedAt": "2026-12-28"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://toyokeiki.co.jp/product/improve/",
+        "srcNote": "東洋計器「仕様変更品・生産中止品」の生産中止品の表の行「ラック式変換器 XRシリーズ」。後継機種の欄は「なし」で、内容の欄は「使用部品の廃止、需要の低下により、生産中止致します。後継機種はございません。」。時期の欄は 2025.11。同じ行からリンクする生産中止のご案内（2026年9月7日付）p.1 は「３．生産中止時期 即日」で、時期の欄と合わない。",
+        "checkedAt": "2026-12-28"
+      }
+    }
+  },
+  {
+    "id": "ISO_TK_VXR",
+    "category": "insulation",
+    "maker": "東洋計器",
+    "model": "VXR",
+    "series": "XRシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：交流電圧トランスデューサ（東洋計器の生産中止のご案内の表記）。後継機種は無い（メーカーの案内「後継機種はございません」）。生産中止の時期は、一覧（仕様変更品・生産中止品）の時期の欄が 2025.11、生産中止のご案内（2026年9月7日付）の「生産中止時期」が「即日」で、両者が合わない。どちらが正しいかは資料から読み取れないので、時期の項目（discontinuedAt）は持たせず、両方をここに書いた。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://toyokeiki.co.jp/wp-content/uploads/2025/07/20260907%E3%83%A9%E3%83%83%E3%82%AF%E5%BC%8F%E5%A4%89%E6%8F%9B%E5%99%A8-XR%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-%E7%94%9F%E7%94%A3%E4%B8%AD%E6%AD%A2%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85.pdf",
+        "srcNote": "東洋計器「ラック式変換器 XR シリーズ 生産中止のご案内」（2026年9月7日付、全1ページ）p.1「１．対象製品一覧」の行「VXR ｜ 交流電圧トランスデューサ」。機種の記号だけで、入力・出力・電源のコードは付いていない。XR のカタログ・仕様ページは東洋計器のサイトに見当たらない（各種トランスデューサのページ https://toyokeiki.co.jp/product/transducer/ のカタログ一覧と、サイト内検索「XR」の結果「見つかりませんでした」で確かめた）ので、入出力の値は持たない。",
+        "checkedAt": "2026-12-28"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://toyokeiki.co.jp/product/improve/",
+        "srcNote": "東洋計器「仕様変更品・生産中止品」の生産中止品の表の行「ラック式変換器 XRシリーズ」。後継機種の欄は「なし」で、内容の欄は「使用部品の廃止、需要の低下により、生産中止致します。後継機種はございません。」。時期の欄は 2025.11。同じ行からリンクする生産中止のご案内（2026年9月7日付）p.1 は「３．生産中止時期 即日」で、時期の欄と合わない。",
+        "checkedAt": "2026-12-28"
+      }
+    }
+  },
+  {
+    "id": "ISO_TK_WXR",
+    "category": "insulation",
+    "maker": "東洋計器",
+    "model": "WXR",
+    "series": "XRシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：加算器（東洋計器の生産中止のご案内の表記）。後継機種は無い（メーカーの案内「後継機種はございません」）。生産中止の時期は、一覧（仕様変更品・生産中止品）の時期の欄が 2025.11、生産中止のご案内（2026年9月7日付）の「生産中止時期」が「即日」で、両者が合わない。どちらが正しいかは資料から読み取れないので、時期の項目（discontinuedAt）は持たせず、両方をここに書いた。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://toyokeiki.co.jp/wp-content/uploads/2025/07/20260907%E3%83%A9%E3%83%83%E3%82%AF%E5%BC%8F%E5%A4%89%E6%8F%9B%E5%99%A8-XR%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-%E7%94%9F%E7%94%A3%E4%B8%AD%E6%AD%A2%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85.pdf",
+        "srcNote": "東洋計器「ラック式変換器 XR シリーズ 生産中止のご案内」（2026年9月7日付、全1ページ）p.1「１．対象製品一覧」の行「WXR ｜ 加算器」。機種の記号だけで、入力・出力・電源のコードは付いていない。XR のカタログ・仕様ページは東洋計器のサイトに見当たらない（各種トランスデューサのページ https://toyokeiki.co.jp/product/transducer/ のカタログ一覧と、サイト内検索「XR」の結果「見つかりませんでした」で確かめた）ので、入出力の値は持たない。",
+        "checkedAt": "2026-12-28"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://toyokeiki.co.jp/product/improve/",
+        "srcNote": "東洋計器「仕様変更品・生産中止品」の生産中止品の表の行「ラック式変換器 XRシリーズ」。後継機種の欄は「なし」で、内容の欄は「使用部品の廃止、需要の低下により、生産中止致します。後継機種はございません。」。時期の欄は 2025.11。同じ行からリンクする生産中止のご案内（2026年9月7日付）p.1 は「３．生産中止時期 即日」で、時期の欄と合わない。",
+        "checkedAt": "2026-12-28"
+      }
+    }
+  },
+  {
+    "id": "ISO_TK_REXR",
+    "category": "insulation",
+    "maker": "東洋計器",
+    "model": "REXR",
+    "series": "XRシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：単相電力トランスデューサ（東洋計器の生産中止のご案内の表記）。後継機種は無い（メーカーの案内「後継機種はございません」）。生産中止の時期は、一覧（仕様変更品・生産中止品）の時期の欄が 2025.11、生産中止のご案内（2026年9月7日付）の「生産中止時期」が「即日」で、両者が合わない。どちらが正しいかは資料から読み取れないので、時期の項目（discontinuedAt）は持たせず、両方をここに書いた。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://toyokeiki.co.jp/wp-content/uploads/2025/07/20260907%E3%83%A9%E3%83%83%E3%82%AF%E5%BC%8F%E5%A4%89%E6%8F%9B%E5%99%A8-XR%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-%E7%94%9F%E7%94%A3%E4%B8%AD%E6%AD%A2%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85.pdf",
+        "srcNote": "東洋計器「ラック式変換器 XR シリーズ 生産中止のご案内」（2026年9月7日付、全1ページ）p.1「１．対象製品一覧」の行「REXR ｜ 単相電力トランスデューサ」。機種の記号だけで、入力・出力・電源のコードは付いていない。XR のカタログ・仕様ページは東洋計器のサイトに見当たらない（各種トランスデューサのページ https://toyokeiki.co.jp/product/transducer/ のカタログ一覧と、サイト内検索「XR」の結果「見つかりませんでした」で確かめた）ので、入出力の値は持たない。",
+        "checkedAt": "2026-12-28"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://toyokeiki.co.jp/product/improve/",
+        "srcNote": "東洋計器「仕様変更品・生産中止品」の生産中止品の表の行「ラック式変換器 XRシリーズ」。後継機種の欄は「なし」で、内容の欄は「使用部品の廃止、需要の低下により、生産中止致します。後継機種はございません。」。時期の欄は 2025.11。同じ行からリンクする生産中止のご案内（2026年9月7日付）p.1 は「３．生産中止時期 即日」で、時期の欄と合わない。",
+        "checkedAt": "2026-12-28"
+      }
+    }
+  },
+  {
+    "id": "ISO_TK_RPXR",
+    "category": "insulation",
+    "maker": "東洋計器",
+    "model": "RPXR",
+    "series": "XRシリーズ",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "品名：直流電力トランスデューサ（東洋計器の生産中止のご案内の表記）。後継機種は無い（メーカーの案内「後継機種はございません」）。生産中止の時期は、一覧（仕様変更品・生産中止品）の時期の欄が 2025.11、生産中止のご案内（2026年9月7日付）の「生産中止時期」が「即日」で、両者が合わない。どちらが正しいかは資料から読み取れないので、時期の項目（discontinuedAt）は持たせず、両方をここに書いた。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://toyokeiki.co.jp/wp-content/uploads/2025/07/20260907%E3%83%A9%E3%83%83%E3%82%AF%E5%BC%8F%E5%A4%89%E6%8F%9B%E5%99%A8-XR%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-%E7%94%9F%E7%94%A3%E4%B8%AD%E6%AD%A2%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85.pdf",
+        "srcNote": "東洋計器「ラック式変換器 XR シリーズ 生産中止のご案内」（2026年9月7日付、全1ページ）p.1「１．対象製品一覧」の行「RPXR ｜ 直流電力トランスデューサ」。機種の記号だけで、入力・出力・電源のコードは付いていない。XR のカタログ・仕様ページは東洋計器のサイトに見当たらない（各種トランスデューサのページ https://toyokeiki.co.jp/product/transducer/ のカタログ一覧と、サイト内検索「XR」の結果「見つかりませんでした」で確かめた）ので、入出力の値は持たない。",
+        "checkedAt": "2026-12-28"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://toyokeiki.co.jp/product/improve/",
+        "srcNote": "東洋計器「仕様変更品・生産中止品」の生産中止品の表の行「ラック式変換器 XRシリーズ」。後継機種の欄は「なし」で、内容の欄は「使用部品の廃止、需要の低下により、生産中止致します。後継機種はございません。」。時期の欄は 2025.11。同じ行からリンクする生産中止のご案内（2026年9月7日付）p.1 は「３．生産中止時期 即日」で、時期の欄と合わない。",
+        "checkedAt": "2026-12-28"
+      }
+    }
+  },
+  {
     "id": "ISO_YK_JA11_14_1AA",
     "category": "insulation",
     "maker": "横河電機",

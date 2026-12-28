@@ -938,7 +938,7 @@ check(`${AC_MODEL} は「${AC_CLASS}」を使う唯一の型式で、基準に�
  * 行そのものは信号を持たないので、コアの除外が無くても gate で落ちる。除外が効いていることは、候補を持つ型式を
  * 写してシリーズ単位にした仮のレコードで見る（写しのままなら候補に出て、シリーズ単位にすると消える）。
  */
-const SERIES_COUNTS = { 富士電機: 217, 'エムジー（旧エム・システム技研）': 32, エムティティ: 111, 横河電機: 119 };
+const SERIES_COUNTS = { 富士電機: 217, 'エムジー（旧エム・システム技研）': 32, エムティティ: 111, 横河電機: 119, 東洋計器: 14 };
 const seriesRows = all.filter((d) => d.modelScope === 'series');
 const seriesByMaker = {};
 for (const d of seriesRows) seriesByMaker[d.maker] = (seriesByMaker[d.maker] ?? 0) + 1;
@@ -1320,6 +1320,58 @@ const wb2 = seriesRows.filter((d) => d.maker === '横河電機' && d.model.start
 check('横河電機 WB2A・WB2V は、製品ページの題が「WB2A, WB2」であることと、記号を確かめた一般仕様書・リプレースガイドを出典に書く',
   wb2.length === 2 && wb2.every((d) => ['「WB2A, WB2 CT', 'GS77J09B02-01.pdf', YOKOGAWA_GUIDE].every((x) => d.evidence.model.srcNote.includes(x))),
   wb2.map((d) => d.model).join('・'));
+
+/**
+ * 東洋計器 XR シリーズの機種の記号だけの行（D120 順番表48、追記13 の形）と、生産中止のご案内の表の両向きの照合。
+ *
+ * 下の写しは、ご案内（2026年9月7日付、1ページ）の「１．対象製品一覧」の全17行を PDF の文字から写したもので、data から作っていない。
+ * 品名が変換器・トランスデューサ・アイソレータ・演算器（加算器・減算器。エムティティの開平演算器と同じ扱い）でない3行は登録しない。
+ * 生産中止の時期は、一覧の時期の欄（2025.11）とご案内の「即日」（2026年9月7日付）が合わない。どちらかを選ぶと推測になるので、
+ * 両方が注意書きにあることと、時期の項目（discontinuedAt）を持たないことを見る。
+ */
+const TOYO_PDF = 'https://toyokeiki.co.jp/wp-content/uploads/2025/07/20260907%E3%83%A9%E3%83%83%E3%82%AF%E5%BC%8F%E5%A4%89%E6%8F%9B%E5%99%A8-XR%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-%E7%94%9F%E7%94%A3%E4%B8%AD%E6%AD%A2%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85.pdf';
+const TOYO_LIST = 'https://toyokeiki.co.jp/product/improve/';
+const TOYO_TABLE = `
+AXR | 交流電流トランスデューサ
+CXR | 測温抵抗体温度変換器
+DXR | アイソレータ
+DXRO-O | 高速アイソレータ
+EXR | 直流-パルス変換器
+JXR | 熱電対温度変換器
+KXR | ポテンショメータ変換器
+PXR | ディストリビュータ
+TXR | 回転数変換器
+UXR | 減算器
+VXR | 交流電圧トランスデューサ
+WXR | 加算器
+REXR | 単相電力トランスデューサ
+RPXR | 直流電力トランスデューサ
+SXR | スルーカード
+BXR | ダミープレート
+ZXR-A1 | JXR 付属品`;
+const TOYO_SKIPPED = { 'ラックの付属品（スルーカード・ダミープレート・JXR 付属品）': ['SXR', 'BXR', 'ZXR-A1'] };
+{
+  const printed = tableRows(TOYO_TABLE).map(([model, name]) => ({ model, name }));
+  const skipped = Object.values(TOYO_SKIPPED).flat();
+  const wanted = printed.filter((w) => !skipped.includes(w.model));
+  const rows = seriesRows.filter((d) => d.maker === '東洋計器');
+  const problems = [];
+  for (const m of skipped) if (!printed.some((w) => w.model === m)) problems.push(`${m}: 登録しない記号なのに表に無い`);
+  for (const m of skipped) if (all.some((d) => d.maker === '東洋計器' && d.model === m)) problems.push(`${m}: 登録しない記号が data にある`);
+  for (const d of rows) if (!wanted.some((w) => w.model === d.model)) problems.push(`${d.model}: data にあって表に無い`);
+  for (const w of wanted) {
+    const hit = rows.filter((d) => d.model === w.model);
+    if (hit.length !== 1) { problems.push(`${w.model}: data に ${hit.length} 件`); continue; }
+    const [d] = hit;
+    if (!d.note.startsWith(`品名：${w.name}（`)) problems.push(`${w.model}: 注意書きの品名が表の「${w.name}」でない`);
+    for (const x of ['2025.11', '2026年9月7日', '即日']) if (!d.note.includes(x)) problems.push(`${w.model}: 注意書きに ${x} が無い`);
+    if (Object.keys(d.specs).length) problems.push(`${w.model}: specs ${JSON.stringify(d.specs)} … 代替も、どちらとも決まらない時期も持たない`);
+    if (d.evidence.model.srcUrl !== TOYO_PDF || !d.evidence.model.srcNote.includes(`p.1「１．対象製品一覧」の行「${w.model} ｜ ${w.name}」`)) problems.push(`${w.model}: evidence.model がご案内の表の行でない`);
+    if (d.evidence.specs.srcUrl !== TOYO_LIST || !['2025.11', '即日'].every((x) => d.evidence.specs.srcNote.includes(x))) problems.push(`${w.model}: evidence.specs が一覧の行と両方の時期を書いていない`);
+  }
+  check(`東洋計器の機種の記号だけの行は、生産中止のご案内の表の ${printed.length} 記号から付属品の ${skipped.length} 記号を除いた ${wanted.length} 件と、品名・両方の時期・出典まで両向きで一致し、代替も時期の項目も持たない`,
+    wanted.length > 0 && rows.length === wanted.length && problems.length === 0, problems.slice(0, 10).join(' / '));
+}
 
 /**
  * 横河電機の形名どうしの対応（D120 追記32）。ガイド p.2〜17 の「形名・仕様コード」の表の全行の写しで、data から作っていない。
