@@ -41671,5 +41671,461 @@
         "srcNote": "SRLD-K4 の仕様は公式の資料で確かめていない（960701 は形名の対応だけ。仕様ページは無く、旧機種情報の外形図 PDF は会員向けで読んでいない）。"
       }
     }
+  },
+  {
+    "id": "MIT-SRK10",
+    "category": "relay",
+    "maker": "三菱電機",
+    "model": "SR-K10",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "successorId": "MIT-SRK100",
+    "note": "三菱電機の補助継電器（電磁継電器）。MS-A シリーズの旧形の部品で作られていた 電磁継電器（交流操作）。三菱電機 セールスとサービス 911201「SR-K10，SRL(D)-K10，SRD-100 形 電磁継電器生産中止のお知らせ」（1991年12月発行）p.1 で、平成4年（1992年）3月で生産中止。補用品は「代替品がありますので供給致しません」。同資料 p.1「４，代替品」の表（区分 交流操作）の代替品（新形）は SR-K100（接点構成 10a・9a1b・8a2b・7a3b・6a4b・5a5b は旧形と同じ）。三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁継電器の表でも、推奨代替品は SR-K100。2つの資料が同じ形名を挙げ、SR-K100 は仕様ページで発売中（2026-12-28）なので、後継にした。同資料 p.2「電磁継電器新旧比較表」で、端子番号・接点配置は従来と同一（p.1 注１）、取付寸法は新旧とも 50×40（縦×横）で取付互換性「有」。外形寸法（縦×横×奥行）は旧形 交流操作 62.5×55×105.5・SR-K100 交流操作 66×53×98、操作コイルは旧形・SR-K100 とも 入力 瞬時 50VA・常時 10VA、消費電力 3W（新旧で同じ）。機械的開閉耐久性は 1,000万回。レール取付 ○（旧形）。接点の定格は比較表の級の名前（AC11級・DC11級・AC13級・DC14級）のまま持つ。後継の仕様ページは今の規格の級（AC-15級・AC-12級・DC-13級・DC-12級）で書かれていて、級の名前どうしは同じものとして読み替えられないので、数値が同じでも同じ定格とみなさない。形名にコイル電圧の記号が無く、接点構成が複数あるので、SR-K・SR-N と同じくシリーズ単位で登録し、コイル電圧・接点の構成・取付・外形は持たない。",
+    "specs": {
+      "contactRating": [
+        "定格通電電流 16A",
+        "AC11級 AC110V 6A・AC220V 5A・AC550V 3A",
+        "DC11級 DC24V 5A・DC48V 3A・DC110V 1.2A・DC220V 0.2A",
+        "AC13級 AC110V 10A・AC220V 10A",
+        "DC14級 DC110V 1.2A・DC220V 0.25A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/911201/911201.pdf",
+        "srcNote": "三菱電機 セールスとサービス 911201「SR-K10，SRL(D)-K10，SRD-100 形 電磁継電器生産中止のお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/911201/911201.pdf）p.1「１．生産中止機種」「２．生産中止時期」「３．補用品」と「４，代替品」の表の行（区分 交流操作、代替品（新形） SR-K100 ｜ 生産中止機種 SR-K10）（2026-12-28 に読んだ）。後継は、三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）の「電磁継電器」の表の 製品カテゴリ「標準形（交流操作） 電磁継電器」の行「SR-100｜SR-K10｜SR-K100」（2026-12-28 に読んだ）でも同じ。",
+        "checkedAt": "2026-12-28"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "シリーズ単位なので外形寸法（dims）は持たない。911201 p.2 の外形寸法は note に書いた。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/911201/911201.pdf",
+        "srcNote": "911201 p.2「電磁継電器新旧比較表」の生産中止機種の列（SR-K10）：定格使用電流（AC11級・DC11級・AC13級・DC14級）と定格通電電流。定格使用電流と定格通電電流の欄は、表の上で新旧それぞれ2列（SR/SRD と SRL/SRLD）にまたがる1つの値で、4形名に共通（2026-12-28 に PDF のページの画像で確かめた）。",
+        "checkedAt": "2026-12-28"
+      }
+    }
+  },
+  {
+    "id": "MIT-SRD100",
+    "category": "relay",
+    "maker": "三菱電機",
+    "model": "SRD-100",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "successorId": "MIT-SRDK100",
+    "note": "三菱電機の補助継電器（電磁継電器）。MS-A シリーズの旧形の部品で作られていた 電磁継電器（直流操作）。三菱電機 セールスとサービス 911201「SR-K10，SRL(D)-K10，SRD-100 形 電磁継電器生産中止のお知らせ」（1991年12月発行）p.1 で、平成4年（1992年）3月で生産中止。補用品は「代替品がありますので供給致しません」。同資料 p.1「４，代替品」の表（区分 直流操作）の代替品（新形）は SRD-K100（接点構成 10a・9a1b・8a2b・7a3b・6a4b・5a5b は旧形と同じ）。三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁継電器の表でも、推奨代替品は SRD-K100。2つの資料が同じ形名を挙げ、SRD-K100 は仕様ページで発売中（2026-12-28）なので、後継にした。同資料 p.2「電磁継電器新旧比較表」で、端子番号・接点配置は従来と同一（p.1 注１）、取付寸法は新旧とも 50×40（縦×横）で取付互換性「有」。外形寸法（縦×横×奥行）は旧形 直流操作 65×55×133・SRD-K100 直流操作 74×53.5×130.5、操作コイルは旧形 消費電力 14W・SRD-K100 消費電力 7W（新旧で違うので、操作回路の容量を確かめる）。機械的開閉耐久性は 1,000万回。レール取付 ×（取り付けられない）（旧形）。接点の定格は比較表の級の名前（AC11級・DC11級・AC13級・DC14級）のまま持つ。後継の仕様ページは今の規格の級（AC-15級・AC-12級・DC-13級・DC-12級）で書かれていて、級の名前どうしは同じものとして読み替えられないので、数値が同じでも同じ定格とみなさない。形名にコイル電圧の記号が無く、接点構成が複数あるので、SR-K・SR-N と同じくシリーズ単位で登録し、コイル電圧・接点の構成・取付・外形は持たない。直流操作形なので、操作電源が直流であることを確かめる（D120 追記4）。",
+    "specs": {
+      "contactRating": [
+        "定格通電電流 16A",
+        "AC11級 AC110V 6A・AC220V 5A・AC550V 3A",
+        "DC11級 DC24V 5A・DC48V 3A・DC110V 1.2A・DC220V 0.2A",
+        "AC13級 AC110V 10A・AC220V 10A",
+        "DC14級 DC110V 1.2A・DC220V 0.25A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/911201/911201.pdf",
+        "srcNote": "三菱電機 セールスとサービス 911201「SR-K10，SRL(D)-K10，SRD-100 形 電磁継電器生産中止のお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/911201/911201.pdf）p.1「１．生産中止機種」「２．生産中止時期」「３．補用品」と「４，代替品」の表の行（区分 直流操作、代替品（新形） SRD-K100 ｜ 生産中止機種 SRD-100）（2026-12-28 に読んだ）。後継は、三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）の「電磁継電器」の表の 製品カテゴリ「直流操作形電磁継電器」の行「SRD-100｜-｜SRD-K100」（SRD-100 は MS-A シリーズの欄にあり、MS-K シリーズの欄は「-」）（2026-12-28 に読んだ）でも同じ。",
+        "checkedAt": "2026-12-28"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "シリーズ単位なので外形寸法（dims）は持たない。911201 p.2 の外形寸法は note に書いた。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/911201/911201.pdf",
+        "srcNote": "911201 p.2「電磁継電器新旧比較表」の生産中止機種の列（SRD-100）：定格使用電流（AC11級・DC11級・AC13級・DC14級）と定格通電電流。定格使用電流と定格通電電流の欄は、表の上で新旧それぞれ2列（SR/SRD と SRL/SRLD）にまたがる1つの値で、4形名に共通（2026-12-28 に PDF のページの画像で確かめた）。",
+        "checkedAt": "2026-12-28"
+      }
+    }
+  },
+  {
+    "id": "MIT-SRLK10",
+    "category": "relay",
+    "maker": "三菱電機",
+    "model": "SRL-K10",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "successorId": "MIT-SRLK100",
+    "note": "三菱電機の補助継電器（電磁継電器）。MS-A シリーズの旧形の部品で作られていた 機械ラッチ付電磁継電器（交流操作）。三菱電機 セールスとサービス 911201「SR-K10，SRL(D)-K10，SRD-100 形 電磁継電器生産中止のお知らせ」（1991年12月発行）p.1 で、平成4年（1992年）3月で生産中止。補用品は「代替品がありますので供給致しません」。同資料 p.1「４，代替品」の表（区分 機械ラッチ付・交流操作）の代替品（新形）は SRL-K100（接点構成 9a・8a1b・7a2b・6a3b・5a4b・4a5b は旧形と同じ）。三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁継電器の表でも、推奨代替品は SRL-K100。2つの資料が同じ形名を挙げ、SRL-K100 は仕様ページで発売中（2026-12-28）なので、後継にした。同資料 p.2「電磁継電器新旧比較表」で、端子番号・接点配置は従来と同一（p.1 注１）、取付寸法は新旧とも 50×40（縦×横）で取付互換性「有」。外形寸法（縦×横×奥行）は旧形 62.5×56×168・SRL-K100 66×56×156、操作コイルは旧形 入力 投入 60VA・引外し 90VA・SRL-K100 入力 投入 100VA・引外し 90VA（新旧で違うので、操作回路の容量を確かめる）。機械的開閉耐久性は 100万回。レール取付 ○（旧形）。接点の定格は比較表の級の名前（AC11級・DC11級・AC13級・DC14級）のまま持つ。後継の仕様ページは今の規格の級（AC-15級・AC-12級・DC-13級・DC-12級）で書かれていて、級の名前どうしは同じものとして読み替えられないので、数値が同じでも同じ定格とみなさない。形名にコイル電圧の記号が無く、接点構成が複数あるので、SR-K・SR-N と同じくシリーズ単位で登録し、コイル電圧・接点の構成・取付・外形は持たない。機械ラッチ式は投入コイルと引外しコイルを持つので、置き換えでは引外しコイルの配線と操作電源を確かめる（D120 追記4）。",
+    "specs": {
+      "contactRating": [
+        "定格通電電流 16A",
+        "AC11級 AC110V 6A・AC220V 5A・AC550V 3A",
+        "DC11級 DC24V 5A・DC48V 3A・DC110V 1.2A・DC220V 0.2A",
+        "AC13級 AC110V 10A・AC220V 10A",
+        "DC14級 DC110V 1.2A・DC220V 0.25A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/911201/911201.pdf",
+        "srcNote": "三菱電機 セールスとサービス 911201「SR-K10，SRL(D)-K10，SRD-100 形 電磁継電器生産中止のお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/911201/911201.pdf）p.1「１．生産中止機種」「２．生産中止時期」「３．補用品」と「４，代替品」の表の行（区分 機械ラッチ付・交流操作、代替品（新形） SRL-K100 ｜ 生産中止機種 SRL-K10）（2026-12-28 に読んだ）。後継は、三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）の「電磁継電器」の表の 製品カテゴリ「機械ラッチ式電磁継電器」の行「SRL(D)-100｜SRL(D)-K10｜SRL-K100 SRLD-K100」と「SRL(D)-101｜SRL(D)-K10｜SRL-K100 SRLD-K100」（まとめ書きの行は D120 追記20 のとおり SRL-K10 → SRL-K100・SRLD-K10 → SRLD-K100 と読んだ）（2026-12-28 に読んだ）でも同じ。",
+        "checkedAt": "2026-12-28"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "シリーズ単位なので外形寸法（dims）は持たない。911201 p.2 の外形寸法は note に書いた。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/911201/911201.pdf",
+        "srcNote": "911201 p.2「電磁継電器新旧比較表」の生産中止機種の列（SRL-K10）：定格使用電流（AC11級・DC11級・AC13級・DC14級）と定格通電電流。定格使用電流と定格通電電流の欄は、表の上で新旧それぞれ2列（SR/SRD と SRL/SRLD）にまたがる1つの値で、4形名に共通（2026-12-28 に PDF のページの画像で確かめた）。",
+        "checkedAt": "2026-12-28"
+      }
+    }
+  },
+  {
+    "id": "MIT-SRLDK10",
+    "category": "relay",
+    "maker": "三菱電機",
+    "model": "SRLD-K10",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "successorId": "MIT-SRLDK100",
+    "note": "三菱電機の補助継電器（電磁継電器）。MS-A シリーズの旧形の部品で作られていた 機械ラッチ付電磁継電器（直流操作）。三菱電機 セールスとサービス 911201「SR-K10，SRL(D)-K10，SRD-100 形 電磁継電器生産中止のお知らせ」（1991年12月発行）p.1 で、平成4年（1992年）3月で生産中止。補用品は「代替品がありますので供給致しません」。同資料 p.1「４，代替品」の表（区分 機械ラッチ付・直流操作）の代替品（新形）は SRLD-K100（接点構成 9a・8a1b・7a2b・6a3b・5a4b・4a5b は旧形と同じ）。三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」の電磁継電器の表でも、推奨代替品は SRLD-K100。2つの資料が同じ形名を挙げ、SRLD-K100 は仕様ページで発売中（2026-12-28）なので、後継にした。同資料 p.2「電磁継電器新旧比較表」で、端子番号・接点配置は従来と同一（p.1 注１）、取付寸法は新旧とも 50×40（縦×横）で取付互換性「有」。外形寸法（縦×横×奥行）は旧形 62.5×56×168・SRLD-K100 66×56×156、操作コイルは旧形・SRLD-K100 とも 入力 投入 90VA・引外し 100VA（新旧で同じ）。機械的開閉耐久性は 100万回。レール取付 ○（旧形）。接点の定格は比較表の級の名前（AC11級・DC11級・AC13級・DC14級）のまま持つ。後継の仕様ページは今の規格の級（AC-15級・AC-12級・DC-13級・DC-12級）で書かれていて、級の名前どうしは同じものとして読み替えられないので、数値が同じでも同じ定格とみなさない。形名にコイル電圧の記号が無く、接点構成が複数あるので、SR-K・SR-N と同じくシリーズ単位で登録し、コイル電圧・接点の構成・取付・外形は持たない。機械ラッチ式は投入コイルと引外しコイルを持つので、置き換えでは引外しコイルの配線と操作電源を確かめる（D120 追記4）。",
+    "specs": {
+      "contactRating": [
+        "定格通電電流 16A",
+        "AC11級 AC110V 6A・AC220V 5A・AC550V 3A",
+        "DC11級 DC24V 5A・DC48V 3A・DC110V 1.2A・DC220V 0.2A",
+        "AC13級 AC110V 10A・AC220V 10A",
+        "DC14級 DC110V 1.2A・DC220V 0.25A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/911201/911201.pdf",
+        "srcNote": "三菱電機 セールスとサービス 911201「SR-K10，SRL(D)-K10，SRD-100 形 電磁継電器生産中止のお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/911201/911201.pdf）p.1「１．生産中止機種」「２．生産中止時期」「３．補用品」と「４，代替品」の表の行（区分 機械ラッチ付・直流操作、代替品（新形） SRLD-K100 ｜ 生産中止機種 SRLD-K10）（2026-12-28 に読んだ）。後継は、三菱電機 FA「旧機種情報 | 生産終了品 | 低圧開閉器」（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）の「電磁継電器」の表の 製品カテゴリ「機械ラッチ式電磁継電器」の行「SRL(D)-100｜SRL(D)-K10｜SRL-K100 SRLD-K100」と「SRL(D)-101｜SRL(D)-K10｜SRL-K100 SRLD-K100」（まとめ書きの行は D120 追記20 のとおり SRL-K10 → SRL-K100・SRLD-K10 → SRLD-K100 と読んだ）（2026-12-28 に読んだ）でも同じ。",
+        "checkedAt": "2026-12-28"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "シリーズ単位なので外形寸法（dims）は持たない。911201 p.2 の外形寸法は note に書いた。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/911201/911201.pdf",
+        "srcNote": "911201 p.2「電磁継電器新旧比較表」の生産中止機種の列（SRLD-K10）：定格使用電流（AC11級・DC11級・AC13級・DC14級）と定格通電電流。定格使用電流と定格通電電流の欄は、表の上で新旧それぞれ2列（SR/SRD と SRL/SRLD）にまたがる1つの値で、4形名に共通（2026-12-28 に PDF のページの画像で確かめた）。",
+        "checkedAt": "2026-12-28"
+      }
+    }
+  },
+  {
+    "id": "MIT-SRK100",
+    "category": "relay",
+    "maker": "三菱電機",
+    "model": "SR-K100",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "三菱電機の補助継電器（電磁継電器）。仕様ページの概要は「AC操作 10極接点」、適合規格 cULus・cURus、発売状況 発売中（2026-12-28）。製品仕様は「交流操作形」、操作電圧種類 交流、接点構成（有効）10a,9a1b,8a2b,7a3b,6a4b,5a5b、操作コイル 入力瞬時 50VA・入力常時 10VA・消費電力 3W、機械的耐久性 1000万回、開閉頻度 1800回/時、操作コイル用サージ吸収 なし・充電部保護カバー なし・配線合理化端子 なし、製品取付方法 ねじ、DINレール、端子ねじ M3.5。三菱電機 セールスとサービス 911201（1991年12月発行）で、SR-K10 の代替品として平成3年（1991年）12月から発売。旧機種情報の電磁継電器の表でも SR-K10 の推奨代替品。形名だけではコイル電圧と接点の構成が1つに決まらない（仕様ページの接点構成が複数あり、コイル電圧の記載が無い）ので、シリーズ単位で登録し、コイル電圧・接点の構成は持たない。外形寸法・取付穴は仕様ページの仕様の表に無いので登録していない。911201 p.1 注２で、JH（大容量接点付）・LC（オーバーラップ接点付）も製作するとある（その形名は登録していない）。",
+    "specs": {
+      "contactRating": [
+        "開放熱電流 16A",
+        "AC-15級（交流電磁石） AC120V 6A・AC240V 5A・AC440V 3A・AC550V 3A",
+        "AC-12級（交流抵抗） AC120V 16A・AC240V 12A・AC440V 5A・AC550V 5A",
+        "DC-13級（直流電磁石）単極 DC24V 5A・DC48V 3A・DC110V 0.8A・DC220V 0.2A",
+        "DC-13級（直流電磁石）2極直列 DC24V 5A・DC48V 3A・DC110V 2A・DC220V 0.8A",
+        "DC-12級（直流抵抗）単極 DC24V 10A・DC48V 8A・DC110V 5A・DC220V 1A",
+        "DC-12級（直流抵抗）2極直列 DC24V 10A・DC48V 8A・DC110V 8A・DC220V 3A",
+        "最小適用負荷レベル 20V 5mA"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=SR-K100",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」SR-K100 の特長のページ：形名 SR-K100・概要「AC操作 10極接点」・発売状況 発売中（2026-12-28 に読んだ）。SR-K10 の代替品であることは、セールスとサービス 911201（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/911201/911201.pdf）p.1「４，代替品」の表と、旧機種情報（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）の電磁継電器の表による。",
+        "checkedAt": "2026-12-28"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "シリーズ単位なので外形寸法（dims）は持たない。仕様ページの仕様の表に外形の欄も無い。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=RELAY_SR-K100_4132&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」SR-K100 の仕様ページ（製品仕様の表）：定格使用電流（AC-15級・AC-12級・DC-13級・DC-12級）・開放熱電流・最小適用負荷レベル。接点構成・操作コイル特性・機能・製品取付方法は同じ表の値を note に書いた。",
+        "checkedAt": "2026-12-28"
+      }
+    }
+  },
+  {
+    "id": "MIT-SRDK100",
+    "category": "relay",
+    "maker": "三菱電機",
+    "model": "SRD-K100",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "三菱電機の補助継電器（電磁継電器）。仕様ページの概要は「DC操作 10極接点」、適合規格 cULus・cURus、発売状況 発売中（2026-12-28）。製品仕様は「直流操作形」、操作電圧種類 直流、接点構成（有効）10a,9a1b,8a2b,7a3b,6a4b,5a5b、操作コイル 消費電力 7W・コイル時定数 40ms、機械的耐久性 1000万回、開閉頻度 1800回/時、操作コイル用サージ吸収 なし・充電部保護カバー なし・配線合理化端子 なし、製品取付方法 ねじ、DINレール、端子ねじ M3.5。三菱電機 セールスとサービス 911201（1991年12月発行）で、SRD-100 の代替品として平成3年（1991年）12月から発売。旧機種情報の電磁継電器の表でも SRD-100 の推奨代替品。形名だけではコイル電圧と接点の構成が1つに決まらない（仕様ページの接点構成が複数あり、コイル電圧の記載が無い）ので、シリーズ単位で登録し、コイル電圧・接点の構成は持たない。外形寸法・取付穴は仕様ページの仕様の表に無いので登録していない。911201 p.1 注２で、JH（大容量接点付）・LC（オーバーラップ接点付）も製作するとある（その形名は登録していない）。",
+    "specs": {
+      "contactRating": [
+        "開放熱電流 16A",
+        "AC-15級（交流電磁石） AC120V 6A・AC240V 5A・AC440V 3A・AC550V 3A",
+        "AC-12級（交流抵抗） AC120V 16A・AC240V 12A・AC440V 5A・AC550V 5A",
+        "DC-13級（直流電磁石）単極 DC24V 5A・DC48V 3A・DC110V 0.8A・DC220V 0.2A",
+        "DC-13級（直流電磁石）2極直列 DC24V 5A・DC48V 3A・DC110V 2A・DC220V 0.8A",
+        "DC-12級（直流抵抗）単極 DC24V 10A・DC48V 8A・DC110V 5A・DC220V 1A",
+        "DC-12級（直流抵抗）2極直列 DC24V 10A・DC48V 8A・DC110V 8A・DC220V 3A",
+        "最小適用負荷レベル 20V 5mA"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=SRD-K100",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」SRD-K100 の特長のページ：形名 SRD-K100・概要「DC操作 10極接点」・発売状況 発売中（2026-12-28 に読んだ）。SRD-100 の代替品であることは、セールスとサービス 911201（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/911201/911201.pdf）p.1「４，代替品」の表と、旧機種情報（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）の電磁継電器の表による。",
+        "checkedAt": "2026-12-28"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "シリーズ単位なので外形寸法（dims）は持たない。仕様ページの仕様の表に外形の欄も無い。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=RELAY_SRD-K100_4139&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」SRD-K100 の仕様ページ（製品仕様の表）：定格使用電流（AC-15級・AC-12級・DC-13級・DC-12級）・開放熱電流・最小適用負荷レベル。接点構成・操作コイル特性・機能・製品取付方法は同じ表の値を note に書いた。",
+        "checkedAt": "2026-12-28"
+      }
+    }
+  },
+  {
+    "id": "MIT-SRLK100",
+    "category": "relay",
+    "maker": "三菱電機",
+    "model": "SRL-K100",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "三菱電機の補助継電器（電磁継電器）。仕様ページの概要は「10極接点 機械ラッチ 端子カバー」、適合規格 BV、発売状況 発売中（2026-12-28）。製品仕様は「機械ラッチ式」、操作電圧種類 交流、接点構成（有効）9a,8a1b,7a2b,6a3b,5a4b,4a5b、操作コイル 入力瞬時 投入:100(交流),引外し:90(交流)、機械的耐久性 100万回、開閉頻度 1200回/時、操作コイル用サージ吸収 なし・充電部保護カバー なし・配線合理化端子 なし、製品取付方法 ねじ、DINレール、端子ねじ M3.5。概要には「端子カバー」とあるが、同じページの仕様の表の充電部保護カバーは「なし」で、どちらが正しいかは読み取れない。三菱電機 セールスとサービス 911201（1991年12月発行）で、SRL-K10 の代替品として平成3年（1991年）12月から発売。旧機種情報の電磁継電器の表でも SRL-K10 の推奨代替品。形名だけではコイル電圧と接点の構成が1つに決まらない（仕様ページの接点構成が複数あり、コイル電圧の記載が無い）ので、シリーズ単位で登録し、コイル電圧・接点の構成は持たない。外形寸法・取付穴は仕様ページの仕様の表に無いので登録していない。",
+    "specs": {
+      "contactRating": [
+        "開放熱電流 16A",
+        "AC-15級（交流電磁石） AC120V 6A・AC240V 5A・AC440V 3A・AC550V 3A",
+        "AC-12級（交流抵抗） AC120V 16A・AC240V 12A・AC440V 5A・AC550V 5A",
+        "DC-13級（直流電磁石）単極 DC24V 5A・DC48V 3A・DC110V 0.8A・DC220V 0.2A",
+        "DC-13級（直流電磁石）2極直列 DC24V 5A・DC48V 3A・DC110V 2A・DC220V 0.8A",
+        "DC-12級（直流抵抗）単極 DC24V 10A・DC48V 8A・DC110V 5A・DC220V 1A",
+        "DC-12級（直流抵抗）2極直列 DC24V 10A・DC48V 8A・DC110V 8A・DC220V 3A",
+        "最小適用負荷レベル 20V 5mA"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=SRL-K100",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」SRL-K100 の特長のページ：形名 SRL-K100・概要「10極接点 機械ラッチ 端子カバー」・発売状況 発売中（2026-12-28 に読んだ）。SRL-K10 の代替品であることは、セールスとサービス 911201（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/911201/911201.pdf）p.1「４，代替品」の表と、旧機種情報（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）の電磁継電器の表による。",
+        "checkedAt": "2026-12-28"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "シリーズ単位なので外形寸法（dims）は持たない。仕様ページの仕様の表に外形の欄も無い。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=RELAY_SRL-K100_4146&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」SRL-K100 の仕様ページ（製品仕様の表）：定格使用電流（AC-15級・AC-12級・DC-13級・DC-12級）・開放熱電流・最小適用負荷レベル。接点構成・操作コイル特性・機能・製品取付方法は同じ表の値を note に書いた。",
+        "checkedAt": "2026-12-28"
+      }
+    }
+  },
+  {
+    "id": "MIT-SRLDK100",
+    "category": "relay",
+    "maker": "三菱電機",
+    "model": "SRLD-K100",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "note": "三菱電機の補助継電器（電磁継電器）。仕様ページの概要は「10極接点 機械ラッチ 端子カバー」、適合規格 BV、発売状況 発売中（2026-12-28）。製品仕様は「機械ラッチ式」、操作電圧種類 直流、接点構成（有効）9a,8a1b,7a2b,6a3b,5a4b,4a5b、操作コイル 入力瞬時 投入:90(直流),引外し:100(直流)、機械的耐久性 100万回、開閉頻度 1200回/時、操作コイル用サージ吸収 なし・充電部保護カバー なし・配線合理化端子 なし、製品取付方法 ねじ、DINレール、端子ねじ M3.5。概要には「端子カバー」とあるが、同じページの仕様の表の充電部保護カバーは「なし」で、どちらが正しいかは読み取れない。三菱電機 セールスとサービス 911201（1991年12月発行）で、SRLD-K10 の代替品として平成3年（1991年）12月から発売。旧機種情報の電磁継電器の表でも SRLD-K10 の推奨代替品。形名だけではコイル電圧と接点の構成が1つに決まらない（仕様ページの接点構成が複数あり、コイル電圧の記載が無い）ので、シリーズ単位で登録し、コイル電圧・接点の構成は持たない。外形寸法・取付穴は仕様ページの仕様の表に無いので登録していない。",
+    "specs": {
+      "contactRating": [
+        "開放熱電流 16A",
+        "AC-15級（交流電磁石） AC120V 6A・AC240V 5A・AC440V 3A・AC550V 3A",
+        "AC-12級（交流抵抗） AC120V 16A・AC240V 12A・AC440V 5A・AC550V 5A",
+        "DC-13級（直流電磁石）単極 DC24V 5A・DC48V 3A・DC110V 0.8A・DC220V 0.2A",
+        "DC-13級（直流電磁石）2極直列 DC24V 5A・DC48V 3A・DC110V 2A・DC220V 0.8A",
+        "DC-12級（直流抵抗）単極 DC24V 10A・DC48V 8A・DC110V 5A・DC220V 1A",
+        "DC-12級（直流抵抗）2極直列 DC24V 10A・DC48V 8A・DC110V 8A・DC220V 3A",
+        "最小適用負荷レベル 20V 5mA"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=SRLD-K100",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」SRLD-K100 の特長のページ：形名 SRLD-K100・概要「10極接点 機械ラッチ 端子カバー」・発売状況 発売中（2026-12-28 に読んだ）。SRLD-K10 の代替品であることは、セールスとサービス 911201（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/911201/911201.pdf）p.1「４，代替品」の表と、旧機種情報（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）の電磁継電器の表による。",
+        "checkedAt": "2026-12-28"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "シリーズ単位なので外形寸法（dims）は持たない。仕様ページの仕様の表に外形の欄も無い。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=RELAY_SRLD-K100_4148&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」SRLD-K100 の仕様ページ（製品仕様の表）：定格使用電流（AC-15級・AC-12級・DC-13級・DC-12級）・開放熱電流・最小適用負荷レベル。接点構成・操作コイル特性・機能・製品取付方法は同じ表の値を note に書いた。",
+        "checkedAt": "2026-12-28"
+      }
+    }
+  },
+  {
+    "id": "MIT-SRK4FN",
+    "category": "relay",
+    "maker": "三菱電機",
+    "model": "SR-K4FN",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "successorId": "MIT-SRN4FN",
+    "note": "三菱電機の補助継電器（電磁継電器）。MS-K シリーズの二種耐熱形。三菱電機 セールスとサービス 990101「一種耐熱形旧形電磁接触器・電磁継電器 生産中止のお知らせ」（1999年1月発行）p.1「５．その他のMS－Kシリーズ二種耐熱形代替品」の表（種別 二種耐熱形電磁継電器、機種 常時励磁式・交流操作）で「既に生産を中止し MS-N シリーズ二種耐熱形となっている機種」とされ、新形（代替品）は SR-N4FN（新形発売時期 平成8年〔1996年〕6月）。SR-K4FN の生産中止の時期・補用品の扱いはこの資料に書かれておらず、読み取れない。旧機種情報の電磁継電器の表には二種耐熱形（FN）の行が無いので、後継は 990101 の新形 SR-N4FN にした。SR-N4FN も生産終了で、その代替品は後継品の欄に連なって出る。形名にコイル電圧の記号が無く、同じ並びの SR-N の二種耐熱形も仕様ページの接点構成が複数でコイル電圧の記載が無いので、シリーズ単位で登録した。SR-K4FN そのものの仕様の資料は確かめていない（990101 は形名の対応だけで、三菱電機 FA「低圧開閉器 仕様から探す」に SR-K4FN の仕様ページが無い）ので、接点の構成・コイル電圧・接点の定格・取付・外形は持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/990101/990101.pdf",
+        "srcNote": "三菱電機 セールスとサービス 990101「一種耐熱形旧形電磁接触器・電磁継電器 生産中止のお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/990101/990101.pdf）p.1「５．その他のMS－Kシリーズ二種耐熱形代替品」の表の行（種別 二種耐熱形電磁継電器、機種 常時励磁式・交流操作、新形(代替品) SR-N4FN ｜ 生産中止機種 SR-K4FN、新形発売時期 平成8年6月）（2026-12-28 に読んだ）。旧機種情報（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）の電磁継電器の表に SR-K4FN の行は無い（2026-12-28 に読んだ）。",
+        "checkedAt": "2026-12-28"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "シリーズ単位なので外形寸法（dims）は持たない。990101 に二種耐熱形の外形の記載は無い。"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "SR-K4FN の仕様は公式の資料で確かめていない（990101 は形名の対応だけ。仕様ページは無い）。"
+      }
+    }
+  },
+  {
+    "id": "MIT-SRK8FN",
+    "category": "relay",
+    "maker": "三菱電機",
+    "model": "SR-K8FN",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "successorId": "MIT-SRN8FN",
+    "note": "三菱電機の補助継電器（電磁継電器）。MS-K シリーズの二種耐熱形。三菱電機 セールスとサービス 990101「一種耐熱形旧形電磁接触器・電磁継電器 生産中止のお知らせ」（1999年1月発行）p.1「５．その他のMS－Kシリーズ二種耐熱形代替品」の表（種別 二種耐熱形電磁継電器、機種 常時励磁式・交流操作）で「既に生産を中止し MS-N シリーズ二種耐熱形となっている機種」とされ、新形（代替品）は SR-N8FN（新形発売時期 平成8年〔1996年〕6月）。SR-K8FN の生産中止の時期・補用品の扱いはこの資料に書かれておらず、読み取れない。旧機種情報の電磁継電器の表には二種耐熱形（FN）の行が無いので、後継は 990101 の新形 SR-N8FN にした。SR-N8FN も生産終了で、その代替品は後継品の欄に連なって出る。形名にコイル電圧の記号が無く、同じ並びの SR-N の二種耐熱形も仕様ページの接点構成が複数でコイル電圧の記載が無いので、シリーズ単位で登録した。SR-K8FN そのものの仕様の資料は確かめていない（990101 は形名の対応だけで、三菱電機 FA「低圧開閉器 仕様から探す」に SR-K8FN の仕様ページが無い）ので、接点の構成・コイル電圧・接点の定格・取付・外形は持たない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/990101/990101.pdf",
+        "srcNote": "三菱電機 セールスとサービス 990101「一種耐熱形旧形電磁接触器・電磁継電器 生産中止のお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/990101/990101.pdf）p.1「５．その他のMS－Kシリーズ二種耐熱形代替品」の表の行（種別 二種耐熱形電磁継電器、機種 常時励磁式・交流操作、新形(代替品) SR-N8FN ｜ 生産中止機種 SR-K8FN、新形発売時期 平成8年6月）（2026-12-28 に読んだ）。旧機種情報（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）の電磁継電器の表に SR-K8FN の行は無い（2026-12-28 に読んだ）。",
+        "checkedAt": "2026-12-28"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "シリーズ単位なので外形寸法（dims）は持たない。990101 に二種耐熱形の外形の記載は無い。"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "SR-K8FN の仕様は公式の資料で確かめていない（990101 は形名の対応だけ。仕様ページは無い）。"
+      }
+    }
+  },
+  {
+    "id": "MIT-SRLK4FN",
+    "category": "relay",
+    "maker": "三菱電機",
+    "model": "SRL-K4FN",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "successorId": "MIT-SRLN4FN",
+    "note": "三菱電機の補助継電器（電磁継電器）。MS-K シリーズの二種耐熱形。三菱電機 セールスとサービス 990101「一種耐熱形旧形電磁接触器・電磁継電器 生産中止のお知らせ」（1999年1月発行）p.1「５．その他のMS－Kシリーズ二種耐熱形代替品」の表（種別 二種耐熱形電磁継電器、機種 瞬時励磁式・交流操作）で「既に生産を中止し MS-N シリーズ二種耐熱形となっている機種」とされ、新形（代替品）は SRL-N4FN（新形発売時期 平成8年〔1996年〕6月）。SRL-K4FN の生産中止の時期・補用品の扱いはこの資料に書かれておらず、読み取れない。旧機種情報の電磁継電器の表には二種耐熱形（FN）の行が無いので、後継は 990101 の新形 SRL-N4FN にした。SRL-N4FN も生産終了で、その代替品は後継品の欄に連なって出る。形名にコイル電圧の記号が無く、同じ並びの SR-N の二種耐熱形も仕様ページの接点構成が複数でコイル電圧の記載が無いので、シリーズ単位で登録した。SRL-K4FN そのものの仕様の資料は確かめていない（990101 は形名の対応だけで、三菱電機 FA「低圧開閉器 仕様から探す」に SRL-K4FN の仕様ページが無い）ので、接点の構成・コイル電圧・接点の定格・取付・外形は持たない。表の「瞬時励磁式」は機械ラッチ式（SRL・SRLD）の行で、置き換えでは引外しコイルの配線と操作電源を確かめる（D120 追記4）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/990101/990101.pdf",
+        "srcNote": "三菱電機 セールスとサービス 990101「一種耐熱形旧形電磁接触器・電磁継電器 生産中止のお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/990101/990101.pdf）p.1「５．その他のMS－Kシリーズ二種耐熱形代替品」の表の行（種別 二種耐熱形電磁継電器、機種 瞬時励磁式・交流操作、新形(代替品) SRL-N4FN ｜ 生産中止機種 SRL-K4FN、新形発売時期 平成8年6月）（2026-12-28 に読んだ）。旧機種情報（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）の電磁継電器の表に SRL-K4FN の行は無い（2026-12-28 に読んだ）。",
+        "checkedAt": "2026-12-28"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "シリーズ単位なので外形寸法（dims）は持たない。990101 に二種耐熱形の外形の記載は無い。"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "SRL-K4FN の仕様は公式の資料で確かめていない（990101 は形名の対応だけ。仕様ページは無い）。"
+      }
+    }
+  },
+  {
+    "id": "MIT-SRLDK4FN",
+    "category": "relay",
+    "maker": "三菱電機",
+    "model": "SRLD-K4FN",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "successorId": "MIT-SRLDN4FN",
+    "note": "三菱電機の補助継電器（電磁継電器）。MS-K シリーズの二種耐熱形。三菱電機 セールスとサービス 990101「一種耐熱形旧形電磁接触器・電磁継電器 生産中止のお知らせ」（1999年1月発行）p.1「５．その他のMS－Kシリーズ二種耐熱形代替品」の表（種別 二種耐熱形電磁継電器、機種 瞬時励磁式・直流操作）で「既に生産を中止し MS-N シリーズ二種耐熱形となっている機種」とされ、新形（代替品）は SRLD-N4FN（新形発売時期 平成8年〔1996年〕6月）。SRLD-K4FN の生産中止の時期・補用品の扱いはこの資料に書かれておらず、読み取れない。旧機種情報の電磁継電器の表には二種耐熱形（FN）の行が無いので、後継は 990101 の新形 SRLD-N4FN にした。SRLD-N4FN も生産終了で、その代替品は後継品の欄に連なって出る。形名にコイル電圧の記号が無く、同じ並びの SR-N の二種耐熱形も仕様ページの接点構成が複数でコイル電圧の記載が無いので、シリーズ単位で登録した。SRLD-K4FN そのものの仕様の資料は確かめていない（990101 は形名の対応だけで、三菱電機 FA「低圧開閉器 仕様から探す」に SRLD-K4FN の仕様ページが無い）ので、接点の構成・コイル電圧・接点の定格・取付・外形は持たない。表の「瞬時励磁式」は機械ラッチ式（SRL・SRLD）の行で、置き換えでは引外しコイルの配線と操作電源を確かめる（D120 追記4）。直流操作なので、操作電源が直流であることを確かめる（D120 追記4）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/990101/990101.pdf",
+        "srcNote": "三菱電機 セールスとサービス 990101「一種耐熱形旧形電磁接触器・電磁継電器 生産中止のお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/990101/990101.pdf）p.1「５．その他のMS－Kシリーズ二種耐熱形代替品」の表の行（種別 二種耐熱形電磁継電器、機種 瞬時励磁式・直流操作、新形(代替品) SRLD-N4FN ｜ 生産中止機種 SRLD-K4FN、新形発売時期 平成8年6月）（2026-12-28 に読んだ）。旧機種情報（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）の電磁継電器の表に SRLD-K4FN の行は無い（2026-12-28 に読んだ）。",
+        "checkedAt": "2026-12-28"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "シリーズ単位なので外形寸法（dims）は持たない。990101 に二種耐熱形の外形の記載は無い。"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "SRLD-K4FN の仕様は公式の資料で確かめていない（990101 は形名の対応だけ。仕様ページは無い）。"
+      }
+    }
+  },
+  {
+    "id": "MIT-SR80FK",
+    "category": "relay",
+    "maker": "三菱電機",
+    "model": "SR-80FK",
+    "modelStatus": "catalog-confirmed",
+    "modelScope": "series",
+    "discontinued": true,
+    "note": "三菱電機の補助継電器（電磁継電器）。一種耐熱形・常時励磁式・交流操作。三菱電機 セールスとサービス 990101「一種耐熱形旧形電磁接触器・電磁継電器 生産中止のお知らせ」（1999年1月発行）p.1 で、平成11年（1999年）6月で生産中止。補用品は「MS－Aシリーズ(二世代前)の製造設備を使用していた関係 (老朽化等) で，供給ができない状況」で、一種耐熱形の認定は平成11年9月で取り下げの予定と書かれている。同資料 p.1「4.2 一種耐熱形電磁継電器」の表の代替品（新形）は SR-N4FK で、接点構成は SR-80FK の 8a・6a2b・4a4b に対し SR-N4FK は 4a・3a1b・2a2b。表の注は「接点極数が８極から４極となっていますので，不足する場合は SR-N4FK 形を２台使用して対応願います。」。SR-N4FK は後継にしていない。1台では接点が足りない場合があり、2台で置き換える組を後継として出すかは設計に無い判断で、依頼者に確認している。また、SR-N4FK は三菱電機 FA「低圧開閉器 仕様から探す」に仕様ページが無く（エラーページに転送される）、生産終了品（代替機種）の電磁継電器の表・旧機種情報の表にも行が無いので、今の発売状況を確かめられない（D120 本文：値の確かめられない代替先は登録せず、note に形名だけを書く）。同資料 p.3「6.2 一種耐熱形電磁継電器」の比較表で、取付寸法は新旧とも 50×35（縦×横）で取付互換性「有り」。外形寸法（縦×横×奥行）は SR-80FK 62×44×103.5・SR-N4FK 77×43×78。操作コイルは SR-80FK 入力 瞬時 50VA・常時 10VA・消費電力 2.6W、SR-N4FK 入力 瞬時 60VA・常時 12VA・消費電力 4W。コイル端子の位置と接点端子番号の振り方も新旧で違う（比較表の図）。SR-N4FN などの二種耐熱形とは耐熱の種別が違うので、二種耐熱形の型式で置き換えない。形名にコイル電圧の記号が無く、接点構成が複数あるので、シリーズ単位で登録し、コイル電圧・接点の構成・取付・外形は持たない。",
+    "specs": {
+      "contactRating": [
+        "耐熱定格通電電流 10A",
+        "耐熱定格使用電流 電磁石負荷（AC-15級） AC110V 6A・AC220V 5A・AC550V 3A",
+        "耐熱定格使用電流 抵抗負荷（AC-12級） AC110V 10A・AC220V 10A",
+        "耐熱定格使用電流 抵抗負荷（DC-12級）2極直列使用 DC110V 8A・DC220V 3A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/990101/990101.pdf",
+        "srcNote": "三菱電機 セールスとサービス 990101「一種耐熱形旧形電磁接触器・電磁継電器 生産中止のお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/990101/990101.pdf）p.1「1.2 一種耐熱形電磁継電器」「２．生産中止時期」「３．補用品」と「4.2 一種耐熱形電磁継電器」の表の行（区分 常時励磁式 交流操作、代替品(新形) SR-N4FK ｜ 生産中止機種 SR-80FK）と注（2026-12-28 に読んだ）。SR-N4FK の仕様ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=SR-N4FK）はエラーページに転送され、生産終了品（代替機種）の電磁継電器の表（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E7%B6%99%E9%9B%BB%E5%99%A8）と旧機種情報（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）に SR-N4FK・SR-80FK の行は無い（2026-12-28 に確かめた）。",
+        "checkedAt": "2026-12-28"
+      },
+      "dims": {
+        "state": "unverified",
+        "srcNote": "シリーズ単位なので外形寸法（dims）は持たない。990101 p.3・p.4 の外形寸法は note に書いた。"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/990101/990101.pdf",
+        "srcNote": "990101 p.3「6.2 一種耐熱形電磁継電器」の比較表の生産中止機種の列（SR-80FK）：耐熱定格通電電流と耐熱定格使用電流（AC-15級・AC-12級・DC-12級 2極直列使用）。この欄は表の上で新旧の2列にまたがる1つの値（2026-12-28 に PDF のページの画像で確かめた）。",
+        "checkedAt": "2026-12-28"
+      }
+    }
   }
 ]
