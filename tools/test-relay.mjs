@@ -446,6 +446,30 @@ check('5件がそろっている（以下の検査の前提）', !!(SH_4A && SH_
   check(`三菱 SR-K10 系 ${srk10Pairs.length} 件（セールスとサービス 911201 p.1）は生産終了で、後継は表の代替品 SR-K100 系（発売中・印なし）。旧形の接点の定格は 911201 p.2 の旧い級の表記で、後継の仕様ページの級と同じものとしない`,
     srk10Pairs.length === 4 && srk10Bad.length === 0, srk10Bad.map(([from]) => from).join('・'));
 
+  /*
+   * 911201 p.2 新旧比較表の操作コイルの欄を、旧形と代替で書き写す（2026-12-28 に PDF のページの画像で読んだ）。
+   * note の「新旧で同じ」「新旧で違う」が表の値と合っていることを見る。値が同じ SR-K10・SRLD-K10 に「違うので確かめる」と
+   * 書いていた誤りがレビューで見つかったため。note から値を読まずに表を書き写すのは、note の値ごと書き違えたときにも落とすため。
+   */
+  const SRK10_COIL = {
+    'SR-K10': { old: '入力 瞬時 50VA・常時 10VA、消費電力 3W', new: '入力 瞬時 50VA・常時 10VA、消費電力 3W' },
+    'SRD-100': { old: '消費電力 14W', new: '消費電力 7W' },
+    'SRL-K10': { old: '入力 投入 60VA・引外し 90VA', new: '入力 投入 100VA・引外し 90VA' },
+    'SRLD-K10': { old: '入力 投入 90VA・引外し 100VA', new: '入力 投入 90VA・引外し 100VA' },
+  };
+  const coilBad = srk10Pairs.filter(([from, to]) => {
+    const c = SRK10_COIL[from];
+    const note = byId.get(mitId(from))?.note ?? '';
+    if (!c) return true;
+    return c.old === c.new
+      ? !note.includes(`操作コイルは旧形・${to} とも ${c.old}（新旧で同じ）`) || note.includes('新旧で違う')
+      : !note.includes(`操作コイルは旧形 ${c.old}・${to} ${c.new}（新旧で違うので、操作回路の容量を確かめる）`) || note.includes('新旧で同じ）');
+  });
+  const sameCount = Object.values(SRK10_COIL).filter((c) => c.old === c.new).length;
+  check(`三菱 SR-K10 系 ${srk10Pairs.length} 件の note の操作コイルの値と「新旧で同じ／違う」は 911201 p.2 の表と合う（同じ ${sameCount} 件・違う ${srk10Pairs.length - sameCount} 件）`,
+    Object.keys(SRK10_COIL).length === srk10Pairs.length && sameCount > 0 && sameCount < srk10Pairs.length && coilBad.length === 0,
+    coilBad.map(([from]) => from).join('・'));
+
   const fnBad = fnPairs.filter(([from, to]) => {
     const o = byId.get(mitId(from));
     if (!o) return true;
