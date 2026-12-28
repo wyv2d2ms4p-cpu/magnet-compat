@@ -77,6 +77,16 @@ export const ADDED_SPEC_KEYS = {
   thermal: ['tripClass'],
 
   /**
+   * フォトスイッチのうちファイバアンプ（`compatGroup: "ファイバアンプ"`。D120 追記39・設計 D123。`docs/design-common-alternates.md` 12章）。
+   * `lightColor` … 光源の色（`"赤色"`・`"赤外"`）。`lightWavelengthNM` … 光源の波長(nm)。表示だけで、比べる条件にしない（追記39 の言葉は「色」）。
+   * `controlOutputCount` … 制御出力の数（仕様の表の「1出力+1入力/出力切替タイプ」は 1）。
+   * `connectionType` … `"コード式"`・`"コネクタ式"`。`amplifierType` … `"単独型"`・`"連結型の親機"`・`"連結型の子機"`。
+   * 使ってよい綴りは `src/categories/sensor-common.mjs` の `FIBER_*`。公式の表で確かめた型式だけが持ち、ほかはキーごと不在
+   * （同じ系列のほかの型式から流用しない）。値が片方に無い組は、比べる経路では候補にしない。
+   */
+  photo: ['lightColor', 'lightWavelengthNM', 'controlOutputCount', 'connectionType', 'amplifierType'],
+
+  /**
    * 絶縁変換器（MTT MS3749 系・渡辺電機工業 WVP / WGP 系・エムジー WRPP）。移行元の3アプリには存在しない
    * カテゴリなので、全キーがここの宣言になる。
    *
