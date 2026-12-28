@@ -132,6 +132,8 @@ const fiberNews = [...new Set([...FIBER_PAIRS, ...D3_PAIRS].map(([, to]) => to))
 const olds = photoPairs.map(([from]) => from);
 const news = [...new Set(photoPairs.filter(([from]) => !NO_SUCCESSOR.includes(from)).map(([, to]) => to))];
 const allOlds = [...olds, ...fiberOlds];
+/** ファイバアンプを仕様の表の写しで比べた組（「基準 → 候補」）。ファイバアンプのブロックが埋め、生産終了品の漏れの検査が例外に使う */
+const fiberCmpPairs = [];
 
 console.log('オプテックス・エフエーの生産終了品（光電センサ Z・S2・BGS、ファイバアンプ JRF・BIF・D3RF・D3IF）と代替の検査\n');
 
@@ -215,45 +217,106 @@ const diff = (model, want) => {
 
 {
   // ファイバアンプは検出距離がファイバユニットで決まり、光電センサの互換系列・検出方式に当てはまらない。
-  // 比べ方が決まるまで、互換系列を持たせず、後継の経路だけで出す
-  // 仕様の表の書き写し：[芯数, 電源電圧]。電源電圧は仕様の表の値（D120 追記40）。単独型は DC12〜30V、
+  // 互換系列「ファイバアンプ」の中で、仕様の表の値（光源の色・出力の数と形式・接続・種類・電源電圧）で比べる（D120 追記39・設計 D123）。
+  // 仕様の表の書き写し：[芯数, 電源電圧, 光源の色, 波長(nm), 出力の数, 接続, 種類]。電源電圧は仕様の表の値（D120 追記40）。単独型は DC12〜30V、
   // 連結型（親機 TM・TDM・TMC4、子機 TS・TDS・TSC4）の表は DC12〜24V。生産終了のご案内の比較表の DC12〜24V（単独型も）は採らない。
-  // コネクタ式（C4）は M8 4ピンで、登録済みの D4IF-TC4 と同じく 4芯と書く
+  // コネクタ式（C4）は M8 4ピンで、登録済みの D4IF-TC4 と同じく 4芯と書く。
+  // 出力の数は型式の行の「1出力+1入力/出力切替タイプ」を 1、「2出力+1入力タイプ」を 2 と読む（D3RF ご案内 p.2 の推奨型式の表で D3RF の 1出力・2出力に対応）。
+  // 光源は単独型の表の「4元素赤色 LED（波長660nm）」「赤外 LED（波長1450nm）」、連結型の表の「4元素赤色 LED（波長660nm）」（2026-12-28 に読んだ）
+  const R = ['赤色', 660];
+  const IR = ['赤外', 1450];
   const FIBER_NEW = {
-    'D4RF-T': ['4芯', 'DC12-30V'], 'D4RF-TC4': ['4芯', 'DC12-30V'], 'D4RF-TD': ['5芯', 'DC12-30V'],
-    'D4IF-T': ['4芯', 'DC12-30V'], 'D4IF-TC4': ['4芯', 'DC12-30V'],
-    'D4RF-TM': ['4芯', 'DC12-24V'], 'D4RF-TMC4': ['4芯', 'DC12-24V'], 'D4RF-TDM': ['5芯', 'DC12-24V'],
-    'D4RF-TS': ['2芯', 'DC12-24V'], 'D4RF-TSC4': ['4芯', 'DC12-24V'], 'D4RF-TDS': ['3芯', 'DC12-24V'],
+    'D4RF-T': ['4芯', 'DC12-30V', ...R, 1, 'コード式', '単独型'], 'D4RF-TC4': ['4芯', 'DC12-30V', ...R, 1, 'コネクタ式', '単独型'],
+    'D4RF-TD': ['5芯', 'DC12-30V', ...R, 2, 'コード式', '単独型'],
+    'D4IF-T': ['4芯', 'DC12-30V', ...IR, 1, 'コード式', '単独型'], 'D4IF-TC4': ['4芯', 'DC12-30V', ...IR, 1, 'コネクタ式', '単独型'],
+    'D4RF-TM': ['4芯', 'DC12-24V', ...R, 1, 'コード式', '連結型の親機'], 'D4RF-TMC4': ['4芯', 'DC12-24V', ...R, 1, 'コネクタ式', '連結型の親機'],
+    'D4RF-TDM': ['5芯', 'DC12-24V', ...R, 2, 'コード式', '連結型の親機'],
+    'D4RF-TS': ['2芯', 'DC12-24V', ...R, 1, 'コード式', '連結型の子機'], 'D4RF-TSC4': ['4芯', 'DC12-24V', ...R, 1, 'コネクタ式', '連結型の子機'],
+    'D4RF-TDS': ['3芯', 'DC12-24V', ...R, 2, 'コード式', '連結型の子機'],
   };
+  /**
+   * D3RF ご案内（Release_D3RF-discontinued.pdf）p.1 の生産終了品の表の写し：[種類, 接続, 出力の数, NPN 品, PNP 品]（表の順）。
+   * 光源は p.3・p.4 の比較表の「4元素赤色 LED（波長 632nm）」。D3IF ご案内 p.1 の表は [種類, 接続, NPN 品, PNP 品] で、
+   * 出力の数の欄が無い（持たせない）。光源は p.2 の比較表の「赤外 LED（波長 1450nm）」（2026-12-28 に読んだ）
+   */
+  const D3RF_P1 = [
+    ['単独型', 'コード式', 2, 'D3RF-TDN', 'D3RF-TDP'], ['単独型', 'コード式', 1, 'D3RF-TN', 'D3RF-TP'], ['単独型', 'コネクタ式', 1, 'D3RF-TCN4', 'D3RF-TCP4'],
+    ['連結型の親機', 'コード式', 2, 'D3RF-TDMN', 'D3RF-TDMP'], ['連結型の親機', 'コード式', 1, 'D3RF-TMN', 'D3RF-TMP'], ['連結型の親機', 'コネクタ式', 1, 'D3RF-TMCN4', 'D3RF-TMCP4'],
+    ['連結型の子機', 'コード式', 2, 'D3RF-TDSN', 'D3RF-TDSP'], ['連結型の子機', 'コード式', 1, 'D3RF-TSN', 'D3RF-TSP'], ['連結型の子機', 'コネクタ式', 1, 'D3RF-TSCN4', 'D3RF-TSCP4'],
+  ];
+  const D3IF_P1 = [['単独型', 'コード式', 'D3IF-TN', 'D3IF-TP'], ['単独型', 'コネクタ式', 'D3IF-TCN4', 'D3IF-TCP4']];
+  /** JRF のラインアップの表。JRF-P は注記の例「JRF-N→JRF-P」から JRF-N の PNP 品と読んだ（コード式） */
+  const JRF_LINEUP = { 'JRF-N': 'コード式', 'JRF-NC': 'コネクタ式', 'JRF-P': 'コード式' };
+
+  /** 写しから作る、型式ごとの値（data から作らない）。キーの無い項目は資料に欄が無いもの */
+  const copy = {};
+  for (const [m, [, voltage, lightColor, lightWavelengthNM, controlOutputCount, connectionType, amplifierType]] of Object.entries(FIBER_NEW)) {
+    copy[m] = { polarity: ['NPN', 'PNP'], voltage, lightColor, lightWavelengthNM, controlOutputCount, connectionType, amplifierType };
+  }
+  for (const [amplifierType, connectionType, controlOutputCount, n, p] of D3RF_P1) {
+    for (const [m, pol] of [[n, 'NPN'], [p, 'PNP']]) {
+      copy[m] = { polarity: [pol], voltage: 'DC12-24V', lightColor: '赤色', lightWavelengthNM: 632, controlOutputCount, connectionType, amplifierType };
+    }
+  }
+  for (const [amplifierType, connectionType, n, p] of D3IF_P1) {
+    for (const [m, pol] of [[n, 'NPN'], [p, 'PNP']]) copy[m] = { polarity: [pol], voltage: 'DC12-24V', lightColor: '赤外', lightWavelengthNM: 1450, connectionType, amplifierType };
+  }
+  for (const [m, connectionType] of Object.entries(JRF_LINEUP)) copy[m] = { polarity: [m.includes('P') ? 'PNP' : 'NPN'], connectionType };
+  const specKeys = (c) => Object.fromEntries(['lightColor', 'lightWavelengthNM', 'controlOutputCount', 'connectionType', 'amplifierType']
+    .filter((k) => c?.[k] !== undefined).map((k) => [k, c[k]]));
+
   const bad = fiberNews.flatMap((m) => {
     const r = find(m);
     if (!r) return [`${m}: 未登録`];
     if (!FIBER_NEW[m]) return [`${m}: 仕様の表の写しに無い`];
     const [wires, voltage] = FIBER_NEW[m];
-    return [...diff(m, { outputSpec: `NPN/PNP NO/NC(${wires})`, voltage, tempMaxC: 55 }),
-      ...(r.compatKey || r.dims || r.discontinued ? [`${m}: 互換系列・寸法・生産終了の印のどれかを持つ`] : [])];
+    return [...diff(m, { outputSpec: `NPN/PNP NO/NC(${wires})`, voltage, tempMaxC: 55, compatGroup: 'ファイバアンプ', ...specKeys(copy[m]) }),
+      ...(r.compatKey || r.dims || r.discontinued ? [`${m}: 互換キー・寸法・生産終了の印のどれかを持つ`] : [])];
   });
   const unusedNew = Object.keys(FIBER_NEW).filter((m) => !fiberNews.includes(m));
-  check(`ファイバアンプの代替 ${fiberNews.length} 件は、仕様の表の出力（NPN／PNP 切替・芯数）・電源電圧（単独型 DC12〜30V、連結型 DC12〜24V）・使用周囲温度だけを持ち、互換系列・検出距離・寸法を持たない`,
+  check(`ファイバアンプの代替 ${fiberNews.length} 件は、仕様の表の出力（NPN／PNP 切替・芯数）・電源電圧（単独型 DC12〜30V、連結型 DC12〜24V）・使用周囲温度・光源の色と波長・出力の数・接続・種類と、互換系列「ファイバアンプ」だけを持ち、検出距離・寸法を持たない`,
     fiberNews.length === 11 && bad.length === 0 && unusedNew.length === 0, [...bad, ...unusedNew].join('・'));
-  // D3RF・D3IF は、ご案内の表の出力方式と比較表の電源電圧だけ。JRF はラインアップの表から極性だけ。BIF は値を持たない
+  // D3RF・D3IF は、ご案内の表の出力方式・比較表の電源電圧と光源・p.1 の表の種類と接続（D3RF は出力の数も）。
+  // JRF はラインアップの表から極性と接続だけ。BIF は互換系列の印のほかに値を持たない
   const oldWant = (m) => {
-    if (/^D3(RF|IF)-/.test(m)) return { outputSpec: { N: 'NPN', P: 'PNP' }[/([NP])4?$/.exec(m)[1]], voltage: 'DC12-24V' };
-    if (m.startsWith('JRF-')) return { outputSpec: m.includes('P') ? 'PNP' : 'NPN' };
-    return {};
+    const base = { compatGroup: 'ファイバアンプ', ...specKeys(copy[m]) };
+    if (/^D3(RF|IF)-/.test(m)) return { ...base, outputSpec: { N: 'NPN', P: 'PNP' }[/([NP])4?$/.exec(m)[1]], voltage: 'DC12-24V' };
+    if (m.startsWith('JRF-')) return { ...base, outputSpec: m.includes('P') ? 'PNP' : 'NPN' };
+    return base;
   };
+  const noCopy = fiberOlds.filter((m) => !m.startsWith('BIF-') && !copy[m]);
   const badOld = fiberOlds.flatMap((m) => [
     ...(find(m) ? diff(m, oldWant(m)) : [`${m}: 未登録`]),
-    ...(find(m)?.compatKey || find(m)?.dims ? [`${m}: 互換系列か寸法を持つ`] : []),
+    ...(find(m)?.compatKey || find(m)?.dims ? [`${m}: 互換キーか寸法を持つ`] : []),
   ]);
-  check(`ファイバアンプの生産終了品 ${fiberOlds.length} 件は、D3RF・D3IF がご案内の出力方式と電源電圧（DC12〜24V）、JRF が出力の極性だけを持ち、BIF は値を持たない`,
-    fiberOlds.length > 0 && badOld.length === 0, badOld.join('・'));
-  const fiberIds = new Set(fiberNews.map((m) => find(m)?.id));
-  const shown = devicesOf('photo').flatMap((m) => candidates(m).filter((x) => fiberIds.has(x.id))
-    .filter((x) => x.id !== m.successorId).map((x) => `${m.model} → ${x.model}`));
-  const own = fiberNews.flatMap((m) => (find(m) ? candidates(find(m)) : []).map((x) => `${m} → ${x.model}`));
-  check('ファイバアンプの代替は、メーカー指定の後継としてだけ候補に出て、自分の候補も持たない（光電センサと比べない）',
-    shown.length === 0 && own.length === 0, [...shown, ...own].slice(0, 5).join('・'));
+  check(`ファイバアンプの生産終了品 ${fiberOlds.length} 件は、D3RF・D3IF がご案内の出力方式・電源電圧（DC12〜24V）・光源・種類・接続（D3RF は出力の数も）、JRF が出力の極性と接続だけを持ち、BIF は値を持たない`,
+    fiberOlds.length === 29 && badOld.length === 0 && noCopy.length === 0, [...badOld, ...noCopy].join('・'));
+
+  // 比べる経路の組を写しの値から作る（設計 12-4。sensor-common.mjs の fiberMatch を呼ばずに、決まりをここで書き直す）。
+  // gate の結果や data の値から作ると、値の写し違いと判定の誤りが打ち消し合っても気づけないため
+  const range = (v) => { const x = /^DC(\d+)-(\d+)V$/.exec(v ?? ''); return x ? [Number(x[1]), Number(x[2])] : null; };
+  const comparable = (a, m) => {
+    const ca = copy[a];
+    const cm = copy[m];
+    const keys = ['lightColor', 'controlOutputCount', 'connectionType', 'amplifierType'];
+    if (!ca || !cm || keys.some((k) => ca[k] === undefined || cm[k] === undefined) || keys.some((k) => ca[k] !== cm[k])) return false;
+    if (!ca.polarity.some((p) => cm.polarity.includes(p))) return false;
+    const va = range(ca.voltage);
+    const vm = range(cm.voltage);
+    return !!va && !!vm && va[0] <= vm[0] && va[1] >= vm[1];
+  };
+  const fiberModels = [...fiberOlds, ...fiberNews];
+  const successorOf = new Map([...FIBER_PAIRS, ...D3_PAIRS, ...NOTICE_PAIRS]);
+  const wantCmp = fiberModels.flatMap((m) => fiberModels.filter((a) => a !== m && successorOf.get(m) !== a && comparable(a, m)).map((a) => `${m} → ${a}`)).sort();
+  const gotCmp = fiberModels.flatMap((m) => (find(m) ? candidates(find(m)) : []).filter((x) => x.id !== find(m).successorId)
+    .map((x) => `${m} → ${x.model}`)).sort();
+  check(`ファイバアンプの後継でない候補は、仕様の表の写しの値で比べた ${wantCmp.length} 組（連結型の D4RF → 同じ種類・接続・出力の数の D3RF。D123 12-7 の見込みは 12 組）と一致する`,
+    wantCmp.length === 12 && JSON.stringify(gotCmp) === JSON.stringify(wantCmp),
+    [...gotCmp.filter((k) => !wantCmp.includes(k)).map((k) => `余分 ${k}`), ...wantCmp.filter((k) => !gotCmp.includes(k)).map((k) => `不足 ${k}`)].slice(0, 6).join('・'));
+  const fiberIds = new Set(fiberModels.map((m) => find(m)?.id));
+  const crossed = devicesOf('photo').flatMap((m) => candidates(m).filter((x) => fiberIds.has(x.id) !== fiberIds.has(m.id)).map((x) => `${m.model} → ${x.model}`));
+  fiberCmpPairs.push(...wantCmp);
+  check(`ファイバアンプ ${fiberIds.size} 件と光電センサは、どちらの向きにも候補の組にならない`, fiberIds.size === 40 && crossed.length === 0, crossed.slice(0, 5).join('・'));
 }
 
 {
@@ -266,10 +329,11 @@ const diff = (model, want) => {
   const all = devicesOf('photo');
   // 例外は、ご案内の表の書き写し（NOTICE_PAIRS）で後継になっている D3 の組だけ。data の successorId を例外の根拠にすると、
   // 誤って生産終了品を後継に付けた組まで素通りするため、表の写しの側で組を決める
-  const allowed = new Set(NOTICE_PAIRS.map(([from, to]) => `${from}→${to}`));
+  // ファイバアンプの比べる経路で D3 が候補になる組（上のブロックの写しの値で作った組）も例外に足す（D123 12-7）
+  const allowed = new Set([...NOTICE_PAIRS.map(([from, to]) => `${from}→${to}`), ...fiberCmpPairs.map((k) => k.replace(' → ', '→'))]);
   const leaks = all.flatMap((m) => candidates(m).filter((x) => ids.has(x.id) && !allowed.has(`${m.model}→${x.model}`)).map((x) => `${m.model} ← ${x.model}`));
   const allowedSeen = [...allowed].filter((k) => all.some((m) => candidates(m).some((x) => `${m.model}→${x.model}` === k)));
-  check(`ご案内の表で後継になっている D3 の ${allowed.size} 組を除き、生産終了品 ${allOlds.length} 件は、どの型式の候補にも出ない`, all.length > allOlds.length && leaks.length === 0 && allowedSeen.length === allowed.size,
+  check(`ご案内の表で後継になっている D3 の ${NOTICE_PAIRS.length} 組と、ファイバアンプを仕様の表の値で比べて D3RF が候補になる ${fiberCmpPairs.length} 組を除き、生産終了品 ${allOlds.length} 件は、どの型式の候補にも出ない`, all.length > allOlds.length && leaks.length === 0 && allowedSeen.length === allowed.size,
     [...leaks.slice(0, 5), ...[...allowed].filter((k) => !allowedSeen.includes(k)).map((k) => `${k}: 例外の組が候補に無い`)].join('・'));
   // NPN と PNP を取り違えると PLC の入力が動かない。候補0件で空のまま通るのも防ぐ
   const crossed = news.flatMap((m) => {

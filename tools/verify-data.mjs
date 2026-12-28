@@ -18,6 +18,7 @@ import { SIGNAL_CLASS_NAMES, SIGNAL_CLASS_ROWS, SIGNAL_FIELD_OF_KEY } from '../s
 import { PHASE_OUTPUT_ASSIGNS, CONTACT_5V_CLASS } from '../src/categories/insulation.mjs';
 import { ENCLOSURES } from '../src/categories/contactor.mjs';
 import { TRIP_CLASSES } from '../src/categories/thermal.mjs';
+import { FIBER_GROUP, FIBER_LIGHT_COLORS, FIBER_CONNECTIONS, FIBER_AMP_TYPES, fiberVoltageRange } from '../src/categories/sensor-common.mjs';
 import { servoSupplyPhases } from '../src/categories/drive.mjs';
 import {
   TOP_LEVEL, SPEC_MAP, THERMAL_RANGE, SPECIAL_LLK_METHOD, SPECIAL_DISTANCE_KEY,
@@ -1622,6 +1623,38 @@ check(`トリップクラス（specs.tripClass）を持つ ${tripClassed.length}
     if (r.category !== 'thermal') fail(`${r.id}: ${r.category} が tripClass を持つ`);
     if (!TRIP_CLASSES.includes(r.specs.tripClass)) fail(`${r.id}: tripClass ${JSON.stringify(r.specs.tripClass)} は一覧に無い`);
     if (!/^https:\/\//.test(r.evidence?.specs?.srcUrl ?? '')) fail(`${r.id}: evidence.specs.srcUrl が無い`);
+  }
+});
+
+/**
+ * ファイバアンプの比べる値（設計 D123 12-3・12-9 の1）。比べ方は綴りの一致と電源電圧の範囲の包含なので、
+ * `"赤色LED"` や `"コード"`、`DC12〜24V` が混ざると、同じ値どうしが「違う」「読めない」になって候補から黙って消える。
+ * 閉じた一覧の外・読めない電源電圧は NG にする。出典の URL まで見るのは、同じ系列のほかの型式から値を流用すると、
+ * 資料に無い値で候補が増えるため。検出距離を持たないことも見る（追記39「検出距離はファイバユニットで決まるので比べない」）。
+ * ファイバアンプでない型式がこれらのキーを持つと、比べる経路は通らないのに確認画面に値だけが出るので、それも落とす。
+ * 0件で通らないよう、ファイバアンプが無ければ NG。
+ */
+const FIBER_KEYS = ['lightColor', 'lightWavelengthNM', 'controlOutputCount', 'connectionType', 'amplifierType'];
+const fiberAmps = dataRecords.filter((r) => r.specs?.compatGroup === FIBER_GROUP);
+check(`ファイバアンプ（specs.compatGroup「${FIBER_GROUP}」）の ${fiberAmps.length} 件はフォトスイッチで、検出距離を持たず、光源の色は ${FIBER_LIGHT_COLORS.join('・')}、接続は ${FIBER_CONNECTIONS.join('・')}、種類は ${FIBER_AMP_TYPES.join('・')} のどれか、出力の数は 1 か 2、波長は正の整数(nm)、電源電圧は DC〈下限〉-〈上限〉V の形で、比べる値を持つ型式は evidence.specs に出典の URL がある。ファイバアンプ以外はこれらのキーを持たない（D123）`, (fail) => {
+  if (!fiberAmps.length) fail('ファイバアンプが0件');
+  for (const r of fiberAmps) {
+    const s = r.specs;
+    if (r.category !== 'photo') fail(`${r.id}: ${r.category} がファイバアンプ`);
+    if ('sensingDistanceMM' in s) fail(`${r.id}: 検出距離を持つ`);
+    if ('lightColor' in s && !FIBER_LIGHT_COLORS.includes(s.lightColor)) fail(`${r.id}: lightColor ${JSON.stringify(s.lightColor)} は一覧に無い`);
+    if ('connectionType' in s && !FIBER_CONNECTIONS.includes(s.connectionType)) fail(`${r.id}: connectionType ${JSON.stringify(s.connectionType)} は一覧に無い`);
+    if ('amplifierType' in s && !FIBER_AMP_TYPES.includes(s.amplifierType)) fail(`${r.id}: amplifierType ${JSON.stringify(s.amplifierType)} は一覧に無い`);
+    if ('controlOutputCount' in s && ![1, 2].includes(s.controlOutputCount)) fail(`${r.id}: controlOutputCount ${JSON.stringify(s.controlOutputCount)} は 1 か 2 でない`);
+    if ('lightWavelengthNM' in s && !(Number.isInteger(s.lightWavelengthNM) && s.lightWavelengthNM > 0)) fail(`${r.id}: lightWavelengthNM ${JSON.stringify(s.lightWavelengthNM)}`);
+    if ('lightWavelengthNM' in s && !('lightColor' in s)) fail(`${r.id}: 波長だけがあって光源の色が無い`);
+    if ('voltage' in s && !fiberVoltageRange(s.voltage)) fail(`${r.id}: 電源電圧「${s.voltage}」を DC〈下限〉-〈上限〉V と読めない`);
+    if (FIBER_KEYS.some((k) => k in s) && !/^https:\/\//.test(r.evidence?.specs?.srcUrl ?? '')) fail(`${r.id}: 比べる値を持つのに evidence.specs.srcUrl が無い`);
+  }
+  for (const r of dataRecords) {
+    if (r.specs?.compatGroup === FIBER_GROUP) continue;
+    const keys = FIBER_KEYS.filter((k) => k in (r.specs ?? {}));
+    if (keys.length) fail(`${r.id}: ファイバアンプでないのに ${keys.join('・')} を持つ`);
   }
 });
 
