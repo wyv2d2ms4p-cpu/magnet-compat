@@ -1883,6 +1883,11 @@ const MIT_VARIANT_PAIRS = {
   'SL-2xK65→SL-2xT65', 'SLD-2xK65→SLD-2xT65', 'SL-2xA80→SL-2xT80', 'SLD-2xA80→SLD-2xT80', 'SL-2xK80→SL-2xT80',
   'SLD-2xK80→SLD-2xT80', 'SL-2xK95→SL-2xT100', 'SLD-2xK95→SLD-2xT100',
   ],
+  // セールスとサービス 053A（S/SL(D)-F 形 分電盤用電磁接触器 生産終了のお知らせ。2026-12-28 に読んだ。D120 順番表49）の
+  // 4・5・8 の表。表は「生産終了品 SL-F35｜SLD-F35｜代替品 SL-T35｜SLD-T35」と列を並べるので、列の順に対にする（追記20 と同じ読み方）
+  ss053a: [
+  'SL-F35→SL-T35', 'SLD-F35→SLD-T35', 'SL-F50→SL-T50', 'SLD-F50→SLD-T50', 'SL-F35FN→SL-T50FN', 'SLD-F35FN→SLD-T50FN',
+  ],
 };
 /**
  * 同じ表の、代替の仕様が公式の「仕様から探す」に無い行。代替を登録しないので後継も候補も無く、note に代替の形名だけを書く（D120 本文）。
@@ -2141,6 +2146,50 @@ const thermalDerivedBad = MIT_THERMAL_DERIVED.filter(([from, to]) => {
 }).map((p) => p.join('→'));
 check(`三菱の派生形名のサーマル ${MIT_THERMAL_DERIVED.length} 件は生産終了で後継は表の代替。保護方式（KP・KF は 2E、ほかは 1E）は後継でも同じで、速動特性・飽和リアクトル付・HZ は整定範囲を仕様欄に持たない（D120 追記19）`,
   MIT_THERMAL_DERIVED.length > 0 && thermalDerivedBad.length === 0, thermalDerivedBad.join(' / '));
+
+/* ---- 17b. 三菱 S/SL(D)-F 形 分電盤用電磁接触器（セールスとサービス 053A。D120 順番表49） ---- */
+
+/**
+ * 053A の 1・2・3・6・7 の表（標準と二種耐熱形）を書き写す。機械ラッチ式（4・5・8 の表）は 14 の `ss053a` にある。
+ * data から作らないのは 14 と同じ理由（successorId の書き換えや表に無い対応を、表との食い違いとして落とす）。
+ *
+ * 定格を仕様欄に持たせてよいのは、3極の標準形（S-F20・F35・F50）だけ。2極（DP・DPAX）は、極数を比べる条件が gate に
+ * 無いので、定格を持たせると3極の接触器の候補に電流だけで並び、三相の回路に2極の機器を勧めることになる。
+ * 二種耐熱形（FN）は 17 と同じ理由（標準の型式と区別する条件が無い）。どちらも候補は後継ちょうど1件になる。
+ */
+const MIT_SF_PAIRS = [
+  'S-F20DP→S-T21', 'S-F20DPAX→S-T21', 'S-F20→S-T21', 'S-F35DP→S-T35', 'S-F35DPAX→S-T35', 'S-F35→S-T35',
+  'S-F50DP→S-T50', 'S-F50DPAX→S-T50', 'S-F50→S-T50', 'S-F20DPFN→S-T21FN', 'S-F20DPAXFN→S-T21FN', 'S-F20FN→S-T21FN',
+  'S-F35DPFN→S-T35FN', 'S-F35DPAXFN→S-T35FN', 'S-F35FN→S-T35FN',
+].map((p) => p.split('→'));
+/** 表の AC-3級 AC220V の欄（3/6・4/6 ページ）。既存の三菱の型式と同じく AC200V 級の値を仕様欄に入れる。 */
+const MIT_SF_RATED = { 'S-F20': [20, 4], 'S-F35': [35, 7.5], 'S-F50': [50, 11] };
+const SF_URL = 'https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/053/053A.pdf';
+const sfBad = MIT_SF_PAIRS.flatMap(([from, to]) => {
+  const d = magnetByModel.get(from);
+  if (!d) return [`${from} が登録されていない`];
+  const cands = computeCompatibles(d, getCategory(d.category));
+  const rated = MIT_SF_RATED[from];
+  const specsOk = rated
+    ? d.specs.ratedCurrentA === rated[0] && d.specs.ratedPowerKW === rated[1] && d.evidence.specs?.srcUrl === SF_URL
+    : !('ratedCurrentA' in d.specs) && !('ratedPowerKW' in d.specs) && cands.length === 1;
+  const ok = d.category === 'contactor' && d.discontinued === true && store.byId.get(d.successorId)?.model === to
+    && cands[0]?.model === to && cands[0].isSuccessor === true && d.evidence.model?.srcUrl === SF_URL
+    && d.note.includes('2010年3月末日の受注をもって生産終了') && specsOk;
+  return ok ? [] : [`${from}: 後継=${store.byId.get(d.successorId)?.model} 候補=${cands.map((c) => c.model).join(' ') || '(0件)'}`];
+});
+/** 宣言に無い S-F 形が data に増えたら落とす（機械ラッチ式は 14 の宣言が見る）。 */
+const sfOld = new Map(MIT_SF_PAIRS);
+const sfUndeclared = variantPool.filter((d) => d.maker === '三菱電機' && /^S-F\d/.test(d.model) && !sfOld.has(d.model)).map((d) => d.model);
+check(`三菱 S-F 形 分電盤用電磁接触器 ${MIT_SF_PAIRS.length} 件は生産終了で、後継は 053A の表の代替。定格を仕様欄に持つのは3極の標準形 ${Object.keys(MIT_SF_RATED).length} 件だけで、2極・二種耐熱形の候補は後継ちょうど1件（D120 順番表49）`,
+  sfOld.size === MIT_SF_PAIRS.length && sfBad.length === 0 && sfUndeclared.length === 0,
+  [...sfBad, ...sfUndeclared.map((m) => `${m} は宣言に無い`)].slice(0, 8).join(' / '));
+
+const sfNoRating = new Set(MIT_SF_PAIRS.map(([from]) => from).filter((m) => !MIT_SF_RATED[m]));
+const sfLeaks = variantPool.flatMap((m) => computeCompatibles(m, getCategory(m.category))
+  .filter((c) => sfNoRating.has(c.model) && !c.isSuccessor).map((c) => `${m.model} に ${c.model}`));
+check(`三菱 S-F 形の2極・二種耐熱形 ${sfNoRating.size} 件は、どの接触器・電磁開閉器の候補にも出ない（3極の回路に2極の機器を勧めない。D120 順番表49）`,
+  sfNoRating.size > 0 && sfLeaks.length === 0, sfLeaks.slice(0, 8).join(' / '));
 
 /* ---- 18. 電磁接触器・電磁開閉器・サーマルの候補の並びの区切り（D120 追記28） ---- */
 
