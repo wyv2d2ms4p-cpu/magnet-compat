@@ -314,6 +314,11 @@ const diff = (model, want) => {
     wantCmp.length === 12 && JSON.stringify(gotCmp) === JSON.stringify(wantCmp),
     [...gotCmp.filter((k) => !wantCmp.includes(k)).map((k) => `余分 ${k}`), ...wantCmp.filter((k) => !gotCmp.includes(k)).map((k) => `不足 ${k}`)].slice(0, 6).join('・'));
   const fiberIds = new Set(fiberModels.map((m) => find(m)?.id));
+  // 互換系列「ファイバアンプ」の印は、写しのファイバアンプの型式だけが持つ（全カテゴリから集める。設計 12-2）
+  const marked = everything.filter((d) => d.specs?.compatGroup === 'ファイバアンプ').map((d) => d.model).sort();
+  check(`互換系列「ファイバアンプ」を持つ型式（全カテゴリ ${marked.length} 件）は、公式の表の写しのファイバアンプ ${fiberModels.length} 件と一致する`,
+    marked.length > 0 && JSON.stringify(marked) === JSON.stringify([...fiberModels].sort()),
+    [...marked.filter((m) => !fiberModels.includes(m)), ...fiberModels.filter((m) => !marked.includes(m))].join('・'));
   const crossed = devicesOf('photo').flatMap((m) => candidates(m).filter((x) => fiberIds.has(x.id) !== fiberIds.has(m.id)).map((x) => `${m.model} → ${x.model}`));
   fiberCmpPairs.push(...wantCmp);
   check(`ファイバアンプ ${fiberIds.size} 件と光電センサは、どちらの向きにも候補の組にならない`, fiberIds.size === 40 && crossed.length === 0, crossed.slice(0, 5).join('・'));
@@ -327,9 +332,10 @@ const diff = (model, want) => {
   check('生産終了品の候補は、代替表の代替だけ（出力の極性・線の数で代替が落ちていない）', wrong.length === 0, wrong.map(([f]) => f).join('・'));
   const ids = new Set(allOlds.map((m) => find(m)?.id));
   const all = devicesOf('photo');
-  // 例外は、ご案内の表の書き写し（NOTICE_PAIRS）で後継になっている D3 の組だけ。data の successorId を例外の根拠にすると、
-  // 誤って生産終了品を後継に付けた組まで素通りするため、表の写しの側で組を決める
-  // ファイバアンプの比べる経路で D3 が候補になる組（上のブロックの写しの値で作った組）も例外に足す（D123 12-7）
+  // 例外は2種類で、どちらも公式の表の写しの側で組を決める。data の successorId や gate の結果を例外の根拠にすると、
+  // 誤って生産終了品を後継に付けた組・判定の誤りで出た組まで素通りするため。
+  //   1. ご案内の表の書き写し（NOTICE_PAIRS）で後継になっている D3 の組
+  //   2. ファイバアンプを仕様の表の写しの値で比べて D3RF が候補になる組（上のブロックの fiberCmpPairs。D123 12-7）
   const allowed = new Set([...NOTICE_PAIRS.map(([from, to]) => `${from}→${to}`), ...fiberCmpPairs.map((k) => k.replace(' → ', '→'))]);
   const leaks = all.flatMap((m) => candidates(m).filter((x) => ids.has(x.id) && !allowed.has(`${m.model}→${x.model}`)).map((x) => `${m.model} ← ${x.model}`));
   const allowedSeen = [...allowed].filter((k) => all.some((m) => candidates(m).some((x) => `${m.model}→${x.model}` === k)));

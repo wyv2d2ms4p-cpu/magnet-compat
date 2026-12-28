@@ -119,7 +119,8 @@ export const isFiberAmp = (d) => d?.specs?.compatGroup === FIBER_GROUP;
  */
 export function fiberVoltageRange(v) {
   const r = /^DC(\d+(?:\.\d+)?)-(\d+(?:\.\d+)?)V$/.exec(v ?? '');
-  return r ? { min: Number(r[1]), max: Number(r[2]) } : null;
+  // 逆順（DC30-12V）は書き間違いで、範囲として読むと包含の比べ方が黙って偽になる。読めないものとして落とす
+  return r && Number(r[1]) <= Number(r[2]) ? { min: Number(r[1]), max: Number(r[2]) } : null;
 }
 
 const polarityText = (set) => (set.length === 2 ? 'NPN/PNP 切替' : `${set[0]} だけ`);
@@ -266,10 +267,11 @@ export function sensorGate(a, m) {
   const wa = wireCount(a);
   if (wm && wa && wm !== wa) return false;
   if (a.id === m.successorId) return true;
+  // ファイバアンプは仕様の表の値だけで比べる（設計 D123 12-2・12-4）。互換キーの経路より前に置くのは、互換キーの経路が
+  // 値を見ずに通すため。後ろに置くと、互換キーが同じだけで光電センサとの組や値の無い組が通る。片方だけがファイバアンプの組もここで外す
+  if (isFiberAmp(a) || isFiberAmp(m)) return isFiberAmp(a) && isFiberAmp(m) && fiberMatch(a, m);
   if (a.compatKey && a.compatKey === m.compatKey) return true;
   if (a.specs?.compatGroup && a.specs.compatGroup === m.specs?.compatGroup) {
-    // ファイバアンプは検出方式・ねじ径ではなく、仕様の表の値で比べる（設計 D123）。光電センサとは互換系列が違うので組にならない
-    if (isFiberAmp(m)) return fiberMatch(a, m);
     if (m.category === 'proximity') return a.specs?.threadSize === m.specs?.threadSize;
     return methodOK(a.specs?.detectMethod, m.specs?.detectMethod);
   }

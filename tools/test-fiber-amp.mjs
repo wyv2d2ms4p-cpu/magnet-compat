@@ -71,8 +71,13 @@ const BREAKS = [
   ['候補の電源電圧の上限が低い（DC12-24V→DC12-15V）', dev('x', {}, { voltage: 'DC12-15V' })],
   ['候補の電源電圧の下限が高い（DC12-24V→DC18-30V）', dev('x', {}, { voltage: 'DC18-30V' })],
   ['候補の電源電圧が読めない綴り（DC12〜24V）', dev('x', {}, { voltage: 'DC12〜24V' })],
+  ['候補の電源電圧が逆順（DC30-12V。範囲として読むと基準の範囲を含まないだけに見える）', dev('x', {}, { voltage: 'DC30-12V' })],
+  ['互換キーが同じでも、光源の色が違う', dev('x', { compatKey: 'K' }, { lightColor: '赤外' })],
 ];
-for (const [label, a] of BREAKS) check(`仮想：${label}組は、ほかの条件が同じでも候補に出ない`, !sensorGate(a, M));
+for (const [label, a] of BREAKS) {
+  const m = a.compatKey ? dev('M', { compatKey: a.compatKey }) : M;
+  check(`仮想：${label}組は、ほかの条件が同じでも候補に出ない`, !sensorGate(a, m));
+}
 
 const KEYS = [['lightColor', '光源の色'], ['controlOutputCount', '出力の数'], ['outputSpec', '出力の形式'], ['connectionType', '接続'],
   ['amplifierType', '種類'], ['voltage', '電源電圧']];
@@ -90,6 +95,14 @@ check('仮想：波長だけが片方に無い組は候補に出る（波長は�
   const photo = { ...base, id: 'P', model: 'P', specs: { outputSpec: 'NPN NO(3線式)', voltage: 'DC12-24V', compatGroup: 'PH小型アンプ', detectMethod: '透過形' } };
   const fiberLikeGroup = dev('F', {}, { compatGroup: 'PH小型アンプ' });
   check('仮想：光電センサとファイバアンプの組は、どちらの向きにも候補に出ない（互換系列が違う）', !sensorGate(photo, M) && !sensorGate(M, photo));
+  // 互換キーの経路は値を見ずに通すので、ファイバアンプの分岐がその前にあることを、互換キーをそろえた組で確かめる
+  const photoK = { ...photo, compatKey: 'K' };
+  const fiberK = dev('FK', { compatKey: 'K' });
+  const emptyK = dev('EK', { compatKey: 'K' }, {}, ['lightColor', 'controlOutputCount', 'connectionType', 'amplifierType', 'voltage']);
+  check('仮想：互換キーが同じでも、光電センサとファイバアンプの組はどちらの向きにも候補に出ない（ファイバアンプの分岐が互換キーの経路より前）',
+    !sensorGate(photoK, fiberK) && !sensorGate(fiberK, photoK));
+  check('仮想：互換キーが同じでも、比べる値の無いファイバアンプどうしの組はどちらの向きにも候補に出ない',
+    !sensorGate(emptyK, fiberK) && !sensorGate(fiberK, emptyK));
   check('仮想：比べる値を持っていても、互換系列が「ファイバアンプ」でない型式は、この比べ方を通らない（光電センサの決まりで比べる）',
     !isFiberAmp(fiberLikeGroup) && fiberItems(fiberLikeGroup, M) === null && fiberPanels(M, fiberLikeGroup).length === 0);
 }
@@ -157,10 +170,6 @@ check(`実データ：ファイバアンプ ${fibers.length} 件が基準の組�
     || fiberItems(a, m).some((x) => x.level !== 'same'));
   check(`実データ：比べる経路の ${cmpPairs.length} 組は、どれも同じメーカーの発売中の型式が基準・生産終了品が候補で、比べる項目がすべて両方にあって合う`,
     cmpPairs.length > 0 && badCmp.length === 0, badCmp.map(({ m, a }) => `${m.model} → ${a.model}`).join('・'));
-  // 並びは変えない（後継 → 発売中 → 生産終了。追記35）。比べる経路の候補は生産終了品なので、後継があればその後ろ
-  const order = fibers.filter((m) => computeCompatibles(m, getCategory('photo')).some((a) => a.discontinued))
-    .filter((m) => { const c = computeCompatibles(m, getCategory('photo')); const i = c.findIndex((a) => a.discontinued); return c.slice(i).some((a) => !a.discontinued && a.id !== m.successorId); });
-  check('実データ：ファイバアンプの候補の並びは、生産終了品が発売中の型式より前に出ない（追記35）', order.length === 0, order.map((m) => m.model).join('・'));
 }
 
 {
@@ -204,7 +213,7 @@ check(`実データ：ファイバアンプ ${fibers.length} 件が基準の組�
       || panels.filter((p) => ['光源の色', '出力の数', '出力の形式', '接続', '種類', '電源電圧'].includes(p.title)).length !== 6;
   });
   check(`実データ：ファイバアンプどうしの ${fiberPairs.length} 組のカードには、比べる6項目の枠と、検出距離を比べていないことを言うファイバユニットの枠（橙）が出て、それ以外の ${allPairs.length - fiberPairs.length} 組には出ない`,
-    fiberPairs.length > 0 && fiberWithout.length === 0 && nonFiberWithUnit.length === 0,
+    fiberPairs.length > 0 && allPairs.length - fiberPairs.length > 0 && fiberWithout.length === 0 && nonFiberWithUnit.length === 0,
     [...fiberWithout, ...nonFiberWithUnit].slice(0, 5).map(({ m, a }) => `${m.model} → ${a.model}`).join('・'));
   const forbidden = fiberPairs.flatMap(({ m, a }) => getCategory('photo').detailPanels(m, a)).filter((p) => /使用できません|使えません|交換できます/.test(p.body));
   check('実データ：ファイバアンプの枠は「使用できません」「交換できます」のような断定をしない', forbidden.length === 0, forbidden.slice(0, 3).map((p) => p.body).join('・'));
@@ -226,12 +235,36 @@ check(`実データ：ファイバアンプ ${fibers.length} 件が基準の組�
   const missing = TERMS.filter((t) => !note.includes(t));
   check('0件パネル：ファイバアンプの文は、後継の経路と比べる経路の条件（メーカー・光源の色・出力の数・接続・種類・出力極性・電源電圧・値の無い型式・光電センサ・検出距離）を名乗る',
     missing.length === 0, missing.join('・'));
-  const passed = fiberPairs.filter(({ m, a }) => a.id !== m.successorId)
-    .filter(({ m, a }) => !(m.maker === a.maker && fiberItems(a, m).every((x) => x.level === 'same')));
+  // 判定（fiberItems・fiberMatch）を通さず、文の語を specs から直接読む述語にする。判定の関数で確かめると、判定が誤っていても一致してしまう
+  const volt = (d) => { const x = /^DC(\d+)-(\d+)V$/.exec(d.specs?.voltage ?? ''); return x ? [Number(x[1]), Number(x[2])] : null; };
+  const pol = (d) => ['NPN', 'PNP'].filter((p) => (d.specs?.outputSpec ?? '').includes(p));
+  const sameKey = (a, m, k) => a.specs?.[k] != null && a.specs[k] === m.specs?.[k];
+  const named = (a, m) => a.maker === m.maker && isFiberAmp(a) && isFiberAmp(m)
+    && ['lightColor', 'controlOutputCount', 'connectionType', 'amplifierType'].every((k) => sameKey(a, m, k))
+    && pol(a).some((p) => pol(m).includes(p))
+    && !!volt(a) && !!volt(m) && volt(a)[0] <= volt(m)[0] && volt(a)[1] >= volt(m)[1];
+  const passed = fiberPairs.filter(({ m, a }) => a.id !== m.successorId).filter(({ m, a }) => !named(a, m));
   check('0件パネル：文が名乗る条件は、比べる経路で通った組が全件満たす（必要条件の宣言が真）', cmpPairs.length > 0 && passed.length === 0,
     passed.map(({ m, a }) => `${m.model} → ${a.model}`).join('・'));
   check('0件パネル：ファイバアンプの文は、その画面でどの条件で外れたかを言わない（基準機しか受け取らないので知らない）',
     /どの条件で外れたかはこの画面では判別できません/.test(note) && !/(のため|なので)候補がありません/.test(note));
+}
+
+/* ---------- 並び順（仮想の登録。実データでは比べる経路の候補が全部生産終了品で、並びの検査が空振りするため） ---------- */
+
+{
+  // 登録順はわざと逆（生産終了の比較候補 → 発売中の比較候補 → 後継）。後継 → 発売中 → 生産終了（追記35）に並べ直されること
+  const vm = dev('VM', { successorId: 'VS' });
+  const vOld = dev('VOLD', { discontinued: true });
+  const vNew = dev('VNEW');
+  const vSucc = dev('VS', { discontinued: true });
+  loadDevices([vOld, vNew, vSucc, vm]);
+  const got = computeCompatibles(vm, getCategory('photo')).map((a) => a.id);
+  const cmpNew = got.filter((id) => id === 'VNEW').length;
+  const cmpOld = got.filter((id) => id === 'VOLD').length;
+  check('仮想：ファイバアンプの候補は、後継 → 発売中の比較候補 → 生産終了の比較候補の順に並ぶ（後継が生産終了品でも先頭。追記35）',
+    cmpNew > 0 && cmpOld > 0 && JSON.stringify(got) === JSON.stringify(['VS', 'VNEW', 'VOLD']), got.join(' → '));
+  loadDevices(records);
 }
 
 console.log(failures.length

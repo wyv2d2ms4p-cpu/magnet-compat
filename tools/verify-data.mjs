@@ -1636,12 +1636,14 @@ check(`トリップクラス（specs.tripClass）を持つ ${tripClassed.length}
  */
 const FIBER_KEYS = ['lightColor', 'lightWavelengthNM', 'controlOutputCount', 'connectionType', 'amplifierType'];
 const fiberAmps = dataRecords.filter((r) => r.specs?.compatGroup === FIBER_GROUP);
-check(`ファイバアンプ（specs.compatGroup「${FIBER_GROUP}」）の ${fiberAmps.length} 件はフォトスイッチで、検出距離を持たず、光源の色は ${FIBER_LIGHT_COLORS.join('・')}、接続は ${FIBER_CONNECTIONS.join('・')}、種類は ${FIBER_AMP_TYPES.join('・')} のどれか、出力の数は 1 か 2、波長は正の整数(nm)、電源電圧は DC〈下限〉-〈上限〉V の形で、比べる値を持つ型式は evidence.specs に出典の URL がある。ファイバアンプ以外はこれらのキーを持たない（D123）`, (fail) => {
+check(`ファイバアンプ（specs.compatGroup「${FIBER_GROUP}」）の ${fiberAmps.length} 件はフォトスイッチで、互換キー・検出距離を持たず、光源の色は ${FIBER_LIGHT_COLORS.join('・')}、接続は ${FIBER_CONNECTIONS.join('・')}、種類は ${FIBER_AMP_TYPES.join('・')} のどれか、出力の数は 1 か 2、波長は正の整数(nm)、電源電圧は DC〈下限〉-〈上限〉V の形（下限 ≦ 上限）で、比べる値を持つ型式は evidence.specs に出典の URL がある。ファイバアンプ以外はこれらのキーを持たない（D123）`, (fail) => {
   if (!fiberAmps.length) fail('ファイバアンプが0件');
   for (const r of fiberAmps) {
     const s = r.specs;
     if (r.category !== 'photo') fail(`${r.id}: ${r.category} がファイバアンプ`);
     if ('sensingDistanceMM' in s) fail(`${r.id}: 検出距離を持つ`);
+    // 互換キーは値を見ずに組を作る経路なので、ファイバアンプが持つと D123 の比べ方を経ない組の印になる
+    if (r.compatKey != null) fail(`${r.id}: 互換キー（compatKey）を持つ`);
     if ('lightColor' in s && !FIBER_LIGHT_COLORS.includes(s.lightColor)) fail(`${r.id}: lightColor ${JSON.stringify(s.lightColor)} は一覧に無い`);
     if ('connectionType' in s && !FIBER_CONNECTIONS.includes(s.connectionType)) fail(`${r.id}: connectionType ${JSON.stringify(s.connectionType)} は一覧に無い`);
     if ('amplifierType' in s && !FIBER_AMP_TYPES.includes(s.amplifierType)) fail(`${r.id}: amplifierType ${JSON.stringify(s.amplifierType)} は一覧に無い`);
