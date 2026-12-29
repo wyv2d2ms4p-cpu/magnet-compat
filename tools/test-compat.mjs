@@ -1889,17 +1889,20 @@ const MIT_VARIANT_PAIRS = {
   'SL-F35→SL-T35', 'SLD-F35→SLD-T35', 'SL-F50→SL-T50', 'SLD-F50→SLD-T50', 'SL-F35FN→SL-T50FN', 'SLD-F35FN→SLD-T50FN',
   ],
   // セールスとサービス 990101 p.1「５．」の表（二種耐熱形。2026-12-29 に読んだ。D120 順番表42）。表は「SL-(2×)N21FN｜SL-(2×)K21FN」の
-  // まとめ書きで、追記20 と同じく2型式と読む。可逆式（2x）の代替は仕様が公式に無いので下の MIT_LATCH_NO_SUCCESSOR にある。
+  // まとめ書きで、追記20 と同じく2型式と読む。可逆式（2x）の代替は仕様が公式に無いので下の MIT_VARIANT_NO_SUCCESSOR にある。
   // 代替の SL-N21FN・SLD-N21FN は、上の derived で自身も生産終了の旧形（後継 SL-T21FN・SLD-T21FN）なので、代替の検査では連鎖として扱う
   ss990101: [
   'SL-K21FN→SL-N21FN', 'SLD-K21FN→SLD-N21FN',
   ],
 };
 /**
- * 同じ表の、代替の仕様が公式の「仕様から探す」に無い行。代替を登録しないので後継も候補も無く、note に代替の形名だけを書く（D120 本文）。
+ * 上の宣言と同じ表のうち、代替の仕様が公式の「仕様から探す」に無い行。代替を登録しないので後継も候補も無く、note に代替の形名だけを書く（D120 本文）。
+ * 中身は可逆式と機械ラッチ式の両方にわたる（旧機種情報の機械ラッチ式の表の 2x の行と、990101 の可逆式の行）ので、
+ * 名前は 14 の総称（VARIANT）にしている。機械ラッチ式だけの名前にすると、機械ラッチ式でない可逆式の S-2xA35FK・S-2xK21FN が
+ * 入っていることが名前から読めず、機械ラッチ式の注意（引外しコイル）を当てる検査を書く人を誤らせる。
  * 矢印の先は note に書いてあるべき形名。代替が後から登録されたら、ここに残っていると落ちるので、上の一覧へ移す。
  */
-const MIT_LATCH_NO_SUCCESSOR = [
+const MIT_VARIANT_NO_SUCCESSOR = [
   'SL-2xA100→SL-2xN125', 'SLD-2xA100→SLD-2xN125', 'SL-2xK100→SL-2xN125', 'SLD-2xK100→SLD-2xN125',
   'SL-2xA120→SL-2xN125', 'SLD-2xA120→SLD-2xN125', 'SL-2xK125→SL-2xN125', 'SLD-2xK125→SLD-2xN125',
   'SL-2xA150→SL-2xN150', 'SLD-2xA150→SLD-2xN150', 'SL-2xK150→SL-2xN150', 'SLD-2xK150→SLD-2xN150',
@@ -1930,19 +1933,19 @@ const variantBad = variantPairs.flatMap(([from, to]) => {
     && cands.length === 1 && cands[0].model === to && cands[0].isSuccessor === true;
   return ok ? [] : [`${from}: 後継=${store.byId.get(d.successorId)?.model} 候補=${cands.map((c) => c.model).join(' ') || '(0件)'}`];
 });
-const variantNoSucc = new Map(MIT_LATCH_NO_SUCCESSOR);
+const variantNoSucc = new Map(MIT_VARIANT_NO_SUCCESSOR);
 const variantUndeclared = variants.filter((d) => !variantOld.has(d.model) && !variantNew.has(d.model) && !variantNoSucc.has(d.model)).map((d) => d.model);
 check(`三菱の可逆式・直流操作形・機械ラッチ式の旧形 ${variantPairs.length} 件は生産終了で、後継はメーカーの表の代替。候補は後継ちょうど1件。表に無い型式は登録されていない（D120 順番表7・9）`,
   variantPairs.length > 0 && variantOld.size === variantPairs.length && variantBad.length === 0 && variantUndeclared.length === 0,
   [...variantBad, ...variantUndeclared.map((m) => `${m} は宣言に無い`)].join(' / '));
 
-const noSuccBad = MIT_LATCH_NO_SUCCESSOR.filter(([from, to]) => {
+const noSuccBad = MIT_VARIANT_NO_SUCCESSOR.filter(([from, to]) => {
   const d = magnetByModel.get(from);
   return !d || d.discontinued !== true || 'successorId' in d || magnetByModel.has(to)
     || !d.note.includes(`代替の ${to} は`) || computeCompatibles(d, getCategory(d.category)).length !== 0;
 }).map((p) => p.join('→'));
-check(`三菱の可逆式・機械ラッチ式の旧形 ${MIT_LATCH_NO_SUCCESSOR.length} 件は、代替の仕様が公式に見つからないので後継を持たず、note に代替の形名を書く。候補は0件（D120 追記20）`,
-  noSuccBad.length === 0 && variantNoSucc.size === MIT_LATCH_NO_SUCCESSOR.length, noSuccBad.join(' / '));
+check(`三菱の可逆式・機械ラッチ式の旧形 ${MIT_VARIANT_NO_SUCCESSOR.length} 件は、代替の仕様が公式に見つからないので後継を持たず、note に代替の形名を書く。候補は0件（D120 追記20）`,
+  noSuccBad.length === 0 && variantNoSucc.size === MIT_VARIANT_NO_SUCCESSOR.length, noSuccBad.join(' / '));
 
 /**
  * 代替のうち、自身も旧形として上の宣言にある型式（990101 の代替 SL-N21FN → SL-T21FN のような連鎖）。
@@ -2216,7 +2219,7 @@ check(`三菱 S-F 形の2極・二種耐熱形 ${sfNoRating.size} 件は、ど�
 
 /**
  * 990101 p.1 の「4.1 一種耐熱形電磁接触器」と「５．」の二種耐熱形電磁接触器の行を書き写す（2026-12-29 に PDF のページの画像で読んだ）。
- * data から作らないのは 14・17b と同じ理由。可逆式・機械ラッチ式の行は 14 の宣言（`ss990101`・`MIT_LATCH_NO_SUCCESSOR`）
+ * data から作らないのは 14・17b と同じ理由。可逆式・機械ラッチ式の行は 14 の宣言（`ss990101`・`MIT_VARIANT_NO_SUCCESSOR`）
  * にもあり、ここではこの資料の行がそろっていることと、耐熱形が後継以外の候補に出ないことを見る。
  *
  * 後継（矢印の先）が null の行は、表の代替が「仕様から探す」に無く（エラーページ）、生産終了品の表にも行が無い
