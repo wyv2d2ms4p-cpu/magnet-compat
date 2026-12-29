@@ -2385,12 +2385,23 @@ check(`トリップクラスを持たないサーマル ${noClass.length} 件ど
   noClass.length > 0 && tcPairsKept > 0 && tcPairsBad.length === 0, tcPairsBad.slice(0, 5).join(' '));
 const tcExcluded = tcReal.flatMap((m) => tcReal.filter((a) => rangeOnlyGate(a, m) && !tcCat.gate(a, m)).map((a) => [m, a]));
 /**
- * 実データで外れる組は今は0組と決め打ちで見る（順番表43 は旧形・代替ともクラス20 で、ほかにクラスを持つ型式が無い）。
- * 「外れた組はすべて正しい」と書くと0組で黙って通るので、件数そのものを固定する。外す分岐は上の仮想の組が見る。
- * クラスの違う型式を登録して外れる組が出たら、この検査が落ちるので、消えた組を数えて報告し、期待を直す。
+ * 実データで外れる組は件数を決め打ちで見る。「外れた組はすべて正しい」とだけ書くと0組で黙って通り、
+ * 外れる組が増えても気づかないので、件数そのものを固定する。外す分岐は上の仮想の組が見る。
+ *
+ * 順番表43（C17004）はクラス20 だけで、外れる組は0組だった。順番表44（富士 C23027・C21001）で
+ * クラス10A の TeSys D 10件（LRD01・LRD313 系など。シュナイダーのデータシートの値）を足し、
+ * 整定範囲の重なる クラス10A ⇔ クラス20 の組が外れるようになった：LRD313・LRD3136（9-13A）・LRD318・LRD3186（12-18A）と、
+ * 重なる C17004 の型式との両方向で 96組（2026-12-29 に、登録の前後でクラスを見ない gate と比べて数えた）。
+ * LRD01・LRD02・LRD05 系（0.1〜1A）は C17004 の型式（2.5A 以上）と範囲が重ならないので、もともと候補に出ない。
+ * クラスの違う型式をまた登録して外れる組が変わったら、この検査が落ちるので、消えた組を数えて報告し、期待を直す。
  */
-check(`サーマルの実データでクラスを理由に候補から外れる組は 0 組（クラスを持つ ${tcReal.filter(hasClass).length} 件はすべてクラス20。外れたのは ${tcExcluded.length} 組）`,
-  tcReal.some(hasClass) && tcReal.filter(hasClass).every((d) => d.specs.tripClass === '20') && tcExcluded.length === 0,
+const TC_EXCLUDED_PAIRS = 96;
+const tcClassCount = (v) => tcReal.filter((d) => d.specs?.tripClass === v).length;
+check(`サーマルの実データでクラスを理由に候補から外れる組は ${TC_EXCLUDED_PAIRS} 組で、すべて両方がクラスを持ち、クラス10A ⇔ クラス20 の組（クラスを持つ ${tcReal.filter(hasClass).length} 件はクラス20 が ${tcClassCount('20')} 件・クラス10A が ${tcClassCount('10A')} 件。外れたのは ${tcExcluded.length} 組。D120 追記47）`,
+  tcClassCount('20') === 60 && tcClassCount('10A') === 10 && tcClassCount('20') + tcClassCount('10A') === tcReal.filter(hasClass).length
+    && tcExcluded.length === TC_EXCLUDED_PAIRS
+    && tcExcluded.every(([m, a]) => hasClass(m) && hasClass(a) && new Set([m.specs.tripClass, a.specs.tripClass]).size === 2
+      && [m.specs.tripClass, a.specs.tripClass].sort().join() === '10A,20'),
   tcExcluded.slice(0, 5).map(([m, a]) => `${m.model}→${a.model}`).join(' '));
 const tcMixed = tcReal.flatMap((m) => computeCompatibles(m, tcCat).filter((c) => hasClass(m) !== hasClass(c)).map((c) => [m, c]));
 check(`サーマルの実データで、クラスを片方だけが持つ候補の組 ${tcMixed.length} 組のカードは、すべて「クラスを確かめる」の枠を出す（0組なら NG。D120 追記47）`,

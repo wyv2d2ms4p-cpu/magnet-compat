@@ -1694,14 +1694,36 @@ const c17004Rows = Object.entries(SCHNEIDER_C17004).flatMap(([protect, t]) => t.
   if (!m) throw new Error(`SCHNEIDER_C17004: 読めない書き方「${x}」`);
   return { protect, from: m[1], range: [Number(m[2]), Number(m[3])], to: m[4], toRange: [Number(m[5]), Number(m[6])] };
 }));
+/**
+ * 富士電機機器制御 Rep No. C23027（2023年12月13日）添付資料①（PDF p.2）と Rep No. C21001（2021年4月）添付資料の2枚目（PDF p.3）の
+ * 「■生産終了機種一覧」のうち、機種分類「TeSys Dシリーズサーマルリレー」の行の写し
+ * （https://www.fujielectric.co.jp/fcs/pdf/discontinue/2023_DEC_C23027.pdf ・ 2021_APR_C21001.pdf。2026-12-29 に読んだ。順番表44）。
+ * 書き方は `生産終了機種→代替品@整定範囲(A)`。富士の表には整定範囲・クラスの欄が無いので、整定範囲・クラス 10A・保護方式 2E は
+ * 新旧ともシュナイダーの製品データシート（se.com）の値。表の写しに定格を入れるのは、データシートの値を誰かが書き換えたら落とすため。
+ *
+ * 写していない行（サーマルリレーの型式ではない、または代替が無い）：
+ * - 電子式モータ保護リレー LT4730F7S（C23027）・LT4706EA・LT4706ES・LT4730ES・LT4760EA（C21001）、EOCRPFZ-WRDBW（C21001）。代替は「なし」。
+ *   サーマルリレーとして比べてよいかは設計に無いので登録しない（依頼者に確かめる）。
+ * - F500用ｻｰﾏﾙﾘﾚｰ接続ｷｯﾄ LA7F405（C21001。付属品で代替なし）。
+ */
+const SCHNEIDER_TESYS_10A = {
+  C23027: 'LRD016→LRD01@0.1-0.16 LRD026→LRD02@0.16-0.25 LRD056→LRD05@0.63-1',
+  C21001: 'LRD3136→LRD313@9-13 LRD3186→LRD318@12-18',
+};
+const tesys10aRows = Object.entries(SCHNEIDER_TESYS_10A).flatMap(([doc, t]) => t.trim().split(/\s+/).map((x) => {
+  const m = x.match(/^([A-Z0-9]+)→([A-Z0-9]+)@([\d.]+)-([\d.]+)$/);
+  if (!m) throw new Error(`SCHNEIDER_TESYS_10A: 読めない書き方「${x}」`);
+  return { doc, from: m[1], to: m[2], range: [Number(m[3]), Number(m[4])] };
+}));
+const tesys10aModels = new Set(tesys10aRows.flatMap((x) => [x.from, x.to]));
 const schneiderThermals = dataRecords.filter((r) => r.category === 'thermal' && r.maker === 'シュナイダー');
 const c17004Models = new Set(c17004Rows.flatMap((x) => [x.from, x.to]));
-check(`シュナイダー TeSys D 遅動形サーマル ${c17004Rows.length} 件の生産中止品と代替 ${new Set(c17004Rows.map((x) => x.to)).size} 件は、富士 Rep No C17004 添付資料①の表と後継・整定範囲・保護方式が一致し、クラス 20 を持つ（表に無いシュナイダーのサーマル 0 件。代替の読めない ${SCHNEIDER_C17004_HELD.length} 形名は登録しない。D120 追記44・47）`, (fail) => {
+check(`シュナイダー TeSys D 遅動形サーマル ${c17004Rows.length} 件の生産中止品と代替 ${new Set(c17004Rows.map((x) => x.to)).size} 件は、富士 Rep No C17004 添付資料①の表と後継・整定範囲・保護方式が一致し、クラス 20 を持つ（C17004 と C23027・C21001 のどちらの表の写しにも無いシュナイダーのサーマル 0 件。代替の読めない ${SCHNEIDER_C17004_HELD.length} 形名は登録しない。D120 追記44・47）`, (fail) => {
   const byModel = new Map(schneiderThermals.map((r) => [r.model, r]));
   const byId = new Map(dataRecords.map((r) => [r.id, r]));
   const same = (r, range, protect) => r.specs?.setRangeA?.min === range[0] && r.specs?.setRangeA?.max === range[1]
     && r.specs?.protect === protect && r.specs?.tripClass === '20';
-  for (const r of schneiderThermals) if (!c17004Models.has(r.model)) fail(`${r.id} (${r.model}): 表の写しに無いシュナイダーのサーマル`);
+  for (const r of schneiderThermals) if (!c17004Models.has(r.model) && !tesys10aModels.has(r.model)) fail(`${r.id} (${r.model}): 表の写しに無いシュナイダーのサーマル`);
   for (const m of SCHNEIDER_C17004_HELD) if (byModel.has(m)) fail(`${m}: 代替の読めない行の形名が登録されている`);
   for (const { protect, from, range, to, toRange } of c17004Rows) {
     const old = byModel.get(from);
@@ -1715,6 +1737,29 @@ check(`シュナイダー TeSys D 遅動形サーマル ${c17004Rows.length} 件
     if (!same(alt, toRange, protect)) fail(`${to}: 仕様欄 ${JSON.stringify(alt.specs)} … 表は ${toRange.join('-')}A・${protect}・クラス20`);
     for (const r of [old, alt]) {
       if (!/C17004/.test(r.evidence?.model?.srcNote ?? '') || !/C17004/.test(r.note ?? '')) fail(`${r.id}: 出典の富士の資料（C17004）が evidence と note に無い`);
+    }
+  }
+});
+
+check(`シュナイダー TeSys D サーマルの生産終了品 ${tesys10aRows.length} 件と代替 ${new Set(tesys10aRows.map((x) => x.to)).size} 件は、富士 Rep No. C23027・C21001 の生産終了機種一覧の行と後継が一致し、整定範囲・保護方式 2E・クラス 10A がシュナイダーのデータシートの写しと一致し、整定範囲の出典が se.com のデータシートである（D120 追記44・47、順番表44）`, (fail) => {
+  if (!tesys10aRows.length) fail('表の写しが0行');
+  const byModel = new Map(schneiderThermals.map((r) => [r.model, r]));
+  const byId = new Map(dataRecords.map((r) => [r.id, r]));
+  const same = (r, range) => r.specs?.setRangeA?.min === range[0] && r.specs?.setRangeA?.max === range[1]
+    && r.specs?.protect === '2E' && r.specs?.tripClass === '10A';
+  for (const { doc, from, to, range } of tesys10aRows) {
+    const old = byModel.get(from);
+    const alt = byModel.get(to);
+    if (!old) { fail(`${from}: 登録が無い`); continue; }
+    if (!alt) { fail(`${to}: 代替の登録が無い`); continue; }
+    if (old.discontinued !== true) fail(`${from}: discontinued が無い`);
+    if (byId.get(old.successorId) !== alt) fail(`${from}: 後継 ${old.successorId} … 表は ${to}`);
+    if (alt.discontinued) fail(`${to}: 代替が生産終了になっている`);
+    for (const r of [old, alt]) {
+      if (!same(r, range)) fail(`${r.model}: 仕様欄 ${JSON.stringify(r.specs)} … 写しは ${range.join('-')}A・2E・クラス10A`);
+      // 富士の表には整定範囲もクラスも無いので、値の出典が富士の PDF になっていたら、どこから取ったか分からない値になる
+      if (!/^https:\/\/www\.se\.com\/.+\/download-pdf\//.test(r.evidence?.specs?.srcUrl ?? '')) fail(`${r.id}: evidence.specs.srcUrl がシュナイダーのデータシートでない`);
+      if (!r.evidence?.model?.srcNote?.includes(doc) || !r.note?.includes(doc)) fail(`${r.id}: 出典の富士の資料（${doc}）が evidence と note に無い`);
     }
   }
 });
