@@ -23499,5 +23499,251 @@
         "state": "unverified"
       }
     }
+  },
+  {
+    "id": "MIT-SA35FK",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-A35FK",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機の電磁接触器。一種耐熱形・常時励磁式・交流操作の非可逆式。三菱電機 セールスとサービス 990101「一種耐熱形旧形電磁接触器・電磁継電器 生産中止のお知らせ」（1999年1月発行）p.1「1.1 一種耐熱形電磁接触器」と「２．生産中止時期」で、平成11年（1999年）6月で生産中止。補用品は「ＭＳ－Ａシリーズ(二世代前)の製造設備を使用していた関係 (老朽化等) で，供給ができない状況」で、一種耐熱形の認定は平成11年9月で取り下げの予定と書かれている。同資料 p.1「4.1 一種耐熱形電磁接触器」の表の代替品（新形）は S-N35FKで、表の注は「取付互換性が有りませんので，盤の取付寸法を変更願います。」。代替の S-N35FK は後継にしていない。三菱電機 FA「低圧開閉器 仕様から探す」の S-N35FK の仕様ページはエラーページに転送され、生産終了品（代替機種）の電磁接触器の表・旧機種情報の表にも S-N35FK の行が無いので、仕様と今の発売状況を確かめられない（D120 本文：値の確かめられない代替先は登録せず、note に形名だけを書く）。同資料 p.2「6.1 一種耐熱形電磁接触器」の比較表で、S-A35FK は 耐熱定格通電電流 35A（S-N35FK は 42A）、耐熱定格使用電流 三相かご形モータ（AC3級）AC220V 35A・AC440V 32A（新旧で同じ）・AC550V 23A（代替品は 26A）、抵抗負荷（AC1級）AC110V・AC220V 35A（代替品は 42A）、抵抗負荷（DC1級）2極直列使用 DC110V 25A・DC220V 12A（新旧で同じ）。操作コイルは 入力 瞬時 240VA・常時 30VA、消費電力 6.5W（代替品は 130VA・13VA・4.6W）。機械的・電気的開閉耐久性は新旧とも 25万回。主端子・補助端子・コイル端子の番号と位置は新旧で違い、補助及びコイル端子のねじは M4×10mm（代替品は M3.5×10mm）、適合電線サイズ φ1.6mm・1.25～3.5mm²（代替品は 1.25～2mm²）。外形寸法（縦×横×奥行）89×86×103mm・取付寸法（縦×横）65×71mm（代替品は 89×75×91mm・70×65mm）で、取付互換性は「なし」。一種耐熱形を標準の型式と区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く（二種耐熱形の S-N11FN・S-F20FN などと同じ扱い）。補助接点の構成とコイル電圧は表に無いので登録していない。外形・取付寸法は、後継が無く取付穴を比べる相手が無いので、寸法の欄には登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/990101/990101.pdf",
+        "srcNote": "三菱電機 セールスとサービス 990101「一種耐熱形旧形電磁接触器・電磁継電器 生産中止のお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/990101/990101.pdf） p.1「1.1 一種耐熱形電磁接触器」の「S-A35FK」、「２．生産中止時期」「３．補用品」と「4.1 一種耐熱形電磁接触器」の表の行（区分 常時励磁式 交流操作 非可逆式、代替品(新形) S-N35FK ｜ 生産中止機種 S-A35FK）と注。比較の値は p.2「6.1」の表（2026-12-29 に PDF のページの画像で読んだ）。S-N35FK の仕様ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=S-N35FK）はエラーページに転送され、生産終了品（代替機種）の電磁接触器の表（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）と旧機種情報（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）に S-N35FK の行は無い（2026-12-29 に確かめた）。",
+        "checkedAt": "2026-12-29"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "990101 p.2「6.1 一種耐熱形電磁接触器」の比較表に定格の値はあるが、一種耐熱形を標準の型式と区別する条件がこのアプリに無いので、仕様欄には登録せず note に書いた（二種耐熱形の S-N11FN・S-F20FN などと同じ扱い）。"
+      }
+    }
+  },
+  {
+    "id": "MIT-S2XA35FK",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-2xA35FK",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機の電磁接触器。一種耐熱形・常時励磁式・交流操作の可逆式。三菱電機 セールスとサービス 990101「一種耐熱形旧形電磁接触器・電磁継電器 生産中止のお知らせ」（1999年1月発行）p.1「1.1 一種耐熱形電磁接触器」と「２．生産中止時期」で、平成11年（1999年）6月で生産中止。補用品は「ＭＳ－Ａシリーズ(二世代前)の製造設備を使用していた関係 (老朽化等) で，供給ができない状況」で、一種耐熱形の認定は平成11年9月で取り下げの予定と書かれている。同資料 p.1「4.1 一種耐熱形電磁接触器」の表の代替品（新形）は S-2xN35FK（資料の綴りは S-2×N35FK）で、表の注は「取付互換性が有りませんので，盤の取付寸法を変更願います。」。代替の S-2xN35FK は後継にしていない。三菱電機 FA「低圧開閉器 仕様から探す」の S-2xN35FK の仕様ページはエラーページに転送され、生産終了品（代替機種）の電磁接触器の表・旧機種情報の表にも S-2xN35FK の行が無いので、仕様と今の発売状況を確かめられない（D120 本文：値の確かめられない代替先は登録せず、note に形名だけを書く）。同資料 p.2「6.1 一種耐熱形電磁接触器」の比較表で、S-2xA35FK は 耐熱定格通電電流 35A（S-2xN35FK は 42A）、耐熱定格使用電流 三相かご形モータ（AC3級）AC220V 35A・AC440V 32A（新旧で同じ）・AC550V 23A（代替品は 26A）、抵抗負荷（AC1級）AC110V・AC220V 35A（代替品は 42A）、抵抗負荷（DC1級）2極直列使用 DC110V 25A・DC220V 12A（新旧で同じ）。操作コイルは 入力 瞬時 240VA・常時 30VA、消費電力 6.5W（代替品は 130VA・13VA・4.6W）。機械的・電気的開閉耐久性は新旧とも 25万回。主端子・補助端子・コイル端子の番号と位置は新旧で違い、補助及びコイル端子のねじは M4×10mm（代替品は M3.5×10mm）、適合電線サイズ φ1.6mm・1.25～3.5mm²（代替品は 1.25～2mm²）。外形寸法（縦×横×奥行）116×201×109mm・取付寸法（縦×横）100×180mm（代替品は 113×160×97mm・100×150mm）で、取付互換性は「なし」。一種耐熱形を標準の型式と区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く（二種耐熱形の S-N11FN・S-F20FN などと同じ扱い）。補助接点の構成とコイル電圧は表に無いので登録していない。外形・取付寸法は、後継が無く取付穴を比べる相手が無いので、寸法の欄には登録していない。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください（D120 追記4）。形名の「×」は、登録済みの S-2xN21 などと同じく「x」で綴った。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/990101/990101.pdf",
+        "srcNote": "三菱電機 セールスとサービス 990101「一種耐熱形旧形電磁接触器・電磁継電器 生産中止のお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/990101/990101.pdf） p.1「1.1 一種耐熱形電磁接触器」の「S-2×A35FK」、「２．生産中止時期」「３．補用品」と「4.1 一種耐熱形電磁接触器」の表の行（区分 常時励磁式 交流操作 可逆式、代替品(新形) S-2×N35FK ｜ 生産中止機種 S-2×A35FK）と注。比較の値は p.2「6.1」の表（2026-12-29 に PDF のページの画像で読んだ）。S-2xN35FK の仕様ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=S-2xN35FK）はエラーページに転送され、生産終了品（代替機種）の電磁接触器の表（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）と旧機種情報（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）に S-2xN35FK の行は無い（2026-12-29 に確かめた）。",
+        "checkedAt": "2026-12-29"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcNote": "990101 p.2「6.1 一種耐熱形電磁接触器」の比較表に定格の値はあるが、一種耐熱形を標準の型式と区別する条件がこのアプリに無いので、仕様欄には登録せず note に書いた（二種耐熱形の S-N11FN・S-F20FN などと同じ扱い）。"
+      }
+    }
+  },
+  {
+    "id": "MIT-SK11FN",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-K11FN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SN11FN",
+    "note": "三菱電機の電磁接触器。MS-K シリーズの二種耐熱形。三菱電機 セールスとサービス 990101「一種耐熱形旧形電磁接触器・電磁継電器 生産中止のお知らせ」（1999年1月発行）p.1「５．その他のMS－Kシリーズ二種耐熱形代替品」の表（種別 二種耐熱形電磁接触器、機種 常時励磁式 交流操作）で「既に生産を中止し MS-N シリーズ二種耐熱形となっている機種」とされる。生産中止の時期・補用品の扱いはこの資料に書かれておらず、読み取れない。新形（代替品）は S-N11FN（新形発売時期 平成8年〔1996年〕6月）。旧機種情報の電磁接触器の表には二種耐熱形（FN）の行が無いので、後継は 990101 の新形 S-N11FN にした。S-N11FN も生産終了で、その代替品は後継品の欄に連なって出る。旧形そのものの定格・補助接点・コイル電圧・外形はこの資料に無く（「５．」の表は形名の対応だけ）、三菱電機 FA「低圧開閉器 仕様から探す」に旧形の仕様ページも無いので登録していない。二種耐熱形を標準の型式と区別する条件がこのアプリに無いので、仕様が分かっても定格は仕様欄に持たせない扱い（登録済みの S-N11FN などと同じ）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/990101/990101.pdf",
+        "srcNote": "三菱電機 セールスとサービス 990101「一種耐熱形旧形電磁接触器・電磁継電器 生産中止のお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/990101/990101.pdf） p.1「５．その他のMS－Kシリーズ二種耐熱形代替品」の表の行（種別 二種耐熱形電磁接触器、機種 常時励磁式 交流操作、新形(代替品) S-N11FN ｜ 生産中止機種 S-K11FN、新形発売時期 平成8年6月）（2026-12-29 に PDF のページの画像で読んだ）。旧機種情報（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）の電磁接触器の表に S-K11FN の行は無い（2026-12-29 に確かめた）。",
+        "checkedAt": "2026-12-29"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SK21FN",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-K21FN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SN21FN",
+    "note": "三菱電機の電磁接触器。MS-K シリーズの二種耐熱形。三菱電機 セールスとサービス 990101「一種耐熱形旧形電磁接触器・電磁継電器 生産中止のお知らせ」（1999年1月発行）p.1「５．その他のMS－Kシリーズ二種耐熱形代替品」の表（種別 二種耐熱形電磁接触器、機種 常時励磁式 交流操作）で「既に生産を中止し MS-N シリーズ二種耐熱形となっている機種」とされる。生産中止の時期・補用品の扱いはこの資料に書かれておらず、読み取れない。表の「S-(2×)K21FN」はまとめ書きなので、D120 追記20 のとおり S-K21FN → S-N21FN、S-2xK21FN → S-2xN21FN の2型式と読んだ（「(2×)」の付いた形名は可逆式）。新形（代替品）は S-N21FN（新形発売時期 平成8年〔1996年〕6月）。旧機種情報の電磁接触器の表には二種耐熱形（FN）の行が無いので、後継は 990101 の新形 S-N21FN にした。S-N21FN も生産終了で、その代替品は後継品の欄に連なって出る。旧形そのものの定格・補助接点・コイル電圧・外形はこの資料に無く（「５．」の表は形名の対応だけ）、三菱電機 FA「低圧開閉器 仕様から探す」に旧形の仕様ページも無いので登録していない。二種耐熱形を標準の型式と区別する条件がこのアプリに無いので、仕様が分かっても定格は仕様欄に持たせない扱い（登録済みの S-N11FN などと同じ）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/990101/990101.pdf",
+        "srcNote": "三菱電機 セールスとサービス 990101「一種耐熱形旧形電磁接触器・電磁継電器 生産中止のお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/990101/990101.pdf） p.1「５．その他のMS－Kシリーズ二種耐熱形代替品」の表の行（種別 二種耐熱形電磁接触器、機種 常時励磁式 交流操作、新形(代替品) S-(2×)N21FN ｜ 生産中止機種 S-(2×)K21FN、新形発売時期 平成8年6月）（2026-12-29 に PDF のページの画像で読んだ）。旧機種情報（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）の電磁接触器の表に S-K21FN の行は無い（2026-12-29 に確かめた）。",
+        "checkedAt": "2026-12-29"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLK21FN",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-K21FN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLN21FN",
+    "note": "三菱電機の電磁接触器。MS-K シリーズの二種耐熱形。三菱電機 セールスとサービス 990101「一種耐熱形旧形電磁接触器・電磁継電器 生産中止のお知らせ」（1999年1月発行）p.1「５．その他のMS－Kシリーズ二種耐熱形代替品」の表（種別 二種耐熱形電磁接触器、機種 瞬時励磁式 交流操作）で「既に生産を中止し MS-N シリーズ二種耐熱形となっている機種」とされる。生産中止の時期・補用品の扱いはこの資料に書かれておらず、読み取れない。表の「SL-(2×)K21FN」はまとめ書きなので、D120 追記20 のとおり SL-K21FN → SL-N21FN、SL-2xK21FN → SL-2xN21FN の2型式と読んだ（「(2×)」の付いた形名は可逆式）。新形（代替品）は SL-N21FN（新形発売時期 平成8年〔1996年〕6月）。旧機種情報の電磁接触器の表には二種耐熱形（FN）の行が無いので、後継は 990101 の新形 SL-N21FN にした。SL-N21FN も生産終了で、その代替品は後継品の欄に連なって出る。瞬時励磁式（機械ラッチ式）・交流操作。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください（D120 追記4）。旧形そのものの定格・補助接点・コイル電圧・外形はこの資料に無く（「５．」の表は形名の対応だけ）、三菱電機 FA「低圧開閉器 仕様から探す」に旧形の仕様ページも無いので登録していない。二種耐熱形を標準の型式と区別する条件がこのアプリに無いので、仕様が分かっても定格は仕様欄に持たせない扱い（登録済みの S-N11FN などと同じ）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/990101/990101.pdf",
+        "srcNote": "三菱電機 セールスとサービス 990101「一種耐熱形旧形電磁接触器・電磁継電器 生産中止のお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/990101/990101.pdf） p.1「５．その他のMS－Kシリーズ二種耐熱形代替品」の表の行（種別 二種耐熱形電磁接触器、機種 瞬時励磁式 交流操作、新形(代替品) SL-(2×)N21FN ｜ 生産中止機種 SL-(2×)K21FN、新形発売時期 平成8年6月）（2026-12-29 に PDF のページの画像で読んだ）。旧機種情報（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）の電磁接触器の表に SL-K21FN の行は無い（2026-12-29 に確かめた）。",
+        "checkedAt": "2026-12-29"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLDK21FN",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-K21FN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SLDN21FN",
+    "note": "三菱電機の電磁接触器。MS-K シリーズの二種耐熱形。三菱電機 セールスとサービス 990101「一種耐熱形旧形電磁接触器・電磁継電器 生産中止のお知らせ」（1999年1月発行）p.1「５．その他のMS－Kシリーズ二種耐熱形代替品」の表（種別 二種耐熱形電磁接触器、機種 瞬時励磁式 直流操作）で「既に生産を中止し MS-N シリーズ二種耐熱形となっている機種」とされる。生産中止の時期・補用品の扱いはこの資料に書かれておらず、読み取れない。表の「SLD-(2×)K21FN」はまとめ書きなので、D120 追記20 のとおり SLD-K21FN → SLD-N21FN、SLD-2xK21FN → SLD-2xN21FN の2型式と読んだ（「(2×)」の付いた形名は可逆式）。新形（代替品）は SLD-N21FN（新形発売時期 平成8年〔1996年〕6月）。旧機種情報の電磁接触器の表には二種耐熱形（FN）の行が無いので、後継は 990101 の新形 SLD-N21FN にした。SLD-N21FN も生産終了で、その代替品は後継品の欄に連なって出る。瞬時励磁式（機械ラッチ式）・直流操作。操作電源が直流であることと、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください（D120 追記4）。旧形そのものの定格・補助接点・コイル電圧・外形はこの資料に無く（「５．」の表は形名の対応だけ）、三菱電機 FA「低圧開閉器 仕様から探す」に旧形の仕様ページも無いので登録していない。二種耐熱形を標準の型式と区別する条件がこのアプリに無いので、仕様が分かっても定格は仕様欄に持たせない扱い（登録済みの S-N11FN などと同じ）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/990101/990101.pdf",
+        "srcNote": "三菱電機 セールスとサービス 990101「一種耐熱形旧形電磁接触器・電磁継電器 生産中止のお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/990101/990101.pdf） p.1「５．その他のMS－Kシリーズ二種耐熱形代替品」の表の行（種別 二種耐熱形電磁接触器、機種 瞬時励磁式 直流操作、新形(代替品) SLD-(2×)N21FN ｜ 生産中止機種 SLD-(2×)K21FN、新形発売時期 平成8年6月）（2026-12-29 に PDF のページの画像で読んだ）。旧機種情報（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）の電磁接触器の表に SLD-K21FN の行は無い（2026-12-29 に確かめた）。",
+        "checkedAt": "2026-12-29"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-S2XK21FN",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "S-2xK21FN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機の電磁接触器。MS-K シリーズの二種耐熱形。三菱電機 セールスとサービス 990101「一種耐熱形旧形電磁接触器・電磁継電器 生産中止のお知らせ」（1999年1月発行）p.1「５．その他のMS－Kシリーズ二種耐熱形代替品」の表（種別 二種耐熱形電磁接触器、機種 常時励磁式 交流操作）で「既に生産を中止し MS-N シリーズ二種耐熱形となっている機種」とされる。生産中止の時期・補用品の扱いはこの資料に書かれておらず、読み取れない。表の「S-(2×)K21FN」はまとめ書きなので、D120 追記20 のとおり S-K21FN → S-N21FN、S-2xK21FN → S-2xN21FN の2型式と読んだ（「(2×)」の付いた形名は可逆式）。新形（代替品）は S-2xN21FN（新形発売時期 平成8年〔1996年〕6月）。代替の S-2xN21FN は後継にしていない。三菱電機 FA「低圧開閉器 仕様から探す」の S-2xN21FN の仕様ページはエラーページに転送され、生産終了品（代替機種）の電磁接触器の表・旧機種情報の表にも S-2xN21FN の行が無いので、仕様と今の発売状況を確かめられない（D120 本文：値の確かめられない代替先は登録せず、note に形名だけを書く）。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください（D120 追記4）。旧形そのものの定格・補助接点・コイル電圧・外形はこの資料に無く（「５．」の表は形名の対応だけ）、三菱電機 FA「低圧開閉器 仕様から探す」に旧形の仕様ページも無いので登録していない。形名の「×」は、登録済みの S-2xN21 などと同じく「x」で綴った。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/990101/990101.pdf",
+        "srcNote": "三菱電機 セールスとサービス 990101「一種耐熱形旧形電磁接触器・電磁継電器 生産中止のお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/990101/990101.pdf） p.1「５．その他のMS－Kシリーズ二種耐熱形代替品」の表の行（種別 二種耐熱形電磁接触器、機種 常時励磁式 交流操作、新形(代替品) S-(2×)N21FN ｜ 生産中止機種 S-(2×)K21FN、新形発売時期 平成8年6月）（2026-12-29 に PDF のページの画像で読んだ）。S-2xN21FN の仕様ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=S-2xN21FN）はエラーページに転送され、生産終了品（代替機種）の電磁接触器の表（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）と旧機種情報（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）に S-2xN21FN・S-2xK21FN の行は無い（2026-12-29 に確かめた）。",
+        "checkedAt": "2026-12-29"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SL2XK21FN",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SL-2xK21FN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機の電磁接触器。MS-K シリーズの二種耐熱形。三菱電機 セールスとサービス 990101「一種耐熱形旧形電磁接触器・電磁継電器 生産中止のお知らせ」（1999年1月発行）p.1「５．その他のMS－Kシリーズ二種耐熱形代替品」の表（種別 二種耐熱形電磁接触器、機種 瞬時励磁式 交流操作）で「既に生産を中止し MS-N シリーズ二種耐熱形となっている機種」とされる。生産中止の時期・補用品の扱いはこの資料に書かれておらず、読み取れない。表の「SL-(2×)K21FN」はまとめ書きなので、D120 追記20 のとおり SL-K21FN → SL-N21FN、SL-2xK21FN → SL-2xN21FN の2型式と読んだ（「(2×)」の付いた形名は可逆式）。新形（代替品）は SL-2xN21FN（新形発売時期 平成8年〔1996年〕6月）。代替の SL-2xN21FN は後継にしていない。三菱電機 FA「低圧開閉器 仕様から探す」の SL-2xN21FN の仕様ページはエラーページに転送され、生産終了品（代替機種）の電磁接触器の表・旧機種情報の表にも SL-2xN21FN の行が無いので、仕様と今の発売状況を確かめられない（D120 本文：値の確かめられない代替先は登録せず、note に形名だけを書く）。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください（D120 追記4）。瞬時励磁式（機械ラッチ式）・交流操作。交換するときは、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください（D120 追記4）。旧形そのものの定格・補助接点・コイル電圧・外形はこの資料に無く（「５．」の表は形名の対応だけ）、三菱電機 FA「低圧開閉器 仕様から探す」に旧形の仕様ページも無いので登録していない。形名の「×」は、登録済みの S-2xN21 などと同じく「x」で綴った。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/990101/990101.pdf",
+        "srcNote": "三菱電機 セールスとサービス 990101「一種耐熱形旧形電磁接触器・電磁継電器 生産中止のお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/990101/990101.pdf） p.1「５．その他のMS－Kシリーズ二種耐熱形代替品」の表の行（種別 二種耐熱形電磁接触器、機種 瞬時励磁式 交流操作、新形(代替品) SL-(2×)N21FN ｜ 生産中止機種 SL-(2×)K21FN、新形発売時期 平成8年6月）（2026-12-29 に PDF のページの画像で読んだ）。SL-2xN21FN の仕様ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=SL-2xN21FN）はエラーページに転送され、生産終了品（代替機種）の電磁接触器の表（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）と旧機種情報（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）に SL-2xN21FN・SL-2xK21FN の行は無い（2026-12-29 に確かめた）。",
+        "checkedAt": "2026-12-29"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-SLD2XK21FN",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SLD-2xK21FN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機の電磁接触器。MS-K シリーズの二種耐熱形。三菱電機 セールスとサービス 990101「一種耐熱形旧形電磁接触器・電磁継電器 生産中止のお知らせ」（1999年1月発行）p.1「５．その他のMS－Kシリーズ二種耐熱形代替品」の表（種別 二種耐熱形電磁接触器、機種 瞬時励磁式 直流操作）で「既に生産を中止し MS-N シリーズ二種耐熱形となっている機種」とされる。生産中止の時期・補用品の扱いはこの資料に書かれておらず、読み取れない。表の「SLD-(2×)K21FN」はまとめ書きなので、D120 追記20 のとおり SLD-K21FN → SLD-N21FN、SLD-2xK21FN → SLD-2xN21FN の2型式と読んだ（「(2×)」の付いた形名は可逆式）。新形（代替品）は SLD-2xN21FN（新形発売時期 平成8年〔1996年〕6月）。代替の SLD-2xN21FN は後継にしていない。三菱電機 FA「低圧開閉器 仕様から探す」の SLD-2xN21FN の仕様ページはエラーページに転送され、生産終了品（代替機種）の電磁接触器の表・旧機種情報の表にも SLD-2xN21FN の行が無いので、仕様と今の発売状況を確かめられない（D120 本文：値の確かめられない代替先は登録せず、note に形名だけを書く）。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください（D120 追記4）。瞬時励磁式（機械ラッチ式）・直流操作。操作電源が直流であることと、投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめてください（D120 追記4）。旧形そのものの定格・補助接点・コイル電圧・外形はこの資料に無く（「５．」の表は形名の対応だけ）、三菱電機 FA「低圧開閉器 仕様から探す」に旧形の仕様ページも無いので登録していない。形名の「×」は、登録済みの S-2xN21 などと同じく「x」で綴った。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/990101/990101.pdf",
+        "srcNote": "三菱電機 セールスとサービス 990101「一種耐熱形旧形電磁接触器・電磁継電器 生産中止のお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/990101/990101.pdf） p.1「５．その他のMS－Kシリーズ二種耐熱形代替品」の表の行（種別 二種耐熱形電磁接触器、機種 瞬時励磁式 直流操作、新形(代替品) SLD-(2×)N21FN ｜ 生産中止機種 SLD-(2×)K21FN、新形発売時期 平成8年6月）（2026-12-29 に PDF のページの画像で読んだ）。SLD-2xN21FN の仕様ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=SLD-2xN21FN）はエラーページに転送され、生産終了品（代替機種）の電磁接触器の表（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）と旧機種情報（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）に SLD-2xN21FN・SLD-2xK21FN の行は無い（2026-12-29 に確かめた）。",
+        "checkedAt": "2026-12-29"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-BA20FN",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "B-A20FN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "三菱電機の電磁接触器。MS-K シリーズの二種耐熱形。三菱電機 セールスとサービス 990101「一種耐熱形旧形電磁接触器・電磁継電器 生産中止のお知らせ」（1999年1月発行）p.1「５．その他のMS－Kシリーズ二種耐熱形代替品」の表（種別 二種耐熱形電磁接触器、機種 常時励磁式 交流操作）で「既に生産を中止し MS-N シリーズ二種耐熱形となっている機種」とされる。生産中止の時期・補用品の扱いはこの資料に書かれておらず、読み取れない。新形（代替品）は B-N20FN（新形発売時期 平成9年〔1997年〕4月）。代替の B-N20FN は後継にしていない。三菱電機 FA「低圧開閉器 仕様から探す」の B-N20FN のページで、概要は「代表定格8A(b接点2極直列　DC2級　DC110V)　AC操作　主回路Ｂ接点　二種耐熱」、発売状況 生産終了（受注終了日 2018年03月・生産終了日 2018年04月）。生産終了品（代替機種）の電磁接触器の表の B-N20FN の行は受注終了日 2018/03/31・生産終了日 2018/04/30 で、代替品の欄が空。B-N20FN そのものも代替の無い生産終了品なので登録していない（D120 順番表7 の残り「代替品の欄が空の行」）。B-A20FN が B-N20FN と同じく主回路が b 接点の機種かは、990101 に書かれておらず読み取れない。旧形そのものの定格・補助接点・コイル電圧・外形はこの資料に無く（「５．」の表は形名の対応だけ）、三菱電機 FA「低圧開閉器 仕様から探す」に旧形の仕様ページも無いので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/990101/990101.pdf",
+        "srcNote": "三菱電機 セールスとサービス 990101「一種耐熱形旧形電磁接触器・電磁継電器 生産中止のお知らせ」（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/990101/990101.pdf） p.1「５．その他のMS－Kシリーズ二種耐熱形代替品」の表の行（種別 二種耐熱形電磁接触器、機種 常時励磁式 交流操作、新形(代替品) B-N20FN ｜ 生産中止機種 B-A20FN、新形発売時期 平成9年4月）（2026-12-29 に PDF のページの画像で読んだ）。B-N20FN は、仕様から探すの特長のページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=B-N20FN）の概要・発売状況・受注終了日・生産終了日と、生産終了品（代替機種）の電磁接触器の表（https://www.mitsubishielectric.co.jp/fa/products/dbdbsearch/SearchServlet.page?kisyu=/lvsw&category=discon&bunrui1=%E9%9B%BB%E7%A3%81%E6%8E%A5%E8%A7%A6%E5%99%A8）の行「B-N20FN｜2018/03/31｜2018/04/30｜（代替品の欄 空）｜1」（2026-12-29 に読んだ）。旧機種情報（https://www.mitsubishielectric.co.jp/fa/products/lvd/lvsw/ex/renew/close/lvsw_old/index.html）の電磁接触器の表に B-A20FN・B-N20FN の行は無い（2026-12-29 に確かめた）。",
+        "checkedAt": "2026-12-29"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
   }
 ]
