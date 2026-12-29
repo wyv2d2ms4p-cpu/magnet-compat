@@ -8678,7 +8678,7 @@
         "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LRD01?filename=Schneider+Electric_TeSys-Deca-overload-relays_LRD01.pdf、2026-12-29 に読んだ）の「Thermal protection adjustment range」0.1…0.16 A を整定電流調整範囲に、「Thermal overload class」Class 10A conforming to IEC 60947-4-1 をトリップクラス 10A にした（資料の綴りのまま。クラス10 とは別の区分として扱う）。保護方式 2E は、同データシートの「Product or component type」Differential thermal overload relay と「Phase failure sensitivity」Tripping current 130 % of Ir on two phase, the last one at 0（2相が整定電流の130%・残る1相が0 で動作する、という欠相の動作の記載）から読んだ。"
       }
     },
-    "note": "シュナイダーブランド TeSys D（TeSys Deca）シリーズのサーマルリレー（クラス10A・欠相保護付）。富士電機機器制御 Rep No. C23027 で LRD016 の代替品として載る。値はシュナイダーのデータシートから取った。主回路の端子は丸型圧着端子に対応しない（富士の資料の代替品の仕様の欄。データシートの Power circuit は screw clamp terminals）。適用接触器は、データシートの Product compatibility で LC1D09・LC1D12・LC1D18・LC1D25・LC1D32・LC1D38（取付先の接触器は登録していない）。富士の表の製品概要の欄は「D40A～D65A用ｻｰﾏﾙﾘﾚｰ(丸型圧着端子対応品)」で、データシートの適用接触器と合わない（どちらが正しいかは読み取れない）。"
+    "note": "シュナイダーブランド TeSys D（TeSys Deca）シリーズのサーマルリレー（クラス10A・欠相保護付）。富士電機機器制御 Rep No. C23027 で LRD016 の代替品として載る。値はシュナイダーのデータシートから取った。主回路の端子は丸型圧着端子に対応しない（富士の資料の代替品の仕様の欄。データシートの Power circuit は screw clamp terminals）。旧形 LRD016 の主回路は丸型圧着端子（そのデータシートの Power circuit: lugs-ring terminals）で、この型式の主回路は screw clamp terminals（データシートの記載は、電線を棒端子なし・棒端子付きで1本ずつ締める形だけで、丸型圧着端子の記載は無い）。丸型圧着端子はそのまま使えない。端末処理を確かめる。適用接触器は、データシートの Product compatibility で LC1D09・LC1D12・LC1D18・LC1D25・LC1D32・LC1D38（取付先の接触器は登録していない）。富士の表の製品概要の欄は「D40A～D65A用ｻｰﾏﾙﾘﾚｰ(丸型圧着端子対応品)」で、データシートの適用接触器と合わない（どちらが正しいかは読み取れない）。"
   },
   {
     "id": "SCHN-LRD026",
@@ -8746,7 +8746,7 @@
         "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LRD02?filename=Schneider+Electric_TeSys-Deca-overload-relays_LRD02.pdf、2026-12-29 に読んだ）の「Thermal protection adjustment range」0.16…0.25 A を整定電流調整範囲に、「Thermal overload class」Class 10A conforming to IEC 60947-4-1 をトリップクラス 10A にした（資料の綴りのまま。クラス10 とは別の区分として扱う）。保護方式 2E は、同データシートの「Product or component type」Differential thermal overload relay と「Phase failure sensitivity」Tripping current 130 % of Ir on two phase, the last one at 0（2相が整定電流の130%・残る1相が0 で動作する、という欠相の動作の記載）から読んだ。"
       }
     },
-    "note": "シュナイダーブランド TeSys D（TeSys Deca）シリーズのサーマルリレー（クラス10A・欠相保護付）。富士電機機器制御 Rep No. C23027 で LRD026 の代替品として載る。値はシュナイダーのデータシートから取った。富士の資料の代替品の仕様の欄は、この行には文が無い（データシートの Power circuit は screw clamp terminals）。適用接触器は、データシートの Product compatibility で LC1D09・LC1D12・LC1D18・LC1D25・LC1D32・LC1D38（取付先の接触器は登録していない）。富士の表の製品概要の欄は「D40A～D65A用ｻｰﾏﾙﾘﾚｰ(丸型圧着端子対応品)」で、データシートの適用接触器と合わない（どちらが正しいかは読み取れない）。"
+    "note": "シュナイダーブランド TeSys D（TeSys Deca）シリーズのサーマルリレー（クラス10A・欠相保護付）。富士電機機器制御 Rep No. C23027 で LRD026 の代替品として載る。値はシュナイダーのデータシートから取った。富士の資料の代替品の仕様の欄は、この行には文が無い（データシートの Power circuit は screw clamp terminals）。旧形 LRD026 の主回路は丸型圧着端子（そのデータシートの Power circuit: lugs-ring terminals）で、この型式の主回路は screw clamp terminals（データシートの記載は、電線を棒端子なし・棒端子付きで1本ずつ締める形だけで、丸型圧着端子の記載は無い）。丸型圧着端子はそのまま使えない。端末処理を確かめる。適用接触器は、データシートの Product compatibility で LC1D09・LC1D12・LC1D18・LC1D25・LC1D32・LC1D38（取付先の接触器は登録していない）。富士の表の製品概要の欄は「D40A～D65A用ｻｰﾏﾙﾘﾚｰ(丸型圧着端子対応品)」で、データシートの適用接触器と合わない（どちらが正しいかは読み取れない）。"
   },
   {
     "id": "SCHN-LRD056",
@@ -8814,7 +8814,7 @@
         "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LRD05?filename=Schneider+Electric_TeSys-Deca-overload-relays_LRD05.pdf、2026-12-29 に読んだ）の「Thermal protection adjustment range」0.63…1 A を整定電流調整範囲に、「Thermal overload class」Class 10A conforming to IEC 60947-4-1 をトリップクラス 10A にした（資料の綴りのまま。クラス10 とは別の区分として扱う）。保護方式 2E は、同データシートの「Product or component type」Differential thermal overload relay と「Phase failure sensitivity」Tripping current 130 % of Ir on two phase, the last one at 0（2相が整定電流の130%・残る1相が0 で動作する、という欠相の動作の記載）から読んだ。"
       }
     },
-    "note": "シュナイダーブランド TeSys D（TeSys Deca）シリーズのサーマルリレー（クラス10A・欠相保護付）。富士電機機器制御 Rep No. C23027 で LRD056 の代替品として載る。値はシュナイダーのデータシートから取った。富士の資料の代替品の仕様の欄は、この行には文が無い（データシートの Power circuit は screw clamp terminals）。適用接触器は、データシートの Product compatibility で LC1D09・LC1D12・LC1D18・LC1D25・LC1D32・LC1D38（取付先の接触器は登録していない）。富士の表の製品概要の欄は「D40A～D65A用ｻｰﾏﾙﾘﾚｰ(丸型圧着端子対応品)」で、データシートの適用接触器と合わない（どちらが正しいかは読み取れない）。"
+    "note": "シュナイダーブランド TeSys D（TeSys Deca）シリーズのサーマルリレー（クラス10A・欠相保護付）。富士電機機器制御 Rep No. C23027 で LRD056 の代替品として載る。値はシュナイダーのデータシートから取った。富士の資料の代替品の仕様の欄は、この行には文が無い（データシートの Power circuit は screw clamp terminals）。旧形 LRD056 の主回路は丸型圧着端子（そのデータシートの Power circuit: lugs-ring terminals）で、この型式の主回路は screw clamp terminals（データシートの記載は、電線を棒端子なし・棒端子付きで1本ずつ締める形だけで、丸型圧着端子の記載は無い）。丸型圧着端子はそのまま使えない。端末処理を確かめる。適用接触器は、データシートの Product compatibility で LC1D09・LC1D12・LC1D18・LC1D25・LC1D32・LC1D38（取付先の接触器は登録していない）。富士の表の製品概要の欄は「D40A～D65A用ｻｰﾏﾙﾘﾚｰ(丸型圧着端子対応品)」で、データシートの適用接触器と合わない（どちらが正しいかは読み取れない）。"
   },
   {
     "id": "SCHN-LRD3136",
@@ -8882,7 +8882,7 @@
         "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LRD313?filename=Schneider+Electric_TeSys-Deca-overload-relays_LRD313.pdf、2026-12-29 に読んだ）の「Thermal protection adjustment range」9…13 A を整定電流調整範囲に、「Thermal overload class」Class 10A conforming to IEC 60947-4-1 をトリップクラス 10A にした（資料の綴りのまま。クラス10 とは別の区分として扱う）。保護方式 2E は、同データシートの「Product or component type」Differential thermal overload relay と「Phase failure sensitivity」Tripping current 130 % of Ir on two phase, the last one at 0（2相が整定電流の130%・残る1相が0 で動作する、という欠相の動作の記載）から読んだ。"
       }
     },
-    "note": "シュナイダーブランド TeSys D（TeSys Deca）シリーズのサーマルリレー（クラス10A・欠相保護付）。富士電機機器制御 Rep No. C21001 で LRD3136 の代替品として載る。値はシュナイダーのデータシートから取った。主回路の端子は丸型圧着端子に対応しない（富士の資料の代替品の仕様の欄。データシートの Power circuit は EverLink BTR screw connectors）。適用接触器は、データシートの Product compatibility で LC1D40A・LC1D50A・LC1D65A（取付先の接触器は登録していない）。"
+    "note": "シュナイダーブランド TeSys D（TeSys Deca）シリーズのサーマルリレー（クラス10A・欠相保護付）。富士電機機器制御 Rep No. C21001 で LRD3136 の代替品として載る。値はシュナイダーのデータシートから取った。主回路の端子は丸型圧着端子に対応しない（富士の資料の代替品の仕様の欄。データシートの Power circuit は EverLink BTR screw connectors）。旧形 LRD3136 の主回路は丸型圧着端子（そのデータシートの Power circuit: lugs-ring terminals）で、この型式の主回路は EverLink BTR screw connectors（データシートの記載は、電線を棒端子なし・棒端子付きで1本ずつ締める形だけで、丸型圧着端子の記載は無い）。丸型圧着端子はそのまま使えない。端末処理を確かめる。適用接触器は、データシートの Product compatibility で LC1D40A・LC1D50A・LC1D65A（取付先の接触器は登録していない）。"
   },
   {
     "id": "SCHN-LRD3186",
@@ -8950,6 +8950,6 @@
         "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LRD318?filename=Schneider+Electric_TeSys-Deca-overload-relays_LRD318.pdf、2026-12-29 に読んだ）の「Thermal protection adjustment range」12…18 A を整定電流調整範囲に、「Thermal overload class」Class 10A conforming to IEC 60947-4-1 をトリップクラス 10A にした（資料の綴りのまま。クラス10 とは別の区分として扱う）。保護方式 2E は、同データシートの「Product or component type」Differential thermal overload relay と「Phase failure sensitivity」Tripping current 130 % of Ir on two phase, the last one at 0（2相が整定電流の130%・残る1相が0 で動作する、という欠相の動作の記載）から読んだ。"
       }
     },
-    "note": "シュナイダーブランド TeSys D（TeSys Deca）シリーズのサーマルリレー（クラス10A・欠相保護付）。富士電機機器制御 Rep No. C21001 で LRD3186 の代替品として載る。値はシュナイダーのデータシートから取った。主回路の端子は丸型圧着端子に対応しない（富士の資料の代替品の仕様の欄。データシートの Power circuit は EverLink BTR screw connectors）。適用接触器は、データシートの Product compatibility で LC1D40A・LC1D50A・LC1D65A（取付先の接触器は登録していない）。"
+    "note": "シュナイダーブランド TeSys D（TeSys Deca）シリーズのサーマルリレー（クラス10A・欠相保護付）。富士電機機器制御 Rep No. C21001 で LRD3186 の代替品として載る。値はシュナイダーのデータシートから取った。主回路の端子は丸型圧着端子に対応しない（富士の資料の代替品の仕様の欄。データシートの Power circuit は EverLink BTR screw connectors）。旧形 LRD3186 の主回路は丸型圧着端子（そのデータシートの Power circuit: lugs-ring terminals）で、この型式の主回路は EverLink BTR screw connectors（データシートの記載は、電線を棒端子なし・棒端子付きで1本ずつ締める形だけで、丸型圧着端子の記載は無い）。丸型圧着端子はそのまま使えない。端末処理を確かめる。適用接触器は、データシートの Product compatibility で LC1D40A・LC1D50A・LC1D65A（取付先の接触器は登録していない）。"
   }
 ]
