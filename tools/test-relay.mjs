@@ -19,6 +19,8 @@
  * - 接点のまかなえる式 `max(0, 基準a−候補a) + max(0, 基準b−候補b) + 基準c ≤ 候補c` の境界（基準の c は 7-3 で足した）
  * - 接点の構成まで同じなら上の段、違えば下の段（配線変更）で、やることに「配線を変える」が出る
  * - SH-4/G 2件の後継は SCH4XG（シリーズ単位）で、③にカードが出ない代わりに、取付穴と極性の問いが出る（7-3）
+ * - シュナイダー TeSys K の補助継電器 CA3KN□BD・CA4KN□BW3 の6件（D120 順番表45）の後継は、Rep No. C24002 の代替機種
+ *   富士 SKH4G・SKH4L と1本ずつ一致する（`TESYS_K_SUCCESSORS`。他社の品を後継にするのは追記2・45）。伏せ字の行から型式を作らない
  *
  * 実データに当たる組が無い性質（コイルだけが違う組・まかなえる組など）は、実データのレコードを写して1項目だけを
  * 変えたものを `gate`・`eligible` に直接渡して確かめる（登録〔store〕には入れない）。段の組み立てと並びを見る検査だけは、
@@ -141,6 +143,21 @@ const MIT_FN_IDS = fnPairs.map(([from]) => mitId(from));
  * ここに書くのは、確かめないまま後継を足したときに落とすため。
  */
 const MIT_SR80FK_ID = 'MIT-SR80FK';
+
+/**
+ * 富士電機機器制御 Rep No. C24002（2024年4月10日）添付資料1・4 の補助継電器の行のうち、電圧コードまで1件ずつ書かれた
+ * 直流操作形の6行（D120 順番表45。2026-12-29 に読んだ）。`旧形→代替機種` を表の順に書き写す。
+ * 交流操作形 CA2KN□■ → SKH4A-■□ の3行は電圧コードが伏せ字（■）なので、型式を作らない（D120 本文）。
+ * 旧形の maker は「シュナイダー」（追記44）。代替は別のメーカー（富士電機）の品だが、資料の代替機種なので後継にする（追記2・45）。
+ * ここに書き写すのは、表に無い対応（伏せ字の行から作った型式・別の電圧の SKH4）を足したとき・後継を付け替えたときに落とすため。
+ */
+const TESYS_K_SUCCESSORS = [
+  'CA3KN40BD→SKH4G-E40', 'CA3KN31BD→SKH4G-E31', 'CA3KN22BD→SKH4G-E22',
+  'CA4KN40BW3→SKH4L-E40', 'CA4KN31BW3→SKH4L-E31', 'CA4KN22BW3→SKH4L-E22',
+];
+const tesysKPairs = TESYS_K_SUCCESSORS.map((p) => p.split('→'));
+const TESYS_K_IDS = tesysKPairs.map(([from]) => `SCHN-${from}`);
+const SKH4_IDS = tesysKPairs.map(([, to]) => `FUJI-${to}`);
 
 /**
  * 富士電機機器制御 Rep No.C22020 p.2「HH63、HH64他社相当製品仕様一覧」（D120 順番表18。2026-12-18 に読んだ）。
@@ -293,8 +310,8 @@ const PANA_PLUGIN = PANA_PLUGIN_TABLES.flatMap((t) => t.poles.flatMap((pole) => 
 })))).filter((x) => x.model !== 'HJ2-L-DC12V'); // 先に PANA_IDS で登録した1件
 const PANA_PLUGIN_IDS = PANA_PLUGIN.map((x) => `PANA-${x.model}`);
 const WANT_IDS = [...FIRST_IDS, ...MIT_OLD_IDS, ...MIT_NEW_IDS, ...HH_IDS, ...IDEC_IDS, ...RN_IDS, ...RN_AUX_IDS, ...HH2_IDS, ...PANA_IDS, ...PANA_PLUGIN_IDS, ...MIT_SRK_IDS,
-  ...MIT_SRK10_IDS, ...MIT_SRK100_IDS, ...MIT_FN_IDS, MIT_SR80FK_ID];
-check(`登録は ${WANT_IDS.length} 件（D110 の4件・MM2XP-JE・三菱の旧形 ${MIT_OLD_IDS.length} 件・代替 ${MIT_NEW_IDS.length} 件・SR-K ${MIT_SRK_IDS.length} 件・SR-K10 系 ${MIT_SRK10_IDS.length} 件と代替 SR-K100 系 ${MIT_SRK100_IDS.length} 件・SR-K の二種耐熱形 ${MIT_FN_IDS.length} 件・一種耐熱形 SR-80FK 1件・富士 HH63/HH64 ${HH_IDS.length} 件・代替の IDEC RH ${IDEC_IDS.length} 件・富士 RN ${RN_IDS.length} 件・補助接点付 ${RN_AUX_IDS.length} 件・富士 HH22P/HH23P 特殊品 ${HH2_IDS.length} 件・パナソニック HC/HJ ${PANA_IDS.length} 件・HL/HJ/HG/HP ${PANA_PLUGIN_IDS.length} 件）で、id は宣言どおり（登録順）`,
+  ...MIT_SRK10_IDS, ...MIT_SRK100_IDS, ...MIT_FN_IDS, MIT_SR80FK_ID, ...TESYS_K_IDS, ...SKH4_IDS];
+check(`登録は ${WANT_IDS.length} 件（D110 の4件・MM2XP-JE・三菱の旧形 ${MIT_OLD_IDS.length} 件・代替 ${MIT_NEW_IDS.length} 件・SR-K ${MIT_SRK_IDS.length} 件・SR-K10 系 ${MIT_SRK10_IDS.length} 件と代替 SR-K100 系 ${MIT_SRK100_IDS.length} 件・SR-K の二種耐熱形 ${MIT_FN_IDS.length} 件・一種耐熱形 SR-80FK 1件・富士 HH63/HH64 ${HH_IDS.length} 件・代替の IDEC RH ${IDEC_IDS.length} 件・富士 RN ${RN_IDS.length} 件・補助接点付 ${RN_AUX_IDS.length} 件・富士 HH22P/HH23P 特殊品 ${HH2_IDS.length} 件・パナソニック HC/HJ ${PANA_IDS.length} 件・HL/HJ/HG/HP ${PANA_PLUGIN_IDS.length} 件・シュナイダー TeSys K ${TESYS_K_IDS.length} 件と代替の富士 SKH4 ${SKH4_IDS.length} 件）で、id は宣言どおり（登録順）`,
   JSON.stringify(all.map((d) => d.id)) === JSON.stringify(WANT_IDS),
   `宣言に無い: ${all.map((d) => d.id).filter((id) => !WANT_IDS.includes(id)).join('・')} ／ data に無い: ${WANT_IDS.filter((id) => !byId.has(id)).join('・')}`);
 check('5件がそろっている（以下の検査の前提）', !!(SH_4A && SH_2A2B && SCH4XG && MY4ZN && MM2XP));
@@ -329,7 +346,8 @@ check('5件がそろっている（以下の検査の前提）', !!(SH_4A && SH_
     return !contactsOf(d) || typeof s.coilVoltage !== 'string' || !s.coilVoltage || mounts !== 1;
   });
   check(`型式単位の ${single.length} 件（MM2XP-JE・富士 HH22P/HH23P 特殊品・パナソニック HC/HJ/HL/HG/HP を除く）はすべて、接点の数 a・b・c（整数）・コイルの表記・取付の形（適用ソケットか取付穴のどちらか一方）を持つ`,
-    single.length === 3 + HH_IDS.length + IDEC_IDS.length + RN_IDS.length + RN_AUX_IDS.length && bad.length === 0, bad.map((d) => d.model).join('・'));
+    single.length === 3 + HH_IDS.length + IDEC_IDS.length + RN_IDS.length + RN_AUX_IDS.length + TESYS_K_IDS.length + SKH4_IDS.length
+      && bad.length === 0, bad.map((d) => d.model).join('・'));
   const series = all.filter(isSeriesScope);
   // 三菱の SR 系は、形名だけではコイル電圧と接点の構成が決まらない（仕様ページの接点構成が複数・コイル電圧の記載なし）ので
   // シリーズ単位。SCH4XG と同じく、決まらない値（接点の構成・コイル電圧・取付）を持たせない
@@ -490,6 +508,58 @@ check('5件がそろっている（以下の検査の前提）', !!(SH_4A && SH_
       && fk.evidence?.model?.srcUrl === P990 && fk.evidence?.specs?.srcUrl === P990
       && !all.some((d) => d.model === 'SR-N4FK'),
     JSON.stringify(fk && { successorId: fk.successorId, discontinued: fk.discontinued }));
+}
+
+{
+  /*
+   * シュナイダー TeSys K の補助継電器と代替の富士 SKH4（D120 順番表45・追記2・44・45）。向きは2つ見る：宣言 → data と、
+   * data → 宣言（シュナイダーのリレー・SKH4 を後継に持つリレーで宣言に無いものを足すと落ちる）。
+   * 形式の記号（40・31・22）と接点の構成、BD・BW3 と E（どちらも DC24V）を照合するのは、表の行を1つずらして写したときに止めるため。
+   * 後継は条件を問わず候補に出る（gate）ので、コイルと接点の違う形式を後継に書くと、そのまま誤発注になる。
+   */
+  const want = { '40': '400', '31': '310', '22': '220' };
+  const bad = tesysKPairs.filter(([from, to]) => {
+    const o = byId.get(`SCHN-${from}`);
+    const s = byId.get(`FUJI-${to}`);
+    const ko = contactsOf(o);
+    const ks = contactsOf(s);
+    return !o || !s || o.model !== from || s.model !== to || o.maker !== 'シュナイダー' || s.maker !== '富士電機'
+      || o.discontinued !== true || o.successorId !== s.id || 'discontinued' in s || 'successorId' in s
+      || isSeriesScope(o) || isSeriesScope(s) || !ko || !ks
+      || `${ko.a}${ko.b}${ko.c}` !== want[from.slice(5, 7)] || `${ks.a}${ks.b}${ks.c}` !== want[to.slice(-2)]
+      || o.specs.coilVoltage !== 'DC24V' || !sameCoil(o, s) || !/^SKH4[GL]-E\d\d$/.test(to)
+      || (from.startsWith('CA3KN') ? !from.endsWith('BD') || !to.startsWith('SKH4G') : !from.endsWith('BW3') || !to.startsWith('SKH4L'));
+  });
+  const schn = all.filter((d) => d.maker === 'シュナイダー');
+  const skh4 = new Set(SKH4_IDS);
+  const undeclared = all.filter((d) => (d.maker === 'シュナイダー' || skh4.has(d.successorId))
+    && !TESYS_K_SUCCESSORS.includes(`${d.model}→${byId.get(d.successorId)?.model}`));
+  const masked = all.filter((d) => /^CA2K|■|□/.test(d.model) && d.maker === 'シュナイダー');
+  check(`シュナイダー TeSys K の補助継電器 ${TESYS_K_IDS.length} 件（Rep No. C24002 添付資料1・4 の、電圧コードまで書かれた直流操作形の行）は生産終了で、後継は表の代替機種 SKH4G・SKH4L（現行品・印なし）。形式の記号と接点の構成・コイル DC24V が一致し、宣言に無いシュナイダーのリレー・伏せ字の行（CA2KN□■）から作った型式は 0 件`,
+    TESYS_K_IDS.length === 6 && bad.length === 0 && schn.length === TESYS_K_IDS.length && undeclared.length === 0 && masked.length === 0,
+    `食い違い: ${bad.map((p) => p.join('→')).join('・')} ／ 宣言に無い: ${undeclared.map((d) => d.model).join('・')}`);
+  const noNote = TESYS_K_IDS.map((id) => byId.get(id)).filter((d) => !d?.note.includes('Rep No. C24002')
+    || !d.note.includes('販売終了時期 2024年9月末日') || !d.note.includes('ラストオーダ 2024年7月末日') || !d.note.includes('補用品なし')
+    || !d.note.includes('別のメーカー（富士電機）') || !d.note.includes('そのままの穴では付かない'));
+  check('シュナイダー TeSys K の note に、資料番号・販売終了時期・ラストオーダ・補用品なし、後継が別のメーカーの品であること、取付穴が代替と違うことがある',
+    noNote.length === 0, noNote.map((d) => d?.model).join('・'));
+  // 出典はメーカー公式だけ（D120）。旧形の型式・仕様は富士の販売終了の資料、外形はシュナイダーのデータシート、代替は富士の製品ページとカタログ
+  const FUJI_PDF = 'https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_APR_C24002.pdf';
+  const srcBad = [...TESYS_K_IDS, ...SKH4_IDS].map((id) => byId.get(id)).filter((d) => !d
+    || ['model', 'dims', 'specs'].some((k) => d.evidence?.[k]?.state !== 'verified')
+    || (d.maker === 'シュナイダー'
+      ? d.evidence.model.srcUrl !== FUJI_PDF || d.evidence.specs.srcUrl !== FUJI_PDF
+        || !String(d.evidence.dims.srcUrl).startsWith(`https://www.se.com/jp/ja/product/download-pdf/${d.model}?`)
+      : !String(d.evidence.model.srcUrl).startsWith('https://www.fujielectric.co.jp/products/magnetic_contactor/sk/skh4')
+        || ['dims', 'specs'].some((k) => !String(d.evidence[k].srcUrl).startsWith('https://felib.fujielectric.co.jp/'))));
+  check('シュナイダー TeSys K と富士 SKH4 の型式・外形・仕様の根拠は verified で、出典は富士電機・シュナイダーの公式サイト（旧形は Rep No. C24002 とシュナイダーのデータシート、代替は富士の製品ページとカタログ）',
+    srcBad.length === 0, srcBad.map((d) => d?.model).join('・'));
+  // 取付穴が違う（35×50 と 35×40）ので、旧形と代替は後継としてだけ結ばれ、互いの「すべて一致」には出ない
+  const holeCross = tesysKPairs.filter(([from, to]) => sameMounting(byId.get(`SCHN-${from}`), byId.get(`FUJI-${to}`)));
+  check('シュナイダー TeSys K（取付穴 35×50）と富士 SKH4（35×40）は取付穴に共通が無く、取付の形が同じとはみなさない',
+    holeCross.length === 0 && TESYS_K_IDS.every((id) => JSON.stringify(byId.get(id).specs.mountHolePatterns) === '["35×50"]')
+      && SKH4_IDS.every((id) => JSON.stringify(byId.get(id).specs.mountHolePatterns) === '["35×40"]'),
+    holeCross.map((p) => p.join('→')).join('・'));
 }
 
 {
@@ -680,12 +750,15 @@ const edges = { successor: [], exact: [], classMatch: [], rework: [] };
 for (const m of all) for (const t of Object.keys(edges)) for (const c of tiersById.get(m.id)[t]) edges[t].push(`${m.model}→${c.model}`);
 
 /**
- * 段の本数（実データ）。出るのは富士 HH と IDEC RH、富士 RN40 の補助接点なし → 補助接点付だけ：
- * - 後継 … HH63・HH64 の各形式 → IDEC RH（型式単位なのでカードになる）
+ * 段の本数（実データ）。出るのは富士 HH と IDEC RH、富士 RN40 の補助接点なし → 補助接点付、シュナイダー TeSys K と富士 SKH4 だけ：
+ * - 後継 … HH63・HH64 の各形式 → IDEC RH（型式単位なのでカードになる）、TeSys K の CA3KN・CA4KN → 富士 SKH4G・SKH4L（D120 順番表45）
  * - すべて一致 … 同じコイル・同じ極数の、標準形と表示灯付（HH63P と HH63P-L、RH3B-UW と RH3B-ULW など）。両向き
  * - すべて一致 … RN40 の補助接点なし → 主接点とコイルが同じ補助接点付（D120 追記21）。片向きだけ（補助接点を持つ基準機に、
  *   登録の無い型式は出さない）。補助接点付どうしは、主接点・コイル・補助接点がすべて同じ型式がほかに無いので出ない
+ * - すべて一致 … 接点の構成が同じ、標準コイルと低消費コイルの組（CA3KN と CA4KN、SKH4G と SKH4L）。両向き。
+ *   どれもコイル DC24V・取付穴が同じで、消費電力の違いは比べる項目に無い（note に書いた）
  * HH と RH は適用ソケットに共通が無いので、後継のほかの組は出ない。RN は c 接点が無く、RN25 と RN40 は取付穴が違うので出ない。
+ * TeSys K（35×50）と SKH4（35×40）は取付穴が違うので、後継のほかの組は出ない。
  * 残りが 0 本になる理由：
  * - SH-4/G の 4a と 2a2b は、どちらも c 接点を持たず、互いの b・a をまかなえない（下の検査）
  * - MY4ZN DC24 はソケット形で、SH-4/G は取付穴形（取付の形が違う）
@@ -711,9 +784,14 @@ const lampPairs = [...hhPairs.map(([from]) => from), ...hhPairs.map(([, to]) => 
   .map((m) => [m.replace('P-L ', 'P ').replace('-ULW', '-UW'), m]);
 const wantExact = lampPairs.flatMap(([x, y]) => [`${x}→${y}`, `${y}→${x}`]);
 const wantAux = rnAuxPairs.map(([from]) => `${from.slice(0, -2)}→${from}`);
+// 標準コイルと低消費コイルの組も、宣言の形式から作る（CA3KN□BD と CA4KN□BW3、SKH4G-E□ と SKH4L-E□）
+const coilPairs = tesysKPairs.filter(([from]) => from.startsWith('CA3KN'))
+  .flatMap(([from, to]) => [[from, from.replace('CA3KN', 'CA4KN').replace(/BD$/, 'BW3')], [to, to.replace('SKH4G', 'SKH4L')]]);
+const wantCoil = coilPairs.flatMap(([x, y]) => [`${x}→${y}`, `${y}→${x}`]);
 const sameSet = (x, y) => JSON.stringify([...x].sort()) === JSON.stringify([...y].sort());
-check(`実データの段は、後継 ${FUJI_HH_SUCCESSORS.length}本（富士 HH → IDEC RH）・すべて一致 ${wantExact.length + wantAux.length}本（標準形と表示灯付の組の両向き ${wantExact.length}本・RN40 の補助接点なし → 補助接点付 ${wantAux.length}本）・分類一致 0本・配線変更 0本`,
-  wantExact.length === 24 && wantAux.length === 18 && sameSet(edges.successor, FUJI_HH_SUCCESSORS) && sameSet(edges.exact, [...wantExact, ...wantAux])
+check(`実データの段は、後継 ${FUJI_HH_SUCCESSORS.length + TESYS_K_SUCCESSORS.length}本（富士 HH → IDEC RH ${FUJI_HH_SUCCESSORS.length}本・TeSys K → 富士 SKH4 ${TESYS_K_SUCCESSORS.length}本）・すべて一致 ${wantExact.length + wantAux.length + wantCoil.length}本（標準形と表示灯付の組の両向き ${wantExact.length}本・RN40 の補助接点なし → 補助接点付 ${wantAux.length}本・標準コイルと低消費コイルの組の両向き ${wantCoil.length}本）・分類一致 0本・配線変更 0本`,
+  wantExact.length === 24 && wantAux.length === 18 && wantCoil.length === 12
+    && sameSet(edges.successor, [...FUJI_HH_SUCCESSORS, ...TESYS_K_SUCCESSORS]) && sameSet(edges.exact, [...wantExact, ...wantAux, ...wantCoil])
     && edges.classMatch.length === 0 && edges.rework.length === 0,
   Object.entries(edges).map(([k, v]) => `${k} ${v.length}（${v.join('・')}）`).join(' / '));
 

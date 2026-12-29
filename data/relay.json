@@ -42127,5 +42127,641 @@
         "checkedAt": "2026-12-28"
       }
     }
+  },
+  {
+    "id": "SCHN-CA3KN40BD",
+    "category": "relay",
+    "maker": "シュナイダー",
+    "model": "CA3KN40BD",
+    "series": "TeSys Kシリーズ 補助継電器",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SKH4G-E40",
+    "note": "シュナイダーブランドの TeSys K シリーズ 補助継電器（直流操作形（標準）、コイル DC24V、接点 4a）。富士電機機器制御が扱っていた品で、出典は富士電機機器制御の販売終了の資料（Rep No. C24002）とシュナイダーの製品ページ・データシート。Rep No. C24002（2024年4月10日）「【シュナイダーブランド】開閉機器 TeSys Kシリーズ 販売終了のお知らせ」で販売終了：販売終了時期 2024年9月末日、ラストオーダ 2024年7月末日、補用品なし（「補用品はございません」）。販売終了は富士電機機器制御での販売のことで、シュナイダー自身の製品ページに販売終了の表示があるかは読み取れなかった。後継は同資料の代替機種 SKH4G-E40（添付資料1・4の 4a の行）。旧形のメーカー（シュナイダー）とは別のメーカー（富士電機）の SK シリーズの品で、資料の注記は「代替品は仕様が異なるものがあります。使用前に必ずカタログ等にて性能・仕様をご確認ください」。資料の比較表（添付資料4）で読める違い：消費電力は CA3KN40BD が投入時・保持時とも 3W、SKH4G-E40 は 2.4W。外形は 45×58×57.5（幅×縦×奥行）から 45×48×49 mm に小さくなる。接点の定格（AC-15・DC-13）は値が違う（例：AC-15 440V 2A → 1A、DC-13 24V 5A → 2A）。機械的耐久性は 2000万回 → 1000万回。取付穴は、シュナイダーの操作説明シートの 50×35 mm（4×Ø4）を盤の向き（幅 45・高さ 58）に直して 35×50 とした。SKH4G-E40 の取付穴は 35×40（2-M4、対角の2ヵ所）なので、そのままの穴では付かない。外形の奥行きはシュナイダーのデータシートの 57 mm で、富士電機の資料の比較表は 57.5 mm。コイル端子の極性の表示は、確かめた資料に記載が無いので登録していない（データシートの Coil technology は「Built-in bidirectional peak limiting diode suppressor」）。",
+    "dims": {
+      "w": 45,
+      "h": 58,
+      "d": 57
+    },
+    "specs": {
+      "contacts": {
+        "a": 4,
+        "b": 0,
+        "c": 0
+      },
+      "coilVoltage": "DC24V",
+      "mountHolePatterns": [
+        "35×50"
+      ],
+      "contactRating": [
+        "開放熱電流 10A",
+        "AC-15（コイル負荷）24V 2A・110V 2A・220V 2A・440V 2A",
+        "DC-13（コイル負荷）24V 5A・110V 0.5A・220V 0.2A・440V 0.1A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_APR_C24002.pdf",
+        "srcNote": "富士電機機器制御 Rep No. C24002（2024年4月10日）「【シュナイダーブランド】開閉機器 TeSys Kシリーズ 販売終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_APR_C24002.pdf）の添付資料1「販売終了機種一覧」（PDF p.2）の補助継電器 直流操作形(標準 DC24V) の行「CA3KN40BD → SKH4G-E40」と、添付資料4「販売終了機種 仕様比較(補助継電器)」（PDF p.5）の形式の欄（4a：CA3KN40BD／SKH4G-E40）。マスク表記（■）の無い、1件ずつ書かれた行。表紙（PDF p.1）に販売終了時期 2024年9月末日・ラストオーダ対応 2024年7月末日・補用品なし。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-29 に読んだ）の行 number 3708「シュナイダーブランド開閉機器 TeSys Kシリーズ 販売終了｜発表時期 2024/04｜終了時期 2024/09｜Rep No. C24002」の関連資料がこの PDF。シュナイダーの製品ページ（https://www.se.com/jp/ja/product/CA3KN40BD/）の名称「control relay, TeSys K, 4P(...), 690V, 24V DC ...」でも形式を確かめた。",
+        "checkedAt": "2026-12-29"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/jp/ja/product/download-pdf/CA3KN40BD?filename=Schneider+Electric_TeSys-k-d-SK-auxiliary-contactors_CA3KN40BD.pdf",
+        "srcNote": "シュナイダーの製品データシート CA3KN40BD（製品ページからダウンロードしたもの。2026-12-29 付）p.2：高さ 58 mm・幅 45 mm・奥行き 57 mm。富士電機機器制御 Rep No. C24002 添付資料4（PDF p.5）の外形寸法は 45 x 58 x 57.5（幅 x 縦 x 奥行）で、奥行きだけ 0.5 mm 違う。メーカーのデータシートの値を採った。",
+        "checkedAt": "2026-12-29"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_APR_C24002.pdf",
+        "srcNote": "接点構成 4a・コイル DC24V・接点の定格（開放熱電流 10A、AC-15・DC-13 の 24V・110V・220V・440V）は Rep No. C24002 添付資料4（PDF p.5。https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_APR_C24002.pdf）の CA3KN の列。シュナイダーの製品データシート（https://www.se.com/jp/ja/product/download-pdf/CA3KN40BD?filename=Schneider+Electric_TeSys-k-d-SK-auxiliary-contactors_CA3KN40BD.pdf）p.1 の極接点組成「4 NO」・制御回路タイプ「DC standard」・制御回路電圧「24 V DC」・開放熱電流「10 A (at 50 °C)」とも合う。取付穴はシュナイダーの操作説明シート W9 1378085 0511 A16（03-2023。https://download.se.com/files?p_enDocType=Instruction+sheet&p_Doc_Ref=1378085_01A55。表題は LC1K●● で、CA3KN40BD の製品ページの「操作説明シート」から開くもの）の取付穴の図「50 / 1.97 in」「35 / 1.38 in」「4 x Ø 4 mm」。図に本体の向きが無いので、50 mm は本体の幅 45 mm に入らないことから高さの向きと読み、幅×高さで 35×50 と書いた。",
+        "checkedAt": "2026-12-29"
+      }
+    }
+  },
+  {
+    "id": "SCHN-CA3KN31BD",
+    "category": "relay",
+    "maker": "シュナイダー",
+    "model": "CA3KN31BD",
+    "series": "TeSys Kシリーズ 補助継電器",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SKH4G-E31",
+    "note": "シュナイダーブランドの TeSys K シリーズ 補助継電器（直流操作形（標準）、コイル DC24V、接点 3a1b）。富士電機機器制御が扱っていた品で、出典は富士電機機器制御の販売終了の資料（Rep No. C24002）とシュナイダーの製品ページ・データシート。Rep No. C24002（2024年4月10日）「【シュナイダーブランド】開閉機器 TeSys Kシリーズ 販売終了のお知らせ」で販売終了：販売終了時期 2024年9月末日、ラストオーダ 2024年7月末日、補用品なし（「補用品はございません」）。販売終了は富士電機機器制御での販売のことで、シュナイダー自身の製品ページに販売終了の表示があるかは読み取れなかった。後継は同資料の代替機種 SKH4G-E31（添付資料1・4の 3a1b の行）。旧形のメーカー（シュナイダー）とは別のメーカー（富士電機）の SK シリーズの品で、資料の注記は「代替品は仕様が異なるものがあります。使用前に必ずカタログ等にて性能・仕様をご確認ください」。資料の比較表（添付資料4）で読める違い：消費電力は CA3KN31BD が投入時・保持時とも 3W、SKH4G-E31 は 2.4W。外形は 45×58×57.5（幅×縦×奥行）から 45×48×49 mm に小さくなる。接点の定格（AC-15・DC-13）は値が違う（例：AC-15 440V 2A → 1A、DC-13 24V 5A → 2A）。機械的耐久性は 2000万回 → 1000万回。取付穴は、シュナイダーの操作説明シートの 50×35 mm（4×Ø4）を盤の向き（幅 45・高さ 58）に直して 35×50 とした。SKH4G-E31 の取付穴は 35×40（2-M4、対角の2ヵ所）なので、そのままの穴では付かない。外形の奥行きはシュナイダーのデータシートの 57 mm で、富士電機の資料の比較表は 57.5 mm。コイル端子の極性の表示は、確かめた資料に記載が無いので登録していない（データシートの Coil technology は「Built-in bidirectional peak limiting diode suppressor」）。",
+    "dims": {
+      "w": 45,
+      "h": 58,
+      "d": 57
+    },
+    "specs": {
+      "contacts": {
+        "a": 3,
+        "b": 1,
+        "c": 0
+      },
+      "coilVoltage": "DC24V",
+      "mountHolePatterns": [
+        "35×50"
+      ],
+      "contactRating": [
+        "開放熱電流 10A",
+        "AC-15（コイル負荷）24V 2A・110V 2A・220V 2A・440V 2A",
+        "DC-13（コイル負荷）24V 5A・110V 0.5A・220V 0.2A・440V 0.1A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_APR_C24002.pdf",
+        "srcNote": "富士電機機器制御 Rep No. C24002（2024年4月10日）「【シュナイダーブランド】開閉機器 TeSys Kシリーズ 販売終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_APR_C24002.pdf）の添付資料1「販売終了機種一覧」（PDF p.2）の補助継電器 直流操作形(標準 DC24V) の行「CA3KN31BD → SKH4G-E31」と、添付資料4「販売終了機種 仕様比較(補助継電器)」（PDF p.5）の形式の欄（3a1b：CA3KN31BD／SKH4G-E31）。マスク表記（■）の無い、1件ずつ書かれた行。表紙（PDF p.1）に販売終了時期 2024年9月末日・ラストオーダ対応 2024年7月末日・補用品なし。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-29 に読んだ）の行 number 3708「シュナイダーブランド開閉機器 TeSys Kシリーズ 販売終了｜発表時期 2024/04｜終了時期 2024/09｜Rep No. C24002」の関連資料がこの PDF。シュナイダーの製品ページ（https://www.se.com/jp/ja/product/CA3KN31BD/）の名称「control relay, TeSys K, 4P(...), 690V, 24V DC ...」でも形式を確かめた。",
+        "checkedAt": "2026-12-29"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/jp/ja/product/download-pdf/CA3KN31BD?filename=Schneider+Electric_TeSys-k-d-SK-auxiliary-contactors_CA3KN31BD.pdf",
+        "srcNote": "シュナイダーの製品データシート CA3KN31BD（製品ページからダウンロードしたもの。2026-12-29 付）p.2：高さ 58 mm・幅 45 mm・奥行き 57 mm。富士電機機器制御 Rep No. C24002 添付資料4（PDF p.5）の外形寸法は 45 x 58 x 57.5（幅 x 縦 x 奥行）で、奥行きだけ 0.5 mm 違う。メーカーのデータシートの値を採った。",
+        "checkedAt": "2026-12-29"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_APR_C24002.pdf",
+        "srcNote": "接点構成 3a1b・コイル DC24V・接点の定格（開放熱電流 10A、AC-15・DC-13 の 24V・110V・220V・440V）は Rep No. C24002 添付資料4（PDF p.5。https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_APR_C24002.pdf）の CA3KN の列。シュナイダーの製品データシート（https://www.se.com/jp/ja/product/download-pdf/CA3KN31BD?filename=Schneider+Electric_TeSys-k-d-SK-auxiliary-contactors_CA3KN31BD.pdf）p.1 の極接点組成「3 NO + 1 NC」・制御回路タイプ「DC standard」・制御回路電圧「24 V DC」・開放熱電流「10 A (at 50 °C)」とも合う。取付穴はシュナイダーの操作説明シート W9 1378085 0511 A16（03-2023。https://download.se.com/files?p_enDocType=Instruction+sheet&p_Doc_Ref=1378085_01A55。表題は LC1K●● で、CA3KN31BD の製品ページの「操作説明シート」から開くもの）の取付穴の図「50 / 1.97 in」「35 / 1.38 in」「4 x Ø 4 mm」。図に本体の向きが無いので、50 mm は本体の幅 45 mm に入らないことから高さの向きと読み、幅×高さで 35×50 と書いた。",
+        "checkedAt": "2026-12-29"
+      }
+    }
+  },
+  {
+    "id": "SCHN-CA3KN22BD",
+    "category": "relay",
+    "maker": "シュナイダー",
+    "model": "CA3KN22BD",
+    "series": "TeSys Kシリーズ 補助継電器",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SKH4G-E22",
+    "note": "シュナイダーブランドの TeSys K シリーズ 補助継電器（直流操作形（標準）、コイル DC24V、接点 2a2b）。富士電機機器制御が扱っていた品で、出典は富士電機機器制御の販売終了の資料（Rep No. C24002）とシュナイダーの製品ページ・データシート。Rep No. C24002（2024年4月10日）「【シュナイダーブランド】開閉機器 TeSys Kシリーズ 販売終了のお知らせ」で販売終了：販売終了時期 2024年9月末日、ラストオーダ 2024年7月末日、補用品なし（「補用品はございません」）。販売終了は富士電機機器制御での販売のことで、シュナイダー自身の製品ページに販売終了の表示があるかは読み取れなかった。後継は同資料の代替機種 SKH4G-E22（添付資料1・4の 2a2b の行）。旧形のメーカー（シュナイダー）とは別のメーカー（富士電機）の SK シリーズの品で、資料の注記は「代替品は仕様が異なるものがあります。使用前に必ずカタログ等にて性能・仕様をご確認ください」。資料の比較表（添付資料4）で読める違い：消費電力は CA3KN22BD が投入時・保持時とも 3W、SKH4G-E22 は 2.4W。外形は 45×58×57.5（幅×縦×奥行）から 45×48×49 mm に小さくなる。接点の定格（AC-15・DC-13）は値が違う（例：AC-15 440V 2A → 1A、DC-13 24V 5A → 2A）。機械的耐久性は 2000万回 → 1000万回。取付穴は、シュナイダーの操作説明シートの 50×35 mm（4×Ø4）を盤の向き（幅 45・高さ 58）に直して 35×50 とした。SKH4G-E22 の取付穴は 35×40（2-M4、対角の2ヵ所）なので、そのままの穴では付かない。外形の奥行きはシュナイダーのデータシートの 57 mm で、富士電機の資料の比較表は 57.5 mm。コイル端子の極性の表示は、確かめた資料に記載が無いので登録していない（データシートの Coil technology は「Built-in bidirectional peak limiting diode suppressor」）。",
+    "dims": {
+      "w": 45,
+      "h": 58,
+      "d": 57
+    },
+    "specs": {
+      "contacts": {
+        "a": 2,
+        "b": 2,
+        "c": 0
+      },
+      "coilVoltage": "DC24V",
+      "mountHolePatterns": [
+        "35×50"
+      ],
+      "contactRating": [
+        "開放熱電流 10A",
+        "AC-15（コイル負荷）24V 2A・110V 2A・220V 2A・440V 2A",
+        "DC-13（コイル負荷）24V 5A・110V 0.5A・220V 0.2A・440V 0.1A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_APR_C24002.pdf",
+        "srcNote": "富士電機機器制御 Rep No. C24002（2024年4月10日）「【シュナイダーブランド】開閉機器 TeSys Kシリーズ 販売終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_APR_C24002.pdf）の添付資料1「販売終了機種一覧」（PDF p.2）の補助継電器 直流操作形(標準 DC24V) の行「CA3KN22BD → SKH4G-E22」と、添付資料4「販売終了機種 仕様比較(補助継電器)」（PDF p.5）の形式の欄（2a2b：CA3KN22BD／SKH4G-E22）。マスク表記（■）の無い、1件ずつ書かれた行。表紙（PDF p.1）に販売終了時期 2024年9月末日・ラストオーダ対応 2024年7月末日・補用品なし。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-29 に読んだ）の行 number 3708「シュナイダーブランド開閉機器 TeSys Kシリーズ 販売終了｜発表時期 2024/04｜終了時期 2024/09｜Rep No. C24002」の関連資料がこの PDF。シュナイダーの製品ページ（https://www.se.com/jp/ja/product/CA3KN22BD/）の名称「control relay, TeSys K, 4P(...), 690V, 24V DC ...」でも形式を確かめた。",
+        "checkedAt": "2026-12-29"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/jp/ja/product/download-pdf/CA3KN22BD?filename=Schneider+Electric_TeSys-k-d-SK-auxiliary-contactors_CA3KN22BD.pdf",
+        "srcNote": "シュナイダーの製品データシート CA3KN22BD（製品ページからダウンロードしたもの。2026-12-29 付）p.2：高さ 58 mm・幅 45 mm・奥行き 57 mm。富士電機機器制御 Rep No. C24002 添付資料4（PDF p.5）の外形寸法は 45 x 58 x 57.5（幅 x 縦 x 奥行）で、奥行きだけ 0.5 mm 違う。メーカーのデータシートの値を採った。",
+        "checkedAt": "2026-12-29"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_APR_C24002.pdf",
+        "srcNote": "接点構成 2a2b・コイル DC24V・接点の定格（開放熱電流 10A、AC-15・DC-13 の 24V・110V・220V・440V）は Rep No. C24002 添付資料4（PDF p.5。https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_APR_C24002.pdf）の CA3KN の列。シュナイダーの製品データシート（https://www.se.com/jp/ja/product/download-pdf/CA3KN22BD?filename=Schneider+Electric_TeSys-k-d-SK-auxiliary-contactors_CA3KN22BD.pdf）p.1 の極接点組成「2 NO + 2 NC」・制御回路タイプ「DC standard」・制御回路電圧「24 V DC」・開放熱電流「10 A (at 50 °C)」とも合う。取付穴はシュナイダーの操作説明シート W9 1378085 0511 A16（03-2023。https://download.se.com/files?p_enDocType=Instruction+sheet&p_Doc_Ref=1378085_01A55。表題は LC1K●● で、CA3KN22BD の製品ページの「操作説明シート」から開くもの）の取付穴の図「50 / 1.97 in」「35 / 1.38 in」「4 x Ø 4 mm」。図に本体の向きが無いので、50 mm は本体の幅 45 mm に入らないことから高さの向きと読み、幅×高さで 35×50 と書いた。",
+        "checkedAt": "2026-12-29"
+      }
+    }
+  },
+  {
+    "id": "SCHN-CA4KN40BW3",
+    "category": "relay",
+    "maker": "シュナイダー",
+    "model": "CA4KN40BW3",
+    "series": "TeSys Kシリーズ 補助継電器",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SKH4L-E40",
+    "note": "シュナイダーブランドの TeSys K シリーズ 補助継電器（直流操作形（低消費）、コイル DC24V、接点 4a）。富士電機機器制御が扱っていた品で、出典は富士電機機器制御の販売終了の資料（Rep No. C24002）とシュナイダーの製品ページ・データシート。Rep No. C24002（2024年4月10日）「【シュナイダーブランド】開閉機器 TeSys Kシリーズ 販売終了のお知らせ」で販売終了：販売終了時期 2024年9月末日、ラストオーダ 2024年7月末日、補用品なし（「補用品はございません」）。販売終了は富士電機機器制御での販売のことで、シュナイダー自身の製品ページに販売終了の表示があるかは読み取れなかった。後継は同資料の代替機種 SKH4L-E40（添付資料1・4の 4a の行）。旧形のメーカー（シュナイダー）とは別のメーカー（富士電機）の SK シリーズの品で、資料の注記は「代替品は仕様が異なるものがあります。使用前に必ずカタログ等にて性能・仕様をご確認ください」。資料の比較表（添付資料4）で読める違い：消費電力は CA4KN40BW3 が投入時・保持時とも 1.8W、SKH4L-E40 は 1.2W。外形は 45×58×57.5（幅×縦×奥行）から 45×48×49 mm に小さくなる。接点の定格（AC-15・DC-13）は値が違う（例：AC-15 440V 2A → 1A、DC-13 24V 5A → 2A）。機械的耐久性は 3000万回 → 1000万回。取付穴は、シュナイダーの操作説明シートの 50×35 mm（4×Ø4）を盤の向き（幅 45・高さ 58）に直して 35×50 とした。SKH4L-E40 の取付穴は 35×40（2-M4、対角の2ヵ所）なので、そのままの穴では付かない。外形の奥行きはシュナイダーのデータシートの 57 mm で、富士電機の資料の比較表は 57.5 mm。コイル端子の極性の表示は、確かめた資料に記載が無いので登録していない（データシートの Coil technology は「Built-in bidirectional peak limiting diode suppressor」）。",
+    "dims": {
+      "w": 45,
+      "h": 58,
+      "d": 57
+    },
+    "specs": {
+      "contacts": {
+        "a": 4,
+        "b": 0,
+        "c": 0
+      },
+      "coilVoltage": "DC24V",
+      "mountHolePatterns": [
+        "35×50"
+      ],
+      "contactRating": [
+        "開放熱電流 10A",
+        "AC-15（コイル負荷）24V 2A・110V 2A・220V 2A・440V 2A",
+        "DC-13（コイル負荷）24V 5A・110V 0.5A・220V 0.2A・440V 0.1A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_APR_C24002.pdf",
+        "srcNote": "富士電機機器制御 Rep No. C24002（2024年4月10日）「【シュナイダーブランド】開閉機器 TeSys Kシリーズ 販売終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_APR_C24002.pdf）の添付資料1「販売終了機種一覧」（PDF p.2）の補助継電器 直流操作形(低消費 DC24V) の行「CA4KN40BW3 → SKH4L-E40」と、添付資料4「販売終了機種 仕様比較(補助継電器)」（PDF p.5）の形式の欄（4a：CA4KN40BW3／SKH4L-E40）。マスク表記（■）の無い、1件ずつ書かれた行。表紙（PDF p.1）に販売終了時期 2024年9月末日・ラストオーダ対応 2024年7月末日・補用品なし。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-29 に読んだ）の行 number 3708「シュナイダーブランド開閉機器 TeSys Kシリーズ 販売終了｜発表時期 2024/04｜終了時期 2024/09｜Rep No. C24002」の関連資料がこの PDF。シュナイダーの製品ページ（https://www.se.com/jp/ja/product/CA4KN40BW3/）の名称「control relay, TeSys K, 4P(...), 690V, 24V DC ...」でも形式を確かめた。",
+        "checkedAt": "2026-12-29"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/jp/ja/product/download-pdf/CA4KN40BW3?filename=Schneider+Electric_TeSys-k-d-SK-auxiliary-contactors_CA4KN40BW3.pdf",
+        "srcNote": "シュナイダーの製品データシート CA4KN40BW3（製品ページからダウンロードしたもの。2026-12-29 付）p.2：高さ 58 mm・幅 45 mm・奥行き 57 mm。富士電機機器制御 Rep No. C24002 添付資料4（PDF p.5）の外形寸法は 45 x 58 x 57.5（幅 x 縦 x 奥行）で、奥行きだけ 0.5 mm 違う。メーカーのデータシートの値を採った。",
+        "checkedAt": "2026-12-29"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_APR_C24002.pdf",
+        "srcNote": "接点構成 4a・コイル DC24V・接点の定格（開放熱電流 10A、AC-15・DC-13 の 24V・110V・220V・440V）は Rep No. C24002 添付資料4（PDF p.5。https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_APR_C24002.pdf）の CA4KN の列。シュナイダーの製品データシート（https://www.se.com/jp/ja/product/download-pdf/CA4KN40BW3?filename=Schneider+Electric_TeSys-k-d-SK-auxiliary-contactors_CA4KN40BW3.pdf）p.1 の極接点組成「4 NO」・制御回路タイプ「DC low consumption」・制御回路電圧「24 V DC」・開放熱電流「10 A (at 50 °C)」とも合う。取付穴はシュナイダーの操作説明シート W9 1378085 0511 A16（03-2023。https://download.se.com/files?p_enDocType=Instruction+sheet&p_Doc_Ref=1378085_01A55。表題は LC1K●● で、CA4KN40BW3 の製品ページの「操作説明シート」から開くもの）の取付穴の図「50 / 1.97 in」「35 / 1.38 in」「4 x Ø 4 mm」。図に本体の向きが無いので、50 mm は本体の幅 45 mm に入らないことから高さの向きと読み、幅×高さで 35×50 と書いた。",
+        "checkedAt": "2026-12-29"
+      }
+    }
+  },
+  {
+    "id": "SCHN-CA4KN31BW3",
+    "category": "relay",
+    "maker": "シュナイダー",
+    "model": "CA4KN31BW3",
+    "series": "TeSys Kシリーズ 補助継電器",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SKH4L-E31",
+    "note": "シュナイダーブランドの TeSys K シリーズ 補助継電器（直流操作形（低消費）、コイル DC24V、接点 3a1b）。富士電機機器制御が扱っていた品で、出典は富士電機機器制御の販売終了の資料（Rep No. C24002）とシュナイダーの製品ページ・データシート。Rep No. C24002（2024年4月10日）「【シュナイダーブランド】開閉機器 TeSys Kシリーズ 販売終了のお知らせ」で販売終了：販売終了時期 2024年9月末日、ラストオーダ 2024年7月末日、補用品なし（「補用品はございません」）。販売終了は富士電機機器制御での販売のことで、シュナイダー自身の製品ページに販売終了の表示があるかは読み取れなかった。後継は同資料の代替機種 SKH4L-E31（添付資料1・4の 3a1b の行）。旧形のメーカー（シュナイダー）とは別のメーカー（富士電機）の SK シリーズの品で、資料の注記は「代替品は仕様が異なるものがあります。使用前に必ずカタログ等にて性能・仕様をご確認ください」。資料の比較表（添付資料4）で読める違い：消費電力は CA4KN31BW3 が投入時・保持時とも 1.8W、SKH4L-E31 は 1.2W。外形は 45×58×57.5（幅×縦×奥行）から 45×48×49 mm に小さくなる。接点の定格（AC-15・DC-13）は値が違う（例：AC-15 440V 2A → 1A、DC-13 24V 5A → 2A）。機械的耐久性は 3000万回 → 1000万回。取付穴は、シュナイダーの操作説明シートの 50×35 mm（4×Ø4）を盤の向き（幅 45・高さ 58）に直して 35×50 とした。SKH4L-E31 の取付穴は 35×40（2-M4、対角の2ヵ所）なので、そのままの穴では付かない。外形の奥行きはシュナイダーのデータシートの 57 mm で、富士電機の資料の比較表は 57.5 mm。コイル端子の極性の表示は、確かめた資料に記載が無いので登録していない（データシートの Coil technology は「Built-in bidirectional peak limiting diode suppressor」）。",
+    "dims": {
+      "w": 45,
+      "h": 58,
+      "d": 57
+    },
+    "specs": {
+      "contacts": {
+        "a": 3,
+        "b": 1,
+        "c": 0
+      },
+      "coilVoltage": "DC24V",
+      "mountHolePatterns": [
+        "35×50"
+      ],
+      "contactRating": [
+        "開放熱電流 10A",
+        "AC-15（コイル負荷）24V 2A・110V 2A・220V 2A・440V 2A",
+        "DC-13（コイル負荷）24V 5A・110V 0.5A・220V 0.2A・440V 0.1A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_APR_C24002.pdf",
+        "srcNote": "富士電機機器制御 Rep No. C24002（2024年4月10日）「【シュナイダーブランド】開閉機器 TeSys Kシリーズ 販売終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_APR_C24002.pdf）の添付資料1「販売終了機種一覧」（PDF p.2）の補助継電器 直流操作形(低消費 DC24V) の行「CA4KN31BW3 → SKH4L-E31」と、添付資料4「販売終了機種 仕様比較(補助継電器)」（PDF p.5）の形式の欄（3a1b：CA4KN31BW3／SKH4L-E31）。マスク表記（■）の無い、1件ずつ書かれた行。表紙（PDF p.1）に販売終了時期 2024年9月末日・ラストオーダ対応 2024年7月末日・補用品なし。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-29 に読んだ）の行 number 3708「シュナイダーブランド開閉機器 TeSys Kシリーズ 販売終了｜発表時期 2024/04｜終了時期 2024/09｜Rep No. C24002」の関連資料がこの PDF。シュナイダーの製品ページ（https://www.se.com/jp/ja/product/CA4KN31BW3/）の名称「control relay, TeSys K, 4P(...), 690V, 24V DC ...」でも形式を確かめた。",
+        "checkedAt": "2026-12-29"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/jp/ja/product/download-pdf/CA4KN31BW3?filename=Schneider+Electric_TeSys-k-d-SK-auxiliary-contactors_CA4KN31BW3.pdf",
+        "srcNote": "シュナイダーの製品データシート CA4KN31BW3（製品ページからダウンロードしたもの。2026-12-29 付）p.2：高さ 58 mm・幅 45 mm・奥行き 57 mm。富士電機機器制御 Rep No. C24002 添付資料4（PDF p.5）の外形寸法は 45 x 58 x 57.5（幅 x 縦 x 奥行）で、奥行きだけ 0.5 mm 違う。メーカーのデータシートの値を採った。",
+        "checkedAt": "2026-12-29"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_APR_C24002.pdf",
+        "srcNote": "接点構成 3a1b・コイル DC24V・接点の定格（開放熱電流 10A、AC-15・DC-13 の 24V・110V・220V・440V）は Rep No. C24002 添付資料4（PDF p.5。https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_APR_C24002.pdf）の CA4KN の列。シュナイダーの製品データシート（https://www.se.com/jp/ja/product/download-pdf/CA4KN31BW3?filename=Schneider+Electric_TeSys-k-d-SK-auxiliary-contactors_CA4KN31BW3.pdf）p.1 の極接点組成「3 NO + 1 NC」・制御回路タイプ「DC low consumption」・制御回路電圧「24 V DC」・開放熱電流「10 A (at 50 °C)」とも合う。取付穴はシュナイダーの操作説明シート W9 1378085 0511 A16（03-2023。https://download.se.com/files?p_enDocType=Instruction+sheet&p_Doc_Ref=1378085_01A55。表題は LC1K●● で、CA4KN31BW3 の製品ページの「操作説明シート」から開くもの）の取付穴の図「50 / 1.97 in」「35 / 1.38 in」「4 x Ø 4 mm」。図に本体の向きが無いので、50 mm は本体の幅 45 mm に入らないことから高さの向きと読み、幅×高さで 35×50 と書いた。",
+        "checkedAt": "2026-12-29"
+      }
+    }
+  },
+  {
+    "id": "SCHN-CA4KN22BW3",
+    "category": "relay",
+    "maker": "シュナイダー",
+    "model": "CA4KN22BW3",
+    "series": "TeSys Kシリーズ 補助継電器",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "FUJI-SKH4L-E22",
+    "note": "シュナイダーブランドの TeSys K シリーズ 補助継電器（直流操作形（低消費）、コイル DC24V、接点 2a2b）。富士電機機器制御が扱っていた品で、出典は富士電機機器制御の販売終了の資料（Rep No. C24002）とシュナイダーの製品ページ・データシート。Rep No. C24002（2024年4月10日）「【シュナイダーブランド】開閉機器 TeSys Kシリーズ 販売終了のお知らせ」で販売終了：販売終了時期 2024年9月末日、ラストオーダ 2024年7月末日、補用品なし（「補用品はございません」）。販売終了は富士電機機器制御での販売のことで、シュナイダー自身の製品ページに販売終了の表示があるかは読み取れなかった。後継は同資料の代替機種 SKH4L-E22（添付資料1・4の 2a2b の行）。旧形のメーカー（シュナイダー）とは別のメーカー（富士電機）の SK シリーズの品で、資料の注記は「代替品は仕様が異なるものがあります。使用前に必ずカタログ等にて性能・仕様をご確認ください」。資料の比較表（添付資料4）で読める違い：消費電力は CA4KN22BW3 が投入時・保持時とも 1.8W、SKH4L-E22 は 1.2W。外形は 45×58×57.5（幅×縦×奥行）から 45×48×49 mm に小さくなる。接点の定格（AC-15・DC-13）は値が違う（例：AC-15 440V 2A → 1A、DC-13 24V 5A → 2A）。機械的耐久性は 3000万回 → 1000万回。取付穴は、シュナイダーの操作説明シートの 50×35 mm（4×Ø4）を盤の向き（幅 45・高さ 58）に直して 35×50 とした。SKH4L-E22 の取付穴は 35×40（2-M4、対角の2ヵ所）なので、そのままの穴では付かない。外形の奥行きはシュナイダーのデータシートの 57 mm で、富士電機の資料の比較表は 57.5 mm。コイル端子の極性の表示は、確かめた資料に記載が無いので登録していない（データシートの Coil technology は「Built-in bidirectional peak limiting diode suppressor」）。",
+    "dims": {
+      "w": 45,
+      "h": 58,
+      "d": 57
+    },
+    "specs": {
+      "contacts": {
+        "a": 2,
+        "b": 2,
+        "c": 0
+      },
+      "coilVoltage": "DC24V",
+      "mountHolePatterns": [
+        "35×50"
+      ],
+      "contactRating": [
+        "開放熱電流 10A",
+        "AC-15（コイル負荷）24V 2A・110V 2A・220V 2A・440V 2A",
+        "DC-13（コイル負荷）24V 5A・110V 0.5A・220V 0.2A・440V 0.1A"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_APR_C24002.pdf",
+        "srcNote": "富士電機機器制御 Rep No. C24002（2024年4月10日）「【シュナイダーブランド】開閉機器 TeSys Kシリーズ 販売終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_APR_C24002.pdf）の添付資料1「販売終了機種一覧」（PDF p.2）の補助継電器 直流操作形(低消費 DC24V) の行「CA4KN22BW3 → SKH4L-E22」と、添付資料4「販売終了機種 仕様比較(補助継電器)」（PDF p.5）の形式の欄（2a2b：CA4KN22BW3／SKH4L-E22）。マスク表記（■）の無い、1件ずつ書かれた行。表紙（PDF p.1）に販売終了時期 2024年9月末日・ラストオーダ対応 2024年7月末日・補用品なし。富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON を 2026-12-29 に読んだ）の行 number 3708「シュナイダーブランド開閉機器 TeSys Kシリーズ 販売終了｜発表時期 2024/04｜終了時期 2024/09｜Rep No. C24002」の関連資料がこの PDF。シュナイダーの製品ページ（https://www.se.com/jp/ja/product/CA4KN22BW3/）の名称「control relay, TeSys K, 4P(...), 690V, 24V DC ...」でも形式を確かめた。",
+        "checkedAt": "2026-12-29"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/jp/ja/product/download-pdf/CA4KN22BW3?filename=Schneider+Electric_TeSys-k-d-SK-auxiliary-contactors_CA4KN22BW3.pdf",
+        "srcNote": "シュナイダーの製品データシート CA4KN22BW3（製品ページからダウンロードしたもの。2026-12-29 付）p.2：高さ 58 mm・幅 45 mm・奥行き 57 mm。富士電機機器制御 Rep No. C24002 添付資料4（PDF p.5）の外形寸法は 45 x 58 x 57.5（幅 x 縦 x 奥行）で、奥行きだけ 0.5 mm 違う。メーカーのデータシートの値を採った。",
+        "checkedAt": "2026-12-29"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_APR_C24002.pdf",
+        "srcNote": "接点構成 2a2b・コイル DC24V・接点の定格（開放熱電流 10A、AC-15・DC-13 の 24V・110V・220V・440V）は Rep No. C24002 添付資料4（PDF p.5。https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_APR_C24002.pdf）の CA4KN の列。シュナイダーの製品データシート（https://www.se.com/jp/ja/product/download-pdf/CA4KN22BW3?filename=Schneider+Electric_TeSys-k-d-SK-auxiliary-contactors_CA4KN22BW3.pdf）p.1 の極接点組成「2 NO + 2 NC」・制御回路タイプ「DC low consumption」・制御回路電圧「24 V DC」・開放熱電流「10 A (at 50 °C)」とも合う。取付穴はシュナイダーの操作説明シート W9 1378085 0511 A16（03-2023。https://download.se.com/files?p_enDocType=Instruction+sheet&p_Doc_Ref=1378085_01A55。表題は LC1K●● で、CA4KN22BW3 の製品ページの「操作説明シート」から開くもの）の取付穴の図「50 / 1.97 in」「35 / 1.38 in」「4 x Ø 4 mm」。図に本体の向きが無いので、50 mm は本体の幅 45 mm に入らないことから高さの向きと読み、幅×高さで 35×50 と書いた。",
+        "checkedAt": "2026-12-29"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SKH4G-E40",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "SKH4G-E40",
+    "series": "SKシリーズ 補助継電器",
+    "modelStatus": "catalog-confirmed",
+    "note": "富士電機の SK シリーズ 補助継電器（直流操作形（標準）、ツイン接点、コイル DC24V〔コイル電圧仕様コード E〕、接点 4a）。シュナイダーブランドの CA3KN40BD の、富士電機機器制御の販売終了の資料（Rep No. C24002）が挙げる代替機種。製品ページ（2026-12-29）の表示は「現行品」。消費電力は 2.4W（カタログの形式の表の制御コイル仕様の欄）。コイル端子は A1(+)・A2(−)（直流操作形の表示）。外形は幅 45・高さ 48・奥行き 49（レール高さ15の場合 61）mm。補助接点ユニットを足すと奥行きが増える（SZ1KA□形 34 mm・SZ1FA□形 17 mm）。",
+    "dims": {
+      "w": 45,
+      "h": 48,
+      "d": 49
+    },
+    "specs": {
+      "contacts": {
+        "a": 4,
+        "b": 0,
+        "c": 0
+      },
+      "coilVoltage": "DC24V",
+      "coilPolarity": "(+)(−) の表示あり（A1 が (+)、A2 が (−)）",
+      "mountHolePatterns": [
+        "35×40"
+      ],
+      "contactRating": [
+        "開放熱電流 10A",
+        "AC-15（コイル負荷）100〜120V 3A・200〜240V 3A・380〜440V 1A・500〜600V 0.5A",
+        "AC-12（抵抗負荷）100〜120V 6A・200〜240V 6A・380〜440V 6A・500〜600V 3A",
+        "DC-13（コイル負荷）24V 2A・48V 1A・110V 0.3A・220V 0.2A",
+        "DC-12（抵抗負荷）24V 3A・48V 2A・110V 1.5A・220V 0.5A",
+        "最小使用電圧・電流 DC5V 3mA"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/magnetic_contactor/sk/skh4g/",
+        "srcNote": "富士電機機器制御の製品ページ「SKH4G | SKシリーズ | 補助継電器」（https://www.fujielectric.co.jp/products/magnetic_contactor/sk/skh4g/。2026-12-29 に読んだ）の表示「現行品」。形式は電磁開閉器総合カタログ「07.SKシリーズ 電磁接触器・サーマルリレー」（https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/e2bbf5a4-d8c4-47d2-9f67-29bb9d1f2886?region=jpn。製品ページの「詳細カタログ」から開く PDF。文書情報の題は 62C2-J-0020c）p.7-60(316)「形式・価格（税抜き）・納期」の SKH4G-□40（□はコイル電圧仕様コード、24V は〔E〕）と、p.7-5(261)「形式の説明」（コイル電圧 直流操作 標準（G） の E＝DC24V、補助接点構成 40＝4a）。代替の対応は富士電機機器制御 Rep No. C24002 添付資料1（PDF p.2）・添付資料4（PDF p.5）（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_APR_C24002.pdf）の「CA3KN40BD → SKH4G-E40」。",
+        "checkedAt": "2026-12-29"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/e2bbf5a4-d8c4-47d2-9f67-29bb9d1f2886?region=jpn",
+        "srcNote": "電磁開閉器総合カタログ「07.SKシリーズ」p.7-61(317)「外形寸法図・接続図」SKH4形：幅 45・高さ 48・奥行き 49（レール高さ15の場合 61）mm（図を画像にして目で確かめた）。Rep No. C24002 添付資料4 の SK シリーズの外形 45 x 48 x 49 とも合う。",
+        "checkedAt": "2026-12-29"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/e2bbf5a4-d8c4-47d2-9f67-29bb9d1f2886?region=jpn",
+        "srcNote": "電磁開閉器総合カタログ「07.SKシリーズ」。接点構成 4a・コイル DC24V は p.7-60(316) の形式の表と p.7-5(261) の形式の説明。取付穴 35×40（取付ねじ 2-M4、対角線の取付穴2ヵ所）とコイル端子の A1(+)・A2(−)（直流操作形の場合）は p.7-61(317) の取付穴寸法図・接続図（画像にして目で確かめた）。接点の定格は p.7-7(263)「補助回路定格」IEC, JIS規格準拠定格（標準：ツイン接点）の SK06・SK09・SK12・SKH4 の行（閉路および遮断電流の欄は SCH4XG と同じく登録していない）。",
+        "checkedAt": "2026-12-29"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SKH4G-E31",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "SKH4G-E31",
+    "series": "SKシリーズ 補助継電器",
+    "modelStatus": "catalog-confirmed",
+    "note": "富士電機の SK シリーズ 補助継電器（直流操作形（標準）、ツイン接点、コイル DC24V〔コイル電圧仕様コード E〕、接点 3a1b）。シュナイダーブランドの CA3KN31BD の、富士電機機器制御の販売終了の資料（Rep No. C24002）が挙げる代替機種。製品ページ（2026-12-29）の表示は「現行品」。消費電力は 2.4W（カタログの形式の表の制御コイル仕様の欄）。コイル端子は A1(+)・A2(−)（直流操作形の表示）。外形は幅 45・高さ 48・奥行き 49（レール高さ15の場合 61）mm。補助接点ユニットを足すと奥行きが増える（SZ1KA□形 34 mm・SZ1FA□形 17 mm）。",
+    "dims": {
+      "w": 45,
+      "h": 48,
+      "d": 49
+    },
+    "specs": {
+      "contacts": {
+        "a": 3,
+        "b": 1,
+        "c": 0
+      },
+      "coilVoltage": "DC24V",
+      "coilPolarity": "(+)(−) の表示あり（A1 が (+)、A2 が (−)）",
+      "mountHolePatterns": [
+        "35×40"
+      ],
+      "contactRating": [
+        "開放熱電流 10A",
+        "AC-15（コイル負荷）100〜120V 3A・200〜240V 3A・380〜440V 1A・500〜600V 0.5A",
+        "AC-12（抵抗負荷）100〜120V 6A・200〜240V 6A・380〜440V 6A・500〜600V 3A",
+        "DC-13（コイル負荷）24V 2A・48V 1A・110V 0.3A・220V 0.2A",
+        "DC-12（抵抗負荷）24V 3A・48V 2A・110V 1.5A・220V 0.5A",
+        "最小使用電圧・電流 DC5V 3mA"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/magnetic_contactor/sk/skh4g/",
+        "srcNote": "富士電機機器制御の製品ページ「SKH4G | SKシリーズ | 補助継電器」（https://www.fujielectric.co.jp/products/magnetic_contactor/sk/skh4g/。2026-12-29 に読んだ）の表示「現行品」。形式は電磁開閉器総合カタログ「07.SKシリーズ 電磁接触器・サーマルリレー」（https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/e2bbf5a4-d8c4-47d2-9f67-29bb9d1f2886?region=jpn。製品ページの「詳細カタログ」から開く PDF。文書情報の題は 62C2-J-0020c）p.7-60(316)「形式・価格（税抜き）・納期」の SKH4G-□31（□はコイル電圧仕様コード、24V は〔E〕）と、p.7-5(261)「形式の説明」（コイル電圧 直流操作 標準（G） の E＝DC24V、補助接点構成 31＝3a1b）。代替の対応は富士電機機器制御 Rep No. C24002 添付資料1（PDF p.2）・添付資料4（PDF p.5）（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_APR_C24002.pdf）の「CA3KN31BD → SKH4G-E31」。",
+        "checkedAt": "2026-12-29"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/e2bbf5a4-d8c4-47d2-9f67-29bb9d1f2886?region=jpn",
+        "srcNote": "電磁開閉器総合カタログ「07.SKシリーズ」p.7-61(317)「外形寸法図・接続図」SKH4形：幅 45・高さ 48・奥行き 49（レール高さ15の場合 61）mm（図を画像にして目で確かめた）。Rep No. C24002 添付資料4 の SK シリーズの外形 45 x 48 x 49 とも合う。",
+        "checkedAt": "2026-12-29"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/e2bbf5a4-d8c4-47d2-9f67-29bb9d1f2886?region=jpn",
+        "srcNote": "電磁開閉器総合カタログ「07.SKシリーズ」。接点構成 3a1b・コイル DC24V は p.7-60(316) の形式の表と p.7-5(261) の形式の説明。取付穴 35×40（取付ねじ 2-M4、対角線の取付穴2ヵ所）とコイル端子の A1(+)・A2(−)（直流操作形の場合）は p.7-61(317) の取付穴寸法図・接続図（画像にして目で確かめた）。接点の定格は p.7-7(263)「補助回路定格」IEC, JIS規格準拠定格（標準：ツイン接点）の SK06・SK09・SK12・SKH4 の行（閉路および遮断電流の欄は SCH4XG と同じく登録していない）。",
+        "checkedAt": "2026-12-29"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SKH4G-E22",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "SKH4G-E22",
+    "series": "SKシリーズ 補助継電器",
+    "modelStatus": "catalog-confirmed",
+    "note": "富士電機の SK シリーズ 補助継電器（直流操作形（標準）、ツイン接点、コイル DC24V〔コイル電圧仕様コード E〕、接点 2a2b）。シュナイダーブランドの CA3KN22BD の、富士電機機器制御の販売終了の資料（Rep No. C24002）が挙げる代替機種。製品ページ（2026-12-29）の表示は「現行品」。消費電力は 2.4W（カタログの形式の表の制御コイル仕様の欄）。コイル端子は A1(+)・A2(−)（直流操作形の表示）。外形は幅 45・高さ 48・奥行き 49（レール高さ15の場合 61）mm。補助接点ユニットを足すと奥行きが増える（SZ1KA□形 34 mm・SZ1FA□形 17 mm）。",
+    "dims": {
+      "w": 45,
+      "h": 48,
+      "d": 49
+    },
+    "specs": {
+      "contacts": {
+        "a": 2,
+        "b": 2,
+        "c": 0
+      },
+      "coilVoltage": "DC24V",
+      "coilPolarity": "(+)(−) の表示あり（A1 が (+)、A2 が (−)）",
+      "mountHolePatterns": [
+        "35×40"
+      ],
+      "contactRating": [
+        "開放熱電流 10A",
+        "AC-15（コイル負荷）100〜120V 3A・200〜240V 3A・380〜440V 1A・500〜600V 0.5A",
+        "AC-12（抵抗負荷）100〜120V 6A・200〜240V 6A・380〜440V 6A・500〜600V 3A",
+        "DC-13（コイル負荷）24V 2A・48V 1A・110V 0.3A・220V 0.2A",
+        "DC-12（抵抗負荷）24V 3A・48V 2A・110V 1.5A・220V 0.5A",
+        "最小使用電圧・電流 DC5V 3mA"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/magnetic_contactor/sk/skh4g/",
+        "srcNote": "富士電機機器制御の製品ページ「SKH4G | SKシリーズ | 補助継電器」（https://www.fujielectric.co.jp/products/magnetic_contactor/sk/skh4g/。2026-12-29 に読んだ）の表示「現行品」。形式は電磁開閉器総合カタログ「07.SKシリーズ 電磁接触器・サーマルリレー」（https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/e2bbf5a4-d8c4-47d2-9f67-29bb9d1f2886?region=jpn。製品ページの「詳細カタログ」から開く PDF。文書情報の題は 62C2-J-0020c）p.7-60(316)「形式・価格（税抜き）・納期」の SKH4G-□22（□はコイル電圧仕様コード、24V は〔E〕）と、p.7-5(261)「形式の説明」（コイル電圧 直流操作 標準（G） の E＝DC24V、補助接点構成 22＝2a2b）。代替の対応は富士電機機器制御 Rep No. C24002 添付資料1（PDF p.2）・添付資料4（PDF p.5）（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_APR_C24002.pdf）の「CA3KN22BD → SKH4G-E22」。",
+        "checkedAt": "2026-12-29"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/e2bbf5a4-d8c4-47d2-9f67-29bb9d1f2886?region=jpn",
+        "srcNote": "電磁開閉器総合カタログ「07.SKシリーズ」p.7-61(317)「外形寸法図・接続図」SKH4形：幅 45・高さ 48・奥行き 49（レール高さ15の場合 61）mm（図を画像にして目で確かめた）。Rep No. C24002 添付資料4 の SK シリーズの外形 45 x 48 x 49 とも合う。",
+        "checkedAt": "2026-12-29"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/e2bbf5a4-d8c4-47d2-9f67-29bb9d1f2886?region=jpn",
+        "srcNote": "電磁開閉器総合カタログ「07.SKシリーズ」。接点構成 2a2b・コイル DC24V は p.7-60(316) の形式の表と p.7-5(261) の形式の説明。取付穴 35×40（取付ねじ 2-M4、対角線の取付穴2ヵ所）とコイル端子の A1(+)・A2(−)（直流操作形の場合）は p.7-61(317) の取付穴寸法図・接続図（画像にして目で確かめた）。接点の定格は p.7-7(263)「補助回路定格」IEC, JIS規格準拠定格（標準：ツイン接点）の SK06・SK09・SK12・SKH4 の行（閉路および遮断電流の欄は SCH4XG と同じく登録していない）。",
+        "checkedAt": "2026-12-29"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SKH4L-E40",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "SKH4L-E40",
+    "series": "SKシリーズ 補助継電器",
+    "modelStatus": "catalog-confirmed",
+    "note": "富士電機の SK シリーズ 補助継電器（直流操作形（低消費）、ツイン接点、コイル DC24V〔コイル電圧仕様コード E〕、接点 4a）。シュナイダーブランドの CA4KN40BW3 の、富士電機機器制御の販売終了の資料（Rep No. C24002）が挙げる代替機種。製品ページ（2026-12-29）の表示は「現行品」。消費電力は 1.2W（カタログの形式の表の制御コイル仕様の欄）。コイル端子は A1(+)・A2(−)（直流操作形の表示）。外形は幅 45・高さ 48・奥行き 49（レール高さ15の場合 61）mm。補助接点ユニットを足すと奥行きが増える（SZ1KA□形 34 mm・SZ1FA□形 17 mm）。補助接点ユニットは SZ1KA□（4極）とは組み合わせられない（カタログの組合せの表）。製品ページの共通スペック情報の見出しは「直流低消費可逆形 補助継電器」だが、カタログの形式の表は「直流操作形（低消費）」で、可逆形の記載は無い。",
+    "dims": {
+      "w": 45,
+      "h": 48,
+      "d": 49
+    },
+    "specs": {
+      "contacts": {
+        "a": 4,
+        "b": 0,
+        "c": 0
+      },
+      "coilVoltage": "DC24V",
+      "coilPolarity": "(+)(−) の表示あり（A1 が (+)、A2 が (−)）",
+      "mountHolePatterns": [
+        "35×40"
+      ],
+      "contactRating": [
+        "開放熱電流 10A",
+        "AC-15（コイル負荷）100〜120V 3A・200〜240V 3A・380〜440V 1A・500〜600V 0.5A",
+        "AC-12（抵抗負荷）100〜120V 6A・200〜240V 6A・380〜440V 6A・500〜600V 3A",
+        "DC-13（コイル負荷）24V 2A・48V 1A・110V 0.3A・220V 0.2A",
+        "DC-12（抵抗負荷）24V 3A・48V 2A・110V 1.5A・220V 0.5A",
+        "最小使用電圧・電流 DC5V 3mA"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/magnetic_contactor/sk/skh4l/",
+        "srcNote": "富士電機機器制御の製品ページ「SKH4L | SKシリーズ | 補助継電器」（https://www.fujielectric.co.jp/products/magnetic_contactor/sk/skh4l/。2026-12-29 に読んだ）の表示「現行品」。形式は電磁開閉器総合カタログ「07.SKシリーズ 電磁接触器・サーマルリレー」（https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/e2bbf5a4-d8c4-47d2-9f67-29bb9d1f2886?region=jpn。製品ページの「詳細カタログ」から開く PDF。文書情報の題は 62C2-J-0020c）p.7-60(316)「形式・価格（税抜き）・納期」の SKH4L-□40（□はコイル電圧仕様コード、24V は〔E〕）と、p.7-5(261)「形式の説明」（コイル電圧 直流操作 低消費（L） の E＝DC24V、補助接点構成 40＝4a）。代替の対応は富士電機機器制御 Rep No. C24002 添付資料1（PDF p.2）・添付資料4（PDF p.5）（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_APR_C24002.pdf）の「CA4KN40BW3 → SKH4L-E40」。",
+        "checkedAt": "2026-12-29"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/e2bbf5a4-d8c4-47d2-9f67-29bb9d1f2886?region=jpn",
+        "srcNote": "電磁開閉器総合カタログ「07.SKシリーズ」p.7-61(317)「外形寸法図・接続図」SKH4形：幅 45・高さ 48・奥行き 49（レール高さ15の場合 61）mm（図を画像にして目で確かめた）。Rep No. C24002 添付資料4 の SK シリーズの外形 45 x 48 x 49 とも合う。",
+        "checkedAt": "2026-12-29"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/e2bbf5a4-d8c4-47d2-9f67-29bb9d1f2886?region=jpn",
+        "srcNote": "電磁開閉器総合カタログ「07.SKシリーズ」。接点構成 4a・コイル DC24V は p.7-60(316) の形式の表と p.7-5(261) の形式の説明。取付穴 35×40（取付ねじ 2-M4、対角線の取付穴2ヵ所）とコイル端子の A1(+)・A2(−)（直流操作形の場合）は p.7-61(317) の取付穴寸法図・接続図（画像にして目で確かめた）。接点の定格は p.7-7(263)「補助回路定格」IEC, JIS規格準拠定格（標準：ツイン接点）の SK06・SK09・SK12・SKH4 の行（閉路および遮断電流の欄は SCH4XG と同じく登録していない）。",
+        "checkedAt": "2026-12-29"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SKH4L-E31",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "SKH4L-E31",
+    "series": "SKシリーズ 補助継電器",
+    "modelStatus": "catalog-confirmed",
+    "note": "富士電機の SK シリーズ 補助継電器（直流操作形（低消費）、ツイン接点、コイル DC24V〔コイル電圧仕様コード E〕、接点 3a1b）。シュナイダーブランドの CA4KN31BW3 の、富士電機機器制御の販売終了の資料（Rep No. C24002）が挙げる代替機種。製品ページ（2026-12-29）の表示は「現行品」。消費電力は 1.2W（カタログの形式の表の制御コイル仕様の欄）。コイル端子は A1(+)・A2(−)（直流操作形の表示）。外形は幅 45・高さ 48・奥行き 49（レール高さ15の場合 61）mm。補助接点ユニットを足すと奥行きが増える（SZ1KA□形 34 mm・SZ1FA□形 17 mm）。補助接点ユニットは SZ1KA□（4極）とは組み合わせられない（カタログの組合せの表）。製品ページの共通スペック情報の見出しは「直流低消費可逆形 補助継電器」だが、カタログの形式の表は「直流操作形（低消費）」で、可逆形の記載は無い。",
+    "dims": {
+      "w": 45,
+      "h": 48,
+      "d": 49
+    },
+    "specs": {
+      "contacts": {
+        "a": 3,
+        "b": 1,
+        "c": 0
+      },
+      "coilVoltage": "DC24V",
+      "coilPolarity": "(+)(−) の表示あり（A1 が (+)、A2 が (−)）",
+      "mountHolePatterns": [
+        "35×40"
+      ],
+      "contactRating": [
+        "開放熱電流 10A",
+        "AC-15（コイル負荷）100〜120V 3A・200〜240V 3A・380〜440V 1A・500〜600V 0.5A",
+        "AC-12（抵抗負荷）100〜120V 6A・200〜240V 6A・380〜440V 6A・500〜600V 3A",
+        "DC-13（コイル負荷）24V 2A・48V 1A・110V 0.3A・220V 0.2A",
+        "DC-12（抵抗負荷）24V 3A・48V 2A・110V 1.5A・220V 0.5A",
+        "最小使用電圧・電流 DC5V 3mA"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/magnetic_contactor/sk/skh4l/",
+        "srcNote": "富士電機機器制御の製品ページ「SKH4L | SKシリーズ | 補助継電器」（https://www.fujielectric.co.jp/products/magnetic_contactor/sk/skh4l/。2026-12-29 に読んだ）の表示「現行品」。形式は電磁開閉器総合カタログ「07.SKシリーズ 電磁接触器・サーマルリレー」（https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/e2bbf5a4-d8c4-47d2-9f67-29bb9d1f2886?region=jpn。製品ページの「詳細カタログ」から開く PDF。文書情報の題は 62C2-J-0020c）p.7-60(316)「形式・価格（税抜き）・納期」の SKH4L-□31（□はコイル電圧仕様コード、24V は〔E〕）と、p.7-5(261)「形式の説明」（コイル電圧 直流操作 低消費（L） の E＝DC24V、補助接点構成 31＝3a1b）。代替の対応は富士電機機器制御 Rep No. C24002 添付資料1（PDF p.2）・添付資料4（PDF p.5）（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_APR_C24002.pdf）の「CA4KN31BW3 → SKH4L-E31」。",
+        "checkedAt": "2026-12-29"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/e2bbf5a4-d8c4-47d2-9f67-29bb9d1f2886?region=jpn",
+        "srcNote": "電磁開閉器総合カタログ「07.SKシリーズ」p.7-61(317)「外形寸法図・接続図」SKH4形：幅 45・高さ 48・奥行き 49（レール高さ15の場合 61）mm（図を画像にして目で確かめた）。Rep No. C24002 添付資料4 の SK シリーズの外形 45 x 48 x 49 とも合う。",
+        "checkedAt": "2026-12-29"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/e2bbf5a4-d8c4-47d2-9f67-29bb9d1f2886?region=jpn",
+        "srcNote": "電磁開閉器総合カタログ「07.SKシリーズ」。接点構成 3a1b・コイル DC24V は p.7-60(316) の形式の表と p.7-5(261) の形式の説明。取付穴 35×40（取付ねじ 2-M4、対角線の取付穴2ヵ所）とコイル端子の A1(+)・A2(−)（直流操作形の場合）は p.7-61(317) の取付穴寸法図・接続図（画像にして目で確かめた）。接点の定格は p.7-7(263)「補助回路定格」IEC, JIS規格準拠定格（標準：ツイン接点）の SK06・SK09・SK12・SKH4 の行（閉路および遮断電流の欄は SCH4XG と同じく登録していない）。",
+        "checkedAt": "2026-12-29"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SKH4L-E22",
+    "category": "relay",
+    "maker": "富士電機",
+    "model": "SKH4L-E22",
+    "series": "SKシリーズ 補助継電器",
+    "modelStatus": "catalog-confirmed",
+    "note": "富士電機の SK シリーズ 補助継電器（直流操作形（低消費）、ツイン接点、コイル DC24V〔コイル電圧仕様コード E〕、接点 2a2b）。シュナイダーブランドの CA4KN22BW3 の、富士電機機器制御の販売終了の資料（Rep No. C24002）が挙げる代替機種。製品ページ（2026-12-29）の表示は「現行品」。消費電力は 1.2W（カタログの形式の表の制御コイル仕様の欄）。コイル端子は A1(+)・A2(−)（直流操作形の表示）。外形は幅 45・高さ 48・奥行き 49（レール高さ15の場合 61）mm。補助接点ユニットを足すと奥行きが増える（SZ1KA□形 34 mm・SZ1FA□形 17 mm）。補助接点ユニットは SZ1KA□（4極）とは組み合わせられない（カタログの組合せの表）。製品ページの共通スペック情報の見出しは「直流低消費可逆形 補助継電器」だが、カタログの形式の表は「直流操作形（低消費）」で、可逆形の記載は無い。",
+    "dims": {
+      "w": 45,
+      "h": 48,
+      "d": 49
+    },
+    "specs": {
+      "contacts": {
+        "a": 2,
+        "b": 2,
+        "c": 0
+      },
+      "coilVoltage": "DC24V",
+      "coilPolarity": "(+)(−) の表示あり（A1 が (+)、A2 が (−)）",
+      "mountHolePatterns": [
+        "35×40"
+      ],
+      "contactRating": [
+        "開放熱電流 10A",
+        "AC-15（コイル負荷）100〜120V 3A・200〜240V 3A・380〜440V 1A・500〜600V 0.5A",
+        "AC-12（抵抗負荷）100〜120V 6A・200〜240V 6A・380〜440V 6A・500〜600V 3A",
+        "DC-13（コイル負荷）24V 2A・48V 1A・110V 0.3A・220V 0.2A",
+        "DC-12（抵抗負荷）24V 3A・48V 2A・110V 1.5A・220V 0.5A",
+        "最小使用電圧・電流 DC5V 3mA"
+      ]
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/products/magnetic_contactor/sk/skh4l/",
+        "srcNote": "富士電機機器制御の製品ページ「SKH4L | SKシリーズ | 補助継電器」（https://www.fujielectric.co.jp/products/magnetic_contactor/sk/skh4l/。2026-12-29 に読んだ）の表示「現行品」。形式は電磁開閉器総合カタログ「07.SKシリーズ 電磁接触器・サーマルリレー」（https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/e2bbf5a4-d8c4-47d2-9f67-29bb9d1f2886?region=jpn。製品ページの「詳細カタログ」から開く PDF。文書情報の題は 62C2-J-0020c）p.7-60(316)「形式・価格（税抜き）・納期」の SKH4L-□22（□はコイル電圧仕様コード、24V は〔E〕）と、p.7-5(261)「形式の説明」（コイル電圧 直流操作 低消費（L） の E＝DC24V、補助接点構成 22＝2a2b）。代替の対応は富士電機機器制御 Rep No. C24002 添付資料1（PDF p.2）・添付資料4（PDF p.5）（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_APR_C24002.pdf）の「CA4KN22BW3 → SKH4L-E22」。",
+        "checkedAt": "2026-12-29"
+      },
+      "dims": {
+        "state": "verified",
+        "srcUrl": "https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/e2bbf5a4-d8c4-47d2-9f67-29bb9d1f2886?region=jpn",
+        "srcNote": "電磁開閉器総合カタログ「07.SKシリーズ」p.7-61(317)「外形寸法図・接続図」SKH4形：幅 45・高さ 48・奥行き 49（レール高さ15の場合 61）mm（図を画像にして目で確かめた）。Rep No. C24002 添付資料4 の SK シリーズの外形 45 x 48 x 49 とも合う。",
+        "checkedAt": "2026-12-29"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/e2bbf5a4-d8c4-47d2-9f67-29bb9d1f2886?region=jpn",
+        "srcNote": "電磁開閉器総合カタログ「07.SKシリーズ」。接点構成 2a2b・コイル DC24V は p.7-60(316) の形式の表と p.7-5(261) の形式の説明。取付穴 35×40（取付ねじ 2-M4、対角線の取付穴2ヵ所）とコイル端子の A1(+)・A2(−)（直流操作形の場合）は p.7-61(317) の取付穴寸法図・接続図（画像にして目で確かめた）。接点の定格は p.7-7(263)「補助回路定格」IEC, JIS規格準拠定格（標準：ツイン接点）の SK06・SK09・SK12・SKH4 の行（閉路および遮断電流の欄は SCH4XG と同じく登録していない）。",
+        "checkedAt": "2026-12-29"
+      }
+    }
   }
 ]
