@@ -1,8 +1,9 @@
 /**
  * パナソニックの受注終了品（光電センサ・近接センサ）の旧形と代替の検査（D120 順番表15）。
  *
- * 公式の「受注終了品」の PDF（completion_<年>.pdf）の表の対応（対象型式名→代替型式名）を、ここに書き写して data と
- * 両向きで突き合わせる。data から作らずここに書くのは、data の `successorId` を書き換えたとき・表に無い対応を足したときに、
+ * 公式の「受注終了品」の PDF（completion_<年>.pdf）の表の対応（対象型式名→代替型式名）と、PDF に載らない古い終了品の
+ * 受注終了品の検索の対応（品番→代替品番。順番表58）を、ここに書き写して data と両向きで突き合わせる。
+ * data から作らずここに書くのは、data の `successorId` を書き換えたとき・表に無い対応を足したときに、
  * 表との食い違いとして落とすため（`tools/test-relay.mjs` の `MIT_SR_SUCCESSORS` と同じ考え）。
  *
  * もう1つ守るのは候補の出方。表には、ケーブル長・コネクタ・反射ミラーの有無だけが違う形が1件ずつ載っている。
@@ -108,6 +109,85 @@ const TABLE = {
   ],
 };
 
+/**
+ * 受注終了品の検索（「受注終了品・代替推奨品」のページの検索が使う公式の API。順番表58）の対応（2026-12-30 に読んだ）。
+ * キーは系列、値は `品番→代替品番@終了日`。年ごとの PDF に載らない古い終了品（2005〜2011年）が、ここにだけ1件ずつ載っている。
+ * 検索語（`SEARCH_TERMS`）で offset を進めて全件を取り、商品名が系列の終了品の行だけを写した。代替推奨品の無い行は入れていない（`SEARCH_HELD`）。
+ */
+const SEARCH = {
+  'CX': [
+    'CX-D100→CX-424@2011-12-31', 'CX-D100-C5→CX-424-C5@2011-12-31', 'CX-D100-J→CX-424-J@2011-12-31',
+    'CX-D100-PN→CX-424-P@2011-12-31', 'CX-D100-PN-C5→CX-424-P-C5@2011-12-31', 'CX-D100-PN-J→CX-424-P-J@2011-12-31',
+    'CX-D800→CX-422@2011-12-31', 'CX-D800-C5→CX-422-C5@2011-12-31', 'CX-D800-J→CX-422-J@2011-12-31',
+    'CX-D800-PN→CX-422-P@2011-12-31', 'CX-D800-PN-C5→CX-422-P-C5@2011-12-31', 'CX-D800-PN-J→CX-422-P-J@2011-12-31',
+    'CX-M10→CX-412@2011-12-31', 'CX-M10-C5→CX-412-C5@2011-12-31', 'CX-M10-J→CX-412-J@2011-12-31',
+    'CX-M10-PN→CX-412-P@2011-12-31', 'CX-M10-PN-C5→CX-412-P-C5@2011-12-31', 'CX-M10-PN-J→CX-412-P-J@2011-12-31',
+    'CX-ND300R→CX-423@2011-12-31', 'CX-ND300R-C5→CX-423-C5@2011-12-31', 'CX-ND300R-J→CX-423-J@2011-12-31',
+    'CX-ND300R-PN→CX-423-P@2011-12-31', 'CX-ND300R-PN-C5→CX-423-P-C5@2011-12-31',
+    'CX-ND300R-PN-J→CX-423-P-J@2011-12-31', 'CX-PRVM3→CX-491@2011-12-31', 'CX-PRVM3-C5→CX-491-C5@2011-12-31',
+    'CX-PRVM3-J→CX-491-J@2011-12-31', 'CX-PRVM3-PN→CX-491-P@2011-12-31', 'CX-PRVM3-PN-C5→CX-491-P-C5@2011-12-31',
+    'CX-PRVM3-PN-J→CX-491-P-J@2011-12-31', 'CX-RVM5→CX-493@2011-12-31', 'CX-RVM5-C5→CX-493-C5@2011-12-31',
+    'CX-RVM5-J→CX-493-J@2011-12-31', 'CX-RVM5-PN→CX-493-P@2011-12-31', 'CX-RVM5-PN-C5→CX-493-P-C5@2011-12-31',
+    'CX-RVM5-PN-J→CX-493-P-J@2011-12-31',
+  ],
+  'CX-30': [
+    'CX-39B-Y→CX-491-Y@2005-09-30', 'CX-31A→CX-411@2005-09-30', 'CX-31B→CX-411@2005-09-30', 'CX-39A→CX-491@2005-09-30',
+    'CX-39A-Y→CX-491-Y@2005-09-30', 'CX-39B→CX-491@2005-09-30',
+  ],
+  'CX-20': [
+    'CX-24-PN→CX-421-P@2005-09-30', 'CX-24-PN-J→CX-421-P-Z@2005-09-30', 'CX-28→CX-481@2005-09-30',
+    'CX-28-C5→CX-481-C5@2005-09-30', 'CX-28-J→CX-481-Z@2005-09-30', 'CX-28-J-Y→CX-481-Z@2005-09-30',
+    'CX-28-PN→CX-481-P@2005-09-30', 'CX-28-PN-J→CX-481-P-Z@2005-09-30', 'CX-28-PN-J-Y→CX-481-P-Z@2005-09-30',
+    'CX-28-PN-Y→CX-481-P@2005-09-30', 'CX-28-Y→CX-481@2005-09-30', 'CX-28-Y-C5→CX-481-C5@2005-09-30',
+    'CX-28IR→CX-483@2011-12-31', 'CX-28IR-C5→CX-483-C5@2005-09-30', 'CX-28IR-J→CX-483-Z@2005-09-30',
+    'CX-28IR-J-Y→CX-483-Z@2005-09-30', 'CX-28IR-PN→CX-483-P@2005-09-30', 'CX-28IR-PN-J→CX-483-P-Z@2005-09-30',
+    'CX-28IR-PN-J-Y→CX-483-P-Z@2005-09-30', 'CX-28IR-PN-Y→CX-483-P@2005-09-30', 'CX-28IR-Y→CX-483@2005-09-30',
+    'CX-28IR-Y-C5→CX-483-C5@2005-09-30', 'CX-29→CX-491@2005-09-30', 'CX-29-C5→CX-491-C5@2005-09-30',
+    'CX-29-J→CX-491-Z@2005-09-30', 'CX-29-J-Y→CX-491-Z@2005-09-30', 'CX-29-PN→CX-491-P@2005-09-30',
+    'CX-29-PN-J→CX-491-P-Z@2005-09-30', 'CX-29-PN-J-Y→CX-491-P-Z@2005-09-30', 'CX-29-PN-Y→CX-491-P@2005-09-30',
+    'CX-29-Y→CX-491-Y@2005-09-30', 'CX-29-Y-C5→CX-491-C5@2005-09-30', 'CX-21→CX-411@2005-09-30',
+    'CX-21-C5→CX-411-C5@2005-09-30', 'CX-21-J→CX-411-Z@2005-09-30', 'CX-21-PN→CX-411-P@2005-09-30',
+    'CX-21-PN-J→CX-411-P-Z@2005-09-30', 'CX-22→CX-422@2005-09-30', 'CX-22-C5→CX-422-C5@2005-09-30',
+    'CX-22-J→CX-422-Z@2005-09-30', 'CX-22-PN→CX-422-P@2005-09-30', 'CX-22-PN-J→CX-422-P-Z@2005-09-30',
+    'CX-23→CX-411@2005-09-30', 'CX-23-C5→CX-411-C5@2005-09-30', 'CX-23-J→CX-411-Z@2005-09-30',
+    'CX-23-PN→CX-411-P@2005-09-30', 'CX-23-PN-J→CX-411-P-Z@2005-09-30', 'CX-24→CX-421@2005-09-30',
+    'CX-24-C5→CX-421-C5@2005-09-30', 'CX-24-J→CX-421-Z@2005-09-30',
+  ],
+  'EQ-20': [
+    'EQ-22→CX-444@2005-09-30', 'EQ-22-C5→CX-444@2005-09-30', 'EQ-22-J→CX-444-Z@2005-09-30',
+    'EQ-22-PN→CX-444-P@2005-09-30', 'EQ-22-PN-J→CX-444-P-Z@2005-09-30', 'EQ-23→CX-444@2005-09-30',
+    'EQ-23-C5→CX-444@2005-09-30', 'EQ-23-J→CX-444-Z@2005-09-30', 'EQ-23-PN→CX-444-P@2005-09-30',
+    'EQ-23-PN-J→CX-444-P-Z@2005-09-30', 'EQ-24→CX-442@2005-09-30', 'EQ-24-C5→CX-442@2005-09-30',
+    'EQ-24-J→CX-442-Z@2005-09-30', 'EQ-24-PN→CX-442-P@2005-09-30', 'EQ-24-PN-J→CX-442-P-Z@2005-09-30',
+  ],
+  'RX': [
+    'RX-PRV500→CX-481@2010-09-30', 'RX-PRV500-C5→CX-481@2010-09-30',
+  ],
+  'PM-53': [
+    'PM-T53→PM-T65W@2008-09-30', 'PM-T53-C1→PM-T65W@2008-09-30', 'PM-T53B→PM-T65W@2008-09-30',
+    'PM-T53B-C1→PM-T65W@2008-09-30', 'PM-K53→PM-K65@2008-09-30', 'PM-K53-C1→PM-K65@2008-09-30',
+    'PM-K53B→PM-K65@2008-09-30', 'PM-K53B-C1→PM-K65@2008-09-30', 'PM-L53→PM-L65@2008-09-30',
+    'PM-L53-C1→PM-L65@2008-09-30', 'PM-L53B→PM-L65@2008-09-30', 'PM-L53B-C1→PM-L65@2008-09-30',
+  ],
+};
+/** 系列ごとの検索語。旧形の根拠の URL がこの語の検索を指すことを確かめる */
+const SEARCH_TERMS = { 'CX-20': 'CX-2', 'CX-30': 'CX-3', 'EQ-20': 'EQ-2', CX: 'CX-', 'PM-53': 'PM-', RX: 'RX' };
+
+/**
+ * 検索の旧形のうち、終了品のページの「仕様」の表に型式名が1件ずつ載っていて、値を持たせた形。
+ * CX-39A-Y・CX-39B-Y は表の型式名の欄に無いが、表の注1 に「反射ミラーを付属していないタイプ」として形名が載っている。
+ * ほかの形（-C5・-J・-Y・CX の -PN・PM-53 の -C1・RX-PRV500）は表に形名が無く、値を持たない（`NO_SPECS`）。
+ */
+const SEARCH_SPECCED = [
+  'CX-D100', 'CX-39B-Y', 'CX-24-PN', 'CX-28', 'CX-28-PN', 'CX-28IR', 'CX-28IR-PN', 'CX-D800', 'CX-M10', 'CX-ND300R', 'CX-PRVM3', 'CX-RVM5', 'CX-29', 'CX-29-PN', 'CX-31A', 'CX-31B', 'CX-39A', 'CX-39A-Y', 'CX-39B', 'CX-21', 'CX-21-PN', 'CX-22', 'CX-22-PN', 'CX-23', 'CX-23-PN', 'CX-24', 'EQ-22', 'EQ-22-PN', 'EQ-23', 'EQ-23-PN', 'EQ-24', 'EQ-24-PN', 'PM-T53', 'PM-T53B', 'PM-K53', 'PM-K53B', 'PM-L53', 'PM-L53B',
+];
+
+/**
+ * 検索に載っているが登録しない形。代替推奨品が無く（「代替推奨品はございません」）、終了品のページの仕様の表にも形名が無いので、
+ * 比べる値が公式で取れない（D120「代替機種無」の旧形は、比べる値が公式で取れる場合だけ登録する）。
+ */
+const SEARCH_HELD = ['CX-21S', 'CX-22S', 'CX-24S', 'CX-29S', 'CX-29S-Y'];
+
 /** 代替が2形名ある行の、後継にしなかった方。旧形の note に書いてあること */
 const OTHER_ALT = {
   'MQ-W3A-DC12-24V': 'CX-443', 'MQ-W3AR-DC12-24V': 'CX-443', 'MQ-WN3A-DC12-24V': 'CX-443',
@@ -128,9 +208,13 @@ const HELD = ['MQ-W70C-DC12-24V'];
 const NO_SPECS = [
   ...TABLE[2017].map((p) => p.split('→')[0]).filter((m) => m.endsWith('-C3')),
   'GS-3S-C5', 'GS-5S-C5', 'GS-8S-C8',
+  ...Object.values(SEARCH).flat().map((p) => p.split('→')[0]).filter((m) => !SEARCH_SPECCED.includes(m)),
 ];
-/** -C3 の 17件と GS の 3件。`TABLE` から拾っているので、件数を固定しないと、表の写しが欠けたとき一緒に減って気づけない */
-const NO_SPECS_COUNT = 17 + 3;
+/**
+ * -C3 の 17件と GS の 3件、検索の旧形のうち仕様の表に形名の無い 83件（CX-20 36・EQ-20 9・CX 30・PM-53 6・RX 2）。
+ * `TABLE`・`SEARCH` から拾っているので、件数を固定しないと、表の写しが欠けたとき一緒に減って気づけない
+ */
+const NO_SPECS_COUNT = 17 + 3 + 83;
 
 /**
  * 互換系列を持つ代替（標準の 2m ケーブル〔EQ-500 は端子台〕で、近接センサは接近時ON のねじ型）。移行由来の CX-411・413・421・441 を含む。
@@ -142,7 +226,7 @@ const STANDARD_ALTS = [
   'CX-493-P', 'CX-481', 'CX-481-P', 'CX-482', 'CX-482-P', 'CX-483', 'CX-483-P', 'CX-421-P', 'CX-422', 'CX-422-P',
   'CX-423', 'CX-423-P', 'CX-424', 'CX-424-P', 'EX-43', 'CX-444', 'CX-444-P', 'CX-442', 'EQ-512', 'EX-L212',
   'EX-L212-P', 'EX-L221', 'EX-L221-P', 'EQ-511', 'GX-312MK-A-N', 'GX-318MK-A-N', 'GX-330M-A-N', 'GX-312MLK-A-N',
-  'GX-318MLK-A-N', 'GX-330MLK-A-N', 'GX-308M-A-N', 'GX-308ML-A-N',
+  'GX-318MLK-A-N', 'GX-330MLK-A-N', 'GX-308M-A-N', 'GX-308ML-A-N', 'CX-442-P',
 ];
 
 /**
@@ -151,7 +235,14 @@ const STANDARD_ALTS = [
  */
 const MIGRATED_OLD = ['GX-8M'];
 
-const pairs = Object.entries(TABLE).flatMap(([year, rows]) => rows.map((p) => [year, ...p.split('→')]));
+const pdfPairs = Object.entries(TABLE).flatMap(([year, rows]) => rows.map((p) => [year, ...p.split('→')]));
+/** 検索の対応は [系列, 旧形, 代替, 終了日]。年の PDF の対応と同じ検査（後継・候補・代替の印）にかける */
+const searchPairs = Object.entries(SEARCH).flatMap(([series, rows]) => rows.map((p) => {
+  const [from, rest] = p.split('→');
+  const [to, date] = rest.split('@');
+  return [series, from, to, date];
+}));
+const pairs = [...pdfPairs, ...searchPairs];
 const pana = records.filter((d) => d.maker === 'パナソニック');
 const byModel = new Map(pana.map((d) => [d.model, d]));
 const byId = new Map(records.map((d) => [d.id, d]));
@@ -165,12 +256,12 @@ console.log('パナソニックの受注終了品（光電センサ・近接セ�
     const r = byModel.get(from);
     return !r || r.discontinued !== true || byId.get(r.successorId)?.model !== to;
   });
-  check(`受注終了品の表の対応 ${pairs.length} 本（旧形 ${new Set(pairs.map(([, f]) => f)).size} 件・代替 ${alts.length} 件）が、data の受注終了の印と後継に一致する`,
+  check(`受注終了品の表と検索の対応 ${pairs.length} 本（年の PDF ${pdfPairs.length}・検索 ${searchPairs.length}。旧形 ${new Set(pairs.map(([, f]) => f)).size} 件・代替 ${alts.length} 件）が、data の受注終了の印と後継に一致する`,
     pairs.length > 0 && new Set(pairs.map(([, f]) => f)).size === pairs.length && wrong.length === 0,
     wrong.map(([, f, t]) => `${f}→${t}`).join('・'));
   const declared = new Set(pairs.map(([, f, t]) => `${f}→${t}`));
   const extra = pana.filter((d) => d.successorId && !declared.has(`${d.model}→${byId.get(d.successorId)?.model}`));
-  check('パナソニックの光電・近接で後継を持つ型式は、すべて表の対応にある（表に無い対応 0 本）',
+  check('パナソニックの光電・近接で後継を持つ型式は、すべて表か検索の対応にある（どちらにも無い対応 0 本）',
     pana.some((d) => d.successorId) && extra.length === 0, extra.map((d) => d.model).join('・'));
 }
 
@@ -187,22 +278,36 @@ check(`仕様が確かめられない ${HELD.length} 件（${HELD.join('・')}�
 }
 
 {
-  const bad = pairs.filter(([year, from]) => {
+  const bad = pdfPairs.filter(([year, from]) => {
     const d = byModel.get(from);
     const src = d?.evidence.model;
     if (!src?.srcUrl?.startsWith('https://industry.panasonic.com/') || !src.srcUrl.endsWith(`/completion_${year}.pdf`)
       || !src.srcNote.includes(from) || src.checkedAt === undefined) return true;
     return !d.note.includes(`受注終了時期 ${year}年`) || (!MIGRATED_OLD.includes(from) && src.state !== 'verified');
   });
-  check(`旧形 ${pairs.length} 件の型式の根拠は、その行が載っている年の公式 PDF を指し、note に受注終了時期がある（移行由来の ${MIGRATED_OLD.join('・')} は状態を除く）`,
+  check(`旧形 ${pdfPairs.length} 件の型式の根拠は、その行が載っている年の公式 PDF を指し、note に受注終了時期がある（移行由来の ${MIGRATED_OLD.join('・')} は状態を除く）`,
     bad.length === 0, bad.map(([, f]) => f).join('・'));
+  // 検索の行は、根拠がその系列の検索語の公式の検索を指し、srcNote に行の品番・終了日・代替品番を写し、note に終了日がある
+  const badSearch = searchPairs.filter(([series, from, to, date]) => {
+    const d = byModel.get(from);
+    const src = d?.evidence.model;
+    const [y, m, day] = date.split('-').map(Number);
+    return !src || src.state !== 'verified' || src.checkedAt === undefined
+      || src.srcUrl !== `https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=${encodeURIComponent(SEARCH_TERMS[series])}&disp_lang_cd=1&offset=0`
+      || !src.srcNote.includes(`品番 ${from}｜`) || !src.srcNote.includes(`終了日 ${date.replaceAll('-', '/')}`) || !src.srcNote.includes(`代替品番 ${to}｜`)
+      || !d.note.includes(`受注終了日 ${y}年${m}月${day}日`);
+  });
+  check(`検索の旧形 ${searchPairs.length} 件の型式の根拠は、その系列の検索語の公式の受注終了品の検索を指し、行の品番・終了日・代替品番を写し、note に受注終了日がある`,
+    searchPairs.length > 0 && badSearch.length === 0, badSearch.map(([, f]) => f).join('・'));
+  check(`代替推奨品が無く仕様の表にも形名の無い ${SEARCH_HELD.length} 件（${SEARCH_HELD.join('・')}）は登録していない`,
+    SEARCH_HELD.every((m) => !byModel.has(m)), SEARCH_HELD.filter((m) => byModel.has(m)).join('・'));
   const added = [...pairs.map(([, f]) => f).filter((m) => !MIGRATED_OLD.includes(m)), ...alts].map((m) => byModel.get(m));
   // 仕様の値を持つなら、公式の仕様の表を根拠に持つ。値が無い形（`NO_SPECS`）は根拠も unverified のまま
   const specBad = added.filter((d) => d.evidence.model.srcUrl && (Object.keys(d.specs).length > 0
     ? d.evidence.specs.state !== 'verified' || !d.evidence.specs.srcUrl?.startsWith('https://industry.panasonic.com/')
     : d.evidence.specs.state !== 'unverified'));
   const empty = added.filter((d) => Object.keys(d.specs).length === 0).map((d) => d.model);
-  check(`仕様の値を持つ形は公式の仕様の表を根拠に持ち、値を持たないのは仕様ページに形名の無い ${NO_SPECS_COUNT} 件（PM-24・PM-44 の -C3 と GS の -C5・-C8）だけ`,
+  check(`仕様の値を持つ形は公式の仕様の表を根拠に持ち、値を持たないのは仕様ページに形名の無い ${NO_SPECS_COUNT} 件（PM-24・PM-44 の -C3、GS の -C5・-C8、検索の旧形の -C5・-J・-Y など）だけ`,
     NO_SPECS.length === NO_SPECS_COUNT && specBad.length === 0 && JSON.stringify(empty) === JSON.stringify(NO_SPECS),
     `${specBad.map((d) => d.model).join('・')} ／ 値なし: ${empty.join('・')}`);
 }
