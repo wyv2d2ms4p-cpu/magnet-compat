@@ -15241,8 +15241,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-D100｜型番 CX-D100｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-424｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-d100。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=100",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=100 のページ）の行「品番 CX-D100｜型番 CX-D100｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-424｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-d100。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -15269,8 +15269,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-D100-C5｜型番 CX-D100-C5｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-424-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-d100-c5。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=100",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=100 のページ）の行「品番 CX-D100-C5｜型番 CX-D100-C5｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-424-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-d100-c5。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -15294,8 +15294,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-D100-J｜型番 CX-D100-J｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-424-J｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-d100-j。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=100",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=100 のページ）の行「品番 CX-D100-J｜型番 CX-D100-J｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-424-J｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-d100-j。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -15326,7 +15326,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-3&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-3 で offset を進めて全 6 件を取った結果）の行「品番 CX-39B-Y｜型番 CX-39B-Y｜商品名 小型ビームセンサ CX-30(終了品)｜終了日 2005/09/30｜代替品番 CX-491-Y｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-39b-y。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-3 で offset を進めて全 6 件を取った結果。この行は offset=0 のページ）の行「品番 CX-39B-Y｜型番 CX-39B-Y｜商品名 小型ビームセンサ CX-30(終了品)｜終了日 2005/09/30｜代替品番 CX-491-Y｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-39b-y。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -15359,8 +15359,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-24-PN｜型番 CX-24-PN｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-421-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-24-pn。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=20",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=20 のページ）の行「品番 CX-24-PN｜型番 CX-24-PN｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-421-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-24-pn。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -15387,8 +15387,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-24-PN-J｜型番 CX-24-PN-J｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-421-P-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-24-pn-j。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=20",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=20 のページ）の行「品番 CX-24-PN-J｜型番 CX-24-PN-J｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-421-P-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-24-pn-j。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -15418,8 +15418,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-28｜型番 CX-28｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-481｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=20",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=20 のページ）の行「品番 CX-28｜型番 CX-28｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-481｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -15446,8 +15446,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-28-C5｜型番 CX-28-C5｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-481-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28-c5。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=20",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=20 のページ）の行「品番 CX-28-C5｜型番 CX-28-C5｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-481-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28-c5。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -15471,8 +15471,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-28-J｜型番 CX-28-J｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-481-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28-j。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=20",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=20 のページ）の行「品番 CX-28-J｜型番 CX-28-J｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-481-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28-j。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -15496,8 +15496,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-28-J-Y｜型番 CX-28-J-Y｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-481-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28-j-y。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=20",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=20 のページ）の行「品番 CX-28-J-Y｜型番 CX-28-J-Y｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-481-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28-j-y。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -15527,8 +15527,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-28-PN｜型番 CX-28-PN｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-481-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28-pn。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=20",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=20 のページ）の行「品番 CX-28-PN｜型番 CX-28-PN｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-481-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28-pn。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -15555,8 +15555,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-28-PN-J｜型番 CX-28-PN-J｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-481-P-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28-pn-j。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=20",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=20 のページ）の行「品番 CX-28-PN-J｜型番 CX-28-PN-J｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-481-P-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28-pn-j。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -15580,8 +15580,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-28-PN-J-Y｜型番 CX-28-PN-J-Y｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-481-P-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28-pn-j-y。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=20",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=20 のページ）の行「品番 CX-28-PN-J-Y｜型番 CX-28-PN-J-Y｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-481-P-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28-pn-j-y。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -15605,8 +15605,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-28-PN-Y｜型番 CX-28-PN-Y｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-481-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28-pn-y。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=20",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=20 のページ）の行「品番 CX-28-PN-Y｜型番 CX-28-PN-Y｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-481-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28-pn-y。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -15630,8 +15630,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-28-Y｜型番 CX-28-Y｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-481｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28-y。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=20",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=20 のページ）の行「品番 CX-28-Y｜型番 CX-28-Y｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-481｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28-y。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -15655,8 +15655,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-28-Y-C5｜型番 CX-28-Y-C5｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-481-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28-y-c5。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=20",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=20 のページ）の行「品番 CX-28-Y-C5｜型番 CX-28-Y-C5｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-481-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28-y-c5。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -15686,8 +15686,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-28IR｜型番 CX-28IR｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2011/12/31｜代替品番 CX-483｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28ir。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=20",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=20 のページ）の行「品番 CX-28IR｜型番 CX-28IR｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2011/12/31｜代替品番 CX-483｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28ir。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -15714,8 +15714,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-28IR-C5｜型番 CX-28IR-C5｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-483-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28ir-c5。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=20",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=20 のページ）の行「品番 CX-28IR-C5｜型番 CX-28IR-C5｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-483-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28ir-c5。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -15739,8 +15739,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-28IR-J｜型番 CX-28IR-J｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-483-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28ir-j。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=20",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=20 のページ）の行「品番 CX-28IR-J｜型番 CX-28IR-J｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-483-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28ir-j。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -15764,8 +15764,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-28IR-J-Y｜型番 CX-28IR-J-Y｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-483-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28ir-j-y。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=20",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=20 のページ）の行「品番 CX-28IR-J-Y｜型番 CX-28IR-J-Y｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-483-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28ir-j-y。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -15795,8 +15795,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-28IR-PN｜型番 CX-28IR-PN｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-483-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28ir-pn。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=20",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=20 のページ）の行「品番 CX-28IR-PN｜型番 CX-28IR-PN｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-483-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28ir-pn。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -15823,8 +15823,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-28IR-PN-J｜型番 CX-28IR-PN-J｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-483-P-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28ir-pn-j。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=20",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=20 のページ）の行「品番 CX-28IR-PN-J｜型番 CX-28IR-PN-J｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-483-P-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28ir-pn-j。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -15848,8 +15848,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-28IR-PN-J-Y｜型番 CX-28IR-PN-J-Y｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-483-P-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28ir-pn-j-y。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=20",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=20 のページ）の行「品番 CX-28IR-PN-J-Y｜型番 CX-28IR-PN-J-Y｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-483-P-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28ir-pn-j-y。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -15873,8 +15873,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-D100-PN｜型番 CX-D100-PN｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-424-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-d100-pn。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=120",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=120 のページ）の行「品番 CX-D100-PN｜型番 CX-D100-PN｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-424-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-d100-pn。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -15898,8 +15898,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-D100-PN-C5｜型番 CX-D100-PN-C5｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-424-P-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-d100-pn-c5。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=120",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=120 のページ）の行「品番 CX-D100-PN-C5｜型番 CX-D100-PN-C5｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-424-P-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-d100-pn-c5。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -15923,8 +15923,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-D100-PN-J｜型番 CX-D100-PN-J｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-424-P-J｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-d100-pn-j。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=120",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=120 のページ）の行「品番 CX-D100-PN-J｜型番 CX-D100-PN-J｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-424-P-J｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-d100-pn-j。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -15954,8 +15954,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-D800｜型番 CX-D800｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-422｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-d800。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=120",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=120 のページ）の行「品番 CX-D800｜型番 CX-D800｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-422｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-d800。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -15982,8 +15982,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-D800-C5｜型番 CX-D800-C5｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-422-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-d800-c5。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=120",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=120 のページ）の行「品番 CX-D800-C5｜型番 CX-D800-C5｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-422-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-d800-c5。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16007,8 +16007,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-D800-J｜型番 CX-D800-J｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-422-J｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-d800-j。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=120",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=120 のページ）の行「品番 CX-D800-J｜型番 CX-D800-J｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-422-J｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-d800-j。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16032,8 +16032,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-D800-PN｜型番 CX-D800-PN｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-422-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-d800-pn。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=120",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=120 のページ）の行「品番 CX-D800-PN｜型番 CX-D800-PN｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-422-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-d800-pn。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16057,8 +16057,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-D800-PN-C5｜型番 CX-D800-PN-C5｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-422-P-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-d800-pn-c5。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=120",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=120 のページ）の行「品番 CX-D800-PN-C5｜型番 CX-D800-PN-C5｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-422-P-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-d800-pn-c5。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16082,8 +16082,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-D800-PN-J｜型番 CX-D800-PN-J｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-422-P-J｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-d800-pn-j。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=120",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=120 のページ）の行「品番 CX-D800-PN-J｜型番 CX-D800-PN-J｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-422-P-J｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-d800-pn-j。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16113,8 +16113,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-M10｜型番 CX-M10｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-412｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-m10。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=120",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=120 のページ）の行「品番 CX-M10｜型番 CX-M10｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-412｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-m10。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16141,8 +16141,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-M10-C5｜型番 CX-M10-C5｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-412-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-m10-c5。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=120",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=120 のページ）の行「品番 CX-M10-C5｜型番 CX-M10-C5｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-412-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-m10-c5。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16166,8 +16166,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-M10-J｜型番 CX-M10-J｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-412-J｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-m10-j。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=120",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=120 のページ）の行「品番 CX-M10-J｜型番 CX-M10-J｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-412-J｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-m10-j。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16191,8 +16191,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-M10-PN｜型番 CX-M10-PN｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-412-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-m10-pn。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=120",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=120 のページ）の行「品番 CX-M10-PN｜型番 CX-M10-PN｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-412-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-m10-pn。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16216,8 +16216,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-M10-PN-C5｜型番 CX-M10-PN-C5｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-412-P-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-m10-pn-c5。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=120",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=120 のページ）の行「品番 CX-M10-PN-C5｜型番 CX-M10-PN-C5｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-412-P-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-m10-pn-c5。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16241,8 +16241,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-M10-PN-J｜型番 CX-M10-PN-J｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-412-P-J｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-m10-pn-j。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=120",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=120 のページ）の行「品番 CX-M10-PN-J｜型番 CX-M10-PN-J｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-412-P-J｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-m10-pn-j。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16272,8 +16272,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-ND300R｜型番 CX-ND300R｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-423｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-nd300r。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=120",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=120 のページ）の行「品番 CX-ND300R｜型番 CX-ND300R｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-423｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-nd300r。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16300,8 +16300,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-ND300R-C5｜型番 CX-ND300R-C5｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-423-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-nd300r-c5。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=140",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=140 のページ）の行「品番 CX-ND300R-C5｜型番 CX-ND300R-C5｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-423-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-nd300r-c5。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16325,8 +16325,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-ND300R-J｜型番 CX-ND300R-J｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-423-J｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-nd300r-j。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=140",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=140 のページ）の行「品番 CX-ND300R-J｜型番 CX-ND300R-J｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-423-J｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-nd300r-j。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16350,8 +16350,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-ND300R-PN｜型番 CX-ND300R-PN｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-423-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-nd300r-pn。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=140",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=140 のページ）の行「品番 CX-ND300R-PN｜型番 CX-ND300R-PN｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-423-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-nd300r-pn。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16375,8 +16375,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-ND300R-PN-C5｜型番 CX-ND300R-PN-C5｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-423-P-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-nd300r-pn-c5。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=140",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=140 のページ）の行「品番 CX-ND300R-PN-C5｜型番 CX-ND300R-PN-C5｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-423-P-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-nd300r-pn-c5。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16400,8 +16400,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-ND300R-PN-J｜型番 CX-ND300R-PN-J｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-423-P-J｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-nd300r-pn-j。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=140",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=140 のページ）の行「品番 CX-ND300R-PN-J｜型番 CX-ND300R-PN-J｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-423-P-J｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-nd300r-pn-j。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16431,8 +16431,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-PRVM3｜型番 CX-PRVM3｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-491｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-prvm3。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=140",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=140 のページ）の行「品番 CX-PRVM3｜型番 CX-PRVM3｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-491｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-prvm3。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16459,8 +16459,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-PRVM3-C5｜型番 CX-PRVM3-C5｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-491-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-prvm3-c5。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=140",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=140 のページ）の行「品番 CX-PRVM3-C5｜型番 CX-PRVM3-C5｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-491-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-prvm3-c5。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16484,8 +16484,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-PRVM3-J｜型番 CX-PRVM3-J｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-491-J｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-prvm3-j。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=140",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=140 のページ）の行「品番 CX-PRVM3-J｜型番 CX-PRVM3-J｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-491-J｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-prvm3-j。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16509,8 +16509,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-PRVM3-PN｜型番 CX-PRVM3-PN｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-491-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-prvm3-pn。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=140",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=140 のページ）の行「品番 CX-PRVM3-PN｜型番 CX-PRVM3-PN｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-491-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-prvm3-pn。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16534,8 +16534,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-PRVM3-PN-C5｜型番 CX-PRVM3-PN-C5｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-491-P-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-prvm3-pn-c5。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=140",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=140 のページ）の行「品番 CX-PRVM3-PN-C5｜型番 CX-PRVM3-PN-C5｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-491-P-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-prvm3-pn-c5。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16559,8 +16559,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-PRVM3-PN-J｜型番 CX-PRVM3-PN-J｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-491-P-J｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-prvm3-pn-j。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=140",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=140 のページ）の行「品番 CX-PRVM3-PN-J｜型番 CX-PRVM3-PN-J｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-491-P-J｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-prvm3-pn-j。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16590,8 +16590,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-RVM5｜型番 CX-RVM5｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-493｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-rvm5。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=140",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=140 のページ）の行「品番 CX-RVM5｜型番 CX-RVM5｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-493｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-rvm5。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16618,8 +16618,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-RVM5-C5｜型番 CX-RVM5-C5｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-493-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-rvm5-c5。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=140",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=140 のページ）の行「品番 CX-RVM5-C5｜型番 CX-RVM5-C5｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-493-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-rvm5-c5。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16643,8 +16643,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-RVM5-J｜型番 CX-RVM5-J｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-493-J｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-rvm5-j。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=140",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=140 のページ）の行「品番 CX-RVM5-J｜型番 CX-RVM5-J｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-493-J｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-rvm5-j。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16668,8 +16668,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-RVM5-PN｜型番 CX-RVM5-PN｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-493-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-rvm5-pn。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=140",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=140 のページ）の行「品番 CX-RVM5-PN｜型番 CX-RVM5-PN｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-493-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-rvm5-pn。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16693,8 +16693,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-RVM5-PN-C5｜型番 CX-RVM5-PN-C5｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-493-P-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-rvm5-pn-c5。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=140",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=140 のページ）の行「品番 CX-RVM5-PN-C5｜型番 CX-RVM5-PN-C5｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-493-P-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-rvm5-pn-c5。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16718,8 +16718,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果）の行「品番 CX-RVM5-PN-J｜型番 CX-RVM5-PN-J｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-493-P-J｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-rvm5-pn-j。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-&disp_lang_cd=1&offset=140",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX- で offset を進めて全 157 件を取った結果。この行は offset=140 のページ）の行「品番 CX-RVM5-PN-J｜型番 CX-RVM5-PN-J｜商品名 インバータ光対策回路搭載ビームセンサ[アンプ内蔵] CX(終了品)｜終了日 2011/12/31｜代替品番 CX-493-P-J｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-rvm5-pn-j。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16743,8 +16743,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-28IR-PN-Y｜型番 CX-28IR-PN-Y｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-483-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28ir-pn-y。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=40",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=40 のページ）の行「品番 CX-28IR-PN-Y｜型番 CX-28IR-PN-Y｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-483-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28ir-pn-y。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16768,8 +16768,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-28IR-Y｜型番 CX-28IR-Y｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-483｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28ir-y。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=40",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=40 のページ）の行「品番 CX-28IR-Y｜型番 CX-28IR-Y｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-483｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28ir-y。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16793,8 +16793,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-28IR-Y-C5｜型番 CX-28IR-Y-C5｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-483-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28ir-y-c5。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=40",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=40 のページ）の行「品番 CX-28IR-Y-C5｜型番 CX-28IR-Y-C5｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-483-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-28ir-y-c5。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16824,8 +16824,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-29｜型番 CX-29｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-491｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-29。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=40",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=40 のページ）の行「品番 CX-29｜型番 CX-29｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-491｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-29。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16852,8 +16852,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-29-C5｜型番 CX-29-C5｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-491-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-29-c5。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=40",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=40 のページ）の行「品番 CX-29-C5｜型番 CX-29-C5｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-491-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-29-c5。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16877,8 +16877,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-29-J｜型番 CX-29-J｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-491-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-29-j。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=40",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=40 のページ）の行「品番 CX-29-J｜型番 CX-29-J｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-491-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-29-j。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16902,8 +16902,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-29-J-Y｜型番 CX-29-J-Y｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-491-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-29-j-y。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=40",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=40 のページ）の行「品番 CX-29-J-Y｜型番 CX-29-J-Y｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-491-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-29-j-y。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16933,8 +16933,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-29-PN｜型番 CX-29-PN｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-491-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-29-pn。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=40",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=40 のページ）の行「品番 CX-29-PN｜型番 CX-29-PN｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-491-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-29-pn。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16961,8 +16961,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-29-PN-J｜型番 CX-29-PN-J｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-491-P-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-29-pn-j。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=40",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=40 のページ）の行「品番 CX-29-PN-J｜型番 CX-29-PN-J｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-491-P-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-29-pn-j。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -16986,8 +16986,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-29-PN-J-Y｜型番 CX-29-PN-J-Y｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-491-P-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-29-pn-j-y。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=40",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=40 のページ）の行「品番 CX-29-PN-J-Y｜型番 CX-29-PN-J-Y｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-491-P-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-29-pn-j-y。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17011,8 +17011,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-29-PN-Y｜型番 CX-29-PN-Y｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-491-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-29-pn-y。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=40",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=40 のページ）の行「品番 CX-29-PN-Y｜型番 CX-29-PN-Y｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-491-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-29-pn-y。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17036,8 +17036,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-29-Y｜型番 CX-29-Y｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-491-Y｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-29-y。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=40",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=40 のページ）の行「品番 CX-29-Y｜型番 CX-29-Y｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-491-Y｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-29-y。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17061,8 +17061,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-29-Y-C5｜型番 CX-29-Y-C5｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-491-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-29-y-c5。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=40",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=40 のページ）の行「品番 CX-29-Y-C5｜型番 CX-29-Y-C5｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-491-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-29-y-c5。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17093,7 +17093,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-3&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-3 で offset を進めて全 6 件を取った結果）の行「品番 CX-31A｜型番 CX-31A｜商品名 小型ビームセンサ CX-30(終了品)｜終了日 2005/09/30｜代替品番 CX-411｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-31a。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-3 で offset を進めて全 6 件を取った結果。この行は offset=0 のページ）の行「品番 CX-31A｜型番 CX-31A｜商品名 小型ビームセンサ CX-30(終了品)｜終了日 2005/09/30｜代替品番 CX-411｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-31a。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17127,7 +17127,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-3&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-3 で offset を進めて全 6 件を取った結果）の行「品番 CX-31B｜型番 CX-31B｜商品名 小型ビームセンサ CX-30(終了品)｜終了日 2005/09/30｜代替品番 CX-411｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-31b。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-3 で offset を進めて全 6 件を取った結果。この行は offset=0 のページ）の行「品番 CX-31B｜型番 CX-31B｜商品名 小型ビームセンサ CX-30(終了品)｜終了日 2005/09/30｜代替品番 CX-411｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-31b。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17161,7 +17161,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-3&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-3 で offset を進めて全 6 件を取った結果）の行「品番 CX-39A｜型番 CX-39A｜商品名 小型ビームセンサ CX-30(終了品)｜終了日 2005/09/30｜代替品番 CX-491｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-39a。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-3 で offset を進めて全 6 件を取った結果。この行は offset=0 のページ）の行「品番 CX-39A｜型番 CX-39A｜商品名 小型ビームセンサ CX-30(終了品)｜終了日 2005/09/30｜代替品番 CX-491｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-39a。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17195,7 +17195,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-3&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-3 で offset を進めて全 6 件を取った結果）の行「品番 CX-39A-Y｜型番 CX-39A-Y｜商品名 小型ビームセンサ CX-30(終了品)｜終了日 2005/09/30｜代替品番 CX-491-Y｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-39a-y。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-3 で offset を進めて全 6 件を取った結果。この行は offset=0 のページ）の行「品番 CX-39A-Y｜型番 CX-39A-Y｜商品名 小型ビームセンサ CX-30(終了品)｜終了日 2005/09/30｜代替品番 CX-491-Y｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-39a-y。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17229,7 +17229,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-3&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-3 で offset を進めて全 6 件を取った結果）の行「品番 CX-39B｜型番 CX-39B｜商品名 小型ビームセンサ CX-30(終了品)｜終了日 2005/09/30｜代替品番 CX-491｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-39b。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-3 で offset を進めて全 6 件を取った結果。この行は offset=0 のページ）の行「品番 CX-39B｜型番 CX-39B｜商品名 小型ビームセンサ CX-30(終了品)｜終了日 2005/09/30｜代替品番 CX-491｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-39b。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17263,7 +17263,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-21｜型番 CX-21｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-411｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-21。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=0 のページ）の行「品番 CX-21｜型番 CX-21｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-411｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-21。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17291,7 +17291,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-21-C5｜型番 CX-21-C5｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-411-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-21-c5。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=0 のページ）の行「品番 CX-21-C5｜型番 CX-21-C5｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-411-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-21-c5。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17316,7 +17316,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-21-J｜型番 CX-21-J｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-411-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-21-j。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=0 のページ）の行「品番 CX-21-J｜型番 CX-21-J｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-411-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-21-j。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17347,7 +17347,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-21-PN｜型番 CX-21-PN｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-411-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-21-pn。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=0 のページ）の行「品番 CX-21-PN｜型番 CX-21-PN｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-411-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-21-pn。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17375,7 +17375,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-21-PN-J｜型番 CX-21-PN-J｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-411-P-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-21-pn-j。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=0 のページ）の行「品番 CX-21-PN-J｜型番 CX-21-PN-J｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-411-P-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-21-pn-j。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17406,7 +17406,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-22｜型番 CX-22｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-422｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-22。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=0 のページ）の行「品番 CX-22｜型番 CX-22｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-422｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-22。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17434,7 +17434,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-22-C5｜型番 CX-22-C5｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-422-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-22-c5。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=0 のページ）の行「品番 CX-22-C5｜型番 CX-22-C5｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-422-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-22-c5。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17459,7 +17459,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-22-J｜型番 CX-22-J｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-422-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-22-j。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=0 のページ）の行「品番 CX-22-J｜型番 CX-22-J｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-422-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-22-j。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17490,7 +17490,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-22-PN｜型番 CX-22-PN｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-422-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-22-pn。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=0 のページ）の行「品番 CX-22-PN｜型番 CX-22-PN｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-422-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-22-pn。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17518,7 +17518,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-22-PN-J｜型番 CX-22-PN-J｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-422-P-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-22-pn-j。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=0 のページ）の行「品番 CX-22-PN-J｜型番 CX-22-PN-J｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-422-P-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-22-pn-j。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17549,7 +17549,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-23｜型番 CX-23｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-411｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-23。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=0 のページ）の行「品番 CX-23｜型番 CX-23｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-411｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-23。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17577,7 +17577,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-23-C5｜型番 CX-23-C5｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-411-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-23-c5。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=0 のページ）の行「品番 CX-23-C5｜型番 CX-23-C5｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-411-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-23-c5。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17602,7 +17602,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-23-J｜型番 CX-23-J｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-411-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-23-j。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=0 のページ）の行「品番 CX-23-J｜型番 CX-23-J｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-411-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-23-j。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17633,7 +17633,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-23-PN｜型番 CX-23-PN｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-411-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-23-pn。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=0 のページ）の行「品番 CX-23-PN｜型番 CX-23-PN｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-411-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-23-pn。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17661,7 +17661,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-23-PN-J｜型番 CX-23-PN-J｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-411-P-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-23-pn-j。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=0 のページ）の行「品番 CX-23-PN-J｜型番 CX-23-PN-J｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-411-P-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-23-pn-j。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17692,7 +17692,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-24｜型番 CX-24｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-421｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-24。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=0 のページ）の行「品番 CX-24｜型番 CX-24｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-421｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-24。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17720,7 +17720,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-24-C5｜型番 CX-24-C5｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-421-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-24-c5。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=0 のページ）の行「品番 CX-24-C5｜型番 CX-24-C5｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-421-C5｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-24-c5。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17745,7 +17745,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=CX-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果）の行「品番 CX-24-J｜型番 CX-24-J｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-421-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-24-j。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=CX-2 で offset を進めて全 55 件を取った結果。この行は offset=0 のページ）の行「品番 CX-24-J｜型番 CX-24-J｜商品名 小型ビームセンサ CX-20(終了品)｜終了日 2005/09/30｜代替品番 CX-421-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/cx-24-j。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17776,7 +17776,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=EQ-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=EQ-2 で offset を進めて全 15 件を取った結果）の行「品番 EQ-22｜型番 EQ-22｜商品名 距離設定式・限定反射型ビームセンサ EQ-20(終了品)｜終了日 2005/09/30｜代替品番 CX-444｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/eq-22。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=EQ-2 で offset を進めて全 15 件を取った結果。この行は offset=0 のページ）の行「品番 EQ-22｜型番 EQ-22｜商品名 距離設定式・限定反射型ビームセンサ EQ-20(終了品)｜終了日 2005/09/30｜代替品番 CX-444｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/eq-22。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17804,7 +17804,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=EQ-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=EQ-2 で offset を進めて全 15 件を取った結果）の行「品番 EQ-22-C5｜型番 EQ-22-C5｜商品名 距離設定式・限定反射型ビームセンサ EQ-20(終了品)｜終了日 2005/09/30｜代替品番 CX-444｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/eq-22-c5。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=EQ-2 で offset を進めて全 15 件を取った結果。この行は offset=0 のページ）の行「品番 EQ-22-C5｜型番 EQ-22-C5｜商品名 距離設定式・限定反射型ビームセンサ EQ-20(終了品)｜終了日 2005/09/30｜代替品番 CX-444｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/eq-22-c5。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17829,7 +17829,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=EQ-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=EQ-2 で offset を進めて全 15 件を取った結果）の行「品番 EQ-22-J｜型番 EQ-22-J｜商品名 距離設定式・限定反射型ビームセンサ EQ-20(終了品)｜終了日 2005/09/30｜代替品番 CX-444-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/eq-22-j。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=EQ-2 で offset を進めて全 15 件を取った結果。この行は offset=0 のページ）の行「品番 EQ-22-J｜型番 EQ-22-J｜商品名 距離設定式・限定反射型ビームセンサ EQ-20(終了品)｜終了日 2005/09/30｜代替品番 CX-444-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/eq-22-j。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17860,7 +17860,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=EQ-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=EQ-2 で offset を進めて全 15 件を取った結果）の行「品番 EQ-22-PN｜型番 EQ-22-PN｜商品名 距離設定式・限定反射型ビームセンサ EQ-20(終了品)｜終了日 2005/09/30｜代替品番 CX-444-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/eq-22-pn。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=EQ-2 で offset を進めて全 15 件を取った結果。この行は offset=0 のページ）の行「品番 EQ-22-PN｜型番 EQ-22-PN｜商品名 距離設定式・限定反射型ビームセンサ EQ-20(終了品)｜終了日 2005/09/30｜代替品番 CX-444-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/eq-22-pn。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17888,7 +17888,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=EQ-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=EQ-2 で offset を進めて全 15 件を取った結果）の行「品番 EQ-22-PN-J｜型番 EQ-22-PN-J｜商品名 距離設定式・限定反射型ビームセンサ EQ-20(終了品)｜終了日 2005/09/30｜代替品番 CX-444-P-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/eq-22-pn-j。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=EQ-2 で offset を進めて全 15 件を取った結果。この行は offset=0 のページ）の行「品番 EQ-22-PN-J｜型番 EQ-22-PN-J｜商品名 距離設定式・限定反射型ビームセンサ EQ-20(終了品)｜終了日 2005/09/30｜代替品番 CX-444-P-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/eq-22-pn-j。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17919,7 +17919,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=EQ-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=EQ-2 で offset を進めて全 15 件を取った結果）の行「品番 EQ-23｜型番 EQ-23｜商品名 距離設定式・限定反射型ビームセンサ EQ-20(終了品)｜終了日 2005/09/30｜代替品番 CX-444｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/eq-23。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=EQ-2 で offset を進めて全 15 件を取った結果。この行は offset=0 のページ）の行「品番 EQ-23｜型番 EQ-23｜商品名 距離設定式・限定反射型ビームセンサ EQ-20(終了品)｜終了日 2005/09/30｜代替品番 CX-444｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/eq-23。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17947,7 +17947,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=EQ-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=EQ-2 で offset を進めて全 15 件を取った結果）の行「品番 EQ-23-C5｜型番 EQ-23-C5｜商品名 距離設定式・限定反射型ビームセンサ EQ-20(終了品)｜終了日 2005/09/30｜代替品番 CX-444｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/eq-23-c5。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=EQ-2 で offset を進めて全 15 件を取った結果。この行は offset=0 のページ）の行「品番 EQ-23-C5｜型番 EQ-23-C5｜商品名 距離設定式・限定反射型ビームセンサ EQ-20(終了品)｜終了日 2005/09/30｜代替品番 CX-444｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/eq-23-c5。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -17972,7 +17972,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=EQ-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=EQ-2 で offset を進めて全 15 件を取った結果）の行「品番 EQ-23-J｜型番 EQ-23-J｜商品名 距離設定式・限定反射型ビームセンサ EQ-20(終了品)｜終了日 2005/09/30｜代替品番 CX-444-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/eq-23-j。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=EQ-2 で offset を進めて全 15 件を取った結果。この行は offset=0 のページ）の行「品番 EQ-23-J｜型番 EQ-23-J｜商品名 距離設定式・限定反射型ビームセンサ EQ-20(終了品)｜終了日 2005/09/30｜代替品番 CX-444-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/eq-23-j。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -18003,7 +18003,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=EQ-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=EQ-2 で offset を進めて全 15 件を取った結果）の行「品番 EQ-23-PN｜型番 EQ-23-PN｜商品名 距離設定式・限定反射型ビームセンサ EQ-20(終了品)｜終了日 2005/09/30｜代替品番 CX-444-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/eq-23-pn。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=EQ-2 で offset を進めて全 15 件を取った結果。この行は offset=0 のページ）の行「品番 EQ-23-PN｜型番 EQ-23-PN｜商品名 距離設定式・限定反射型ビームセンサ EQ-20(終了品)｜終了日 2005/09/30｜代替品番 CX-444-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/eq-23-pn。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -18031,7 +18031,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=EQ-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=EQ-2 で offset を進めて全 15 件を取った結果）の行「品番 EQ-23-PN-J｜型番 EQ-23-PN-J｜商品名 距離設定式・限定反射型ビームセンサ EQ-20(終了品)｜終了日 2005/09/30｜代替品番 CX-444-P-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/eq-23-pn-j。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=EQ-2 で offset を進めて全 15 件を取った結果。この行は offset=0 のページ）の行「品番 EQ-23-PN-J｜型番 EQ-23-PN-J｜商品名 距離設定式・限定反射型ビームセンサ EQ-20(終了品)｜終了日 2005/09/30｜代替品番 CX-444-P-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/eq-23-pn-j。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -18062,7 +18062,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=EQ-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=EQ-2 で offset を進めて全 15 件を取った結果）の行「品番 EQ-24｜型番 EQ-24｜商品名 距離設定式・限定反射型ビームセンサ EQ-20(終了品)｜終了日 2005/09/30｜代替品番 CX-442｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/eq-24。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=EQ-2 で offset を進めて全 15 件を取った結果。この行は offset=0 のページ）の行「品番 EQ-24｜型番 EQ-24｜商品名 距離設定式・限定反射型ビームセンサ EQ-20(終了品)｜終了日 2005/09/30｜代替品番 CX-442｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/eq-24。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -18090,7 +18090,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=EQ-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=EQ-2 で offset を進めて全 15 件を取った結果）の行「品番 EQ-24-C5｜型番 EQ-24-C5｜商品名 距離設定式・限定反射型ビームセンサ EQ-20(終了品)｜終了日 2005/09/30｜代替品番 CX-442｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/eq-24-c5。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=EQ-2 で offset を進めて全 15 件を取った結果。この行は offset=0 のページ）の行「品番 EQ-24-C5｜型番 EQ-24-C5｜商品名 距離設定式・限定反射型ビームセンサ EQ-20(終了品)｜終了日 2005/09/30｜代替品番 CX-442｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/eq-24-c5。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -18115,7 +18115,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=EQ-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=EQ-2 で offset を進めて全 15 件を取った結果）の行「品番 EQ-24-J｜型番 EQ-24-J｜商品名 距離設定式・限定反射型ビームセンサ EQ-20(終了品)｜終了日 2005/09/30｜代替品番 CX-442-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/eq-24-j。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=EQ-2 で offset を進めて全 15 件を取った結果。この行は offset=0 のページ）の行「品番 EQ-24-J｜型番 EQ-24-J｜商品名 距離設定式・限定反射型ビームセンサ EQ-20(終了品)｜終了日 2005/09/30｜代替品番 CX-442-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/eq-24-j。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -18146,7 +18146,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=EQ-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=EQ-2 で offset を進めて全 15 件を取った結果）の行「品番 EQ-24-PN｜型番 EQ-24-PN｜商品名 距離設定式・限定反射型ビームセンサ EQ-20(終了品)｜終了日 2005/09/30｜代替品番 CX-442-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/eq-24-pn。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=EQ-2 で offset を進めて全 15 件を取った結果。この行は offset=0 のページ）の行「品番 EQ-24-PN｜型番 EQ-24-PN｜商品名 距離設定式・限定反射型ビームセンサ EQ-20(終了品)｜終了日 2005/09/30｜代替品番 CX-442-P｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/eq-24-pn。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -18174,7 +18174,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=EQ-2&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=EQ-2 で offset を進めて全 15 件を取った結果）の行「品番 EQ-24-PN-J｜型番 EQ-24-PN-J｜商品名 距離設定式・限定反射型ビームセンサ EQ-20(終了品)｜終了日 2005/09/30｜代替品番 CX-442-P-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/eq-24-pn-j。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=EQ-2 で offset を進めて全 15 件を取った結果。この行は offset=0 のページ）の行「品番 EQ-24-PN-J｜型番 EQ-24-PN-J｜商品名 距離設定式・限定反射型ビームセンサ EQ-20(終了品)｜終了日 2005/09/30｜代替品番 CX-442-P-Z｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/eq-24-pn-j。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -18199,7 +18199,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=RX&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=RX で offset を進めて全 36 件を取った結果）の行「品番 RX-PRV500｜型番 RX-PRV500｜商品名 ダイカストビームセンサ[アンプ内蔵] RX(終了品)｜終了日 2010/09/30｜代替品番 CX-481｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/rx-prv500。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=RX で offset を進めて全 36 件を取った結果。この行は offset=0 のページ）の行「品番 RX-PRV500｜型番 RX-PRV500｜商品名 ダイカストビームセンサ[アンプ内蔵] RX(終了品)｜終了日 2010/09/30｜代替品番 CX-481｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/rx-prv500。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -18224,7 +18224,7 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=RX&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=RX で offset を進めて全 36 件を取った結果）の行「品番 RX-PRV500-C5｜型番 RX-PRV500-C5｜商品名 ダイカストビームセンサ[アンプ内蔵] RX(終了品)｜終了日 2010/09/30｜代替品番 CX-481｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/rx-prv500-c5。",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=RX で offset を進めて全 36 件を取った結果。この行は offset=0 のページ）の行「品番 RX-PRV500-C5｜型番 RX-PRV500-C5｜商品名 ダイカストビームセンサ[アンプ内蔵] RX(終了品)｜終了日 2010/09/30｜代替品番 CX-481｜代替商品 小型ビームセンサ[アンプ内蔵] CX-400 Ver.2」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/photoelectric/number/rx-prv500-c5。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -18254,8 +18254,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=PM-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=PM- で offset を進めて全 81 件を取った結果）の行「品番 PM-T53｜型番 PM-T53｜商品名 コの字型マイクロフォトセンサ PM-53(終了品)｜終了日 2008/09/30｜代替品番 PM-T65W｜代替商品 アンプ内蔵・コの字型マイクロフォトセンサ[小型・コネクタ内蔵式] PM-65」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/number/pm-t53。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=PM-&disp_lang_cd=1&offset=60",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=PM- で offset を進めて全 81 件を取った結果。この行は offset=60 のページ）の行「品番 PM-T53｜型番 PM-T53｜商品名 コの字型マイクロフォトセンサ PM-53(終了品)｜終了日 2008/09/30｜代替品番 PM-T65W｜代替商品 アンプ内蔵・コの字型マイクロフォトセンサ[小型・コネクタ内蔵式] PM-65」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/number/pm-t53。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -18282,8 +18282,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=PM-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=PM- で offset を進めて全 81 件を取った結果）の行「品番 PM-T53-C1｜型番 PM-T53-C1｜商品名 コの字型マイクロフォトセンサ PM-53(終了品)｜終了日 2008/09/30｜代替品番 PM-T65W｜代替商品 アンプ内蔵・コの字型マイクロフォトセンサ[小型・コネクタ内蔵式] PM-65」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/number/pm-t53-c1。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=PM-&disp_lang_cd=1&offset=60",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=PM- で offset を進めて全 81 件を取った結果。この行は offset=60 のページ）の行「品番 PM-T53-C1｜型番 PM-T53-C1｜商品名 コの字型マイクロフォトセンサ PM-53(終了品)｜終了日 2008/09/30｜代替品番 PM-T65W｜代替商品 アンプ内蔵・コの字型マイクロフォトセンサ[小型・コネクタ内蔵式] PM-65」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/number/pm-t53-c1。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -18313,8 +18313,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=PM-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=PM- で offset を進めて全 81 件を取った結果）の行「品番 PM-T53B｜型番 PM-T53B｜商品名 コの字型マイクロフォトセンサ PM-53(終了品)｜終了日 2008/09/30｜代替品番 PM-T65W｜代替商品 アンプ内蔵・コの字型マイクロフォトセンサ[小型・コネクタ内蔵式] PM-65」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/number/pm-t53b。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=PM-&disp_lang_cd=1&offset=60",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=PM- で offset を進めて全 81 件を取った結果。この行は offset=60 のページ）の行「品番 PM-T53B｜型番 PM-T53B｜商品名 コの字型マイクロフォトセンサ PM-53(終了品)｜終了日 2008/09/30｜代替品番 PM-T65W｜代替商品 アンプ内蔵・コの字型マイクロフォトセンサ[小型・コネクタ内蔵式] PM-65」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/number/pm-t53b。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -18341,8 +18341,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=PM-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=PM- で offset を進めて全 81 件を取った結果）の行「品番 PM-T53B-C1｜型番 PM-T53B-C1｜商品名 コの字型マイクロフォトセンサ PM-53(終了品)｜終了日 2008/09/30｜代替品番 PM-T65W｜代替商品 アンプ内蔵・コの字型マイクロフォトセンサ[小型・コネクタ内蔵式] PM-65」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/number/pm-t53b-c1。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=PM-&disp_lang_cd=1&offset=60",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=PM- で offset を進めて全 81 件を取った結果。この行は offset=60 のページ）の行「品番 PM-T53B-C1｜型番 PM-T53B-C1｜商品名 コの字型マイクロフォトセンサ PM-53(終了品)｜終了日 2008/09/30｜代替品番 PM-T65W｜代替商品 アンプ内蔵・コの字型マイクロフォトセンサ[小型・コネクタ内蔵式] PM-65」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/number/pm-t53b-c1。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -18372,8 +18372,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=PM-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=PM- で offset を進めて全 81 件を取った結果）の行「品番 PM-K53｜型番 PM-K53｜商品名 コの字型マイクロフォトセンサ PM-53(終了品)｜終了日 2008/09/30｜代替品番 PM-K65｜代替商品 アンプ内蔵・コの字型マイクロフォトセンサ[小型・コネクタ内蔵式] PM-65」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/number/pm-k53。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=PM-&disp_lang_cd=1&offset=20",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=PM- で offset を進めて全 81 件を取った結果。この行は offset=20 のページ）の行「品番 PM-K53｜型番 PM-K53｜商品名 コの字型マイクロフォトセンサ PM-53(終了品)｜終了日 2008/09/30｜代替品番 PM-K65｜代替商品 アンプ内蔵・コの字型マイクロフォトセンサ[小型・コネクタ内蔵式] PM-65」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/number/pm-k53。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -18400,8 +18400,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=PM-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=PM- で offset を進めて全 81 件を取った結果）の行「品番 PM-K53-C1｜型番 PM-K53-C1｜商品名 コの字型マイクロフォトセンサ PM-53(終了品)｜終了日 2008/09/30｜代替品番 PM-K65｜代替商品 アンプ内蔵・コの字型マイクロフォトセンサ[小型・コネクタ内蔵式] PM-65」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/number/pm-k53-c1。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=PM-&disp_lang_cd=1&offset=20",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=PM- で offset を進めて全 81 件を取った結果。この行は offset=20 のページ）の行「品番 PM-K53-C1｜型番 PM-K53-C1｜商品名 コの字型マイクロフォトセンサ PM-53(終了品)｜終了日 2008/09/30｜代替品番 PM-K65｜代替商品 アンプ内蔵・コの字型マイクロフォトセンサ[小型・コネクタ内蔵式] PM-65」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/number/pm-k53-c1。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -18431,8 +18431,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=PM-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=PM- で offset を進めて全 81 件を取った結果）の行「品番 PM-K53B｜型番 PM-K53B｜商品名 コの字型マイクロフォトセンサ PM-53(終了品)｜終了日 2008/09/30｜代替品番 PM-K65｜代替商品 アンプ内蔵・コの字型マイクロフォトセンサ[小型・コネクタ内蔵式] PM-65」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/number/pm-k53b。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=PM-&disp_lang_cd=1&offset=20",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=PM- で offset を進めて全 81 件を取った結果。この行は offset=20 のページ）の行「品番 PM-K53B｜型番 PM-K53B｜商品名 コの字型マイクロフォトセンサ PM-53(終了品)｜終了日 2008/09/30｜代替品番 PM-K65｜代替商品 アンプ内蔵・コの字型マイクロフォトセンサ[小型・コネクタ内蔵式] PM-65」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/number/pm-k53b。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -18459,8 +18459,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=PM-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=PM- で offset を進めて全 81 件を取った結果）の行「品番 PM-K53B-C1｜型番 PM-K53B-C1｜商品名 コの字型マイクロフォトセンサ PM-53(終了品)｜終了日 2008/09/30｜代替品番 PM-K65｜代替商品 アンプ内蔵・コの字型マイクロフォトセンサ[小型・コネクタ内蔵式] PM-65」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/number/pm-k53b-c1。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=PM-&disp_lang_cd=1&offset=20",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=PM- で offset を進めて全 81 件を取った結果。この行は offset=20 のページ）の行「品番 PM-K53B-C1｜型番 PM-K53B-C1｜商品名 コの字型マイクロフォトセンサ PM-53(終了品)｜終了日 2008/09/30｜代替品番 PM-K65｜代替商品 アンプ内蔵・コの字型マイクロフォトセンサ[小型・コネクタ内蔵式] PM-65」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/number/pm-k53b-c1。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -18490,8 +18490,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=PM-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=PM- で offset を進めて全 81 件を取った結果）の行「品番 PM-L53｜型番 PM-L53｜商品名 コの字型マイクロフォトセンサ PM-53(終了品)｜終了日 2008/09/30｜代替品番 PM-L65｜代替商品 アンプ内蔵・コの字型マイクロフォトセンサ[小型・コネクタ内蔵式] PM-65」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/number/pm-l53。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=PM-&disp_lang_cd=1&offset=20",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=PM- で offset を進めて全 81 件を取った結果。この行は offset=20 のページ）の行「品番 PM-L53｜型番 PM-L53｜商品名 コの字型マイクロフォトセンサ PM-53(終了品)｜終了日 2008/09/30｜代替品番 PM-L65｜代替商品 アンプ内蔵・コの字型マイクロフォトセンサ[小型・コネクタ内蔵式] PM-65」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/number/pm-l53。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -18518,8 +18518,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=PM-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=PM- で offset を進めて全 81 件を取った結果）の行「品番 PM-L53-C1｜型番 PM-L53-C1｜商品名 コの字型マイクロフォトセンサ PM-53(終了品)｜終了日 2008/09/30｜代替品番 PM-L65｜代替商品 アンプ内蔵・コの字型マイクロフォトセンサ[小型・コネクタ内蔵式] PM-65」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/number/pm-l53-c1。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=PM-&disp_lang_cd=1&offset=20",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=PM- で offset を進めて全 81 件を取った結果。この行は offset=20 のページ）の行「品番 PM-L53-C1｜型番 PM-L53-C1｜商品名 コの字型マイクロフォトセンサ PM-53(終了品)｜終了日 2008/09/30｜代替品番 PM-L65｜代替商品 アンプ内蔵・コの字型マイクロフォトセンサ[小型・コネクタ内蔵式] PM-65」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/number/pm-l53-c1。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -18549,8 +18549,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=PM-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=PM- で offset を進めて全 81 件を取った結果）の行「品番 PM-L53B｜型番 PM-L53B｜商品名 コの字型マイクロフォトセンサ PM-53(終了品)｜終了日 2008/09/30｜代替品番 PM-L65｜代替商品 アンプ内蔵・コの字型マイクロフォトセンサ[小型・コネクタ内蔵式] PM-65」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/number/pm-l53b。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=PM-&disp_lang_cd=1&offset=20",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=PM- で offset を進めて全 81 件を取った結果。この行は offset=20 のページ）の行「品番 PM-L53B｜型番 PM-L53B｜商品名 コの字型マイクロフォトセンサ PM-53(終了品)｜終了日 2008/09/30｜代替品番 PM-L65｜代替商品 アンプ内蔵・コの字型マイクロフォトセンサ[小型・コネクタ内蔵式] PM-65」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/number/pm-l53b。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
@@ -18577,8 +18577,8 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=PM-&disp_lang_cd=1&offset=0",
-        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=PM- で offset を進めて全 81 件を取った結果）の行「品番 PM-L53B-C1｜型番 PM-L53B-C1｜商品名 コの字型マイクロフォトセンサ PM-53(終了品)｜終了日 2008/09/30｜代替品番 PM-L65｜代替商品 アンプ内蔵・コの字型マイクロフォトセンサ[小型・コネクタ内蔵式] PM-65」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/number/pm-l53b-c1。",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=PM-&disp_lang_cd=1&offset=20",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（「受注終了品・代替推奨品」のページの検索。search_term=PM- で offset を進めて全 81 件を取った結果。この行は offset=20 のページ）の行「品番 PM-L53B-C1｜型番 PM-L53B-C1｜商品名 コの字型マイクロフォトセンサ PM-53(終了品)｜終了日 2008/09/30｜代替品番 PM-L65｜代替商品 アンプ内蔵・コの字型マイクロフォトセンサ[小型・コネクタ内蔵式] PM-65」（2026-12-30 に読んだ）。品番ページは https://industry.panasonic.com/jp/ja/products/fasys/sensor/micro/number/pm-l53b-c1。",
         "checkedAt": "2026-12-30"
       },
       "dims": {
