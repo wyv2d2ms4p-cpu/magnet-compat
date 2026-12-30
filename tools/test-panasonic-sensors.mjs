@@ -1,5 +1,5 @@
 /**
- * パナソニックの受注終了品（光電センサ・近接センサ）の旧形と代替の検査（D120 順番表15）。
+ * パナソニックの受注終了品（光電センサ・近接センサ）の旧形と代替の検査（D120 順番表15・57）。
  *
  * 公式の「受注終了品」の PDF（completion_<年>.pdf）の表の対応（対象型式名→代替型式名）を、ここに書き写して data と
  * 両向きで突き合わせる。data から作らずここに書くのは、data の `successorId` を書き換えたとき・表に無い対応を足したときに、
@@ -108,6 +108,68 @@ const TABLE = {
   ],
 };
 
+/**
+ * 受注終了品の検索（`searchEndedItem`）の行（順番表57。2026-12-30 に読んだ）。年ごとの PDF は 2015年以降しか無く、
+ * 2006〜2010年に受注終了した GXL の3線式・GL・GA-10/GH はこの検索にだけ載っている。キーは検索語、値は `品番→代替品番`
+ * （検索結果の順。代替推奨品の無い行と、近接センサでない行〔検索語 GA の GAD- など〕は入れない。GA-2D は 2020年の PDF の行で
+ * `TABLE` にあるので、ここには入れない）。旧形の根拠は PDF ではなく検索結果のページ（offset）を指す。
+ */
+const SEARCH = {
+  GXL: [
+    'GXL-15F→GX-F15A', 'GXL-15F-C5→GX-F15A-C5', 'GXL-15F-P→GX-F15A-P', 'GXL-15F-P-C5→GX-F15A-P-C5',
+    'GXL-15F-R→GX-F15A-R', 'GXL-15F-R-C5→GX-F15A-R', 'GXL-15FB→GX-F15B', 'GXL-15FB-C5→GX-F15B-C5',
+    'GXL-15FB-P→GX-F15B-P', 'GXL-15FB-P-C5→GX-F15B-P-C5', 'GXL-15FB-R→GX-F15B-R', 'GXL-15FB-R-C5→GX-F15B-R',
+    'GXL-15FI→GX-F15AI', 'GXL-15FI-C5→GX-F15AI-C5', 'GXL-15FI-P→GX-F15AI-P', 'GXL-15FI-P-C5→GX-F15AI-P-C5',
+    'GXL-15FI-R→GX-F15AI-R', 'GXL-15FI-R-C5→GX-F15AI-R', 'GXL-15FIB→GX-F15BI', 'GXL-15FIB-C5→GX-F15BI-C5',
+    'GXL-15FIB-P→GX-F15BI-P', 'GXL-15FIB-P-C5→GX-F15BI-P-C5', 'GXL-15FIB-R→GX-F15BI-R', 'GXL-15H→GX-H15A',
+    'GXL-15H-C5→GX-H15A-C5', 'GXL-15HB→GX-H15B', 'GXL-15HB-C5→GX-H15B-C5', 'GXL-15HI→GX-H15AI', 'GXL-15HIB→GX-H15BI',
+    'GXL-8F→GX-F8A', 'GXL-8F-C5→GX-F8A-C5', 'GXL-8F-R→GX-F8A-R', 'GXL-8F-R-C5→GX-F8A-R', 'GXL-8FB-C5→GX-F8B-C5',
+    'GXL-8FB-R→GX-F8B-R', 'GXL-8FI→GX-F8AI', 'GXL-8FI-C5→GX-F8AI-C5', 'GXL-8FI-R→GX-F8AI-R', 'GXL-8FI-R-C5→GX-F8AI-R',
+    'GXL-8FIB→GX-F8BI', 'GXL-8FIB-C5→GX-F8BI-C5', 'GXL-8FIB-R→GX-F8BI-R', 'GXL-8FIB-R-C5→GX-F8BI-R', 'GXL-8H→GX-H8A',
+    'GXL-8H-C5→GX-H8A-C5', 'GXL-8H-R→GX-H8A-R', 'GXL-8HB→GX-H8B', 'GXL-8HB-C5→GX-H8B-C5', 'GXL-8HB-R→GX-H8B-R',
+    'GXL-8HI→GX-H8AI', 'GXL-8HI-C5→GX-H8AI-C5', 'GXL-8HI-R→GX-H8AI-R', 'GXL-8HIB→GX-H8BI', 'GXL-8HIB-C5→GX-H8BI-C5',
+    'GXL-8HIB-R→GX-H8BI-R', 'GXL-N12F→GX-F12A', 'GXL-N12F-C5→GX-F12A-C5', 'GXL-N12F-P→GX-F12A-P',
+    'GXL-N12F-P-C5→GX-F12A-P-C5', 'GXL-N12F-R→GX-F12A-R', 'GXL-N12F-R-C5→GX-F12A-R', 'GXL-N12FB-C5→GX-F12B-C5',
+    'GXL-N12FB-P→GX-F12B-P', 'GXL-N12FB-P-C5→GX-F12B-P-C5', 'GXL-N12FB-R→GX-F12B-R', 'GXL-N12FB-R-C5→GX-F12B-R',
+    'GXL-N12FI→GX-F12AI', 'GXL-N12FI-C5→GX-F12AI-C5', 'GXL-N12FI-P→GX-F12AI-P', 'GXL-N12FI-P-C5→GX-F12AI-P-C5',
+    'GXL-N12FI-R→GX-F12AI-R', 'GXL-N12FI-R-C5→GX-F12AI-R', 'GXL-N12FIB→GX-F12BI', 'GXL-N12FIB-C5→GX-F12BI-C5',
+    'GXL-N12FIB-P→GX-F12BI-P', 'GXL-N12FIB-P-C5→GX-F12BI-P-C5', 'GXL-N12FIB-R→GX-F12BI-R',
+    'GXL-N12FIB-R-C5→GX-F12BI-R', 'GXL-N12FT→GX-F12A', 'GXL-N12FT-P→GX-F12A-P', 'GXL-N12FTB-P→GX-F12B-P',
+    'GXL-N12FTI→GX-F12AI', 'GXL-N12FTI-P→GX-F12AI-P', 'GXL-N12FTIB→GX-F12BI', 'GXL-N12FTIB-P→GX-F12BI-P',
+  ],
+  GL: [
+    'GL-12F-C5x10→GX-F12A-C5', 'GL-12Fx10→GX-F12A', 'GL-6F→GX-F6A', 'GL-6F-C5→GX-F6A-C5', 'GL-6FB→GX-F6B',
+    'GL-6FB-C5→GX-F6B-C5', 'GL-6FI→GX-F6AI', 'GL-6FI-C5→GX-F6AI-C5', 'GL-6FIB→GX-F6BI', 'GL-6H→GX-H6A',
+    'GL-6H-C5→GX-H6A-C5', 'GL-6HB→GX-H6B', 'GL-6HB-C5→GX-H6B-C5', 'GL-6HI→GX-H6AI', 'GL-6HI-C5→GX-H6AI-C5',
+    'GL-6HIB→GX-H6BI', 'GL-8F-C5x10→GX-F8A-C5', 'GL-8FB-C5x10→GX-F8B-C5', 'GL-8FI-C5x10→GX-F8AI-C5',
+    'GL-8FIBx10→GX-F8BI', 'GL-8FIx10→GX-F8AI', 'GL-8Fx10→GX-F8A', 'GL-8H-C5x10→GX-H8A-C5', 'GL-8HB-C5x10→GX-H8B-C5',
+    'GL-8HBx10→GX-H8B', 'GL-8HI-C5x10→GX-H8AI-C5', 'GL-8HIBx10→GX-H8BI', 'GL-8HIx10→GX-H8AI', 'GL-8Hx10→GX-H8A',
+    'GL-N12F-C5x10→GX-F12A-C5', 'GL-N12F-P-C5x10→GX-F12A-P-C5', 'GL-N12F-Px10→GX-F12A-P', 'GL-N12FB-C5x10→GX-F12B-C5',
+    'GL-N12FB-Px10→GX-F12B-P', 'GL-N12FI-C5x10→GX-F12AI-C5', 'GL-N12FI-Px10→GX-F12AI-P', 'GL-N12FIB-Px10→GX-F12BI-P',
+    'GL-N12FIBx10→GX-F12BI', 'GL-N12FIx10→GX-F12AI', 'GL-N12Fx10→GX-F12A', 'GL-N12H-C5x10→GX-H12A-C5',
+    'GL-N12H-P-C5x10→GX-H12A-P-C5', 'GL-N12H-Px10→GX-H12A-P', 'GL-N12HB-C5x10→GX-H12B-C5',
+    'GL-N12HB-P-C5x10→GX-H12B-P-C5', 'GL-N12HB-Px10→GX-H12B-P', 'GL-N12HBx10→GX-H12B', 'GL-N12HI-C5x10→GX-H12AI-C5',
+    'GL-N12HI-Px10→GX-H12AI-P', 'GL-N12HIB-C5x10→GX-H12BI-C5', 'GL-N12HIB-Px10→GX-H12BI-P', 'GL-N12HIBx10→GX-H12BI',
+    'GL-N12HIx10→GX-H12AI', 'GL-N12Hx10→GX-H12A',
+  ],
+  GH: [
+    'GH-2S→GH-2SE', 'GH-3S→GH-3SE', 'GH-5S→GH-5SE', 'GH-8S→GH-8SE', 'GH-F8S→GH-F8SE',
+  ],
+  GA: [
+    'GA-14→GA-311', 'GA-14-C5→GA-311', 'GA-14J→GA-311', 'GA-15→GA-311', 'GA-15-C5→GA-311', 'GA-15J→GA-311',
+  ],
+};
+const SEARCH_URL = 'https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=';
+
+/**
+ * 検索に代替つきで載っているが登録しない行。後継を付けると、誤った値の型式を後継として案内することになる。
+ * - GXL-8FB・GXL-N12FB・GXL-N12FTB・GL-8FBx10・GL-N12FBx10：代替の GX-F8B・GX-F12B が移行由来で登録済みだが、値が公式の GX-F/H の仕様の表と
+ *   合わない（検出距離 1.6mm・2.5mm と出力 NO。公式は 2.5mm・4.0mm で、B は離れてON）。直すかは依頼者に確かめる。
+ * - GXL-8FB-R-C5：代替が GX-H8BI-R（ヘッドON・異周波）で、同じ系列の他の行（GXL-8FB-R → GX-F8B-R など）の
+ *   「フラットON はフラットON、I の無い形は I の無い形」の対応から外れている。表の誤記かを公式で確かめられない。
+ */
+const SEARCH_HELD = ['GXL-8FB', 'GXL-N12FB', 'GXL-N12FTB', 'GL-8FBx10', 'GL-N12FBx10', 'GXL-8FB-R-C5'];
+
 /** 代替が2形名ある行の、後継にしなかった方。旧形の note に書いてあること */
 const OTHER_ALT = {
   'MQ-W3A-DC12-24V': 'CX-443', 'MQ-W3AR-DC12-24V': 'CX-443', 'MQ-WN3A-DC12-24V': 'CX-443',
@@ -128,9 +190,12 @@ const HELD = ['MQ-W70C-DC12-24V'];
 const NO_SPECS = [
   ...TABLE[2017].map((p) => p.split('→')[0]).filter((m) => m.endsWith('-C3')),
   'GS-3S-C5', 'GS-5S-C5', 'GS-8S-C8',
+  // 終了品のページの仕様の表は GXL が直流2線式（GXL-□U）だけ、GL が GL-18H・18HL だけで、GA-10/GH は仕様のページが無い。
+  // 代替つきの行の旧形の値が公式サイトに無い
+  ...Object.values(SEARCH).flat().map((p) => p.split('→')[0]),
 ];
-/** -C3 の 17件と GS の 3件。`TABLE` から拾っているので、件数を固定しないと、表の写しが欠けたとき一緒に減って気づけない */
-const NO_SPECS_COUNT = 17 + 3;
+/** -C3 の 17件と GS の 3件と、検索の GXL 85・GL 54・GH 5・GA 6 件。`TABLE`・`SEARCH` から拾っているので、件数を固定しないと、表の写しが欠けたとき一緒に減って気づけない */
+const NO_SPECS_COUNT = 17 + 3 + 85 + 54 + 5 + 6;
 
 /**
  * 互換系列を持つ代替（標準の 2m ケーブル〔EQ-500 は端子台〕で、近接センサは接近時ON のねじ型）。移行由来の CX-411・413・421・441 を含む。
@@ -151,7 +216,11 @@ const STANDARD_ALTS = [
  */
 const MIGRATED_OLD = ['GX-8M'];
 
-const pairs = Object.entries(TABLE).flatMap(([year, rows]) => rows.map((p) => [year, ...p.split('→')]));
+// 1つ目の要素は出典：PDF の年か、`search:<検索語>`
+const pairs = [
+  ...Object.entries(TABLE).flatMap(([year, rows]) => rows.map((p) => [year, ...p.split('→')])),
+  ...Object.entries(SEARCH).flatMap(([term, rows]) => rows.map((p) => [`search:${term}`, ...p.split('→')])),
+];
 const pana = records.filter((d) => d.maker === 'パナソニック');
 const byModel = new Map(pana.map((d) => [d.model, d]));
 const byId = new Map(records.map((d) => [d.id, d]));
@@ -181,6 +250,10 @@ check(`後継にしなかった代替型式名（${Object.keys(OTHER_ALT).length
 check(`仕様が確かめられない ${HELD.length} 件（${HELD.join('・')}）は登録していない`,
   HELD.every((m) => !byModel.has(m)), HELD.filter((m) => byModel.has(m)).join('・'));
 
+check(`受注終了品の検索の行のうち、代替の値が公式と合わない・対応が系列から外れる ${SEARCH_HELD.length} 件（${SEARCH_HELD.join('・')}）は登録していない`,
+  SEARCH_HELD.every((m) => !byModel.has(m)) && SEARCH_HELD.every((m) => !pairs.some(([, f]) => f === m)),
+  SEARCH_HELD.filter((m) => byModel.has(m)).join('・'));
+
 {
   const bad = alts.map((m) => byModel.get(m)).filter((d) => !d || 'discontinued' in d || 'successorId' in d);
   check(`代替 ${alts.length} 件は受注終了・後継の印を持たない`, alts.length > 0 && bad.length === 0, bad.map((d) => d?.model).join('・'));
@@ -190,11 +263,18 @@ check(`仕様が確かめられない ${HELD.length} 件（${HELD.join('・')}�
   const bad = pairs.filter(([year, from]) => {
     const d = byModel.get(from);
     const src = d?.evidence.model;
+    if (year.startsWith('search:')) {
+      // 検索の行は、その検索語の結果のページ（offset）を指し、note に検索の行の受注終了日がある
+      const term = year.slice('search:'.length);
+      return !src?.srcUrl?.startsWith(`${SEARCH_URL}${term}&`) || !/&offset=\d+$/.test(src.srcUrl)
+        || !src.srcNote.includes(`品番 ${from}・`) || src.checkedAt === undefined || src.state !== 'verified'
+        || !/受注終了日 \d{4}年\d{1,2}月\d{1,2}日/.test(d.note);
+    }
     if (!src?.srcUrl?.startsWith('https://industry.panasonic.com/') || !src.srcUrl.endsWith(`/completion_${year}.pdf`)
       || !src.srcNote.includes(from) || src.checkedAt === undefined) return true;
     return !d.note.includes(`受注終了時期 ${year}年`) || (!MIGRATED_OLD.includes(from) && src.state !== 'verified');
   });
-  check(`旧形 ${pairs.length} 件の型式の根拠は、その行が載っている年の公式 PDF を指し、note に受注終了時期がある（移行由来の ${MIGRATED_OLD.join('・')} は状態を除く）`,
+  check(`旧形 ${pairs.length} 件の型式の根拠は、その行が載っている年の公式 PDF か受注終了品の検索の結果のページを指し、note に受注終了時期がある（移行由来の ${MIGRATED_OLD.join('・')} は状態を除く）`,
     bad.length === 0, bad.map(([, f]) => f).join('・'));
   const added = [...pairs.map(([, f]) => f).filter((m) => !MIGRATED_OLD.includes(m)), ...alts].map((m) => byModel.get(m));
   // 仕様の値を持つなら、公式の仕様の表を根拠に持つ。値が無い形（`NO_SPECS`）は根拠も unverified のまま
@@ -202,7 +282,7 @@ check(`仕様が確かめられない ${HELD.length} 件（${HELD.join('・')}�
     ? d.evidence.specs.state !== 'verified' || !d.evidence.specs.srcUrl?.startsWith('https://industry.panasonic.com/')
     : d.evidence.specs.state !== 'unverified'));
   const empty = added.filter((d) => Object.keys(d.specs).length === 0).map((d) => d.model);
-  check(`仕様の値を持つ形は公式の仕様の表を根拠に持ち、値を持たないのは仕様ページに形名の無い ${NO_SPECS_COUNT} 件（PM-24・PM-44 の -C3 と GS の -C5・-C8）だけ`,
+  check(`仕様の値を持つ形は公式の仕様の表を根拠に持ち、値を持たないのは仕様ページに形名の無い ${NO_SPECS_COUNT} 件（PM-24・PM-44 の -C3 と GS の -C5・-C8 と、受注終了品の検索の GXL・GL・GH・GA-1□）だけ`,
     NO_SPECS.length === NO_SPECS_COUNT && specBad.length === 0 && JSON.stringify(empty) === JSON.stringify(NO_SPECS),
     `${specBad.map((d) => d.model).join('・')} ／ 値なし: ${empty.join('・')}`);
 }
