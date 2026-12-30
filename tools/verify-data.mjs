@@ -1764,6 +1764,69 @@ check(`シュナイダー TeSys D サーマルの生産終了品 ${tesys10aRows.
   }
 });
 
+/**
+ * 富士電機機器制御 Rep No. C26003（2026年4月10日）添付資料1「生産終了機種ならびに代替機種一覧」（PDF p.2）
+ * 「1)非可逆形電磁接触器」20行の写し（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C26003.pdf。2026-12-30 に読んだ。順番表56）。
+ * 書き方は `生産終了機種→代替機種@AC-3定格電流(A)`。電流は同資料 添付資料2（PDF p.3）の「AC-3定格電流 (A)」で、
+ * 新旧ともシュナイダーの製品データシート（se.com）の [Ie] AC-3 と同じ値。表の写しに電流を入れるのは、データシートの値を誰かが書き換えたら落とすため。
+ * コイルは形名の末尾（表の制御コイル電圧の欄）から決まる。
+ *
+ * 写していない行：
+ * - 「2)可逆形電磁接触器」16行。代替が「非可逆形2台＋渡り線＋メカニカルインタロック」の組み合わせで、1対1の後継にできない。
+ * - 「3)主接点4極電磁接触器」6行（下の C26003_HELD）。旧形の形名が、社内情報の検査の「ロット番号の書式」（数字6桁以上＋英大文字）に
+ *   当たる（LC1D115004F7 の 115004F）。検査を緩めずには登録できないので、扱いを依頼者に確かめるまで登録しない。
+ *   この6行だけの代替 LC1DT200A□ の4形名も登録しない。
+ */
+const SCHNEIDER_C26003 = `
+  LC1D115K7→LC1D115AKUE@115 LC1D115F7→LC1D115AKUE@115 LC1D115L7→LC1D115AKUE@115 LC1D115M7→LC1D115AKUE@115 LC1D115BD→LC1D115ABNE@115
+  LC1D1156K7→LC1D115A6KUE@115 LC1D1156F7→LC1D115A6KUE@115 LC1D1156L7→LC1D115A6KUE@115 LC1D1156M7→LC1D115A6KUE@115 LC1D1156BD→LC1D115A6BNE@115
+  LC1D150K7→LC1D150AKUE@150 LC1D150F7→LC1D150AKUE@150 LC1D150L7→LC1D150AKUE@150 LC1D150M7→LC1D150AKUE@150 LC1D150BD→LC1D150ABNE@150
+  LC1D1506K7→LC1D150A6KUE@150 LC1D1506F7→LC1D150A6KUE@150 LC1D1506L7→LC1D150A6KUE@150 LC1D1506M7→LC1D150A6KUE@150 LC1D1506BD→LC1D150A6BNE@150`;
+const C26003_HELD = 'LC1D115004F7 LC1D115004M7 LC1D115004BD LC1D1150046F7 LC1D1150046M7 LC1D1150046BD LC1DT200AKUE LC1DT200ABNE LC1DT200A6KUE LC1DT200A6BNE'.split(' ');
+/** 形名の末尾のコイルの記号 → 仕様欄の綴り（富士の表の制御コイル電圧の欄、代替は p.1 と添付資料2 のコイル電圧仕様の欄） */
+const C26003_COIL = { K7: 'AC100V', F7: 'AC110V', L7: 'AC200V', M7: 'AC220V', BD: 'DC24V', KUE: 'AC/DC100〜250V', BNE: 'AC/DC24〜60V' };
+const c26003Rows = SCHNEIDER_C26003.trim().split(/\s+/).map((x) => {
+  const m = x.match(/^(LC1D\d+(K7|F7|L7|M7|BD))→(LC1D\d+A6?(KUE|BNE))@(\d+)$/);
+  if (!m) throw new Error(`SCHNEIDER_C26003: 読めない書き方「${x}」`);
+  return { from: m[1], fromCoil: m[2], to: m[3], toCoil: m[4], amps: Number(m[5]) };
+});
+check(`シュナイダー TeSys D 電磁接触器の生産終了品 ${c26003Rows.length} 件と代替 ${new Set(c26003Rows.map((x) => x.to)).size} 件は、富士 Rep No. C26003 添付資料1 の非可逆形の行と後継が一致し、コイルは形名どおり、AC-3 の定格使用電流は写しと一致し（直流操作形 DC24V の旧形と、その代替のコイル AC/DC24〜60V の BNE は定格を仕様欄に持たない。BD の後継は BNE）、適用モータ容量は持たず、出典が富士の資料と se.com のデータシートである。表に無いシュナイダーの接触器 0 件、4極の行の旧形と代替 ${C26003_HELD.length} 形名と可逆形 LC2D の行は登録しない（順番表56）`, (fail) => {
+  if (!c26003Rows.length) fail('表の写しが0行');
+  const contactors = dataRecords.filter((r) => r.category === 'contactor' && r.maker === 'シュナイダー');
+  const byModel = new Map(contactors.map((r) => [r.model, r]));
+  const byId = new Map(dataRecords.map((r) => [r.id, r]));
+  const listed = new Set(c26003Rows.flatMap((x) => [x.from, x.to]));
+  for (const r of contactors) if (!listed.has(r.model)) fail(`${r.id} (${r.model}): 表の写しに無いシュナイダーの接触器`);
+  for (const m of C26003_HELD) if (byModel.has(m)) fail(`${m}: 登録しないと決めた行の形名が登録されている`);
+  for (const r of dataRecords) if (r.maker === 'シュナイダー' && /^LC2D/.test(r.model)) fail(`${r.id}: 可逆形（組み合わせの代替）の行が登録されている`);
+  const checkOne = (r, coilCode, amps, holdsCurrent) => {
+    if (r.specs?.coil !== C26003_COIL[coilCode]) fail(`${r.model}: コイル ${r.specs?.coil} … 形名の ${coilCode} は ${C26003_COIL[coilCode]}`);
+    if (holdsCurrent ? r.specs?.ratedCurrentA !== amps : 'ratedCurrentA' in (r.specs ?? {})) {
+      fail(`${r.model}: 定格使用電流 ${r.specs?.ratedCurrentA} … ${holdsCurrent ? `写しは ${amps}A` : '直流操作形 BD・コイル AC/DC24〜60V の BNE は持たない'}`);
+    }
+    // データシートの容量は 220/230V の値で、ほかのメーカーの登録（200V 級）と電圧の区分が違う
+    if ('ratedPowerKW' in (r.specs ?? {})) fail(`${r.model}: 適用モータ容量を持つ`);
+    if (r.specs?.aux?.a !== 1 || r.specs?.aux?.b !== 1) fail(`${r.model}: 補助接点 ${JSON.stringify(r.specs?.aux)} … データシートは 1 NO + 1 NC`);
+    if (!/^https:\/\/www\.se\.com\/.+\/download-pdf\//.test(r.evidence?.specs?.srcUrl ?? '')) fail(`${r.id}: evidence.specs.srcUrl がシュナイダーのデータシートでない`);
+    if (!r.evidence?.model?.srcNote?.includes('C26003') || !r.note?.includes('C26003')) fail(`${r.id}: 出典の富士の資料（C26003）が evidence と note に無い`);
+  };
+  for (const { from, fromCoil, to, toCoil, amps } of c26003Rows) {
+    const old = byModel.get(from);
+    const alt = byModel.get(to);
+    if (!old) { fail(`${from}: 登録が無い`); continue; }
+    if (!alt) { fail(`${to}: 代替の登録が無い`); continue; }
+    if (old.discontinued !== true) fail(`${from}: discontinued が無い`);
+    if (byId.get(old.successorId) !== alt) fail(`${from}: 後継 ${old.successorId} … 表は ${to}`);
+    if (alt.discontinued || 'successorId' in alt) fail(`${to}: 代替が生産終了・後継付きになっている`);
+    // 接触器の gate は操作電源が直流かを見ないので、直流操作形に定格を持たせると交流操作の候補に並ぶ（三菱・富士の直流操作形と同じ）
+    checkOne(old, fromCoil, amps, fromCoil !== 'BD');
+    // BNE（AC/DC24〜60V）も定格を持たせない。gate はコイル電圧を見ないので、定格があると AC200V 機などの候補に並び、
+    // 操作回路に使えないコイルを勧める（確認役の指摘。BD の旧形と同じ理由）。照合を外すのではなく「持たないこと」を確かめる
+    if (fromCoil === 'BD' && toCoil !== 'BNE') fail(`${from}: 直流操作形の後継が BNE でない（${to}）`);
+    checkOne(alt, toCoil, amps, toCoil !== 'BNE');
+  }
+});
+
 // ---- 追加: 社内情報の混入 ------------------------------------------------
 
 /**
