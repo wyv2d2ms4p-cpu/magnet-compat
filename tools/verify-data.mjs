@@ -1790,7 +1790,7 @@ const c26003Rows = SCHNEIDER_C26003.trim().split(/\s+/).map((x) => {
   if (!m) throw new Error(`SCHNEIDER_C26003: 読めない書き方「${x}」`);
   return { from: m[1], fromCoil: m[2], to: m[3], toCoil: m[4], amps: Number(m[5]) };
 });
-check(`シュナイダー TeSys D 電磁接触器の生産終了品 ${c26003Rows.length} 件と代替 ${new Set(c26003Rows.map((x) => x.to)).size} 件は、富士 Rep No. C26003 添付資料1 の非可逆形の行と後継が一致し、コイルは形名どおり、AC-3 の定格使用電流は写しと一致し（直流操作形 DC24V の旧形は定格を仕様欄に持たない）、適用モータ容量は持たず、出典が富士の資料と se.com のデータシートである。表に無いシュナイダーの接触器 0 件、4極の行の旧形と代替 ${C26003_HELD.length} 形名と可逆形 LC2D の行は登録しない（順番表56）`, (fail) => {
+check(`シュナイダー TeSys D 電磁接触器の生産終了品 ${c26003Rows.length} 件と代替 ${new Set(c26003Rows.map((x) => x.to)).size} 件は、富士 Rep No. C26003 添付資料1 の非可逆形の行と後継が一致し、コイルは形名どおり、AC-3 の定格使用電流は写しと一致し（直流操作形 DC24V の旧形と、その代替のコイル AC/DC24〜60V の BNE は定格を仕様欄に持たない。BD の後継は BNE）、適用モータ容量は持たず、出典が富士の資料と se.com のデータシートである。表に無いシュナイダーの接触器 0 件、4極の行の旧形と代替 ${C26003_HELD.length} 形名と可逆形 LC2D の行は登録しない（順番表56）`, (fail) => {
   if (!c26003Rows.length) fail('表の写しが0行');
   const contactors = dataRecords.filter((r) => r.category === 'contactor' && r.maker === 'シュナイダー');
   const byModel = new Map(contactors.map((r) => [r.model, r]));
@@ -1802,7 +1802,7 @@ check(`シュナイダー TeSys D 電磁接触器の生産終了品 ${c26003Rows
   const checkOne = (r, coilCode, amps, holdsCurrent) => {
     if (r.specs?.coil !== C26003_COIL[coilCode]) fail(`${r.model}: コイル ${r.specs?.coil} … 形名の ${coilCode} は ${C26003_COIL[coilCode]}`);
     if (holdsCurrent ? r.specs?.ratedCurrentA !== amps : 'ratedCurrentA' in (r.specs ?? {})) {
-      fail(`${r.model}: 定格使用電流 ${r.specs?.ratedCurrentA} … ${holdsCurrent ? `写しは ${amps}A` : '直流操作形は持たない'}`);
+      fail(`${r.model}: 定格使用電流 ${r.specs?.ratedCurrentA} … ${holdsCurrent ? `写しは ${amps}A` : '直流操作形 BD・コイル AC/DC24〜60V の BNE は持たない'}`);
     }
     // データシートの容量は 220/230V の値で、ほかのメーカーの登録（200V 級）と電圧の区分が違う
     if ('ratedPowerKW' in (r.specs ?? {})) fail(`${r.model}: 適用モータ容量を持つ`);
@@ -1820,7 +1820,10 @@ check(`シュナイダー TeSys D 電磁接触器の生産終了品 ${c26003Rows
     if (alt.discontinued || 'successorId' in alt) fail(`${to}: 代替が生産終了・後継付きになっている`);
     // 接触器の gate は操作電源が直流かを見ないので、直流操作形に定格を持たせると交流操作の候補に並ぶ（三菱・富士の直流操作形と同じ）
     checkOne(old, fromCoil, amps, fromCoil !== 'BD');
-    checkOne(alt, toCoil, amps, true);
+    // BNE（AC/DC24〜60V）も定格を持たせない。gate はコイル電圧を見ないので、定格があると AC200V 機などの候補に並び、
+    // 操作回路に使えないコイルを勧める（確認役の指摘。BD の旧形と同じ理由）。照合を外すのではなく「持たないこと」を確かめる
+    if (fromCoil === 'BD' && toCoil !== 'BNE') fail(`${from}: 直流操作形の後継が BNE でない（${to}）`);
+    checkOne(alt, toCoil, amps, toCoil !== 'BNE');
   }
 });
 

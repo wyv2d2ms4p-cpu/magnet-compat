@@ -24482,7 +24482,6 @@
     "model": "LC1D115ABNE",
     "modelStatus": "catalog-confirmed",
     "specs": {
-      "ratedCurrentA": 115,
       "coil": "AC/DC24〜60V",
       "aux": {
         "a": 1,
@@ -24503,10 +24502,10 @@
         "state": "verified",
         "srcUrl": "https://www.se.com/uk/en/product/download-pdf/LC1D115ABNE",
         "checkedAt": "2026-12-30",
-        "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D115ABNE、2026-12-30 に読んだ）の「[Ie] rated operational current」115 A (at <60 °C) at <= 440 V AC AC-3 を定格使用電流に、「[Uc] control circuit voltage」24...60 V AC 50/60 Hz ／ 24...60 V DC を操作コイルに、「Auxiliary contact composition」1 NO + 1 NC を補助接点にした。富士の資料 添付資料2（PDF p.3）の「AC-3定格電流 (A)」LC1D115A□： 115A と一致する。適用モータ容量はデータシートの「Motor power kW」が 230 V で 30 kW（AC-3）だが、ほかのメーカーの登録の容量（200V 級）と電圧の区分が違うので持たせていない。"
+        "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D115ABNE、2026-12-30 に読んだ）の「[Uc] control circuit voltage」24...60 V AC 50/60 Hz ／ 24...60 V DC を操作コイルに、「Auxiliary contact composition」1 NO + 1 NC を補助接点にした。「[Ie] rated operational current」の AC-3 115 A (at <60 °C) at <= 440 V AC は、コイルが AC/DC24〜60V で直流操作形 BD の旧形と同じ扱いにするため仕様欄に入れず note に書いた。富士の資料 添付資料2（PDF p.3）の「AC-3定格電流 (A)」LC1D115A□： 115A と一致する。適用モータ容量はデータシートの「Motor power kW」が 230 V で 30 kW（AC-3）だが、ほかのメーカーの登録の容量（200V 級）と電圧の区分が違うので持たせていない。"
       }
     },
-    "note": "シュナイダーブランド TeSys Deca Advanced シリーズの3極（主接点 3 NO）の電磁接触器、主回路はデータシートの Power circuit: connector（電線を直接締める形）、操作コイルは AC/DC24〜60V の AC/DC 両用。富士電機機器制御 Rep No. C26003（2026年4月10日）で LC1D115BD の代替機種として載る（同資料 p.1 の代替機種の欄「TeSys Deca Advancedシリーズ（コイル電圧ワイドレンジ化） 新製品：2026年6月受注開始予定」）。値はシュナイダーのデータシートから取った。適用モータ容量はデータシートで 230 V・30kW（AC-3）。ほかのメーカーの登録（200V 級）と電圧の区分が違うので仕様欄には入れていない。コイルは 24〜60V で、AC100V・AC200V の操作回路には使えない。候補に出たときは操作回路の電圧を確かめる。"
+    "note": "シュナイダーブランド TeSys Deca Advanced シリーズの3極（主接点 3 NO）の電磁接触器、主回路はデータシートの Power circuit: connector（電線を直接締める形）、操作コイルは AC/DC24〜60V の AC/DC 両用。富士電機機器制御 Rep No. C26003（2026年4月10日）で LC1D115BD の代替機種として載る（同資料 p.1 の代替機種の欄「TeSys Deca Advancedシリーズ（コイル電圧ワイドレンジ化） 新製品：2026年6月受注開始予定」）。値はシュナイダーのデータシートから取った。適用モータ容量はデータシートで 230 V・30kW（AC-3）。ほかのメーカーの登録（200V 級）と電圧の区分が違うので仕様欄には入れていない。定格使用電流は AC-3 で 115A（440V 以下。データシートの [Ie]）、AC-1 で 200A。コイルは 24〜60V で、AC100V・AC200V の操作回路には使えない。接触器の候補は定格使用電流と適用モータ容量だけで比べ、コイル電圧を見ないので、定格を仕様欄に入れると AC200V 機などの候補に並ぶ。そのため定格は note にだけ書き、直流操作形の旧形の後継として以外はほかの型式の候補に出ない。操作回路の電圧を確かめて手配する。"
   },
   {
     "id": "SCHN-LC1D115A6KUE",
@@ -24548,7 +24547,6 @@
     "model": "LC1D115A6BNE",
     "modelStatus": "catalog-confirmed",
     "specs": {
-      "ratedCurrentA": 115,
       "coil": "AC/DC24〜60V",
       "aux": {
         "a": 1,
@@ -24569,10 +24567,10 @@
         "state": "verified",
         "srcUrl": "https://www.se.com/uk/en/product/download-pdf/LC1D115A6BNE",
         "checkedAt": "2026-12-30",
-        "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D115A6BNE、2026-12-30 に読んだ）の「[Ie] rated operational current」115 A (at <60 °C) at <= 440 V AC AC-3 を定格使用電流に、「[Uc] control circuit voltage」24...60 V AC 50/60 Hz ／ 24...60 V DC を操作コイルに、「Auxiliary contact composition」1 NO + 1 NC を補助接点にした。富士の資料 添付資料2（PDF p.3）の「AC-3定格電流 (A)」LC1D115A□： 115A と一致する。適用モータ容量はデータシートの「Motor power kW」が 230 V で 30 kW（AC-3）だが、ほかのメーカーの登録の容量（200V 級）と電圧の区分が違うので持たせていない。"
+        "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D115A6BNE、2026-12-30 に読んだ）の「[Uc] control circuit voltage」24...60 V AC 50/60 Hz ／ 24...60 V DC を操作コイルに、「Auxiliary contact composition」1 NO + 1 NC を補助接点にした。「[Ie] rated operational current」の AC-3 115 A (at <60 °C) at <= 440 V AC は、コイルが AC/DC24〜60V で直流操作形 BD の旧形と同じ扱いにするため仕様欄に入れず note に書いた。富士の資料 添付資料2（PDF p.3）の「AC-3定格電流 (A)」LC1D115A□： 115A と一致する。適用モータ容量はデータシートの「Motor power kW」が 230 V で 30 kW（AC-3）だが、ほかのメーカーの登録の容量（200V 級）と電圧の区分が違うので持たせていない。"
       }
     },
-    "note": "シュナイダーブランド TeSys Deca Advanced シリーズの3極（主接点 3 NO）の電磁接触器、主回路は丸形圧着端子形（データシートの Power circuit: lugs-ring terminals）、操作コイルは AC/DC24〜60V の AC/DC 両用。富士電機機器制御 Rep No. C26003（2026年4月10日）で LC1D1156BD の代替機種として載る（同資料 p.1 の代替機種の欄「TeSys Deca Advancedシリーズ（コイル電圧ワイドレンジ化） 新製品：2026年6月受注開始予定」）。値はシュナイダーのデータシートから取った。適用モータ容量はデータシートで 230 V・30kW（AC-3）。ほかのメーカーの登録（200V 級）と電圧の区分が違うので仕様欄には入れていない。コイルは 24〜60V で、AC100V・AC200V の操作回路には使えない。候補に出たときは操作回路の電圧を確かめる。旧形との比較（富士の資料 添付資料2、丸形圧着端子形の例）：外形 W×H×D は旧形 120×154×126mm、この型式の系列 99×152×149mm。コイルの消費電力・動作時間も旧形と違う。"
+    "note": "シュナイダーブランド TeSys Deca Advanced シリーズの3極（主接点 3 NO）の電磁接触器、主回路は丸形圧着端子形（データシートの Power circuit: lugs-ring terminals）、操作コイルは AC/DC24〜60V の AC/DC 両用。富士電機機器制御 Rep No. C26003（2026年4月10日）で LC1D1156BD の代替機種として載る（同資料 p.1 の代替機種の欄「TeSys Deca Advancedシリーズ（コイル電圧ワイドレンジ化） 新製品：2026年6月受注開始予定」）。値はシュナイダーのデータシートから取った。適用モータ容量はデータシートで 230 V・30kW（AC-3）。ほかのメーカーの登録（200V 級）と電圧の区分が違うので仕様欄には入れていない。定格使用電流は AC-3 で 115A（440V 以下。データシートの [Ie]）、AC-1 で 200A。コイルは 24〜60V で、AC100V・AC200V の操作回路には使えない。接触器の候補は定格使用電流と適用モータ容量だけで比べ、コイル電圧を見ないので、定格を仕様欄に入れると AC200V 機などの候補に並ぶ。そのため定格は note にだけ書き、直流操作形の旧形の後継として以外はほかの型式の候補に出ない。操作回路の電圧を確かめて手配する。旧形との比較（富士の資料 添付資料2、丸形圧着端子形の例）：外形 W×H×D は旧形 120×154×126mm、この型式の系列 99×152×149mm。コイルの消費電力・動作時間も旧形と違う。"
   },
   {
     "id": "SCHN-LC1D150AKUE",
@@ -24614,7 +24612,6 @@
     "model": "LC1D150ABNE",
     "modelStatus": "catalog-confirmed",
     "specs": {
-      "ratedCurrentA": 150,
       "coil": "AC/DC24〜60V",
       "aux": {
         "a": 1,
@@ -24635,10 +24632,10 @@
         "state": "verified",
         "srcUrl": "https://www.se.com/uk/en/product/download-pdf/LC1D150ABNE",
         "checkedAt": "2026-12-30",
-        "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D150ABNE、2026-12-30 に読んだ）の「[Ie] rated operational current」150 A (at <60 °C) at <= 440 V AC AC-3 を定格使用電流に、「[Uc] control circuit voltage」24...60 V AC 50/60 Hz ／ 24...60 V DC を操作コイルに、「Auxiliary contact composition」1 NO + 1 NC を補助接点にした。富士の資料 添付資料2（PDF p.3）の「AC-3定格電流 (A)」LC1D150A□： 150A と一致する。適用モータ容量はデータシートの「Motor power kW」が 230 V で 40 kW（AC-3）だが、ほかのメーカーの登録の容量（200V 級）と電圧の区分が違うので持たせていない。"
+        "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D150ABNE、2026-12-30 に読んだ）の「[Uc] control circuit voltage」24...60 V AC 50/60 Hz ／ 24...60 V DC を操作コイルに、「Auxiliary contact composition」1 NO + 1 NC を補助接点にした。「[Ie] rated operational current」の AC-3 150 A (at <60 °C) at <= 440 V AC は、コイルが AC/DC24〜60V で直流操作形 BD の旧形と同じ扱いにするため仕様欄に入れず note に書いた。富士の資料 添付資料2（PDF p.3）の「AC-3定格電流 (A)」LC1D150A□： 150A と一致する。適用モータ容量はデータシートの「Motor power kW」が 230 V で 40 kW（AC-3）だが、ほかのメーカーの登録の容量（200V 級）と電圧の区分が違うので持たせていない。"
       }
     },
-    "note": "シュナイダーブランド TeSys Deca Advanced シリーズの3極（主接点 3 NO）の電磁接触器、主回路はデータシートの Power circuit: connector（電線を直接締める形）、操作コイルは AC/DC24〜60V の AC/DC 両用。富士電機機器制御 Rep No. C26003（2026年4月10日）で LC1D150BD の代替機種として載る（同資料 p.1 の代替機種の欄「TeSys Deca Advancedシリーズ（コイル電圧ワイドレンジ化） 新製品：2026年6月受注開始予定」）。値はシュナイダーのデータシートから取った。適用モータ容量はデータシートで 230 V・40kW（AC-3）。ほかのメーカーの登録（200V 級）と電圧の区分が違うので仕様欄には入れていない。コイルは 24〜60V で、AC100V・AC200V の操作回路には使えない。候補に出たときは操作回路の電圧を確かめる。"
+    "note": "シュナイダーブランド TeSys Deca Advanced シリーズの3極（主接点 3 NO）の電磁接触器、主回路はデータシートの Power circuit: connector（電線を直接締める形）、操作コイルは AC/DC24〜60V の AC/DC 両用。富士電機機器制御 Rep No. C26003（2026年4月10日）で LC1D150BD の代替機種として載る（同資料 p.1 の代替機種の欄「TeSys Deca Advancedシリーズ（コイル電圧ワイドレンジ化） 新製品：2026年6月受注開始予定」）。値はシュナイダーのデータシートから取った。適用モータ容量はデータシートで 230 V・40kW（AC-3）。ほかのメーカーの登録（200V 級）と電圧の区分が違うので仕様欄には入れていない。定格使用電流は AC-3 で 150A（440V 以下。データシートの [Ie]）、AC-1 で 200A。コイルは 24〜60V で、AC100V・AC200V の操作回路には使えない。接触器の候補は定格使用電流と適用モータ容量だけで比べ、コイル電圧を見ないので、定格を仕様欄に入れると AC200V 機などの候補に並ぶ。そのため定格は note にだけ書き、直流操作形の旧形の後継として以外はほかの型式の候補に出ない。操作回路の電圧を確かめて手配する。"
   },
   {
     "id": "SCHN-LC1D150A6KUE",
@@ -24680,7 +24677,6 @@
     "model": "LC1D150A6BNE",
     "modelStatus": "catalog-confirmed",
     "specs": {
-      "ratedCurrentA": 150,
       "coil": "AC/DC24〜60V",
       "aux": {
         "a": 1,
@@ -24701,9 +24697,9 @@
         "state": "verified",
         "srcUrl": "https://www.se.com/uk/en/product/download-pdf/LC1D150A6BNE",
         "checkedAt": "2026-12-30",
-        "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D150A6BNE、2026-12-30 に読んだ）の「[Ie] rated operational current」150 A (at <60 °C) at <= 440 V AC AC-3 を定格使用電流に、「[Uc] control circuit voltage」24...60 V AC 50/60 Hz ／ 24...60 V DC を操作コイルに、「Auxiliary contact composition」1 NO + 1 NC を補助接点にした。富士の資料 添付資料2（PDF p.3）の「AC-3定格電流 (A)」LC1D150A□： 150A と一致する。適用モータ容量はデータシートの「Motor power kW」が 230 V で 40 kW（AC-3）だが、ほかのメーカーの登録の容量（200V 級）と電圧の区分が違うので持たせていない。"
+        "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D150A6BNE、2026-12-30 に読んだ）の「[Uc] control circuit voltage」24...60 V AC 50/60 Hz ／ 24...60 V DC を操作コイルに、「Auxiliary contact composition」1 NO + 1 NC を補助接点にした。「[Ie] rated operational current」の AC-3 150 A (at <60 °C) at <= 440 V AC は、コイルが AC/DC24〜60V で直流操作形 BD の旧形と同じ扱いにするため仕様欄に入れず note に書いた。富士の資料 添付資料2（PDF p.3）の「AC-3定格電流 (A)」LC1D150A□： 150A と一致する。適用モータ容量はデータシートの「Motor power kW」が 230 V で 40 kW（AC-3）だが、ほかのメーカーの登録の容量（200V 級）と電圧の区分が違うので持たせていない。"
       }
     },
-    "note": "シュナイダーブランド TeSys Deca Advanced シリーズの3極（主接点 3 NO）の電磁接触器、主回路は丸形圧着端子形（データシートの Power circuit: lugs-ring terminals）、操作コイルは AC/DC24〜60V の AC/DC 両用。富士電機機器制御 Rep No. C26003（2026年4月10日）で LC1D1506BD の代替機種として載る（同資料 p.1 の代替機種の欄「TeSys Deca Advancedシリーズ（コイル電圧ワイドレンジ化） 新製品：2026年6月受注開始予定」）。値はシュナイダーのデータシートから取った。適用モータ容量はデータシートで 230 V・40kW（AC-3）。ほかのメーカーの登録（200V 級）と電圧の区分が違うので仕様欄には入れていない。コイルは 24〜60V で、AC100V・AC200V の操作回路には使えない。候補に出たときは操作回路の電圧を確かめる。旧形との比較（富士の資料 添付資料2、丸形圧着端子形の例）：外形 W×H×D は旧形 120×154×126mm、この型式の系列 99×152×149mm。コイルの消費電力・動作時間も旧形と違う。"
+    "note": "シュナイダーブランド TeSys Deca Advanced シリーズの3極（主接点 3 NO）の電磁接触器、主回路は丸形圧着端子形（データシートの Power circuit: lugs-ring terminals）、操作コイルは AC/DC24〜60V の AC/DC 両用。富士電機機器制御 Rep No. C26003（2026年4月10日）で LC1D1506BD の代替機種として載る（同資料 p.1 の代替機種の欄「TeSys Deca Advancedシリーズ（コイル電圧ワイドレンジ化） 新製品：2026年6月受注開始予定」）。値はシュナイダーのデータシートから取った。適用モータ容量はデータシートで 230 V・40kW（AC-3）。ほかのメーカーの登録（200V 級）と電圧の区分が違うので仕様欄には入れていない。定格使用電流は AC-3 で 150A（440V 以下。データシートの [Ie]）、AC-1 で 200A。コイルは 24〜60V で、AC100V・AC200V の操作回路には使えない。接触器の候補は定格使用電流と適用モータ容量だけで比べ、コイル電圧を見ないので、定格を仕様欄に入れると AC200V 機などの候補に並ぶ。そのため定格は note にだけ書き、直流操作形の旧形の後継として以外はほかの型式の候補に出ない。操作回路の電圧を確かめて手配する。旧形との比較（富士の資料 添付資料2、丸形圧着端子形の例）：外形 W×H×D は旧形 120×154×126mm、この型式の系列 99×152×149mm。コイルの消費電力・動作時間も旧形と違う。"
   }
 ]
