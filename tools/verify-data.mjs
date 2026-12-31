@@ -1783,6 +1783,14 @@ const SCHNEIDER_C26003 = `
   LC1D150K7→LC1D150AKUE@150 LC1D150F7→LC1D150AKUE@150 LC1D150L7→LC1D150AKUE@150 LC1D150M7→LC1D150AKUE@150 LC1D150BD→LC1D150ABNE@150
   LC1D1506K7→LC1D150A6KUE@150 LC1D1506F7→LC1D150A6KUE@150 LC1D1506L7→LC1D150A6KUE@150 LC1D1506M7→LC1D150A6KUE@150 LC1D1506BD→LC1D150A6BNE@150`;
 const C26003_HELD = 'LC1D115004F7 LC1D115004M7 LC1D115004BD LC1D1150046F7 LC1D1150046M7 LC1D1150046BD LC1DT200AKUE LC1DT200ABNE LC1DT200A6KUE LC1DT200A6BNE'.split(' ');
+/**
+ * AC-3 定格電流 → 適用モータ容量(kW)。シュナイダーの製品データシートの「Motor power kW」の AC-3 の値で、引用の電圧は
+ * 旧形が 220/230 V（日本版は 220...230 V）、代替が 230 V。データシートの 230V の値（依頼者の回答の 220/230V に当たる）を、
+ * ほかのメーカーの登録の 200V 級の容量として持たせる（D120 追記56、2026-12-31）。
+ * 写しに置くのは、データシートの値を誰かが書き換えたら落とすため。電流を持たない型式（BD・BNE）には持たせない：
+ * 電流がどちらかに無い組は容量で比べる（D106 の comparedQuantity）ので、容量だけを持つと交流操作の接触器の候補に並ぶ。
+ */
+const C26003_KW = { 115: 30, 150: 40 };
 /** 形名の末尾のコイルの記号 → 仕様欄の綴り（富士の表の制御コイル電圧の欄、代替は p.1 と添付資料2 のコイル電圧仕様の欄） */
 const C26003_COIL = { K7: 'AC100V', F7: 'AC110V', L7: 'AC200V', M7: 'AC220V', BD: 'DC24V', KUE: 'AC/DC100〜250V', BNE: 'AC/DC24〜60V' };
 const c26003Rows = SCHNEIDER_C26003.trim().split(/\s+/).map((x) => {
@@ -1790,7 +1798,7 @@ const c26003Rows = SCHNEIDER_C26003.trim().split(/\s+/).map((x) => {
   if (!m) throw new Error(`SCHNEIDER_C26003: 読めない書き方「${x}」`);
   return { from: m[1], fromCoil: m[2], to: m[3], toCoil: m[4], amps: Number(m[5]) };
 });
-check(`シュナイダー TeSys D 電磁接触器の生産終了品 ${c26003Rows.length} 件と代替 ${new Set(c26003Rows.map((x) => x.to)).size} 件は、富士 Rep No. C26003 添付資料1 の非可逆形の行と後継が一致し、コイルは形名どおり、AC-3 の定格使用電流は写しと一致し（直流操作形 DC24V の旧形と、その代替のコイル AC/DC24〜60V の BNE は定格を仕様欄に持たない。BD の後継は BNE）、適用モータ容量は持たず、出典が富士の資料と se.com のデータシートである。表に無いシュナイダーの接触器 0 件、4極の行の旧形と代替 ${C26003_HELD.length} 形名と可逆形 LC2D の行は登録しない（順番表56）`, (fail) => {
+check(`シュナイダー TeSys D 電磁接触器の生産終了品 ${c26003Rows.length} 件と代替 ${new Set(c26003Rows.map((x) => x.to)).size} 件は、富士 Rep No. C26003 添付資料1 の非可逆形の行と後継が一致し、コイルは形名どおり、AC-3 の定格使用電流は写しと一致し（直流操作形 DC24V の旧形と、その代替のコイル AC/DC24〜60V の BNE は定格を仕様欄に持たない。BD の後継は BNE）、適用モータ容量は定格使用電流を持つ型式だけがデータシートの 230V の値（依頼者の回答の 220/230V に当たる。115A は 30kW・150A は 40kW。D120 追記56、2026-12-31）を 200V 級として持ち、出典が富士の資料と se.com のデータシートである。表に無いシュナイダーの接触器 0 件、4極の行の旧形と代替 ${C26003_HELD.length} 形名と可逆形 LC2D の行は登録しない（順番表56）`, (fail) => {
   if (!c26003Rows.length) fail('表の写しが0行');
   const contactors = dataRecords.filter((r) => r.category === 'contactor' && r.maker === 'シュナイダー');
   const byModel = new Map(contactors.map((r) => [r.model, r]));
@@ -1804,8 +1812,11 @@ check(`シュナイダー TeSys D 電磁接触器の生産終了品 ${c26003Rows
     if (holdsCurrent ? r.specs?.ratedCurrentA !== amps : 'ratedCurrentA' in (r.specs ?? {})) {
       fail(`${r.model}: 定格使用電流 ${r.specs?.ratedCurrentA} … ${holdsCurrent ? `写しは ${amps}A` : '直流操作形 BD・コイル AC/DC24〜60V の BNE は持たない'}`);
     }
-    // データシートの容量は 220/230V の値で、ほかのメーカーの登録（200V 級）と電圧の区分が違う
-    if ('ratedPowerKW' in (r.specs ?? {})) fail(`${r.model}: 適用モータ容量を持つ`);
+    // 容量は電流を持つ型式だけ（上の C26003_KW の説明）。根拠（D120 追記56）が evidence に無い値は、どこから来たか分からない値になる
+    if (holdsCurrent) {
+      if (r.specs?.ratedPowerKW !== C26003_KW[amps]) fail(`${r.model}: 適用モータ容量 ${r.specs?.ratedPowerKW} … 写しは ${C26003_KW[amps]}kW`);
+      if (!r.evidence?.specs?.srcNote?.includes('D120 追記56') || !r.note?.includes('D120 追記56')) fail(`${r.id}: 容量の根拠（D120 追記56、2026-12-31）が evidence と note に無い`);
+    } else if ('ratedPowerKW' in (r.specs ?? {})) fail(`${r.model}: 定格使用電流を持たないのに適用モータ容量を持つ（容量で候補に並ぶ）`);
     if (r.specs?.aux?.a !== 1 || r.specs?.aux?.b !== 1) fail(`${r.model}: 補助接点 ${JSON.stringify(r.specs?.aux)} … データシートは 1 NO + 1 NC`);
     if (!/^https:\/\/www\.se\.com\/.+\/download-pdf\//.test(r.evidence?.specs?.srcUrl ?? '')) fail(`${r.id}: evidence.specs.srcUrl がシュナイダーのデータシートでない`);
     if (!r.evidence?.model?.srcNote?.includes('C26003') || !r.note?.includes('C26003')) fail(`${r.id}: 出典の富士の資料（C26003）が evidence と note に無い`);
