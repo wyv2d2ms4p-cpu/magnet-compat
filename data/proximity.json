@@ -614,12 +614,12 @@
       "d": 5
     },
     "mounting": "ブラケット型",
-    "note": "角型・薄型",
+    "note": "角型近接センサ[アンプ内蔵] GX-F/H の GX-8タイプ、フラットON。受注終了品の検索で GXL-8FB・GL-8FBx10 の推奨代替品になっている形。検出距離は最大動作距離（安定検出範囲 0〜2.1mm）。出力動作は離れてON（NC）。ケーブル長 1m。【訂正】以前の登録の検出距離 1.6mm（GX-6タイプの値）・出力 接近時ON（NO）は誤り。寸法は以前の登録のまま（公式の寸法図と突き合わせていない）。",
     "specs": {
-      "sensingDistanceMM": 1.6,
+      "sensingDistanceMM": 2.5,
       "threadSize": "角型",
       "voltage": "DC12-24V",
-      "outputSpec": "NPN NO(3線式)",
+      "outputSpec": "NPN NC(3線式)",
       "cableColors": {
         "plus": "茶",
         "minus": "青",
@@ -635,7 +635,10 @@
         "state": "estimated"
       },
       "specs": {
-        "state": "estimated"
+        "state": "estimated",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/gx-8",
+        "checkedAt": "2026-12-31",
+        "srcNote": "パナソニック インダストリー「角型近接センサ[アンプ内蔵] GX-F/H」のページの「仕様」の表「GX-8タイプ」の GX-F8B の欄（2026-12-31 に読んだ。型式は「種類・価格」の表にもある）。確かめたのは検出距離（最大動作距離 2.5mm±8%）・電源電圧（12〜24V DC）・出力（NPN トランジスタ・オープンコレクタ、離れてON）。移行元の検出距離と出力動作をこの表の値に直した（2026-12-31 の依頼者の回答）。電線の被覆色は確かめていない（回路図が画像だけ）。"
       }
     }
   },
@@ -653,10 +656,10 @@
     },
     "mounting": "ブラケット型",
     "specs": {
-      "sensingDistanceMM": 2.5,
+      "sensingDistanceMM": 4,
       "threadSize": "角型",
       "voltage": "DC12-24V",
-      "outputSpec": "NPN NO(3線式)",
+      "outputSpec": "NPN NC(3線式)",
       "cableColors": {
         "plus": "茶",
         "minus": "青",
@@ -672,9 +675,13 @@
         "state": "estimated"
       },
       "specs": {
-        "state": "estimated"
+        "state": "estimated",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/gx-8",
+        "checkedAt": "2026-12-31",
+        "srcNote": "パナソニック インダストリー「角型近接センサ[アンプ内蔵] GX-F/H」のページの「仕様」の表「GX-12タイプ」の GX-F12B の欄（2026-12-31 に読んだ。型式は「種類・価格」の表にもある）。確かめたのは検出距離（最大動作距離 4.0mm±8%）・電源電圧（12〜24V DC）・出力（NPN トランジスタ・オープンコレクタ、離れてON）。移行元の検出距離と出力動作をこの表の値に直した（2026-12-31 の依頼者の回答）。電線の被覆色は確かめていない（回路図が画像だけ）。"
       }
-    }
+    },
+    "note": "角型近接センサ[アンプ内蔵] GX-F/H の GX-12タイプ、フラットON。受注終了品の検索で GXL-N12FB・GXL-N12FTB・GL-N12FBx10 の推奨代替品になっている形。検出距離は最大動作距離（安定検出範囲 0〜3.3mm）。出力動作は離れてON（NC）。ケーブル長 1m。【訂正】以前の登録の検出距離 2.5mm（GX-8タイプの値）・出力 接近時ON（NO）は誤り。寸法は以前の登録のまま（公式の寸法図と突き合わせていない）。"
   },
   {
     "id": "IFM-IE5343",
@@ -16697,6 +16704,131 @@
         "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/gx-8",
         "checkedAt": "2026-12-30",
         "srcNote": "パナソニック インダストリー「角型近接センサ[アンプ内蔵] GX-F/H」のページの「仕様」の表「GX-15タイプ」（最大動作距離 5.0mm±8%、電源電圧 12〜24V DC +10/-15%、使用周囲温度 -25〜+70℃。2026-12-30 に読んだ）。寸法は寸法図が画像だけで、高さ・奥行きの向きの取り方を決めていないので持たない。"
+      }
+    }
+  },
+  {
+    "id": "PANA-GXL8FB",
+    "category": "proximity",
+    "maker": "パナソニック",
+    "model": "GXL-8FB",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PANA-GXF8B",
+    "note": "受注終了品（受注終了日 2010年9月30日）。パナソニックの受注終了品の検索の行の推奨代替品は GX-F8B（角型近接センサ[アンプ内蔵] GX-F/H）。GX-F/H のページのオプションの表：取付スリーブ MS-GX8-1（別売）を GX-8タイプの取付穴に入れると、3線式の GXL-8 のネジ・ナット・金具をそのまま使える。仕様・寸法は持たない。GXL（終了品）のページの仕様の表は直流2線式（GXL-□U）だけで、この形名の値が公式サイトに無い。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=GXL&disp_lang_cd=1&offset=100",
+        "checkedAt": "2026-12-31",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（searchEndedItem。検索語 GXL、全 190 件）の offset=100 の 3 件目の行「品番 GXL-8FB・商品名 マイクロ近接センサ[アンプ内蔵] GXL(終了品)・終了時期 2010/09/30・代替品番 GX-F8B」（2026-12-31 に読んだ）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "PANA-GXLN12FB",
+    "category": "proximity",
+    "maker": "パナソニック",
+    "model": "GXL-N12FB",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PANA-GXF12B",
+    "note": "受注終了品（受注終了日 2010年9月30日）。パナソニックの受注終了品の検索の行の推奨代替品は GX-F12B（角型近接センサ[アンプ内蔵] GX-F/H）。仕様・寸法は持たない。GXL（終了品）のページの仕様の表は直流2線式（GXL-□U）だけで、この形名の値が公式サイトに無い。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=GXL&disp_lang_cd=1&offset=160",
+        "checkedAt": "2026-12-31",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（searchEndedItem。検索語 GXL、全 190 件）の offset=160 の 5 件目の行「品番 GXL-N12FB・商品名 マイクロ近接センサ[アンプ内蔵] GXL(終了品)・終了時期 2010/09/30・代替品番 GX-F12B」（2026-12-31 に読んだ）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "PANA-GXLN12FTB",
+    "category": "proximity",
+    "maker": "パナソニック",
+    "model": "GXL-N12FTB",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PANA-GXF12B",
+    "note": "受注終了品（受注終了日 2010年9月30日）。パナソニックの受注終了品の検索の行の推奨代替品は GX-F12B（角型近接センサ[アンプ内蔵] GX-F/H）。行の備考：生産中止品は端子式ですが、推奨代替品はケーブル式です。仕様・寸法は持たない。GXL（終了品）のページの仕様の表は直流2線式（GXL-□U）だけで、この形名の値が公式サイトに無い。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=GXL&disp_lang_cd=1&offset=180",
+        "checkedAt": "2026-12-31",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（searchEndedItem。検索語 GXL、全 190 件）の offset=180 の 5 件目の行「品番 GXL-N12FTB・商品名 マイクロ近接センサ[アンプ内蔵] GXL(終了品)・終了時期 2010/09/30・代替品番 GX-F12B」（2026-12-31 に読んだ）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "PANA-GL8FBx10",
+    "category": "proximity",
+    "maker": "パナソニック",
+    "model": "GL-8FBx10",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PANA-GXF8B",
+    "note": "受注終了品（受注終了日 2010年9月30日）。パナソニックの受注終了品の検索の行の推奨代替品は GX-F8B（角型近接センサ[アンプ内蔵] GX-F/H）。行の備考：推奨代替品は、1台単位での販売となります。形名の末尾の x10 は、検索の行の品番の綴りのまま。仕様・寸法は持たない。GL（終了品）のページの仕様の表は GL-18H・GL-18HL だけで、この形名の値が公式サイトに無い。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=GL&disp_lang_cd=1&offset=20",
+        "checkedAt": "2026-12-31",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（searchEndedItem。検索語 GL、全 76 件）の offset=20 の 5 件目の行「品番 GL-8FBx10・商品名 小型・ロープライス近接センサ[アンプ内蔵] GL(終了品)・終了時期 2010/09/30・代替品番 GX-F8B」（2026-12-31 に読んだ）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "PANA-GLN12FBx10",
+    "category": "proximity",
+    "maker": "パナソニック",
+    "model": "GL-N12FBx10",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "PANA-GXF12B",
+    "note": "受注終了品（受注終了日 2010年9月30日）。パナソニックの受注終了品の検索の行の推奨代替品は GX-F12B（角型近接センサ[アンプ内蔵] GX-F/H）。行の備考：推奨代替品は、1台単位での販売となります。形名の末尾の x10 は、検索の行の品番の綴りのまま。仕様・寸法は持たない。GL（終了品）のページの仕様の表は GL-18H・GL-18HL だけで、この形名の値が公式サイトに無い。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=GL&disp_lang_cd=1&offset=40",
+        "checkedAt": "2026-12-31",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（searchEndedItem。検索語 GL、全 76 件）の offset=40 の 16 件目の行「品番 GL-N12FBx10・商品名 小型・ロープライス近接センサ[アンプ内蔵] GL(終了品)・終了時期 2010/09/30・代替品番 GX-F12B」（2026-12-31 に読んだ）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
       }
     }
   }
