@@ -24721,5 +24721,429 @@
       }
     },
     "note": "シュナイダーブランド TeSys Deca Advanced シリーズの3極（主接点 3 NO）の電磁接触器、主回路は丸形圧着端子形（データシートの Power circuit: lugs-ring terminals）、操作コイルは AC/DC24〜60V の AC/DC 両用。富士電機機器制御 Rep No. C26003（2026年4月10日）で LC1D1506BD の代替機種として載る（同資料 p.1 の代替機種の欄「TeSys Deca Advancedシリーズ（コイル電圧ワイドレンジ化） 新製品：2026年6月受注開始予定」）。値はシュナイダーのデータシートから取った。適用モータ容量はデータシートで 230V・40kW（AC-3）。データシートの 230V の値（依頼者の回答の 220/230V に当たる）は 200V 級として持たせることになったが（D120 追記56、2026-12-31）、この型式は定格使用電流を持たないので、容量だけを持たせると候補を容量で比べることになり（電流がどちらかに無い組は容量で比べる。D106）、交流操作の接触器の候補に並ぶ。そのため容量も note にだけ書く。定格使用電流は AC-3 で 150A（440V 以下。データシートの [Ie]）、AC-1 で 200A。コイルは 24〜60V で、AC100V・AC200V の操作回路には使えない。接触器の候補は定格使用電流と適用モータ容量だけで比べ、コイル電圧を見ないので、定格を仕様欄に入れると AC200V 機などの候補に並ぶ。そのため定格は note にだけ書き、直流操作形の旧形の後継として以外はほかの型式の候補に出ない。操作回路の電圧を確かめて手配する。旧形との比較（富士の資料 添付資料2、丸形圧着端子形の例）：外形 W×H×D は旧形 120×154×126mm、この型式の系列 99×152×149mm。コイルの消費電力・動作時間も旧形と違う。"
+  },
+  {
+    "id": "MIT-SDQ19",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SD-Q19",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SDT20",
+    "note": "三菱電機の高感度コンタクタ（非可逆式の電磁接触器）。三菱電機 セールスとサービス 91A「高感度ｺﾝﾀｸﾀSD-Q19/QR19形、MSOD-Q19/QR19形 生産中止に関するお知らせ」（2015年4月発行）で生産終了（2016年3月末日受注をもって受注終了、2016年4月末日をもって生産終了。サービス部品〔接点・コイル〕の供給と改造は従来から実施していない）。仕様から探すの特長ページは発売状況 生産終了、受注終了日 2016年03月・生産終了日 2016年03月（生産終了日の月が 91A の「2016年4月末日」と違う。どちらが正しいかは読み取れない）。代替機種は SD-T20（91A の 1/5 ページ「4.代替機種」の表。D120 順番表65）。仕様から探すの代替品の欄も SD-T20 で、補足内容は「取付互換性なし」。仕様から探すの概要は「代表定格18A(AC-3級　AC200V)　DC操作　端子カバー」。直流操作形。操作電圧種類は直流（仕様ページ）。交換するときは、操作電源が直流であることと、その電圧を確かめてください。91A の新旧比較表 6.1（2/5 ページ） での旧形と代替の違い：AC-3 定格は 200-220V 18A → 18A、380-440V 13A → 18A。AC-1 定格は 200-240V 30A → 20A、380-440V 20A → 13A、開放熱電流 30A → 20A（代替のほうが小さい。抵抗負荷に使っている回路では、この値を確かめてください）。コイルの消費電力は DC12V/DC24V で 1.8W → 2.2W（代替は DC48V 以上 3.3W）。コイルを駆動している出力の容量を確かめてください。コイルのサージ吸収機能は、旧形は標準で内蔵（抵抗＋ダイオード）、代替は標準でなし（表の注2：サージ電圧の抑制が要るときは SD-T20SA〔バリスタ取付品〕か、オプションユニット UT-SA□形の追加取付を推奨）。動作時間は、コイルON→主接点ON（DC12V/DC24V）が 60ms以下 → 85ms、コイルOFF→主接点OFF（DC12V/DC24V）が 35ms以下 → 10ms。外形（幅×縦×奥）は 66×58×77mm → 43×75×100mm、取付ピッチは 55×46～50（2-M4）→ 35×60・35×50～52・34×52（2-M4）。取付方向は、横取付は不可 → 可（反時計方向へ90°）、傾斜角度は15° → 30°、逆向き取付・床取付・天井取付は可 → 不可。表の補助接点構成は旧形・代替とも「1a1b / 2a」。仕様から探すの値は、定格が AC-3級（国内定格）AC200～220V で 18A・3.7kW、補助接点（標準）は 1a1b（特殊 2a）。可逆式・直流操作形・機械ラッチ式を区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法は、取付ピッチが範囲や複数の値で書かれていて寸法の欄の形に当てはまらないので、寸法の欄に登録していない。91A の「4.代替機種」は当該品を母体とした特殊品（例：MSOD-Q19KP 等）も対象とするが、特殊品の形名は1件ずつ載っていないので登録していない。",
+    "specs": {
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/091/091A.pdf",
+        "srcNote": "三菱電機 セールスとサービス 91A「高感度ｺﾝﾀｸﾀSD-Q19/QR19形、MSOD-Q19/QR19形 生産中止に関するお知らせ」（2015年4月発行）（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/091/091A.pdf）の 1/5 ページ「1.対象機種」の表の行（電磁接触器｜非可逆式｜SD-Q19）と「4.代替機種」の表の行「SD-Q19｜SD-T20」、生産終了時期は「3.生産終了時期」、生産終了の月は本文1行目。新旧比較表は 6.1（2/5 ページ）（2026-12-31 に PDF のテキストとページの画像で読んだ）。三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=SD-Q19）の基本情報「発売状況 生産終了｜受注終了日 2016年03月｜生産終了日 2016年03月｜代替品 SD-T20（補足内容 取付互換性なし）」（2026-12-31 に読んだ）。",
+        "checkedAt": "2026-12-31"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_YOUTO_SD-Q19_4223&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の SD-Q19 の仕様ページ（2026-12-31 取得）の「製品仕様」直流操作形　高感度コンタクタ、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」18、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」3.7、「接点構成（有効） / 補助接点（標準）」1a1b、「操作電圧種類」直流。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。仕様欄に登録したのは補助接点だけ（定格は note）。",
+        "checkedAt": "2026-12-31"
+      }
+    }
+  },
+  {
+    "id": "MIT-SDT20",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SD-T20",
+    "modelStatus": "catalog-confirmed",
+    "note": "SD-Q19 の代替機種として登録した（三菱電機 セールスとサービス 91A「高感度ｺﾝﾀｸﾀSD-Q19/QR19形、MSOD-Q19/QR19形 生産中止に関するお知らせ」（2015年4月発行）の「4.代替機種」の表と、仕様から探すの SD-Q19 の代替品の欄。D120 順番表65）。仕様から探すの特長ページの発売状況は「発売中」（2026-12-31 時点）、概要は「代表定格18A(AC-3級　AC200V)　DC操作　端子カバー」。特長ページに「DC24V,0.1A定格のトランジスタ出力でダイレクト駆動が可能」とある。直流操作形。操作電圧種類は直流（仕様ページ）。交換するときは、操作電源が直流であることと、その電圧を確かめてください。旧形 SD-Q19 との違いは旧形の note（91A の新旧比較表 6.1（2/5 ページ））。取付互換性はない（仕様から探すの SD-Q19 の代替品の補足内容）。定格は、仕様ページの AC-3級（国内定格）AC200～220V で 18A・3.7kW。補助接点（標準）は 1a1b（特殊 2a）。可逆式・直流操作形・機械ラッチ式を区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法は寸法の欄に登録していない（値は旧形の note）。",
+    "specs": {
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_SD-T20_4410",
+        "srcNote": "三菱電機 セールスとサービス 91A「高感度ｺﾝﾀｸﾀSD-Q19/QR19形、MSOD-Q19/QR19形 生産中止に関するお知らせ」（2015年4月発行）（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/091/091A.pdf）の 1/5 ページ「4.代替機種」の表で、SD-Q19 の行の代替機種の欄に形名がある（表の綴りは「SD-T20」、比較表 6.1（2/5 ページ） の見出しは「SD-T20」）。三菱電機 FA「低圧開閉器 仕様から探す」の SD-Q19 の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=SD-Q19）の代替品の欄も SD-T20。型式の実在は同じサイトの特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_SD-T20_4410）の基本情報「発売状況 発売中」（2026-12-31 に読んだ）。",
+        "checkedAt": "2026-12-31"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_SD-T20_4410&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の SD-T20 の仕様ページ（2026-12-31 取得）の「製品仕様」直流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」18、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」3.7、「接点構成（有効） / 補助接点（標準）」1a1b、「操作電圧種類」直流。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。仕様欄に登録したのは補助接点だけ（定格は note）。",
+        "checkedAt": "2026-12-31"
+      }
+    }
+  },
+  {
+    "id": "MIT-SDQR19",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SD-QR19",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-SD2XT20",
+    "note": "三菱電機の高感度コンタクタ（可逆式の電磁接触器）。三菱電機 セールスとサービス 91A「高感度ｺﾝﾀｸﾀSD-Q19/QR19形、MSOD-Q19/QR19形 生産中止に関するお知らせ」（2015年4月発行）で生産終了（2016年3月末日受注をもって受注終了、2016年4月末日をもって生産終了。サービス部品〔接点・コイル〕の供給と改造は従来から実施していない）。仕様から探すの特長ページは発売状況 生産終了、受注終了日 2016年03月・生産終了日 2016年03月（生産終了日の月が 91A の「2016年4月末日」と違う。どちらが正しいかは読み取れない）。代替機種は SD-2xT20（91A の 1/5 ページ「4.代替機種」の表。D120 順番表65）。仕様から探すの代替品の欄も SD-2xT20 で、補足内容は「取付互換性なし」。仕様から探すの概要は「代表定格18A(AC-3級　AC200V)　DC操作　端子カバー」。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。直流操作形。操作電圧種類は直流（仕様ページ）。交換するときは、操作電源が直流であることと、その電圧を確かめてください。91A の新旧比較表 6.3（4/5 ページ） での旧形と代替の違い：AC-3 定格は 200-220V 18A → 18A、380-440V 13A → 18A。AC-1 定格は 200-240V 30A → 20A、380-440V 20A → 13A、開放熱電流 30A → 20A（代替のほうが小さい。抵抗負荷に使っている回路では、この値を確かめてください）。コイルの消費電力は DC12V/DC24V で 1.8W → 2.2W（代替は DC48V 以上 3.3W）。コイルを駆動している出力の容量を確かめてください。コイルのサージ吸収機能は、旧形は標準で内蔵（抵抗＋ダイオード）、代替は標準でなし（表の注2：サージ電圧の抑制が要るときは SD-T20SA〔バリスタ取付品〕か、オプションユニット UT-SA□形の追加取付を推奨）。動作時間は、コイルON→主接点ON（DC12V/DC24V）が 60ms以下 → 85ms、コイルOFF→主接点OFF（DC12V/DC24V）が 35ms以下 → 10ms。外形（幅×縦×奥）は 133×63.5(79.5)×77.5mm → 97×75(85)×100mm（（ ）付は電線部を含めた寸法。表の注3）、取付ピッチは 110×50～54（2-M4）→ 89×60（2-M4）。取付方向は、横取付は不可 → 不可、傾斜角度は15° → 30°、逆向き取付・床取付・天井取付は可 → 不可。表の補助接点構成は旧形「1a1b×2」、代替「1a1b×2+2b / 2a×2+2b」で、代替の仕様ページの「1a1b×2」と違う（どちらが正しいかは読み取れない）。仕様から探すの値は、定格が AC-3級（国内定格）AC200～220V で 18A・3.7kW、補助接点（標準）は 1a1b×2。可逆式・直流操作形・機械ラッチ式を区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。候補はメーカー指定の後継だけが出る。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法は、取付ピッチが範囲や複数の値で書かれていて寸法の欄の形に当てはまらないので、寸法の欄に登録していない。91A の「4.代替機種」は当該品を母体とした特殊品（例：MSOD-Q19KP 等）も対象とするが、特殊品の形名は1件ずつ載っていないので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/091/091A.pdf",
+        "srcNote": "三菱電機 セールスとサービス 91A「高感度ｺﾝﾀｸﾀSD-Q19/QR19形、MSOD-Q19/QR19形 生産中止に関するお知らせ」（2015年4月発行）（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/091/091A.pdf）の 1/5 ページ「1.対象機種」の表の行（電磁接触器｜可逆式｜SD-QR19）と「4.代替機種」の表の行「SD-QR19｜SD-2xT20」、生産終了時期は「3.生産終了時期」、生産終了の月は本文1行目。新旧比較表は 6.3（4/5 ページ）（2026-12-31 に PDF のテキストとページの画像で読んだ）。三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=SD-QR19）の基本情報「発売状況 生産終了｜受注終了日 2016年03月｜生産終了日 2016年03月｜代替品 SD-2xT20（補足内容 取付互換性なし）」（2026-12-31 に読んだ）。",
+        "checkedAt": "2026-12-31"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_YOUTO_SD-QR19_4226&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の SD-QR19 の仕様ページ（2026-12-31 取得）の「製品仕様」直流操作形　高感度コンタクタ、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」18、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」3.7、「接点構成（有効） / 補助接点（標準）」1a1b×2、「操作電圧種類」直流。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。仕様欄には登録していない（値は note。補助接点は2台分の表記で、仕様欄の形に当てはまらない）。",
+        "checkedAt": "2026-12-31"
+      }
+    }
+  },
+  {
+    "id": "MIT-SD2XT20",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "SD-2xT20",
+    "modelStatus": "catalog-confirmed",
+    "note": "SD-QR19 の代替機種として登録した（三菱電機 セールスとサービス 91A「高感度ｺﾝﾀｸﾀSD-Q19/QR19形、MSOD-Q19/QR19形 生産中止に関するお知らせ」（2015年4月発行）の「4.代替機種」の表と、仕様から探すの SD-QR19 の代替品の欄。D120 順番表65）。仕様から探すの特長ページの発売状況は「発売中」（2026-12-31 時点）、概要は「代表定格18A(AC-3級　AC200V)　DC操作　可逆　端子カバー」。特長ページに「DC24V,0.1A定格のトランジスタ出力でダイレクト駆動が可能」とある。可逆式。交換するときは、インタロックと、主回路・操作回路の配線を確かめてください。直流操作形。操作電圧種類は直流（仕様ページ）。交換するときは、操作電源が直流であることと、その電圧を確かめてください。91A の比較表 6.3 の補助接点構成は「1a1b×2+2b / 2a×2+2b」で、仕様ページの「1a1b×2」と違う（どちらが正しいかは読み取れない）。旧形 SD-QR19 との違いは旧形の note（91A の新旧比較表 6.3（4/5 ページ））。取付互換性はない（仕様から探すの SD-QR19 の代替品の補足内容）。定格は、仕様ページの AC-3級（国内定格）AC200～220V で 18A・3.7kW。補助接点（標準）は 1a1b×2（特殊 2a×2）。可逆式・直流操作形・機械ラッチ式を区別する条件がこのアプリに無いので、定格は仕様欄に登録せず、ここにだけ書く。操作コイルの電圧は登録していない（同じ形名でコイル電圧を選んで発注するため）。外形・取付寸法は寸法の欄に登録していない（値は旧形の note）。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_SD-2xT20_4247",
+        "srcNote": "三菱電機 セールスとサービス 91A「高感度ｺﾝﾀｸﾀSD-Q19/QR19形、MSOD-Q19/QR19形 生産中止に関するお知らせ」（2015年4月発行）（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/091/091A.pdf）の 1/5 ページ「4.代替機種」の表で、SD-QR19 の行の代替機種の欄に形名がある（表の綴りは「SD-2XT20」、比較表 6.3（4/5 ページ） の見出しは「SD-2×T20」）。三菱電機 FA「低圧開閉器 仕様から探す」の SD-QR19 の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=SD-QR19）の代替品の欄も SD-2xT20。型式の実在は同じサイトの特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=CONTACTOR_SD-2xT20_4247）の基本情報「発売状況 発売中」（2026-12-31 に読んだ）。",
+        "checkedAt": "2026-12-31"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=CONTACTOR_SD-2xT20_4247&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の SD-2xT20 の仕様ページ（2026-12-31 取得）の「製品仕様」可逆式　直流操作形、「主接点 定格使用電流 [A] / 三相モータ AC-3級（国内定格） / AC200～220V」18、「主接点 定格容量 [Kw] / 三相モータ AC-3級（国内定格） / AC200～220V」3.7、「接点構成（有効） / 補助接点（標準）」1a1b×2、「操作電圧種類」直流。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。仕様欄には登録していない（値は note。補助接点は2台分の表記で、仕様欄の形に当てはまらない）。",
+        "checkedAt": "2026-12-31"
+      }
+    }
+  },
+  {
+    "id": "MIT-BA65",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "B-A65",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-BN65",
+    "note": "三菱電機の主回路 B 接点形電磁接触器。三菱電機 セールスとサービス 060「B(D)-A65/A100 形 主回路 B 接点形電磁接触器 生産終了のお知らせ」（2009年9月発行）で生産終了（2009年12月末日受注をもって生産終了。生産終了の理由は金型・生産設備の老朽化で、現行機種〔N シリーズ〕に統合。サービス部品のコイル・接点は生産終了後7年間供給、改造は発売時より対応していない）。同資料「１．対象形名と代替機種」の表の代替機種は B-N65（D120 順番表68）。同じ表に NK 規格認定品の行が同じ形名であり（認定番号が別）、生産終了に合わせて NK 規格認定を取下げると書かれている。主接点が b 接点の電磁接触器。コイルを切ったときに主回路が閉じるので、主接点の構成（a・b の数）を確かめてください。旧形の定格・補助接点・コイル電圧・外形は 060 に無く（表は形名の対応だけ）、三菱電機 FA「低圧開閉器 仕様から探す」に旧形の特長ページも無い（別のページへ転送される）ので登録していない。代替 B-N65 の値は B-N65 の note。主接点が a 接点の電磁接触器と混ぜて比べないよう、定格は仕様欄に持たせない。候補はメーカー指定の後継だけが出る。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/060/060.pdf",
+        "srcNote": "三菱電機 セールスとサービス 060「B(D)-A65/A100 形 主回路 B 接点形電磁接触器 生産終了のお知らせ」（2009年9月発行）（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/060/060.pdf）の 1/1 ページ「１．対象形名と代替機種」の表の行「B-A65｜B-N65」（NK 規格認定品の欄にも同じ形名の行がある）、「３．生産終了時期」「４．生産終了後の対応」（2026-12-31 に PDF のテキストで読んだ）。三菱電機 FA「低圧開閉器 仕様から探す」に旧形の特長ページは無い（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=B-A65 は HTTP 302 で転送される。2026-12-31 に確かめた）。",
+        "checkedAt": "2026-12-31"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-BN65",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "B-N65",
+    "modelStatus": "catalog-confirmed",
+    "note": "B-A65 の代替機種として登録した（三菱電機 セールスとサービス 060「B(D)-A65/A100 形 主回路 B 接点形電磁接触器 生産終了のお知らせ」（2009年9月発行）の「１．対象形名と代替機種」の表。D120 順番表68）。仕様から探すの特長ページの発売状況は「発売中」（2026-12-31 時点）、概要は「代表定格20A(b接点2極直列　DC2級　DC110V)　AC操作　主回路Ｂ接点」。仕様から探すのシリーズ名「B-T/Nシリーズ(主回路B接点形)」。主接点が b 接点の電磁接触器。コイルを切ったときに主回路が閉じるので、主接点の構成（a・b の数）を確かめてください。仕様から探すの値は、交流操作形　主b接点、主接点（標準） 1a2b・（特殊） 3b、b接点の三相（閉路6Ie、遮断なし）AC200～220V の定格使用電流 50A・AC380～440V 35A、主接点の開放熱電流 80A、補助接点（標準） 2a2b、製品取付方法 ねじ。主接点が a 接点の電磁接触器と混ぜて比べないよう、定格は仕様欄に登録せず、ここにだけ書く。コイル電圧は選んで発注するものなので登録していない。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=B-N65",
+        "srcNote": "三菱電機 セールスとサービス 060「B(D)-A65/A100 形 主回路 B 接点形電磁接触器 生産終了のお知らせ」（2009年9月発行）（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/060/060.pdf）の「１．対象形名と代替機種」の表で、B-A65 の行の代替機種の欄に形名がある（2026-12-31 に読んだ）。型式の実在は三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=B-N65）の基本情報「発売状況 発売中」（2026-12-31 に読んだ）。",
+        "checkedAt": "2026-12-31"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=B-CONTACTOR_B-N65_4167&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の B-N65 の仕様ページ（2026-12-31 取得）の「製品仕様」交流操作形　主b接点、「接点構成（有効） / 主接点（標準）」1a2b・「主接点（特殊）」3b、「主接点 交流定格使用電流 [A] b接点 / 三相（開閉条件：閉路6Ie、遮断なし） / AC200～220V」50・「同 / AC380～440V」35、「主接点 開放熱電流 [A]」80、「接点構成（有効） / 補助接点（標準）」2a2b、「操作電圧種類」交流、「製品取付方法」ねじ。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。仕様欄に登録したのは無い（値は note）。",
+        "checkedAt": "2026-12-31"
+      }
+    }
+  },
+  {
+    "id": "MIT-BDA65",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "BD-A65",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-BDN65",
+    "note": "三菱電機の主回路 B 接点形電磁接触器。三菱電機 セールスとサービス 060「B(D)-A65/A100 形 主回路 B 接点形電磁接触器 生産終了のお知らせ」（2009年9月発行）で生産終了（2009年12月末日受注をもって生産終了。生産終了の理由は金型・生産設備の老朽化で、現行機種〔N シリーズ〕に統合。サービス部品のコイル・接点は生産終了後7年間供給、改造は発売時より対応していない）。同資料「１．対象形名と代替機種」の表の代替機種は BD-N65（D120 順番表68）。同じ表に NK 規格認定品の行が同じ形名であり（認定番号が別）、生産終了に合わせて NK 規格認定を取下げると書かれている。主接点が b 接点の電磁接触器。コイルを切ったときに主回路が閉じるので、主接点の構成（a・b の数）を確かめてください。BD-A65 の操作方式は 060 に書かれておらず読み取れないが、代替の BD-N65 は直流操作形（仕様から探す）。交換するときは、操作電源が直流であることと、その電圧を確かめてください。旧形の定格・補助接点・コイル電圧・外形は 060 に無く（表は形名の対応だけ）、三菱電機 FA「低圧開閉器 仕様から探す」に旧形の特長ページも無い（別のページへ転送される）ので登録していない。代替 BD-N65 の値は BD-N65 の note。主接点が a 接点の電磁接触器と混ぜて比べないよう、定格は仕様欄に持たせない。候補はメーカー指定の後継だけが出る。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/060/060.pdf",
+        "srcNote": "三菱電機 セールスとサービス 060「B(D)-A65/A100 形 主回路 B 接点形電磁接触器 生産終了のお知らせ」（2009年9月発行）（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/060/060.pdf）の 1/1 ページ「１．対象形名と代替機種」の表の行「BD-A65｜BD-N65」（NK 規格認定品の欄にも同じ形名の行がある）、「３．生産終了時期」「４．生産終了後の対応」（2026-12-31 に PDF のテキストで読んだ）。三菱電機 FA「低圧開閉器 仕様から探す」に旧形の特長ページは無い（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=BD-A65 は HTTP 302 で転送される。2026-12-31 に確かめた）。",
+        "checkedAt": "2026-12-31"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-BDN65",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "BD-N65",
+    "modelStatus": "catalog-confirmed",
+    "note": "BD-A65 の代替機種として登録した（三菱電機 セールスとサービス 060「B(D)-A65/A100 形 主回路 B 接点形電磁接触器 生産終了のお知らせ」（2009年9月発行）の「１．対象形名と代替機種」の表。D120 順番表68）。仕様から探すの特長ページの発売状況は「発売中」（2026-12-31 時点）、概要は「代表定格20A(b接点2極直列　DC2級　DC110V)　DC操作　主回路Ｂ接点」。仕様から探すのシリーズ名「B-T/Nシリーズ(主回路B接点形)」。主接点が b 接点の電磁接触器。コイルを切ったときに主回路が閉じるので、主接点の構成（a・b の数）を確かめてください。直流操作形。交換するときは、操作電源が直流であることと、その電圧を確かめてください。仕様から探すの値は、直流操作形　主b接点、主接点（標準） 1a2b・（特殊） -、b接点の三相（閉路6Ie、遮断なし）AC200～220V の定格使用電流 50A・AC380～440V 35A、主接点の開放熱電流 80A、補助接点（標準） 2a2b、製品取付方法 ねじ。主接点が a 接点の電磁接触器と混ぜて比べないよう、定格は仕様欄に登録せず、ここにだけ書く。コイル電圧は選んで発注するものなので登録していない。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=BD-N65",
+        "srcNote": "三菱電機 セールスとサービス 060「B(D)-A65/A100 形 主回路 B 接点形電磁接触器 生産終了のお知らせ」（2009年9月発行）（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/060/060.pdf）の「１．対象形名と代替機種」の表で、BD-A65 の行の代替機種の欄に形名がある（2026-12-31 に読んだ）。型式の実在は三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=BD-N65）の基本情報「発売状況 発売中」（2026-12-31 に読んだ）。",
+        "checkedAt": "2026-12-31"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=B-CONTACTOR_BD-N65_4170&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の BD-N65 の仕様ページ（2026-12-31 取得）の「製品仕様」直流操作形　主b接点、「接点構成（有効） / 主接点（標準）」1a2b・「主接点（特殊）」-、「主接点 交流定格使用電流 [A] b接点 / 三相（開閉条件：閉路6Ie、遮断なし） / AC200～220V」50・「同 / AC380～440V」35、「主接点 開放熱電流 [A]」80、「接点構成（有効） / 補助接点（標準）」2a2b、「操作電圧種類」直流、「製品取付方法」ねじ。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。仕様欄に登録したのは無い（値は note）。",
+        "checkedAt": "2026-12-31"
+      }
+    }
+  },
+  {
+    "id": "MIT-BA100",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "B-A100",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-BN100",
+    "note": "三菱電機の主回路 B 接点形電磁接触器。三菱電機 セールスとサービス 060「B(D)-A65/A100 形 主回路 B 接点形電磁接触器 生産終了のお知らせ」（2009年9月発行）で生産終了（2009年12月末日受注をもって生産終了。生産終了の理由は金型・生産設備の老朽化で、現行機種〔N シリーズ〕に統合。サービス部品のコイル・接点は生産終了後7年間供給、改造は発売時より対応していない）。同資料「１．対象形名と代替機種」の表の代替機種は B-N100（D120 順番表68）。同じ表に NK 規格認定品の行が同じ形名であり（認定番号が別）、生産終了に合わせて NK 規格認定を取下げると書かれている。主接点が b 接点の電磁接触器。コイルを切ったときに主回路が閉じるので、主接点の構成（a・b の数）を確かめてください。旧形の定格・補助接点・コイル電圧・外形は 060 に無く（表は形名の対応だけ）、三菱電機 FA「低圧開閉器 仕様から探す」に旧形の特長ページも無い（別のページへ転送される）ので登録していない。代替 B-N100 の値は B-N100 の note。主接点が a 接点の電磁接触器と混ぜて比べないよう、定格は仕様欄に持たせない。候補はメーカー指定の後継だけが出る。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/060/060.pdf",
+        "srcNote": "三菱電機 セールスとサービス 060「B(D)-A65/A100 形 主回路 B 接点形電磁接触器 生産終了のお知らせ」（2009年9月発行）（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/060/060.pdf）の 1/1 ページ「１．対象形名と代替機種」の表の行「B-A100｜B-N100」（NK 規格認定品の欄にも同じ形名の行がある）、「３．生産終了時期」「４．生産終了後の対応」（2026-12-31 に PDF のテキストで読んだ）。三菱電機 FA「低圧開閉器 仕様から探す」に旧形の特長ページは無い（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=B-A100 は HTTP 302 で転送される。2026-12-31 に確かめた）。",
+        "checkedAt": "2026-12-31"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-BN100",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "B-N100",
+    "modelStatus": "catalog-confirmed",
+    "note": "B-A100 の代替機種として登録した（三菱電機 セールスとサービス 060「B(D)-A65/A100 形 主回路 B 接点形電磁接触器 生産終了のお知らせ」（2009年9月発行）の「１．対象形名と代替機種」の表。D120 順番表68）。仕様から探すの特長ページの発売状況は「発売中」（2026-12-31 時点）、概要は「代表定格30A(b接点2極直列　DC2級　DC110V)　AC操作　主回路Ｂ接点」。仕様から探すのシリーズ名「B-T/Nシリーズ(主回路B接点形)」。主接点が b 接点の電磁接触器。コイルを切ったときに主回路が閉じるので、主接点の構成（a・b の数）を確かめてください。仕様から探すの値は、交流操作形　主b接点、主接点（標準） 1a2b・（特殊） -、b接点の三相（閉路6Ie、遮断なし）AC200～220V の定格使用電流 80A・AC380～440V 55A、主接点の開放熱電流 120A、補助接点（標準） 2a2b、製品取付方法 ねじ。主接点が a 接点の電磁接触器と混ぜて比べないよう、定格は仕様欄に登録せず、ここにだけ書く。コイル電圧は選んで発注するものなので登録していない。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=B-N100",
+        "srcNote": "三菱電機 セールスとサービス 060「B(D)-A65/A100 形 主回路 B 接点形電磁接触器 生産終了のお知らせ」（2009年9月発行）（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/060/060.pdf）の「１．対象形名と代替機種」の表で、B-A100 の行の代替機種の欄に形名がある（2026-12-31 に読んだ）。型式の実在は三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=B-N100）の基本情報「発売状況 発売中」（2026-12-31 に読んだ）。",
+        "checkedAt": "2026-12-31"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=B-CONTACTOR_B-N100_4168&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の B-N100 の仕様ページ（2026-12-31 取得）の「製品仕様」交流操作形　主b接点、「接点構成（有効） / 主接点（標準）」1a2b・「主接点（特殊）」-、「主接点 交流定格使用電流 [A] b接点 / 三相（開閉条件：閉路6Ie、遮断なし） / AC200～220V」80・「同 / AC380～440V」55、「主接点 開放熱電流 [A]」120、「接点構成（有効） / 補助接点（標準）」2a2b、「操作電圧種類」交流、「製品取付方法」ねじ。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。仕様欄に登録したのは無い（値は note）。",
+        "checkedAt": "2026-12-31"
+      }
+    }
+  },
+  {
+    "id": "MIT-BDA100",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "BD-A100",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-BDN100",
+    "note": "三菱電機の主回路 B 接点形電磁接触器。三菱電機 セールスとサービス 060「B(D)-A65/A100 形 主回路 B 接点形電磁接触器 生産終了のお知らせ」（2009年9月発行）で生産終了（2009年12月末日受注をもって生産終了。生産終了の理由は金型・生産設備の老朽化で、現行機種〔N シリーズ〕に統合。サービス部品のコイル・接点は生産終了後7年間供給、改造は発売時より対応していない）。同資料「１．対象形名と代替機種」の表の代替機種は BD-N100（D120 順番表68）。同じ表に NK 規格認定品の行が同じ形名であり（認定番号が別）、生産終了に合わせて NK 規格認定を取下げると書かれている。主接点が b 接点の電磁接触器。コイルを切ったときに主回路が閉じるので、主接点の構成（a・b の数）を確かめてください。BD-A100 の操作方式は 060 に書かれておらず読み取れないが、代替の BD-N100 は直流操作形（仕様から探す）。交換するときは、操作電源が直流であることと、その電圧を確かめてください。旧形の定格・補助接点・コイル電圧・外形は 060 に無く（表は形名の対応だけ）、三菱電機 FA「低圧開閉器 仕様から探す」に旧形の特長ページも無い（別のページへ転送される）ので登録していない。代替 BD-N100 の値は BD-N100 の note。主接点が a 接点の電磁接触器と混ぜて比べないよう、定格は仕様欄に持たせない。候補はメーカー指定の後継だけが出る。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/060/060.pdf",
+        "srcNote": "三菱電機 セールスとサービス 060「B(D)-A65/A100 形 主回路 B 接点形電磁接触器 生産終了のお知らせ」（2009年9月発行）（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/060/060.pdf）の 1/1 ページ「１．対象形名と代替機種」の表の行「BD-A100｜BD-N100」（NK 規格認定品の欄にも同じ形名の行がある）、「３．生産終了時期」「４．生産終了後の対応」（2026-12-31 に PDF のテキストで読んだ）。三菱電機 FA「低圧開閉器 仕様から探す」に旧形の特長ページは無い（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=BD-A100 は HTTP 302 で転送される。2026-12-31 に確かめた）。",
+        "checkedAt": "2026-12-31"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-BDN100",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "BD-N100",
+    "modelStatus": "catalog-confirmed",
+    "note": "BD-A100 の代替機種として登録した（三菱電機 セールスとサービス 060「B(D)-A65/A100 形 主回路 B 接点形電磁接触器 生産終了のお知らせ」（2009年9月発行）の「１．対象形名と代替機種」の表。D120 順番表68）。仕様から探すの特長ページの発売状況は「発売中」（2026-12-31 時点）、概要は「代表定格30A(b接点2極直列　DC2級　DC110V)　DC操作　主回路Ｂ接点」。仕様から探すのシリーズ名「B-T/Nシリーズ(主回路B接点形)」。主接点が b 接点の電磁接触器。コイルを切ったときに主回路が閉じるので、主接点の構成（a・b の数）を確かめてください。直流操作形。交換するときは、操作電源が直流であることと、その電圧を確かめてください。仕様から探すの値は、直流操作形　主b接点、主接点（標準） 1a2b・（特殊） -、b接点の三相（閉路6Ie、遮断なし）AC200～220V の定格使用電流 80A・AC380～440V 55A、主接点の開放熱電流 120A、補助接点（標準） 2a2b、製品取付方法 ねじ。主接点が a 接点の電磁接触器と混ぜて比べないよう、定格は仕様欄に登録せず、ここにだけ書く。コイル電圧は選んで発注するものなので登録していない。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=BD-N100",
+        "srcNote": "三菱電機 セールスとサービス 060「B(D)-A65/A100 形 主回路 B 接点形電磁接触器 生産終了のお知らせ」（2009年9月発行）（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/060/060.pdf）の「１．対象形名と代替機種」の表で、BD-A100 の行の代替機種の欄に形名がある（2026-12-31 に読んだ）。型式の実在は三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=BD-N100）の基本情報「発売状況 発売中」（2026-12-31 に読んだ）。",
+        "checkedAt": "2026-12-31"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=B-CONTACTOR_BD-N100_4171&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の BD-N100 の仕様ページ（2026-12-31 取得）の「製品仕様」直流操作形　主b接点、「接点構成（有効） / 主接点（標準）」1a2b・「主接点（特殊）」-、「主接点 交流定格使用電流 [A] b接点 / 三相（開閉条件：閉路6Ie、遮断なし） / AC200～220V」80・「同 / AC380～440V」55、「主接点 開放熱電流 [A]」120、「接点構成（有効） / 補助接点（標準）」2a2b、「操作電圧種類」直流、「製品取付方法」ねじ。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。仕様欄に登録したのは無い（値は note）。",
+        "checkedAt": "2026-12-31"
+      }
+    }
+  },
+  {
+    "id": "MIT-BA65FN",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "B-A65FN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-BN65FN",
+    "note": "三菱電機の主回路 B 接点形電磁接触器（二種耐熱形）。三菱電機 セールスとサービス 060「B(D)-A65/A100 形 主回路 B 接点形電磁接触器 生産終了のお知らせ」（2009年9月発行）で生産終了（2009年12月末日受注をもって生産終了。生産終了の理由は金型・生産設備の老朽化で、現行機種〔N シリーズ〕に統合。サービス部品のコイル・接点は生産終了後7年間供給、改造は発売時より対応していない）。同資料「１．対象形名と代替機種」の表の代替機種は B-N65FN（D120 順番表68）。生産終了に合わせて二種耐熱認定を取下げると書かれている。主接点が b 接点の電磁接触器。コイルを切ったときに主回路が閉じるので、主接点の構成（a・b の数）を確かめてください。二種耐熱形。旧形の定格・補助接点・コイル電圧・外形は 060 に無く（表は形名の対応だけ）、三菱電機 FA「低圧開閉器 仕様から探す」に旧形の特長ページも無い（別のページへ転送される）ので登録していない。代替 B-N65FN の値は B-N65FN の note。主接点が a 接点の電磁接触器と混ぜて比べないよう、定格は仕様欄に持たせない。候補はメーカー指定の後継だけが出る。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/060/060.pdf",
+        "srcNote": "三菱電機 セールスとサービス 060「B(D)-A65/A100 形 主回路 B 接点形電磁接触器 生産終了のお知らせ」（2009年9月発行）（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/060/060.pdf）の 1/1 ページ「１．対象形名と代替機種」の表の行「B-A65FN｜B-N65FN」（二種耐熱形の欄）、「３．生産終了時期」「４．生産終了後の対応」（2026-12-31 に PDF のテキストで読んだ）。三菱電機 FA「低圧開閉器 仕様から探す」に旧形の特長ページは無い（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=B-A65FN は HTTP 302 で転送される。2026-12-31 に確かめた）。",
+        "checkedAt": "2026-12-31"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-BN65FN",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "B-N65FN",
+    "modelStatus": "catalog-confirmed",
+    "note": "B-A65FN の代替機種として登録した（三菱電機 セールスとサービス 060「B(D)-A65/A100 形 主回路 B 接点形電磁接触器 生産終了のお知らせ」（2009年9月発行）の「１．対象形名と代替機種」の表。D120 順番表68）。仕様から探すの特長ページの発売状況は「発売中」（2026-12-31 時点）、概要は「代表定格20A(b接点2極直列　DC2級　DC110V)　AC操作　主回路Ｂ接点　二種耐熱」。仕様から探すのシリーズ名「B-T/Nシリーズ(主回路B接点形)」。主接点が b 接点の電磁接触器。コイルを切ったときに主回路が閉じるので、主接点の構成（a・b の数）を確かめてください。二種耐熱形。仕様から探すの値は、交流操作形　主b接点　二種耐熱、主接点（標準） 1a2b・（特殊） 3b、b接点の2極単相 AC-1級 AC220V の定格使用電流 56A、主接点の開放熱電流 56A、補助接点（標準） 2a2b、製品取付方法 ねじ。主接点が a 接点の電磁接触器と混ぜて比べないよう、定格は仕様欄に登録せず、ここにだけ書く。二種耐熱形を標準の型式と区別する条件もこのアプリに無い。コイル電圧は選んで発注するものなので登録していない。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=B-N65FN",
+        "srcNote": "三菱電機 セールスとサービス 060「B(D)-A65/A100 形 主回路 B 接点形電磁接触器 生産終了のお知らせ」（2009年9月発行）（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/060/060.pdf）の「１．対象形名と代替機種」の表で、B-A65FN の行の代替機種の欄に形名がある（2026-12-31 に読んだ）。型式の実在は三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=B-N65FN）の基本情報「発売状況 発売中」（2026-12-31 に読んだ）。",
+        "checkedAt": "2026-12-31"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=B-CONTACTOR_B-N65FN_4173&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の B-N65FN の仕様ページ（2026-12-31 取得）の「製品仕様」交流操作形　主b接点　二種耐熱、「接点構成（有効） / 主接点（標準）」1a2b・「主接点（特殊）」3b、「主接点 交流定格使用電流 [A] b接点 / 2極単相 AC-1級 / AC220V」56、「主接点 開放熱電流 [A]」56、「接点構成（有効） / 補助接点（標準）」2a2b、「操作電圧種類」交流、「製品取付方法」ねじ。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。仕様欄に登録したのは無い（値は note）。",
+        "checkedAt": "2026-12-31"
+      }
+    }
+  },
+  {
+    "id": "MIT-BA100FN",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "B-A100FN",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "MIT-BN100FN",
+    "note": "三菱電機の主回路 B 接点形電磁接触器（二種耐熱形）。三菱電機 セールスとサービス 060「B(D)-A65/A100 形 主回路 B 接点形電磁接触器 生産終了のお知らせ」（2009年9月発行）で生産終了（2009年12月末日受注をもって生産終了。生産終了の理由は金型・生産設備の老朽化で、現行機種〔N シリーズ〕に統合。サービス部品のコイル・接点は生産終了後7年間供給、改造は発売時より対応していない）。同資料「１．対象形名と代替機種」の表の代替機種は B-N100FN（D120 順番表68）。生産終了に合わせて二種耐熱認定を取下げると書かれている。主接点が b 接点の電磁接触器。コイルを切ったときに主回路が閉じるので、主接点の構成（a・b の数）を確かめてください。二種耐熱形。旧形の定格・補助接点・コイル電圧・外形は 060 に無く（表は形名の対応だけ）、三菱電機 FA「低圧開閉器 仕様から探す」に旧形の特長ページも無い（別のページへ転送される）ので登録していない。代替 B-N100FN の値は B-N100FN の note。主接点が a 接点の電磁接触器と混ぜて比べないよう、定格は仕様欄に持たせない。候補はメーカー指定の後継だけが出る。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/060/060.pdf",
+        "srcNote": "三菱電機 セールスとサービス 060「B(D)-A65/A100 形 主回路 B 接点形電磁接触器 生産終了のお知らせ」（2009年9月発行）（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/060/060.pdf）の 1/1 ページ「１．対象形名と代替機種」の表の行「B-A100FN｜B-N100FN」（二種耐熱形の欄）、「３．生産終了時期」「４．生産終了後の対応」（2026-12-31 に PDF のテキストで読んだ）。三菱電機 FA「低圧開閉器 仕様から探す」に旧形の特長ページは無い（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=B-A100FN は HTTP 302 で転送される。2026-12-31 に確かめた）。",
+        "checkedAt": "2026-12-31"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "MIT-BN100FN",
+    "category": "contactor",
+    "maker": "三菱電機",
+    "model": "B-N100FN",
+    "modelStatus": "catalog-confirmed",
+    "note": "B-A100FN の代替機種として登録した（三菱電機 セールスとサービス 060「B(D)-A65/A100 形 主回路 B 接点形電磁接触器 生産終了のお知らせ」（2009年9月発行）の「１．対象形名と代替機種」の表。D120 順番表68）。仕様から探すの特長ページの発売状況は「発売中」（2026-12-31 時点）、概要は「代表定格30A(b接点2極直列　DC2級　DC110V)　AC操作　主回路Ｂ接点　二種耐熱」。仕様から探すのシリーズ名「B-T/Nシリーズ(主回路B接点形)」。主接点が b 接点の電磁接触器。コイルを切ったときに主回路が閉じるので、主接点の構成（a・b の数）を確かめてください。二種耐熱形。仕様から探すの値は、交流操作形　主b接点　二種耐熱、主接点（標準） 1a2b・（特殊） -、b接点の2極単相 AC-1級 AC220V の定格使用電流 84A、主接点の開放熱電流 84A、補助接点（標準） 2a2b、製品取付方法 ねじ。主接点が a 接点の電磁接触器と混ぜて比べないよう、定格は仕様欄に登録せず、ここにだけ書く。二種耐熱形を標準の型式と区別する条件もこのアプリに無い。コイル電圧は選んで発注するものなので登録していない。外形・取付寸法はメーカー資料で確かめていないので登録していない。",
+    "specs": {},
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=B-N100FN",
+        "srcNote": "三菱電機 セールスとサービス 060「B(D)-A65/A100 形 主回路 B 接点形電磁接触器 生産終了のお知らせ」（2009年9月発行）（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/060/060.pdf）の「１．対象形名と代替機種」の表で、B-A100FN の行の代替機種の欄に形名がある（2026-12-31 に読んだ）。型式の実在は三菱電機 FA「低圧開閉器 仕様から探す」の特長ページ（https://www.mitsubishielectric.co.jp/fa/products/faspec/point.page?kisyu=/lvsw&formNm=B-N100FN）の基本情報「発売状況 発売中」（2026-12-31 に読んだ）。",
+        "checkedAt": "2026-12-31"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "unverified",
+        "srcUrl": "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.page?kisyu=/lvsw&formNm=B-CONTACTOR_B-N100FN_4174&category=ex&id=spec",
+        "srcNote": "三菱電機 FA「低圧開閉器 仕様から探す」の B-N100FN の仕様ページ（2026-12-31 取得）の「製品仕様」交流操作形　主b接点　二種耐熱、「接点構成（有効） / 主接点（標準）」1a2b・「主接点（特殊）」-、「主接点 交流定格使用電流 [A] b接点 / 2極単相 AC-1級 / AC220V」84、「主接点 開放熱電流 [A]」84、「接点構成（有効） / 補助接点（標準）」2a2b、「操作電圧種類」交流、「製品取付方法」ねじ。ページは見出しの表と値の表を別々に並べる作りで、行の並び（値のセルの id の行番号）で対応を取った。仕様欄に登録したのは無い（値は note）。",
+        "checkedAt": "2026-12-31"
+      }
+    }
   }
 ]

@@ -1894,6 +1894,11 @@ const MIT_VARIANT_PAIRS = {
   ss990101: [
   'SL-K21FN→SL-N21FN', 'SLD-K21FN→SLD-N21FN',
   ],
+  // セールスとサービス 91A（高感度コンタクタ 生産中止に関するお知らせ。2026-12-31 に読んだ。D120 順番表65）の「4.代替機種」の表。
+  // 表の綴りは「SD-2XT20」で、data は登録済みの可逆式（SD-2xT21 など）と仕様から探すの形名に合わせて 2x と綴る
+  ss091a: [
+  'SD-Q19→SD-T20', 'SD-QR19→SD-2xT20', 'MSOD-Q19→MSOD-T20', 'MSOD-QR19→MSOD-2xT20',
+  ],
 };
 /**
  * 上の宣言と同じ表のうち、代替の仕様が公式の「仕様から探す」に無い行。代替を登録しないので後継も候補も無く、note に代替の形名だけを書く（D120 本文）。
@@ -2263,6 +2268,54 @@ const leaks990101 = variantPool.flatMap((m) => computeCompatibles(m, getCategory
   .filter((c) => rows990101.has(c.model) && !c.isSuccessor).map((c) => `${m.model} に ${c.model}`));
 check(`三菱 990101 の耐熱形の旧形 ${rows990101.size} 件は、どの接触器・電磁開閉器の候補にも出ない（耐熱形を標準の型式と区別する条件が無い。D120 順番表42）`,
   rows990101.size > 0 && leaks990101.length === 0, leaks990101.slice(0, 8).join(' / '));
+
+/* ---- 17d. 三菱 高感度コンタクタ（91A）と主回路 B 接点形 B(D)-A65・A100（060）の生産終了品（D120 順番表65・68） ---- */
+
+/**
+ * 2つの資料の旧形→代替を書き写す（2026-12-31 に PDF を読んだ）。data から作らないのは 14・17b・17c と同じ理由。
+ * 91A の4組は直流操作形・可逆式なので 14 の `ss091a` にもあり、後継・候補1件・定格を仕様欄に持たないことはそちらが見る。
+ * ここでは、出典の URL と受注終了の時期が note にあること（後継のカードだけを見て手配しないため）と、
+ * 060 の主回路 B 接点形が後継以外の候補に出ないことを見る。060 の行は 17 の `isMainB` に当たるので、定格を
+ * 持たせると 17 の検査でも落ちるが、17 は宣言の写しを持たないので、表に無い B 接点形が増えたことはここで落とす。
+ */
+const URL_091A = 'https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/091/091A.pdf';
+const URL_060 = 'https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/060/060.pdf';
+const MIT_LVSW_DOCS = [
+  { url: URL_091A, end: '2016年3月末日受注をもって受注終了', pairs: MIT_VARIANT_PAIRS.ss091a.map((p) => p.split('→')) },
+  {
+    url: URL_060, end: '2009年12月末日受注をもって生産終了',
+    pairs: ['B-A65→B-N65', 'BD-A65→BD-N65', 'B-A100→B-N100', 'BD-A100→BD-N100', 'B-A65FN→B-N65FN', 'B-A100FN→B-N100FN']
+      .map((p) => p.split('→')),
+  },
+];
+const lvswBad = MIT_LVSW_DOCS.flatMap(({ url, end, pairs }) => pairs.flatMap(([from, to]) => {
+  const d = magnetByModel.get(from);
+  const s = magnetByModel.get(to);
+  if (!d || !s) return [`${!d ? from : to} が登録されていない`];
+  const cands = computeCompatibles(d, getCategory(d.category));
+  // 代替は「仕様から探す」の特長ページで発売中と確かめたので、生産終了の印・後継を持たない。旧形と代替は同じカテゴリ
+  const ok = d.discontinued === true && d.successorId === s.id && d.evidence.model?.srcUrl === url && d.note.includes(end)
+    && d.note.includes(`代替機種は ${to}`) && !('discontinued' in s) && !('successorId' in s) && s.category === d.category
+    && !('ratedCurrentA' in d.specs) && !('ratedPowerKW' in d.specs) && !('ratedCurrentA' in s.specs) && !('ratedPowerKW' in s.specs)
+    && cands.length === 1 && cands[0].model === to && cands[0].isSuccessor === true;
+  return ok ? [] : [`${from}: 後継=${store.byId.get(d.successorId)?.model ?? '無し'} 候補=${cands.map((c) => c.model).join(' ') || '(0件)'}`];
+}));
+/** 出典がこの2つの資料の旧形は、上の表の行だけ（表に無い型式を足すと落ちる。代替の出典は仕様から探すなので数えない）。 */
+const lvswRows = new Map(MIT_LVSW_DOCS.map(({ url, pairs }) => [url, new Set(pairs.map(([from]) => from))]));
+const lvswUndeclared = variantPool.filter((d) => lvswRows.has(d.evidence?.model?.srcUrl)
+  && !lvswRows.get(d.evidence.model.srcUrl).has(d.model)).map((d) => d.model);
+const lvswCount = MIT_LVSW_DOCS.reduce((s, { pairs }) => s + pairs.length, 0);
+check(`三菱 91A（高感度コンタクタ）と 060（主回路 B 接点形）の旧形 ${lvswCount} 件は生産終了で、後継は表の代替（発売中）。note に受注終了の時期と代替の形名、`
+  + '旧形・代替とも定格を仕様欄に持たず、候補は後継ちょうど1件。表に無い型式はこの出典で登録されていない（D120 順番表65・68）',
+  lvswCount > 0 && lvswBad.length === 0 && lvswUndeclared.length === 0,
+  [...lvswBad, ...lvswUndeclared.map((m) => `${m} は表に無い`)].slice(0, 8).join(' / '));
+
+/** 主回路 B 接点形は、コイルを切ると主回路が閉じる。a 接点の接触器の候補に出ると、逆の動作をする機器を勧める。 */
+const mainBNames = new Set(MIT_LVSW_DOCS[1].pairs.flat());
+const mainBLeaks = variantPool.flatMap((m) => computeCompatibles(m, getCategory(m.category))
+  .filter((c) => mainBNames.has(c.model) && !(m.successorId === c.id && c.isSuccessor)).map((c) => `${m.model} に ${c.model}`));
+check(`三菱 060 の主回路 B 接点形 ${mainBNames.size} 件（旧形と代替）は、後継として以外はどの接触器・電磁開閉器の候補にも出ない（D120 順番表68）`,
+  mainBNames.size > 0 && mainBLeaks.length === 0, mainBLeaks.slice(0, 8).join(' / '));
 
 /* ---- 18. 電磁接触器・電磁開閉器・サーマルの候補の並びの区切り（D120 追記28） ---- */
 
