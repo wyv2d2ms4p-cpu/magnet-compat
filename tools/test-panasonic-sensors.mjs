@@ -203,34 +203,35 @@ const SEARCH_PROX = {
     'GXL-15FI-R→GX-F15AI-R', 'GXL-15FI-R-C5→GX-F15AI-R', 'GXL-15FIB→GX-F15BI', 'GXL-15FIB-C5→GX-F15BI-C5',
     'GXL-15FIB-P→GX-F15BI-P', 'GXL-15FIB-P-C5→GX-F15BI-P-C5', 'GXL-15FIB-R→GX-F15BI-R', 'GXL-15H→GX-H15A',
     'GXL-15H-C5→GX-H15A-C5', 'GXL-15HB→GX-H15B', 'GXL-15HB-C5→GX-H15B-C5', 'GXL-15HI→GX-H15AI', 'GXL-15HIB→GX-H15BI',
-    'GXL-8F→GX-F8A', 'GXL-8F-C5→GX-F8A-C5', 'GXL-8F-R→GX-F8A-R', 'GXL-8F-R-C5→GX-F8A-R', 'GXL-8FB-C5→GX-F8B-C5',
-    'GXL-8FB-R→GX-F8B-R', 'GXL-8FI→GX-F8AI', 'GXL-8FI-C5→GX-F8AI-C5', 'GXL-8FI-R→GX-F8AI-R', 'GXL-8FI-R-C5→GX-F8AI-R',
-    'GXL-8FIB→GX-F8BI', 'GXL-8FIB-C5→GX-F8BI-C5', 'GXL-8FIB-R→GX-F8BI-R', 'GXL-8FIB-R-C5→GX-F8BI-R', 'GXL-8H→GX-H8A',
-    'GXL-8H-C5→GX-H8A-C5', 'GXL-8H-R→GX-H8A-R', 'GXL-8HB→GX-H8B', 'GXL-8HB-C5→GX-H8B-C5', 'GXL-8HB-R→GX-H8B-R',
-    'GXL-8HI→GX-H8AI', 'GXL-8HI-C5→GX-H8AI-C5', 'GXL-8HI-R→GX-H8AI-R', 'GXL-8HIB→GX-H8BI', 'GXL-8HIB-C5→GX-H8BI-C5',
-    'GXL-8HIB-R→GX-H8BI-R', 'GXL-N12F→GX-F12A', 'GXL-N12F-C5→GX-F12A-C5', 'GXL-N12F-P→GX-F12A-P',
-    'GXL-N12F-P-C5→GX-F12A-P-C5', 'GXL-N12F-R→GX-F12A-R', 'GXL-N12F-R-C5→GX-F12A-R', 'GXL-N12FB-C5→GX-F12B-C5',
-    'GXL-N12FB-P→GX-F12B-P', 'GXL-N12FB-P-C5→GX-F12B-P-C5', 'GXL-N12FB-R→GX-F12B-R', 'GXL-N12FB-R-C5→GX-F12B-R',
-    'GXL-N12FI→GX-F12AI', 'GXL-N12FI-C5→GX-F12AI-C5', 'GXL-N12FI-P→GX-F12AI-P', 'GXL-N12FI-P-C5→GX-F12AI-P-C5',
-    'GXL-N12FI-R→GX-F12AI-R', 'GXL-N12FI-R-C5→GX-F12AI-R', 'GXL-N12FIB→GX-F12BI', 'GXL-N12FIB-C5→GX-F12BI-C5',
-    'GXL-N12FIB-P→GX-F12BI-P', 'GXL-N12FIB-P-C5→GX-F12BI-P-C5', 'GXL-N12FIB-R→GX-F12BI-R',
-    'GXL-N12FIB-R-C5→GX-F12BI-R', 'GXL-N12FT→GX-F12A', 'GXL-N12FT-P→GX-F12A-P', 'GXL-N12FTB-P→GX-F12B-P',
-    'GXL-N12FTI→GX-F12AI', 'GXL-N12FTI-P→GX-F12AI-P', 'GXL-N12FTIB→GX-F12BI', 'GXL-N12FTIB-P→GX-F12BI-P',
+    'GXL-8F→GX-F8A', 'GXL-8F-C5→GX-F8A-C5', 'GXL-8F-R→GX-F8A-R', 'GXL-8F-R-C5→GX-F8A-R', 'GXL-8FB→GX-F8B',
+    'GXL-8FB-C5→GX-F8B-C5', 'GXL-8FB-R→GX-F8B-R', 'GXL-8FI→GX-F8AI', 'GXL-8FI-C5→GX-F8AI-C5', 'GXL-8FI-R→GX-F8AI-R',
+    'GXL-8FI-R-C5→GX-F8AI-R', 'GXL-8FIB→GX-F8BI', 'GXL-8FIB-C5→GX-F8BI-C5', 'GXL-8FIB-R→GX-F8BI-R',
+    'GXL-8FIB-R-C5→GX-F8BI-R', 'GXL-8H→GX-H8A', 'GXL-8H-C5→GX-H8A-C5', 'GXL-8H-R→GX-H8A-R', 'GXL-8HB→GX-H8B',
+    'GXL-8HB-C5→GX-H8B-C5', 'GXL-8HB-R→GX-H8B-R', 'GXL-8HI→GX-H8AI', 'GXL-8HI-C5→GX-H8AI-C5', 'GXL-8HI-R→GX-H8AI-R',
+    'GXL-8HIB→GX-H8BI', 'GXL-8HIB-C5→GX-H8BI-C5', 'GXL-8HIB-R→GX-H8BI-R', 'GXL-N12F→GX-F12A', 'GXL-N12F-C5→GX-F12A-C5',
+    'GXL-N12F-P→GX-F12A-P', 'GXL-N12F-P-C5→GX-F12A-P-C5', 'GXL-N12F-R→GX-F12A-R', 'GXL-N12F-R-C5→GX-F12A-R',
+    'GXL-N12FB→GX-F12B', 'GXL-N12FB-C5→GX-F12B-C5', 'GXL-N12FB-P→GX-F12B-P', 'GXL-N12FB-P-C5→GX-F12B-P-C5',
+    'GXL-N12FB-R→GX-F12B-R', 'GXL-N12FB-R-C5→GX-F12B-R', 'GXL-N12FI→GX-F12AI', 'GXL-N12FI-C5→GX-F12AI-C5',
+    'GXL-N12FI-P→GX-F12AI-P', 'GXL-N12FI-P-C5→GX-F12AI-P-C5', 'GXL-N12FI-R→GX-F12AI-R', 'GXL-N12FI-R-C5→GX-F12AI-R',
+    'GXL-N12FIB→GX-F12BI', 'GXL-N12FIB-C5→GX-F12BI-C5', 'GXL-N12FIB-P→GX-F12BI-P', 'GXL-N12FIB-P-C5→GX-F12BI-P-C5',
+    'GXL-N12FIB-R→GX-F12BI-R', 'GXL-N12FIB-R-C5→GX-F12BI-R', 'GXL-N12FT→GX-F12A', 'GXL-N12FT-P→GX-F12A-P',
+    'GXL-N12FTB→GX-F12B', 'GXL-N12FTB-P→GX-F12B-P', 'GXL-N12FTI→GX-F12AI', 'GXL-N12FTI-P→GX-F12AI-P',
+    'GXL-N12FTIB→GX-F12BI', 'GXL-N12FTIB-P→GX-F12BI-P',
   ],
   GL: [
     'GL-12F-C5x10→GX-F12A-C5', 'GL-12Fx10→GX-F12A', 'GL-6F→GX-F6A', 'GL-6F-C5→GX-F6A-C5', 'GL-6FB→GX-F6B',
     'GL-6FB-C5→GX-F6B-C5', 'GL-6FI→GX-F6AI', 'GL-6FI-C5→GX-F6AI-C5', 'GL-6FIB→GX-F6BI', 'GL-6H→GX-H6A',
     'GL-6H-C5→GX-H6A-C5', 'GL-6HB→GX-H6B', 'GL-6HB-C5→GX-H6B-C5', 'GL-6HI→GX-H6AI', 'GL-6HI-C5→GX-H6AI-C5',
-    'GL-6HIB→GX-H6BI', 'GL-8F-C5x10→GX-F8A-C5', 'GL-8FB-C5x10→GX-F8B-C5', 'GL-8FI-C5x10→GX-F8AI-C5',
-    'GL-8FIBx10→GX-F8BI', 'GL-8FIx10→GX-F8AI', 'GL-8Fx10→GX-F8A', 'GL-8H-C5x10→GX-H8A-C5', 'GL-8HB-C5x10→GX-H8B-C5',
-    'GL-8HBx10→GX-H8B', 'GL-8HI-C5x10→GX-H8AI-C5', 'GL-8HIBx10→GX-H8BI', 'GL-8HIx10→GX-H8AI', 'GL-8Hx10→GX-H8A',
-    'GL-N12F-C5x10→GX-F12A-C5', 'GL-N12F-P-C5x10→GX-F12A-P-C5', 'GL-N12F-Px10→GX-F12A-P', 'GL-N12FB-C5x10→GX-F12B-C5',
-    'GL-N12FB-Px10→GX-F12B-P', 'GL-N12FI-C5x10→GX-F12AI-C5', 'GL-N12FI-Px10→GX-F12AI-P', 'GL-N12FIB-Px10→GX-F12BI-P',
-    'GL-N12FIBx10→GX-F12BI', 'GL-N12FIx10→GX-F12AI', 'GL-N12Fx10→GX-F12A', 'GL-N12H-C5x10→GX-H12A-C5',
-    'GL-N12H-P-C5x10→GX-H12A-P-C5', 'GL-N12H-Px10→GX-H12A-P', 'GL-N12HB-C5x10→GX-H12B-C5',
-    'GL-N12HB-P-C5x10→GX-H12B-P-C5', 'GL-N12HB-Px10→GX-H12B-P', 'GL-N12HBx10→GX-H12B', 'GL-N12HI-C5x10→GX-H12AI-C5',
-    'GL-N12HI-Px10→GX-H12AI-P', 'GL-N12HIB-C5x10→GX-H12BI-C5', 'GL-N12HIB-Px10→GX-H12BI-P', 'GL-N12HIBx10→GX-H12BI',
-    'GL-N12HIx10→GX-H12AI', 'GL-N12Hx10→GX-H12A',
+    'GL-6HIB→GX-H6BI', 'GL-8F-C5x10→GX-F8A-C5', 'GL-8FB-C5x10→GX-F8B-C5', 'GL-8FBx10→GX-F8B',
+    'GL-8FI-C5x10→GX-F8AI-C5', 'GL-8FIBx10→GX-F8BI', 'GL-8FIx10→GX-F8AI', 'GL-8Fx10→GX-F8A', 'GL-8H-C5x10→GX-H8A-C5',
+    'GL-8HB-C5x10→GX-H8B-C5', 'GL-8HBx10→GX-H8B', 'GL-8HI-C5x10→GX-H8AI-C5', 'GL-8HIBx10→GX-H8BI', 'GL-8HIx10→GX-H8AI',
+    'GL-8Hx10→GX-H8A', 'GL-N12F-C5x10→GX-F12A-C5', 'GL-N12F-P-C5x10→GX-F12A-P-C5', 'GL-N12F-Px10→GX-F12A-P',
+    'GL-N12FB-C5x10→GX-F12B-C5', 'GL-N12FB-Px10→GX-F12B-P', 'GL-N12FBx10→GX-F12B', 'GL-N12FI-C5x10→GX-F12AI-C5',
+    'GL-N12FI-Px10→GX-F12AI-P', 'GL-N12FIB-Px10→GX-F12BI-P', 'GL-N12FIBx10→GX-F12BI', 'GL-N12FIx10→GX-F12AI',
+    'GL-N12Fx10→GX-F12A', 'GL-N12H-C5x10→GX-H12A-C5', 'GL-N12H-P-C5x10→GX-H12A-P-C5', 'GL-N12H-Px10→GX-H12A-P',
+    'GL-N12HB-C5x10→GX-H12B-C5', 'GL-N12HB-P-C5x10→GX-H12B-P-C5', 'GL-N12HB-Px10→GX-H12B-P', 'GL-N12HBx10→GX-H12B',
+    'GL-N12HI-C5x10→GX-H12AI-C5', 'GL-N12HI-Px10→GX-H12AI-P', 'GL-N12HIB-C5x10→GX-H12BI-C5',
+    'GL-N12HIB-Px10→GX-H12BI-P', 'GL-N12HIBx10→GX-H12BI', 'GL-N12HIx10→GX-H12AI', 'GL-N12Hx10→GX-H12A',
   ],
   GH: [
     'GH-2S→GH-2SE', 'GH-3S→GH-3SE', 'GH-5S→GH-5SE', 'GH-8S→GH-8SE', 'GH-F8S→GH-F8SE',
@@ -242,13 +243,14 @@ const SEARCH_PROX = {
 const SEARCH_URL = 'https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=';
 
 /**
- * 検索に代替つきで載っているが登録しない行。後継を付けると、誤った値の型式を後継として案内することになる。
- * - GXL-8FB・GXL-N12FB・GXL-N12FTB・GL-8FBx10・GL-N12FBx10：代替の GX-F8B・GX-F12B が移行由来で登録済みだが、値が公式の GX-F/H の仕様の表と
- *   合わない（検出距離 1.6mm・2.5mm と出力 NO。公式は 2.5mm・4.0mm で、B は離れてON）。直すかは依頼者に確かめる。
+ * 検索に代替つきで載っているが登録しない行。後継を付けると、誤った対応の型式を後継として案内するおそれがある。
  * - GXL-8FB-R-C5：代替が GX-H8BI-R（ヘッドON・異周波）で、同じ系列の他の行（GXL-8FB-R → GX-F8B-R など）の
- *   「フラットON はフラットON、I の無い形は I の無い形」の対応から外れている。表の誤記かを公式で確かめられない。
+ *   「フラットON はフラットON、I の無い形は I の無い形」の対応から外れている。表の誤記かを公式で確かめられない
+ *   （依頼者に質問したが、2026-12-31 の回答にこの行への答えは無い）。
+ * 代替が GX-F8B・GX-F12B の5行（GXL-8FB・GXL-N12FB・GXL-N12FTB・GL-8FBx10・GL-N12FBx10）は、移行由来の2件を
+ * 公式の値に直したので登録した（2026-12-31 の依頼者の回答。直した値は `tools/schema-map.mjs` の MIGRATED_VALUE_FIXES）。
  */
-const SEARCH_PROX_HELD = ['GXL-8FB', 'GXL-N12FB', 'GXL-N12FTB', 'GL-8FBx10', 'GL-N12FBx10', 'GXL-8FB-R-C5'];
+const SEARCH_PROX_HELD = ['GXL-8FB-R-C5'];
 
 /** 代替が2形名ある行の、後継にしなかった方。旧形の note に書いてあること */
 const OTHER_ALT = {
@@ -277,11 +279,11 @@ const NO_SPECS = [
   ...Object.values(SEARCH_PHOTO).flat().map((p) => p.split('→')[0]).filter((m) => !SEARCH_PHOTO_SPECCED.includes(m)),
 ];
 /**
- * -C3 の 17件と GS の 3件、近接の検索の GXL 85・GL 54・GH 5・GA 6 件、光電の検索の旧形のうち仕様の表に形名の無い 83件
+ * -C3 の 17件と GS の 3件、近接の検索の GXL 88・GL 56・GH 5・GA 6 件（GXL・GL は GX-F8B・GX-F12B を直して足した5件を含む）、光電の検索の旧形のうち仕様の表に形名の無い 83件
  * （CX-20 36・EQ-20 9・CX 30・PM-53 6・RX 2）。`TABLE`・`SEARCH_PROX`・`SEARCH_PHOTO` から拾っているので、件数を固定しないと、
  * 表の写しが欠けたとき一緒に減って気づけない。並びは `pairs` と同じ（PDF → 近接の検索 → 光電の検索）
  */
-const NO_SPECS_COUNT = 17 + 3 + 85 + 54 + 5 + 6 + 83;
+const NO_SPECS_COUNT = 17 + 3 + 88 + 56 + 5 + 6 + 83;
 
 /**
  * 互換系列を持つ代替（標準の 2m ケーブル〔EQ-500 は端子台〕で、近接センサは接近時ON のねじ型）。移行由来の CX-411・413・421・441 を含む。
@@ -301,6 +303,14 @@ const STANDARD_ALTS = [
  * 根拠の状態も移行元のフラグ（estimated）に固定されている（`verify-data.mjs` の検査9）。
  */
 const MIGRATED_OLD = ['GX-8M'];
+
+/**
+ * 移行由来の代替。移行元の互換系列（GX-F8B は `PX-角8`、GX-F12B は `PX-角12`、どちらも `PX角型`・`角型`）を持ったまま。
+ * 離れてON の形なので `STANDARD_ALTS`（系列を持つのは標準の形だけ）の外に置く。系列を外さないのは、IM5132（PNP の□40）の
+ * 0件画面で出力極性が効く組を smoke の A として検算していて、その相手がこの2件だから。値は公式の GX-F/H の仕様の表に直してある
+ * （2026-12-31 の依頼者の回答。`tools/schema-map.mjs` の MIGRATED_VALUE_FIXES）。ここでは直した値が data に入っていることを見る。
+ */
+const MIGRATED_ALTS = { 'GX-F8B': 2.5, 'GX-F12B': 4 };
 
 const pdfPairs = Object.entries(TABLE).flatMap(([year, rows]) => rows.map((p) => [year, ...p.split('→')]));
 /** 近接の検索の対応は [`search:<検索語>`, 旧形, 代替]（順番表57） */
@@ -342,7 +352,7 @@ check(`後継にしなかった代替型式名（${Object.keys(OTHER_ALT).length
 check(`仕様が確かめられない ${HELD.length} 件（${HELD.join('・')}）は登録していない`,
   HELD.every((m) => !byModel.has(m)), HELD.filter((m) => byModel.has(m)).join('・'));
 
-check(`近接の受注終了品の検索の行のうち、代替の値が公式と合わない・対応が系列から外れる ${SEARCH_PROX_HELD.length} 件（${SEARCH_PROX_HELD.join('・')}）は登録していない`,
+check(`近接の受注終了品の検索の行のうち、代替の対応が系列から外れる ${SEARCH_PROX_HELD.length} 件（${SEARCH_PROX_HELD.join('・')}）は登録していない`,
   SEARCH_PROX_HELD.every((m) => !byModel.has(m)) && SEARCH_PROX_HELD.every((m) => !pairs.some(([, f]) => f === m)),
   SEARCH_PROX_HELD.filter((m) => byModel.has(m)).join('・'));
 
@@ -413,11 +423,18 @@ check(`近接の受注終了品の検索の行のうち、代替の値が公式�
 }
 
 {
-  const holders = alts.filter((m) => byModel.get(m).compatKey || byModel.get(m).specs.compatGroup).sort();
+  const holders = alts.filter((m) => !(m in MIGRATED_ALTS) && (byModel.get(m).compatKey || byModel.get(m).specs.compatGroup)).sort();
   check(`代替のうち互換系列を持つのは標準の形 ${STANDARD_ALTS.length} 件だけ（ケーブル・コネクタ・反射ミラー違い、離れてON、小径、アンプ分離形、コの字形は持たない）`,
     JSON.stringify(holders) === JSON.stringify([...STANDARD_ALTS].sort())
       && STANDARD_ALTS.every((m) => byModel.get(m).compatKey && byModel.get(m).specs.compatGroup),
     `違い: ${[...holders.filter((m) => !STANDARD_ALTS.includes(m)), ...STANDARD_ALTS.filter((m) => !holders.includes(m))].join('・')}`);
+  const migBad = Object.entries(MIGRATED_ALTS).filter(([m, dist]) => {
+    const d = byModel.get(m);
+    return !alts.includes(m) || !d?.compatKey || d.specs.compatGroup !== 'PX角型' || d.specs.sensingDistanceMM !== dist
+      || d.specs.outputSpec !== 'NPN NC(3線式)' || d.evidence.specs.srcUrl !== 'https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/gx-8';
+  }).map(([m]) => m);
+  check(`移行由来の代替 ${Object.keys(MIGRATED_ALTS).join('・')} は、公式の GX-F/H の仕様の表の値（検出距離・NPN 離れてON）に直してあり、移行元の互換系列を持ったまま`,
+    migBad.length === 0, migBad.join('・'));
   const none = STANDARD_ALTS.filter((m) => candidates(byModel.get(m)).length === 0);
   check('互換系列を持つ代替は、すべて候補が1件以上ある', none.length === 0, none.join('・'));
 }
