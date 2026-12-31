@@ -1985,14 +1985,19 @@ check(`三菱の可逆式・直流操作形・機械ラッチ式 ${variants.leng
   `${variants.length} 件 / 定格を持つ: ${variantSpecBad.join(' ')} / 候補に出た: ${variantLeaks.slice(0, 10).join(' / ')}`);
 
 /** 違いは使用時の注意として note に書く（追記4）。1件でも抜けると、後継のカードだけを見て手配できてしまう。 */
+/**
+ * 可逆式かは形名の -2x で見るが、91A の SD-QR19・MSOD-QR19 のように形名に 2x を持たない可逆式の旧形がある。
+ * 形名だけで見るとその note の注意が検査から漏れるので、表の代替が可逆式（-2x）の旧形も可逆式として扱う。
+ */
+const isReversible = (d) => d.model.includes('-2x') || (variantOld.get(d.model) ?? '').includes('-2x');
 const variantNoteBad = variants.filter((d) => {
   const head = d.model.split('-')[0];
   const latch = /^(?:SL|MSOL|SHL)D?$/.test(head);
-  return (d.model.includes('-2x') && !/可逆式。.*インタロックと、主回路・操作回路の配線を確かめて/.test(d.note ?? ''))
+  return (isReversible(d) && !/可逆式。.*インタロックと、主回路・操作回路の配線を確かめて/.test(d.note ?? ''))
     || (latch && !/投入コイルと引外しコイルの両方の電圧と、引外しの配線を確かめて/.test(d.note ?? ''))
     || (!latch && /D$/.test(head) && !/操作電源が直流であることと、その電圧を確かめて/.test(d.note ?? ''));
 }).map((d) => d.model);
-check('三菱の可逆式の note はインタロックと配線、直流操作形は操作電源が直流であること、機械ラッチ式は引外しコイルの確認を言う（D120 追記4）',
+check(`三菱の可逆式（形名に 2x の無い可逆式の旧形 ${variants.filter((d) => isReversible(d) && !d.model.includes('-2x')).map((d) => d.model).join('・') || 'なし'} を含む）の note はインタロックと配線、直流操作形は操作電源が直流であること、機械ラッチ式は引外しコイルの確認を言う（D120 追記4）`,
   variants.length > 0 && variantNoteBad.length === 0, variantNoteBad.join(' '));
 
 /* ---- 15. 2素子・過負荷保護のサーマルを 1E とする（D120 追記9） ---- */
@@ -2314,6 +2319,20 @@ check(`三菱 91A（高感度コンタクタ）と 060（主回路 B 接点形�
 const mainBNames = new Set(MIT_LVSW_DOCS[1].pairs.flat());
 const mainBLeaks = variantPool.flatMap((m) => computeCompatibles(m, getCategory(m.category))
   .filter((c) => mainBNames.has(c.model) && !(m.successorId === c.id && c.isSuccessor)).map((c) => `${m.model} に ${c.model}`));
+/**
+ * 060 の行の使用時の注意（追記4・追記19）。BD- は 14 の isVariantModel に当たらず、14 の「操作電源が直流」の検査の外にあるので、
+ * ここで見る。主回路 B 接点の注意が抜けると、a 接点の接触器と同じ感覚で配線され、コイルを切ったときに主回路が閉じる。
+ * 旧形 BD-A65・BD-A100 は 060 に操作方式が無いが、代替が直流操作形なので、交換の前に操作電源を確かめる注意は同じく要る。
+ */
+const mainBNoteBad = [...mainBNames].filter((m) => {
+  const note = magnetByModel.get(m)?.note ?? '';
+  return !/コイルを切ったときに主回路が閉じるので、主接点の構成（a・b の数）を確かめて/.test(note)
+    || (/^BD-/.test(m) && !/操作電源が直流であることと、その電圧を確かめて/.test(note));
+});
+const mainBDc = [...mainBNames].filter((m) => /^BD-/.test(m));
+check(`三菱 060 の主回路 B 接点形 ${mainBNames.size} 件の note は主接点の構成（a・b）の確認を言い、BD- の ${mainBDc.length} 件（${mainBDc.join('・')}）は操作電源が直流であることの確認も言う（D120 順番表68・追記4）`,
+  mainBNames.size > 0 && mainBDc.length > 0 && mainBNoteBad.length === 0, mainBNoteBad.join(' '));
+
 check(`三菱 060 の主回路 B 接点形 ${mainBNames.size} 件（旧形と代替）は、後継として以外はどの接触器・電磁開閉器の候補にも出ない（D120 順番表68）`,
   mainBNames.size > 0 && mainBLeaks.length === 0, mainBLeaks.slice(0, 8).join(' / '));
 
