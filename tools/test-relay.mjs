@@ -8,6 +8,7 @@
  *   セールスとサービス 960701 と旧機種情報の表の両方と一致する（`MIT_SRK`）
  * - SR-K10 系は 911201 の代替品 SR-K100 系（発売中）が後継（`MIT_SRK10`。同41）。SR-K の二種耐熱形は 990101 の新形 SR-N の FN が後継（`MIT_FN`。同42）。
  *   一種耐熱形 SR-80FK は代替 SR-N4FK（極数 8→4・「２台使用」）を後継にせず note に書く
+ * - SR-K6/K63 系は、062 の代替品 SR-N8 系と旧機種情報の推奨代替品 SR-T9（行がある2件）の両方と一致する（`MIT_SRK6`。同61）
  * - 富士 HH63・HH64 の後継は、富士の資料が挙げる IDEC の形式と1本ずつ一致する（`FUJI_HH_SUCCESSORS`。D120 順番表18）。
  *   富士 RN は代替（オムロン）を後継にせず、資料の代替形名を note に持つ（`FUJI_RN_ALTERNATIVES`）
  * - 富士 RN40 の補助接点付は、補助接点を主接点と別の項目（`aux`）に持ち（`FUJI_RN_AUX_ALTERNATIVES`。D120 追記21）、
@@ -141,6 +142,53 @@ const MIT_FN_IDS = fnPairs.map(([from]) => mitId(from));
  * ここに書くのは、確かめないまま後継を足したときに落とすため。
  */
 const MIT_SR80FK_ID = 'MIT-SR80FK';
+/**
+ * 三菱電機 セールスとサービス 062「SR-K6/K63 形 コンタクタ形電磁継電器 生産終了のお知らせ」p.2〜4 の新旧比較表の4行
+ * （D120 順番表61。2026-12-31 に読んだ）。`n` は 062 の代替品（SR-N8 系）、`t` は旧機種情報の電磁継電器の表の推奨代替品
+ * （行があるのは SR-K6・SR-K63 だけ）。後継は `MIT_SRK`（順番表40）と同じく `t` があれば `t`、無ければ `n`。
+ * `ith` は表の開放熱電流（旧形・代替品）、`weaker` は表の注「裏塗り部の仕様は，同一または代替品が同等以上」で
+ * 裏塗りの無い欄の書き出し（PDF のページの画像で読んだ）。note から値を読まずに表を書き写すのは、note の値ごと書き違えたとき・
+ * 代替品の方が小さい欄を note から落としたときにも落とすため。開放熱電流は SR-K6・K63 の 16A に対し SR-N8 は 10A で、
+ * 「代替品は同等以上」と思い込むと負荷の電流を確かめずに付け替えることになる。
+ */
+// 062 p.2〜4 の表の生産終了品の列（SR-K6・SR-K6CX・SR-K63 は同じ値、SR-K6JH は別の表）。（ ）内の値は表の注のとおり別の行
+const SRK6_RATING = [
+  '開放熱電流 16A',
+  'AC-15級 AC110V 3A・AC220V 3A・AC440V 2A・AC550V 2A',
+  'AC-12級 AC110V 10A・AC220V 8A・AC440V 3A・AC550V 2A',
+  'DC-13級 DC24V 3A・DC48V 2A・DC110V 0.5A・DC220V 0.1A',
+  'DC-13級 2極直列で負荷を開閉する場合 DC110V 1.2A・DC220V 0.3A',
+  'DC-12級 DC24V 6A・DC48V 5A・DC110V 2A・DC220V 0.5A',
+  'DC-12級 2極直列で負荷を開閉する場合 DC110V 3A・DC220V 1A',
+];
+const SRK6JH_RATING = [
+  '開放熱電流 20A',
+  'AC-15級 AC110V 6A・AC220V 5A・AC440V 3A・AC550V 3A',
+  'AC-15級 異電圧使用する場合 AC110V 3A・AC220V 3A・AC440V 2A・AC550V 2A',
+  'AC-12級 AC110V 16A・AC220V 12A・AC440V 8A・AC550V 8A',
+  'DC-13級 DC24V 3A・DC48V 2A・DC110V 0.5A・DC220V 0.1A',
+  'DC-12級 DC24V 6A・DC48V 5A・DC110V 2A・DC220V 0.5A',
+];
+/**
+ * 同じ表の代替品の列の DC の欄（SR-N8 と SR-N8JH）。（ ）の無い値を単極と読む根拠として、data の SR-N8 系（仕様ページの値）の
+ * 単極・2極直列の欄と同じであることを見る。この読みで旧形の DC の欄を後継の単極の欄と比べているので、読みが崩れたら落とす。
+ */
+const SRK6_N8_DC = {
+  'SR-N8': ['DC-13級 DC24V 3A・DC48V 1.5A・DC110V 0.6A・DC220V 0.3A', 'DC-13級 2極直列で負荷を開閉する場合 DC110V 2A・DC220V 0.8A',
+    'DC-12級 DC24V 10A・DC48V 8A・DC110V 5A・DC220V 1A', 'DC-12級 2極直列で負荷を開閉する場合 DC110V 8A・DC220V 3A'],
+  'SR-N8JH': ['DC-13級 DC24V 7A・DC48V 5A・DC110V 1.2A・DC220V 0.2A', 'DC-12級 DC24V 10A・DC48V 8A・DC110V 5A・DC220V 1A'],
+};
+const MIT_SRK6 = [
+  { from: 'SR-K6', n: 'SR-N8', t: 'SR-T9', page: 2, rating: SRK6_RATING, ith: [16, 10],
+    weaker: 'AC-15級の AC440V（SR-K6 2A・SR-N8 1.5A）と AC550V（2A・1.2A）、DC-13級の DC48V（2A・1.5A）、開放熱電流（16A・10A）、外形寸法、取付寸法' },
+  { from: 'SR-K6CX', n: 'SR-N8CX', page: 2, rating: SRK6_RATING, ith: [16, 10],
+    weaker: 'AC-15級の AC440V（SR-K6CX 2A・SR-N8CX 1.5A）と AC550V（2A・1.2A）、DC-13級の DC48V（2A・1.5A）、開放熱電流（16A・10A）、外形寸法、取付寸法' },
+  { from: 'SR-K6JH', n: 'SR-N8JH', page: 3, rating: SRK6JH_RATING, ith: [20, 20], weaker: '外形寸法、取付寸法' },
+  { from: 'SR-K63', n: 'SR-N8', t: 'SR-T9', page: 4, rating: SRK6_RATING, ith: [16, 10],
+    weaker: 'AC-15級の AC440V（SR-K63 2A・SR-N8 1.5A）と AC550V（2A・1.2A）、DC-13級の DC48V（2A・1.5A）、開放熱電流（16A・10A）、外形寸法、取付寸法' },
+];
+const MIT_SRK6_IDS = MIT_SRK6.map((x) => mitId(x.from));
+const MIT_SRK6_SUCCESSORS = MIT_SRK6.map((x) => `${x.from}→${x.t ?? x.n}`);
 
 /**
  * 富士電機機器制御 Rep No.C22020 p.2「HH63、HH64他社相当製品仕様一覧」（D120 順番表18。2026-12-18 に読んだ）。
@@ -293,8 +341,8 @@ const PANA_PLUGIN = PANA_PLUGIN_TABLES.flatMap((t) => t.poles.flatMap((pole) => 
 })))).filter((x) => x.model !== 'HJ2-L-DC12V'); // 先に PANA_IDS で登録した1件
 const PANA_PLUGIN_IDS = PANA_PLUGIN.map((x) => `PANA-${x.model}`);
 const WANT_IDS = [...FIRST_IDS, ...MIT_OLD_IDS, ...MIT_NEW_IDS, ...HH_IDS, ...IDEC_IDS, ...RN_IDS, ...RN_AUX_IDS, ...HH2_IDS, ...PANA_IDS, ...PANA_PLUGIN_IDS, ...MIT_SRK_IDS,
-  ...MIT_SRK10_IDS, ...MIT_SRK100_IDS, ...MIT_FN_IDS, MIT_SR80FK_ID];
-check(`登録は ${WANT_IDS.length} 件（D110 の4件・MM2XP-JE・三菱の旧形 ${MIT_OLD_IDS.length} 件・代替 ${MIT_NEW_IDS.length} 件・SR-K ${MIT_SRK_IDS.length} 件・SR-K10 系 ${MIT_SRK10_IDS.length} 件と代替 SR-K100 系 ${MIT_SRK100_IDS.length} 件・SR-K の二種耐熱形 ${MIT_FN_IDS.length} 件・一種耐熱形 SR-80FK 1件・富士 HH63/HH64 ${HH_IDS.length} 件・代替の IDEC RH ${IDEC_IDS.length} 件・富士 RN ${RN_IDS.length} 件・補助接点付 ${RN_AUX_IDS.length} 件・富士 HH22P/HH23P 特殊品 ${HH2_IDS.length} 件・パナソニック HC/HJ ${PANA_IDS.length} 件・HL/HJ/HG/HP ${PANA_PLUGIN_IDS.length} 件）で、id は宣言どおり（登録順）`,
+  ...MIT_SRK10_IDS, ...MIT_SRK100_IDS, ...MIT_FN_IDS, MIT_SR80FK_ID, ...MIT_SRK6_IDS];
+check(`登録は ${WANT_IDS.length} 件（D110 の4件・MM2XP-JE・三菱の旧形 ${MIT_OLD_IDS.length} 件・代替 ${MIT_NEW_IDS.length} 件・SR-K ${MIT_SRK_IDS.length} 件・SR-K10 系 ${MIT_SRK10_IDS.length} 件と代替 SR-K100 系 ${MIT_SRK100_IDS.length} 件・SR-K の二種耐熱形 ${MIT_FN_IDS.length} 件・一種耐熱形 SR-80FK 1件・SR-K6/K63 系 ${MIT_SRK6_IDS.length} 件・富士 HH63/HH64 ${HH_IDS.length} 件・代替の IDEC RH ${IDEC_IDS.length} 件・富士 RN ${RN_IDS.length} 件・補助接点付 ${RN_AUX_IDS.length} 件・富士 HH22P/HH23P 特殊品 ${HH2_IDS.length} 件・パナソニック HC/HJ ${PANA_IDS.length} 件・HL/HJ/HG/HP ${PANA_PLUGIN_IDS.length} 件）で、id は宣言どおり（登録順）`,
   JSON.stringify(all.map((d) => d.id)) === JSON.stringify(WANT_IDS),
   `宣言に無い: ${all.map((d) => d.id).filter((id) => !WANT_IDS.includes(id)).join('・')} ／ data に無い: ${WANT_IDS.filter((id) => !byId.has(id)).join('・')}`);
 check('5件がそろっている（以下の検査の前提）', !!(SH_4A && SH_2A2B && SCH4XG && MY4ZN && MM2XP));
@@ -335,8 +383,10 @@ check('5件がそろっている（以下の検査の前提）', !!(SH_4A && SH_
   // シリーズ単位。SCH4XG と同じく、決まらない値（接点の構成・コイル電圧・取付）を持たせない
   // SR-K（D120 順番表40）も、形名にコイル電圧の記号が無く同じ並びの SR-N がシリーズ単位なので、同じ扱い
   // SR-K10・SR-K100・SR-K の二種耐熱形・SR-80FK（D120 順番表41・42）も、形名にコイル電圧の記号が無く接点構成が複数なので同じ扱い
+  // SR-K6/K63 系（同61）も、形名にコイル電圧の記号が無く 062 の表に操作コイルの欄も無い（コイル電圧が形名で決まらない）ので同じ扱い。
+  // SR-K6・K6CX・K6JH は 062 の表の補助接点構成も複数。SR-K63 は 3a3b の1通りだが、コイル電圧が決まらないのでシリーズ単位のまま
   const wantSeries = [SCH4XG, ...[...MIT_OLD_IDS, ...MIT_NEW_IDS, ...MIT_SRK_IDS,
-    ...MIT_SRK10_IDS, ...MIT_SRK100_IDS, ...MIT_FN_IDS, MIT_SR80FK_ID].map((id) => byId.get(id))];
+    ...MIT_SRK10_IDS, ...MIT_SRK100_IDS, ...MIT_FN_IDS, MIT_SR80FK_ID, ...MIT_SRK6_IDS].map((id) => byId.get(id))];
   const holdsUndetermined = series.filter((d) => ['contacts', 'coilVoltage', 'sockets', 'mountHolePatterns'].some((k) => k in (d.specs ?? {}))
     && d !== SCH4XG);
   check(`シリーズ単位は SCH4XG と三菱の SR 系 ${wantSeries.length - 1} 件だけで、接点の構成・コイル電圧を持たない（注文の記号で選ぶため。D110 7-1）。三菱の分は取付も持たない`,
@@ -355,14 +405,15 @@ check('5件がそろっている（以下の検査の前提）', !!(SH_4A && SH_
   // （SR-K を外すと、SR-K の後継を表に無い対応に付け替えても、どちらの検査にも引っかからなくなる）
   // 911201・990101 の旧形（D120 順番表41・42）も、仕様の根拠が仕様ページでなく PDF なので下の別の検査で見る。
   // 代替の SR-K100 系は仕様ページの品なので、ここの「出典は形名ごとの仕様ページ」の対象に入れる
-  const PDF_OLD_IDS = [...MIT_SRK_IDS, ...MIT_SRK10_IDS, ...MIT_FN_IDS, MIT_SR80FK_ID];
+  // 062 の SR-K6/K63 系（D120 順番表61）も仕様の根拠が PDF なので同じ。data → 宣言の向きでは宣言に数える（SR-K と同じ理由）
+  const PDF_OLD_IDS = [...MIT_SRK_IDS, ...MIT_SRK10_IDS, ...MIT_FN_IDS, MIT_SR80FK_ID, ...MIT_SRK6_IDS];
   const mit = all.filter((d) => d.maker === '三菱電機' && !PDF_OLD_IDS.includes(d.id));
   const wrong = mitPairs.filter(([from, to]) => {
     const r = byId.get(mitId(from));
     return !r || r.model !== from || r.discontinued !== true || byId.get(r.successorId)?.model !== to;
   });
   const undeclared = all.filter((d) => d.maker === '三菱電機').filter((d) => d.successorId
-    && ![...MIT_SR_SUCCESSORS, ...MIT_SRK_SUCCESSORS, ...MIT_SRK10, ...MIT_FN].includes(`${d.model}→${byId.get(d.successorId)?.model}`));
+    && ![...MIT_SR_SUCCESSORS, ...MIT_SRK_SUCCESSORS, ...MIT_SRK10, ...MIT_FN, ...MIT_SRK6_SUCCESSORS].includes(`${d.model}→${byId.get(d.successorId)?.model}`));
   check(`三菱の旧形 ${MIT_OLD_IDS.length} 件はすべて生産終了で、後継は表の代替品（宣言 ${MIT_SR_SUCCESSORS.length} 本と一致。宣言に無い後継 0 本）`,
     MIT_SR_SUCCESSORS.length > 0 && wrong.length === 0 && undeclared.length === 0,
     `食い違い: ${wrong.map((p) => p.join('→')).join('・')} ／ 宣言に無い: ${undeclared.map((d) => d.model).join('・')}`);
@@ -490,6 +541,117 @@ check('5件がそろっている（以下の検査の前提）', !!(SH_4A && SH_
       && fk.evidence?.model?.srcUrl === P990 && fk.evidence?.specs?.srcUrl === P990
       && !all.some((d) => d.model === 'SR-N4FK'),
     JSON.stringify(fk && { successorId: fk.successorId, discontinued: fk.discontinued }));
+}
+
+/**
+ * 接点の定格の行（062 の書き方と仕様ページの書き方の両方）を「欄 → A」に読む。欄は級・極（2極直列だけ印を付ける）・電圧。
+ * 062 の（ ）の無い DC の値は単極として読む（根拠は下の SR-N8 系の検査）。「異電圧使用する場合」の行は仕様ページに対応する欄が
+ * 無いので欄にせず `alt` で知らせる。読めない行は黙って飛ばさず `bad` に入れる（CLAUDE.md「書式違いは NG にする」）。
+ * 最小適用負荷レベルは電流の定格ではないので読まない。
+ */
+function srk6RatingCells(lines) {
+  const cells = new Map();
+  const bad = [];
+  let alt = false;
+  for (const l of lines) {
+    const ith = l.match(/^開放熱電流 ([\d.]+)A$/);
+    if (ith) { cells.set('開放熱電流', Number(ith[1])); continue; }
+    if (l.startsWith('最小適用負荷レベル ')) continue;
+    const m = l.match(/^(AC|DC)-(\d+)級/);
+    if (!m) { bad.push(l); continue; }
+    if (l.includes('異電圧使用する場合')) { alt = true; continue; }
+    const pole = l.includes('2極直列') ? '2極直列 ' : '';
+    const vs = [...l.matchAll(/((?:AC|DC)\d+V) ([\d.]+)A/g)];
+    if (vs.length === 0) { bad.push(l); continue; }
+    for (const [, v, a] of vs) cells.set(`${m[1]}-${m[2]}級 ${pole}${v}`, Number(a));
+  }
+  return { cells, bad, alt };
+}
+/**
+ * note に書く「後継（の連鎖の終わり）が旧形より小さい欄」と「比べられない欄」の文を、data の値から組み立てる。
+ * 062 の比較相手は SR-N8 系で、後継（連鎖の終わり）の SR-T9 系と旧形を並べた公式の表は無い。data に登録した SR-T9 系の
+ * 仕様ページの値と同じ電圧の欄だけを比べ、電圧の違う欄（062 の AC110V・AC220V と仕様ページの AC120V・AC240V）は比べない。
+ * note を手で書いたまま data の値が直されたとき、文が古いまま残るのを落とすため、検査は同じ規則で組み立てた文と突き合わせる。
+ */
+function srk6SuccessorText(oldLines, succ, end, endLines) {
+  const o = srk6RatingCells(oldLines);
+  const s = srk6RatingCells(endLines);
+  if (o.bad.length || s.bad.length || o.cells.size === 0 || s.cells.size === 0) return null;
+  const smaller = [];
+  const missing = [];
+  for (const [k, a] of o.cells) {
+    if (!s.cells.has(k)) { missing.push(k); continue; }
+    if (s.cells.get(k) < a) smaller.push(`${k}（旧形 ${a}A・${end} ${s.cells.get(k)}A）`);
+  }
+  const label = succ === end ? `後継 ${end}` : `後継 ${succ} の連鎖先 ${end}`;
+  let t = `${label}（発売中）の仕様ページの値（data の ${end} の接点の定格）と同じ電圧の欄どうしで比べると、`;
+  t += smaller.length ? `${end} が旧形より小さい欄は ${smaller.join('、')}。${label} は旧形より小さい欄があるので、負荷電流を確かめる。`
+    : `${end} が旧形より小さい欄は無い。`;
+  t += `比べられない欄（${end} の仕様ページに同じ電圧の欄が無い）は ${missing.join('、')}。`;
+  if (o.alt) t += `062 の「異電圧使用する場合」の値も、${end} の仕様ページに対応する欄が無いので比べられない。`;
+  t += 'DC の欄は、062 の（ ）の無い値を単極として比べた（062 の代替品 SR-N8 系の（ ）の無い値が、data の SR-N8 系の仕様ページの単極の値と同じため）。';
+  return t;
+}
+
+{
+  /*
+   * 三菱 SR-K6/K63 系（062。D120 順番表61）。`MIT_SRK6` と照合する。
+   * - 後継は旧機種情報の推奨代替品（行がある SR-K6・K63）か 062 の代替品（CX・JH）。どちらの場合も note に 062 の代替品の
+   *   形名がある（順番表40 と同じく、旧機種情報の側を後継にした行で 062 の対応が画面から消えないように）。
+   * - 後継の連鎖の終わりは発売中の SR-T9 系（SR-N8 系を後継にした CX・JH でも、買える品に着く）。
+   * - 接点の定格は 062 の表の値で、後継の仕様ページの定格と同じ配列にしない（062 は AC110V・AC220V、仕様ページは AC120V・AC240V の
+   *   欄で、電圧の違う欄を同じ定格とみなさない）。開放熱電流は表の値と合う。
+   * - 取付互換性「なし」と、表で裏塗りの無い欄（代替品が同等以上と言えない欄）が note にある。
+   * - 受注の終わり（2011年9月末日）は 062 p.1 の値を note に書く。
+   * - 後継（の連鎖の終わり）の SR-T9 系が旧形より小さい欄と、電圧が違って比べられない欄が note にある（`srk6SuccessorText`）。
+   */
+  const P062 = 'https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/062/062.pdf';
+  const esc = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  // 形名は直後に英数字が続かないところまで照合する（SR-N8 が SR-N8CX にも当たらないように。順番表40 の検査と同じ理由）
+  const hasModel = (text, lead, model) => new RegExp(`${esc(lead)}${esc(model)}(?![A-Z0-9])`).test(text ?? '');
+  const rating = (d) => JSON.stringify(d?.specs?.contactRating ?? null);
+  const bad = MIT_SRK6.filter((x) => {
+    const r = byId.get(mitId(x.from));
+    if (!r) return true;
+    const succ = byId.get(r.successorId);
+    const end = successorChain(r, byId).at(-1);
+    const n = byId.get(mitId(x.n));
+    return r.model !== x.from || r.maker !== '三菱電機' || r.discontinued !== true || r.modelScope !== 'series'
+      || succ?.model !== (x.t ?? x.n)
+      || !hasModel(r.note, '表の代替品は ', x.n)
+      || (x.t ? !hasModel(r.note, '推奨代替品は ', x.t) : !hasModel(r.note, '旧機種情報の電磁継電器の表には ', x.from))
+      || !end || 'discontinued' in end || !/^SR-T9/.test(end.model)
+      || !n || n.discontinued !== true
+      || JSON.stringify(r.specs?.contactRating) !== JSON.stringify(x.rating)
+      || !r.specs.contactRating.includes(`開放熱電流 ${x.ith[0]}A`) || !n.specs?.contactRating?.includes(`開放熱電流 ${x.ith[1]}A`)
+      // シリーズ単位の理由は資料で言えることだけ：SR-K63 の補助接点構成は 062 の表で 3a3b の1通りなので「複数」と書かない
+      || (x.from === 'SR-K63') === r.note.includes('補助接点構成が複数')
+      || (x.from === 'SR-K63' && !r.note.includes('062 の表にも操作コイルの欄が無いので、コイル電圧が形名で決まらない'))
+      || !r.note.includes(srk6SuccessorText(r.specs.contactRating, succ.model, end.model, end.specs?.contactRating ?? []))
+      || rating(r) === rating(succ) || rating(r) === rating(n)
+      || !r.note.includes(`062 p.${x.page} の表（${x.from} と ${x.n} の比較）で、取付互換性「なし」`)
+      || !r.note.includes(`裏塗りの無い欄は ${x.weaker}。`)
+      || !r.note.includes('2011年9月末日受注をもって生産終了')
+      || r.evidence?.model?.state !== 'verified' || r.evidence.model.srcUrl !== P062 || !r.evidence.model.srcNote.includes(`p.${x.page}`)
+      || r.evidence?.specs?.state !== 'verified' || r.evidence.specs.srcUrl !== P062 || !r.evidence.specs.srcNote.startsWith(`062 p.${x.page}`)
+      || r.evidence?.dims?.state !== 'unverified';
+  });
+  check(`三菱 SR-K6/K63 系の ${MIT_SRK6.length} 件（セールスとサービス 062 p.2〜4）は生産終了・シリーズ単位で、後継は旧機種情報の推奨代替品 ${MIT_SRK6.filter((x) => x.t).length} 件・062 の代替品 ${MIT_SRK6.filter((x) => !x.t).length} 件、後継の連鎖は発売中の SR-T9 系で終わり、note に 062 の代替品・取付互換性「なし」・代替品が同等以上と言えない欄・2011年9月末日の受注終了があり、接点の定格は全行が 062 の表の書き写しと一致し（後継・代替品の仕様ページの定格と同じものとしない）、note の「連鎖の終わりの SR-T9 系が旧形より小さい欄」「比べられない欄」が data の値どうしを同じ電圧の欄で比べた結果と一致する`,
+    MIT_SRK6.length === 4 && bad.length === 0, bad.map((x) => x.from).join('・'));
+  // 小さい欄が実際にある組（SR-K6・K63 と SR-T9 など）が無くなると、「負荷電流を確かめる」の文の検査が空回りする
+  const withSmaller = MIT_SRK6.filter((x) => byId.get(mitId(x.from))?.note.includes('は旧形より小さい欄があるので、負荷電流を確かめる。'));
+  check(`三菱 SR-K6/K63 系のうち、連鎖の終わりの SR-T9 系が旧形より小さい欄を持つのは SR-K6・SR-K6CX・SR-K63 の3件（開放熱電流 16A→10A など）で、note に「負荷電流を確かめる」がある`,
+    JSON.stringify(withSmaller.map((x) => x.from)) === JSON.stringify(['SR-K6', 'SR-K6CX', 'SR-K63']), withSmaller.map((x) => x.from).join('・'));
+  const dcBad = Object.entries(SRK6_N8_DC).filter(([model, lines]) => {
+    const d = byId.get(mitId(model));
+    if (!d) return true;
+    const want = srk6RatingCells(lines);
+    const have = srk6RatingCells(d.specs?.contactRating ?? []);
+    return want.bad.length > 0 || have.bad.length > 0 || want.cells.size === 0
+      || [...want.cells].some(([k, a]) => have.cells.get(k) !== a);
+  });
+  check(`062 の代替品の列の DC の欄で（ ）の無い値は、data の SR-N8・SR-N8JH（仕様ページ）の単極の値と同じ（旧形の DC の欄を後継の単極の欄と比べる読みの根拠）`,
+    dcBad.length === 0, dcBad.map(([m]) => m).join('・'));
 }
 
 {
