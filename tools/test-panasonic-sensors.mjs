@@ -424,7 +424,7 @@ check(`近接の受注終了品の検索の行のうち、代替の対応が系�
 
 {
   const holders = alts.filter((m) => !(m in MIGRATED_ALTS) && (byModel.get(m).compatKey || byModel.get(m).specs.compatGroup)).sort();
-  check(`代替のうち互換系列を持つのは標準の形 ${STANDARD_ALTS.length} 件だけ（ケーブル・コネクタ・反射ミラー違い、離れてON、小径、アンプ分離形、コの字形は持たない）`,
+  check(`代替のうち互換系列を持つのは、移行由来の ${Object.keys(MIGRATED_ALTS).join('・')} を除くと標準の形 ${STANDARD_ALTS.length} 件だけ（ケーブル・コネクタ・反射ミラー違い、離れてON、小径、アンプ分離形、コの字形は持たない）`,
     JSON.stringify(holders) === JSON.stringify([...STANDARD_ALTS].sort())
       && STANDARD_ALTS.every((m) => byModel.get(m).compatKey && byModel.get(m).specs.compatGroup),
     `違い: ${[...holders.filter((m) => !STANDARD_ALTS.includes(m)), ...STANDARD_ALTS.filter((m) => !holders.includes(m))].join('・')}`);
@@ -435,7 +435,8 @@ check(`近接の受注終了品の検索の行のうち、代替の対応が系�
   }).map(([m]) => m);
   check(`移行由来の代替 ${Object.keys(MIGRATED_ALTS).join('・')} は、公式の GX-F/H の仕様の表の値（検出距離・NPN 離れてON）に直してあり、移行元の互換系列を持ったまま`,
     migBad.length === 0, migBad.join('・'));
-  const none = STANDARD_ALTS.filter((m) => candidates(byModel.get(m)).length === 0);
+  // 移行由来の2件も系列を持つので回す（検査名の「互換系列を持つ代替は、すべて」のとおり）
+  const none = [...STANDARD_ALTS, ...Object.keys(MIGRATED_ALTS)].filter((m) => candidates(byModel.get(m)).length === 0);
   check('互換系列を持つ代替は、すべて候補が1件以上ある', none.length === 0, none.join('・'));
 }
 

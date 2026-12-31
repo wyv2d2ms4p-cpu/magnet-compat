@@ -739,11 +739,11 @@ export const MIGRATED_VALUE_FIXES = (() => {
       ['outputSpec', 'NPN NO(3線式)', 'NPN NC(3線式)'],
       ['note', '角型・薄型',
         '角型近接センサ[アンプ内蔵] GX-F/H の GX-8タイプ、フラットON。受注終了品の検索で GXL-8FB・GL-8FBx10 の推奨代替品になっている形。検出距離は最大動作距離（安定検出範囲 0〜2.1mm）。出力動作は離れてON（NC）。ケーブル長 1m。【訂正】以前の登録の検出距離 1.6mm（GX-6タイプの値）・出力 接近時ON（NO）は誤り。寸法は以前の登録のまま（公式の寸法図と突き合わせていない）。'],
-    ]).map((f) => ({ ...f, decision: 'D120 2026-12-31 の回答（順番表57）' })),
+    ]).map((f) => ({ ...f, decision: 'D120 追記52（2026-12-31 の回答、順番表57）' })),
     ...panasonic('PANA-GXF12B', 'proximity/gx-8', [
       ['ratedA', 2.5, 4],
       ['outputSpec', 'NPN NO(3線式)', 'NPN NC(3線式)'],
-    ]).map((f) => ({ ...f, decision: 'D120 2026-12-31 の回答（順番表57）' })),
+    ]).map((f) => ({ ...f, decision: 'D120 追記52（2026-12-31 の回答、順番表57）' })),
     ...panasonic('PANA-EQ502', 'photoelectric/eq-500', [
       ['ratedA', 2500, 1000],
       ['voltage', 'AC/DC24-240V', 'AC24-240V/DC12-240V'],
