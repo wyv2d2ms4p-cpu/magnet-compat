@@ -2104,15 +2104,16 @@ check('②の出典行の検査が、本文を持つレコードと持たない�
   `${withBody?.model}: 本文${withBody?.body.notes}件・リンク${withBody?.body.links}件・${withBody?.body.len}字`
   + ` / ${withoutBody?.model}: 本文${withoutBody?.body.notes}件・リンク${withoutBody?.body.links}件・${withoutBody?.body.len}字`);
 
-/* ---- サーボ: 安川の生産中止シリーズ27件と、型式ごとのレコード220件（D117・D120 順番表4 と MR-J2S・MR-J2、MR-J4 の生産終了品と MR-J5） ---- */
+/* ---- サーボ: 安川の生産中止シリーズ27件と、型式ごとのレコード225件（D117・D120 順番表4 と MR-J2S・MR-J2、MR-J4 の生産終了品と MR-J5、MR-JN の生産中止品） ---- */
 await gotoCategory('servo');
 const servoCount = await page.$eval('[data-act="cat"][data-v="servo"] .cnt', (e) => Number(e.textContent));
 // 生産中止一覧のシリーズの行27件と、銘板の値で登録した SGDB-10ADG・CACR-HR20BB の2件（D117）と、
 // 三菱電機の生産終了品（代替機種）の表による MR-J3-□A 13件・代替の MR-J4-□A 13件、
 // MR-J3-□A4 9件・代替の MR-J4-□A4 9件、MR-J3-□A-LR・□A4-LR 4件（代替は登録済みの MR-J4。D120 順番表4）、
 // 置換え資料の表による MR-J2S-□A 13件・□A4 9件・MR-J2-□A 8件（代替は登録済みの MR-J4）、
-// MR-J4 の生産終了品（-RJ010・-GF・100V 級）84件と代替の MR-J5 56件
-check('サーボが247件（生産中止シリーズ27件＋型式ごとの220件）で表示される', servoCount === 247, `実際 ${servoCount}件`);
+// MR-J4 の生産終了品（-RJ010・-GF・100V 級）84件と代替の MR-J5 56件、
+// セールスとサービス No.26-06 付1 の MR-JN 5件（代替は登録済みの MR-J5-□A）
+check('サーボが252件（生産中止シリーズ27件＋型式ごとの225件）で表示される', servoCount === 252, `実際 ${servoCount}件`);
 check('サーボで「データが未登録」と出ない', !(await page.textContent('#app')).includes('実在確認済みのデータが未登録'));
 
 // 「SGDM」はシリーズ単位のレコード「SGDM / SGDH / SGDP / SGDJ / SGDD」への一部一致の1件なので、一覧から選ぶ（D120 追記34）
