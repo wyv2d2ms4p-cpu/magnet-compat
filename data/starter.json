@@ -22562,19 +22562,19 @@
       "model": {
         "state": "verified",
         "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/054/054.pdf",
-        "srcNote": "三菱電機 セールスとサービス 054「S-U12／UR12 形 民生用電磁接触器 生産終了のお知らせ」（2009年4月発行）（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/054/054.pdf）の 054 の 1/6 ページ（ページ下の表示は「1/5」）「１．対象機種」の表の行「MSO-U12AB」と、054 の 5/6 ページの表「5．MSO-U12AB 形 電磁開閉器」（列：生産終了品 MSO-U12AB｜代替品 MSO-N11）。生産終了時期は 1/6 ページの「３．生産終了時期」、サービス部品・改造は 2/6 ページの「４．生産終了後の対応」（2027-01-01 に PDF のテキストとページの画像で読んだ）。",
+        "srcNote": "三菱電機 セールスとサービス 054「S-U12／UR12 形 民生用電磁接触器 生産終了のお知らせ」（2009年4月発行）（https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/054/054.pdf）の 1/6 ページ（ページ下の表示は「1/5」）「１．対象機種」の表の行「MSO-U12AB」と、5/6 ページの表「5．MSO-U12AB 形 電磁開閉器」（列：生産終了品 MSO-U12AB｜代替品 MSO-N11）。生産終了時期は 1/6 ページの「３．生産終了時期」、サービス部品・改造は 2/6 ページの「４．生産終了後の対応」（2027-01-01 に PDF のテキストとページの画像で読んだ）。",
         "checkedAt": "2027-01-01"
       },
       "dims": {
         "state": "verified",
         "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/054/054.pdf",
-        "srcNote": "054 の 5/6 ページの表「5．MSO-U12AB 形 電磁開閉器」（列：生産終了品 MSO-U12AB｜代替品 MSO-N11）の 外形寸法（mm）W×H×D 45×105×80、取付寸法（mm）W×H 35×50。",
+        "srcNote": "セールスとサービス 054 の 5/6 ページの表「5．MSO-U12AB 形 電磁開閉器」（列：生産終了品 MSO-U12AB｜代替品 MSO-N11）の 外形寸法（mm）W×H×D 45×105×80、取付寸法（mm）W×H 35×50。",
         "checkedAt": "2027-01-01"
       },
       "specs": {
         "state": "verified",
         "srcUrl": "https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/054/054.pdf",
-        "srcNote": "054 の 5/6 ページの表「5．MSO-U12AB 形 電磁開閉器」（列：生産終了品 MSO-U12AB｜代替品 MSO-N11）の AC-3級 定格容量 AC220V 2.5kW。仕様欄の定格は、既存の三菱の型式と同じく AC200V 級（AC220V の欄）の値。AC440V の値は note。この表に AC-3級 定格使用電流の行は無い。",
+        "srcNote": "セールスとサービス 054 の 5/6 ページの表「5．MSO-U12AB 形 電磁開閉器」（列：生産終了品 MSO-U12AB｜代替品 MSO-N11）の AC-3級 定格容量 AC220V 2.5kW。仕様欄の定格は、既存の三菱の型式と同じく AC200V 級（AC220V の欄）の値。AC440V の値は note。この表に AC-3級 定格使用電流の行は無い。",
         "checkedAt": "2027-01-01"
       }
     }

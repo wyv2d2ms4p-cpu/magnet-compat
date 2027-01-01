@@ -1971,12 +1971,6 @@ check(`三菱の可逆式・直流操作形・機械ラッチ式の代替 ${vari
   [...variantNewBad, ...variantChain.filter((m) => !VARIANT_CHAIN.includes(m)).map((m) => `${m} は連鎖の宣言に無い`)].join(' / '));
 
 /**
- * 接触器・電磁開閉器の gate が比べるのは定格使用電流と適用モータ容量だけで、可逆式か・操作電源が直流か・
- * 機械ラッチ式かを見ない。この型式に定格を持たせると、非可逆・交流操作の S-T21 の候補に S-2xT21・SD-T21 が
- * 並び、操作電源や配線の違う機器を勧める。区別する条件を作るまで、定格は note にだけ書く。
- * ほかの全型式の候補に出ないことまで見るのは、別の条件が足されて混ざったときにも落とすため。
- */
-/**
  * 形名が isVariantModel に当たらない旧形で、表の代替が可逆式（-2x）の行。054 の S-UR12 形（民生用の可逆式）は形名に 2x を
  * 持たないので上の宣言の外にあり、後継・定格・note の検査は 17e が受け持つ。ここに書くのは、下の「後継として以外は候補に出ない」で
  * この組を後継として数えるため。data の successorId から作らないのは、上の宣言と同じく、書き換えを表との食い違いとして落とすため。
@@ -1984,6 +1978,13 @@ check(`三菱の可逆式・直流操作形・機械ラッチ式の代替 ${vari
 const MIT_VARIANT_AS_SUCCESSOR = new Map([
   'S-UR12→S-2xN11', 'S-UR12RM→S-2xN11', 'S-UR1222→S-2xN11', 'S-UR1222RM→S-2xN11',
 ].map((p) => p.split('→')));
+/**
+ * 接触器・電磁開閉器の gate が比べるのは定格使用電流と適用モータ容量だけで、可逆式か・操作電源が直流か・
+ * 機械ラッチ式かを見ない。この型式に定格を持たせると、非可逆・交流操作の S-T21 の候補に S-2xT21・SD-T21 が
+ * 並び、操作電源や配線の違う機器を勧める。区別する条件を作るまで、定格は note にだけ書く。
+ * ほかの全型式の候補に出ないことまで見るのは、別の条件が足されて混ざったときにも落とすため。
+ * 054 の S-UR12 系4件（形名に 2x の無い可逆式）はこの件数に入らず、定格・note・候補の検査は 17e が受け持つ。
+ */
 const variantSpecBad = variants.filter((d) => 'ratedCurrentA' in (d.specs ?? {}) || 'ratedPowerKW' in (d.specs ?? {})).map((d) => d.model);
 const variantLeaks = variantPool.flatMap((m) => computeCompatibles(m, getCategory(m.category))
   .filter((c) => isVariantModel(c) && variantOld.get(m.model) !== c.model
@@ -2435,9 +2436,12 @@ check(`三菱 054・035 の可逆式・差込接続端子方式・プリント�
  */
 const su1211NoteBad = ['S-U1211', 'S-U1211RM'].filter((m) => {
   const note = magnetByModel.get(m)?.note ?? '';
-  return !note.includes('S-N11 ＋ UN-AX2') || !/補助接点構成は旧形 1a1b、S-N12 は 1a1b で同じ/.test(note) || !note.includes('後継の欄には入れられない');
+  // 寸法は2つの代替で近さが割れる（幅・横ピッチは組み合わせ、奥行きは S-N12）ので、「補助接点だけが違う」と書くと事実と違う
+  return !note.includes('S-N11 ＋ UN-AX2') || !/補助接点構成は旧形 1a1b、S-N12 は 1a1b で同じ/.test(note)
+    || !/幅と取付穴の横ピッチは S-N11 ＋ UN-AX2 のほうが旧形に近く、奥行きは S-N12 のほうが近い/.test(note)
+    || !note.includes('補助接点構成を優先した') || note.includes('値が違うのは補助接点構成だけ') || !note.includes('後継の欄には入れられない');
 });
-check('三菱 S-U1211・S-U1211RM の note は、もう一方の代替（S-N11 ＋ UN-AX2）と、S-N12 を後継にした根拠（補助接点構成）を書く（D120 追記1・順番表62）',
+check('三菱 S-U1211・S-U1211RM の note は、もう一方の代替（S-N11 ＋ UN-AX2）、寸法の近さが2つの代替で割れること、補助接点構成を優先して S-N12 を後継にした根拠を書く（D120 追記1・順番表62）',
   su1211NoteBad.length === 0, su1211NoteBad.join(' '));
 
 /* ---- 18. 電磁接触器・電磁開閉器・サーマルの候補の並びの区切り（D120 追記28） ---- */
