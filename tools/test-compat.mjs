@@ -2018,14 +2018,25 @@ check(`三菱の可逆式・直流操作形・機械ラッチ式の代替 ${vari
   [...variantNewBad, ...variantChain.filter((m) => !VARIANT_CHAIN.includes(m)).map((m) => `${m} は連鎖の宣言に無い`)].join(' / '));
 
 /**
+ * 形名が isVariantModel に当たらない旧形で、表の代替が可逆式（-2x）の行。054 の S-UR12 形（民生用の可逆式）は形名に 2x を
+ * 持たないので上の宣言の外にあり、後継・定格・note の検査は 17e が受け持つ。ここに書くのは、下の「後継として以外は候補に出ない」で
+ * この組を後継として数えるため。data の successorId から作らないのは、上の宣言と同じく、書き換えを表との食い違いとして落とすため。
+ */
+const MIT_VARIANT_AS_SUCCESSOR = new Map([
+  'S-UR12→S-2xN11', 'S-UR12RM→S-2xN11', 'S-UR1222→S-2xN11', 'S-UR1222RM→S-2xN11',
+].map((p) => p.split('→')));
+/**
  * 接触器・電磁開閉器の gate が比べるのは定格使用電流と適用モータ容量だけで、可逆式か・操作電源が直流か・
  * 機械ラッチ式かを見ない。この型式に定格を持たせると、非可逆・交流操作の S-T21 の候補に S-2xT21・SD-T21 が
  * 並び、操作電源や配線の違う機器を勧める。区別する条件を作るまで、定格は note にだけ書く。
  * ほかの全型式の候補に出ないことまで見るのは、別の条件が足されて混ざったときにも落とすため。
+ * 054 の S-UR12 系4件（形名に 2x の無い可逆式）はこの件数に入らず、定格・note・候補の検査は 17e が受け持つ。
  */
 const variantSpecBad = variants.filter((d) => 'ratedCurrentA' in (d.specs ?? {}) || 'ratedPowerKW' in (d.specs ?? {})).map((d) => d.model);
 const variantLeaks = variantPool.flatMap((m) => computeCompatibles(m, getCategory(m.category))
-  .filter((c) => isVariantModel(c) && variantOld.get(m.model) !== c.model).map((c) => `${m.model} に ${c.model}`));
+  .filter((c) => isVariantModel(c) && variantOld.get(m.model) !== c.model
+    && !(MIT_VARIANT_AS_SUCCESSOR.get(m.model) === c.model && m.successorId === c.id && c.isSuccessor))
+  .map((c) => `${m.model} に ${c.model}`));
 check(`三菱の可逆式・直流操作形・機械ラッチ式 ${variants.length} 件は定格を仕様欄に持たず、後継として以外はどの型式の候補にも出ない（非可逆・交流操作と混ぜない）`,
   // 連鎖の代替（VARIANT_CHAIN）は旧形と代替の両方に入るので、二重に数えないよう引く
   variants.length === variantOld.size + variantNew.size - variantChain.length + variantNoSucc.size && variantSpecBad.length === 0 && variantLeaks.length === 0,
@@ -2382,6 +2393,103 @@ check(`三菱 060 の主回路 B 接点形 ${mainBNames.size} 件の note は主
 
 check(`三菱 060 の主回路 B 接点形 ${mainBNames.size} 件（旧形と代替）は、後継として以外はどの接触器・電磁開閉器の候補にも出ない（D120 順番表68）`,
   mainBNames.size > 0 && mainBLeaks.length === 0, mainBLeaks.slice(0, 8).join(' / '));
+
+/* ---- 17e. 三菱 S-U12・UR12 形 民生用電磁接触器（054）と S-G12・G12FT 形（035）の生産終了品（D120 順番表62・66） ---- */
+
+/**
+ * 2つの資料の新旧比較表の列を書き写す（2027-01-01 に PDF のテキストとページの画像で読んだ）。data から作らないのは
+ * 14・17b〜17d と同じ理由（successorId の書き換えや表に無い対応を、表との食い違いとして落とす）。
+ *
+ * - `to` は後継の形名（null は代替品が無い行）。`rated` は仕様欄に持たせる AC220V の [定格使用電流, 適用モータ容量]。
+ *   MSO-U12AB は表に定格使用電流の行が無いので容量だけ（電流を推測で埋めない）。
+ * - `plain: false` の行（可逆式・差込接続端子方式・プリント基板直付け用）は、違いを見る条件が gate に無いので定格を
+ *   仕様欄に持たせない。持たせると、非可逆・ねじ端子の接触器の候補に電流だけで並び、配線のしかたが違う機器を勧める。
+ * - 035 の S-G12 → S-U1211、S-G12FT・FTPA → S-U12FT は、後継が 054 で自身も生産終了の連鎖になる。
+ */
+const URL_054 = 'https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/054/054.pdf';
+const URL_035 = 'https://www.mitsubishielectric.co.jp/fa/document/sales/lvsw/035/035.pdf';
+const MIT_SU12_DOCS = [
+  {
+    url: URL_054, end: '2010年3月末日受注をもって生産終了',
+    rows: [
+      { from: 'S-U12', to: 'S-N11', rated: [12, 2.5] }, { from: 'S-U12RM', to: 'S-N11', rated: [12, 2.5] },
+      { from: 'S-U1211', to: 'S-N12', rated: [12, 2.5] }, { from: 'S-U1211RM', to: 'S-N12', rated: [12, 2.5] },
+      { from: 'S-UR12', to: 'S-2xN11', reversible: true }, { from: 'S-UR12RM', to: 'S-2xN11', reversible: true },
+      { from: 'S-UR1222', to: 'S-2xN11', reversible: true }, { from: 'S-UR1222RM', to: 'S-2xN11', reversible: true },
+      { from: 'MSO-U12AB', to: 'MSO-N11', rated: [undefined, 2.5] },
+      { from: 'S-U12FT', to: null },
+    ],
+  },
+  {
+    url: URL_035, end: '2004年9月受注終了',
+    rows: [
+      { from: 'S-G12', to: 'S-U1211', rated: [12, 2.5] },
+      { from: 'S-G12FT', to: 'S-U12FT' }, { from: 'S-G12FTPA', to: 'S-U12FT' },
+      { from: 'S-G12FTPC', to: null },
+    ],
+  },
+];
+/**
+ * 054 の表で代替が「MSO-N11 ＋ UN-AX2」と「MSO-N12」の2つ並ぶ行。取付互換性は組み合わせの側が「あり」、MSO-N12 が「なし」で、
+ * 補助接点構成は MSO-N12 が旧形と同じ。値によって近い方が入れ替わり、取付の近い方は形名1つではない（後継の欄に入れられない）ので、
+ * 追記1（近さを公式の値で確かめられない行は登録しない）により登録しない。依頼者の答えで登録するときは、ここから外して上の表へ移す。
+ */
+const MIT_SU12_HELD = ['MSO-U1211AB'];
+const su12Bad = MIT_SU12_DOCS.flatMap(({ url, end, rows }) => rows.flatMap(({ from, to, rated, reversible }) => {
+  const d = magnetByModel.get(from);
+  if (!d) return [`${from} が登録されていない`];
+  const cands = computeCompatibles(d, getCategory(d.category));
+  const s = to && magnetByModel.get(to);
+  if (to && !s) return [`${from} の代替 ${to} が登録されていない`];
+  const specsOk = rated
+    ? d.specs.ratedCurrentA === rated[0] && d.specs.ratedPowerKW === rated[1] && d.evidence.specs?.srcUrl === url
+    : !('ratedCurrentA' in d.specs) && !('ratedPowerKW' in d.specs);
+  // 定格を持つ行は電流（容量）の窓でほかの型式も並ぶので先頭だけ、持たない行は後継ちょうど1件（代替なしは0件）
+  const candsOk = to
+    ? cands[0]?.model === to && cands[0].isSuccessor === true && (rated || cands.length === 1)
+    : !('successorId' in d) && cands.length === 0 && /代替品は無い/.test(d.note);
+  const noteOk = d.note.includes(end) && (!reversible || /可逆式。.*インタロックと、主回路・操作回路の配線を確かめて/.test(d.note));
+  const ok = d.discontinued === true && (to ? d.successorId === s.id && s.category === d.category : true)
+    && d.evidence.model?.srcUrl === url && noteOk && specsOk && candsOk;
+  return ok ? [] : [`${from}: 後継=${store.byId.get(d.successorId)?.model ?? '無し'} 候補=${cands.map((c) => c.model).join(' ') || '(0件)'}`];
+}));
+const su12Rows = new Map(MIT_SU12_DOCS.map(({ url, rows }) => [url, new Set(rows.map((r) => r.from))]));
+const su12Undeclared = variantPool.filter((d) => su12Rows.has(d.evidence?.model?.srcUrl)
+  && !su12Rows.get(d.evidence.model.srcUrl).has(d.model)).map((d) => d.model);
+const su12Held = MIT_SU12_HELD.filter((m) => magnetByModel.has(m));
+// 14 の MIT_VARIANT_AS_SUCCESSOR（候補の漏れの検査で後継として数える組）が、ここの可逆式の行と1対1で合うこと。片方だけ直すと、
+// 14 で後継として見逃す組が表に無いまま残るので、食い違いを表に無い行として落とす
+const su12RevRows = MIT_SU12_DOCS.flatMap((x) => x.rows).filter((r) => r.reversible);
+const su12RevMismatch = su12RevRows.length !== MIT_VARIANT_AS_SUCCESSOR.size
+  || su12RevRows.some((r) => MIT_VARIANT_AS_SUCCESSOR.get(r.from) !== r.to);
+if (su12RevMismatch) su12Bad.push(`14 の MIT_VARIANT_AS_SUCCESSOR（${[...MIT_VARIANT_AS_SUCCESSOR].map((p) => p.join('→')).join(' ')}）が可逆式の行と合わない`);
+const su12Count = MIT_SU12_DOCS.reduce((n, { rows }) => n + rows.length, 0);
+check(`三菱 054（S-U12・UR12 形）と 035（S-G12・G12FT 形）の旧形 ${su12Count} 件は生産終了で、後継は比較表の代替（代替なしの2件は後継なし・候補0件）。`
+  + `note に受注終了の時期、定格を仕様欄に持つのは非可逆・ねじ端子の ${MIT_SU12_DOCS.flatMap((x) => x.rows).filter((r) => r.rated).length} 件だけ。`
+  + `表に無い型式はこの出典で登録されておらず、代替2つの近さが値で割れる ${MIT_SU12_HELD.join('・')} は登録しない（D120 順番表62・66、追記1）`,
+  su12Count > 0 && su12Bad.length === 0 && su12Undeclared.length === 0 && su12Held.length === 0,
+  [...su12Bad, ...su12Undeclared.map((m) => `${m} は表に無い`), ...su12Held.map((m) => `${m} は保留の行`)].slice(0, 8).join(' / '));
+
+/** 定格を持たない行（可逆式・差込接続端子・基板直付け）は、後継として以外は候補に出ない。出ると配線のしかたが違う機器を勧める。 */
+const su12Special = new Set(MIT_SU12_DOCS.flatMap((x) => x.rows).filter((r) => !r.rated).map((r) => r.from));
+const su12Leaks = variantPool.flatMap((m) => computeCompatibles(m, getCategory(m.category))
+  .filter((c) => su12Special.has(c.model) && !(m.successorId === c.id && c.isSuccessor)).map((c) => `${m.model} に ${c.model}`));
+check(`三菱 054・035 の可逆式・差込接続端子方式・プリント基板直付け用の旧形 ${su12Special.size} 件は、後継として以外はどの接触器・電磁開閉器の候補にも出ない（D120 順番表62・66）`,
+  su12Special.size > 0 && su12Leaks.length === 0, su12Leaks.slice(0, 8).join(' / '));
+
+/**
+ * 代替が2つ並ぶ S-U1211(RM) は、後継にしなかった方（部品の組み合わせ S-N11 ＋ UN-AX2）と、近さを比べた値を note に書く（追記1）。
+ * 抜けると、後継のカードだけを見て、補助接点ユニットを使う手配のしかたがあることに気づけない。
+ */
+const su1211NoteBad = ['S-U1211', 'S-U1211RM'].filter((m) => {
+  const note = magnetByModel.get(m)?.note ?? '';
+  // 寸法は2つの代替で近さが割れる（幅・横ピッチは組み合わせ、奥行きは S-N12）ので、「補助接点だけが違う」と書くと事実と違う
+  return !note.includes('S-N11 ＋ UN-AX2') || !/補助接点構成は旧形 1a1b、S-N12 は 1a1b で同じ/.test(note)
+    || !/幅と取付穴の横ピッチは S-N11 ＋ UN-AX2 のほうが旧形に近く、奥行きは S-N12 のほうが近い/.test(note)
+    || !note.includes('補助接点構成を優先した') || note.includes('値が違うのは補助接点構成だけ') || !note.includes('後継の欄には入れられない');
+});
+check('三菱 S-U1211・S-U1211RM の note は、もう一方の代替（S-N11 ＋ UN-AX2）、寸法の近さが2つの代替で割れること、補助接点構成を優先して S-N12 を後継にした根拠を書く（D120 追記1・順番表62）',
+  su1211NoteBad.length === 0, su1211NoteBad.join(' '));
 
 /* ---- 18. 電磁接触器・電磁開閉器・サーマルの候補の並びの区切り（D120 追記28） ---- */
 
