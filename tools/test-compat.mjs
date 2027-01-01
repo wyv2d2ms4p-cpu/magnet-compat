@@ -1587,7 +1587,9 @@ const MRJ4_NOTE_ONLY = [['MR-J4-10B1-LL', 'MR-J5-10B-LL'], ['MR-J4-20B1-LL', 'MR
 
 /**
  * No.26-06（2026年4月）p.3 付1「1.1 MR-JNシリーズ」の表の5行を書き写す（理由は 11 と同じ）。
- * 表の欄名は「代替機種形名例」で、□A1 の2行は代替に (*2) が付く。
+ * 要素は [形名, 代替機種形名例, 代替の欄に (*2) が付くか]。表の欄名は「代替機種形名例」。
+ * (*2) を形名の末尾（A1）から決めないのは、表の注の付き方を形名の規則に置き換えると、
+ * 表が変わったとき（注の付く行が増える・減る）に書き写しとずれても気づけないため。
  *
  * 定格出力は旧形も代替も持たない（12c の MR-J4 の生産終了品と同じ扱い）。追記7 で容量の窓に入れると決まったのは
  * MR-J3・MR-J4 の汎用インタフェースの型式で、MR-JN は入っていないため。持たないので、候補は後継だけになる。
@@ -1595,30 +1597,36 @@ const MRJ4_NOTE_ONLY = [['MR-J4-10B1-LL', 'MR-J5-10B-LL'], ['MR-J4-20B1-LL', 'MR
  * 登録の側に表に無い MR-JN が混ざったら NG にする。
  */
 const MRJN_TO_MRJ5 = [
-  ['MR-JN-10A', 'MR-J5-10A'], ['MR-JN-10A1', 'MR-J5-10A'], ['MR-JN-20A', 'MR-J5-20A'],
-  ['MR-JN-20A1', 'MR-J5-20A'], ['MR-JN-40A', 'MR-J5-40A'],
+  ['MR-JN-10A', 'MR-J5-10A', false], ['MR-JN-10A1', 'MR-J5-10A', true], ['MR-JN-20A', 'MR-J5-20A', false],
+  ['MR-JN-20A1', 'MR-J5-20A', true], ['MR-JN-40A', 'MR-J5-40A', false],
 ];
 {
   const models = MRJN_TO_MRJ5.map((r) => r[0]);
   const have = devicesOf('servo').filter((d) => /^MR-JN/.test(d.model)).map((d) => d.model);
+  // 欠けた型式は successorProblems が「登録されていない」と言うので、ここでは登録のあるものだけを見る（undefined で例外にしない）
+  const present = MRJN_TO_MRJ5.filter(([m]) => sByModel.has(m));
   const bad = [...successorProblems(MRJN_TO_MRJ5), ...have.filter((m) => !models.includes(m)).map((m) => `${m}: 表に無い`),
-    ...MRJN_TO_MRJ5.filter(([m]) => computeCompatibles(sByModel.get(m), scat).length !== 1
-      || Object.keys(sByModel.get(m).specs).length).map((r) => `${r[0]}: 仕様を持つか、候補が後継だけでない`)];
+    ...present.filter(([m]) => computeCompatibles(sByModel.get(m), scat).length !== 1
+      || Object.keys(sByModel.get(m).specs ?? {}).length).map((r) => `${r[0]}: 仕様を持つか、候補が後継だけでない`)];
   check(`三菱 MR-JN の生産中止品 ${models.length} 件（No.26-06 付1 の表の全行）は表と両向きで一致し、後継は表の「代替機種形名例」の MR-J5。仕様を持たず、候補はその後継ちょうど1件`,
     models.length === 5 && have.length === 5 && bad.length === 0, bad.slice(0, 5).join(' / '));
 
   /**
    * note は、表の欄名（代替機種形名例）と、資料の時期（受注生産移行・受注締切・生産終了・修理受付終了）を言う。
-   * MR-CM08K1 の注（*2）は表で (*2) の付いた □A1 の2行だけに書く。付いていない行に書くと、200V の品を 100V で動かす案内に読める。
+   * CE マーキングの文は、生産切換えの予定（2027年7月以降、機種により前後）と流通段階での混在も言う。
+   * 片方だけだと、2027年4月以降の受注品が必ず CE 無しと読める。
+   * MR-CM08K1 の注（*2）は表で (*2) の付いた行だけに書く。付いていない行に書くと、200V の品を 100V で動かす案内に読める。
    */
-  const NOTE_WORDS = ['No.26-06', '代替機種形名例', '受注生産移行 2027年3月末日', '受注締切 2028年3月末日', '生産終了 2029年3月末日', '修理受付終了 2036年3月末日', '派生機種'];
-  const star2 = MRJN_TO_MRJ5.filter(([m]) => /A1$/.test(m));
-  const noteBad = MRJN_TO_MRJ5.filter(([m, to]) => {
-    const { note } = sByModel.get(m);
+  const NOTE_WORDS = ['No.26-06', '代替機種形名例', '受注生産移行 2027年3月末日', '受注締切 2028年3月末日', '生産終了 2029年3月末日', '修理受付終了 2036年3月末日',
+    'CE マーキング無し', '生産切換えは2027年7月以降の予定', '流通段階で混在する可能性', '派生機種'];
+  const star2 = MRJN_TO_MRJ5.filter((r) => r[2]);
+  const noteBad = MRJN_TO_MRJ5.filter(([m, to, hasStar2]) => {
+    const note = sByModel.get(m)?.note;
+    if (typeof note !== 'string') return true;
     return !NOTE_WORDS.every((w) => note.includes(w)) || !note.includes(to)
-      || star2.some((r) => r[0] === m) !== note.includes('シンプルコンバータ MR-CM08K1');
-  }).map((r) => r[0]);
-  check(`三菱 MR-JN ${MRJN_TO_MRJ5.length} 件の note に、表の欄名「代替機種形名例」と代替の形名、受注生産移行・受注締切・生産終了・修理受付終了の時期、派生機種を登録していないことがある。単相AC 100V で動かすのに要る MR-CM08K1 は、表で (*2) の付いた □A1 ${star2.length} 件だけの note にある`,
+      || hasStar2 !== note.includes('シンプルコンバータ MR-CM08K1');
+  }).map(([m]) => (sByModel.has(m) ? m : `${m}: 登録されていない`));
+  check(`三菱 MR-JN ${MRJN_TO_MRJ5.length} 件の note に、表の欄名「代替機種形名例」と代替の形名、受注生産移行・受注締切・生産終了・修理受付終了の時期、CE マーキングの扱い（生産切換えの予定・流通段階の混在を含む）、派生機種を登録していないことがある。単相AC 100V で動かすのに要る MR-CM08K1 は、表で (*2) の付いた ${star2.length} 件だけの note にある`,
     star2.length === 2 && noteBad.length === 0, noteBad.join(' / '));
 }
 
