@@ -1583,14 +1583,61 @@ const MRJ4_NOTE_ONLY = [['MR-J4-10B1-LL', 'MR-J5-10B-LL'], ['MR-J4-20B1-LL', 'MR
     ifaceUnread.length > 0 && ifaceNoteBad.length === 0, ifaceNoteBad.slice(0, 5).map((r) => r[0]).join(' / '));
 }
 
+/* ---- 12d. 三菱 MR-JN → MR-J5（セールスとサービス No.26-06。D120） ---- */
+
+/**
+ * No.26-06（2026年4月）p.3 付1「1.1 MR-JNシリーズ」の表の5行を書き写す（理由は 11 と同じ）。
+ * 要素は [形名, 代替機種形名例, 代替の欄に (*2) が付くか]。表の欄名は「代替機種形名例」。
+ * (*2) を形名の末尾（A1）から決めないのは、表の注の付き方を形名の規則に置き換えると、
+ * 表が変わったとき（注の付く行が増える・減る）に書き写しとずれても気づけないため。
+ *
+ * 定格出力は旧形も代替も持たない（12c の MR-J4 の生産終了品と同じ扱い）。追記7 で容量の窓に入れると決まったのは
+ * MR-J3・MR-J4 の汎用インタフェースの型式で、MR-JN は入っていないため。持たないので、候補は後継だけになる。
+ * 派生機種（表の注 *1）は形名が表に無いので登録しない。形名の書き写しは 11 と同じく両向きで見て、
+ * 登録の側に表に無い MR-JN が混ざったら NG にする。
+ */
+const MRJN_TO_MRJ5 = [
+  ['MR-JN-10A', 'MR-J5-10A', false], ['MR-JN-10A1', 'MR-J5-10A', true], ['MR-JN-20A', 'MR-J5-20A', false],
+  ['MR-JN-20A1', 'MR-J5-20A', true], ['MR-JN-40A', 'MR-J5-40A', false],
+];
+{
+  const models = MRJN_TO_MRJ5.map((r) => r[0]);
+  const have = devicesOf('servo').filter((d) => /^MR-JN/.test(d.model)).map((d) => d.model);
+  // 欠けた型式は successorProblems が「登録されていない」と言うので、ここでは登録のあるものだけを見る（undefined で例外にしない）
+  const present = MRJN_TO_MRJ5.filter(([m]) => sByModel.has(m));
+  const bad = [...successorProblems(MRJN_TO_MRJ5), ...have.filter((m) => !models.includes(m)).map((m) => `${m}: 表に無い`),
+    ...present.filter(([m]) => computeCompatibles(sByModel.get(m), scat).length !== 1
+      || Object.keys(sByModel.get(m).specs ?? {}).length).map((r) => `${r[0]}: 仕様を持つか、候補が後継だけでない`)];
+  check(`三菱 MR-JN の生産中止品 ${models.length} 件（No.26-06 付1 の表の全行）は表と両向きで一致し、後継は表の「代替機種形名例」の MR-J5。仕様を持たず、候補はその後継ちょうど1件`,
+    models.length === 5 && have.length === 5 && bad.length === 0, bad.slice(0, 5).join(' / '));
+
+  /**
+   * note は、表の欄名（代替機種形名例）と、資料の時期（受注生産移行・受注締切・生産終了・修理受付終了）を言う。
+   * CE マーキングの文は、生産切換えの予定（2027年7月以降、機種により前後）と流通段階での混在も言う。
+   * 片方だけだと、2027年4月以降の受注品が必ず CE 無しと読める。
+   * MR-CM08K1 の注（*2）は表で (*2) の付いた行だけに書く。付いていない行に書くと、200V の品を 100V で動かす案内に読める。
+   */
+  const NOTE_WORDS = ['No.26-06', '代替機種形名例', '受注生産移行 2027年3月末日', '受注締切 2028年3月末日', '生産終了 2029年3月末日', '修理受付終了 2036年3月末日',
+    'CE マーキング無し', '生産切換えは2027年7月以降の予定', '流通段階で混在する可能性', '派生機種'];
+  const star2 = MRJN_TO_MRJ5.filter((r) => r[2]);
+  const noteBad = MRJN_TO_MRJ5.filter(([m, to, hasStar2]) => {
+    const note = sByModel.get(m)?.note;
+    if (typeof note !== 'string') return true;
+    return !NOTE_WORDS.every((w) => note.includes(w)) || !note.includes(to)
+      || hasStar2 !== note.includes('シンプルコンバータ MR-CM08K1');
+  }).map(([m]) => (sByModel.has(m) ? m : `${m}: 登録されていない`));
+  check(`三菱 MR-JN ${MRJN_TO_MRJ5.length} 件の note に、表の欄名「代替機種形名例」と代替の形名、受注生産移行・受注締切・生産終了・修理受付終了の時期、CE マーキングの扱い（生産切換えの予定・流通段階の混在を含む）、派生機種を登録していないことがある。単相AC 100V で動かすのに要る MR-CM08K1 は、表で (*2) の付いた ${star2.length} 件だけの note にある`,
+    star2.length === 2 && noteBad.length === 0, noteBad.join(' / '));
+}
+
 /* ---- 13. サーボの窓の候補と注意書き（D120 追記7） ---- */
 
 /**
  * 基準機と候補の全部の組を、カードを作るのと同じ値（`computeCompatibles` の戻り値）で見る。
- * 後継かどうかは `isSuccessor` ではなく 11・12・12b の表で決める：`isSuccessor` が壊れて全部の候補が後継扱いになると、
+ * 後継かどうかは `isSuccessor` ではなく 11・12・12b・12c・12d の表で決める：`isSuccessor` が壊れて全部の候補が後継扱いになると、
  * 注意書きが全部消えるのに「後継以外には必ず出る」は対象0件で通ってしまうため。
  */
-const MAKER_PAIRS = new Map([...MRJ3_TO_MRJ4, ...MRJ3_REST_TO_MRJ4, ...MRJ2S_TO_MRJ4, ...MRJ2_TO_MRJ4, ...MRJ4_TO_MRJ5].map(([from, to]) => [from, to]));
+const MAKER_PAIRS = new Map([...MRJ3_TO_MRJ4, ...MRJ3_REST_TO_MRJ4, ...MRJ2S_TO_MRJ4, ...MRJ2_TO_MRJ4, ...MRJ4_TO_MRJ5, ...MRJN_TO_MRJ5].map(([from, to]) => [from, to]));
 const NOT_DESIGNATED = 'メーカー指定の代替ではない候補';
 const servoEdges = devicesOf('servo').flatMap((m) => computeCompatibles(m, scat).map((c) => ({
   m, c, designated: MAKER_PAIRS.get(m.model) === c.model,
@@ -1614,9 +1661,9 @@ check(`サーボのメーカー指定の後継（${MAKER_PAIRS.size} 組が全�
  * 表の代替を逆に引いた組（基準 MR-J4・候補 MR-J3・MR-J2S・MR-J2）。対応表に載っている2型式なので指定の代替と読まれやすい。
  * 逆向きの組の全部に向きの1文が出て、それ以外の窓の候補には出ない（別容量の候補に出ると、
  * 表に無い組を「指定の向きがある」と言うことになる）ことを見る。
- * 定格出力を持たない MR-J4 の生産終了品と MR-J5 の組は、窓に入らないので逆向きに出ない（12c）。
+ * 定格出力を持たない MR-J4 の生産終了品・MR-JN と MR-J5 の組は、窓に入らないので逆向きに出ない（12c・12d）。
  */
-const REVERSE_PAIRS = MAKER_PAIRS.size - MRJ4_TO_MRJ5.length;
+const REVERSE_PAIRS = MAKER_PAIRS.size - MRJ4_TO_MRJ5.length - MRJN_TO_MRJ5.length;
 const REVERSE = /メーカーが指定しているのは \S+ の代替を \S+ とする向きだけです/;
 const isReverse = (e) => MAKER_PAIRS.get(e.c.model) === e.m.model;
 const reverseBad = windowEdges.filter((e) => REVERSE.test(e.notice?.body ?? '') !== isReverse(e)
@@ -1650,10 +1697,10 @@ check(`サーボで別容量・他社の型式も候補に出て、後継 → �
 /**
  * 電圧クラスが違う組は出ない。`voltClass` の比較が消えると MR-J3-60A（200V 級）に MR-J4-60A4（400V 級）が並ぶ。
  * 窓の対称は 7 と同じ理由で見る（後継品リンクは一方向の辺なので外す）。
- * 電圧クラスを確かめていない旧形は、12c の表の -GF・-GF-RJ 以外（-RJ010・100V 級）だけ。その後継の組は比べられないので外す。
+ * 電圧クラスを確かめていない旧形は、12c の表の -GF・-GF-RJ 以外（-RJ010・100V 級）と、12d の MR-JN だけ。その後継の組は比べられないので外す。
  * 「電圧クラスが無ければ外す」にしないのは、ほかの系列で登録が抜けたときに黙って通さないため。窓の候補は必ず比べる。
  */
-const VOLT_UNREAD = new Set(MRJ4_TO_MRJ5.map((r) => r[0]).filter((m) => !/GF4?(-RJ)?$/.test(m)));
+const VOLT_UNREAD = new Set([...MRJ4_TO_MRJ5.map((r) => r[0]).filter((m) => !/GF4?(-RJ)?$/.test(m)), ...MRJN_TO_MRJ5.map((r) => r[0])]);
 const voltUnread = designatedEdges.filter((e) => VOLT_UNREAD.has(e.m.model) && !('voltClass' in e.m.specs));
 const crossVolt = servoEdges.filter((e) => !voltUnread.includes(e) && (!e.m.specs.voltClass || e.m.specs.voltClass !== e.c.specs.voltClass));
 const servoIdsOf = new Map(devicesOf('servo').map((m) => [m.id, new Set(computeCompatibles(m, scat).map((c) => c.id))]));
