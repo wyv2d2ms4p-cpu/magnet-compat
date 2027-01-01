@@ -1733,7 +1733,8 @@ const tesys10aModels = new Set(tesys10aRows.flatMap((x) => [x.from, x.to]));
  * 写していない行（下の C21003_HELD。登録されていたら、1対1でない行を誰かが1対1にしたことになるので落とす）：
  * - 可逆形 LC2D40ABD・LC2D50ABD・LC2D65ABD（検索の行。可逆形は順番表56 と同じく外す）。
  * - 代替が2形名の行：LC1D40AFD・LC1D40A6FD・LC1D50AFD・LC1D50A6FD・LC1D65AFD（検索の行。代替 …EHE、…KUE）と LC1D326FE7（PDF p.2。代替 LC1D326F7、LC1D32FE7）。
- * - 代替も生産終了の行：LC1DT60AFD（検索の行。代替 LC1DT60AEHE）、LP1K12105BD3（PDF p.2。代替 LP1K12105BD+LA4KC1B）。
+ * - LC1DT60AFD（検索の行。代替 LC1DT60AEHE）。依頼者側で代替も生産終了と判断された行（この作業では代替の表示を確かめていない）。
+ * - LP1K12105BD3（PDF p.2）。代替が「LP1K12105BD+LA4KC1B」の組み合わせ（接触器とコイルサージの2形名）で、1対1の後継にできない。
  * - オプション品 LAD9AP3D1・LA9D6570（代替「-」。接触器の本体ではない）。
  */
 const SCHNEIDER_C21003_CONTACTOR = `
@@ -1919,7 +1920,7 @@ check(`シュナイダー TeSys D 電磁接触器の生産終了品 ${c21003Cont
   }
 });
 
-check(`シュナイダーのサーマルの生産終了品 ${c21003Thermals.length} 件（TeSys D LR3D14L6、TeSys K LR7K0321・LR7K0322）は、富士 Rep No. C21003 の PDF p.2 の行と後継が一致し、整定範囲・保護方式（LR7K 1E → LR2K 2E）・クラスが写しと一致し、出典が evidence と note にある（LR7K・LR2K の値は se.com のデータシート。D120 追記44・47）`, (fail) => {
+check(`シュナイダーのサーマルの生産終了品 ${c21003Thermals.length} 件（TeSys D LR3D14L6、TeSys K LR7K0321・LR7K0322）は、富士 Rep No. C21003 の PDF p.2 の行と後継が一致し、整定範囲・保護方式（LR7K 1E → LR2K 2E）・クラスが写しと一致し、出典が evidence と note にあり、旧形の evidence.model が C21003 の PDF（p.2）を指す（LR7K・LR2K の値は se.com のデータシート。D120 追記44・47）`, (fail) => {
   if (!c21003Thermals.length) fail('写しが0行');
   const byModel = new Map(schneiderThermals.map((r) => [r.model, r]));
   const byId = new Map(dataRecords.map((r) => [r.id, r]));
@@ -1937,6 +1938,9 @@ check(`シュナイダーのサーマルの生産終了品 ${c21003Thermals.leng
     if (!same(alt, range, toProtect, tripClass)) fail(`${to}: 仕様欄 ${JSON.stringify(alt.specs)} … 写しは ${range.join('-')}A・${toProtect}・クラス${tripClass}`);
     // 欠相保護の有無が変わる行は、資料の文言（代替品の仕様の欄）を note に残す。gate は 1E→2E を通すので、カードの注意だけでは出典が分からない
     if (fromProtect !== toProtect && !old.note?.includes('欠相保護付きになります')) fail(`${from}: 欠相保護の違い（資料の代替品の仕様の欄）が note に無い`);
+    // 検査名が「PDF p.2 の行」と言うので、生産終了と後継の根拠が PDF p.2 として evidence から辿れることを見る（C17004 の出典と混ざらないよう srcUrl で）
+    if (old.evidence?.model?.srcUrl !== 'https://www.fujielectric.co.jp/fcs/pdf/discontinue/2021_MAY_C21003.pdf') fail(`${from}: evidence.model.srcUrl が C21003 の PDF でない`);
+    if (!old.evidence?.model?.srcNote?.includes('PDF p.2')) fail(`${from}: 出典の PDF のページ（p.2）が evidence に無い`);
     for (const r of [old, alt]) {
       if (!r.evidence?.model?.srcNote?.includes('C21003') || !r.note?.includes('C21003')) fail(`${r.id}: 出典の富士の資料（C21003）が evidence と note に無い`);
       if (tripClass === '10A' && !/^https:\/\/www\.se\.com\/.+\/download-pdf\//.test(r.evidence?.specs?.srcUrl ?? '')) fail(`${r.id}: evidence.specs.srcUrl がシュナイダーのデータシートでない`);
