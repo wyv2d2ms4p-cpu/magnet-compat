@@ -1716,14 +1716,54 @@ const tesys10aRows = Object.entries(SCHNEIDER_TESYS_10A).flatMap(([doc, t]) => t
   return { doc, from: m[1], to: m[2], range: [Number(m[3]), Number(m[4])] };
 }));
 const tesys10aModels = new Set(tesys10aRows.flatMap((x) => [x.from, x.to]));
+/**
+ * 富士電機機器制御 Rep No. C21003（2021年5月14日）「シュナイダーブランド開閉機器TeSysシリーズ 一部機種 生産終了のお知らせ」
+ * （https://www.fujielectric.co.jp/fcs/pdf/discontinue/2021_MAY_C21003.pdf。2027-01-01 に読んだ）の、1対1で代替の決まる行の写し。
+ *
+ * 接触器の書き方は `生産終了機種→代替#出典@AC-3定格電流(A)/AC-1定格電流(A)`。出典の `#数字` は、富士の「生産終了品と代替品」の
+ * 検索（https://www.fujielectric.co.jp/fcs/search/php/discontinue.php の JSON）の行の number。直流操作 BD → BNE の7行は
+ * PDF の本文に無く、C21003 を関連資料に挙げる検索の行にだけあるので、どの行かを number で固定する（page は行が足されるとずれる）。
+ * `#p2` は PDF p.2「■生産終了機種一覧」の行。電流は新旧ともシュナイダーの製品データシート（se.com）の [Ie] で、4極の LC1DT60A は
+ * AC-1 だけなので AC-3 を `-` と書く。どの型式も直流操作か コイル AC/DC24〜60V なので、電流は仕様欄に持たせず note にだけ書く
+ * （順番表56 の BD・BNE と同じ。D120 追記56）。写しに電流を置くのは、note の値を誰かが書き換えたら落とすため。
+ *
+ * サーマルの書き方は `生産終了機種→代替@整定範囲(A)@保護方式(旧>新)@クラス`。PDF p.2 の行。LR7K・LR2K の整定範囲・クラス・保護方式は
+ * シュナイダーのデータシートの値（富士の表の製品概要の「10-14A」「欠相保護なし1E」とも一致）。LR3D14L6・LR3D14L は C17004 で登録済みの値。
+ *
+ * 写していない行（下の C21003_HELD。登録されていたら、1対1でない行を誰かが1対1にしたことになるので落とす）：
+ * - 可逆形 LC2D40ABD・LC2D50ABD・LC2D65ABD（検索の行。可逆形は順番表56 と同じく外す）。
+ * - 代替が2形名の行：LC1D40AFD・LC1D40A6FD・LC1D50AFD・LC1D50A6FD・LC1D65AFD（検索の行。代替 …EHE、…KUE）と LC1D326FE7（PDF p.2。代替 LC1D326F7、LC1D32FE7）。
+ * - 代替も生産終了の行：LC1DT60AFD（検索の行。代替 LC1DT60AEHE）、LP1K12105BD3（PDF p.2。代替 LP1K12105BD+LA4KC1B）。
+ * - オプション品 LAD9AP3D1・LA9D6570（代替「-」。接触器の本体ではない）。
+ */
+const SCHNEIDER_C21003_CONTACTOR = `
+  LC1D40A6BD→LC1D40A6BNE#3605@40/60 LC1D40ABD→LC1D40ABNE#3607@40/60
+  LC1D50A6BD→LC1D50A6BNE#3609@50/80 LC1D50ABD→LC1D50ABNE#3611@50/80
+  LC1D65A6BD→LC1D65A6BNE#3613@65/80 LC1D65ABD→LC1D65ABNE#3614@65/80
+  LC1DT60ABD→LC1DT60ABNE#3616@-/60 LC1D326MD→LC1D32MD#p2@32/50`;
+const SCHNEIDER_C21003_THERMAL = 'LR3D14L6→LR3D14L@7-10@1E>1E@20 LR7K0321→LR2K0321@10-14@1E>2E@10A LR7K0322→LR2K0322@12-16@1E>2E@10A';
+const C21003_HELD = 'LC2D40ABD LC2D50ABD LC2D65ABD LC1D40AFD LC1D40A6FD LC1D50AFD LC1D50A6FD LC1D65AFD LC1D326FE7 LC1DT60AFD LP1K12105BD3 LAD9AP3D1 LA9D6570'.split(' ');
+/** 形名の末尾のコイルの記号 → 仕様欄の綴り（データシートの [Uc]。BD 24 V DC、MD 220 V DC、BNE 24...60 V AC/DC） */
+const C21003_COIL = { BD: 'DC24V', MD: 'DC220V', BNE: 'AC/DC24〜60V' };
+const c21003Contactors = SCHNEIDER_C21003_CONTACTOR.trim().split(/\s+/).map((x) => {
+  const m = x.match(/^(LC1DT?\d+A?6?(BD|MD))→(LC1DT?\d+A?6?(BNE|MD))#(\d+|p2)@(\d+|-)\/(\d+)$/);
+  if (!m) throw new Error(`SCHNEIDER_C21003_CONTACTOR: 読めない書き方「${x}」`);
+  return { from: m[1], fromCoil: m[2], to: m[3], toCoil: m[4], src: m[5], ac3: m[6] === '-' ? null : Number(m[6]), ac1: Number(m[7]) };
+});
+const c21003Thermals = SCHNEIDER_C21003_THERMAL.trim().split(/\s+/).map((x) => {
+  const m = x.match(/^([A-Z0-9]+)→([A-Z0-9]+)@([\d.]+)-([\d.]+)@(1E|2E)>(1E|2E)@(10A|20)$/);
+  if (!m) throw new Error(`SCHNEIDER_C21003_THERMAL: 読めない書き方「${x}」`);
+  return { from: m[1], to: m[2], range: [Number(m[3]), Number(m[4])], fromProtect: m[5], toProtect: m[6], tripClass: m[7] };
+});
+const c21003ThermalModels = new Set(c21003Thermals.flatMap((x) => [x.from, x.to]));
 const schneiderThermals = dataRecords.filter((r) => r.category === 'thermal' && r.maker === 'シュナイダー');
 const c17004Models = new Set(c17004Rows.flatMap((x) => [x.from, x.to]));
-check(`シュナイダー TeSys D 遅動形サーマル ${c17004Rows.length} 件の生産中止品と代替 ${new Set(c17004Rows.map((x) => x.to)).size} 件は、富士 Rep No C17004 添付資料①の表と後継・整定範囲・保護方式が一致し、クラス 20 を持つ（C17004 と C23027・C21001 のどちらの表の写しにも無いシュナイダーのサーマル 0 件。代替の読めない ${SCHNEIDER_C17004_HELD.length} 形名は登録しない。D120 追記44・47）`, (fail) => {
+check(`シュナイダー TeSys D 遅動形サーマル ${c17004Rows.length} 件の生産中止品と代替 ${new Set(c17004Rows.map((x) => x.to)).size} 件は、富士 Rep No C17004 添付資料①の表と後継・整定範囲・保護方式が一致し、クラス 20 を持つ（C17004・C23027・C21001・C21003 のどの表の写しにも無いシュナイダーのサーマル 0 件。代替の読めない ${SCHNEIDER_C17004_HELD.length} 形名は登録しない。代替が後の資料で生産終了になっているのは、C21003 の写しで生産終了機種に載る形名だけ。D120 追記44・47）`, (fail) => {
   const byModel = new Map(schneiderThermals.map((r) => [r.model, r]));
   const byId = new Map(dataRecords.map((r) => [r.id, r]));
   const same = (r, range, protect) => r.specs?.setRangeA?.min === range[0] && r.specs?.setRangeA?.max === range[1]
     && r.specs?.protect === protect && r.specs?.tripClass === '20';
-  for (const r of schneiderThermals) if (!c17004Models.has(r.model) && !tesys10aModels.has(r.model)) fail(`${r.id} (${r.model}): 表の写しに無いシュナイダーのサーマル`);
+  for (const r of schneiderThermals) if (!c17004Models.has(r.model) && !tesys10aModels.has(r.model) && !c21003ThermalModels.has(r.model)) fail(`${r.id} (${r.model}): 表の写しに無いシュナイダーのサーマル`);
   for (const m of SCHNEIDER_C17004_HELD) if (byModel.has(m)) fail(`${m}: 代替の読めない行の形名が登録されている`);
   for (const { protect, from, range, to, toRange } of c17004Rows) {
     const old = byModel.get(from);
@@ -1732,7 +1772,9 @@ check(`シュナイダー TeSys D 遅動形サーマル ${c17004Rows.length} 件
     if (!alt) { fail(`${to}: 代替の登録が無い`); continue; }
     if (old.discontinued !== true) fail(`${from}: discontinued が無い`);
     if (byId.get(old.successorId) !== alt) fail(`${from}: 後継 ${old.successorId} … 表は ${to}`);
-    if (alt.discontinued) fail(`${to}: 代替が生産終了になっている`);
+    // C17004 の代替のうち LR3D14L6 は、後の資料 C21003 で生産終了になった（後継 LR3D14L）。生産終了を許すのは、
+    // C21003 の写しで生産終了機種に載る形名だけ。後継が写しどおりかは C21003 の検査が見る
+    if (alt.discontinued && !c21003Thermals.some((x) => x.from === to)) fail(`${to}: 代替が生産終了になっている（C21003 の写しの生産終了機種でもない）`);
     if (!same(old, range, protect)) fail(`${from}: 仕様欄 ${JSON.stringify(old.specs)} … 表は ${range.join('-')}A・${protect}・クラス20`);
     if (!same(alt, toRange, protect)) fail(`${to}: 仕様欄 ${JSON.stringify(alt.specs)} … 表は ${toRange.join('-')}A・${protect}・クラス20`);
     for (const r of [old, alt]) {
@@ -1798,12 +1840,12 @@ const c26003Rows = SCHNEIDER_C26003.trim().split(/\s+/).map((x) => {
   if (!m) throw new Error(`SCHNEIDER_C26003: 読めない書き方「${x}」`);
   return { from: m[1], fromCoil: m[2], to: m[3], toCoil: m[4], amps: Number(m[5]) };
 });
-check(`シュナイダー TeSys D 電磁接触器の生産終了品 ${c26003Rows.length} 件と代替 ${new Set(c26003Rows.map((x) => x.to)).size} 件は、富士 Rep No. C26003 添付資料1 の非可逆形の行と後継が一致し、コイルは形名どおり、AC-3 の定格使用電流は写しと一致し（直流操作形 DC24V の旧形と、その代替のコイル AC/DC24〜60V の BNE は定格を仕様欄に持たない。BD の後継は BNE）、適用モータ容量は定格使用電流を持つ型式だけがデータシートの 230V の値（依頼者の回答の 220/230V に当たる。115A は 30kW・150A は 40kW。D120 追記56、2026-12-31）を 200V 級として持ち、出典が富士の資料と se.com のデータシートである。表に無いシュナイダーの接触器 0 件、4極の行の旧形と代替 ${C26003_HELD.length} 形名と可逆形 LC2D の行は登録しない（順番表56）`, (fail) => {
+check(`シュナイダー TeSys D 電磁接触器の生産終了品 ${c26003Rows.length} 件と代替 ${new Set(c26003Rows.map((x) => x.to)).size} 件は、富士 Rep No. C26003 添付資料1 の非可逆形の行と後継が一致し、コイルは形名どおり、AC-3 の定格使用電流は写しと一致し（直流操作形 DC24V の旧形と、その代替のコイル AC/DC24〜60V の BNE は定格を仕様欄に持たない。BD の後継は BNE）、適用モータ容量は定格使用電流を持つ型式だけがデータシートの 230V の値（依頼者の回答の 220/230V に当たる。115A は 30kW・150A は 40kW。D120 追記56、2026-12-31）を 200V 級として持ち、出典が富士の資料と se.com のデータシートである。C26003 と C21003 のどちらの写しにも無いシュナイダーの接触器 0 件、4極の行の旧形と代替 ${C26003_HELD.length} 形名と可逆形 LC2D の行は登録しない（順番表56）`, (fail) => {
   if (!c26003Rows.length) fail('表の写しが0行');
   const contactors = dataRecords.filter((r) => r.category === 'contactor' && r.maker === 'シュナイダー');
   const byModel = new Map(contactors.map((r) => [r.model, r]));
   const byId = new Map(dataRecords.map((r) => [r.id, r]));
-  const listed = new Set(c26003Rows.flatMap((x) => [x.from, x.to]));
+  const listed = new Set([...c26003Rows, ...c21003Contactors].flatMap((x) => [x.from, x.to]));
   for (const r of contactors) if (!listed.has(r.model)) fail(`${r.id} (${r.model}): 表の写しに無いシュナイダーの接触器`);
   for (const m of C26003_HELD) if (byModel.has(m)) fail(`${m}: 登録しないと決めた行の形名が登録されている`);
   for (const r of dataRecords) if (r.maker === 'シュナイダー' && /^LC2D/.test(r.model)) fail(`${r.id}: 可逆形（組み合わせの代替）の行が登録されている`);
@@ -1835,6 +1877,70 @@ check(`シュナイダー TeSys D 電磁接触器の生産終了品 ${c26003Rows
     // 操作回路に使えないコイルを勧める（確認役の指摘。BD の旧形と同じ理由）。照合を外すのではなく「持たないこと」を確かめる
     if (fromCoil === 'BD' && toCoil !== 'BNE') fail(`${from}: 直流操作形の後継が BNE でない（${to}）`);
     checkOne(alt, toCoil, amps, toCoil !== 'BNE');
+  }
+});
+
+check(`シュナイダー TeSys D 電磁接触器の生産終了品 ${c21003Contactors.length} 件と代替 ${new Set(c21003Contactors.map((x) => x.to)).size} 件は、富士 Rep No. C21003 の行（直流操作 BD → BNE の ${c21003Contactors.filter((x) => /^\d+$/.test(x.src)).length} 行は「生産終了品と代替品」の検索の number、LC1D326MD は PDF p.2）と後継が一致し、コイルは形名どおりで、定格使用電流・適用モータ容量を仕様欄に持たず（直流操作・コイル AC/DC24〜60V。D120 追記56）、note の AC-3・AC-1 の電流が写しと一致し、4極の LC1DT60A は AC-1 だけと note に書き、出典が富士の資料と se.com のデータシートである。1対1でない行・代替も生産終了の行の ${C21003_HELD.length} 形名は登録しない`, (fail) => {
+  if (!c21003Contactors.length) fail('写しが0行');
+  const byModel = new Map(dataRecords.filter((r) => r.category === 'contactor' && r.maker === 'シュナイダー').map((r) => [r.model, r]));
+  const byId = new Map(dataRecords.map((r) => [r.id, r]));
+  for (const m of C21003_HELD) if (dataRecords.some((r) => r.model === m)) fail(`${m}: 登録しないと決めた行の形名が登録されている`);
+  const checkOne = (r, coilCode, { ac3, ac1 }) => {
+    if (r.specs?.coil !== C21003_COIL[coilCode]) fail(`${r.model}: コイル ${r.specs?.coil} … 形名の ${coilCode} は ${C21003_COIL[coilCode]}`);
+    // 接触器の gate は操作電源が直流か・コイル電圧・極数を見ないので、定格を持たせると交流操作の3極機の候補に並ぶ（順番表56 の BD・BNE と同じ）
+    for (const k of ['ratedCurrentA', 'ratedPowerKW']) if (k in (r.specs ?? {})) fail(`${r.model}: ${k} を持つ … 直流操作・コイル AC/DC24〜60V の型式は持たない`);
+    if (r.specs?.aux?.a !== 1 || r.specs?.aux?.b !== 1) fail(`${r.model}: 補助接点 ${JSON.stringify(r.specs?.aux)} … データシートは 1 NO + 1 NC`);
+    // 仕様欄に持たない電流は note が唯一の置き場なので、写しと照らす。AC-3 の無い4極は「無い」と書いてあることを見る
+    if (ac3 !== null && !r.note?.includes(`AC-3 で ${ac3}A`)) fail(`${r.model}: note に「AC-3 で ${ac3}A」が無い`);
+    if (!r.note?.includes(`AC-1 で ${ac1}A`)) fail(`${r.model}: note に「AC-1 で ${ac1}A」が無い`);
+    if (ac3 === null && !(r.note?.includes('4極') && r.note?.includes('AC-1 だけ'))) fail(`${r.model}: 4極・AC-1 だけであることが note に無い`);
+    if (!/^https:\/\/www\.se\.com\/.+\/download-pdf\//.test(r.evidence?.specs?.srcUrl ?? '')) fail(`${r.id}: evidence.specs.srcUrl がシュナイダーのデータシートでない`);
+    if (!r.evidence?.model?.srcNote?.includes('C21003') || !r.note?.includes('C21003')) fail(`${r.id}: 出典の富士の資料（C21003）が evidence と note に無い`);
+  };
+  for (const row of c21003Contactors) {
+    const { from, fromCoil, to, toCoil, src } = row;
+    const old = byModel.get(from);
+    const alt = byModel.get(to);
+    if (!old) { fail(`${from}: 登録が無い`); continue; }
+    if (!alt) { fail(`${to}: 代替の登録が無い`); continue; }
+    if (old.discontinued !== true) fail(`${from}: discontinued が無い`);
+    if (byId.get(old.successorId) !== alt) fail(`${from}: 後継 ${old.successorId} … 写しは ${to}`);
+    if (alt.discontinued || 'successorId' in alt) fail(`${to}: 代替が生産終了・後継付きになっている`);
+    checkOne(old, fromCoil, row);
+    checkOne(alt, toCoil, row);
+    // PDF の本文に無い行を PDF だけを出典に書くと、後から PDF を開いた人が行を見つけられない。どの行かを number で残す
+    if (src === 'p2') {
+      if (old.evidence?.model?.srcUrl !== 'https://www.fujielectric.co.jp/fcs/pdf/discontinue/2021_MAY_C21003.pdf') fail(`${from}: evidence.model.srcUrl が C21003 の PDF でない`);
+      if (!old.evidence?.model?.srcNote?.includes('PDF p.2')) fail(`${from}: 出典の PDF のページ（p.2）が evidence に無い`);
+    } else {
+      if (!/^https:\/\/www\.fujielectric\.co\.jp\/fcs\/search\/php\/discontinue\.php\?/.test(old.evidence?.model?.srcUrl ?? '')) fail(`${from}: evidence.model.srcUrl が富士の「生産終了品と代替品」の検索でない`);
+      for (const r of [old, alt]) if (!r.evidence?.model?.srcNote?.includes(`number ${src}`) || !r.note?.includes(`number ${src}`)) fail(`${r.id}: 検索の行（number ${src}）が evidence と note に無い`);
+    }
+  }
+});
+
+check(`シュナイダーのサーマルの生産終了品 ${c21003Thermals.length} 件（TeSys D LR3D14L6、TeSys K LR7K0321・LR7K0322）は、富士 Rep No. C21003 の PDF p.2 の行と後継が一致し、整定範囲・保護方式（LR7K 1E → LR2K 2E）・クラスが写しと一致し、出典が evidence と note にある（LR7K・LR2K の値は se.com のデータシート。D120 追記44・47）`, (fail) => {
+  if (!c21003Thermals.length) fail('写しが0行');
+  const byModel = new Map(schneiderThermals.map((r) => [r.model, r]));
+  const byId = new Map(dataRecords.map((r) => [r.id, r]));
+  const same = (r, range, protect, tripClass) => r.specs?.setRangeA?.min === range[0] && r.specs?.setRangeA?.max === range[1]
+    && r.specs?.protect === protect && r.specs?.tripClass === tripClass;
+  for (const { from, to, range, fromProtect, toProtect, tripClass } of c21003Thermals) {
+    const old = byModel.get(from);
+    const alt = byModel.get(to);
+    if (!old) { fail(`${from}: 登録が無い`); continue; }
+    if (!alt) { fail(`${to}: 代替の登録が無い`); continue; }
+    if (old.discontinued !== true) fail(`${from}: discontinued が無い`);
+    if (byId.get(old.successorId) !== alt) fail(`${from}: 後継 ${old.successorId} … 写しは ${to}`);
+    if (alt.discontinued || 'successorId' in alt) fail(`${to}: 代替が生産終了・後継付きになっている`);
+    if (!same(old, range, fromProtect, tripClass)) fail(`${from}: 仕様欄 ${JSON.stringify(old.specs)} … 写しは ${range.join('-')}A・${fromProtect}・クラス${tripClass}`);
+    if (!same(alt, range, toProtect, tripClass)) fail(`${to}: 仕様欄 ${JSON.stringify(alt.specs)} … 写しは ${range.join('-')}A・${toProtect}・クラス${tripClass}`);
+    // 欠相保護の有無が変わる行は、資料の文言（代替品の仕様の欄）を note に残す。gate は 1E→2E を通すので、カードの注意だけでは出典が分からない
+    if (fromProtect !== toProtect && !old.note?.includes('欠相保護付きになります')) fail(`${from}: 欠相保護の違い（資料の代替品の仕様の欄）が note に無い`);
+    for (const r of [old, alt]) {
+      if (!r.evidence?.model?.srcNote?.includes('C21003') || !r.note?.includes('C21003')) fail(`${r.id}: 出典の富士の資料（C21003）が evidence と note に無い`);
+      if (tripClass === '10A' && !/^https:\/\/www\.se\.com\/.+\/download-pdf\//.test(r.evidence?.specs?.srcUrl ?? '')) fail(`${r.id}: evidence.specs.srcUrl がシュナイダーのデータシートでない`);
+    }
   }
 });
 

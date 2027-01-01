@@ -24723,6 +24723,534 @@
     "note": "シュナイダーブランド TeSys Deca Advanced シリーズの3極（主接点 3 NO）の電磁接触器、主回路は丸形圧着端子形（データシートの Power circuit: lugs-ring terminals）、操作コイルは AC/DC24〜60V の AC/DC 両用。富士電機機器制御 Rep No. C26003（2026年4月10日）で LC1D1506BD の代替機種として載る（同資料 p.1 の代替機種の欄「TeSys Deca Advancedシリーズ（コイル電圧ワイドレンジ化） 新製品：2026年6月受注開始予定」）。値はシュナイダーのデータシートから取った。適用モータ容量はデータシートで 230V・40kW（AC-3）。データシートの 230V の値（依頼者の回答の 220/230V に当たる）は 200V 級として持たせることになったが（D120 追記56、2026-12-31）、この型式は定格使用電流を持たないので、容量だけを持たせると候補を容量で比べることになり（電流がどちらかに無い組は容量で比べる。D106）、交流操作の接触器の候補に並ぶ。そのため容量も note にだけ書く。定格使用電流は AC-3 で 150A（440V 以下。データシートの [Ie]）、AC-1 で 200A。コイルは 24〜60V で、AC100V・AC200V の操作回路には使えない。接触器の候補は定格使用電流と適用モータ容量だけで比べ、コイル電圧を見ないので、定格を仕様欄に入れると AC200V 機などの候補に並ぶ。そのため定格は note にだけ書き、直流操作形の旧形の後継として以外はほかの型式の候補に出ない。操作回路の電圧を確かめて手配する。旧形との比較（富士の資料 添付資料2、丸形圧着端子形の例）：外形 W×H×D は旧形 120×154×126mm、この型式の系列 99×152×149mm。コイルの消費電力・動作時間も旧形と違う。"
   },
   {
+    "id": "SCHN-LC1D40A6BD",
+    "category": "contactor",
+    "maker": "シュナイダー",
+    "model": "LC1D40A6BD",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LC1D40A6BNE",
+    "specs": {
+      "coil": "DC24V",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/search/php/discontinue.php?word=&page=18&disp=search",
+        "checkedAt": "2027-01-01",
+        "srcNote": "生産終了と代替：富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php?word=&page=18&disp=search の JSON を 2027-01-01 に読んだ。この日は page=18 の範囲に載る。行が足されると page の番号はずれる）の行 number 3605「形式 LC1D40A6BD｜件名 シュナイダーブランド開閉機器、TeSysシリーズ一部機種 生産終了｜小分類 標準形電磁接触器・電磁開閉器・サーマルリレー・補助継電器｜発表時期 2021/05｜終了時期 2021/05｜代替機種 LC1D40A6BNE｜関連資料 2021_MAY_C21003.pdf｜Rep No. C21003」。この形名は、行の関連資料 富士電機機器制御 Rep No. C21003（2021年5月14日）「シュナイダーブランド開閉機器TeSysシリーズ 一部機種 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2021_MAY_C21003.pdf） の添付資料「■生産終了機種一覧」（PDF p.2）には無く、検索の行にだけある（2027-01-01 に PDF の本文で確かめた）。型式の実在と仕様は、シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D40A6BD）でも確かめた（データシートの表示は 「To be discontinued on: 30 Dec 2027」と、状態の欄の「Discontinued」）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/uk/en/product/download-pdf/LC1D40A6BD",
+        "checkedAt": "2027-01-01",
+        "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D40A6BD、2027-01-01 に読んだ）の「[Uc] control circuit voltage」24 V DC を操作コイルに、「Auxiliary contact composition」1 NO + 1 NC を補助接点にした。「[Ie] rated operational current」の AC-3 40 A (at <60 °C) at <= 440 V AC は、直流操作形なので仕様欄に入れず note に書いた。「Motor power kW」の 11 kW at 220/230 V AC 50/60 Hz (AC-3) は、定格使用電流を持たせない型式なので仕様欄に入れず note に書いた。"
+      }
+    },
+    "note": "富士電機機器制御「生産終了品と代替品」の行（number 3605、終了時期 2021/05、Rep No. C21003）で生産終了。行の関連資料 Rep No. C21003（2021年5月14日）の表紙は 生産終了時期「即日」、ラストオーダ対応「実施いたしません。」、補用品は「補用品はございません。」、生産終了理由は「需要減少により、合理的・安定的な供給が困難となったため。」（この形名は同資料の添付の一覧には無く、検索の行にだけある）。シュナイダーのデータシート（se.com の uk/en）の表示は 「To be discontinued on: 30 Dec 2027」と、状態の欄の「Discontinued」（富士の資料の時期と違う）。シュナイダーブランド TeSys D（TeSys Deca）シリーズの3極（主接点 3 NO）の電磁接触器、主回路は丸形圧着端子形（データシートの Power circuit: lugs-ring terminals - external diameter: 16.5 mm）、操作コイルは DC24V（データシートの [Uc]）。出典は富士の資料で、代替機種は LC1D40A6BNE（検索の行の代替機種の欄。コイルは AC/DC24〜60V の AC/DC 両用）。値はシュナイダーのデータシートから取った。操作電源が直流（DC24V）の機種。定格使用電流は AC-3 で 40A（440V 以下。データシートの [Ie]）、AC-1 で 60A。接触器の候補は定格使用電流と適用モータ容量だけで比べ、操作電源が直流かを見ないので、定格を仕様欄に入れると交流操作の接触器の候補に並ぶ。そのため定格は note にだけ書き、ほかの型式の候補には出ない（三菱の直流操作形と同じ扱い）。代替の LC1D40A6BNE のコイルは AC/DC24〜60V。操作電源が直流であることと、その電圧を確かめて手配する。富士の資料・検索の行に新旧の外形の比較は無い。取付・配線・盤内の寸法を確かめる。適用モータ容量はデータシートで 220/230V・11kW（AC-3）。データシートの 220/230V の値（依頼者の回答の 220/230V に当たる）は 200V 級として持たせることになったが（D120 追記56、2026-12-31）、この型式は定格使用電流を持たないので、容量だけを持たせると候補を容量で比べることになり（電流がどちらかに無い組は容量で比べる。D106）、交流操作の接触器の候補に並ぶ。そのため容量も note にだけ書く。"
+  },
+  {
+    "id": "SCHN-LC1D40ABD",
+    "category": "contactor",
+    "maker": "シュナイダー",
+    "model": "LC1D40ABD",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LC1D40ABNE",
+    "specs": {
+      "coil": "DC24V",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/search/php/discontinue.php?word=&page=17&disp=search",
+        "checkedAt": "2027-01-01",
+        "srcNote": "生産終了と代替：富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php?word=&page=17&disp=search の JSON を 2027-01-01 に読んだ。この日は page=17 の範囲に載る。行が足されると page の番号はずれる）の行 number 3607「形式 LC1D40ABD｜件名 シュナイダーブランド開閉機器、TeSysシリーズ一部機種 生産終了｜小分類 標準形電磁接触器・電磁開閉器・サーマルリレー・補助継電器｜発表時期 2021/05｜終了時期 2021/05｜代替機種 LC1D40ABNE｜関連資料 2021_MAY_C21003.pdf｜Rep No. C21003」。この形名は、行の関連資料 富士電機機器制御 Rep No. C21003（2021年5月14日）「シュナイダーブランド開閉機器TeSysシリーズ 一部機種 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2021_MAY_C21003.pdf） の添付資料「■生産終了機種一覧」（PDF p.2）には無く、検索の行にだけある（2027-01-01 に PDF の本文で確かめた）。型式の実在と仕様は、シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D40ABD）でも確かめた（データシートの表示は 「To be discontinued on: 30 Dec 2027」（状態の欄は「To be discontinued」））。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/uk/en/product/download-pdf/LC1D40ABD",
+        "checkedAt": "2027-01-01",
+        "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D40ABD、2027-01-01 に読んだ）の「[Uc] control circuit voltage」24 V DC を操作コイルに、「Auxiliary contact composition」1 NO + 1 NC を補助接点にした。「[Ie] rated operational current」の AC-3 40 A (at <60 °C) at <= 440 V AC は、直流操作形なので仕様欄に入れず note に書いた。「Motor power kW」の 11 kW at 220/230 V AC 50/60 Hz (AC-3) は、定格使用電流を持たせない型式なので仕様欄に入れず note に書いた。"
+      }
+    },
+    "note": "富士電機機器制御「生産終了品と代替品」の行（number 3607、終了時期 2021/05、Rep No. C21003）で生産終了。行の関連資料 Rep No. C21003（2021年5月14日）の表紙は 生産終了時期「即日」、ラストオーダ対応「実施いたしません。」、補用品は「補用品はございません。」、生産終了理由は「需要減少により、合理的・安定的な供給が困難となったため。」（この形名は同資料の添付の一覧には無く、検索の行にだけある）。シュナイダーのデータシート（se.com の uk/en）の表示は 「To be discontinued on: 30 Dec 2027」（状態の欄は「To be discontinued」）（富士の資料の時期と違う）。シュナイダーブランド TeSys D（TeSys Deca）シリーズの3極（主接点 3 NO）の電磁接触器、主回路はデータシートの Power circuit: screw clamp terminals（電線を直接締める形）、操作コイルは DC24V（データシートの [Uc]）。出典は富士の資料で、代替機種は LC1D40ABNE（検索の行の代替機種の欄。コイルは AC/DC24〜60V の AC/DC 両用）。値はシュナイダーのデータシートから取った。操作電源が直流（DC24V）の機種。定格使用電流は AC-3 で 40A（440V 以下。データシートの [Ie]）、AC-1 で 60A。接触器の候補は定格使用電流と適用モータ容量だけで比べ、操作電源が直流かを見ないので、定格を仕様欄に入れると交流操作の接触器の候補に並ぶ。そのため定格は note にだけ書き、ほかの型式の候補には出ない（三菱の直流操作形と同じ扱い）。代替の LC1D40ABNE のコイルは AC/DC24〜60V。操作電源が直流であることと、その電圧を確かめて手配する。主回路の端子の表記は、この型式のデータシートが screw clamp terminals、代替のデータシートが EverLink BTR screw connectors で違う。配線の端末処理を確かめる。富士の資料・検索の行に新旧の外形の比較は無い。取付・配線・盤内の寸法を確かめる。適用モータ容量はデータシートで 220/230V・11kW（AC-3）。データシートの 220/230V の値（依頼者の回答の 220/230V に当たる）は 200V 級として持たせることになったが（D120 追記56、2026-12-31）、この型式は定格使用電流を持たないので、容量だけを持たせると候補を容量で比べることになり（電流がどちらかに無い組は容量で比べる。D106）、交流操作の接触器の候補に並ぶ。そのため容量も note にだけ書く。"
+  },
+  {
+    "id": "SCHN-LC1D50A6BD",
+    "category": "contactor",
+    "maker": "シュナイダー",
+    "model": "LC1D50A6BD",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LC1D50A6BNE",
+    "specs": {
+      "coil": "DC24V",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/search/php/discontinue.php?word=&page=17&disp=search",
+        "checkedAt": "2027-01-01",
+        "srcNote": "生産終了と代替：富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php?word=&page=17&disp=search の JSON を 2027-01-01 に読んだ。この日は page=17 の範囲に載る。行が足されると page の番号はずれる）の行 number 3609「形式 LC1D50A6BD｜件名 シュナイダーブランド開閉機器、TeSysシリーズ一部機種 生産終了｜小分類 標準形電磁接触器・電磁開閉器・サーマルリレー・補助継電器｜発表時期 2021/05｜終了時期 2021/05｜代替機種 LC1D50A6BNE｜関連資料 2021_MAY_C21003.pdf｜Rep No. C21003」。この形名は、行の関連資料 富士電機機器制御 Rep No. C21003（2021年5月14日）「シュナイダーブランド開閉機器TeSysシリーズ 一部機種 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2021_MAY_C21003.pdf） の添付資料「■生産終了機種一覧」（PDF p.2）には無く、検索の行にだけある（2027-01-01 に PDF の本文で確かめた）。型式の実在と仕様は、シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D50A6BD）でも確かめた（データシートの表示は 「To be discontinued on: 30 Dec 2027」と、状態の欄の「Discontinued」）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/uk/en/product/download-pdf/LC1D50A6BD",
+        "checkedAt": "2027-01-01",
+        "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D50A6BD、2027-01-01 に読んだ）の「[Uc] control circuit voltage」24 V DC を操作コイルに、「Auxiliary contact composition」1 NO + 1 NC を補助接点にした。「[Ie] rated operational current」の AC-3 50 A (at <60 °C) at <= 440 V AC は、直流操作形なので仕様欄に入れず note に書いた。「Motor power kW」の 15 kW at 220/230 V AC 50/60 Hz (AC-3) は、定格使用電流を持たせない型式なので仕様欄に入れず note に書いた。"
+      }
+    },
+    "note": "富士電機機器制御「生産終了品と代替品」の行（number 3609、終了時期 2021/05、Rep No. C21003）で生産終了。行の関連資料 Rep No. C21003（2021年5月14日）の表紙は 生産終了時期「即日」、ラストオーダ対応「実施いたしません。」、補用品は「補用品はございません。」、生産終了理由は「需要減少により、合理的・安定的な供給が困難となったため。」（この形名は同資料の添付の一覧には無く、検索の行にだけある）。シュナイダーのデータシート（se.com の uk/en）の表示は 「To be discontinued on: 30 Dec 2027」と、状態の欄の「Discontinued」（富士の資料の時期と違う）。シュナイダーブランド TeSys D（TeSys Deca）シリーズの3極（主接点 3 NO）の電磁接触器、主回路は丸形圧着端子形（データシートの Power circuit: lugs-ring terminals - external diameter: 16.5 mm）、操作コイルは DC24V（データシートの [Uc]）。出典は富士の資料で、代替機種は LC1D50A6BNE（検索の行の代替機種の欄。コイルは AC/DC24〜60V の AC/DC 両用）。値はシュナイダーのデータシートから取った。操作電源が直流（DC24V）の機種。定格使用電流は AC-3 で 50A（440V 以下。データシートの [Ie]）、AC-1 で 80A。接触器の候補は定格使用電流と適用モータ容量だけで比べ、操作電源が直流かを見ないので、定格を仕様欄に入れると交流操作の接触器の候補に並ぶ。そのため定格は note にだけ書き、ほかの型式の候補には出ない（三菱の直流操作形と同じ扱い）。代替の LC1D50A6BNE のコイルは AC/DC24〜60V。操作電源が直流であることと、その電圧を確かめて手配する。富士の資料・検索の行に新旧の外形の比較は無い。取付・配線・盤内の寸法を確かめる。適用モータ容量はデータシートで 220/230V・15kW（AC-3）。データシートの 220/230V の値（依頼者の回答の 220/230V に当たる）は 200V 級として持たせることになったが（D120 追記56、2026-12-31）、この型式は定格使用電流を持たないので、容量だけを持たせると候補を容量で比べることになり（電流がどちらかに無い組は容量で比べる。D106）、交流操作の接触器の候補に並ぶ。そのため容量も note にだけ書く。"
+  },
+  {
+    "id": "SCHN-LC1D50ABD",
+    "category": "contactor",
+    "maker": "シュナイダー",
+    "model": "LC1D50ABD",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LC1D50ABNE",
+    "specs": {
+      "coil": "DC24V",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/search/php/discontinue.php?word=&page=17&disp=search",
+        "checkedAt": "2027-01-01",
+        "srcNote": "生産終了と代替：富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php?word=&page=17&disp=search の JSON を 2027-01-01 に読んだ。この日は page=17 の範囲に載る。行が足されると page の番号はずれる）の行 number 3611「形式 LC1D50ABD｜件名 シュナイダーブランド開閉機器、TeSysシリーズ一部機種 生産終了｜小分類 標準形電磁接触器・電磁開閉器・サーマルリレー・補助継電器｜発表時期 2021/05｜終了時期 2021/05｜代替機種 LC1D50ABNE｜関連資料 2021_MAY_C21003.pdf｜Rep No. C21003」。この形名は、行の関連資料 富士電機機器制御 Rep No. C21003（2021年5月14日）「シュナイダーブランド開閉機器TeSysシリーズ 一部機種 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2021_MAY_C21003.pdf） の添付資料「■生産終了機種一覧」（PDF p.2）には無く、検索の行にだけある（2027-01-01 に PDF の本文で確かめた）。型式の実在と仕様は、シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D50ABD）でも確かめた（データシートの表示は 「To be discontinued on: 30 Dec 2027」（状態の欄は「To be discontinued」））。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/uk/en/product/download-pdf/LC1D50ABD",
+        "checkedAt": "2027-01-01",
+        "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D50ABD、2027-01-01 に読んだ）の「[Uc] control circuit voltage」24 V DC を操作コイルに、「Auxiliary contact composition」1 NO + 1 NC を補助接点にした。「[Ie] rated operational current」の AC-3 50 A (at <60 °C) at <= 440 V AC は、直流操作形なので仕様欄に入れず note に書いた。「Motor power kW」の 15 kW at 220/230 V AC 50/60 Hz (AC-3) は、定格使用電流を持たせない型式なので仕様欄に入れず note に書いた。"
+      }
+    },
+    "note": "富士電機機器制御「生産終了品と代替品」の行（number 3611、終了時期 2021/05、Rep No. C21003）で生産終了。行の関連資料 Rep No. C21003（2021年5月14日）の表紙は 生産終了時期「即日」、ラストオーダ対応「実施いたしません。」、補用品は「補用品はございません。」、生産終了理由は「需要減少により、合理的・安定的な供給が困難となったため。」（この形名は同資料の添付の一覧には無く、検索の行にだけある）。シュナイダーのデータシート（se.com の uk/en）の表示は 「To be discontinued on: 30 Dec 2027」（状態の欄は「To be discontinued」）（富士の資料の時期と違う）。シュナイダーブランド TeSys D（TeSys Deca）シリーズの3極（主接点 3 NO）の電磁接触器、主回路はデータシートの Power circuit: screw clamp terminals（電線を直接締める形）、操作コイルは DC24V（データシートの [Uc]）。出典は富士の資料で、代替機種は LC1D50ABNE（検索の行の代替機種の欄。コイルは AC/DC24〜60V の AC/DC 両用）。値はシュナイダーのデータシートから取った。操作電源が直流（DC24V）の機種。定格使用電流は AC-3 で 50A（440V 以下。データシートの [Ie]）、AC-1 で 80A。接触器の候補は定格使用電流と適用モータ容量だけで比べ、操作電源が直流かを見ないので、定格を仕様欄に入れると交流操作の接触器の候補に並ぶ。そのため定格は note にだけ書き、ほかの型式の候補には出ない（三菱の直流操作形と同じ扱い）。代替の LC1D50ABNE のコイルは AC/DC24〜60V。操作電源が直流であることと、その電圧を確かめて手配する。主回路の端子の表記は、この型式のデータシートが screw clamp terminals、代替のデータシートが EverLink BTR screw connectors で違う。配線の端末処理を確かめる。富士の資料・検索の行に新旧の外形の比較は無い。取付・配線・盤内の寸法を確かめる。適用モータ容量はデータシートで 220/230V・15kW（AC-3）。データシートの 220/230V の値（依頼者の回答の 220/230V に当たる）は 200V 級として持たせることになったが（D120 追記56、2026-12-31）、この型式は定格使用電流を持たないので、容量だけを持たせると候補を容量で比べることになり（電流がどちらかに無い組は容量で比べる。D106）、交流操作の接触器の候補に並ぶ。そのため容量も note にだけ書く。"
+  },
+  {
+    "id": "SCHN-LC1D65A6BD",
+    "category": "contactor",
+    "maker": "シュナイダー",
+    "model": "LC1D65A6BD",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LC1D65A6BNE",
+    "specs": {
+      "coil": "DC24V",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/search/php/discontinue.php?word=&page=17&disp=search",
+        "checkedAt": "2027-01-01",
+        "srcNote": "生産終了と代替：富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php?word=&page=17&disp=search の JSON を 2027-01-01 に読んだ。この日は page=17 の範囲に載る。行が足されると page の番号はずれる）の行 number 3613「形式 LC1D65A6BD｜件名 シュナイダーブランド開閉機器、TeSysシリーズ一部機種 生産終了｜小分類 標準形電磁接触器・電磁開閉器・サーマルリレー・補助継電器｜発表時期 2021/05｜終了時期 2021/05｜代替機種 LC1D65A6BNE｜関連資料 2021_MAY_C21003.pdf｜Rep No. C21003」。この形名は、行の関連資料 富士電機機器制御 Rep No. C21003（2021年5月14日）「シュナイダーブランド開閉機器TeSysシリーズ 一部機種 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2021_MAY_C21003.pdf） の添付資料「■生産終了機種一覧」（PDF p.2）には無く、検索の行にだけある（2027-01-01 に PDF の本文で確かめた）。型式の実在と仕様は、シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D65A6BD）でも確かめた（データシートの表示は 「To be discontinued on: 30 Dec 2027」と、状態の欄の「Discontinued」）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/uk/en/product/download-pdf/LC1D65A6BD",
+        "checkedAt": "2027-01-01",
+        "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D65A6BD、2027-01-01 に読んだ）の「[Uc] control circuit voltage」24 V DC を操作コイルに、「Auxiliary contact composition」1 NO + 1 NC を補助接点にした。「[Ie] rated operational current」の AC-3 65 A (at <60 °C) at <= 440 V AC は、直流操作形なので仕様欄に入れず note に書いた。「Motor power kW」の 18.5 kW at 220/230 V AC 50/60 Hz (AC-3) は、定格使用電流を持たせない型式なので仕様欄に入れず note に書いた。"
+      }
+    },
+    "note": "富士電機機器制御「生産終了品と代替品」の行（number 3613、終了時期 2021/05、Rep No. C21003）で生産終了。行の関連資料 Rep No. C21003（2021年5月14日）の表紙は 生産終了時期「即日」、ラストオーダ対応「実施いたしません。」、補用品は「補用品はございません。」、生産終了理由は「需要減少により、合理的・安定的な供給が困難となったため。」（この形名は同資料の添付の一覧には無く、検索の行にだけある）。シュナイダーのデータシート（se.com の uk/en）の表示は 「To be discontinued on: 30 Dec 2027」と、状態の欄の「Discontinued」（富士の資料の時期と違う）。シュナイダーブランド TeSys D（TeSys Deca）シリーズの3極（主接点 3 NO）の電磁接触器、主回路は丸形圧着端子形（データシートの Power circuit: lugs-ring terminals - external diameter: 16.5 mm）、操作コイルは DC24V（データシートの [Uc]）。出典は富士の資料で、代替機種は LC1D65A6BNE（検索の行の代替機種の欄。コイルは AC/DC24〜60V の AC/DC 両用）。値はシュナイダーのデータシートから取った。操作電源が直流（DC24V）の機種。定格使用電流は AC-3 で 65A（440V 以下。データシートの [Ie]）、AC-1 で 80A。接触器の候補は定格使用電流と適用モータ容量だけで比べ、操作電源が直流かを見ないので、定格を仕様欄に入れると交流操作の接触器の候補に並ぶ。そのため定格は note にだけ書き、ほかの型式の候補には出ない（三菱の直流操作形と同じ扱い）。代替の LC1D65A6BNE のコイルは AC/DC24〜60V。操作電源が直流であることと、その電圧を確かめて手配する。富士の資料・検索の行に新旧の外形の比較は無い。取付・配線・盤内の寸法を確かめる。適用モータ容量はデータシートで 220/230V・18.5kW（AC-3）。データシートの 220/230V の値（依頼者の回答の 220/230V に当たる）は 200V 級として持たせることになったが（D120 追記56、2026-12-31）、この型式は定格使用電流を持たないので、容量だけを持たせると候補を容量で比べることになり（電流がどちらかに無い組は容量で比べる。D106）、交流操作の接触器の候補に並ぶ。そのため容量も note にだけ書く。"
+  },
+  {
+    "id": "SCHN-LC1D65ABD",
+    "category": "contactor",
+    "maker": "シュナイダー",
+    "model": "LC1D65ABD",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LC1D65ABNE",
+    "specs": {
+      "coil": "DC24V",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/search/php/discontinue.php?word=&page=17&disp=search",
+        "checkedAt": "2027-01-01",
+        "srcNote": "生産終了と代替：富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php?word=&page=17&disp=search の JSON を 2027-01-01 に読んだ。この日は page=17 の範囲に載る。行が足されると page の番号はずれる）の行 number 3614「形式 LC1D65ABD｜件名 シュナイダーブランド開閉機器、TeSysシリーズ一部機種 生産終了｜小分類 標準形電磁接触器・電磁開閉器・サーマルリレー・補助継電器｜発表時期 2021/05｜終了時期 2021/05｜代替機種 LC1D65ABNE｜関連資料 2021_MAY_C21003.pdf｜Rep No. C21003」。この形名は、行の関連資料 富士電機機器制御 Rep No. C21003（2021年5月14日）「シュナイダーブランド開閉機器TeSysシリーズ 一部機種 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2021_MAY_C21003.pdf） の添付資料「■生産終了機種一覧」（PDF p.2）には無く、検索の行にだけある（2027-01-01 に PDF の本文で確かめた）。型式の実在と仕様は、シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D65ABD）でも確かめた（データシートの表示は 「To be discontinued on: 30 Dec 2027」（状態の欄は「To be discontinued」））。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/uk/en/product/download-pdf/LC1D65ABD",
+        "checkedAt": "2027-01-01",
+        "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D65ABD、2027-01-01 に読んだ）の「[Uc] control circuit voltage」24 V DC を操作コイルに、「Auxiliary contact composition」1 NO + 1 NC を補助接点にした。「[Ie] rated operational current」の AC-3 65 A (at <60 °C) at <= 440 V AC は、直流操作形なので仕様欄に入れず note に書いた。「Motor power kW」の 18.5 kW at 220/230 V AC 50/60 Hz (AC-3) は、定格使用電流を持たせない型式なので仕様欄に入れず note に書いた。"
+      }
+    },
+    "note": "富士電機機器制御「生産終了品と代替品」の行（number 3614、終了時期 2021/05、Rep No. C21003）で生産終了。行の関連資料 Rep No. C21003（2021年5月14日）の表紙は 生産終了時期「即日」、ラストオーダ対応「実施いたしません。」、補用品は「補用品はございません。」、生産終了理由は「需要減少により、合理的・安定的な供給が困難となったため。」（この形名は同資料の添付の一覧には無く、検索の行にだけある）。シュナイダーのデータシート（se.com の uk/en）の表示は 「To be discontinued on: 30 Dec 2027」（状態の欄は「To be discontinued」）（富士の資料の時期と違う）。シュナイダーブランド TeSys D（TeSys Deca）シリーズの3極（主接点 3 NO）の電磁接触器、主回路はデータシートの Power circuit: screw clamp terminals（電線を直接締める形）、操作コイルは DC24V（データシートの [Uc]）。出典は富士の資料で、代替機種は LC1D65ABNE（検索の行の代替機種の欄。コイルは AC/DC24〜60V の AC/DC 両用）。値はシュナイダーのデータシートから取った。操作電源が直流（DC24V）の機種。定格使用電流は AC-3 で 65A（440V 以下。データシートの [Ie]）、AC-1 で 80A。接触器の候補は定格使用電流と適用モータ容量だけで比べ、操作電源が直流かを見ないので、定格を仕様欄に入れると交流操作の接触器の候補に並ぶ。そのため定格は note にだけ書き、ほかの型式の候補には出ない（三菱の直流操作形と同じ扱い）。代替の LC1D65ABNE のコイルは AC/DC24〜60V。操作電源が直流であることと、その電圧を確かめて手配する。主回路の端子の表記は、この型式のデータシートが screw clamp terminals、代替のデータシートが EverLink BTR screw connectors で違う。配線の端末処理を確かめる。富士の資料・検索の行に新旧の外形の比較は無い。取付・配線・盤内の寸法を確かめる。適用モータ容量はデータシートで 220/230V・18.5kW（AC-3）。データシートの 220/230V の値（依頼者の回答の 220/230V に当たる）は 200V 級として持たせることになったが（D120 追記56、2026-12-31）、この型式は定格使用電流を持たないので、容量だけを持たせると候補を容量で比べることになり（電流がどちらかに無い組は容量で比べる。D106）、交流操作の接触器の候補に並ぶ。そのため容量も note にだけ書く。"
+  },
+  {
+    "id": "SCHN-LC1DT60ABD",
+    "category": "contactor",
+    "maker": "シュナイダー",
+    "model": "LC1DT60ABD",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LC1DT60ABNE",
+    "specs": {
+      "coil": "DC24V",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/search/php/discontinue.php?word=&page=16&disp=search",
+        "checkedAt": "2027-01-01",
+        "srcNote": "生産終了と代替：富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php?word=&page=16&disp=search の JSON を 2027-01-01 に読んだ。この日は page=16 の範囲に載る。行が足されると page の番号はずれる）の行 number 3616「形式 LC1DT60ABD｜件名 シュナイダーブランド開閉機器、TeSysシリーズ一部機種 生産終了｜小分類 標準形電磁接触器・電磁開閉器・サーマルリレー・補助継電器｜発表時期 2021/05｜終了時期 2021/05｜代替機種 LC1DT60ABNE｜関連資料 2021_MAY_C21003.pdf｜Rep No. C21003」。この形名は、行の関連資料 富士電機機器制御 Rep No. C21003（2021年5月14日）「シュナイダーブランド開閉機器TeSysシリーズ 一部機種 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2021_MAY_C21003.pdf） の添付資料「■生産終了機種一覧」（PDF p.2）には無く、検索の行にだけある（2027-01-01 に PDF の本文で確かめた）。型式の実在と仕様は、シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1DT60ABD）でも確かめた（データシートの表示は「Discontinued on: 4 Aug 2021」と「To be end-of-service on: 30 Dec 2027」）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/uk/en/product/download-pdf/LC1DT60ABD",
+        "checkedAt": "2027-01-01",
+        "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1DT60ABD、2027-01-01 に読んだ）の「[Uc] control circuit voltage」24 V DC を操作コイルに、「Auxiliary contact composition」1 NO + 1 NC を補助接点にした。「Poles description」4P・「Pole contact composition」4 NO、「Utilisation category」AC-1、「[Ie] rated operational current」60 A (at <60 °C) at <= 440 V AC AC-1 は、直流操作形で、AC-1 だけの定格でもあるので仕様欄に入れず note に書いた。「Motor power kW」の欄はデータシートに無い。"
+      }
+    },
+    "note": "富士電機機器制御「生産終了品と代替品」の行（number 3616、終了時期 2021/05、Rep No. C21003）で生産終了。行の関連資料 Rep No. C21003（2021年5月14日）の表紙は 生産終了時期「即日」、ラストオーダ対応「実施いたしません。」、補用品は「補用品はございません。」、生産終了理由は「需要減少により、合理的・安定的な供給が困難となったため。」（この形名は同資料の添付の一覧には無く、検索の行にだけある）。シュナイダーのデータシート（se.com の uk/en）の表示は「Discontinued on: 4 Aug 2021」と「To be end-of-service on: 30 Dec 2027」（富士の資料の時期と違う）。シュナイダーブランド TeSys D（TeSys Deca）シリーズの4極（主接点 4 NO）の電磁接触器で、使用負荷種別はデータシートの Utilisation category で AC-1 だけ。定格使用電流は AC-1 で 60A（440V 以下。データシートの [Ie]）。AC-3 の定格使用電流と適用モータ容量（Motor power kW）はデータシートに無い。モータの開閉（AC-3）の定格ではないので、3極のモータ用接触器の代わりにしない。主回路はデータシートの Power circuit: EverLink BTR screw connectors、操作コイルは DC24V（データシートの [Uc]）。出典は富士の資料で、代替機種は LC1DT60ABNE（検索の行の代替機種の欄。コイルは AC/DC24〜60V の AC/DC 両用）。値はシュナイダーのデータシートから取った。操作電源が直流（DC24V）の機種。接触器の候補は定格使用電流と適用モータ容量だけで比べ、操作電源が直流か・極数・使用負荷種別を見ないので、定格を仕様欄に入れると交流操作の3極の接触器の候補に並ぶ。そのため定格は note にだけ書き、ほかの型式の候補には出ない。操作電源が直流であることと、その電圧を確かめて手配する。富士の資料・検索の行に新旧の外形の比較は無い。取付・配線・盤内の寸法を確かめる。"
+  },
+  {
+    "id": "SCHN-LC1D326MD",
+    "category": "contactor",
+    "maker": "シュナイダー",
+    "model": "LC1D326MD",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LC1D32MD",
+    "specs": {
+      "coil": "DC220V",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2021_MAY_C21003.pdf",
+        "checkedAt": "2027-01-01",
+        "srcNote": "生産終了と代替：富士電機機器制御 Rep No. C21003（2021年5月14日）「シュナイダーブランド開閉機器TeSysシリーズ 一部機種 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2021_MAY_C21003.pdf）の添付資料「■生産終了機種一覧」（PDF p.2）の行「TeSys Dシリーズ 電磁接触器｜本体｜32A、丸形圧着端子対応｜LC1D326MD｜LC1D32MD｜丸形圧着対応ではなく直接接続対応になります。」（2027-01-01 に PDF の本文で読んだ）。富士電機機器制御「生産終了品と代替品」の検索（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。2027-01-01 に JSON を読んだ）では、この形名は number 3603 の行（形式 LC1D326FE7,LC1D326MD,LP1K12105BD3,LR7K0321,LR7K0322｜代替機種 -｜Rep No. C21003）にまとめて載り、代替機種の欄は「-」。型式の実在と仕様は、シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D326MD）でも確かめた（データシートの表示は「Discontinued on: 10 Oct 2020」）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/uk/en/product/download-pdf/LC1D326MD",
+        "checkedAt": "2027-01-01",
+        "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D326MD、2027-01-01 に読んだ）の「[Uc] control circuit voltage」220 V DC を操作コイルに、「Auxiliary contact composition」1 NO + 1 NC を補助接点にした。「[Ie] rated operational current」の AC-3 32 A (at <60 °C) at <= 440 V AC は、直流操作形なので仕様欄に入れず note に書いた。富士の資料の製品概要「32A」と一致する。「Motor power kW」の 7.5 kW at 220...230 V AC 50/60 Hz (AC-3) は、定格使用電流を持たせない型式なので仕様欄に入れず note に書いた。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No. C21003（2021年5月14日）「シュナイダーブランド開閉機器TeSysシリーズ 一部機種 生産終了のお知らせ」で生産終了：生産終了時期「即日」、ラストオーダ対応「実施いたしません。」、補用品は「補用品はございません。」、生産終了理由は「需要減少により、合理的・安定的な供給が困難となったため。」（同資料 p.1）。シュナイダーのデータシート（se.com の uk/en）の表示は「Discontinued on: 10 Oct 2020」（富士の資料の時期と違う）。シュナイダーブランド TeSys D（TeSys Deca）シリーズの3極（主接点 3 NO）の電磁接触器、主回路は丸形圧着端子形（富士の表の製品概要「32A、丸形圧着端子対応」。データシートの Power circuit: lugs-ring terminals - external diameter: 10 mm）、操作コイルは DC220V（データシートの [Uc]）。出典は富士の資料で、代替品は LC1D32MD（同資料 p.2 の行）。資料の代替品の仕様の欄は「丸形圧着対応ではなく直接接続対応になります。」。丸形圧着端子はそのまま使えない。端末処理を確かめる。値はシュナイダーのデータシートから取った。操作電源が直流（DC220V）の機種。定格使用電流は AC-3 で 32A（440V 以下。データシートの [Ie]）、AC-1 で 50A。適用モータ容量はデータシートで 220/230V・7.5kW（AC-3）。接触器の候補は定格使用電流と適用モータ容量だけで比べ、操作電源が直流かを見ないので、定格を仕様欄に入れると交流操作の接触器の候補に並ぶ。そのため定格は note にだけ書き、ほかの型式の候補には出ない（三菱の直流操作形と同じ扱い）。データシートの 220/230V の値（依頼者の回答の 220/230V に当たる）は 200V 級として持たせることになったが（D120 追記56、2026-12-31）、この型式は定格使用電流を持たないので、容量だけを持たせると候補を容量で比べることになり（電流がどちらかに無い組は容量で比べる。D106）、交流操作の接触器の候補に並ぶ。そのため容量も note にだけ書く。"
+  },
+  {
+    "id": "SCHN-LC1D40A6BNE",
+    "category": "contactor",
+    "maker": "シュナイダー",
+    "model": "LC1D40A6BNE",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "coil": "AC/DC24〜60V",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/uk/en/product/LC1D40A6BNE/",
+        "checkedAt": "2027-01-01",
+        "srcNote": "シュナイダーエレクトリックの製品ページ（https://www.se.com/uk/en/product/LC1D40A6BNE/）と製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D40A6BNE）。どちらにも生産終了の表示は無い（2027-01-01 に読んだ）。生産終了品 LC1D40A6BD の代替機種としての出典は 富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php?word=&page=18&disp=search の JSON を 2027-01-01 に読んだ。この日は page=18 の範囲に載る。行が足されると page の番号はずれる）の行 number 3605「形式 LC1D40A6BD｜件名 シュナイダーブランド開閉機器、TeSysシリーズ一部機種 生産終了｜小分類 標準形電磁接触器・電磁開閉器・サーマルリレー・補助継電器｜発表時期 2021/05｜終了時期 2021/05｜代替機種 LC1D40A6BNE｜関連資料 2021_MAY_C21003.pdf｜Rep No. C21003」。この形名は、行の関連資料 富士電機機器制御 Rep No. C21003（2021年5月14日）「シュナイダーブランド開閉機器TeSysシリーズ 一部機種 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2021_MAY_C21003.pdf） の添付資料「■生産終了機種一覧」（PDF p.2）には無く、検索の行にだけある（2027-01-01 に PDF の本文で確かめた）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/uk/en/product/download-pdf/LC1D40A6BNE",
+        "checkedAt": "2027-01-01",
+        "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D40A6BNE、2027-01-01 に読んだ）の「[Uc] control circuit voltage」24...60 V AC 50/60 Hz ／ 24...60 V DC を操作コイルに、「Auxiliary contact composition」1 NO + 1 NC を補助接点にした。「[Ie] rated operational current」の AC-3 40 A (at <60 °C) at <= 440 V は、コイルが AC/DC24〜60V で直流操作形 BD の旧形と同じ扱いにするため仕様欄に入れず note に書いた。「Motor power kW」の 11 kW at 220/230 V AC 50/60 Hz (AC-3) は、定格使用電流を持たせない型式なので仕様欄に入れず note に書いた。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys Deca Advanced シリーズの3極（主接点 3 NO）の電磁接触器、主回路は丸形圧着端子形（データシートの Power circuit: lugs-ring terminals - external diameter: 16.5 mm）、操作コイルは AC/DC24〜60V の AC/DC 両用。富士電機機器制御「生産終了品と代替品」の行（number 3605、Rep No. C21003）で LC1D40A6BD の代替機種として載る。値はシュナイダーのデータシートから取った。適用モータ容量はデータシートで 220/230V・11kW（AC-3）。データシートの 220/230V の値（依頼者の回答の 220/230V に当たる）は 200V 級として持たせることになったが（D120 追記56、2026-12-31）、この型式は定格使用電流を持たないので、容量だけを持たせると候補を容量で比べることになり（電流がどちらかに無い組は容量で比べる。D106）、交流操作の接触器の候補に並ぶ。そのため容量も note にだけ書く。定格使用電流は AC-3 で 40A（440V 以下。データシートの [Ie]）、AC-1 で 60A。コイルは 24〜60V で、AC100V・AC200V の操作回路には使えない。接触器の候補は定格使用電流と適用モータ容量だけで比べ、コイル電圧を見ないので、定格を仕様欄に入れると AC200V 機などの候補に並ぶ。そのため定格は note にだけ書き、直流操作形の旧形の後継として以外はほかの型式の候補に出ない。操作回路の電圧を確かめて手配する。"
+  },
+  {
+    "id": "SCHN-LC1D40ABNE",
+    "category": "contactor",
+    "maker": "シュナイダー",
+    "model": "LC1D40ABNE",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "coil": "AC/DC24〜60V",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/uk/en/product/LC1D40ABNE/",
+        "checkedAt": "2027-01-01",
+        "srcNote": "シュナイダーエレクトリックの製品ページ（https://www.se.com/uk/en/product/LC1D40ABNE/）と製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D40ABNE）。どちらにも生産終了の表示は無い（2027-01-01 に読んだ）。生産終了品 LC1D40ABD の代替機種としての出典は 富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php?word=&page=17&disp=search の JSON を 2027-01-01 に読んだ。この日は page=17 の範囲に載る。行が足されると page の番号はずれる）の行 number 3607「形式 LC1D40ABD｜件名 シュナイダーブランド開閉機器、TeSysシリーズ一部機種 生産終了｜小分類 標準形電磁接触器・電磁開閉器・サーマルリレー・補助継電器｜発表時期 2021/05｜終了時期 2021/05｜代替機種 LC1D40ABNE｜関連資料 2021_MAY_C21003.pdf｜Rep No. C21003」。この形名は、行の関連資料 富士電機機器制御 Rep No. C21003（2021年5月14日）「シュナイダーブランド開閉機器TeSysシリーズ 一部機種 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2021_MAY_C21003.pdf） の添付資料「■生産終了機種一覧」（PDF p.2）には無く、検索の行にだけある（2027-01-01 に PDF の本文で確かめた）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/uk/en/product/download-pdf/LC1D40ABNE",
+        "checkedAt": "2027-01-01",
+        "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D40ABNE、2027-01-01 に読んだ）の「[Uc] control circuit voltage」24...60 V AC 50/60 Hz ／ 24...60 V DC を操作コイルに、「Auxiliary contact composition」1 NO + 1 NC を補助接点にした。「[Ie] rated operational current」の AC-3 40 A (at <60 °C) at <= 440 V は、コイルが AC/DC24〜60V で直流操作形 BD の旧形と同じ扱いにするため仕様欄に入れず note に書いた。「Motor power kW」の 11 kW at 220/230 V AC 50/60 Hz (AC-3) は、定格使用電流を持たせない型式なので仕様欄に入れず note に書いた。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys Deca Advanced シリーズの3極（主接点 3 NO）の電磁接触器、主回路はデータシートの Power circuit: EverLink BTR screw connectors（電線を直接締める形）、操作コイルは AC/DC24〜60V の AC/DC 両用。富士電機機器制御「生産終了品と代替品」の行（number 3607、Rep No. C21003）で LC1D40ABD の代替機種として載る。値はシュナイダーのデータシートから取った。適用モータ容量はデータシートで 220/230V・11kW（AC-3）。データシートの 220/230V の値（依頼者の回答の 220/230V に当たる）は 200V 級として持たせることになったが（D120 追記56、2026-12-31）、この型式は定格使用電流を持たないので、容量だけを持たせると候補を容量で比べることになり（電流がどちらかに無い組は容量で比べる。D106）、交流操作の接触器の候補に並ぶ。そのため容量も note にだけ書く。定格使用電流は AC-3 で 40A（440V 以下。データシートの [Ie]）、AC-1 で 60A。コイルは 24〜60V で、AC100V・AC200V の操作回路には使えない。接触器の候補は定格使用電流と適用モータ容量だけで比べ、コイル電圧を見ないので、定格を仕様欄に入れると AC200V 機などの候補に並ぶ。そのため定格は note にだけ書き、直流操作形の旧形の後継として以外はほかの型式の候補に出ない。操作回路の電圧を確かめて手配する。"
+  },
+  {
+    "id": "SCHN-LC1D50A6BNE",
+    "category": "contactor",
+    "maker": "シュナイダー",
+    "model": "LC1D50A6BNE",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "coil": "AC/DC24〜60V",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/uk/en/product/LC1D50A6BNE/",
+        "checkedAt": "2027-01-01",
+        "srcNote": "シュナイダーエレクトリックの製品ページ（https://www.se.com/uk/en/product/LC1D50A6BNE/）と製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D50A6BNE）。どちらにも生産終了の表示は無い（2027-01-01 に読んだ）。生産終了品 LC1D50A6BD の代替機種としての出典は 富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php?word=&page=17&disp=search の JSON を 2027-01-01 に読んだ。この日は page=17 の範囲に載る。行が足されると page の番号はずれる）の行 number 3609「形式 LC1D50A6BD｜件名 シュナイダーブランド開閉機器、TeSysシリーズ一部機種 生産終了｜小分類 標準形電磁接触器・電磁開閉器・サーマルリレー・補助継電器｜発表時期 2021/05｜終了時期 2021/05｜代替機種 LC1D50A6BNE｜関連資料 2021_MAY_C21003.pdf｜Rep No. C21003」。この形名は、行の関連資料 富士電機機器制御 Rep No. C21003（2021年5月14日）「シュナイダーブランド開閉機器TeSysシリーズ 一部機種 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2021_MAY_C21003.pdf） の添付資料「■生産終了機種一覧」（PDF p.2）には無く、検索の行にだけある（2027-01-01 に PDF の本文で確かめた）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/uk/en/product/download-pdf/LC1D50A6BNE",
+        "checkedAt": "2027-01-01",
+        "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D50A6BNE、2027-01-01 に読んだ）の「[Uc] control circuit voltage」24...60 V AC 50/60 Hz ／ 24...60 V DC を操作コイルに、「Auxiliary contact composition」1 NO + 1 NC を補助接点にした。「[Ie] rated operational current」の AC-3 50 A (at <60 °C) at <= 440 V は、コイルが AC/DC24〜60V で直流操作形 BD の旧形と同じ扱いにするため仕様欄に入れず note に書いた。「Motor power kW」の 15 kW at 220/230 V AC 50/60 Hz (AC-3) は、定格使用電流を持たせない型式なので仕様欄に入れず note に書いた。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys Deca Advanced シリーズの3極（主接点 3 NO）の電磁接触器、主回路は丸形圧着端子形（データシートの Power circuit: lugs-ring terminals - external diameter: 16.5 mm）、操作コイルは AC/DC24〜60V の AC/DC 両用。富士電機機器制御「生産終了品と代替品」の行（number 3609、Rep No. C21003）で LC1D50A6BD の代替機種として載る。値はシュナイダーのデータシートから取った。適用モータ容量はデータシートで 220/230V・15kW（AC-3）。データシートの 220/230V の値（依頼者の回答の 220/230V に当たる）は 200V 級として持たせることになったが（D120 追記56、2026-12-31）、この型式は定格使用電流を持たないので、容量だけを持たせると候補を容量で比べることになり（電流がどちらかに無い組は容量で比べる。D106）、交流操作の接触器の候補に並ぶ。そのため容量も note にだけ書く。定格使用電流は AC-3 で 50A（440V 以下。データシートの [Ie]）、AC-1 で 80A。コイルは 24〜60V で、AC100V・AC200V の操作回路には使えない。接触器の候補は定格使用電流と適用モータ容量だけで比べ、コイル電圧を見ないので、定格を仕様欄に入れると AC200V 機などの候補に並ぶ。そのため定格は note にだけ書き、直流操作形の旧形の後継として以外はほかの型式の候補に出ない。操作回路の電圧を確かめて手配する。"
+  },
+  {
+    "id": "SCHN-LC1D50ABNE",
+    "category": "contactor",
+    "maker": "シュナイダー",
+    "model": "LC1D50ABNE",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "coil": "AC/DC24〜60V",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/uk/en/product/LC1D50ABNE/",
+        "checkedAt": "2027-01-01",
+        "srcNote": "シュナイダーエレクトリックの製品ページ（https://www.se.com/uk/en/product/LC1D50ABNE/）と製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D50ABNE）。どちらにも生産終了の表示は無い（2027-01-01 に読んだ）。生産終了品 LC1D50ABD の代替機種としての出典は 富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php?word=&page=17&disp=search の JSON を 2027-01-01 に読んだ。この日は page=17 の範囲に載る。行が足されると page の番号はずれる）の行 number 3611「形式 LC1D50ABD｜件名 シュナイダーブランド開閉機器、TeSysシリーズ一部機種 生産終了｜小分類 標準形電磁接触器・電磁開閉器・サーマルリレー・補助継電器｜発表時期 2021/05｜終了時期 2021/05｜代替機種 LC1D50ABNE｜関連資料 2021_MAY_C21003.pdf｜Rep No. C21003」。この形名は、行の関連資料 富士電機機器制御 Rep No. C21003（2021年5月14日）「シュナイダーブランド開閉機器TeSysシリーズ 一部機種 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2021_MAY_C21003.pdf） の添付資料「■生産終了機種一覧」（PDF p.2）には無く、検索の行にだけある（2027-01-01 に PDF の本文で確かめた）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/uk/en/product/download-pdf/LC1D50ABNE",
+        "checkedAt": "2027-01-01",
+        "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D50ABNE、2027-01-01 に読んだ）の「[Uc] control circuit voltage」24...60 V AC 50/60 Hz ／ 24...60 V DC を操作コイルに、「Auxiliary contact composition」1 NO + 1 NC を補助接点にした。「[Ie] rated operational current」の AC-3 50 A (at <60 °C) at <= 440 V は、コイルが AC/DC24〜60V で直流操作形 BD の旧形と同じ扱いにするため仕様欄に入れず note に書いた。「Motor power kW」の 15 kW at 220/230 V AC 50/60 Hz (AC-3) は、定格使用電流を持たせない型式なので仕様欄に入れず note に書いた。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys Deca Advanced シリーズの3極（主接点 3 NO）の電磁接触器、主回路はデータシートの Power circuit: EverLink BTR screw connectors（電線を直接締める形）、操作コイルは AC/DC24〜60V の AC/DC 両用。富士電機機器制御「生産終了品と代替品」の行（number 3611、Rep No. C21003）で LC1D50ABD の代替機種として載る。値はシュナイダーのデータシートから取った。適用モータ容量はデータシートで 220/230V・15kW（AC-3）。データシートの 220/230V の値（依頼者の回答の 220/230V に当たる）は 200V 級として持たせることになったが（D120 追記56、2026-12-31）、この型式は定格使用電流を持たないので、容量だけを持たせると候補を容量で比べることになり（電流がどちらかに無い組は容量で比べる。D106）、交流操作の接触器の候補に並ぶ。そのため容量も note にだけ書く。定格使用電流は AC-3 で 50A（440V 以下。データシートの [Ie]）、AC-1 で 80A。コイルは 24〜60V で、AC100V・AC200V の操作回路には使えない。接触器の候補は定格使用電流と適用モータ容量だけで比べ、コイル電圧を見ないので、定格を仕様欄に入れると AC200V 機などの候補に並ぶ。そのため定格は note にだけ書き、直流操作形の旧形の後継として以外はほかの型式の候補に出ない。操作回路の電圧を確かめて手配する。"
+  },
+  {
+    "id": "SCHN-LC1D65A6BNE",
+    "category": "contactor",
+    "maker": "シュナイダー",
+    "model": "LC1D65A6BNE",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "coil": "AC/DC24〜60V",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/uk/en/product/LC1D65A6BNE/",
+        "checkedAt": "2027-01-01",
+        "srcNote": "シュナイダーエレクトリックの製品ページ（https://www.se.com/uk/en/product/LC1D65A6BNE/）と製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D65A6BNE）。どちらにも生産終了の表示は無い（2027-01-01 に読んだ）。生産終了品 LC1D65A6BD の代替機種としての出典は 富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php?word=&page=17&disp=search の JSON を 2027-01-01 に読んだ。この日は page=17 の範囲に載る。行が足されると page の番号はずれる）の行 number 3613「形式 LC1D65A6BD｜件名 シュナイダーブランド開閉機器、TeSysシリーズ一部機種 生産終了｜小分類 標準形電磁接触器・電磁開閉器・サーマルリレー・補助継電器｜発表時期 2021/05｜終了時期 2021/05｜代替機種 LC1D65A6BNE｜関連資料 2021_MAY_C21003.pdf｜Rep No. C21003」。この形名は、行の関連資料 富士電機機器制御 Rep No. C21003（2021年5月14日）「シュナイダーブランド開閉機器TeSysシリーズ 一部機種 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2021_MAY_C21003.pdf） の添付資料「■生産終了機種一覧」（PDF p.2）には無く、検索の行にだけある（2027-01-01 に PDF の本文で確かめた）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/uk/en/product/download-pdf/LC1D65A6BNE",
+        "checkedAt": "2027-01-01",
+        "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D65A6BNE、2027-01-01 に読んだ）の「[Uc] control circuit voltage」24...60 V AC 50/60 Hz ／ 24...60 V DC を操作コイルに、「Auxiliary contact composition」1 NO + 1 NC を補助接点にした。「[Ie] rated operational current」の AC-3 65 A (at <60 °C) at <= 440 V は、コイルが AC/DC24〜60V で直流操作形 BD の旧形と同じ扱いにするため仕様欄に入れず note に書いた。「Motor power kW」の 18.5 kW at 220/230 V AC 50/60 Hz (AC-3) は、定格使用電流を持たせない型式なので仕様欄に入れず note に書いた。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys Deca Advanced シリーズの3極（主接点 3 NO）の電磁接触器、主回路は丸形圧着端子形（データシートの Power circuit: lugs-ring terminals - external diameter: 16.5 mm）、操作コイルは AC/DC24〜60V の AC/DC 両用。富士電機機器制御「生産終了品と代替品」の行（number 3613、Rep No. C21003）で LC1D65A6BD の代替機種として載る。値はシュナイダーのデータシートから取った。適用モータ容量はデータシートで 220/230V・18.5kW（AC-3）。データシートの 220/230V の値（依頼者の回答の 220/230V に当たる）は 200V 級として持たせることになったが（D120 追記56、2026-12-31）、この型式は定格使用電流を持たないので、容量だけを持たせると候補を容量で比べることになり（電流がどちらかに無い組は容量で比べる。D106）、交流操作の接触器の候補に並ぶ。そのため容量も note にだけ書く。定格使用電流は AC-3 で 65A（440V 以下。データシートの [Ie]）、AC-1 で 80A。コイルは 24〜60V で、AC100V・AC200V の操作回路には使えない。接触器の候補は定格使用電流と適用モータ容量だけで比べ、コイル電圧を見ないので、定格を仕様欄に入れると AC200V 機などの候補に並ぶ。そのため定格は note にだけ書き、直流操作形の旧形の後継として以外はほかの型式の候補に出ない。操作回路の電圧を確かめて手配する。"
+  },
+  {
+    "id": "SCHN-LC1D65ABNE",
+    "category": "contactor",
+    "maker": "シュナイダー",
+    "model": "LC1D65ABNE",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "coil": "AC/DC24〜60V",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/uk/en/product/LC1D65ABNE/",
+        "checkedAt": "2027-01-01",
+        "srcNote": "シュナイダーエレクトリックの製品ページ（https://www.se.com/uk/en/product/LC1D65ABNE/）と製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D65ABNE）。どちらにも生産終了の表示は無い（2027-01-01 に読んだ）。生産終了品 LC1D65ABD の代替機種としての出典は 富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php?word=&page=17&disp=search の JSON を 2027-01-01 に読んだ。この日は page=17 の範囲に載る。行が足されると page の番号はずれる）の行 number 3614「形式 LC1D65ABD｜件名 シュナイダーブランド開閉機器、TeSysシリーズ一部機種 生産終了｜小分類 標準形電磁接触器・電磁開閉器・サーマルリレー・補助継電器｜発表時期 2021/05｜終了時期 2021/05｜代替機種 LC1D65ABNE｜関連資料 2021_MAY_C21003.pdf｜Rep No. C21003」。この形名は、行の関連資料 富士電機機器制御 Rep No. C21003（2021年5月14日）「シュナイダーブランド開閉機器TeSysシリーズ 一部機種 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2021_MAY_C21003.pdf） の添付資料「■生産終了機種一覧」（PDF p.2）には無く、検索の行にだけある（2027-01-01 に PDF の本文で確かめた）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/uk/en/product/download-pdf/LC1D65ABNE",
+        "checkedAt": "2027-01-01",
+        "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D65ABNE、2027-01-01 に読んだ）の「[Uc] control circuit voltage」24...60 V AC 50/60 Hz ／ 24...60 V DC を操作コイルに、「Auxiliary contact composition」1 NO + 1 NC を補助接点にした。「[Ie] rated operational current」の AC-3 65 A (at <60 °C) at <= 440 V は、コイルが AC/DC24〜60V で直流操作形 BD の旧形と同じ扱いにするため仕様欄に入れず note に書いた。「Motor power kW」の 18.5 kW at 220/230 V AC 50/60 Hz (AC-3) は、定格使用電流を持たせない型式なので仕様欄に入れず note に書いた。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys Deca Advanced シリーズの3極（主接点 3 NO）の電磁接触器、主回路はデータシートの Power circuit: EverLink BTR screw connectors（電線を直接締める形）、操作コイルは AC/DC24〜60V の AC/DC 両用。富士電機機器制御「生産終了品と代替品」の行（number 3614、Rep No. C21003）で LC1D65ABD の代替機種として載る。値はシュナイダーのデータシートから取った。適用モータ容量はデータシートで 220/230V・18.5kW（AC-3）。データシートの 220/230V の値（依頼者の回答の 220/230V に当たる）は 200V 級として持たせることになったが（D120 追記56、2026-12-31）、この型式は定格使用電流を持たないので、容量だけを持たせると候補を容量で比べることになり（電流がどちらかに無い組は容量で比べる。D106）、交流操作の接触器の候補に並ぶ。そのため容量も note にだけ書く。定格使用電流は AC-3 で 65A（440V 以下。データシートの [Ie]）、AC-1 で 80A。コイルは 24〜60V で、AC100V・AC200V の操作回路には使えない。接触器の候補は定格使用電流と適用モータ容量だけで比べ、コイル電圧を見ないので、定格を仕様欄に入れると AC200V 機などの候補に並ぶ。そのため定格は note にだけ書き、直流操作形の旧形の後継として以外はほかの型式の候補に出ない。操作回路の電圧を確かめて手配する。"
+  },
+  {
+    "id": "SCHN-LC1DT60ABNE",
+    "category": "contactor",
+    "maker": "シュナイダー",
+    "model": "LC1DT60ABNE",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "coil": "AC/DC24〜60V",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/uk/en/product/LC1DT60ABNE/",
+        "checkedAt": "2027-01-01",
+        "srcNote": "シュナイダーエレクトリックの製品ページ（https://www.se.com/uk/en/product/LC1DT60ABNE/）と製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1DT60ABNE）。どちらにも生産終了の表示は無い（2027-01-01 に読んだ）。生産終了品 LC1DT60ABD の代替機種としての出典は 富士電機機器制御「生産終了品と代替品」（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。ページが呼ぶ https://www.fujielectric.co.jp/fcs/search/php/discontinue.php?word=&page=16&disp=search の JSON を 2027-01-01 に読んだ。この日は page=16 の範囲に載る。行が足されると page の番号はずれる）の行 number 3616「形式 LC1DT60ABD｜件名 シュナイダーブランド開閉機器、TeSysシリーズ一部機種 生産終了｜小分類 標準形電磁接触器・電磁開閉器・サーマルリレー・補助継電器｜発表時期 2021/05｜終了時期 2021/05｜代替機種 LC1DT60ABNE｜関連資料 2021_MAY_C21003.pdf｜Rep No. C21003」。この形名は、行の関連資料 富士電機機器制御 Rep No. C21003（2021年5月14日）「シュナイダーブランド開閉機器TeSysシリーズ 一部機種 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2021_MAY_C21003.pdf） の添付資料「■生産終了機種一覧」（PDF p.2）には無く、検索の行にだけある（2027-01-01 に PDF の本文で確かめた）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/uk/en/product/download-pdf/LC1DT60ABNE",
+        "checkedAt": "2027-01-01",
+        "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1DT60ABNE、2027-01-01 に読んだ）の「[Uc] control circuit voltage」24...60 V AC 50/60 Hz ／ 24...60 V DC を操作コイルに、「Auxiliary contact composition」1 NO + 1 NC を補助接点にした。「Poles description」4P・「Pole contact composition」4 NO、「Utilisation category」AC-1、「[Ie] rated operational current」60 A (at <60 °C) at <= 440 V AC-1 は、コイルが AC/DC24〜60V で直流操作形 BD の旧形と同じ扱いにするため、また AC-1 だけの定格なので仕様欄に入れず note に書いた。「Motor power kW」の欄はデータシートに無い。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys Deca Advanced シリーズの4極（主接点 4 NO）の電磁接触器で、使用負荷種別はデータシートの Utilisation category で AC-1 だけ。定格使用電流は AC-1 で 60A（440V 以下。データシートの [Ie]）。AC-3 の定格使用電流と適用モータ容量（Motor power kW）はデータシートに無い。モータの開閉（AC-3）の定格ではないので、3極のモータ用接触器の代わりにしない。主回路はデータシートの Power circuit: EverLink BTR screw connectors、操作コイルは AC/DC24〜60V の AC/DC 両用。富士電機機器制御「生産終了品と代替品」の行（number 3616、Rep No. C21003）で LC1DT60ABD の代替機種として載る。値はシュナイダーのデータシートから取った。コイルは 24〜60V で、AC100V・AC200V の操作回路には使えない。接触器の候補は定格使用電流と適用モータ容量だけで比べ、コイル電圧・極数・使用負荷種別を見ないので、定格を仕様欄に入れると AC200V 機や3極の接触器の候補に並ぶ。そのため定格は note にだけ書き、直流操作形の旧形の後継として以外はほかの型式の候補に出ない。操作回路の電圧を確かめて手配する。"
+  },
+  {
+    "id": "SCHN-LC1D32MD",
+    "category": "contactor",
+    "maker": "シュナイダー",
+    "model": "LC1D32MD",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "coil": "DC220V",
+      "aux": {
+        "a": 1,
+        "b": 1
+      }
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/uk/en/product/LC1D32MD/",
+        "checkedAt": "2027-01-01",
+        "srcNote": "シュナイダーエレクトリックの製品ページ（https://www.se.com/uk/en/product/LC1D32MD/）と製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D32MD）。どちらにも生産終了の表示は無い（2027-01-01 に読んだ）。生産終了品 LC1D326MD の代替品としての出典は 富士電機機器制御 Rep No. C21003（2021年5月14日）「シュナイダーブランド開閉機器TeSysシリーズ 一部機種 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2021_MAY_C21003.pdf）の添付資料「■生産終了機種一覧」（PDF p.2）の行「TeSys Dシリーズ 電磁接触器｜本体｜32A、丸形圧着端子対応｜LC1D326MD｜LC1D32MD｜丸形圧着対応ではなく直接接続対応になります。」（2027-01-01 に PDF の本文で読んだ）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/uk/en/product/download-pdf/LC1D32MD",
+        "checkedAt": "2027-01-01",
+        "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D32MD、2027-01-01 に読んだ）の「[Uc] control circuit voltage」220 V DC を操作コイルに、「Auxiliary contact composition」1 NO + 1 NC を補助接点にした。「[Ie] rated operational current」の AC-3 32 A (at <60 °C) at <= 440 V AC は、直流操作形なので仕様欄に入れず note に書いた。「Motor power kW」の 7.5 kW at 220/230 V AC 50/60 Hz (AC-3) は、定格使用電流を持たせない型式なので仕様欄に入れず note に書いた。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys Deca Advanced シリーズの3極（主接点 3 NO）の電磁接触器、主回路はデータシートの Power circuit: screw clamp terminals（電線を直接締める形）、操作コイルは DC220V（データシートの [Uc]）。富士電機機器制御 Rep No. C21003（2021年5月14日）の添付資料（PDF p.2）で LC1D326MD の代替品として載る。資料の代替品の仕様の欄は「丸形圧着対応ではなく直接接続対応になります。」。値はシュナイダーのデータシートから取った。操作電源が直流（DC220V）の機種。定格使用電流は AC-3 で 32A（440V 以下。データシートの [Ie]）、AC-1 で 50A。適用モータ容量はデータシートで 220/230V・7.5kW（AC-3）。接触器の候補は定格使用電流と適用モータ容量だけで比べ、操作電源が直流かを見ないので、定格を仕様欄に入れると交流操作の接触器の候補に並ぶ。そのため定格は note にだけ書き、直流操作形の旧形の後継として以外はほかの型式の候補に出ない。データシートの 220/230V の値（依頼者の回答の 220/230V に当たる）は 200V 級として持たせることになったが（D120 追記56、2026-12-31）、この型式は定格使用電流を持たないので、容量だけを持たせると候補を容量で比べることになり（電流がどちらかに無い組は容量で比べる。D106）、交流操作の接触器の候補に並ぶ。そのため容量も note にだけ書く。"
+  },
+  {
     "id": "MIT-SDQ19",
     "category": "contactor",
     "maker": "三菱電機",

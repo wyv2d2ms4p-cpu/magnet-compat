@@ -38,7 +38,7 @@ import { fileURLToPath } from 'node:url';
 import { loadDevices, devicesOf, store } from '../src/core/store.mjs';
 import { getCategory, primarySpec, distinguishingSpec } from '../src/core/registry.mjs';
 import { computeCompatibles, withinWindow, rangeOverlap, isSeriesScope } from '../src/core/compat.mjs';
-import { num, normLoose } from '../src/core/util.mjs';
+import { num, normLoose, successorChain } from '../src/core/util.mjs';
 import { inverterMatchCount, servoSupplyPhases } from '../src/categories/drive.mjs';
 import '../src/categories/sensors.mjs';
 import { comparedQuantity } from '../src/categories/contactor.mjs';
@@ -2538,12 +2538,16 @@ const tcExcluded = tcReal.flatMap((m) => tcReal.filter((a) => rangeOnlyGate(a, m
  * 整定範囲の重なる クラス10A ⇔ クラス20 の組が外れるようになった：LRD313・LRD3136（9-13A）・LRD318・LRD3186（12-18A）と、
  * 重なる C17004 の型式との両方向で 96組（2026-12-29 に、登録の前後でクラスを見ない gate と比べて数えた）。
  * LRD01・LRD02・LRD05 系（0.1〜1A）は C17004 の型式（2.5A 以上）と範囲が重ならないので、もともと候補に出ない。
+ * 富士 C21003（2021年5月）でクラス10A の TeSys K 4件（LR7K0321・LR2K0321 が 10-14A、LR7K0322・LR2K0322 が 12-16A。
+ * シュナイダーのデータシートの値）を足し、外れる組が 96組増えた：10-14A の2件は C17004 の 9-13A の8件・12-18A の8件と、
+ * 12-16A の2件は 12-18A の8件と、どれも両方向で（2×16×2 + 2×8×2）。増えた組はすべて LR7K・LR2K を片側に持ち、
+ * 既存どうしの外れる組 96組は変わっていない（2027-01-01 に、登録の前後で外れる組を全部書き出して比べた）。
  * クラスの違う型式をまた登録して外れる組が変わったら、この検査が落ちるので、消えた組を数えて報告し、期待を直す。
  */
-const TC_EXCLUDED_PAIRS = 96;
+const TC_EXCLUDED_PAIRS = 192;
 const tcClassCount = (v) => tcReal.filter((d) => d.specs?.tripClass === v).length;
 check(`サーマルの実データでクラスを理由に候補から外れる組は ${TC_EXCLUDED_PAIRS} 組で、すべて両方がクラスを持ち、クラス10A ⇔ クラス20 の組（クラスを持つ ${tcReal.filter(hasClass).length} 件はクラス20 が ${tcClassCount('20')} 件・クラス10A が ${tcClassCount('10A')} 件。外れたのは ${tcExcluded.length} 組。D120 追記47）`,
-  tcClassCount('20') === 60 && tcClassCount('10A') === 10 && tcClassCount('20') + tcClassCount('10A') === tcReal.filter(hasClass).length
+  tcClassCount('20') === 60 && tcClassCount('10A') === 14 && tcClassCount('20') + tcClassCount('10A') === tcReal.filter(hasClass).length
     && tcExcluded.length === TC_EXCLUDED_PAIRS
     && tcExcluded.every(([m, a]) => hasClass(m) && hasClass(a) && new Set([m.specs.tripClass, a.specs.tripClass]).size === 2
       && [m.specs.tripClass, a.specs.tripClass].sort().join() === '10A,20'),
@@ -2573,6 +2577,45 @@ check(`サーマルの取付適合は、どちらかが取付先の接触器を�
 const tcSummaryRow = (model) => tcCat.summary(tcReal.find((d) => d.model === model)).find((r) => r.label === 'トリップクラス');
 check('確認画面のスペック欄の「トリップクラス」は、クラスを持つ型式だけに出る（LRD1508 は「クラス20」、クラスを持たない TH-T18 には行が無い。D122 11-2）',
   tcSummaryRow('LRD1508')?.value === 'クラス20' && tcSummaryRow('TH-T18') === undefined, JSON.stringify([tcSummaryRow('LRD1508'), tcSummaryRow('TH-T18')]));
+
+/* ---- シュナイダー 富士 Rep No. C21003 の1対1の11行（2027-01-01） ---- */
+
+/**
+ * C21003 の旧形11件（接触器8・サーマル3）は、候補の先頭に表の代替（後継）が出ること。接触器の8組は、旧形も代替も直流操作か
+ * コイル AC/DC24〜60V で定格を仕様欄に持たない（順番表56 の BD・BNE と同じ）ので、後継のほかに候補が無く、
+ * ほかの型式の候補にも出ないこと。定格を誰かが仕様欄に入れると、AC200V の3極機の候補に DC24V や4極 AC-1 の機種が並ぶ。
+ * サーマルの LR3D14L6 は C17004 の代替で、C21003 で生産終了になったので、LR3D15146A1 の後継の連鎖の終わりが LR3D14L になる。
+ */
+loadDevices([...magnets, ...thermals]);
+const C21003_PAIRS = [
+  ['contactor', 'LC1D40A6BD', 'LC1D40A6BNE'], ['contactor', 'LC1D40ABD', 'LC1D40ABNE'],
+  ['contactor', 'LC1D50A6BD', 'LC1D50A6BNE'], ['contactor', 'LC1D50ABD', 'LC1D50ABNE'],
+  ['contactor', 'LC1D65A6BD', 'LC1D65A6BNE'], ['contactor', 'LC1D65ABD', 'LC1D65ABNE'],
+  ['contactor', 'LC1DT60ABD', 'LC1DT60ABNE'], ['contactor', 'LC1D326MD', 'LC1D32MD'],
+  ['thermal', 'LR3D14L6', 'LR3D14L'], ['thermal', 'LR7K0321', 'LR2K0321'], ['thermal', 'LR7K0322', 'LR2K0322'],
+];
+const c21Model = (cat, model) => devicesOf(cat).find((d) => d.model === model);
+const c21Bad = C21003_PAIRS.filter(([catId, from, to]) => {
+  const m = c21Model(catId, from);
+  const cs = m ? computeCompatibles(m, getCategory(catId)) : [];
+  return !(m?.discontinued && cs[0]?.model === to && cs[0].isSuccessor && !c21Model(catId, to)?.discontinued);
+}).map(([, from, to]) => `${from}→${to}`);
+check(`富士 C21003 の旧形 ${C21003_PAIRS.length} 件は生産終了で、候補の先頭に表の代替が後継として出て、代替は発売中（接触器 8・サーマル 3。C17004 の代替だった LR3D14L6 を含む）`,
+  c21Bad.length === 0, c21Bad.join(' '));
+const c21Contactors = new Set(C21003_PAIRS.filter(([c]) => c === 'contactor').flatMap(([, f, t]) => [f, t]));
+const c21Own = C21003_PAIRS.filter(([c]) => c === 'contactor').map(([, from]) => computeCompatibles(c21Model('contactor', from), getCategory('contactor')).map((c) => c.model));
+const c21Leak = ['contactor', 'starter'].flatMap((catId) => devicesOf(catId).flatMap((m) => computeCompatibles(m, getCategory(catId))
+  .filter((c) => c21Contactors.has(c.model) && c.id !== m.successorId).map((c) => `${m.model} → ${c.model}`)));
+const c21AltCands = C21003_PAIRS.filter(([c]) => c === 'contactor').flatMap(([, , to]) => computeCompatibles(c21Model('contactor', to), getCategory('contactor')).map((c) => `${to} → ${c.model}`));
+check(`C21003 の接触器 ${c21Contactors.size} 件（直流操作 BD・MD、コイル AC/DC24〜60V の BNE、4極 AC-1 の LC1DT60A）は、旧形の候補が後継の1件だけで、代替に候補が無く、後継として以外はほかの接触器・電磁開閉器の候補に出ない（定格を仕様欄に持たない。順番表56・D120 追記56）`,
+  c21Own.length === 8 && c21Own.every((cs) => cs.length === 1) && c21Leak.length === 0 && c21AltCands.length === 0,
+  [...c21Leak, ...c21AltCands].slice(0, 5).join(' '));
+const l6Chain = successorChain(c21Model('thermal', 'LR3D15146A1'), store.byId).map((d) => d.model);
+check('C17004 の LR3D15146A1 の後継の連鎖は LR3D14L6 → LR3D14L（LR3D14L6 が C21003 で生産終了になったため。終わりは発売中の LR3D14L）',
+  l6Chain.join(' ') === 'LR3D14L6 LR3D14L', l6Chain.join(' → '));
+const lr7k = computeCompatibles(c21Model('thermal', 'LR7K0321'), getCategory('thermal'))[0];
+check('LR7K0321（1E）の後継 LR2K0321（2E）のカードの保護方式は「上がる」側で、欠相保護を失う注意を出さない（資料の「欠相保護付きになります」）',
+  lr7k?.model === 'LR2K0321' && lr7k.protectDiff?.level === 'up', JSON.stringify(lr7k?.protectDiff));
 
 console.log('');
 if (failures.length) {
