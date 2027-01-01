@@ -7197,7 +7197,7 @@
         "state": "verified",
         "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
         "checkedAt": "2026-12-27",
-        "srcNote": "富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の代替品の欄の行「LR3D14L 7-10 D09-D32用」（電線直接接続品・サーマルリレー（欠相保護なし））。生産中止品 LR3D1514A1 の代替品。"
+        "srcNote": "富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の代替品の欄の行「LR3D14L 7-10 D09-D32用」（電線直接接続品・サーマルリレー（欠相保護なし））。生産中止品 LR3D1514A1 の代替品。 生産終了品 LR3D14L6 の代替品としての出典は 富士電機機器制御 Rep No. C21003（2021年5月14日）「シュナイダーブランド開閉機器TeSysシリーズ 一部機種 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2021_MAY_C21003.pdf）の添付資料「■生産終了機種一覧」（PDF p.2）の行「TeSys Dシリーズ サーマルリレー｜本体｜Class 20(遅動)サーマルリレー 7-10A｜LR3D14L6｜LR3D14L｜丸形圧着対応ではなく直接接続対応になります。」（2027-01-01 に PDF の本文で読んだ）。"
       },
       "dims": {
         "state": "unverified"
@@ -7209,7 +7209,7 @@
         "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（7-10）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 1E（過負荷）は、同表の製品名称「サーマルリレー（欠相保護なし）」から。トリップクラス 20 は、同資料 添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の代替品の動作特性カーブの見出し「Class 20」。"
       }
     },
-    "note": "シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、電線直接接続品。出典は富士電機機器制御の資料（Rep No C17004 添付資料①）で、LR3D1514A1 の代替品として載る。値は同資料の表と動作特性カーブから取った（シュナイダーの資料では確かめていない）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+    "note": "シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、電線直接接続品。出典は富士電機機器制御の資料（Rep No C17004 添付資料①）で、LR3D1514A1 の代替品として載る。値は同資料の表と動作特性カーブから取った（シュナイダーの資料では確かめていない）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。富士電機機器制御 Rep No. C21003（2021年5月14日）の添付資料（PDF p.2）では、丸型圧着端子対応品 LR3D14L6 の代替品として載る（代替品の仕様の欄「丸形圧着対応ではなく直接接続対応になります。」）。"
   },
   {
     "id": "SCHN-LR3D16L",
@@ -8206,6 +8206,8 @@
     "maker": "シュナイダー",
     "model": "LR3D14L6",
     "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LR3D14L",
     "specs": {
       "protect": "1E",
       "setRangeA": {
@@ -8217,9 +8219,9 @@
     "evidence": {
       "model": {
         "state": "verified",
-        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf",
-        "checkedAt": "2026-12-27",
-        "srcNote": "富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の代替品の欄の行「LR3D14L6 7-10 D09-D32用」（丸型圧着端子対応品・サーマルリレー（欠相保護なし））。生産中止品 LR3D15146A1 の代替品。"
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2021_MAY_C21003.pdf",
+        "checkedAt": "2027-01-01",
+        "srcNote": "生産終了と代替：富士電機機器制御 Rep No. C21003（2021年5月14日）「シュナイダーブランド開閉機器TeSysシリーズ 一部機種 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2021_MAY_C21003.pdf）の添付資料「■生産終了機種一覧」（PDF p.2）の行「TeSys Dシリーズ サーマルリレー｜本体｜Class 20(遅動)サーマルリレー 7-10A｜LR3D14L6｜LR3D14L｜丸形圧着対応ではなく直接接続対応になります。」（2027-01-01 に PDF の本文で読んだ）。富士電機機器制御「生産終了品と代替品」の検索（2027-01-01 に JSON を読んだ）では、この形名は C21003 の行（number 3603 ほか）には無く、Rep No. の無い number 1535 の行「シュナイダーブランド 電磁接触器 一部生産終了」の形式の欄に載る。その行の代替機種は「-」、終了時期は「-」、発表時期は「-」、関連資料は無い（C21003 の代替品 LR3D14L・生産終了時期「即日」と違う）。 代替品として載った出典（2026-12-27 に読んだ）：富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf）の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」の代替品の欄の行「LR3D14L6 7-10 D09-D32用」（丸型圧着端子対応品・サーマルリレー（欠相保護なし））。生産中止品 LR3D15146A1 の代替品。"
       },
       "dims": {
         "state": "unverified"
@@ -8231,7 +8233,7 @@
         "srcNote": "整定電流調整範囲は、同表の「定格 (A)」の欄の値（7-10）。動作特性カーブの横軸が「x the setting current (Ir)」なので、この欄を整定電流の範囲と読んだ（欄の見出しは「定格 (A)」）。保護方式 1E（過負荷）は、同表の製品名称「サーマルリレー（欠相保護なし）」から。トリップクラス 20 は、同資料 添付資料① 2/2（PDF p.3）「２．特性及び外形比較」の代替品の動作特性カーブの見出し「Class 20」。"
       }
     },
-    "note": "シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、丸型圧着端子対応品。出典は富士電機機器制御の資料（Rep No C17004 添付資料①）で、LR3D15146A1 の代替品として載る。値は同資料の表と動作特性カーブから取った（シュナイダーの資料では確かめていない）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
+    "note": "富士電機機器制御 Rep No. C21003（2021年5月14日）「シュナイダーブランド開閉機器TeSysシリーズ 一部機種 生産終了のお知らせ」で生産終了：生産終了時期「即日」、ラストオーダ対応「実施いたしません。」、補用品は「補用品はございません。」、生産終了理由は「需要減少により、合理的・安定的な供給が困難となったため。」（同資料 p.1）。代替品は LR3D14L（同資料 p.2 の行。C17004 で LR3D1514A1 の代替品として載る電線直接接続品）。資料の代替品の仕様の欄は「丸形圧着対応ではなく直接接続対応になります。」。丸型圧着端子はそのまま使えない。端末処理を確かめる。C21003 の表の製品概要は「Class 20(遅動)サーマルリレー 7-10A」で、整定範囲・クラスは C17004 の値と同じ。検索の number 1535 の行（Rep No. の無い行）では、この形名の代替機種は「-」、終了時期は「-」（C21003 の代替品・時期と違う）。シュナイダーのデータシート（se.com の uk/en の download-pdf）は 2027-01-01 に取れなかった（404）ので、se.com の時期の表示は読んでいない。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護なし）、丸型圧着端子対応品。出典は富士電機機器制御の資料（Rep No C17004 添付資料①）で、LR3D15146A1 の代替品として載る。値は同資料の表と動作特性カーブから取った（シュナイダーの資料では確かめていない）。適用接触器は資料の表記で「D09-D32用」（取付先の接触器は登録していない）。"
   },
   {
     "id": "SCHN-LR3D16L6",
@@ -8951,5 +8953,141 @@
       }
     },
     "note": "シュナイダーブランド TeSys D（TeSys Deca）シリーズのサーマルリレー（クラス10A・欠相保護付）。富士電機機器制御 Rep No. C21001 で LRD3186 の代替品として載る。値はシュナイダーのデータシートから取った。主回路の端子は丸型圧着端子に対応しない（富士の資料の代替品の仕様の欄。データシートの Power circuit は EverLink BTR screw connectors）。旧形 LRD3186 の主回路は丸型圧着端子（そのデータシートの Power circuit: lugs-ring terminals）で、この型式の主回路は EverLink BTR screw connectors（データシートの記載は、電線を棒端子なし・棒端子付きで1本ずつ締める形だけで、丸型圧着端子の記載は無い）。丸型圧着端子はそのまま使えない。端末処理を確かめる。適用接触器は、データシートの Product compatibility で LC1D40A・LC1D50A・LC1D65A（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR7K0321",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR7K0321",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LR2K0321",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 10,
+        "max": 14
+      },
+      "tripClass": "10A"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2021_MAY_C21003.pdf",
+        "checkedAt": "2027-01-01",
+        "srcNote": "生産終了と代替：富士電機機器制御 Rep No. C21003（2021年5月14日）「シュナイダーブランド開閉機器TeSysシリーズ 一部機種 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2021_MAY_C21003.pdf）の添付資料「■生産終了機種一覧」（PDF p.2）の行「TeSys Kシリーズ サーマルリレー｜本体｜欠相保護なし1Eサーマルリレー 10-14A｜LR7K0321｜LR2K0321｜LR7K0321：欠相保護無し LR2K0321：欠相保護付きになります。」（2027-01-01 に PDF の本文で読んだ）。富士電機機器制御「生産終了品と代替品」の検索（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。2027-01-01 に JSON を読んだ）では、この形名は number 3603 の行（形式 LC1D326FE7,LC1D326MD,LP1K12105BD3,LR7K0321,LR7K0322｜代替機種 -｜Rep No. C21003）にまとめて載り、代替機種の欄は「-」。型式の実在と仕様は、シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LR7K0321）でも確かめた（データシートの表示は「Discontinued on: 10 Oct 2020」）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/uk/en/product/download-pdf/LR7K0321",
+        "checkedAt": "2027-01-01",
+        "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LR7K0321、2027-01-01 に読んだ）の「Thermal protection adjustment range」10…14 A を整定電流調整範囲に、「Thermal overload class」Class 10A conforming to IEC 60947-4-1 をトリップクラス 10A にした（資料の綴りのまま。クラス10 とは別の区分として扱う）。保護方式 1E は、同データシートの「Product or component type」Non differential thermal overload relay（欠相の動作の記載 Phase failure sensitivity が無い）と、富士の表の製品概要「欠相保護なし1Eサーマルリレー」から。富士の表の「10-14A」と整定範囲が一致する。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No. C21003（2021年5月14日）「シュナイダーブランド開閉機器TeSysシリーズ 一部機種 生産終了のお知らせ」で生産終了：生産終了時期「即日」、ラストオーダ対応「実施いたしません。」、補用品は「補用品はございません。」、生産終了理由は「需要減少により、合理的・安定的な供給が困難となったため。」（同資料 p.1）。シュナイダーのデータシート（se.com の uk/en）の表示は「Discontinued on: 10 Oct 2020」（富士の資料の時期と違う）。シュナイダーブランド TeSys K シリーズのサーマルリレー（クラス10A・欠相保護なし 1E）。出典は富士の資料で、代替品は LR2K0321（同資料 p.2 の行）。資料の代替品の仕様の欄は「LR7K0321：欠相保護無し LR2K0321：欠相保護付きになります。」。代替は欠相保護付き（2E）で、保護の方式が変わる。値はシュナイダーのデータシートから取った。適用接触器は、データシートの Product compatibility で LC1K・LP1K・LC7K・LP4K（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR7K0322",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR7K0322",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LR2K0322",
+    "specs": {
+      "protect": "1E",
+      "setRangeA": {
+        "min": 12,
+        "max": 16
+      },
+      "tripClass": "10A"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2021_MAY_C21003.pdf",
+        "checkedAt": "2027-01-01",
+        "srcNote": "生産終了と代替：富士電機機器制御 Rep No. C21003（2021年5月14日）「シュナイダーブランド開閉機器TeSysシリーズ 一部機種 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2021_MAY_C21003.pdf）の添付資料「■生産終了機種一覧」（PDF p.2）の行「TeSys Kシリーズ サーマルリレー｜本体｜欠相保護なし1Eサーマルリレー 12-16A｜LR7K0322｜LR2K0322｜LR7K0322：欠相保護無し LR2K0322：欠相保護付きになります。」（2027-01-01 に PDF の本文で読んだ）。富士電機機器制御「生産終了品と代替品」の検索（https://www.fujielectric.co.jp/fcs/search/?type=discontinue。2027-01-01 に JSON を読んだ）では、この形名は number 3603 の行（形式 LC1D326FE7,LC1D326MD,LP1K12105BD3,LR7K0321,LR7K0322｜代替機種 -｜Rep No. C21003）にまとめて載り、代替機種の欄は「-」。型式の実在と仕様は、シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LR7K0322）でも確かめた（データシートの表示は「Discontinued on: 10 Oct 2020」）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/uk/en/product/download-pdf/LR7K0322",
+        "checkedAt": "2027-01-01",
+        "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LR7K0322、2027-01-01 に読んだ）の「Thermal protection adjustment range」12…16 A を整定電流調整範囲に、「Thermal overload class」Class 10A conforming to IEC 60947-4-1 をトリップクラス 10A にした（資料の綴りのまま。クラス10 とは別の区分として扱う）。保護方式 1E は、同データシートの「Product or component type」Non differential thermal overload relay（欠相の動作の記載 Phase failure sensitivity が無い）と、富士の表の製品概要「欠相保護なし1Eサーマルリレー」から。富士の表の「12-16A」と整定範囲が一致する。"
+      }
+    },
+    "note": "富士電機機器制御 Rep No. C21003（2021年5月14日）「シュナイダーブランド開閉機器TeSysシリーズ 一部機種 生産終了のお知らせ」で生産終了：生産終了時期「即日」、ラストオーダ対応「実施いたしません。」、補用品は「補用品はございません。」、生産終了理由は「需要減少により、合理的・安定的な供給が困難となったため。」（同資料 p.1）。シュナイダーのデータシート（se.com の uk/en）の表示は「Discontinued on: 10 Oct 2020」（富士の資料の時期と違う）。シュナイダーブランド TeSys K シリーズのサーマルリレー（クラス10A・欠相保護なし 1E）。出典は富士の資料で、代替品は LR2K0322（同資料 p.2 の行）。資料の代替品の仕様の欄は「LR7K0322：欠相保護無し LR2K0322：欠相保護付きになります。」。代替は欠相保護付き（2E）で、保護の方式が変わる。値はシュナイダーのデータシートから取った。適用接触器は、データシートの Product compatibility で LC7K・LP1K・LC1K・LP4K（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR2K0321",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR2K0321",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 10,
+        "max": 14
+      },
+      "tripClass": "10A"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/uk/en/product/LR2K0321/",
+        "checkedAt": "2027-01-01",
+        "srcNote": "シュナイダーエレクトリックの製品ページ（https://www.se.com/uk/en/product/LR2K0321/）と製品データシート（https://www.se.com/uk/en/product/download-pdf/LR2K0321）。どちらにも生産終了の表示は無い（2027-01-01 に読んだ）。生産終了品 LR7K0321 の代替品としての出典は 富士電機機器制御 Rep No. C21003（2021年5月14日）「シュナイダーブランド開閉機器TeSysシリーズ 一部機種 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2021_MAY_C21003.pdf）の添付資料「■生産終了機種一覧」（PDF p.2）の行「TeSys Kシリーズ サーマルリレー｜本体｜欠相保護なし1Eサーマルリレー 10-14A｜LR7K0321｜LR2K0321｜LR7K0321：欠相保護無し LR2K0321：欠相保護付きになります。」（2027-01-01 に PDF の本文で読んだ）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/uk/en/product/download-pdf/LR2K0321",
+        "checkedAt": "2027-01-01",
+        "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LR2K0321、2027-01-01 に読んだ）の「Thermal protection adjustment range」10…14 A を整定電流調整範囲に、「Thermal overload class」Class 10A conforming to IEC 60947-4-1 をトリップクラス 10A にした（資料の綴りのまま。クラス10 とは別の区分として扱う）。保護方式 2E は、同データシートの「Product or component type」Differential thermal overload relay と「Phase failure sensitivity」Yes conforming to IEC 60947-4-1、富士の表の代替品の仕様の欄「LR2K0321：欠相保護付きになります。」から。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys K シリーズのサーマルリレー（クラス10A・欠相保護付 2E）。富士電機機器制御 Rep No. C21003（2021年5月14日）の添付資料（PDF p.2）で LR7K0321 の代替品として載る。資料の代替品の仕様の欄は「LR7K0321：欠相保護無し LR2K0321：欠相保護付きになります。」。値はシュナイダーのデータシートから取った。適用接触器は、データシートの Product compatibility で LC7K・LP4K・LC1K・LP1K（取付先の接触器は登録していない）。"
+  },
+  {
+    "id": "SCHN-LR2K0322",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LR2K0322",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 12,
+        "max": 16
+      },
+      "tripClass": "10A"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/uk/en/product/LR2K0322/",
+        "checkedAt": "2027-01-01",
+        "srcNote": "シュナイダーエレクトリックの製品ページ（https://www.se.com/uk/en/product/LR2K0322/）と製品データシート（https://www.se.com/uk/en/product/download-pdf/LR2K0322）。どちらにも生産終了の表示は無い（2027-01-01 に読んだ）。生産終了品 LR7K0322 の代替品としての出典は 富士電機機器制御 Rep No. C21003（2021年5月14日）「シュナイダーブランド開閉機器TeSysシリーズ 一部機種 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2021_MAY_C21003.pdf）の添付資料「■生産終了機種一覧」（PDF p.2）の行「TeSys Kシリーズ サーマルリレー｜本体｜欠相保護なし1Eサーマルリレー 12-16A｜LR7K0322｜LR2K0322｜LR7K0322：欠相保護無し LR2K0322：欠相保護付きになります。」（2027-01-01 に PDF の本文で読んだ）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/uk/en/product/download-pdf/LR2K0322",
+        "checkedAt": "2027-01-01",
+        "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LR2K0322、2027-01-01 に読んだ）の「Thermal protection adjustment range」12…16 A を整定電流調整範囲に、「Thermal overload class」Class 10A conforming to IEC 60947-4-1 をトリップクラス 10A にした（資料の綴りのまま。クラス10 とは別の区分として扱う）。保護方式 2E は、同データシートの「Product or component type」Differential thermal overload relay と「Phase failure sensitivity」Yes conforming to IEC 60947-4-1、富士の表の代替品の仕様の欄「LR2K0322：欠相保護付きになります。」から。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys K シリーズのサーマルリレー（クラス10A・欠相保護付 2E）。富士電機機器制御 Rep No. C21003（2021年5月14日）の添付資料（PDF p.2）で LR7K0322 の代替品として載る。資料の代替品の仕様の欄は「LR7K0322：欠相保護無し LR2K0322：欠相保護付きになります。」。値はシュナイダーのデータシートから取った。適用接触器は、データシートの Product compatibility で LP4K・LP1K・LC1K・LC7K（取付先の接触器は登録していない）。"
   }
 ]
