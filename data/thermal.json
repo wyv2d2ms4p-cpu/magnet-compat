@@ -7010,6 +7010,74 @@
     "note": "富士電機機器制御 Rep No C17004（2017年10月10日）で生産中止：生産中止時期は即日、ラストオーダ対応は実施しない（既に生産中止）、補用品は無い。シュナイダーブランド TeSys D シリーズの遅動形（クラス20）サーマルリレー（欠相保護付）、電線直接接続品で、出典は富士の資料。代替品は LRD21L（同資料 添付資料① 1/2 の行）。資料は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。適用接触器は資料の表記で「D18-D32用」（取付先の接触器は登録していない）。"
   },
   {
+    "id": "SCHN-LRD1522",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LRD1522",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "successorId": "SCHN-LRD22L",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 17,
+        "max": 25
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C26001.pdf",
+        "checkedAt": "2027-01-02",
+        "srcNote": "生産終了と代替：富士電機機器制御 Rep No. C26001（2026年4月10日）「【シュナイダーブランド】 TeSysシリーズ サーマルリレーLRD 一部機種 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C26001.pdf）の添付資料１「新旧形式比較表」（PDF p.2）の行「生産終了形式 LRD1522｜代替機種形式 LRD22L」（2027-01-02 に PDF の本文で読んだ）。表紙の形式欄は「LRD15■■ （■■：電流値コード） ： サーマルリレー本体」、シリーズ、名称は「TeSysシリーズ LRD15 (クラス20)」。この形名は 富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf） の添付資料① 1/2（PDF p.2）の表にも生産中止品「LRD1522 17-25」として載る。同資料の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」では、LRD1522（17-25）の行のセルが代替品の LRD22L（17-24）と LRD32L（23-32）の両方の行にまたがっていて、代替が読めなかった。型式の実在と仕様は、シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LRD1522）でも確かめた（データシートの表示は「Discontinued on: 1 Oct 2026」）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/uk/en/product/download-pdf/LRD1522",
+        "checkedAt": "2027-01-02",
+        "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LRD1522、2027-01-02 に読んだ）の「Thermal protection adjustment range」17…25 A を整定電流調整範囲に、「Thermal overload class」Class 20 conforming to IEC 60947-4-1 をトリップクラス 20 にした。保護方式 2E は、同データシートの「Product or component type」Differential thermal overload relay と「Phase failure sensitivity」Tripping current 130 % of Ir on two phase, the last one at 0（2相が整定電流の130%・残る1相が0 で動作する、という欠相の動作の記載）から読んだ。整定範囲は C17004 添付資料① 1/2 の「定格 (A)」の欄の 17-25 と一致する。"
+      }
+    },
+    "note": "生産終了の時期は資料によって違う。富士電機機器制御 Rep No C17004（2017年10月10日）では生産中止時期「即日」、ラストオーダ対応「既に生産中止となっておりますので、実施いたしません。」。富士電機機器制御 Rep No. C26001（2026年4月10日）では生産終了時期「2026年8月末」、ラストオーダ対応「2026年6月末」、補用品対応「補用品はございません」、生産終了理由「物量減少により生産維持が困難なため」。シュナイダーのデータシート（se.com の uk/en）の表示は「Discontinued on: 1 Oct 2026」。どれが正しいかは読み取れない。シュナイダーブランド TeSys D（TeSys Deca）シリーズの遅動形（クラス20）サーマルリレー（欠相保護付 2E）、電線直接接続品。出典は富士の資料で、代替機種は LRD22L（C26001 添付資料１ の行）。C17004 の表では、この行のセルが LRD22L 系と LRD32L 系の両方にまたがっていて代替が読めなかったが、C26001 の表は LRD1522 → LRD22L の1対1で書いている。代替の LRD22L の整定範囲は 17〜24A で、この型式の 17〜25A より上の端が 1A 狭い（どちらもデータシートの値）。24A を超える整定で使っているときは、代替で足りるか確かめる。値はシュナイダーのデータシートから取った。適用接触器は C17004 の表の表記で「D25, D32用」、データシートの Product compatibility で LC1D32・LC1D25（取付先の接触器は登録していない）。C17004 は新旧で「動作特性が異なりますので確認ください」と書いている（添付資料① 2/2 の動作特性カーブ）。"
+  },
+  {
+    "id": "SCHN-LRD22L",
+    "category": "thermal",
+    "maker": "シュナイダー",
+    "model": "LRD22L",
+    "modelStatus": "catalog-confirmed",
+    "specs": {
+      "protect": "2E",
+      "setRangeA": {
+        "min": 17,
+        "max": 24
+      },
+      "tripClass": "20"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/uk/en/product/download-pdf/LRD22L",
+        "checkedAt": "2027-01-02",
+        "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LRD22L）。生産終了の表示は無い（2027-01-02 に読んだ）。生産終了品 LRD1522 の代替機種としての出典は 富士電機機器制御 Rep No. C26001（2026年4月10日）「【シュナイダーブランド】 TeSysシリーズ サーマルリレーLRD 一部機種 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2026_APR_C26001.pdf）の添付資料１「新旧形式比較表」（PDF p.2）の行「生産終了形式 LRD1522｜代替機種形式 LRD22L」（2027-01-02 に PDF の本文で読んだ）。この形名は 富士電機機器制御 Rep No C17004（2017年10月10日）「【シュナイダーブランド】 TeSys Dシリーズ遅動形サーマルリレー 一部機種の生産中止のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2017_OCT_C17004.pdf） の添付資料① 1/2（PDF p.2）の代替品の欄にも「LRD22L 17-24 D25-D32用」として載る（同資料の添付資料①「遅動形サーマルリレーLRD15の生産中止形式一覧及び新旧比較」1/2（PDF p.2）「１．廃形形式と代替え形式」では、LRD1522（17-25）の行のセルが代替品の LRD22L（17-24）と LRD32L（23-32）の両方の行にまたがっていて、代替が読めなかった）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://www.se.com/uk/en/product/download-pdf/LRD22L",
+        "checkedAt": "2027-01-02",
+        "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LRD22L、2027-01-02 に読んだ）の「Thermal protection adjustment range」17…24 A を整定電流調整範囲に、「Thermal overload class」Class 20 conforming to IEC 60947-4-1 をトリップクラス 20 にした。保護方式 2E は、同データシートの「Product or component type」Differential thermal overload relay と「Phase failure sensitivity」Tripping current 130 % of Ir on two phase, the last one at 0（2相が整定電流の130%・残る1相が0 で動作する、という欠相の動作の記載）から読んだ。整定範囲は C17004 添付資料① 1/2 の代替品の「定格 (A)」の欄の 17-24 と一致する。"
+      }
+    },
+    "note": "シュナイダーブランド TeSys D（TeSys Deca）シリーズの遅動形（クラス20）サーマルリレー（欠相保護付 2E）。富士電機機器制御 Rep No. C26001（2026年4月10日）の添付資料１（PDF p.2）で LRD1522 の代替機種として載る（C17004 の表にも代替品の欄に載るが、どの生産中止品の代替かは読めなかった）。値はシュナイダーのデータシートから取った。適用接触器は、データシートの Product compatibility で LC1D38・LC1D25・LC1D32（C17004 の表の表記は「D25-D32用」。取付先の接触器は登録していない）。原産地は C26001 の表で「タイ」（生産終了品は「フランス」）。"
+  },
+  {
     "id": "SCHN-LRD1530",
     "category": "thermal",
     "maker": "シュナイダー",

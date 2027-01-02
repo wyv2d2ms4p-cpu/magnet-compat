@@ -21235,6 +21235,192 @@
     }
   },
   {
+    "id": "FUJI-SWN6C",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW-N6C",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "ケースカバー付の電磁開閉器（NEO SC シリーズ N6形）。富士電機機器制御 Rep No. C24014（2024年7月10日）「電磁接触器・開閉器 NEO SCシリーズ ケースカバー付（一部） 生産終了のお知らせ」で生産終了：生産終了時期 2024年12月末日、ラストオーダ対応 2024年9月末日、補用品は「補用品はございません。」、生産終了理由は「需要減少により、合理的・安定的な供給が困難となったため。」（同資料 p.1）。同資料の代替機種の欄は「当社製品での代替製品はございません。」で、代替機種が無い。資料の形式の欄は「電磁開閉器（ケースカバー付）： SW-N6C ～ N16C」の範囲書きで、この形式は範囲から作らず、富士の電磁開閉器総合カタログの表に1件ずつ載る形式として登録した（カタログの表は SW-N12C までで、N14・N16 のケースカバー付は載っていない）。定格はカタログの同じ表の値（AC-3, 200-240V：125A・30kW）。操作コイルの電圧・補助接点の構成・サーマルリレーの定格は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 125,
+      "ratedPowerKW": 30,
+      "enclosure": "ケースカバー付"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_JUL_C24014.pdf",
+        "checkedAt": "2027-01-02",
+        "srcNote": "生産終了：富士電機機器制御 Rep No. C24014（2024年7月10日）「電磁接触器・開閉器 NEO SCシリーズ ケースカバー付（一部） 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_JUL_C24014.pdf） p.1 の形式の欄「電磁開閉器（ケースカバー付）： SW-N6C ～ N16C」と代替機種の欄「当社製品での代替製品はございません。」（2027-01-02 に PDF の本文で読んだ）。形式の実在は 富士電機「電磁開閉器総合カタログ 03.新SC、NEO SCシリーズ 電磁接触器・開閉器」（資料ダウンロードのページ https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/36fd62cc-1ee2-445c-bb3d-dcbbbd4320ac、ファイル https://felib.fujielectric.co.jp/download/36fd62cc-1ee2-445c-bb3d-dcbbbd4320ac/?lang=ja。ダウンロードされるファイル名は 62C2-J-0020e_03、2027-01-02 にログインなしで取った）の「■標準形電磁開閉器（ケ−スカバ−付）●定格・形式・商品コード・価格（税抜き）・納期」の表（PDF p.11、ページ番号 3-11 (107)） の形式の欄の SW-N6C（商品コード SC1CBCAN-□22△◇、ケース材質 鋼鉄）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://felib.fujielectric.co.jp/download/36fd62cc-1ee2-445c-bb3d-dcbbbd4320ac/?lang=ja",
+        "checkedAt": "2027-01-02",
+        "srcNote": "富士電機「電磁開閉器総合カタログ 03.新SC、NEO SCシリーズ 電磁接触器・開閉器」（資料ダウンロードのページ https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/36fd62cc-1ee2-445c-bb3d-dcbbbd4320ac、ファイル https://felib.fujielectric.co.jp/download/36fd62cc-1ee2-445c-bb3d-dcbbbd4320ac/?lang=ja。ダウンロードされるファイル名は 62C2-J-0020e_03、2027-01-02 にログインなしで取った）の「■標準形電磁開閉器（ケ−スカバ−付）●定格・形式・商品コード・価格（税抜き）・納期」の表（PDF p.11、ページ番号 3-11 (107)） の SW-N6C の行：定格容量（三相かご形モータ AC-3, 200-240V）30kW、定格使用電流（AC-3, 200-240V）125A。表の注1「定格は，JIS C 8201-4-1およびJEM 1038規格に準拠した定格を示します。」。"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SWN7C",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW-N7C",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "ケースカバー付の電磁開閉器（NEO SC シリーズ N7形）。富士電機機器制御 Rep No. C24014（2024年7月10日）「電磁接触器・開閉器 NEO SCシリーズ ケースカバー付（一部） 生産終了のお知らせ」で生産終了：生産終了時期 2024年12月末日、ラストオーダ対応 2024年9月末日、補用品は「補用品はございません。」、生産終了理由は「需要減少により、合理的・安定的な供給が困難となったため。」（同資料 p.1）。同資料の代替機種の欄は「当社製品での代替製品はございません。」で、代替機種が無い。資料の形式の欄は「電磁開閉器（ケースカバー付）： SW-N6C ～ N16C」の範囲書きで、この形式は範囲から作らず、富士の電磁開閉器総合カタログの表に1件ずつ載る形式として登録した（カタログの表は SW-N12C までで、N14・N16 のケースカバー付は載っていない）。定格はカタログの同じ表の値（AC-3, 200-240V：152A・37kW）。操作コイルの電圧・補助接点の構成・サーマルリレーの定格は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 152,
+      "ratedPowerKW": 37,
+      "enclosure": "ケースカバー付"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_JUL_C24014.pdf",
+        "checkedAt": "2027-01-02",
+        "srcNote": "生産終了：富士電機機器制御 Rep No. C24014（2024年7月10日）「電磁接触器・開閉器 NEO SCシリーズ ケースカバー付（一部） 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_JUL_C24014.pdf） p.1 の形式の欄「電磁開閉器（ケースカバー付）： SW-N6C ～ N16C」と代替機種の欄「当社製品での代替製品はございません。」（2027-01-02 に PDF の本文で読んだ）。形式の実在は 富士電機「電磁開閉器総合カタログ 03.新SC、NEO SCシリーズ 電磁接触器・開閉器」（資料ダウンロードのページ https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/36fd62cc-1ee2-445c-bb3d-dcbbbd4320ac、ファイル https://felib.fujielectric.co.jp/download/36fd62cc-1ee2-445c-bb3d-dcbbbd4320ac/?lang=ja。ダウンロードされるファイル名は 62C2-J-0020e_03、2027-01-02 にログインなしで取った）の「■標準形電磁開閉器（ケ−スカバ−付）●定格・形式・商品コード・価格（税抜き）・納期」の表（PDF p.11、ページ番号 3-11 (107)） の形式の欄の SW-N7C（商品コード SC1FBCAN-□22△◇、ケース材質 鋼鉄）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://felib.fujielectric.co.jp/download/36fd62cc-1ee2-445c-bb3d-dcbbbd4320ac/?lang=ja",
+        "checkedAt": "2027-01-02",
+        "srcNote": "富士電機「電磁開閉器総合カタログ 03.新SC、NEO SCシリーズ 電磁接触器・開閉器」（資料ダウンロードのページ https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/36fd62cc-1ee2-445c-bb3d-dcbbbd4320ac、ファイル https://felib.fujielectric.co.jp/download/36fd62cc-1ee2-445c-bb3d-dcbbbd4320ac/?lang=ja。ダウンロードされるファイル名は 62C2-J-0020e_03、2027-01-02 にログインなしで取った）の「■標準形電磁開閉器（ケ−スカバ−付）●定格・形式・商品コード・価格（税抜き）・納期」の表（PDF p.11、ページ番号 3-11 (107)） の SW-N7C の行：定格容量（三相かご形モータ AC-3, 200-240V）37kW、定格使用電流（AC-3, 200-240V）152A。表の注1「定格は，JIS C 8201-4-1およびJEM 1038規格に準拠した定格を示します。」。"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SWN8C",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW-N8C",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "ケースカバー付の電磁開閉器（NEO SC シリーズ N8形）。富士電機機器制御 Rep No. C24014（2024年7月10日）「電磁接触器・開閉器 NEO SCシリーズ ケースカバー付（一部） 生産終了のお知らせ」で生産終了：生産終了時期 2024年12月末日、ラストオーダ対応 2024年9月末日、補用品は「補用品はございません。」、生産終了理由は「需要減少により、合理的・安定的な供給が困難となったため。」（同資料 p.1）。同資料の代替機種の欄は「当社製品での代替製品はございません。」で、代替機種が無い。資料の形式の欄は「電磁開閉器（ケースカバー付）： SW-N6C ～ N16C」の範囲書きで、この形式は範囲から作らず、富士の電磁開閉器総合カタログの表に1件ずつ載る形式として登録した（カタログの表は SW-N12C までで、N14・N16 のケースカバー付は載っていない）。定格はカタログの同じ表の値（AC-3, 200-240V：180A・45kW）。操作コイルの電圧・補助接点の構成・サーマルリレーの定格は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 180,
+      "ratedPowerKW": 45,
+      "enclosure": "ケースカバー付"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_JUL_C24014.pdf",
+        "checkedAt": "2027-01-02",
+        "srcNote": "生産終了：富士電機機器制御 Rep No. C24014（2024年7月10日）「電磁接触器・開閉器 NEO SCシリーズ ケースカバー付（一部） 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_JUL_C24014.pdf） p.1 の形式の欄「電磁開閉器（ケースカバー付）： SW-N6C ～ N16C」と代替機種の欄「当社製品での代替製品はございません。」（2027-01-02 に PDF の本文で読んだ）。形式の実在は 富士電機「電磁開閉器総合カタログ 03.新SC、NEO SCシリーズ 電磁接触器・開閉器」（資料ダウンロードのページ https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/36fd62cc-1ee2-445c-bb3d-dcbbbd4320ac、ファイル https://felib.fujielectric.co.jp/download/36fd62cc-1ee2-445c-bb3d-dcbbbd4320ac/?lang=ja。ダウンロードされるファイル名は 62C2-J-0020e_03、2027-01-02 にログインなしで取った）の「■標準形電磁開閉器（ケ−スカバ−付）●定格・形式・商品コード・価格（税抜き）・納期」の表（PDF p.11、ページ番号 3-11 (107)） の形式の欄の SW-N8C（商品コード SC1JBCAN-□22△◇、ケース材質 鋼鉄）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://felib.fujielectric.co.jp/download/36fd62cc-1ee2-445c-bb3d-dcbbbd4320ac/?lang=ja",
+        "checkedAt": "2027-01-02",
+        "srcNote": "富士電機「電磁開閉器総合カタログ 03.新SC、NEO SCシリーズ 電磁接触器・開閉器」（資料ダウンロードのページ https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/36fd62cc-1ee2-445c-bb3d-dcbbbd4320ac、ファイル https://felib.fujielectric.co.jp/download/36fd62cc-1ee2-445c-bb3d-dcbbbd4320ac/?lang=ja。ダウンロードされるファイル名は 62C2-J-0020e_03、2027-01-02 にログインなしで取った）の「■標準形電磁開閉器（ケ−スカバ−付）●定格・形式・商品コード・価格（税抜き）・納期」の表（PDF p.11、ページ番号 3-11 (107)） の SW-N8C の行：定格容量（三相かご形モータ AC-3, 200-240V）45kW、定格使用電流（AC-3, 200-240V）180A。表の注1「定格は，JIS C 8201-4-1およびJEM 1038規格に準拠した定格を示します。」。"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SWN10C",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW-N10C",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "ケースカバー付の電磁開閉器（NEO SC シリーズ N10形）。富士電機機器制御 Rep No. C24014（2024年7月10日）「電磁接触器・開閉器 NEO SCシリーズ ケースカバー付（一部） 生産終了のお知らせ」で生産終了：生産終了時期 2024年12月末日、ラストオーダ対応 2024年9月末日、補用品は「補用品はございません。」、生産終了理由は「需要減少により、合理的・安定的な供給が困難となったため。」（同資料 p.1）。同資料の代替機種の欄は「当社製品での代替製品はございません。」で、代替機種が無い。資料の形式の欄は「電磁開閉器（ケースカバー付）： SW-N6C ～ N16C」の範囲書きで、この形式は範囲から作らず、富士の電磁開閉器総合カタログの表に1件ずつ載る形式として登録した（カタログの表は SW-N12C までで、N14・N16 のケースカバー付は載っていない）。定格はカタログの同じ表の値（AC-3, 200-240V：220A・55kW）。操作コイルの電圧・補助接点の構成・サーマルリレーの定格は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 220,
+      "ratedPowerKW": 55,
+      "enclosure": "ケースカバー付"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_JUL_C24014.pdf",
+        "checkedAt": "2027-01-02",
+        "srcNote": "生産終了：富士電機機器制御 Rep No. C24014（2024年7月10日）「電磁接触器・開閉器 NEO SCシリーズ ケースカバー付（一部） 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_JUL_C24014.pdf） p.1 の形式の欄「電磁開閉器（ケースカバー付）： SW-N6C ～ N16C」と代替機種の欄「当社製品での代替製品はございません。」（2027-01-02 に PDF の本文で読んだ）。形式の実在は 富士電機「電磁開閉器総合カタログ 03.新SC、NEO SCシリーズ 電磁接触器・開閉器」（資料ダウンロードのページ https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/36fd62cc-1ee2-445c-bb3d-dcbbbd4320ac、ファイル https://felib.fujielectric.co.jp/download/36fd62cc-1ee2-445c-bb3d-dcbbbd4320ac/?lang=ja。ダウンロードされるファイル名は 62C2-J-0020e_03、2027-01-02 にログインなしで取った）の「■標準形電磁開閉器（ケ−スカバ−付）●定格・形式・商品コード・価格（税抜き）・納期」の表（PDF p.11、ページ番号 3-11 (107)） の形式の欄の SW-N10C（商品コード SC2CBCAN-□22△◇、ケース材質 鋼鉄）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://felib.fujielectric.co.jp/download/36fd62cc-1ee2-445c-bb3d-dcbbbd4320ac/?lang=ja",
+        "checkedAt": "2027-01-02",
+        "srcNote": "富士電機「電磁開閉器総合カタログ 03.新SC、NEO SCシリーズ 電磁接触器・開閉器」（資料ダウンロードのページ https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/36fd62cc-1ee2-445c-bb3d-dcbbbd4320ac、ファイル https://felib.fujielectric.co.jp/download/36fd62cc-1ee2-445c-bb3d-dcbbbd4320ac/?lang=ja。ダウンロードされるファイル名は 62C2-J-0020e_03、2027-01-02 にログインなしで取った）の「■標準形電磁開閉器（ケ−スカバ−付）●定格・形式・商品コード・価格（税抜き）・納期」の表（PDF p.11、ページ番号 3-11 (107)） の SW-N10C の行：定格容量（三相かご形モータ AC-3, 200-240V）55kW、定格使用電流（AC-3, 200-240V）220A。表の注1「定格は，JIS C 8201-4-1およびJEM 1038規格に準拠した定格を示します。」。"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SWN11C",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW-N11C",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "ケースカバー付の電磁開閉器（NEO SC シリーズ N11形）。富士電機機器制御 Rep No. C24014（2024年7月10日）「電磁接触器・開閉器 NEO SCシリーズ ケースカバー付（一部） 生産終了のお知らせ」で生産終了：生産終了時期 2024年12月末日、ラストオーダ対応 2024年9月末日、補用品は「補用品はございません。」、生産終了理由は「需要減少により、合理的・安定的な供給が困難となったため。」（同資料 p.1）。同資料の代替機種の欄は「当社製品での代替製品はございません。」で、代替機種が無い。資料の形式の欄は「電磁開閉器（ケースカバー付）： SW-N6C ～ N16C」の範囲書きで、この形式は範囲から作らず、富士の電磁開閉器総合カタログの表に1件ずつ載る形式として登録した（カタログの表は SW-N12C までで、N14・N16 のケースカバー付は載っていない）。定格はカタログの同じ表の値（AC-3, 200-240V：300A・75kW）。操作コイルの電圧・補助接点の構成・サーマルリレーの定格は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 300,
+      "ratedPowerKW": 75,
+      "enclosure": "ケースカバー付"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_JUL_C24014.pdf",
+        "checkedAt": "2027-01-02",
+        "srcNote": "生産終了：富士電機機器制御 Rep No. C24014（2024年7月10日）「電磁接触器・開閉器 NEO SCシリーズ ケースカバー付（一部） 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_JUL_C24014.pdf） p.1 の形式の欄「電磁開閉器（ケースカバー付）： SW-N6C ～ N16C」と代替機種の欄「当社製品での代替製品はございません。」（2027-01-02 に PDF の本文で読んだ）。形式の実在は 富士電機「電磁開閉器総合カタログ 03.新SC、NEO SCシリーズ 電磁接触器・開閉器」（資料ダウンロードのページ https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/36fd62cc-1ee2-445c-bb3d-dcbbbd4320ac、ファイル https://felib.fujielectric.co.jp/download/36fd62cc-1ee2-445c-bb3d-dcbbbd4320ac/?lang=ja。ダウンロードされるファイル名は 62C2-J-0020e_03、2027-01-02 にログインなしで取った）の「■標準形電磁開閉器（ケ−スカバ−付）●定格・形式・商品コード・価格（税抜き）・納期」の表（PDF p.11、ページ番号 3-11 (107)） の形式の欄の SW-N11C（商品コード SC3ABCAN-□22△◇、ケース材質 鋼鉄）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://felib.fujielectric.co.jp/download/36fd62cc-1ee2-445c-bb3d-dcbbbd4320ac/?lang=ja",
+        "checkedAt": "2027-01-02",
+        "srcNote": "富士電機「電磁開閉器総合カタログ 03.新SC、NEO SCシリーズ 電磁接触器・開閉器」（資料ダウンロードのページ https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/36fd62cc-1ee2-445c-bb3d-dcbbbd4320ac、ファイル https://felib.fujielectric.co.jp/download/36fd62cc-1ee2-445c-bb3d-dcbbbd4320ac/?lang=ja。ダウンロードされるファイル名は 62C2-J-0020e_03、2027-01-02 にログインなしで取った）の「■標準形電磁開閉器（ケ−スカバ−付）●定格・形式・商品コード・価格（税抜き）・納期」の表（PDF p.11、ページ番号 3-11 (107)） の SW-N11C の行：定格容量（三相かご形モータ AC-3, 200-240V）75kW、定格使用電流（AC-3, 200-240V）300A。表の注1「定格は，JIS C 8201-4-1およびJEM 1038規格に準拠した定格を示します。」。"
+      }
+    }
+  },
+  {
+    "id": "FUJI-SWN12C",
+    "category": "starter",
+    "maker": "富士電機",
+    "model": "SW-N12C",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "ケースカバー付の電磁開閉器（NEO SC シリーズ N12形）。富士電機機器制御 Rep No. C24014（2024年7月10日）「電磁接触器・開閉器 NEO SCシリーズ ケースカバー付（一部） 生産終了のお知らせ」で生産終了：生産終了時期 2024年12月末日、ラストオーダ対応 2024年9月末日、補用品は「補用品はございません。」、生産終了理由は「需要減少により、合理的・安定的な供給が困難となったため。」（同資料 p.1）。同資料の代替機種の欄は「当社製品での代替製品はございません。」で、代替機種が無い。資料の形式の欄は「電磁開閉器（ケースカバー付）： SW-N6C ～ N16C」の範囲書きで、この形式は範囲から作らず、富士の電磁開閉器総合カタログの表に1件ずつ載る形式として登録した（カタログの表は SW-N12C までで、N14・N16 のケースカバー付は載っていない）。定格はカタログの同じ表の値（AC-3, 200-240V：400A・110kW）。操作コイルの電圧・補助接点の構成・サーマルリレーの定格は、選んで発注するものなので登録していない。外形・取付寸法は登録していない。",
+    "specs": {
+      "ratedCurrentA": 400,
+      "ratedPowerKW": 110,
+      "enclosure": "ケースカバー付"
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_JUL_C24014.pdf",
+        "checkedAt": "2027-01-02",
+        "srcNote": "生産終了：富士電機機器制御 Rep No. C24014（2024年7月10日）「電磁接触器・開閉器 NEO SCシリーズ ケースカバー付（一部） 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2024_JUL_C24014.pdf） p.1 の形式の欄「電磁開閉器（ケースカバー付）： SW-N6C ～ N16C」と代替機種の欄「当社製品での代替製品はございません。」（2027-01-02 に PDF の本文で読んだ）。形式の実在は 富士電機「電磁開閉器総合カタログ 03.新SC、NEO SCシリーズ 電磁接触器・開閉器」（資料ダウンロードのページ https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/36fd62cc-1ee2-445c-bb3d-dcbbbd4320ac、ファイル https://felib.fujielectric.co.jp/download/36fd62cc-1ee2-445c-bb3d-dcbbbd4320ac/?lang=ja。ダウンロードされるファイル名は 62C2-J-0020e_03、2027-01-02 にログインなしで取った）の「■標準形電磁開閉器（ケ−スカバ−付）●定格・形式・商品コード・価格（税抜き）・納期」の表（PDF p.11、ページ番号 3-11 (107)） の形式の欄の SW-N12C（商品コード SC4ABCAN-□22△◇、ケース材質 鋼鉄）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://felib.fujielectric.co.jp/download/36fd62cc-1ee2-445c-bb3d-dcbbbd4320ac/?lang=ja",
+        "checkedAt": "2027-01-02",
+        "srcNote": "富士電機「電磁開閉器総合カタログ 03.新SC、NEO SCシリーズ 電磁接触器・開閉器」（資料ダウンロードのページ https://felib.fujielectric.co.jp/ja/M10006/M20016/document_detail/36fd62cc-1ee2-445c-bb3d-dcbbbd4320ac、ファイル https://felib.fujielectric.co.jp/download/36fd62cc-1ee2-445c-bb3d-dcbbbd4320ac/?lang=ja。ダウンロードされるファイル名は 62C2-J-0020e_03、2027-01-02 にログインなしで取った）の「■標準形電磁開閉器（ケ−スカバ−付）●定格・形式・商品コード・価格（税抜き）・納期」の表（PDF p.11、ページ番号 3-11 (107)） の SW-N12C の行：定格容量（三相かご形モータ AC-3, 200-240V）110kW、定格使用電流（AC-3, 200-240V）400A。表の注1「定格は，JIS C 8201-4-1およびJEM 1038規格に準拠した定格を示します。」。"
+      }
+    }
+  },
+  {
     "id": "FUJI-SW03P",
     "category": "starter",
     "maker": "富士電機",

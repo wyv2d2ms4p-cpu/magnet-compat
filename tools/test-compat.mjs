@@ -2697,12 +2697,15 @@ const tcExcluded = tcReal.flatMap((m) => tcReal.filter((a) => rangeOnlyGate(a, m
  * シュナイダーのデータシートの値）を足し、外れる組が 96組増えた：10-14A の2件は C17004 の 9-13A の8件・12-18A の8件と、
  * 12-16A の2件は 12-18A の8件と、どれも両方向で（2×16×2 + 2×8×2）。増えた組はすべて LR7K・LR2K を片側に持ち、
  * 既存どうしの外れる組 96組は変わっていない（2027-01-01 に、登録の前後で外れる組を全部書き出して比べた）。
+ * 富士 C26001（2026年4月）でクラス20 の LRD1522（17-25A）・LRD22L（17-24A）を足し、クラス20 は 60 → 62 件になった。外れる組は
+ * 192組のまま：範囲の重なる クラス10A の LRD318・LRD3186（12-18A）とは重なり率がしきい値に届かず、もともと候補の組にならない
+ * （2027-01-02 に、登録の前後でこの検査の外れた組の数を比べた）。
  * クラスの違う型式をまた登録して外れる組が変わったら、この検査が落ちるので、消えた組を数えて報告し、期待を直す。
  */
 const TC_EXCLUDED_PAIRS = 192;
 const tcClassCount = (v) => tcReal.filter((d) => d.specs?.tripClass === v).length;
 check(`サーマルの実データでクラスを理由に候補から外れる組は ${TC_EXCLUDED_PAIRS} 組で、すべて両方がクラスを持ち、クラス10A ⇔ クラス20 の組（クラスを持つ ${tcReal.filter(hasClass).length} 件はクラス20 が ${tcClassCount('20')} 件・クラス10A が ${tcClassCount('10A')} 件。外れたのは ${tcExcluded.length} 組。D120 追記47）`,
-  tcClassCount('20') === 60 && tcClassCount('10A') === 14 && tcClassCount('20') + tcClassCount('10A') === tcReal.filter(hasClass).length
+  tcClassCount('20') === 62 && tcClassCount('10A') === 14 && tcClassCount('20') + tcClassCount('10A') === tcReal.filter(hasClass).length
     && tcExcluded.length === TC_EXCLUDED_PAIRS
     && tcExcluded.every(([m, a]) => hasClass(m) && hasClass(a) && new Set([m.specs.tripClass, a.specs.tripClass]).size === 2
       && [m.specs.tripClass, a.specs.tripClass].sort().join() === '10A,20'),
