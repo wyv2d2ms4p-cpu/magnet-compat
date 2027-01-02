@@ -26431,7 +26431,7 @@
         "state": "verified",
         "srcUrl": "https://www.fujielectric.co.jp/fcs/pdf/discontinue/2023_DEC_C23027.pdf",
         "checkedAt": "2027-01-02",
-        "srcNote": "生産終了と代替：富士電機機器制御 Rep No. C23027（2023年12月13日）「シュナイダーブランド開閉機器TeSys・EOCRシリーズ 一部機種 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2023_DEC_C23027.pdf）の添付資料①「■生産終了機種一覧」（PDF p.2）の行「TeSys Dシリーズ電磁接触器｜3Pｺﾝﾀｸﾀ(丸型圧着端子対応品)｜LC1D50A6K7｜LC1D50AK7」（代替品の仕様の欄は空欄）（2027-01-02 に PDF の本文で読んだ）。型式の実在と仕様は、シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D50A6K7）でも確かめた（データシートの表示は「Discontinued on: 1 Apr 2024」）。"
+        "srcNote": "生産終了と代替：富士電機機器制御 Rep No. C23027（2023年12月13日）「シュナイダーブランド開閉機器TeSys・EOCRシリーズ 一部機種 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2023_DEC_C23027.pdf）の添付資料①「■生産終了機種一覧」（PDF p.2）の行「TeSys Dシリーズ電磁接触器｜3Pｺﾝﾀｸﾀ(丸型圧着端子対応品)｜LC1D50A6K7｜LC1D50AK7」（代替品の仕様の欄は、LC1D326Q7・LC1D50A6K7・LC1D50A6L7・LC1D65A6L7 の4行で1つに結合された欄で「丸型圧着端子が使用できません。Y端子・電線直接又はフェルール端子用となります。」）（2027-01-02 に PDF の本文で読んだ）。型式の実在と仕様は、シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D50A6K7）でも確かめた（データシートの表示は「Discontinued on: 1 Apr 2024」）。"
       },
       "dims": {
         "state": "unverified"
@@ -26443,7 +26443,7 @@
         "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D50A6K7、2027-01-02 に読んだ）の「[Uc] control circuit voltage」100 V AC 50/60 Hz を操作コイルに、「Auxiliary contact composition」1 NO + 1 NC を補助接点にした。「[Ie] rated operational current」の AC-3 50 A at <= 440 V AC を定格使用電流にした。「Motor power kW」の 15 kW at 220...230 V AC 50/60 Hz (AC-3) を適用モータ容量にした。データシートの 220/230V の値（依頼者の回答の 220/230V に当たる）を、ほかのメーカーの登録の 200V 級の容量として持たせた（D120 追記56、2026-12-31）。"
       }
     },
-    "note": "富士電機機器制御 Rep No. C23027（2023年12月13日）「シュナイダーブランド開閉機器TeSys・EOCRシリーズ 一部機種 生産終了のお知らせ」で生産終了：生産終了時期「2023年12月末日」、ラストオーダ対応「なし」、補用品は「補用品はございません。」、生産終了理由は「需要減少により、合理的・安定的な供給が困難となったため。」（同資料 p.1）。シュナイダーのデータシート（se.com の uk/en）の表示は「Discontinued on: 1 Apr 2024」（富士の資料の時期と違う）。シュナイダーブランド TeSys D（TeSys Deca）シリーズの3極（主接点 3 NO）の電磁接触器、主回路はデータシートの Power circuit: lugs-ring terminals（丸型圧着端子）、操作コイルは AC100V（データシートの [Uc]）。出典は富士の資料で、代替品は LC1D50AK7（同資料 PDF p.2 の行）。資料の代替品の仕様の欄は空欄。値はシュナイダーのデータシートから取った。主回路の端子の表記は、この型式のデータシートが lugs-ring terminals、代替のデータシートが EverLink BTR screw connectors で違う。丸型圧着端子はそのまま使えない。端末処理を確かめる。適用モータ容量 15kW は、データシートの 220/230V（AC-3）の値（依頼者の回答の 220/230V に当たる）を 200V 級として持たせた（D120 追記56、2026-12-31）。富士の資料に新旧の外形の比較は無い。取付・配線・盤内の寸法を確かめる。"
+    "note": "富士電機機器制御 Rep No. C23027（2023年12月13日）「シュナイダーブランド開閉機器TeSys・EOCRシリーズ 一部機種 生産終了のお知らせ」で生産終了：生産終了時期「2023年12月末日」、ラストオーダ対応「なし」、補用品は「補用品はございません。」、生産終了理由は「需要減少により、合理的・安定的な供給が困難となったため。」（同資料 p.1）。シュナイダーのデータシート（se.com の uk/en）の表示は「Discontinued on: 1 Apr 2024」（富士の資料の時期と違う）。シュナイダーブランド TeSys D（TeSys Deca）シリーズの3極（主接点 3 NO）の電磁接触器、主回路はデータシートの Power circuit: lugs-ring terminals（丸型圧着端子）、操作コイルは AC100V（データシートの [Uc]）。出典は富士の資料で、代替品は LC1D50AK7（同資料 PDF p.2 の行）。資料の代替品の仕様の欄は、LC1D326Q7 の行と結合された欄（LC1D326Q7・LC1D50A6K7・LC1D50A6L7・LC1D65A6L7 の4行で1つ）で「丸型圧着端子が使用できません。Y端子・電線直接又はフェルール端子用となります。」。旧形は丸型圧着端子形（データシートの Power circuit: lugs-ring terminals）。値はシュナイダーのデータシートから取った。主回路の端子の表記は、この型式のデータシートが lugs-ring terminals、代替のデータシートが EverLink BTR screw connectors で違う。丸型圧着端子はそのまま使えない。端末処理を確かめる。適用モータ容量 15kW は、データシートの 220/230V（AC-3）の値（依頼者の回答の 220/230V に当たる）を 200V 級として持たせた（D120 追記56、2026-12-31）。富士の資料に新旧の外形の比較は無い。取付・配線・盤内の寸法を確かめる。"
   },
   {
     "id": "SCHN-LC1D50AK7",
@@ -26465,7 +26465,7 @@
         "state": "verified",
         "srcUrl": "https://www.se.com/uk/en/product/download-pdf/LC1D50AK7",
         "checkedAt": "2027-01-02",
-        "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D50AK7）。生産終了の表示は無い（2027-01-02 に読んだ）。生産終了品 LC1D50A6K7 の代替品としての出典は 富士電機機器制御 Rep No. C23027（2023年12月13日）「シュナイダーブランド開閉機器TeSys・EOCRシリーズ 一部機種 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2023_DEC_C23027.pdf）の添付資料①「■生産終了機種一覧」（PDF p.2）の行「TeSys Dシリーズ電磁接触器｜3Pｺﾝﾀｸﾀ(丸型圧着端子対応品)｜LC1D50A6K7｜LC1D50AK7」（代替品の仕様の欄は空欄）（2027-01-02 に PDF の本文で読んだ）。"
+        "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D50AK7）。生産終了の表示は無い（2027-01-02 に読んだ）。生産終了品 LC1D50A6K7 の代替品としての出典は 富士電機機器制御 Rep No. C23027（2023年12月13日）「シュナイダーブランド開閉機器TeSys・EOCRシリーズ 一部機種 生産終了のお知らせ」（https://www.fujielectric.co.jp/fcs/pdf/discontinue/2023_DEC_C23027.pdf）の添付資料①「■生産終了機種一覧」（PDF p.2）の行「TeSys Dシリーズ電磁接触器｜3Pｺﾝﾀｸﾀ(丸型圧着端子対応品)｜LC1D50A6K7｜LC1D50AK7」（代替品の仕様の欄は、LC1D326Q7・LC1D50A6K7・LC1D50A6L7・LC1D65A6L7 の4行で1つに結合された欄で「丸型圧着端子が使用できません。Y端子・電線直接又はフェルール端子用となります。」）（2027-01-02 に PDF の本文で読んだ）。"
       },
       "dims": {
         "state": "unverified"
@@ -26477,7 +26477,7 @@
         "srcNote": "シュナイダーエレクトリックの製品データシート（https://www.se.com/uk/en/product/download-pdf/LC1D50AK7、2027-01-02 に読んだ）の「[Uc] control circuit voltage」100 V AC 50/60 Hz を操作コイルに、「Auxiliary contact composition」1 NO + 1 NC を補助接点にした。「[Ie] rated operational current」の AC-3 50 A at <= 440 V AC を定格使用電流にした。「Motor power kW」の 15 kW at 220/230 V AC 50/60 Hz (AC-3) を適用モータ容量にした。データシートの 220/230V の値（依頼者の回答の 220/230V に当たる）を、ほかのメーカーの登録の 200V 級の容量として持たせた（D120 追記56、2026-12-31）。"
       }
     },
-    "note": "シュナイダーブランド TeSys D（TeSys Deca Advanced）シリーズの3極（主接点 3 NO）の電磁接触器、主回路はデータシートの Power circuit: EverLink BTR screw connectors（電線を直接締める形）、操作コイルは AC100V（データシートの [Uc]）。富士電機機器制御 Rep No. C23027（2023年12月13日）の添付資料①「■生産終了機種一覧」（PDF p.2）で LC1D50A6K7 の代替品として載る。値はシュナイダーのデータシートから取った。適用モータ容量 15kW は、データシートの 220/230V（AC-3）の値（依頼者の回答の 220/230V に当たる）を 200V 級として持たせた（D120 追記56、2026-12-31）。"
+    "note": "シュナイダーブランド TeSys D（TeSys Deca Advanced）シリーズの3極（主接点 3 NO）の電磁接触器、主回路はデータシートの Power circuit: EverLink BTR screw connectors（電線を直接締める形）、操作コイルは AC100V（データシートの [Uc]）。富士電機機器制御 Rep No. C23027（2023年12月13日）の添付資料①「■生産終了機種一覧」（PDF p.2）で LC1D50A6K7 の代替品として載る。資料の代替品の仕様の欄は、LC1D326Q7 の行と結合された欄で「丸型圧着端子が使用できません。Y端子・電線直接又はフェルール端子用となります。」。値はシュナイダーのデータシートから取った。適用モータ容量 15kW は、データシートの 220/230V（AC-3）の値（依頼者の回答の 220/230V に当たる）を 200V 級として持たせた（D120 追記56、2026-12-31）。"
   },
   {
     "id": "SCHN-LP1K06106BD",

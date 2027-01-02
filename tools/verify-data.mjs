@@ -1841,9 +1841,9 @@ check(`シュナイダー TeSys D 遅動形サーマル LRD15 の富士 Rep No. 
     if (!r.evidence?.model?.srcNote?.includes('C26001') || !r.note?.includes('C26001')) fail(`${r.id}: 出典の富士の資料（C26001）が evidence と note に無い`);
     if (!!r.discontinued !== (model === 'LRD1522')) fail(`${r.id}: 生産終了の印が表と違う`);
   }
-  const l22 = byModel.get('LRD1522');
+  const lrd1522 = byModel.get('LRD1522');
   // 2つの資料の時期が違う。片方だけを書くと、もう一方の資料を見た人が食い違いに気づけない
-  if (l22 && !(l22.note?.includes('即日') && l22.note?.includes('2026年8月末') && l22.note?.includes('C17004'))) fail('LRD1522: note に C17004「即日」と C26001「2026年8月末」の両方が無い');
+  if (lrd1522 && !(lrd1522.note?.includes('即日') && lrd1522.note?.includes('2026年8月末') && lrd1522.note?.includes('C17004'))) fail('LRD1522: note に C17004「即日」と C26001「2026年8月末」の両方が無い');
 });
 
 check(`シュナイダー TeSys D サーマルの生産終了品 ${tesys10aRows.length} 件と代替 ${new Set(tesys10aRows.map((x) => x.to)).size} 件は、富士 Rep No. C23027・C21001 の生産終了機種一覧の行と後継が一致し、整定範囲・保護方式 2E・クラス 10A がシュナイダーのデータシートの写しと一致し、整定範囲の出典が se.com のデータシートである（D120 追記44・47、順番表44）`, (fail) => {
@@ -1909,6 +1909,8 @@ const c26003Rows = SCHNEIDER_C26003.trim().split(/\s+/).map((x) => {
  * （se.com の uk/en）で確かめられた行の写し（2027-01-02 に読んだ。順番表44）。
  * 書き方は `生産終了機種→代替品#資料p頁@AC-3定格電流(A)/AC-1定格電流(A)=230VのAC-3容量(kW)`。AC-1 がデータシートに無いものは `-`。
  * 電流・容量は新旧ともデータシートの値（富士の表には定格の欄が無い）。写しに置くのは、データシートの値を誰かが書き換えたら落とすため。
+ * 照合するのは、交流操作の型式では仕様欄の AC-3 の電流と容量、直流操作の型式では note の AC-3・AC-1 の電流と容量。
+ * 交流操作の型式の AC-1 は仕様欄にも note の決まった書き方にも持たせていないので照合しない（写しの AC-1 は直流操作の行のためと、データシートの値の控え）。
  * コイルは形名の末尾の記号で決まり、データシートの [Uc] と同じ（下の TESYS_COIL）。
  * 直流操作（BD・ED）の型式は定格・容量を仕様欄に持たず note にだけ書く（順番表56・C21003 の BD と同じ。D120 追記56）。
  *
