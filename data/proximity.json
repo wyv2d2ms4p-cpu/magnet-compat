@@ -11933,6 +11933,198 @@
     }
   },
   {
+    "id": "PANA-GXL15FLU",
+    "category": "proximity",
+    "maker": "パナソニック",
+    "model": "GXL-15FLU",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "受注終了品（受注終了日 2022年9月30日）。パナソニックの受注終了品の検索の行に代替品番が無く、備考は「誠に申し訳ございませんが、代替推奨品はございません。」。代替が無く互換系列も持たせていないので、候補は出ない（値は見比べのための表示だけ）。品番ページの「詳細」の欄は「GXL-15（長距離）タイプ」。シリーズのページの仕様の表の種類は「長距離(非磁性体取り付け用)」で、磁性体（鉄など）に取り付けるときは付属のアルミシートか t0.3mm 以上のアルミ板をセンサと取付板の間に入れる（同表の注2）。出力動作（接近時ON・離れてON）はシリーズの仕様の表にも品番ページにも文字で書かれていないので、出力は直流2線式だけを持ち、NO/NC は持たない。",
+    "specs": {
+      "sensingDistanceMM": 8,
+      "voltage": "DC12-24V",
+      "outputSpec": "DC2線式",
+      "tempMaxC": 70
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=GXL&disp_lang_cd=1&offset=20",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（searchEndedItem。検索語 GXL、全 190 件）の offset=20 の 4 件目の行「品番 GXL-15FLU・商品名 マイクロ近接センサ[アンプ内蔵] GXL(終了品)・終了時期 2022/09/30・代替品番 なし（備考 誠に申し訳ございませんが、代替推奨品はございません。）」（2027-01-02 に読んだ）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/number/gxl-15flu",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの品番ページ「GXL-15FLU｜マイクロ近接センサ[アンプ内蔵] GXL(終了品)」の「スペック詳細」の表（品番 GXL-15FLU。最大動作距離 8mm±10%、電源電圧 12～24V DC±10% リップルP-P10%以下、出力 無接点直流2線式、出力動作の欄なし、使用周囲温度 -25～+70℃。2027-01-02 に読んだ）。シリーズのページ（https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/gxl）の「仕様」の表の型式名の欄にもこの形名があり、最大動作距離が同じ。検出距離は最大動作距離。寸法は寸法図が画像だけなので持たず、外形の種類（角型など）も表に文で書かれていないのでサイズ・ねじ径（threadSize）も持たない。"
+      }
+    }
+  },
+  {
+    "id": "PANA-GXL15FU",
+    "category": "proximity",
+    "maker": "パナソニック",
+    "model": "GXL-15FU",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "受注終了品（受注終了日 2022年9月30日）。パナソニックの受注終了品の検索の行に代替品番が無く、備考は「誠に申し訳ございませんが、代替推奨品はございません。」。代替が無く互換系列も持たせていないので、候補は出ない（値は見比べのための表示だけ）。品番ページの「詳細」の欄は「GXL-15（標準）タイプ」。出力動作（接近時ON・離れてON）はシリーズの仕様の表にも品番ページにも文字で書かれていないので、出力は直流2線式だけを持ち、NO/NC は持たない。",
+    "specs": {
+      "sensingDistanceMM": 5,
+      "voltage": "DC12-24V",
+      "outputSpec": "DC2線式",
+      "tempMaxC": 70
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=GXL&disp_lang_cd=1&offset=20",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（searchEndedItem。検索語 GXL、全 190 件）の offset=20 の 20 件目の行「品番 GXL-15FU・商品名 マイクロ近接センサ[アンプ内蔵] GXL(終了品)・終了時期 2022/09/30・代替品番 なし（備考 誠に申し訳ございませんが、代替推奨品はございません。）」（2027-01-02 に読んだ）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/number/gxl-15fu",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの品番ページ「GXL-15FU｜マイクロ近接センサ[アンプ内蔵] GXL(終了品)」の「スペック詳細」の表（品番 GXL-15FU。最大動作距離 5mm±10%、電源電圧 12～24V DC±10% リップルP-P10%以下、出力 無接点直流2線式、出力動作の欄なし、使用周囲温度 -25～+70℃。2027-01-02 に読んだ）。シリーズのページ（https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/gxl）の「仕様」の表の型式名の欄にもこの形名があり、最大動作距離が同じ。検出距離は最大動作距離。寸法は寸法図が画像だけなので持たず、外形の種類（角型など）も表に文で書かれていないのでサイズ・ねじ径（threadSize）も持たない。"
+      }
+    }
+  },
+  {
+    "id": "PANA-GXL15HLU",
+    "category": "proximity",
+    "maker": "パナソニック",
+    "model": "GXL-15HLU",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "受注終了品（受注終了日 2022年7月15日）。パナソニックの受注終了品の検索の行に代替品番が無く、備考は「誠に申し訳ございませんが、代替推奨品はございません。」。代替が無く互換系列も持たせていないので、候補は出ない（値は見比べのための表示だけ）。品番ページの「詳細」の欄は「GXL-15（長距離）タイプ」。シリーズのページの仕様の表の種類は「長距離(非磁性体取り付け用)」で、磁性体（鉄など）に取り付けるときは付属のアルミシートか t0.3mm 以上のアルミ板をセンサと取付板の間に入れる（同表の注2）。出力動作（接近時ON・離れてON）はシリーズの仕様の表にも品番ページにも文字で書かれていないので、出力は直流2線式だけを持ち、NO/NC は持たない。シリーズのページの見出しの終了時期は 2022年09月30日で、検索の終了日（2022/07/15）と違う。",
+    "specs": {
+      "sensingDistanceMM": 8,
+      "voltage": "DC12-24V",
+      "outputSpec": "DC2線式",
+      "tempMaxC": 70
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=GXL&disp_lang_cd=1&offset=60",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（searchEndedItem。検索語 GXL、全 190 件）の offset=60 の 7 件目の行「品番 GXL-15HLU・商品名 マイクロ近接センサ[アンプ内蔵] GXL(終了品)・終了時期 2022/07/15・代替品番 なし（備考 誠に申し訳ございませんが、代替推奨品はございません。）」（2027-01-02 に読んだ）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/number/gxl-15hlu",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの品番ページ「GXL-15HLU｜マイクロ近接センサ[アンプ内蔵] GXL(終了品)」の「スペック詳細」の表（品番 GXL-15HLU。最大動作距離 8mm±10%、電源電圧 12～24V DC±10% リップルP-P10%以下、出力 無接点直流2線式、出力動作の欄なし、使用周囲温度 -25～+70℃。2027-01-02 に読んだ）。シリーズのページ（https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/gxl）の「仕様」の表の型式名の欄にもこの形名があり、最大動作距離が同じ。検出距離は最大動作距離。寸法は寸法図が画像だけなので持たず、外形の種類（角型など）も表に文で書かれていないのでサイズ・ねじ径（threadSize）も持たない。"
+      }
+    }
+  },
+  {
+    "id": "PANA-GXL15HU",
+    "category": "proximity",
+    "maker": "パナソニック",
+    "model": "GXL-15HU",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "受注終了品（受注終了日 2022年7月15日）。パナソニックの受注終了品の検索の行に代替品番が無く、備考は「誠に申し訳ございませんが、代替推奨品はございません。」。代替が無く互換系列も持たせていないので、候補は出ない（値は見比べのための表示だけ）。品番ページの「詳細」の欄は「GXL-15（標準）タイプ」。出力動作（接近時ON・離れてON）はシリーズの仕様の表にも品番ページにも文字で書かれていないので、出力は直流2線式だけを持ち、NO/NC は持たない。シリーズのページの見出しの終了時期は 2022年09月30日で、検索の終了日（2022/07/15）と違う。",
+    "specs": {
+      "sensingDistanceMM": 5,
+      "voltage": "DC12-24V",
+      "outputSpec": "DC2線式",
+      "tempMaxC": 70
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=GXL&disp_lang_cd=1&offset=80",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（searchEndedItem。検索語 GXL、全 190 件）の offset=80 の 3 件目の行「品番 GXL-15HU・商品名 マイクロ近接センサ[アンプ内蔵] GXL(終了品)・終了時期 2022/07/15・代替品番 なし（備考 誠に申し訳ございませんが、代替推奨品はございません。）」（2027-01-02 に読んだ）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/number/gxl-15hu",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの品番ページ「GXL-15HU｜マイクロ近接センサ[アンプ内蔵] GXL(終了品)」の「スペック詳細」の表（品番 GXL-15HU。最大動作距離 5mm±10%、電源電圧 12～24V DC±10% リップルP-P10%以下、出力 無接点直流2線式、出力動作の欄なし、使用周囲温度 -25～+70℃。2027-01-02 に読んだ）。シリーズのページ（https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/gxl）の「仕様」の表の型式名の欄にもこの形名があり、最大動作距離が同じ。検出距離は最大動作距離。寸法は寸法図が画像だけなので持たず、外形の種類（角型など）も表に文で書かれていないのでサイズ・ねじ径（threadSize）も持たない。"
+      }
+    }
+  },
+  {
+    "id": "PANA-GXL8FU",
+    "category": "proximity",
+    "maker": "パナソニック",
+    "model": "GXL-8FU",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "受注終了品（受注終了日 2022年9月30日）。パナソニックの受注終了品の検索の行に代替品番が無く、備考は「誠に申し訳ございませんが、代替推奨品はございません。」。代替が無く互換系列も持たせていないので、候補は出ない（値は見比べのための表示だけ）。品番ページの「詳細」の欄は「GXL-8タイプ」。出力動作（接近時ON・離れてON）はシリーズの仕様の表にも品番ページにも文字で書かれていないので、出力は直流2線式だけを持ち、NO/NC は持たない。",
+    "specs": {
+      "sensingDistanceMM": 2.5,
+      "voltage": "DC12-24V",
+      "outputSpec": "DC2線式",
+      "tempMaxC": 70
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=GXL&disp_lang_cd=1&offset=100",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（searchEndedItem。検索語 GXL、全 190 件）の offset=100 の 15 件目の行「品番 GXL-8FU・商品名 マイクロ近接センサ[アンプ内蔵] GXL(終了品)・終了時期 2022/09/30・代替品番 なし（備考 誠に申し訳ございませんが、代替推奨品はございません。）」（2027-01-02 に読んだ）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/number/gxl-8fu",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの品番ページ「GXL-8FU｜マイクロ近接センサ[アンプ内蔵] GXL(終了品)」の「スペック詳細」の表（品番 GXL-8FU。最大動作距離 2.5mm±20%、電源電圧 12～24V DC±10% リップルP-P10%以下、出力 無接点直流2線式、出力動作の欄なし、使用周囲温度 -25～+70℃。2027-01-02 に読んだ）。シリーズのページ（https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/gxl）の「仕様」の表の型式名の欄にもこの形名があり、最大動作距離が同じ。検出距離は最大動作距離。寸法は寸法図が画像だけなので持たず、外形の種類（角型など）も表に文で書かれていないのでサイズ・ねじ径（threadSize）も持たない。"
+      }
+    }
+  },
+  {
+    "id": "PANA-GXL8HU",
+    "category": "proximity",
+    "maker": "パナソニック",
+    "model": "GXL-8HU",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "受注終了品（受注終了日 2022年9月30日）。パナソニックの受注終了品の検索の行に代替品番が無く、備考は「誠に申し訳ございませんが、代替推奨品はございません。」。代替が無く互換系列も持たせていないので、候補は出ない（値は見比べのための表示だけ）。品番ページの「詳細」の欄は「GXL-8タイプ」。出力動作（接近時ON・離れてON）はシリーズの仕様の表にも品番ページにも文字で書かれていないので、出力は直流2線式だけを持ち、NO/NC は持たない。",
+    "specs": {
+      "sensingDistanceMM": 2.5,
+      "voltage": "DC12-24V",
+      "outputSpec": "DC2線式",
+      "tempMaxC": 70
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=GXL&disp_lang_cd=1&offset=140",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（searchEndedItem。検索語 GXL、全 190 件）の offset=140 の 3 件目の行「品番 GXL-8HU・商品名 マイクロ近接センサ[アンプ内蔵] GXL(終了品)・終了時期 2022/09/30・代替品番 なし（備考 誠に申し訳ございませんが、代替推奨品はございません。）」（2027-01-02 に読んだ）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/number/gxl-8hu",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの品番ページ「GXL-8HU｜マイクロ近接センサ[アンプ内蔵] GXL(終了品)」の「スペック詳細」の表（品番 GXL-8HU。最大動作距離 2.5mm±20%、電源電圧 12～24V DC±10% リップルP-P10%以下、出力 無接点直流2線式、出力動作の欄なし、使用周囲温度 -25～+70℃。2027-01-02 に読んだ）。シリーズのページ（https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/gxl）の「仕様」の表の型式名の欄にもこの形名があり、最大動作距離が同じ。検出距離は最大動作距離。寸法は寸法図が画像だけなので持たず、外形の種類（角型など）も表に文で書かれていないのでサイズ・ねじ径（threadSize）も持たない。"
+      }
+    }
+  },
+  {
     "id": "PANA-GL12FC5x10",
     "category": "proximity",
     "maker": "パナソニック",
@@ -13279,6 +13471,454 @@
       },
       "specs": {
         "state": "unverified"
+      }
+    }
+  },
+  {
+    "id": "PANA-GL18H",
+    "category": "proximity",
+    "maker": "パナソニック",
+    "model": "GL-18H",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "受注終了品（受注終了日 2021年9月30日）。パナソニックの受注終了品の検索の行に代替品番が無く、備考は「誠に申し訳ございませんが、代替推奨品はございません。」。代替が無く互換系列も持たせていないので、候補は出ない（値は見比べのための表示だけ）。品番ページの「詳細」の欄は「GL-18H/18HLタイプ」。",
+    "specs": {
+      "sensingDistanceMM": 5,
+      "voltage": "DC10-30V",
+      "outputSpec": "NPN NO(3線式)",
+      "tempMaxC": 70
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=GL&disp_lang_cd=1&offset=0",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（searchEndedItem。検索語 GL、全 76 件）の offset=0 の 3 件目の行「品番 GL-18H・商品名 小型・ロープライス近接センサ[アンプ内蔵] GL(終了品)・終了時期 2021/09/30・代替品番 なし（備考 誠に申し訳ございませんが、代替推奨品はございません。）」（2027-01-02 に読んだ）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/number/gl-18h",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの品番ページ「GL-18H｜小型・ロープライス近接センサ[アンプ内蔵] GL(終了品)」の「スペック詳細」の表（品番 GL-18H。最大動作距離 5mm±10%、電源電圧 10～30V DC リップルP-P10%以下、出力 NPNトランジスタ・オープンコレクタ、出力動作 接近時ON、使用周囲温度 -25～+70℃。2027-01-02 に読んだ）。シリーズのページ（https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/gl）の「仕様」の表の型式名の欄にもこの形名があり、最大動作距離が同じ。検出距離は最大動作距離。寸法は寸法図が画像だけなので持たず、外形の種類（角型など）も表に文で書かれていないのでサイズ・ねじ径（threadSize）も持たない。"
+      }
+    }
+  },
+  {
+    "id": "PANA-GL18HB",
+    "category": "proximity",
+    "maker": "パナソニック",
+    "model": "GL-18HB",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "受注終了品（受注終了日 2021年9月30日）。パナソニックの受注終了品の検索の行に代替品番が無く、備考は「誠に申し訳ございませんが、代替推奨品はございません。」。代替が無く互換系列も持たせていないので、候補は出ない（値は見比べのための表示だけ）。品番ページの「詳細」の欄は「GL-18H/18HLタイプ」。",
+    "specs": {
+      "sensingDistanceMM": 5,
+      "voltage": "DC10-30V",
+      "outputSpec": "NPN NC(3線式)",
+      "tempMaxC": 70
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=GL&disp_lang_cd=1&offset=0",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（searchEndedItem。検索語 GL、全 76 件）の offset=0 の 4 件目の行「品番 GL-18HB・商品名 小型・ロープライス近接センサ[アンプ内蔵] GL(終了品)・終了時期 2021/09/30・代替品番 なし（備考 誠に申し訳ございませんが、代替推奨品はございません。）」（2027-01-02 に読んだ）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/number/gl-18hb",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの品番ページ「GL-18HB｜小型・ロープライス近接センサ[アンプ内蔵] GL(終了品)」の「スペック詳細」の表（品番 GL-18HB。最大動作距離 5mm±10%、電源電圧 10～30V DC リップルP-P10%以下、出力 NPNトランジスタ・オープンコレクタ、出力動作 離れてON、使用周囲温度 -25～+70℃。2027-01-02 に読んだ）。シリーズのページ（https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/gl）の「仕様」の表の型式名の欄にもこの形名があり、最大動作距離が同じ。検出距離は最大動作距離。寸法は寸法図が画像だけなので持たず、外形の種類（角型など）も表に文で書かれていないのでサイズ・ねじ径（threadSize）も持たない。"
+      }
+    }
+  },
+  {
+    "id": "PANA-GL18HI",
+    "category": "proximity",
+    "maker": "パナソニック",
+    "model": "GL-18HI",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "受注終了品（受注終了日 2021年9月30日）。パナソニックの受注終了品の検索の行に代替品番が無く、備考は「誠に申し訳ございませんが、代替推奨品はございません。」。代替が無く互換系列も持たせていないので、候補は出ない（値は見比べのための表示だけ）。品番ページの「詳細」の欄は「GL-18H/18HLタイプ」。形名の I は異周波タイプ（シリーズのページの仕様の表で、I の付く形名が異周波タイプの欄にある）。",
+    "specs": {
+      "sensingDistanceMM": 5,
+      "voltage": "DC10-30V",
+      "outputSpec": "NPN NO(3線式)",
+      "tempMaxC": 70
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=GL&disp_lang_cd=1&offset=0",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（searchEndedItem。検索語 GL、全 76 件）の offset=0 の 5 件目の行「品番 GL-18HI・商品名 小型・ロープライス近接センサ[アンプ内蔵] GL(終了品)・終了時期 2021/09/30・代替品番 なし（備考 誠に申し訳ございませんが、代替推奨品はございません。）」（2027-01-02 に読んだ）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/number/gl-18hi",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの品番ページ「GL-18HI｜小型・ロープライス近接センサ[アンプ内蔵] GL(終了品)」の「スペック詳細」の表（品番 GL-18HI。最大動作距離 5mm±10%、電源電圧 10～30V DC リップルP-P10%以下、出力 NPNトランジスタ・オープンコレクタ、出力動作 接近時ON、使用周囲温度 -25～+70℃。2027-01-02 に読んだ）。シリーズのページ（https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/gl）の「仕様」の表の型式名の欄にもこの形名があり、最大動作距離が同じ。検出距離は最大動作距離。寸法は寸法図が画像だけなので持たず、外形の種類（角型など）も表に文で書かれていないのでサイズ・ねじ径（threadSize）も持たない。"
+      }
+    }
+  },
+  {
+    "id": "PANA-GL18HL",
+    "category": "proximity",
+    "maker": "パナソニック",
+    "model": "GL-18HL",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "受注終了品（受注終了日 2021年9月30日）。パナソニックの受注終了品の検索の行に代替品番が無く、備考は「誠に申し訳ございませんが、代替推奨品はございません。」。代替が無く互換系列も持たせていないので、候補は出ない（値は見比べのための表示だけ）。品番ページの「詳細」の欄は「GL-18H/18HLタイプ」。",
+    "specs": {
+      "sensingDistanceMM": 12,
+      "voltage": "DC10-30V",
+      "outputSpec": "NPN NO(3線式)",
+      "tempMaxC": 70
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=GL&disp_lang_cd=1&offset=0",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（searchEndedItem。検索語 GL、全 76 件）の offset=0 の 6 件目の行「品番 GL-18HL・商品名 小型・ロープライス近接センサ[アンプ内蔵] GL(終了品)・終了時期 2021/09/30・代替品番 なし（備考 誠に申し訳ございませんが、代替推奨品はございません。）」（2027-01-02 に読んだ）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/number/gl-18hl",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの品番ページ「GL-18HL｜小型・ロープライス近接センサ[アンプ内蔵] GL(終了品)」の「スペック詳細」の表（品番 GL-18HL。最大動作距離 12mm±10%、電源電圧 10～30V DC リップルP-P10%以下、出力 NPNトランジスタ・オープンコレクタ、出力動作 接近時ON、使用周囲温度 -25～+70℃。2027-01-02 に読んだ）。シリーズのページ（https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/gl）の「仕様」の表の型式名の欄にもこの形名があり、最大動作距離が同じ。検出距離は最大動作距離。寸法は寸法図が画像だけなので持たず、外形の種類（角型など）も表に文で書かれていないのでサイズ・ねじ径（threadSize）も持たない。"
+      }
+    }
+  },
+  {
+    "id": "PANA-GL18HLB",
+    "category": "proximity",
+    "maker": "パナソニック",
+    "model": "GL-18HLB",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "受注終了品（受注終了日 2021年9月30日）。パナソニックの受注終了品の検索の行に代替品番が無く、備考は「誠に申し訳ございませんが、代替推奨品はございません。」。代替が無く互換系列も持たせていないので、候補は出ない（値は見比べのための表示だけ）。品番ページの「詳細」の欄は「GL-18H/18HLタイプ」。",
+    "specs": {
+      "sensingDistanceMM": 12,
+      "voltage": "DC10-30V",
+      "outputSpec": "NPN NC(3線式)",
+      "tempMaxC": 70
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=GL&disp_lang_cd=1&offset=0",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（searchEndedItem。検索語 GL、全 76 件）の offset=0 の 7 件目の行「品番 GL-18HLB・商品名 小型・ロープライス近接センサ[アンプ内蔵] GL(終了品)・終了時期 2021/09/30・代替品番 なし（備考 誠に申し訳ございませんが、代替推奨品はございません。）」（2027-01-02 に読んだ）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/number/gl-18hlb",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの品番ページ「GL-18HLB｜小型・ロープライス近接センサ[アンプ内蔵] GL(終了品)」の「スペック詳細」の表（品番 GL-18HLB。最大動作距離 12mm±10%、電源電圧 10～30V DC リップルP-P10%以下、出力 NPNトランジスタ・オープンコレクタ、出力動作 離れてON、使用周囲温度 -25～+70℃。2027-01-02 に読んだ）。シリーズのページ（https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/gl）の「仕様」の表の型式名の欄にもこの形名があり、最大動作距離が同じ。検出距離は最大動作距離。寸法は寸法図が画像だけなので持たず、外形の種類（角型など）も表に文で書かれていないのでサイズ・ねじ径（threadSize）も持たない。"
+      }
+    }
+  },
+  {
+    "id": "PANA-GL18HLI",
+    "category": "proximity",
+    "maker": "パナソニック",
+    "model": "GL-18HLI",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "受注終了品（受注終了日 2021年9月30日）。パナソニックの受注終了品の検索の行に代替品番が無く、備考は「誠に申し訳ございませんが、代替推奨品はございません。」。代替が無く互換系列も持たせていないので、候補は出ない（値は見比べのための表示だけ）。品番ページの「詳細」の欄は「GL-18H/18HLタイプ」。形名の I は異周波タイプ（シリーズのページの仕様の表で、I の付く形名が異周波タイプの欄にある）。",
+    "specs": {
+      "sensingDistanceMM": 12,
+      "voltage": "DC10-30V",
+      "outputSpec": "NPN NO(3線式)",
+      "tempMaxC": 70
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=GL&disp_lang_cd=1&offset=0",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（searchEndedItem。検索語 GL、全 76 件）の offset=0 の 8 件目の行「品番 GL-18HLI・商品名 小型・ロープライス近接センサ[アンプ内蔵] GL(終了品)・終了時期 2021/09/30・代替品番 なし（備考 誠に申し訳ございませんが、代替推奨品はございません。）」（2027-01-02 に読んだ）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/number/gl-18hli",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの品番ページ「GL-18HLI｜小型・ロープライス近接センサ[アンプ内蔵] GL(終了品)」の「スペック詳細」の表（品番 GL-18HLI。最大動作距離 12mm±10%、電源電圧 10～30V DC リップルP-P10%以下、出力 NPNトランジスタ・オープンコレクタ、出力動作 接近時ON、使用周囲温度 -25～+70℃。2027-01-02 に読んだ）。シリーズのページ（https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/gl）の「仕様」の表の型式名の欄にもこの形名があり、最大動作距離が同じ。検出距離は最大動作距離。寸法は寸法図が画像だけなので持たず、外形の種類（角型など）も表に文で書かれていないのでサイズ・ねじ径（threadSize）も持たない。"
+      }
+    }
+  },
+  {
+    "id": "PANA-GL8FUBx10",
+    "category": "proximity",
+    "maker": "パナソニック",
+    "model": "GL-8FUBx10",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "受注終了品（受注終了日 2017年9月30日）。パナソニックの受注終了品の検索の行に代替品番が無く、備考は「誠に申し訳ございませんが、代替推奨品はございません。」。代替が無く互換系列も持たせていないので、候補は出ない（値は見比べのための表示だけ）。品番ページの「詳細」の欄は「GL-8Uタイプ」。シリーズのページの見出しの終了時期は 2021年09月30日で、検索の終了日（2017/09/30）と違う。",
+    "specs": {
+      "sensingDistanceMM": 2.5,
+      "voltage": "DC12-24V",
+      "outputSpec": "N.C.(DC2線式)",
+      "tempMaxC": 70
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=GL&disp_lang_cd=1&offset=20",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（searchEndedItem。検索語 GL、全 76 件）の offset=20 の 11 件目の行「品番 GL-8FUBx10・商品名 小型・ロープライス近接センサ[アンプ内蔵] GL(終了品)・終了時期 2017/09/30・代替品番 なし（備考 誠に申し訳ございませんが、代替推奨品はございません。）」（2027-01-02 に読んだ）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/number/gl-8fubx10",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの品番ページ「GL-8FUBx10｜小型・ロープライス近接センサ[アンプ内蔵] GL(終了品)」の「スペック詳細」の表（品番 GL-8FUBx10。最大動作距離 2.5mm±20%、電源電圧 12～24V DC±10%、出力 無接点直流2線式、出力動作 離れてON、使用周囲温度 -25～+70℃。2027-01-02 に読んだ）。シリーズのページ（https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/gl）の「仕様」の表の型式名の欄にもこの形名があり、最大動作距離が同じ。検出距離は最大動作距離。寸法は寸法図が画像だけなので持たず、外形の種類（角型など）も表に文で書かれていないのでサイズ・ねじ径（threadSize）も持たない。"
+      }
+    }
+  },
+  {
+    "id": "PANA-GL8FUIBx10",
+    "category": "proximity",
+    "maker": "パナソニック",
+    "model": "GL-8FUIBx10",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "受注終了品（受注終了日 2017年9月30日）。パナソニックの受注終了品の検索の行に代替品番が無く、備考は「誠に申し訳ございませんが、代替推奨品はございません。」。代替が無く互換系列も持たせていないので、候補は出ない（値は見比べのための表示だけ）。品番ページの「詳細」の欄は「GL-8Uタイプ」。形名の I は異周波タイプ（シリーズのページの仕様の表で、I の付く形名が異周波タイプの欄にある）。シリーズのページの見出しの終了時期は 2021年09月30日で、検索の終了日（2017/09/30）と違う。",
+    "specs": {
+      "sensingDistanceMM": 2.5,
+      "voltage": "DC12-24V",
+      "outputSpec": "N.C.(DC2線式)",
+      "tempMaxC": 70
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=GL&disp_lang_cd=1&offset=20",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（searchEndedItem。検索語 GL、全 76 件）の offset=20 の 13 件目の行「品番 GL-8FUIBx10・商品名 小型・ロープライス近接センサ[アンプ内蔵] GL(終了品)・終了時期 2017/09/30・代替品番 なし（備考 誠に申し訳ございませんが、代替推奨品はございません。）」（2027-01-02 に読んだ）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/number/gl-8fuibx10",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの品番ページ「GL-8FUIBx10｜小型・ロープライス近接センサ[アンプ内蔵] GL(終了品)」の「スペック詳細」の表（品番 GL-8FUIBx10。最大動作距離 2.5mm±20%、電源電圧 12～24V DC±10%、出力 無接点直流2線式、出力動作 離れてON、使用周囲温度 -25～+70℃。2027-01-02 に読んだ）。シリーズのページ（https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/gl）の「仕様」の表の型式名の欄にもこの形名があり、最大動作距離が同じ。検出距離は最大動作距離。寸法は寸法図が画像だけなので持たず、外形の種類（角型など）も表に文で書かれていないのでサイズ・ねじ径（threadSize）も持たない。"
+      }
+    }
+  },
+  {
+    "id": "PANA-GL8FUIx10",
+    "category": "proximity",
+    "maker": "パナソニック",
+    "model": "GL-8FUIx10",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "受注終了品（受注終了日 2017年9月30日）。パナソニックの受注終了品の検索の行に代替品番が無く、備考は「誠に申し訳ございませんが、代替推奨品はございません。」。代替が無く互換系列も持たせていないので、候補は出ない（値は見比べのための表示だけ）。品番ページの「詳細」の欄は「GL-8Uタイプ」。形名の I は異周波タイプ（シリーズのページの仕様の表で、I の付く形名が異周波タイプの欄にある）。シリーズのページの見出しの終了時期は 2021年09月30日で、検索の終了日（2017/09/30）と違う。",
+    "specs": {
+      "sensingDistanceMM": 2.5,
+      "voltage": "DC12-24V",
+      "outputSpec": "N.O.(DC2線式)",
+      "tempMaxC": 70
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=GL&disp_lang_cd=1&offset=20",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（searchEndedItem。検索語 GL、全 76 件）の offset=20 の 14 件目の行「品番 GL-8FUIx10・商品名 小型・ロープライス近接センサ[アンプ内蔵] GL(終了品)・終了時期 2017/09/30・代替品番 なし（備考 誠に申し訳ございませんが、代替推奨品はございません。）」（2027-01-02 に読んだ）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/number/gl-8fuix10",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの品番ページ「GL-8FUIx10｜小型・ロープライス近接センサ[アンプ内蔵] GL(終了品)」の「スペック詳細」の表（品番 GL-8FUIx10。最大動作距離 2.5mm±20%、電源電圧 12～24V DC±10%、出力 無接点直流2線式、出力動作 接近時ON、使用周囲温度 -25～+70℃。2027-01-02 に読んだ）。シリーズのページ（https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/gl）の「仕様」の表の型式名の欄にもこの形名があり、最大動作距離が同じ。検出距離は最大動作距離。寸法は寸法図が画像だけなので持たず、外形の種類（角型など）も表に文で書かれていないのでサイズ・ねじ径（threadSize）も持たない。"
+      }
+    }
+  },
+  {
+    "id": "PANA-GL8FUx10",
+    "category": "proximity",
+    "maker": "パナソニック",
+    "model": "GL-8FUx10",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "受注終了品（受注終了日 2017年9月30日）。パナソニックの受注終了品の検索の行に代替品番が無く、備考は「誠に申し訳ございませんが、代替推奨品はございません。」。代替が無く互換系列も持たせていないので、候補は出ない（値は見比べのための表示だけ）。品番ページの「詳細」の欄は「GL-8Uタイプ」。シリーズのページの見出しの終了時期は 2021年09月30日で、検索の終了日（2017/09/30）と違う。",
+    "specs": {
+      "sensingDistanceMM": 2.5,
+      "voltage": "DC12-24V",
+      "outputSpec": "N.O.(DC2線式)",
+      "tempMaxC": 70
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=GL&disp_lang_cd=1&offset=20",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（searchEndedItem。検索語 GL、全 76 件）の offset=20 の 15 件目の行「品番 GL-8FUx10・商品名 小型・ロープライス近接センサ[アンプ内蔵] GL(終了品)・終了時期 2017/09/30・代替品番 なし（備考 誠に申し訳ございませんが、代替推奨品はございません。）」（2027-01-02 に読んだ）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/number/gl-8fux10",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの品番ページ「GL-8FUx10｜小型・ロープライス近接センサ[アンプ内蔵] GL(終了品)」の「スペック詳細」の表（品番 GL-8FUx10。最大動作距離 2.5mm±20%、電源電圧 12～24V DC±10%、出力 無接点直流2線式、出力動作 接近時ON、使用周囲温度 -25～+70℃。2027-01-02 に読んだ）。シリーズのページ（https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/gl）の「仕様」の表の型式名の欄にもこの形名があり、最大動作距離が同じ。検出距離は最大動作距離。寸法は寸法図が画像だけなので持たず、外形の種類（角型など）も表に文で書かれていないのでサイズ・ねじ径（threadSize）も持たない。"
+      }
+    }
+  },
+  {
+    "id": "PANA-GL8HUBx10",
+    "category": "proximity",
+    "maker": "パナソニック",
+    "model": "GL-8HUBx10",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "受注終了品（受注終了日 2017年9月30日）。パナソニックの受注終了品の検索の行に代替品番が無く、備考は「誠に申し訳ございませんが、代替推奨品はございません。」。代替が無く互換系列も持たせていないので、候補は出ない（値は見比べのための表示だけ）。品番ページの「詳細」の欄は「GL-8Uタイプ」。シリーズのページの見出しの終了時期は 2021年09月30日で、検索の終了日（2017/09/30）と違う。",
+    "specs": {
+      "sensingDistanceMM": 2.5,
+      "voltage": "DC12-24V",
+      "outputSpec": "N.C.(DC2線式)",
+      "tempMaxC": 70
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=GL&disp_lang_cd=1&offset=40",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（searchEndedItem。検索語 GL、全 76 件）の offset=40 の 5 件目の行「品番 GL-8HUBx10・商品名 小型・ロープライス近接センサ[アンプ内蔵] GL(終了品)・終了時期 2017/09/30・代替品番 なし（備考 誠に申し訳ございませんが、代替推奨品はございません。）」（2027-01-02 に読んだ）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/number/gl-8hubx10",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの品番ページ「GL-8HUBx10｜小型・ロープライス近接センサ[アンプ内蔵] GL(終了品)」の「スペック詳細」の表（品番 GL-8HUBx10。最大動作距離 2.5mm±20%、電源電圧 12～24V DC±10%、出力 無接点直流2線式、出力動作 離れてON、使用周囲温度 -25～+70℃。2027-01-02 に読んだ）。シリーズのページ（https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/gl）の「仕様」の表の型式名の欄にもこの形名があり、最大動作距離が同じ。検出距離は最大動作距離。寸法は寸法図が画像だけなので持たず、外形の種類（角型など）も表に文で書かれていないのでサイズ・ねじ径（threadSize）も持たない。"
+      }
+    }
+  },
+  {
+    "id": "PANA-GL8HUIBx10",
+    "category": "proximity",
+    "maker": "パナソニック",
+    "model": "GL-8HUIBx10",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "受注終了品（受注終了日 2017年9月30日）。パナソニックの受注終了品の検索の行に代替品番が無く、備考は「誠に申し訳ございませんが、代替推奨品はございません。」。代替が無く互換系列も持たせていないので、候補は出ない（値は見比べのための表示だけ）。品番ページの「詳細」の欄は「GL-8Uタイプ」。形名の I は異周波タイプ（シリーズのページの仕様の表で、I の付く形名が異周波タイプの欄にある）。シリーズのページの見出しの終了時期は 2021年09月30日で、検索の終了日（2017/09/30）と違う。",
+    "specs": {
+      "sensingDistanceMM": 2.5,
+      "voltage": "DC12-24V",
+      "outputSpec": "N.C.(DC2線式)",
+      "tempMaxC": 70
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=GL&disp_lang_cd=1&offset=40",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（searchEndedItem。検索語 GL、全 76 件）の offset=40 の 7 件目の行「品番 GL-8HUIBx10・商品名 小型・ロープライス近接センサ[アンプ内蔵] GL(終了品)・終了時期 2017/09/30・代替品番 なし（備考 誠に申し訳ございませんが、代替推奨品はございません。）」（2027-01-02 に読んだ）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/number/gl-8huibx10",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの品番ページ「GL-8HUIBx10｜小型・ロープライス近接センサ[アンプ内蔵] GL(終了品)」の「スペック詳細」の表（品番 GL-8HUIBx10。最大動作距離 2.5mm±20%、電源電圧 12～24V DC±10%、出力 無接点直流2線式、出力動作 離れてON、使用周囲温度 -25～+70℃。2027-01-02 に読んだ）。シリーズのページ（https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/gl）の「仕様」の表の型式名の欄にもこの形名があり、最大動作距離が同じ。検出距離は最大動作距離。寸法は寸法図が画像だけなので持たず、外形の種類（角型など）も表に文で書かれていないのでサイズ・ねじ径（threadSize）も持たない。"
+      }
+    }
+  },
+  {
+    "id": "PANA-GL8HUIx10",
+    "category": "proximity",
+    "maker": "パナソニック",
+    "model": "GL-8HUIx10",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "受注終了品（受注終了日 2017年9月30日）。パナソニックの受注終了品の検索の行に代替品番が無く、備考は「誠に申し訳ございませんが、代替推奨品はございません。」。代替が無く互換系列も持たせていないので、候補は出ない（値は見比べのための表示だけ）。品番ページの「詳細」の欄は「GL-8Uタイプ」。形名の I は異周波タイプ（シリーズのページの仕様の表で、I の付く形名が異周波タイプの欄にある）。シリーズのページの見出しの終了時期は 2021年09月30日で、検索の終了日（2017/09/30）と違う。",
+    "specs": {
+      "sensingDistanceMM": 2.5,
+      "voltage": "DC12-24V",
+      "outputSpec": "N.O.(DC2線式)",
+      "tempMaxC": 70
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=GL&disp_lang_cd=1&offset=40",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（searchEndedItem。検索語 GL、全 76 件）の offset=40 の 8 件目の行「品番 GL-8HUIx10・商品名 小型・ロープライス近接センサ[アンプ内蔵] GL(終了品)・終了時期 2017/09/30・代替品番 なし（備考 誠に申し訳ございませんが、代替推奨品はございません。）」（2027-01-02 に読んだ）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/number/gl-8huix10",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの品番ページ「GL-8HUIx10｜小型・ロープライス近接センサ[アンプ内蔵] GL(終了品)」の「スペック詳細」の表（品番 GL-8HUIx10。最大動作距離 2.5mm±20%、電源電圧 12～24V DC±10%、出力 無接点直流2線式、出力動作 接近時ON、使用周囲温度 -25～+70℃。2027-01-02 に読んだ）。シリーズのページ（https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/gl）の「仕様」の表の型式名の欄にもこの形名があり、最大動作距離が同じ。検出距離は最大動作距離。寸法は寸法図が画像だけなので持たず、外形の種類（角型など）も表に文で書かれていないのでサイズ・ねじ径（threadSize）も持たない。"
+      }
+    }
+  },
+  {
+    "id": "PANA-GL8HUx10",
+    "category": "proximity",
+    "maker": "パナソニック",
+    "model": "GL-8HUx10",
+    "modelStatus": "catalog-confirmed",
+    "discontinued": true,
+    "note": "受注終了品（受注終了日 2017年9月30日）。パナソニックの受注終了品の検索の行に代替品番が無く、備考は「誠に申し訳ございませんが、代替推奨品はございません。」。代替が無く互換系列も持たせていないので、候補は出ない（値は見比べのための表示だけ）。品番ページの「詳細」の欄は「GL-8Uタイプ」。シリーズのページの見出しの終了時期は 2021年09月30日で、検索の終了日（2017/09/30）と違う。",
+    "specs": {
+      "sensingDistanceMM": 2.5,
+      "voltage": "DC12-24V",
+      "outputSpec": "N.O.(DC2線式)",
+      "tempMaxC": 70
+    },
+    "evidence": {
+      "model": {
+        "state": "verified",
+        "srcUrl": "https://hubspot-gateway.industry.panasonic.com/ix/searchEndedItem?search_term=GL&disp_lang_cd=1&offset=40",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの受注終了品の検索（searchEndedItem。検索語 GL、全 76 件）の offset=40 の 9 件目の行「品番 GL-8HUx10・商品名 小型・ロープライス近接センサ[アンプ内蔵] GL(終了品)・終了時期 2017/09/30・代替品番 なし（備考 誠に申し訳ございませんが、代替推奨品はございません。）」（2027-01-02 に読んだ）。"
+      },
+      "dims": {
+        "state": "unverified"
+      },
+      "specs": {
+        "state": "verified",
+        "srcUrl": "https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/number/gl-8hux10",
+        "checkedAt": "2027-01-02",
+        "srcNote": "パナソニック インダストリーの品番ページ「GL-8HUx10｜小型・ロープライス近接センサ[アンプ内蔵] GL(終了品)」の「スペック詳細」の表（品番 GL-8HUx10。最大動作距離 2.5mm±20%、電源電圧 12～24V DC±10%、出力 無接点直流2線式、出力動作 接近時ON、使用周囲温度 -25～+70℃。2027-01-02 に読んだ）。シリーズのページ（https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/gl）の「仕様」の表の型式名の欄にもこの形名があり、最大動作距離が同じ。検出距離は最大動作距離。寸法は寸法図が画像だけなので持たず、外形の種類（角型など）も表に文で書かれていないのでサイズ・ねじ径（threadSize）も持たない。"
       }
     }
   },
