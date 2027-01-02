@@ -255,63 +255,61 @@ const SEARCH_PROX_HELD = ['GXL-8FB-R-C5'];
 /**
  * 近接の受注終了品の検索で代替推奨品の無い行（「誠に申し訳ございませんが、代替推奨品はございません。」）のうち、登録した形
  * （順番表57。2027-01-02 に読んだ）。キーは検索語、値は `品番@終了日`（検索結果の順）。
- * D120「『代替機種無』の旧形は、比べる値が公式で取れる場合だけ登録する」により、その形名の品番ページの「スペック詳細」の表に
- * 最大動作距離・電源電圧・出力・使用周囲温度が載る形だけを入れた。シリーズのページの仕様の表の型式名の欄に載るのは
- * GXL-8FU・8HU・15FU・15HU・15FLU・15HLU と GL の 14形名だけで、-B・-I・-R・-C5 の多くは品番ページにだけ値がある。
+ * D120「『代替機種無』の旧形は、比べる値が公式で取れる場合だけ登録する」により、シリーズのページの「仕様」の表の型式名の欄に
+ * 形名が載っている形だけを入れた（GXL-8FU・8HU・15FU・15HU・15FLU・15HLU と GL の 14形名）。値は同じ形名の品番ページの
+ * 「スペック詳細」の表とシリーズの表で同じことを確かめてある。品番ページにだけ値がある形は `SEARCH_PROX_NOALT_HELD` に置く。
  * 代替が無く互換系列も持たせないので、候補は0件で、他の型式の候補にも出ない（値は見比べの表示だけ）。
  */
 const SEARCH_PROX_NOALT = {
   GXL: [
-    'GXL-15FLU@2022-09-30', 'GXL-15FLU-C5@2022-09-30', 'GXL-15FLU-R@2022-09-30', 'GXL-15FLU-R-C5@2022-09-30',
-    'GXL-15FLUB@2022-09-30', 'GXL-15FLUB-C5@2022-09-30', 'GXL-15FLUB-R@2022-09-30', 'GXL-15FLUB-R-C5@2022-09-30',
-    'GXL-15FLUI@2022-09-30', 'GXL-15FLUI-C5@2022-09-30', 'GXL-15FLUI-R@2022-09-30', 'GXL-15FLUI-R-C5@2022-09-30',
-    'GXL-15FLUIB@2022-09-30', 'GXL-15FLUIB-C5@2022-09-30', 'GXL-15FLUIB-R@2022-09-30',
-    'GXL-15FLUIB-R-C5@2022-09-30', 'GXL-15FU@2022-09-30', 'GXL-15FU-C5@2022-09-30', 'GXL-15FU-R@2022-09-30',
-    'GXL-15FU-R-C5@2022-09-30', 'GXL-15FUB@2022-09-30', 'GXL-15FUB-C5@2022-09-30', 'GXL-15FUB-R@2022-09-30',
-    'GXL-15FUB-R-C5@2022-09-30', 'GXL-15FUI@2022-09-30', 'GXL-15FUI-C5@2022-09-30', 'GXL-15FUI-R@2022-09-30',
-    'GXL-15FUI-R-C5@2022-09-30', 'GXL-15FUIB@2022-09-30', 'GXL-15FUIB-C5@2022-09-30', 'GXL-15FUIB-R@2022-09-30',
-    'GXL-15FUIB-R-C5@2022-09-30', 'GXL-15HLU@2022-07-15', 'GXL-15HLU-C5@2022-07-15', 'GXL-15HLU-R@2022-07-15',
-    'GXL-15HLU-R-C5@2022-07-15', 'GXL-15HLUB@2022-07-15', 'GXL-15HLUB-C5@2022-07-15', 'GXL-15HLUB-R@2022-07-15',
-    'GXL-15HLUB-R-C5@2022-07-15', 'GXL-15HLUI@2022-07-15', 'GXL-15HLUI-C5@2022-07-15', 'GXL-15HLUI-R@2022-07-15',
-    'GXL-15HLUI-R-C5@2022-07-15', 'GXL-15HLUIB@2022-07-15', 'GXL-15HLUIB-C5@2022-07-15', 'GXL-15HLUIB-R@2022-07-15',
-    'GXL-15HLUIB-R-C5@2022-07-15', 'GXL-15HU@2022-07-15', 'GXL-15HU-C5@2022-07-15', 'GXL-15HU-R@2022-07-15',
-    'GXL-15HU-R-C5@2022-07-15', 'GXL-15HUB@2022-07-15', 'GXL-15HUB-C5@2022-07-15', 'GXL-15HUB-R@2022-07-15',
-    'GXL-15HUB-R-C5@2022-07-15', 'GXL-15HUI@2022-07-15', 'GXL-15HUI-C5@2022-07-15', 'GXL-15HUI-R@2022-07-15',
-    'GXL-15HUI-R-C5@2022-07-15', 'GXL-15HUIB@2022-07-15', 'GXL-15HUIB-C5@2022-07-15', 'GXL-15HUIB-R@2022-07-15',
-    'GXL-15HUIB-R-C5@2022-07-15', 'GXL-8FU@2022-09-30', 'GXL-8FU-C5@2022-09-30', 'GXL-8FU-R@2022-09-30',
-    'GXL-8FU-R-C5@2022-09-30', 'GXL-8FUB@2022-09-30', 'GXL-8FUB-C5@2022-09-30', 'GXL-8FUB-R@2022-09-30',
-    'GXL-8FUB-R-C5@2022-09-30', 'GXL-8FUI@2022-09-30', 'GXL-8FUI-C5@2022-09-30', 'GXL-8FUI-R@2022-09-30',
-    'GXL-8FUI-R-C5@2022-09-30', 'GXL-8FUIB@2022-09-30', 'GXL-8FUIB-C5@2022-09-30', 'GXL-8FUIB-R@2022-09-30',
-    'GXL-8FUIB-R-C5@2022-09-30', 'GXL-8HU@2022-09-30', 'GXL-8HU-C5@2022-09-30', 'GXL-8HU-R@2022-09-30',
-    'GXL-8HU-R-C5@2022-09-30', 'GXL-8HUB@2022-09-30', 'GXL-8HUB-C5@2022-09-30', 'GXL-8HUB-R@2022-09-30',
-    'GXL-8HUB-R-C5@2022-09-30', 'GXL-8HUI@2022-09-30', 'GXL-8HUI-C5@2022-09-30', 'GXL-8HUI-R@2022-09-30',
-    'GXL-8HUI-R-C5@2022-09-30', 'GXL-8HUIB@2022-09-30', 'GXL-8HUIB-C5@2022-09-30', 'GXL-8HUIB-R@2022-09-30',
-    'GXL-8HUIB-R-C5@2022-09-30',
+    'GXL-15FLU@2022-09-30', 'GXL-15FU@2022-09-30', 'GXL-15HLU@2022-07-15', 'GXL-15HU@2022-07-15',
+    'GXL-8FU@2022-09-30', 'GXL-8HU@2022-09-30',
   ],
   GL: [
     'GL-18H@2021-09-30', 'GL-18HB@2021-09-30', 'GL-18HI@2021-09-30', 'GL-18HL@2021-09-30', 'GL-18HLB@2021-09-30',
-    'GL-18HLI@2021-09-30', 'GL-8FU-C5x10@2017-09-30', 'GL-8FUB-C5x10@2017-09-30', 'GL-8FUBx10@2017-09-30',
-    'GL-8FUI-C5x10@2017-09-30', 'GL-8FUIBx10@2017-09-30', 'GL-8FUIx10@2017-09-30', 'GL-8FUx10@2017-09-30',
-    'GL-8HU-C5x10@2017-09-30', 'GL-8HUB-C5x10@2017-09-30', 'GL-8HUBx10@2017-09-30', 'GL-8HUI-C5x10@2010-04-15',
-    'GL-8HUIBx10@2017-09-30', 'GL-8HUIx10@2017-09-30', 'GL-8HUx10@2017-09-30',
+    'GL-18HLI@2021-09-30', 'GL-8FUBx10@2017-09-30', 'GL-8FUIBx10@2017-09-30', 'GL-8FUIx10@2017-09-30',
+    'GL-8FUx10@2017-09-30', 'GL-8HUBx10@2017-09-30', 'GL-8HUIBx10@2017-09-30', 'GL-8HUIx10@2017-09-30',
+    'GL-8HUx10@2017-09-30',
   ],
 };
-/** 品番ページ（`SEARCH_PROX_NOALT` の値の根拠）の URL の頭。末尾は形名の小文字（検索の行の part_page_url と同じ綴り） */
+/** 品番ページ（`SEARCH_PROX_NOALT` の値の根拠の1つ）の URL の頭。末尾は形名の小文字（検索の行の part_page_url と同じ綴り） */
 const PART_PAGE_URL = 'https://industry.panasonic.com/jp/ja/products/fasys/sensor/proximity/number/';
 
 /**
  * `SEARCH_PROX_NOALT` の値の検算に使う、シリーズのページの仕様の表の値（種類ごと）。data から作らずここに書くのは、
- * 品番ページから写した値の打ち間違い（別の種類の距離・電源）を、表との食い違いとして落とすため。
- * 形名の B は離れてON（GL は表の出力動作の欄。GXL は表示灯の行「動作表示灯：離れてONタイプに装備」と品番ページの表示灯の欄から読んだ）。
- * 上から順に最初に当たった行を使う（GXL-15FLU は 15FU の行より先に当てる）。
+ * 写した値の打ち間違い（別の種類の距離・電源）を、表との食い違いとして落とすため。上から順に最初に当たった行を使う
+ * （GXL-15FLU は 15FU の行より先に当てる）。
+ * `action` は出力動作が文字で書かれているか。GL は表の出力動作の欄にあり、形名の B が離れてON。GXL は表にも品番ページにも
+ * 出力動作の欄が無いので NO/NC を持たせない（表示灯の行から読むと推測になるため）。
  */
 const NOALT_TYPES = [
-  { re: /^GXL-8[FH]U/, dist: 2.5, voltage: 'DC12-24V', wire: 'DC2線式' },
-  { re: /^GXL-15[FH]LU/, dist: 8, voltage: 'DC12-24V', wire: 'DC2線式' },
-  { re: /^GXL-15[FH]U/, dist: 5, voltage: 'DC12-24V', wire: 'DC2線式' },
-  { re: /^GL-18HL/, dist: 12, voltage: 'DC10-30V', wire: 'NPN' },
-  { re: /^GL-18H/, dist: 5, voltage: 'DC10-30V', wire: 'NPN' },
-  { re: /^GL-8[FH]U/, dist: 2.5, voltage: 'DC12-24V', wire: 'DC2線式' },
+  { re: /^GXL-8[FH]U/, dist: 2.5, voltage: 'DC12-24V', wire: 'DC2線式', action: false },
+  { re: /^GXL-15[FH]LU/, dist: 8, voltage: 'DC12-24V', wire: 'DC2線式', action: false },
+  { re: /^GXL-15[FH]U/, dist: 5, voltage: 'DC12-24V', wire: 'DC2線式', action: false },
+  { re: /^GL-18HL/, dist: 12, voltage: 'DC10-30V', wire: 'NPN', action: true },
+  { re: /^GL-18H/, dist: 5, voltage: 'DC10-30V', wire: 'NPN', action: true },
+  { re: /^GL-8[FH]U/, dist: 2.5, voltage: 'DC12-24V', wire: 'DC2線式', action: true },
+];
+
+/**
+ * 品番ページのスペック詳細にだけ値があり、シリーズのページの仕様の表の型式名の欄に形名が無い形（GXL の B・I・-R・-C5 の 90、
+ * GL-8U の -C5x10 の 6）。品番ページを「仕様の表」とみなしてよいかを依頼者に確かめるまで登録しない。
+ */
+const NOALT_PART_PAGE_ONLY = [
+    'GXL-15FLU-C5', 'GXL-15FLU-R', 'GXL-15FLU-R-C5', 'GXL-15FLUB', 'GXL-15FLUB-C5', 'GXL-15FLUB-R', 'GXL-15FLUB-R-C5',
+    'GXL-15FLUI', 'GXL-15FLUI-C5', 'GXL-15FLUI-R', 'GXL-15FLUI-R-C5', 'GXL-15FLUIB', 'GXL-15FLUIB-C5',
+    'GXL-15FLUIB-R', 'GXL-15FLUIB-R-C5', 'GXL-15FU-C5', 'GXL-15FU-R', 'GXL-15FU-R-C5', 'GXL-15FUB', 'GXL-15FUB-C5',
+    'GXL-15FUB-R', 'GXL-15FUB-R-C5', 'GXL-15FUI', 'GXL-15FUI-C5', 'GXL-15FUI-R', 'GXL-15FUI-R-C5', 'GXL-15FUIB',
+    'GXL-15FUIB-C5', 'GXL-15FUIB-R', 'GXL-15FUIB-R-C5', 'GXL-15HLU-C5', 'GXL-15HLU-R', 'GXL-15HLU-R-C5', 'GXL-15HLUB',
+    'GXL-15HLUB-C5', 'GXL-15HLUB-R', 'GXL-15HLUB-R-C5', 'GXL-15HLUI', 'GXL-15HLUI-C5', 'GXL-15HLUI-R',
+    'GXL-15HLUI-R-C5', 'GXL-15HLUIB', 'GXL-15HLUIB-C5', 'GXL-15HLUIB-R', 'GXL-15HLUIB-R-C5', 'GXL-15HU-C5',
+    'GXL-15HU-R', 'GXL-15HU-R-C5', 'GXL-15HUB', 'GXL-15HUB-C5', 'GXL-15HUB-R', 'GXL-15HUB-R-C5', 'GXL-15HUI',
+    'GXL-15HUI-C5', 'GXL-15HUI-R', 'GXL-15HUI-R-C5', 'GXL-15HUIB', 'GXL-15HUIB-C5', 'GXL-15HUIB-R', 'GXL-15HUIB-R-C5',
+    'GXL-8FU-C5', 'GXL-8FU-R', 'GXL-8FU-R-C5', 'GXL-8FUB', 'GXL-8FUB-C5', 'GXL-8FUB-R', 'GXL-8FUB-R-C5', 'GXL-8FUI',
+    'GXL-8FUI-C5', 'GXL-8FUI-R', 'GXL-8FUI-R-C5', 'GXL-8FUIB', 'GXL-8FUIB-C5', 'GXL-8FUIB-R', 'GXL-8FUIB-R-C5',
+    'GXL-8HU-C5', 'GXL-8HU-R', 'GXL-8HU-R-C5', 'GXL-8HUB', 'GXL-8HUB-C5', 'GXL-8HUB-R', 'GXL-8HUB-R-C5', 'GXL-8HUI',
+    'GXL-8HUI-C5', 'GXL-8HUI-R', 'GXL-8HUI-R-C5', 'GXL-8HUIB', 'GXL-8HUIB-C5', 'GXL-8HUIB-R', 'GXL-8HUIB-R-C5',
+    'GL-8FU-C5x10', 'GL-8FUB-C5x10', 'GL-8FUI-C5x10', 'GL-8HU-C5x10', 'GL-8HUB-C5x10', 'GL-8HUI-C5x10',
 ];
 
 /**
@@ -323,6 +321,7 @@ const SEARCH_PROX_NOALT_HELD = {
   'GXL-15HL': '値なし', 'GXL-15HL-C5': '値なし', 'GXL-15HLB': '値なし', 'GXL-15HLI': '値なし', 'GXL-15HLIB': '値なし',
   // アンプ分離形のアンプ単体。品番ページに電源・出力はあるが、検出距離はヘッドで決まるので欄が無く、近接センサの比べる値が揃わない
   'GA-2': 'アンプ単体', 'GA-2R': 'アンプ単体',
+  ...Object.fromEntries(NOALT_PART_PAGE_ONLY.map((m) => [m, 'シリーズの仕様の表に形名が無い（品番ページだけ）。依頼者の確認待ち'])),
 };
 
 /** 代替が2形名ある行の、後継にしなかった方。旧形の note に書いてあること */
@@ -455,12 +454,12 @@ check(`近接の受注終了品の検索の行のうち、代替の対応が系�
     const t = NOALT_TYPES.find((x) => x.re.test(m));
     if (!d || !t || es?.state !== 'verified' || es.srcUrl !== `${PART_PAGE_URL}${m.toLowerCase()}` || es.checkedAt === undefined) return true;
     const nc = /B$/.test(m.replace(/x10$/, '').replace(/-C5$/, '').replace(/-R$/, ''));
-    const output = t.wire === 'NPN' ? `NPN ${nc ? 'NC' : 'NO'}(3線式)` : `${nc ? 'N.C.' : 'N.O.'}(${t.wire})`;
+    const output = !t.action ? t.wire : t.wire === 'NPN' ? `NPN ${nc ? 'NC' : 'NO'}(3線式)` : `${nc ? 'N.C.' : 'N.O.'}(${t.wire})`;
     const s = d.specs;
     return s.sensingDistanceMM !== t.dist || s.voltage !== t.voltage || s.outputSpec !== output || s.tempMaxC !== 70
       || Object.keys(s).sort().join() !== 'outputSpec,sensingDistanceMM,tempMaxC,voltage';
   });
-  check(`その ${models.length} 件の値（検出距離・電源電圧・出力・使用周囲温度）は、その形名の品番ページのスペック詳細を根拠に持ち、シリーズのページの仕様の表の種類ごとの値（B は離れてON）と一致する`,
+  check(`その ${models.length} 件の値（検出距離・電源電圧・出力・使用周囲温度）は、その形名の品番ページのスペック詳細を根拠に持ち、シリーズのページの仕様の表の種類ごとの値（出力動作が表に書かれた GL だけ NO/NC を持ち、B は離れてON）と一致する`,
     specBad.length === 0, specBad.join('・'));
 
   // 候補は後継か互換系列からしか出ない（`sensorGate`）。どちらも持たないので、候補0件・他の型式の候補にも出ない
@@ -476,7 +475,7 @@ check(`近接の受注終了品の検索の行のうち、代替の対応が系�
     stray.length === 0, stray.map((d) => d.model).join('・'));
 
   const held = Object.keys(SEARCH_PROX_NOALT_HELD);
-  check(`代替推奨品の無い行のうち値が取れない ${held.length} 件（値なし ${held.filter((m) => SEARCH_PROX_NOALT_HELD[m] === '値なし').join('・')}、アンプ単体 ${held.filter((m) => SEARCH_PROX_NOALT_HELD[m] === 'アンプ単体').join('・')}）は登録していない`,
+  check(`代替推奨品の無い行のうち登録しない ${held.length} 件（値なし ${held.filter((m) => SEARCH_PROX_NOALT_HELD[m] === '値なし').join('・')}、アンプ単体 ${held.filter((m) => SEARCH_PROX_NOALT_HELD[m] === 'アンプ単体').join('・')}、シリーズの仕様の表に形名が無く品番ページだけ ${NOALT_PART_PAGE_ONLY.length} 件〔依頼者の確認待ち〕）は登録していない`,
     held.every((m) => !byModel.has(m)) && held.every((m) => !models.includes(m)), held.filter((m) => byModel.has(m)).join('・'));
 }
 
