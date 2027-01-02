@@ -460,23 +460,23 @@ check(`近接の受注終了品の検索の行のうち、代替の対応が系�
       || Object.keys(s).sort().join() !== 'outputSpec,sensingDistanceMM,tempMaxC,voltage';
   });
   check(`その ${models.length} 件の値（検出距離・電源電圧・出力・使用周囲温度）は、その形名の品番ページのスペック詳細を根拠に持ち、シリーズのページの仕様の表の種類ごとの値（出力動作が表に書かれた GL だけ NO/NC を持ち、B は離れてON）と一致する`,
-    specBad.length === 0, specBad.join('・'));
+    models.length > 0 && specBad.length === 0, specBad.join('・'));
 
   // 候補は後継か互換系列からしか出ない（`sensorGate`）。どちらも持たないので、候補0件・他の型式の候補にも出ない
   const ids = new Set(models.map((m) => byModel.get(m)?.id));
   const own = models.filter((m) => { const d = byModel.get(m); return !d || d.compatKey || d.specs.compatGroup || candidates(d).length > 0; });
   const leaks = CATEGORIES.flatMap((c) => devicesOf(c)).flatMap((m) => candidates(m).filter((x) => ids.has(x.id)).map((x) => `${m.model} ← ${x.model}`));
   check(`その ${models.length} 件は互換系列を持たず、候補は0件で、どの型式の候補にも出ない（代替が無い案内だけ）`,
-    own.length === 0 && leaks.length === 0, [...own, ...leaks.slice(0, 5)].join('・'));
+    ids.size > 0 && own.length === 0 && leaks.length === 0, [...own, ...leaks.slice(0, 5)].join('・'));
 
   // 逆向き：代替推奨品の無い行の一覧に無い GXL・GL の後継なしの旧形が data に紛れていない
   const stray = pana.filter((d) => /^(GXL|GL)-/.test(d.model) && d.category === 'proximity' && d.discontinued && !d.successorId && !models.includes(d.model));
   check('パナソニックの GXL・GL で後継を持たない受注終了品は、すべて代替推奨品の無い行の一覧にある（一覧に無い形 0 件）',
-    stray.length === 0, stray.map((d) => d.model).join('・'));
+    models.length > 0 && pana.some((d) => /^(GXL|GL)-/.test(d.model) && d.discontinued && !d.successorId) && stray.length === 0, stray.map((d) => d.model).join('・'));
 
   const held = Object.keys(SEARCH_PROX_NOALT_HELD);
   check(`代替推奨品の無い行のうち登録しない ${held.length} 件（値なし ${held.filter((m) => SEARCH_PROX_NOALT_HELD[m] === '値なし').join('・')}、アンプ単体 ${held.filter((m) => SEARCH_PROX_NOALT_HELD[m] === 'アンプ単体').join('・')}、シリーズの仕様の表に形名が無く品番ページだけ ${NOALT_PART_PAGE_ONLY.length} 件〔依頼者の確認待ち〕）は登録していない`,
-    held.every((m) => !byModel.has(m)) && held.every((m) => !models.includes(m)), held.filter((m) => byModel.has(m)).join('・'));
+    held.length > 0 && NOALT_PART_PAGE_ONLY.length > 0 && held.every((m) => !byModel.has(m)) && held.every((m) => !models.includes(m)), held.filter((m) => byModel.has(m)).join('・'));
 }
 
 {
